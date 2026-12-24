@@ -1,0 +1,2815 @@
+{
+ "versi": "2026-12-24.2",
+ "tahap": [
+  {
+   "no": 1,
+   "nama": "Langkah pertama",
+   "sasaran": "mengartikan 40 kata pertama, dan membedakan kata yang menamai, kata perbuatan, dan kata penghubung. Kata ganti, kata tunjuk, dan “yang” belum ikut",
+   "penutup": "al-Fatihah ayat 1–3, artinya saja",
+   "rujukan": "pengantar buatan sendiri untuk pemula, tanpa istilah nahwu; arti kata perlu dicocokkan ke terjemahan sebelum dipakai"
+  },
+  {
+   "no": 2,
+   "nama": "Mengenal isim",
+   "sasaran": "menemukan isim dari tandanya, lalu menyebut jenis, jumlah, dan sudah tertentu atau belum",
+   "penutup": "Quraisy, hanya isim yang sudah dipelajari",
+   "rujukan": "al-Ajurrumiyyah, bab kalam (tanda isim), bab na’at (ma’rifah dan nakirah), bab mubtada (dhamir)"
+  },
+  {
+   "no": 3,
+   "nama": "Mengenal fi’il",
+   "sasaran": "menemukan fi’il, lalu menyebut waktu dan pelakunya",
+   "penutup": "al-Kafirun, hanya fi’ilnya",
+   "rujukan": "al-Ajurrumiyyah, bab kalam (tanda fi’il), bab af’al, dan bab fa’il (dhamir); urutan tashrif mengikuti kebiasaan pesantren (al-Amtsilah at-Tashrifiyyah)"
+  },
+  {
+   "no": 4,
+   "nama": "Mengenal huruf dan memilah kata",
+   "sasaran": "memilah setiap kata di al-Fatihah menjadi isim, fi’il, atau huruf, lalu menemukan akar kata yang hurufnya tampak utuh",
+   "penutup": "al-Fatihah utuh",
+   "rujukan": "al-Ajurrumiyyah, bab kalam (huruf dan huruf jar)"
+  },
+  {
+   "no": 5,
+   "nama": "I’rab dasar",
+   "sasaran": "menyebut i’rab sebuah kata dan tandanya, termasuk tanda pengganti",
+   "penutup": "al-Fil, hanya jar majrur, idhafah, dan na’atnya",
+   "rujukan": "al-Ajurrumiyyah, bab i’rab, bab tanda i’rab, bab na’at, bab makhfudhat"
+  },
+  {
+   "no": 6,
+   "nama": "Susunan kalimat",
+   "sasaran": "menjelaskan alasan harakat akhir setiap kata pokok dalam kalimat",
+   "penutup": "al-Kautsar dan al-Qadr, kedudukan katanya",
+   "rujukan": "al-Ajurrumiyyah, bab marfu’at, fa’il, na’ibul fa’il, mubtada dan khabar, ‘awamil, maf’ul bih, ‘athaf"
+  },
+  {
+   "no": 7,
+   "nama": "I’rab fi’il",
+   "sasaran": "menjelaskan kenapa sebuah mudhari’ rafa’, nashab, atau jazm",
+   "penutup": "al-Ikhlas dan az-Zalzalah, i’rab fi’ilnya",
+   "rujukan": "al-Ajurrumiyyah, bab af’al (nawashib dan jawazim) dan bab tanda i’rab"
+  },
+  {
+   "no": 8,
+   "nama": "Wazan dan turunannya",
+   "sasaran": "menebak makna kata baru dari akar dan wazannya",
+   "penutup": "al-‘Adiyat, dengan akar ٱلْمُورِيَٰت, ٱلْمُغِيرَٰت, dan أَثَرْنَ diberikan",
+   "rujukan": "asy-Syafiyah, bab madhi, bab mashdar, dan sesudahnya; wazan pesantren dari al-Amtsilah at-Tashrifiyyah"
+  },
+  {
+   "no": 9,
+   "nama": "Fi’il berhuruf ‘illat dan i’lal",
+   "sasaran": "mengembalikan fi’il yang hurufnya berubah atau hilang ke akarnya",
+   "penutup": "adh-Dhuha",
+   "rujukan": "asy-Syafiyah, bab i’lal, ibdal, dan idgham"
+  },
+  {
+   "no": 10,
+   "nama": "Pelengkap kalimat",
+   "sasaran": "menjelaskan isim nashab selain maf’ul bih, taukid, badal, dan bilangan",
+   "penutup": "al-Fajr 17–30",
+   "rujukan": "al-Ajurrumiyyah, bab manshubat sampai maf’ul ma’ah, bab taukid dan badal; bilangan, ragam huruf, dan fi’il khusus tidak dibahas rinci di matan"
+  },
+  {
+   "no": 11,
+   "nama": "Membedah surah",
+   "sasaran": "mengurai surah pendek yang belum pernah dilatih, kata demi kata",
+   "penutup": "satu surah pendek yang belum dilatih",
+   "rujukan": "seluruh bab sebelumnya; kunci dicocokkan ke kitab i’rab"
+  }
+ ],
+ "pelajaran": [
+  {
+   "id": "1.1",
+   "tahap": 1,
+   "judul": "Kata Arab yang sudah kamu kenal",
+   "kaidah": "Banyak kata al-Quran sudah hidup di bahasa Indonesia: كِتَٰب (kitab), عِلْم (ilmu), قَلْب (kalbu), قَلَم (kalam, pena). Mulai dari yang sudah akrab.",
+   "jebakan": "Artinya kadang bergeser. فِتْنَة di al-Quran umumnya berarti ujian atau cobaan, bukan tuduhan palsu.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "2:2:2",
+     "teks": "ٱلْكِتَٰبُ"
+    },
+    {
+     "lokasi": "96:4:3",
+     "teks": "بِٱلْقَلَمِ"
+    },
+    {
+     "lokasi": "50:37:8",
+     "teks": "قَلْبٌ"
+    },
+    {
+     "lokasi": "8:28:3-5",
+     "teks": "أَمْوَٰلُكُمْ وَأَوْلَٰدُكُمْ فِتْنَةٌ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "1.2",
+   "tahap": 1,
+   "judul": "Tanda bunyi bisa mengubah arti",
+   "kaidah": "Kamu sudah bisa membacanya, sekarang kenali namanya. Satu tanda saja bisa mengubah arti: مِنْ berarti “dari”, مَنْ berarti “siapa” atau “orang yang”.",
+   "jebakan": "Di mushaf, sukun bisa tidak tertulis atau berganti harakat karena kata sesudahnya, seperti مِنَ ٱلنَّاسِ. Katanya tetap مِنْ.",
+   "istilah_baru": [
+    "fathah",
+    "kasrah",
+    "dhammah",
+    "sukun",
+    "tanwin",
+    "tasydid"
+   ],
+   "contoh": [
+    {
+     "lokasi": "2:8:1-4",
+     "teks": "وَمِنَ ٱلنَّاسِ مَن يَقُولُ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "1.3",
+   "tahap": 1,
+   "judul": "Kata yang menempel",
+   "kaidah": "Satu tulisan bisa berisi lebih dari satu kata: وَ (dan), بِـ (dengan), dan لِـ (untuk, milik) selalu menempel pada kata sesudahnya. بِسْمِ berarti “dengan nama”, لِلَّهِ berarti “milik Allah”.",
+   "jebakan": "Tidak semua وَ di depan berarti “dan”. Pada وَجَدَ (mendapati), wawu itu bagian dari katanya sendiri.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "1:1:1",
+     "teks": "بِسْمِ"
+    },
+    {
+     "lokasi": "1:2:2",
+     "teks": "لِلَّهِ"
+    },
+    {
+     "lokasi": "2:8:7",
+     "teks": "وَبِٱلْيَوْمِ"
+    },
+    {
+     "lokasi": "28:23:5",
+     "teks": "وَجَدَ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "1.4",
+   "tahap": 1,
+   "judul": "Kata yang menamai",
+   "kaidah": "Sebagian kata menamai orang, benda, tempat, atau sifat: مُحَمَّد، قَلَم، أَرْض، رَحِيم.",
+   "jebakan": "Kata sifat juga masuk kelompok ini, karena di bahasa Arab sifat diperlakukan seperti nama.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "48:29:1",
+     "teks": "مُّحَمَّدٌ"
+    },
+    {
+     "lokasi": "96:4:3",
+     "teks": "بِٱلْقَلَمِ"
+    },
+    {
+     "lokasi": "2:30:8",
+     "teks": "ٱلْأَرْضِ"
+    },
+    {
+     "lokasi": "1:1:4",
+     "teks": "ٱلرَّحِيمِ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "1.5",
+   "tahap": 1,
+   "judul": "Kata yang menceritakan perbuatan",
+   "kaidah": "Sebagian kata menceritakan sesuatu yang dilakukan atau terjadi: خَلَقَ (menciptakan), قَالَ (berkata), يَعْلَمُ (mengetahui).",
+   "jebakan": "Pelakunya sering sudah termasuk di dalam kata: خَلَقَ bisa berarti “dia menciptakan”. Kita pakai arti pendeknya dulu.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "55:3",
+     "teks": "خَلَقَ ٱلْإِنسَٰنَ"
+    },
+    {
+     "lokasi": "2:30:2-3",
+     "teks": "قَالَ رَبُّكَ"
+    },
+    {
+     "lokasi": "100:9:2",
+     "teks": "يَعْلَمُ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "1.6",
+   "tahap": 1,
+   "judul": "Kata kecil penghubung",
+   "kaidah": "Kata kecil baru jelas artinya bersama kata lain: مِنْ (dari), فِى (di), إِلَىٰ (ke), وَ (dan), لَا (tidak).",
+   "jebakan": "Satu kata kecil bisa punya beberapa arti. Hafalkan dulu arti yang paling sering, lalu lihat ayatnya.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "2:30:7-8",
+     "teks": "فِى ٱلْأَرْضِ"
+    },
+    {
+     "lokasi": "73:15:9-10",
+     "teks": "إِلَىٰ فِرْعَوْنَ"
+    },
+    {
+     "lokasi": "114:6",
+     "teks": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "1.7",
+   "tahap": 1,
+   "judul": "Kalimat tanpa “adalah”",
+   "kaidah": "Bahasa Arab bisa menyusun kalimat dari dua bagian saja, tanpa kata “adalah”: ٱللَّهُ رَبُّنَا berarti “Allah adalah Tuhan kami”. Kata رَبُّنَا (Tuhan kami) dihafal utuh dulu.",
+   "jebakan": "Jangan mencari kata Arab untuk “adalah”. Cukup baca yang dibicarakan, lalu beritanya.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "42:15:19-20",
+     "teks": "ٱللَّهُ رَبُّنَا"
+    },
+    {
+     "lokasi": "8:28:3-5",
+     "teks": "أَمْوَٰلُكُمْ وَأَوْلَٰدُكُمْ فِتْنَةٌ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "1.8",
+   "tahap": 1,
+   "judul": "Dua kata yang berpasangan",
+   "kaidah": "Dua kata bisa bersambung untuk menunjukkan “milik” atau “dari”, tanpa kata tambahan: بِسْمِ ٱللَّهِ (dengan nama Allah), رَبِّ ٱلْعَٰلَمِينَ (Tuhan semesta alam).",
+   "jebakan": "Pasangan seperti ini belum menjadi kalimat. Bandingkan dengan ٱللَّهُ رَبُّنَا, yang sudah kalimat utuh.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "1:1:1-2",
+     "teks": "بِسْمِ ٱللَّهِ"
+    },
+    {
+     "lokasi": "1:2:3-4",
+     "teks": "رَبِّ ٱلْعَٰلَمِينَ"
+    },
+    {
+     "lokasi": "42:15:19-20",
+     "teks": "ٱللَّهُ رَبُّنَا"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "1.9",
+   "tahap": 1,
+   "judul": "Kata sama, akhirnya berbeda",
+   "kaidah": "Harakat terakhir sebuah kata bisa berganti sesuai tempatnya di kalimat, sedangkan artinya tetap: ٱللَّهُ، ٱللَّهَ، ٱللَّهِ.",
+   "jebakan": "Alasannya belum perlu dicari. Cukup kenali bahwa ini kata yang sama. Jawabannya ada di Tahap 5.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "42:15:19-20",
+     "teks": "ٱللَّهُ رَبُّنَا"
+    },
+    {
+     "lokasi": "3:51:1-3",
+     "teks": "إِنَّ ٱللَّهَ رَبِّى"
+    },
+    {
+     "lokasi": "1:1:1-2",
+     "teks": "بِسْمِ ٱللَّهِ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 2699
+  },
+  {
+   "id": "1.10",
+   "tahap": 1,
+   "judul": "Satu keluarga kata",
+   "kaidah": "Kata yang berbagi huruf inti biasanya berkerabat arti. Dari ع ل م lahir عِلْم (ilmu), يَعْلَمُ (mengetahui), dan عَٰلِم (yang mengetahui).",
+   "jebakan": "Mirip bunyi belum tentu sekeluarga. قَلْب berarti hati, sedangkan كَلْب berarti anjing. Huruf pertamanya berbeda.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "24:15:10",
+     "teks": "عِلْمٌ"
+    },
+    {
+     "lokasi": "100:9:2",
+     "teks": "يَعْلَمُ"
+    },
+    {
+     "lokasi": "59:22:8",
+     "teks": "عَٰلِمُ"
+    },
+    {
+     "lokasi": "50:37:8",
+     "teks": "قَلْبٌ"
+    },
+    {
+     "lokasi": "18:18:10",
+     "teks": "وَكَلْبُهُم"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "2.1",
+   "tahap": 2,
+   "judul": "Isim, kata yang menamai",
+   "kaidah": "Kata yang menamai orang, benda, tempat, atau sifat disebut isim. Bentuknya tidak menunjukkan sudah, sedang, atau akan.",
+   "jebakan": "Isim lebih luas dari “kata benda”. Kata sifat seperti ٱلرَّحِيمِ juga isim, begitu pula nama waktu seperti يَوْم (hari).",
+   "istilah_baru": [
+    "isim"
+   ],
+   "contoh": [
+    {
+     "lokasi": "55:3:2",
+     "teks": "ٱلْإِنسَٰنَ"
+    },
+    {
+     "lokasi": "24:35:9",
+     "teks": "مِصْبَاحٌ"
+    },
+    {
+     "lokasi": "1:1:4",
+     "teks": "ٱلرَّحِيمِ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 31008
+  },
+  {
+   "id": "2.2",
+   "tahap": 2,
+   "judul": "Tanda pertama: ال",
+   "kaidah": "Kata yang diawali ال tambahan pasti isim: ٱلْقَلَم، ٱلْإِنسَٰن، ٱلْبَيْت.",
+   "jebakan": "Pastikan ال itu tambahan. Pada أَلْقِ (lemparkanlah), alif dan lamnya bagian dari kata perbuatan.",
+   "istilah_baru": [
+    "alif lam (ال)"
+   ],
+   "contoh": [
+    {
+     "lokasi": "96:4:3",
+     "teks": "بِٱلْقَلَمِ"
+    },
+    {
+     "lokasi": "55:3:2",
+     "teks": "ٱلْإِنسَٰنَ"
+    },
+    {
+     "lokasi": "106:3:4",
+     "teks": "ٱلْبَيْتِ"
+    },
+    {
+     "lokasi": "7:117:5",
+     "teks": "أَلْقِ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 8377
+  },
+  {
+   "id": "2.3",
+   "tahap": 2,
+   "judul": "Tanda kedua: tanwin",
+   "kaidah": "Kata bertanwin (ـٌ ـً ـٍ) hampir selalu isim: أَحَدٌ، رَسُولًا، جُوعٍ.",
+   "jebakan": "ال dan tanwin tidak pernah berkumpul pada satu kata. Isim tanpa keduanya tetap ada, seperti رَبُّكَ.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "112:1:4",
+     "teks": "أَحَدٌ"
+    },
+    {
+     "lokasi": "73:15:4",
+     "teks": "رَسُولًا"
+    },
+    {
+     "lokasi": "106:4:4",
+     "teks": "جُوعٍ"
+    },
+    {
+     "lokasi": "2:30:3",
+     "teks": "رَبُّكَ"
+    }
+   ],
+   "kunci": "Disaring",
+   "calon_soal": 8672
+  },
+  {
+   "id": "2.4",
+   "tahap": 2,
+   "judul": "Sesuatu dan yang itu",
+   "kaidah": "Nakirah belum tertentu: رَسُولًا (seorang rasul). Ma’rifah sudah tertentu: ٱلرَّسُولَ (rasul itu). Dua ayat berurutan ini menunjukkan keduanya.",
+   "jebakan": "Nama diri (orang, suku, tempat) sudah tertentu walaupun bertanwin, seperti مُحَمَّدٌ dan قُرَيْشٍ.",
+   "istilah_baru": [
+    "nakirah",
+    "ma’rifah"
+   ],
+   "contoh": [
+    {
+     "lokasi": "73:15:8-11",
+     "teks": "أَرْسَلْنَآ إِلَىٰ فِرْعَوْنَ رَسُولًا"
+    },
+    {
+     "lokasi": "73:16:1-3",
+     "teks": "فَعَصَىٰ فِرْعَوْنُ ٱلرَّسُولَ"
+    },
+    {
+     "lokasi": "24:35:9-10",
+     "teks": "مِصْبَاحٌ ٱلْمِصْبَاحُ"
+    },
+    {
+     "lokasi": "48:29:1",
+     "teks": "مُّحَمَّدٌ"
+    },
+    {
+     "lokasi": "106:1:2",
+     "teks": "قُرَيْشٍ"
+    }
+   ],
+   "kunci": "Disaring",
+   "calon_soal": 8574
+  },
+  {
+   "id": "2.5",
+   "tahap": 2,
+   "judul": "Laki-laki dan perempuan",
+   "kaidah": "Setiap isim dianggap laki-laki (mudzakkar) atau perempuan (muannats), termasuk benda. Tanda muannats yang paling sering adalah ة di akhir. Isim tanpa tanda umumnya mudzakkar.",
+   "jebakan": "Sebagian muannats tidak bertanda dan perlu dihafal, seperti أَرْض, نَار, dan شَمْس. Sebaliknya, خَلِيفَة berakhiran ة tetapi bisa dipakai untuk laki-laki.",
+   "istilah_baru": [
+    "mudzakkar",
+    "muannats"
+   ],
+   "contoh": [
+    {
+     "lokasi": "101:11",
+     "teks": "نَارٌ حَامِيَةٌۢ"
+    },
+    {
+     "lokasi": "99:2:1-2",
+     "teks": "وَأَخْرَجَتِ ٱلْأَرْضُ"
+    },
+    {
+     "lokasi": "2:30:9",
+     "teks": "خَلِيفَةً"
+    }
+   ],
+   "kunci": "Disaring",
+   "calon_soal": 3919
+  },
+  {
+   "id": "2.6",
+   "tahap": 2,
+   "judul": "Untuk dua",
+   "kaidah": "Isim untuk dua: akhiran ـَانِ atau ـَيْنِ ditambahkan pada bentuk tunggalnya.",
+   "jebakan": "Akhiran ـَان belum tentu dua. ٱلْقُرْءَان dan ٱلْإِنسَٰن adalah satu.",
+   "istilah_baru": [
+    "mutsanna"
+   ],
+   "contoh": [
+    {
+     "lokasi": "5:23:2",
+     "teks": "رَجُلَانِ"
+    },
+    {
+     "lokasi": "90:8:4",
+     "teks": "عَيْنَيْنِ"
+    },
+    {
+     "lokasi": "90:10:2",
+     "teks": "ٱلنَّجْدَيْنِ"
+    },
+    {
+     "lokasi": "55:2:2",
+     "teks": "ٱلْقُرْءَانَ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 237
+  },
+  {
+   "id": "2.7",
+   "tahap": 2,
+   "judul": "Untuk banyak: akhirannya ditambah",
+   "kaidah": "Bentuk tunggalnya utuh, lalu ditambah ـُونَ atau ـِينَ (mudzakkar), atau ـَات (muannats, setelah ة tunggalnya dibuang).",
+   "jebakan": "Bedakan ـَيْنِ (dua) dari ـِينَ (banyak). ٱلدِّين dan ٱلْمِسْكِين tunggal, karena ـِين-nya bagian dari kata. أَمْوَٰت juga bukan jamak salim: ta’nya sudah ada di bentuk tunggalnya, مَيِّت.",
+   "istilah_baru": [
+    "jamak salim"
+   ],
+   "contoh": [
+    {
+     "lokasi": "109:1:3",
+     "teks": "ٱلْكَٰفِرُونَ"
+    },
+    {
+     "lokasi": "103:3:5",
+     "teks": "ٱلصَّٰلِحَٰتِ"
+    },
+    {
+     "lokasi": "1:7:9",
+     "teks": "ٱلضَّآلِّينَ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "2.8",
+   "tahap": 2,
+   "judul": "Untuk banyak: bentuknya berubah",
+   "kaidah": "Bentuk tunggalnya berubah dari dalam: عَمَل menjadi أَعْمَٰل. Dihafal bersama bentuk tunggalnya.",
+   "jebakan": "Tidak ada satu pola untuk semuanya. Pelajari selalu berpasangan: tunggal lalu jamaknya.",
+   "istilah_baru": [
+    "jamak taksir"
+   ],
+   "contoh": [
+    {
+     "lokasi": "99:6:6",
+     "teks": "أَعْمَٰلَهُمْ"
+    },
+    {
+     "lokasi": "8:28:3-4",
+     "teks": "أَمْوَٰلُكُمْ وَأَوْلَٰدُكُمْ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "2.9",
+   "tahap": 2,
+   "judul": "Kata ganti yang berdiri sendiri",
+   "kaidah": "هُوَ (dia laki-laki), هِىَ (dia perempuan), هُمْ (mereka), أَنتَ (kamu), أَنتُمْ (kalian), أَنَا (aku), نَحْنُ (kami). Untuk yang dikenai perbuatan: إِيَّاكَ (Engkau). Kata ganti termasuk isim dan selalu ma’rifah.",
+   "jebakan": "Kata “hanya” pada إِيَّاكَ نَعْبُدُ (hanya Engkau yang kami sembah) datang dari letaknya di depan, bukan dari arti إِيَّاكَ. Alif akhir أَنَا۠ dibaca pendek saat disambung.",
+   "istilah_baru": [
+    "dhamir munfashil"
+   ],
+   "contoh": [
+    {
+     "lokasi": "109:3:1-3",
+     "teks": "وَلَآ أَنتُمْ عَٰبِدُونَ"
+    },
+    {
+     "lokasi": "109:4:1-3",
+     "teks": "وَلَآ أَنَا۠ عَابِدٌ"
+    },
+    {
+     "lokasi": "1:5:1-2",
+     "teks": "إِيَّاكَ نَعْبُدُ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 827
+  },
+  {
+   "id": "2.10",
+   "tahap": 2,
+   "judul": "Kata ganti milik",
+   "kaidah": "Kata ganti bisa menempel di akhir isim untuk menunjukkan milik: ـهُ dan ـهَا (‑nya), ـهُمْ (mereka), ـكَ (‑mu), ـكُمْ (kalian), ـِى (‑ku), ـنَا (kami). Isimnya menjadi ma’rifah.",
+   "jebakan": "Isim yang diberi kata ganti milik tidak memakai ال dan tidak bertanwin. Isim yang dipasangkan dengan isim ma’rifah juga ma’rifah: رِحْلَةَ ٱلشِّتَآءِ.",
+   "istilah_baru": [
+    "dhamir muttashil"
+   ],
+   "contoh": [
+    {
+     "lokasi": "2:30:3",
+     "teks": "رَبُّكَ"
+    },
+    {
+     "lokasi": "42:15:20",
+     "teks": "رَبُّنَا"
+    },
+    {
+     "lokasi": "3:51:3",
+     "teks": "رَبِّى"
+    },
+    {
+     "lokasi": "99:6:6",
+     "teks": "أَعْمَٰلَهُمْ"
+    },
+    {
+     "lokasi": "106:2:2-3",
+     "teks": "رِحْلَةَ ٱلشِّتَآءِ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 5129
+  },
+  {
+   "id": "2.11",
+   "tahap": 2,
+   "judul": "Kata tunjuk",
+   "kaidah": "Untuk mudzakkar: هَٰذَا (ini), ذَٰلِكَ (itu). Untuk muannats: هَٰذِهِ (ini), تِلْكَ (itu). Untuk banyak orang: هَٰٓؤُلَآءِ (ini), أُو۟لَٰٓئِكَ (itu). Kata tunjuk termasuk isim dan selalu ma’rifah.",
+   "jebakan": "Jamak benda umumnya diperlakukan seperti muannats tunggal, jadi memakai تِلْكَ: تِلْكَ ءَايَٰتُ ٱللَّهِ. Pada contoh pertama, وَ berarti “demi” (sumpah), bukan “dan”.",
+   "istilah_baru": [
+    "isim isyarah"
+   ],
+   "contoh": [
+    {
+     "lokasi": "95:3",
+     "teks": "وَهَٰذَا ٱلْبَلَدِ ٱلْأَمِينِ"
+    },
+    {
+     "lokasi": "98:7:6-9",
+     "teks": "أُو۟لَٰٓئِكَ هُمْ خَيْرُ ٱلْبَرِيَّةِ"
+    },
+    {
+     "lokasi": "2:252:1-3",
+     "teks": "تِلْكَ ءَايَٰتُ ٱللَّهِ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 1059
+  },
+  {
+   "id": "2.12",
+   "tahap": 2,
+   "judul": "Sifat datang setelah yang disifati",
+   "kaidah": "Di bahasa Arab, sifat diletakkan setelah kata yang disifati: ٱلْبَلَدِ ٱلْأَمِينِ (negeri yang aman), نَارٌ حَامِيَةٌ (api yang sangat panas).",
+   "jebakan": "Sifat ikut memakai ال atau tanwin seperti kata yang disifati. Bila hanya kata pertama yang ber-ال, biasanya itu bukan pasangan sifat.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "95:3:2-3",
+     "teks": "ٱلْبَلَدِ ٱلْأَمِينِ"
+    },
+    {
+     "lokasi": "101:11",
+     "teks": "نَارٌ حَامِيَةٌۢ"
+    },
+    {
+     "lokasi": "1:6:2-3",
+     "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"
+    }
+   ],
+   "kunci": "Disaring",
+   "calon_soal": null
+  },
+  {
+   "id": "3.1",
+   "tahap": 3,
+   "judul": "Fi’il, perbuatan dan waktunya",
+   "kaidah": "Kata perbuatan disebut fi’il. Bentuknya tiga: madhi (sudah), mudhari’ (sedang atau akan), amr (perintah).",
+   "jebakan": "Kata perbuatan bahasa Indonesia tidak berubah karena waktu. Di bahasa Arab, bentuk katanya yang berubah.",
+   "istilah_baru": [
+    "fi’il",
+    "madhi",
+    "mudhari’",
+    "amr"
+   ],
+   "contoh": [
+    {
+     "lokasi": "109:4",
+     "teks": "وَلَآ أَنَا۠ عَابِدٌ مَّا عَبَدتُّمْ"
+    },
+    {
+     "lokasi": "109:2",
+     "teks": "لَآ أَعْبُدُ مَا تَعْبُدُونَ"
+    },
+    {
+     "lokasi": "96:1:1",
+     "teks": "ٱقْرَأْ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 19356
+  },
+  {
+   "id": "3.2",
+   "tahap": 3,
+   "judul": "Tanda fi’il",
+   "kaidah": "Kata setelah قَدْ (sungguh, telah) dan سَوْفَ (akan), atau yang diawali سَـ (akan), adalah fi’il. Kata berakhiran ـَتْ (ta’ sukun) juga fi’il.",
+   "jebakan": "Banyak fi’il muncul tanpa tanda ini. Kenali juga dari bentuk yang dipelajari di pelajaran berikutnya. Tidak semua kata berawalan س memakai سَـ “akan”, misalnya سَلَٰمٌ.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "91:9:1-2",
+     "teks": "قَدْ أَفْلَحَ"
+    },
+    {
+     "lokasi": "111:3:1",
+     "teks": "سَيَصْلَىٰ"
+    },
+    {
+     "lokasi": "102:3:2-3",
+     "teks": "سَوْفَ تَعْلَمُونَ"
+    },
+    {
+     "lokasi": "111:1:1",
+     "teks": "تَبَّتْ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 1147
+  },
+  {
+   "id": "3.3",
+   "tahap": 3,
+   "judul": "Madhi: dia dan mereka",
+   "kaidah": "Kita memakai فَعَلَ (melakukan) sebagai kata contoh. Yang dilihat akhirannya: فَعَلَ (dia laki-laki), فَعَلَتْ (dia perempuan), فَعَلُوا۟ (mereka).",
+   "jebakan": "Alif setelah wawu jamak tidak dibaca. Jamak benda umumnya memakai bentuk perempuan tunggal: ثَقُلَتْ مَوَٰزِينُهُۥ.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "110:1:2",
+     "teks": "جَآءَ"
+    },
+    {
+     "lokasi": "111:1:1",
+     "teks": "تَبَّتْ"
+    },
+    {
+     "lokasi": "103:3:3-4",
+     "teks": "ءَامَنُوا۟ وَعَمِلُوا۟"
+    },
+    {
+     "lokasi": "101:6:3-4",
+     "teks": "ثَقُلَتْ مَوَٰزِينُهُۥ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 6845
+  },
+  {
+   "id": "3.4",
+   "tahap": 3,
+   "judul": "Madhi: kamu, kalian, aku, kami",
+   "kaidah": "Akhiran ـتَ (kamu laki-laki), ـتِ (kamu perempuan), ـتُمْ (kalian), ـتُ (aku), ـنَا (kami). Huruf sebelumnya bersukun.",
+   "jebakan": "ـَتْ (dia perempuan) bisa dibaca ـَتِ karena bertemu ال: وَأَخْرَجَتِ ٱلْأَرْضُ. Lihat huruf sebelum ta’: berfathah berarti “dia”, bersukun berarti “kamu”.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "1:7:3",
+     "teks": "أَنْعَمْتَ"
+    },
+    {
+     "lokasi": "109:4:5",
+     "teks": "عَبَدتُّمْ"
+    },
+    {
+     "lokasi": "89:24:3",
+     "teks": "قَدَّمْتُ"
+    },
+    {
+     "lokasi": "95:4:2",
+     "teks": "خَلَقْنَا"
+    },
+    {
+     "lokasi": "99:2:1-2",
+     "teks": "وَأَخْرَجَتِ ٱلْأَرْضُ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 2305
+  },
+  {
+   "id": "3.5",
+   "tahap": 3,
+   "judul": "Madhi: berdua dan para perempuan",
+   "kaidah": "فَعَلَا (mereka berdua), فَعَلَتَا (mereka berdua, perempuan), فَعَلْنَ (para perempuan). Bentuk “kalian” فَعَلْتُمَا dan فَعَلْتُنَّ jarang muncul, jadi cukup dikenal dan tidak diujikan.",
+   "jebakan": "ـنَ (para perempuan) dan ـنَا (kami) hanya beda panjang: قُلْنَ dan قُلْنَا.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "7:23:1",
+     "teks": "قَالَا"
+    },
+    {
+     "lokasi": "28:23:19",
+     "teks": "قَالَتَا"
+    },
+    {
+     "lokasi": "12:51:9",
+     "teks": "قُلْنَ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 93
+  },
+  {
+   "id": "3.6",
+   "tahap": 3,
+   "judul": "Mudhari’: huruf depannya",
+   "kaidah": "Mudhari’ diawali salah satu huruf أَنَيْتُ: hamzah untuk aku, nun untuk kami, ya’ untuk dia, ta’ untuk kamu atau dia perempuan.",
+   "jebakan": "Awalan أ ن ي ت belum tentu mudhari’: تَبَّتْ dan أَخْرَجَ adalah madhi. تَفْعَلُ juga bisa berarti “kamu” atau “dia perempuan”.",
+   "istilah_baru": [
+    "huruf mudhari’"
+   ],
+   "contoh": [
+    {
+     "lokasi": "109:2:2",
+     "teks": "أَعْبُدُ"
+    },
+    {
+     "lokasi": "1:5:2",
+     "teks": "نَعْبُدُ"
+    },
+    {
+     "lokasi": "99:4:2",
+     "teks": "تُحَدِّثُ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 8330
+  },
+  {
+   "id": "3.7",
+   "tahap": 3,
+   "judul": "Mudhari’: akhirannya",
+   "kaidah": "يَفْعَلُونَ (mereka), تَفْعَلُونَ (kalian), يَفْعَلَانِ (mereka berdua), تَفْعَلِينَ (kamu perempuan), يَفْعَلْنَ (para perempuan).",
+   "jebakan": "Akhiran ـُونَ dan ـَانِ juga ada pada isim. Lihat depannya: تَعْبُدُونَ punya huruf mudhari’, jadi fi’il. عَٰبِدُونَ tidak, jadi isim.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "55:6:3",
+     "teks": "يَسْجُدَانِ"
+    },
+    {
+     "lokasi": "102:3:3",
+     "teks": "تَعْلَمُونَ"
+    },
+    {
+     "lokasi": "2:233:2",
+     "teks": "يُرْضِعْنَ"
+    },
+    {
+     "lokasi": "109:2:4",
+     "teks": "تَعْبُدُونَ"
+    },
+    {
+     "lokasi": "109:3:3",
+     "teks": "عَٰبِدُونَ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 3623
+  },
+  {
+   "id": "3.8",
+   "tahap": 3,
+   "judul": "Amr, bentuk perintah",
+   "kaidah": "Dari mudhari’ تَقْرَأُ, buang huruf depannya dan matikan akhirnya. Karena awalnya jadi mati, tambahkan alif: ٱقْرَأْ. Untuk banyak orang: ٱعْبُدُوا۟.",
+   "jebakan": "Alif di depan amr ini tidak dibaca saat disambung: وَٱسْجُدْ. Sebagian amr dihafal dulu apa adanya, seperti قُلْ (katakanlah). Alasannya di Tahap 9.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "96:1:1",
+     "teks": "ٱقْرَأْ"
+    },
+    {
+     "lokasi": "2:21:3",
+     "teks": "ٱعْبُدُوا۟"
+    },
+    {
+     "lokasi": "96:19:4",
+     "teks": "وَٱسْجُدْ"
+    },
+    {
+     "lokasi": "109:1:1",
+     "teks": "قُلْ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 1876
+  },
+  {
+   "id": "3.9",
+   "tahap": 3,
+   "judul": "Kata ganti yang dikenai perbuatan",
+   "kaidah": "Kata ganti di akhir fi’il bisa menunjukkan yang dikenai: خَلَقَكُمْ (Dia menciptakan kalian), أَعْطَيْنَٰكَ (Kami memberimu). Untuk “aku” dipakai ـنِى: خَلَقَنِى (Dia menciptakanku).",
+   "jebakan": "خَلَقْنَا berarti “Kami menciptakan”. خَلَقَنَا berarti “Dia menciptakan kami”. Beda satu tanda, beda pelaku.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "64:2:3",
+     "teks": "خَلَقَكُمْ"
+    },
+    {
+     "lokasi": "108:1:2",
+     "teks": "أَعْطَيْنَٰكَ"
+    },
+    {
+     "lokasi": "95:4:2",
+     "teks": "خَلَقْنَا"
+    },
+    {
+     "lokasi": "26:78:2",
+     "teks": "خَلَقَنِى"
+    }
+   ],
+   "kunci": "Disaring",
+   "calon_soal": null
+  },
+  {
+   "id": "4.1",
+   "tahap": 4,
+   "judul": "Huruf, kata kecil penghubung",
+   "kaidah": "Huruf di sini berarti kata tugas, bukan huruf hijaiyah. Ia tidak menerima tanda isim maupun tanda fi’il, dan artinya baru lengkap bersama kata lain.",
+   "jebakan": "Kata pendek belum tentu huruf. هُوَ dan مَنْ adalah isim.",
+   "istilah_baru": [
+    "huruf"
+   ],
+   "contoh": [
+    {
+     "lokasi": "2:30:7-8",
+     "teks": "فِى ٱلْأَرْضِ"
+    },
+    {
+     "lokasi": "112:3",
+     "teks": "لَمْ يَلِدْ وَلَمْ يُولَدْ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 26090
+  },
+  {
+   "id": "4.2",
+   "tahap": 4,
+   "judul": "Huruf jar, dan tanda isim ketiga",
+   "kaidah": "Huruf jar: مِنْ (dari), إِلَىٰ (ke), عَنْ (dari, tentang), عَلَىٰ (atas), فِى (di), بِـ (dengan), لِـ (untuk, milik), كَـ (seperti). Kata sesudahnya isim, dan umumnya berakhir kasrah. Keadaan ini disebut jar.",
+   "jebakan": "Tidak semua isim sesudahnya berkasrah, misalnya إِلَىٰ فِرْعَوْنَ. Alasannya di Tahap 5. لِـ juga bisa menempel pada fi’il dengan tugas lain, yang dibahas di Tahap 7.",
+   "istilah_baru": [
+    "huruf jar",
+    "jar"
+   ],
+   "contoh": [
+    {
+     "lokasi": "106:4:3-4",
+     "teks": "مِّن جُوعٍ"
+    },
+    {
+     "lokasi": "96:4:3",
+     "teks": "بِٱلْقَلَمِ"
+    },
+    {
+     "lokasi": "73:15:9-10",
+     "teks": "إِلَىٰ فِرْعَوْنَ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 13006
+  },
+  {
+   "id": "4.3",
+   "tahap": 4,
+   "judul": "Menyambung dan bertanya",
+   "kaidah": "وَ (dan), فَـ (lalu, maka), dan ثُمَّ (kemudian) menyambung kata atau kalimat (‘athaf). أَ dan هَلْ (apakah) bertanya (istifham).",
+   "jebakan": "Di awal banyak surah pendek, وَ berarti “demi” (sumpah), bukan “dan”: وَٱلْعَصْرِ.",
+   "istilah_baru": [
+    "‘athaf",
+    "istifham"
+   ],
+   "contoh": [
+    {
+     "lokasi": "110:1:5",
+     "teks": "وَٱلْفَتْحُ"
+    },
+    {
+     "lokasi": "55:60:1",
+     "teks": "هَلْ"
+    },
+    {
+     "lokasi": "103:1",
+     "teks": "وَٱلْعَصْرِ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 10396
+  },
+  {
+   "id": "4.4",
+   "tahap": 4,
+   "judul": "Meniadakan",
+   "kaidah": "لَا (tidak), مَا (tidak), لَمْ (tidak, untuk yang lampau), dan لَنْ (tidak akan) meniadakan (nafi).",
+   "jebakan": "مَا bisa berarti “tidak” (مَا وَدَّعَكَ) atau “apa yang” (مَا تَعْبُدُونَ). Lihat ayatnya.",
+   "istilah_baru": [
+    "nafi"
+   ],
+   "contoh": [
+    {
+     "lokasi": "112:3",
+     "teks": "لَمْ يَلِدْ وَلَمْ يُولَدْ"
+    },
+    {
+     "lokasi": "93:3:1-2",
+     "teks": "مَا وَدَّعَكَ"
+    },
+    {
+     "lokasi": "109:2",
+     "teks": "لَآ أَعْبُدُ مَا تَعْبُدُونَ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 2688
+  },
+  {
+   "id": "4.5",
+   "tahap": 4,
+   "judul": "Membelah kata yang menempel",
+   "kaidah": "Satu tulisan bisa memuat beberapa kata: huruf di depan, kata inti di tengah, kata ganti di belakang. Mulai dari dua bagian, lalu tiga. فَسَيَكْفِيكَهُمُ menjadi soal tantangan.",
+   "jebakan": "Huruf depan belum tentu tambahan. Wawu pada وَضَعَ adalah bagian dari kata intinya.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "2:30:3",
+     "teks": "رَبُّكَ"
+    },
+    {
+     "lokasi": "108:2:2",
+     "teks": "لِرَبِّكَ"
+    },
+    {
+     "lokasi": "2:137:15",
+     "teks": "فَسَيَكْفِيكَهُمُ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 21634
+  },
+  {
+   "id": "4.6",
+   "tahap": 4,
+   "judul": "Satu kata ganti, tiga tempat",
+   "kaidah": "Kata ganti yang sama bisa menempel pada isim (milik), fi’il (yang dikenai), atau huruf: رَبِّكَ (Tuhanmu), وَدَّعَكَ (meninggalkanmu), لَكَ (untukmu).",
+   "jebakan": "ـهُ bisa berbunyi ـهِ setelah kasrah atau ya’, seperti فِيهِ. Kata gantinya tetap sama. Sebelum kebanyakan kata ganti, لِـ dibaca لَـ: لَكَ.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "108:2:2",
+     "teks": "لِرَبِّكَ"
+    },
+    {
+     "lokasi": "93:3:2",
+     "teks": "وَدَّعَكَ"
+    },
+    {
+     "lokasi": "94:1:3",
+     "teks": "لَكَ"
+    },
+    {
+     "lokasi": "2:2:5",
+     "teks": "فِيهِ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 21384
+  },
+  {
+   "id": "4.7",
+   "tahap": 4,
+   "judul": "Kata sambung “yang”",
+   "kaidah": "ٱلَّذِى (yang), ٱلَّتِى (yang, perempuan), ٱلَّذِينَ (orang-orang yang) disebut isim maushul. Artinya dilengkapi keterangan sesudahnya, yaitu shilah. Isim maushul selalu ma’rifah.",
+   "jebakan": "مَنْ dan مَا juga bisa menjadi maushul, tidak selalu kata tanya.",
+   "istilah_baru": [
+    "isim maushul",
+    "shilah"
+   ],
+   "contoh": [
+    {
+     "lokasi": "107:1:2-4",
+     "teks": "ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ"
+    },
+    {
+     "lokasi": "1:7:2-4",
+     "teks": "ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ"
+    },
+    {
+     "lokasi": "104:7:1-2",
+     "teks": "ٱلَّتِى تَطَّلِعُ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 3575
+  },
+  {
+   "id": "4.8",
+   "tahap": 4,
+   "judul": "Kata tanya dan kata syarat",
+   "kaidah": "مَنْ (siapa), مَا (apa), أَيْنَ (di mana), كَيْفَ (bagaimana), أَىّ (yang mana) adalah isim, bukan huruf. Sebagiannya juga berarti “siapa saja yang” atau “apa saja yang” (syarat).",
+   "jebakan": "مَا yang berarti “tidak” adalah huruf. مَا yang berarti “apa” atau “apa saja yang” adalah isim. هَلْ dan أَ juga bertanya, tetapi keduanya huruf.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "105:1:1-4",
+     "teks": "أَلَمْ تَرَ كَيْفَ فَعَلَ"
+    },
+    {
+     "lokasi": "99:3:3-4",
+     "teks": "مَا لَهَا"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "4.9",
+   "tahap": 4,
+   "judul": "Akar kata",
+   "kaidah": "Kebanyakan isim dan fi’il lahir dari tiga huruf akar, dan kata yang seakar biasanya berkerabat arti. Lepaskan yang menempel, bandingkan dengan kerabatnya, lalu ambil huruf yang selalu ada.",
+   "jebakan": "Huruf akar bisa tidak tampak, seperti wawu dari و ل د pada يَلِدْ. Huruf tambahan juga bukan akar: mim pada مَسْجِد bukan bagian dari س ج د. Huruf, kata ganti, kata tunjuk, dan “yang” tidak dicari akarnya.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "1:1:3-4",
+     "teks": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+    },
+    {
+     "lokasi": "110:1:3",
+     "teks": "نَصْرُ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 49968
+  },
+  {
+   "id": "4.10",
+   "tahap": 4,
+   "judul": "Akar yang hurufnya berubah",
+   "kaidah": "Huruf و dan ي di akar sering berubah atau hilang: قَالَ dari ق و ل, ٱهْدِ dari ه د ي. Cukup dikenali dulu.",
+   "jebakan": "Perubahan rincinya belum diuji di sini. Itu tugas Tahap 9.",
+   "istilah_baru": [
+    "huruf ‘illat"
+   ],
+   "contoh": [
+    {
+     "lokasi": "99:3:1",
+     "teks": "وَقَالَ"
+    },
+    {
+     "lokasi": "110:3:6",
+     "teks": "كَانَ"
+    },
+    {
+     "lokasi": "1:6:1",
+     "teks": "ٱهْدِنَا"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 8928
+  },
+  {
+   "id": "4.11",
+   "tahap": 4,
+   "judul": "Memilah setiap kata",
+   "kaidah": "Setiap kata pasti salah satu dari tiga: isim, fi’il, atau huruf. Belah dulu yang menempel, cari tanda isim, cari tanda atau bentuk fi’il, baru periksa daftar huruf.",
+   "jebakan": "Kata tanpa tanda belum tentu huruf. Kata ganti, kata tunjuk, dan “yang” adalah isim walaupun tandanya tidak tampak.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "1:5",
+     "teks": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ"
+    },
+    {
+     "lokasi": "1:7:1-4",
+     "teks": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 77915
+  },
+  {
+   "id": "5.1",
+   "tahap": 5,
+   "judul": "Apa itu i’rab",
+   "kaidah": "Akhir kata berubah karena kata yang memengaruhinya (‘amil). Lafal ٱللَّه muncul dengan tiga harakat akhir di tiga ayat ini.",
+   "jebakan": "Yang dilihat akhir kata, bukan harakat di tengah.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "112:2:1",
+     "teks": "ٱللَّهُ"
+    },
+    {
+     "lokasi": "98:5:4-5",
+     "teks": "لِيَعْبُدُوا۟ ٱللَّهَ"
+    },
+    {
+     "lokasi": "110:1:3-4",
+     "teks": "نَصْرُ ٱللَّهِ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 31008
+  },
+  {
+   "id": "5.2",
+   "tahap": 5,
+   "judul": "Mu’rab dan mabni",
+   "kaidah": "Mu’rab berubah akhirnya, mabni tetap. Yang mabni: semua huruf, madhi, amr, dhamir, kebanyakan isyarah dan maushul, serta mudhari’ yang langsung bersambung nun para perempuan atau nun penguat (Tahap 7).",
+   "jebakan": "Al-Ajurrumiyyah menyebut amr “majzum” (istilah Kufah). Aplikasi memakai istilah Bashrah, “mabni”. Bentuk katanya sama.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "1:7:2",
+     "teks": "ٱلَّذِينَ"
+    },
+    {
+     "lokasi": "95:3:1",
+     "teks": "وَهَٰذَا"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "5.3",
+   "tahap": 5,
+   "judul": "Empat jenis i’rab",
+   "kaidah": "Rafa’, nashab, jar (khafadh), jazm. Isim tidak menerima jazm, fi’il tidak menerima jar. Pegangan sementara: pelaku rafa’, yang dikenai perbuatan nashab, isim setelah huruf jar jar, mudhari’ setelah لَمْ jazm. Rinciannya di Tahap 6 dan 7.",
+   "jebakan": "Rafa’ adalah nama i’rab, sedangkan dhammah nama tandanya.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "110:1:3",
+     "teks": "نَصْرُ"
+    },
+    {
+     "lokasi": "96:2:2",
+     "teks": "ٱلْإِنسَٰنَ"
+    },
+    {
+     "lokasi": "103:2:4",
+     "teks": "خُسْرٍ"
+    },
+    {
+     "lokasi": "112:3:2",
+     "teks": "يَلِدْ"
+    }
+   ],
+   "kunci": "Disaring",
+   "calon_soal": 32713
+  },
+  {
+   "id": "5.4",
+   "tahap": 5,
+   "judul": "Tanda asli",
+   "kaidah": "Dhammah untuk rafa’, fathah untuk nashab, kasrah untuk jar, sukun untuk jazm.",
+   "jebakan": "Tanwin nashab umumnya ditulis dengan alif, kecuali setelah ة dan اء (رَحْمَةً، مَآءً). Tandanya tetap fathah.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "110:1:3-5",
+     "teks": "نَصْرُ ٱللَّهِ وَٱلْفَتْحُ"
+    },
+    {
+     "lokasi": "111:3:2",
+     "teks": "نَارًا"
+    }
+   ],
+   "kunci": "Disaring",
+   "calon_soal": 18137
+  },
+  {
+   "id": "5.5",
+   "tahap": 5,
+   "judul": "Huruf jar dan majrurnya",
+   "kaidah": "Isim setelah huruf jar selalu jar: مِنْ، إِلَىٰ، عَنْ، عَلَىٰ، فِى، حَتَّىٰ، بِـ، لِـ، كَـ, dan huruf sumpah.",
+   "jebakan": "Dhamir setelah huruf jar itu mabni. Perubahan ـهُ menjadi ـهِ pada عَلَيْهِمْ hanya penyesuaian bunyi, bukan tanda jar.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "96:2:3-4",
+     "teks": "مِنْ عَلَقٍ"
+    },
+    {
+     "lokasi": "95:1:1",
+     "teks": "وَٱلتِّينِ"
+    },
+    {
+     "lokasi": "111:5:4-5",
+     "teks": "مِّن مَّسَدٍۭ"
+    }
+   ],
+   "kunci": "Disaring",
+   "calon_soal": 7380
+  },
+  {
+   "id": "5.6",
+   "tahap": 5,
+   "judul": "Idhafah",
+   "kaidah": "Dua isim digabung: mudhaf umumnya tanpa ال, melepas tanwin serta nun mutsanna dan jamaknya, dan mudhaf ilaih selalu jar.",
+   "jebakan": "I’rab mudhaf mengikuti kedudukannya sendiri. Hanya mudhaf ilaih yang pasti jar.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "110:1:3-4",
+     "teks": "نَصْرُ ٱللَّهِ"
+    },
+    {
+     "lokasi": "111:1:2-4",
+     "teks": "يَدَآ أَبِى لَهَبٍ"
+    },
+    {
+     "lokasi": "1:4",
+     "teks": "مَٰلِكِ يَوْمِ ٱلدِّينِ"
+    }
+   ],
+   "kunci": "Disaring",
+   "calon_soal": 3312
+  },
+  {
+   "id": "5.7",
+   "tahap": 5,
+   "judul": "Tanda mutsanna dan jamak mudzakkar salim",
+   "kaidah": "Mutsanna: alif saat rafa’, ya’ saat nashab dan jar. Jamak mudzakkar salim: wawu saat rafa’, ya’ saat nashab dan jar.",
+   "jebakan": "Nashab dan jar tampak sama, jadi bedakan dari ‘amilnya. ٱلْعَٰلَمِينَ dan أُو۟لُوا۟ ikut aturan ini walaupun bukan jamak salim sejati.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "111:1:2",
+     "teks": "يَدَآ"
+    },
+    {
+     "lokasi": "90:8:4",
+     "teks": "عَيْنَيْنِ"
+    },
+    {
+     "lokasi": "18:82:4",
+     "teks": "لِغُلَٰمَيْنِ"
+    },
+    {
+     "lokasi": "23:1:3",
+     "teks": "ٱلْمُؤْمِنُونَ"
+    },
+    {
+     "lokasi": "1:7:9",
+     "teks": "ٱلضَّآلِّينَ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "5.8",
+   "tahap": 5,
+   "judul": "Tanda jamak muannats salim",
+   "kaidah": "Rafa’ dengan dhammah, sedangkan nashab dan jar sama-sama dengan kasrah.",
+   "jebakan": "ٱلصَّٰلِحَٰتِ berkasrah, tetapi nashab karena menjadi objek dari عَمِلُوا۟.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "103:3:4-5",
+     "teks": "وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "5.9",
+   "tahap": 5,
+   "judul": "Asma’ khamsah",
+   "kaidah": "أَب، أَخ، حَم، فُو، ذُو: rafa’ dengan wawu, nashab dengan alif, jar dengan ya’.",
+   "jebakan": "Berlaku bila tunggal dan mudhaf kepada selain ya’ mutakallim (ـِى, “‑ku”). أَبَوَاهُ adalah mutsanna, bukan asma’ khamsah.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "18:82:13",
+     "teks": "أَبُوهُمَا"
+    },
+    {
+     "lokasi": "12:8:12",
+     "teks": "أَبَانَا"
+    },
+    {
+     "lokasi": "12:8:6-7",
+     "teks": "إِلَىٰٓ أَبِينَا"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "5.10",
+   "tahap": 5,
+   "judul": "Isim ghairu munsharif",
+   "kaidah": "Tanpa tanwin, jarnya dengan fathah. Kelompok utama: nama non-Arab, nama muannats (مَرْيَم), sifat sepola أَكْبَر, jamak sepola مَسَٰجِد, dan isim berakhiran alif tambahan penanda muannats.",
+   "jebakan": "Bila ber-ال atau menjadi mudhaf, jarnya kembali kasrah: فِى ٱلْمَسَٰجِدِ. نُوح dan لُوط tetap bertanwin.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "87:19:1-2",
+     "teks": "صُحُفِ إِبْرَٰهِيمَ"
+    },
+    {
+     "lokasi": "2:187:52-53",
+     "teks": "فِى ٱلْمَسَٰجِدِ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "5.11",
+   "tahap": 5,
+   "judul": "I’rab taqdiri",
+   "kaidah": "Tanda diperkirakan pada kata berakhiran alif (مُوسَىٰ، يَخْشَىٰ) dan isim yang bersambung ya’ mutakallim (رَبِّى).",
+   "jebakan": "Isim seperti ٱلْقَاضِى: rafa’ dan jarnya diperkirakan, tetapi fathahnya tampak.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "2:54:2-3",
+     "teks": "قَالَ مُوسَىٰ"
+    },
+    {
+     "lokasi": "89:15:10",
+     "teks": "رَبِّىٓ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "5.12",
+   "tahap": 5,
+   "judul": "Na’at dan man’ut",
+   "kaidah": "Sifat mengikuti yang disifati dalam i’rab, jenis, jumlah, serta nakirah atau ma’rifahnya (na’at haqiqi).",
+   "jebakan": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ sifat, نَصْرُ ٱللَّهِ idhafah. Na’at mengikuti, mudhaf ilaih selalu jar.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "1:6:2-3",
+     "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"
+    },
+    {
+     "lokasi": "101:11",
+     "teks": "نَارٌ حَامِيَةٌۢ"
+    },
+    {
+     "lokasi": "95:3:2-3",
+     "teks": "ٱلْبَلَدِ ٱلْأَمِينِ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "5.13",
+   "tahap": 5,
+   "judul": "I’rab mahalli",
+   "kaidah": "Isim mabni dan sebagian kalimat tidak berubah akhirnya, tetapi tetap punya kedudukan: fi mahalli rafa’, nashab, atau jar. Huruf tidak punya kedudukan.",
+   "jebakan": "“Tempatnya jar” tidak berarti harakatnya kasrah. ٱلَّذِينَ setelah صِرَٰطَ berada di tempat jar.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "1:7:1-2",
+     "teks": "صِرَٰطَ ٱلَّذِينَ"
+    },
+    {
+     "lokasi": "108:1:2",
+     "teks": "أَعْطَيْنَٰكَ"
+    },
+    {
+     "lokasi": "108:2:2",
+     "teks": "لِرَبِّكَ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "6.1",
+   "tahap": 6,
+   "judul": "Jumlah ismiyyah dan fi’liyyah",
+   "kaidah": "Kalimat yang dibuka isim disebut ismiyyah, yang dibuka fi’il disebut fi’liyyah.",
+   "jebakan": "Lihat kata pokoknya. إِيَّاكَ نَعْبُدُ tetap fi’liyyah karena إِيَّاكَ objek yang didahulukan.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "4:128:16-17",
+     "teks": "وَٱلصُّلْحُ خَيْرٌ"
+    },
+    {
+     "lokasi": "96:2:1-2",
+     "teks": "خَلَقَ ٱلْإِنسَٰنَ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "6.2",
+   "tahap": 6,
+   "judul": "Mubtada dan khabar",
+   "kaidah": "Mubtada adalah isim yang dibicarakan, khabar beritanya. Keduanya rafa’.",
+   "jebakan": "Na’at melengkapi satu kata, sedangkan khabar melengkapi kalimat.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "4:128:16-17",
+     "teks": "وَٱلصُّلْحُ خَيْرٌ"
+    },
+    {
+     "lokasi": "2:218:14-16",
+     "teks": "وَٱللَّهُ غَفُورٌ رَّحِيمٌ"
+    }
+   ],
+   "kunci": "Disaring",
+   "calon_soal": 1824
+  },
+  {
+   "id": "6.3",
+   "tahap": 6,
+   "judul": "Bentuk khabar",
+   "kaidah": "Khabar bisa berupa satu kata, jar majrur, zharaf (keterangan tempat atau waktu), atau kalimat.",
+   "jebakan": "Mubtada nakirah umumnya didahului khabarnya: فِى قُلُوبِهِم مَّرَضٌ. Yang bermakna doa atau ancaman boleh di depan: وَيْلٌ لِّلْمُطَفِّفِينَ.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "1:2:1-2",
+     "teks": "ٱلْحَمْدُ لِلَّهِ"
+    },
+    {
+     "lokasi": "2:15:1-3",
+     "teks": "ٱللَّهُ يَسْتَهْزِئُ بِهِمْ"
+    },
+    {
+     "lokasi": "2:10:1-3",
+     "teks": "فِى قُلُوبِهِم مَّرَضٌ"
+    },
+    {
+     "lokasi": "83:1",
+     "teks": "وَيْلٌ لِّلْمُطَفِّفِينَ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "6.4",
+   "tahap": 6,
+   "judul": "Fa’il",
+   "kaidah": "Pelaku yang disebut setelah fi’ilnya dan selalu rafa’. Bisa isim, dhamir yang menempel, atau dhamir tersembunyi.",
+   "jebakan": "Fi’il tetap tunggal walaupun fa’ilnya jamak: أَفْلَحَ ٱلْمُؤْمِنُونَ.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "110:1:2-3",
+     "teks": "جَآءَ نَصْرُ"
+    },
+    {
+     "lokasi": "23:1:2-3",
+     "teks": "أَفْلَحَ ٱلْمُؤْمِنُونَ"
+    },
+    {
+     "lokasi": "96:2:1",
+     "teks": "خَلَقَ"
+    }
+   ],
+   "kunci": "Disaring",
+   "calon_soal": 2172
+  },
+  {
+   "id": "6.5",
+   "tahap": 6,
+   "judul": "Lazim dan muta’addi",
+   "kaidah": "Lazim cukup dengan pelaku. Muta’addi membutuhkan objek (yang dikenai perbuatan).",
+   "jebakan": "Objek boleh tidak disebut (ٱلَّذِى خَلَقَ), tetapi fi’ilnya tetap muta’addi. Sebagian fi’il memakai huruf jar: يُؤْمِنُونَ بِٱلْغَيْبِ.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "99:6:2-3",
+     "teks": "يَصْدُرُ ٱلنَّاسُ"
+    },
+    {
+     "lokasi": "96:2:1-2",
+     "teks": "خَلَقَ ٱلْإِنسَٰنَ"
+    },
+    {
+     "lokasi": "2:3:2-3",
+     "teks": "يُؤْمِنُونَ بِٱلْغَيْبِ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "6.6",
+   "tahap": 6,
+   "judul": "Maf’ul bih",
+   "kaidah": "Yang dikenai perbuatan, selalu nashab, dan boleh mendahului fi’ilnya.",
+   "jebakan": "Urutan kata bukan patokan. Tentukan dari i’rab dan makna.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "96:2:1-2",
+     "teks": "خَلَقَ ٱلْإِنسَٰنَ"
+    },
+    {
+     "lokasi": "2:124:2-4",
+     "teks": "ٱبْتَلَىٰٓ إِبْرَٰهِۦمَ رَبُّهُۥ"
+    },
+    {
+     "lokasi": "1:5:1-2",
+     "teks": "إِيَّاكَ نَعْبُدُ"
+    }
+   ],
+   "kunci": "Disaring",
+   "calon_soal": 4534
+  },
+  {
+   "id": "6.7",
+   "tahap": 6,
+   "judul": "Ma’lum dan majhul",
+   "kaidah": "Ma’lum: pelakunya disebut atau diketahui (خَلَقَ, menciptakan). Majhul: pelakunya tidak disebut (خُلِقَ, diciptakan). Madhi majhul berawal dhammah dengan kasrah sebelum akhir. Mudhari’ majhul berawal dhammah dengan fathah sebelum akhir.",
+   "jebakan": "Awal dhammah saja belum cukup. يُكَذِّبُ ma’lum karena huruf sebelum akhirnya kasrah. Pada قِيلَ (dikatakan), awalnya kasrah tetapi tetap majhul, karena huruf tengah akarnya wawu.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "112:3",
+     "teks": "لَمْ يَلِدْ وَلَمْ يُولَدْ"
+    },
+    {
+     "lokasi": "99:1:2",
+     "teks": "زُلْزِلَتِ"
+    },
+    {
+     "lokasi": "2:170:1-3",
+     "teks": "وَإِذَا قِيلَ لَهُمُ"
+    },
+    {
+     "lokasi": "4:28:6-7",
+     "teks": "وَخُلِقَ ٱلْإِنسَٰنُ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 1140
+  },
+  {
+   "id": "6.8",
+   "tahap": 6,
+   "judul": "Na’ibul fa’il",
+   "kaidah": "Saat fi’ilnya majhul, maf’ul bih naik menggantikan fa’il dan menjadi rafa’.",
+   "jebakan": "Rafa’ belum tentu pelaku, jadi periksa bentuk fi’ilnya. Jar majrur juga bisa menjadi na’ibul fa’il: وَنُفِخَ فِى ٱلصُّورِ.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "99:1:2-3",
+     "teks": "زُلْزِلَتِ ٱلْأَرْضُ"
+    },
+    {
+     "lokasi": "2:183:4-6",
+     "teks": "كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ"
+    },
+    {
+     "lokasi": "39:68:1-3",
+     "teks": "وَنُفِخَ فِى ٱلصُّورِ"
+    }
+   ],
+   "kunci": "Disaring",
+   "calon_soal": 271
+  },
+  {
+   "id": "6.9",
+   "tahap": 6,
+   "judul": "Kana dan saudaranya",
+   "kaidah": "Isimnya rafa’, khabarnya nashab. Termasuk لَيْسَ dan أَصْبَحَ.",
+   "jebakan": "Khabar bisa mendahului isimnya: كُفُوًا أَحَدٌۢ. مَا juga bisa beramal seperti لَيْسَ: مَا هَٰذَا بَشَرًا.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "4:96:5-7",
+     "teks": "وَكَانَ ٱللَّهُ غَفُورًا"
+    },
+    {
+     "lokasi": "112:4",
+     "teks": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ"
+    },
+    {
+     "lokasi": "12:31:25-27",
+     "teks": "مَا هَٰذَا بَشَرًا"
+    }
+   ],
+   "kunci": "Disaring",
+   "calon_soal": 965
+  },
+  {
+   "id": "6.10",
+   "tahap": 6,
+   "judul": "Inna dan saudaranya",
+   "kaidah": "Kebalikan kana: isimnya nashab, khabarnya rafa’. Anggotanya إِنَّ، أَنَّ، لَٰكِنَّ، كَأَنَّ، لَيْتَ، لَعَلَّ.",
+   "jebakan": "إِنَّمَا tidak menashabkan: إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌ. لَـ setelah إِنَّ berfungsi menguatkan, bukan huruf jar. هُوَ pada إِنَّ شَانِئَكَ هُوَ ٱلْأَبْتَرُ adalah dhamir pemisah yang menegaskan.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "103:2",
+     "teks": "إِنَّ ٱلْإِنسَٰنَ لَفِى خُسْرٍ"
+    },
+    {
+     "lokasi": "2:173:22-25",
+     "teks": "إِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ"
+    },
+    {
+     "lokasi": "49:10:1-3",
+     "teks": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌ"
+    }
+   ],
+   "kunci": "Disaring",
+   "calon_soal": 1339
+  },
+  {
+   "id": "6.11",
+   "tahap": 6,
+   "judul": "Zhanna dan saudaranya",
+   "kaidah": "Menashabkan dua maf’ul yang asalnya mubtada dan khabar.",
+   "jebakan": "جَعَلَ yang bermakna “menjadikan” berobjek dua, sedangkan yang bermakna “menciptakan” berobjek satu.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "18:36:2-4",
+     "teks": "أَظُنُّ ٱلسَّاعَةَ قَآئِمَةً"
+    },
+    {
+     "lokasi": "78:10",
+     "teks": "وَجَعَلْنَا ٱلَّيْلَ لِبَاسًا"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "6.12",
+   "tahap": 6,
+   "judul": "‘Athaf",
+   "kaidah": "Ma’thuf mengikuti i’rab kata yang di-‘athaf-i, yang belum tentu kata persis di depannya. ٱلْفَتْحُ mengikuti نَصْرُ, bukan ٱللَّهِ.",
+   "jebakan": "وَ belum tentu ‘athaf. Pada وَٱلْعَصْرِ ia huruf sumpah.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "110:1:3-5",
+     "teks": "نَصْرُ ٱللَّهِ وَٱلْفَتْحُ"
+    },
+    {
+     "lokasi": "95:1",
+     "teks": "وَٱلتِّينِ وَٱلزَّيْتُونِ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "7.1",
+   "tahap": 7,
+   "judul": "Mudhari’ rafa’ dan nashab",
+   "kaidah": "Mudhari’ asalnya rafa’. Ia nashab setelah أَنْ، لَنْ، كَىْ، إِذَنْ, lam ta’lil, lam juhud (setelah مَا كَانَ), حَتَّىٰ, dan fa’ sababiyyah.",
+   "jebakan": "حَتَّىٰ sebelum isim menjadi huruf jar: حَتَّىٰ مَطْلَعِ ٱلْفَجْرِ.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "2:55:4-5",
+     "teks": "لَن نُّؤْمِنَ"
+    },
+    {
+     "lokasi": "20:33:1-2",
+     "teks": "كَىْ نُسَبِّحَكَ"
+    },
+    {
+     "lokasi": "16:44:6-7",
+     "teks": "لِتُبَيِّنَ لِلنَّاسِ"
+    },
+    {
+     "lokasi": "8:33:1-4",
+     "teks": "وَمَا كَانَ ٱللَّهُ لِيُعَذِّبَهُمْ"
+    },
+    {
+     "lokasi": "20:61:5-10",
+     "teks": "لَا تَفْتَرُوا۟ عَلَى ٱللَّهِ كَذِبًا فَيُسْحِتَكُم"
+    }
+   ],
+   "kunci": "Disaring",
+   "calon_soal": 948
+  },
+  {
+   "id": "7.2",
+   "tahap": 7,
+   "judul": "Af’al khamsah",
+   "kaidah": "Mudhari’ yang bersambung alif, wawu, atau ya’ dhamir: rafa’ dengan nun, nashab dan jazm dengan membuang nun.",
+   "jebakan": "Bentuk nashab dan jazmnya sama. Bedakan dari huruf sebelumnya.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "109:2:4",
+     "teks": "تَعْبُدُونَ"
+    },
+    {
+     "lokasi": "2:24:1-5",
+     "teks": "فَإِن لَّمْ تَفْعَلُوا۟ وَلَن تَفْعَلُوا۟"
+    }
+   ],
+   "kunci": "Disaring",
+   "calon_soal": 706
+  },
+  {
+   "id": "7.3",
+   "tahap": 7,
+   "judul": "Mudhari’ jazm",
+   "kaidah": "Mudhari’ jazm setelah لَمْ، لَمَّا, lam amr, dan لَا larangan. Tandanya sukun, buang nun, atau buang huruf ‘illat.",
+   "jebakan": "لَا larangan menjazmkan, لَا nafi tidak. لَمَّا sebelum madhi berarti “ketika” dan tidak menjazmkan.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "112:3:1-2",
+     "teks": "لَمْ يَلِدْ"
+    },
+    {
+     "lokasi": "93:9:3-4",
+     "teks": "فَلَا تَقْهَرْ"
+    },
+    {
+     "lokasi": "80:23:2-3",
+     "teks": "لَمَّا يَقْضِ"
+    }
+   ],
+   "kunci": "Disaring",
+   "calon_soal": 757
+  },
+  {
+   "id": "7.4",
+   "tahap": 7,
+   "judul": "Syarat dan jawabnya",
+   "kaidah": "إِنْ، مَنْ، مَا, dan saudaranya menjazmkan dua fi’il: syarat dan jawabnya. Jawab yang tidak layak menjadi syarat memakai fa’.",
+   "jebakan": "إِذَا dan لَوْ bermakna syarat tetapi tidak menjazmkan. Madhi setelah إِذَا umumnya bermakna akan datang. Jawab perintah juga bisa jazm: ٱدْعُونِىٓ أَسْتَجِبْ.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "47:7:4-7",
+     "teks": "إِن تَنصُرُوا۟ ٱللَّهَ يَنصُرْكُمْ"
+    },
+    {
+     "lokasi": "99:7:1-2",
+     "teks": "فَمَن يَعْمَلْ"
+    },
+    {
+     "lokasi": "40:60:3-4",
+     "teks": "ٱدْعُونِىٓ أَسْتَجِبْ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "7.5",
+   "tahap": 7,
+   "judul": "Nun taukid",
+   "kaidah": "Nun di akhir mudhari’ atau amr yang menguatkan makna, sering bersama lam: لَيُنۢبَذَنَّ.",
+   "jebakan": "Bila langsung bersambung, mudhari’nya mabni fathah. Pada لَتَرَوُنَّ masih ada dhamir wawu di antaranya, jadi tetap mu’rab.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "104:4:2",
+     "teks": "لَيُنۢبَذَنَّ"
+    },
+    {
+     "lokasi": "102:6:1",
+     "teks": "لَتَرَوُنَّ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 243
+  },
+  {
+   "id": "8.1",
+   "tahap": 8,
+   "judul": "Wazan, timbangan kata",
+   "kaidah": "Huruf akar ditimbang dengan ف ع ل: huruf pertama disebut fa’ fi’il, kedua ‘ain fi’il, ketiga lam fi’il. Huruf tambahan disalin: كَاتِب berwazan فَاعِل. Huruf akar yang digandakan ikut digandakan: كَذَّبَ berwazan فَعَّلَ.",
+   "jebakan": "Huruf yang berubah dikembalikan dulu ke asalnya: قَالَ berwazan فَعَلَ, bukan فَالَ.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "2:282:13",
+     "teks": "كَاتِبٌۢ"
+    },
+    {
+     "lokasi": "7:157:8",
+     "teks": "مَكْتُوبًا"
+    }
+   ],
+   "kunci": "Disaring",
+   "calon_soal": 992
+  },
+  {
+   "id": "8.2",
+   "tahap": 8,
+   "judul": "Enam bab tsulatsi mujarrad",
+   "kaidah": "Harakat ‘ain fi’il pada madhi dan mudhari’ membentuk enam pasangan, dari نَصَرَ يَنْصُرُ sampai حَسِبَ يَحْسِبُ.",
+   "jebakan": "Di riwayat Hafs dibaca يَحْسَبُ, jadi contoh bab keenam memakai وَرِثَ يَرِثُ. Harakat ini dihafal per kata.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "109:2:2",
+     "teks": "أَعْبُدُ"
+    },
+    {
+     "lokasi": "2:26:6",
+     "teks": "يَضْرِبَ"
+    },
+    {
+     "lokasi": "90:8:2",
+     "teks": "نَجْعَل"
+    },
+    {
+     "lokasi": "102:3:3",
+     "teks": "تَعْلَمُونَ"
+    },
+    {
+     "lokasi": "101:6:3",
+     "teks": "ثَقُلَتْ"
+    },
+    {
+     "lokasi": "19:6:1",
+     "teks": "يَرِثُنِى"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "8.3",
+   "tahap": 8,
+   "judul": "Peta mazid dan ruba’i",
+   "kaidah": "Akar tiga huruf bisa ditambah satu, dua, atau tiga huruf, dan tambahannya sering menggeser makna. Akar empat huruf berwazan فَعْلَلَ, seperti زَلْزَلَ.",
+   "jebakan": "Makna wazan adalah kecenderungan, bukan rumus. Cocokkan dengan arti ayat.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "28:21:1",
+     "teks": "فَخَرَجَ"
+    },
+    {
+     "lokasi": "99:2:1",
+     "teks": "وَأَخْرَجَتِ"
+    },
+    {
+     "lokasi": "114:5:2",
+     "teks": "يُوَسْوِسُ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 7009
+  },
+  {
+   "id": "8.4",
+   "tahap": 8,
+   "judul": "Wazan أَفْعَلَ",
+   "kaidah": "Sering menjadikan fi’il lazim muta’addi: خَرَجَ keluar, أَخْرَجَ mengeluarkan.",
+   "jebakan": "Hamzahnya selalu dibaca, juga di amrnya: وَأَحْسِنُوٓا۟, dan mudhari’nya berawalan dhammah: يُفْعِلُ. Kata seperti ini mirip majhul, tetapi ma’lum.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "99:2",
+     "teks": "وَأَخْرَجَتِ ٱلْأَرْضُ أَثْقَالَهَا"
+    },
+    {
+     "lokasi": "108:1:2",
+     "teks": "أَعْطَيْنَٰكَ"
+    },
+    {
+     "lokasi": "2:195:10",
+     "teks": "وَأَحْسِنُوٓا۟"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 3487
+  },
+  {
+   "id": "8.5",
+   "tahap": 8,
+   "judul": "Wazan فَعَّلَ",
+   "kaidah": "‘Ain fi’il ditasydid, sering untuk memperbanyak atau menjadikan muta’addi.",
+   "jebakan": "Berbeda dengan tasydid karena dua huruf akarnya kembar, seperti رَدَّ (ر د د).",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "12:23:8-9",
+     "teks": "وَغَلَّقَتِ ٱلْأَبْوَٰبَ"
+    },
+    {
+     "lokasi": "107:1:3",
+     "teks": "يُكَذِّبُ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 1300
+  },
+  {
+   "id": "8.6",
+   "tahap": 8,
+   "judul": "Wazan فَاعَلَ dan تَفَاعَلَ",
+   "kaidah": "Sering bermakna saling. فَاعَلَ menyebut satu pihak sebagai objek, تَفَاعَلَ menyebut semua pihak sebagai pelaku.",
+   "jebakan": "Tidak selalu saling. وَسَارِعُوٓا۟ berarti bersegera.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "2:190:1-6",
+     "teks": "وَقَٰتِلُوا۟ فِى سَبِيلِ ٱللَّهِ ٱلَّذِينَ يُقَٰتِلُونَكُمْ"
+    },
+    {
+     "lokasi": "3:133:1",
+     "teks": "وَسَارِعُوٓا۟"
+    },
+    {
+     "lokasi": "78:1:2",
+     "teks": "يَتَسَآءَلُونَ"
+    },
+    {
+     "lokasi": "103:3:6",
+     "teks": "وَتَوَاصَوْا۟"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 411
+  },
+  {
+   "id": "8.7",
+   "tahap": 8,
+   "judul": "Wazan تَفَعَّلَ",
+   "kaidah": "Sering menjadi akibat dari فَعَّلَ, atau menunjukkan usaha bertahap.",
+   "jebakan": "Satu ta’ bisa dibuang di mudhari’: تَنَزَّلُ asalnya تَتَنَزَّلُ.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "2:102:52",
+     "teks": "وَيَتَعَلَّمُونَ"
+    },
+    {
+     "lokasi": "97:4:1",
+     "teks": "تَنَزَّلُ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 414
+  },
+  {
+   "id": "8.8",
+   "tahap": 8,
+   "judul": "Wazan اِنْفَعَلَ dan اِفْتَعَلَ",
+   "kaidah": "اِنْفَعَلَ selalu lazim dan menunjukkan akibat. اِفْتَعَلَ lebih beragam maknanya.",
+   "jebakan": "ٱنتَثَرَتْ berwazan اِفْتَعَلَ karena nunnya huruf akar (ن ث ر).",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "82:1:3",
+     "teks": "ٱنفَطَرَتْ"
+    },
+    {
+     "lokasi": "82:2:3",
+     "teks": "ٱنتَثَرَتْ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 1014
+  },
+  {
+   "id": "8.9",
+   "tahap": 8,
+   "judul": "Wazan اِسْتَفْعَلَ dan اِفْعَلَّ",
+   "kaidah": "اِسْتَفْعَلَ sering bermakna meminta. اِفْعَلَّ untuk warna dan cacat.",
+   "jebakan": "Tidak semua اِسْتَفْعَلَ berarti meminta, misalnya ٱسْتَكْبَرَ.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "110:3:4",
+     "teks": "وَٱسْتَغْفِرْهُ"
+    },
+    {
+     "lokasi": "1:5:4",
+     "teks": "نَسْتَعِينُ"
+    },
+    {
+     "lokasi": "3:106:2-5",
+     "teks": "تَبْيَضُّ وُجُوهٌ وَتَسْوَدُّ وُجُوهٌ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 374
+  },
+  {
+   "id": "8.10",
+   "tahap": 8,
+   "judul": "Mashdar",
+   "kaidah": "Kata benda dari perbuatan. Mashdar tsulatsi mujarrad dihafal, mashdar mazid mengikuti pola tetap.",
+   "jebakan": "Mashdar adalah isim, jadi ia ber-i’rab seperti isim lain.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "110:1:3-5",
+     "teks": "نَصْرُ ٱللَّهِ وَٱلْفَتْحُ"
+    },
+    {
+     "lokasi": "90:14:2",
+     "teks": "إِطْعَٰمٌ"
+    },
+    {
+     "lokasi": "95:4:6",
+     "teks": "تَقْوِيمٍ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "8.11",
+   "tahap": 8,
+   "judul": "Isim fa’il dan isim maf’ul",
+   "kaidah": "Mujarrad: فَاعِل dan مَفْعُول. Mazid: awalan مُـ, dengan kasrah sebelum akhir untuk pelaku dan fathah untuk yang dikenai.",
+   "jebakan": "Bedanya bisa hanya satu harakat: مُنذِرِينَ dan مُنذَرِينَ. Di al-Fatihah, ٱلْمَغْضُوبِ عَلَيْهِمْ memakai pola maf’ul.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "85:3",
+     "teks": "وَشَاهِدٍ وَمَشْهُودٍ"
+    },
+    {
+     "lokasi": "37:72:4",
+     "teks": "مُّنذِرِينَ"
+    },
+    {
+     "lokasi": "37:73:5",
+     "teks": "ٱلْمُنذَرِينَ"
+    }
+   ],
+   "kunci": "Disaring",
+   "calon_soal": 2565
+  },
+  {
+   "id": "8.12",
+   "tahap": 8,
+   "judul": "Sifat musyabbahah dan shighat mubalaghah",
+   "kaidah": "Sifat musyabbahah untuk sifat yang menetap. Mubalaghah untuk yang sangat atau sering, seperti فَعَّال dan فَعُول.",
+   "jebakan": "فَعِيل bisa masuk keduanya, bahkan bermakna maf’ul. Soalnya dipilih satu per satu.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "85:16",
+     "teks": "فَعَّالٌ لِّمَا يُرِيدُ"
+    },
+    {
+     "lokasi": "110:3:7",
+     "teks": "تَوَّابًۢا"
+    },
+    {
+     "lokasi": "4:96:7",
+     "teks": "غَفُورًا"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "8.13",
+   "tahap": 8,
+   "judul": "Isim tafdhil",
+   "kaidah": "Wazan أَفْعَل untuk “lebih” atau “paling”, dan bentuk muannatsnya فُعْلَىٰ.",
+   "jebakan": "خَيْر dan شَرّ bisa menjadi isim tafdhil (خَيْرٌ لَّكَ مِنَ ٱلْأُولَىٰ), bisa juga isim biasa: ذَرَّةٍ خَيْرًا berarti kebaikan.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "2:191:8-11",
+     "teks": "وَٱلْفِتْنَةُ أَشَدُّ مِنَ ٱلْقَتْلِ"
+    },
+    {
+     "lokasi": "93:4",
+     "teks": "وَلَلْءَاخِرَةُ خَيْرٌ لَّكَ مِنَ ٱلْأُولَىٰ"
+    },
+    {
+     "lokasi": "95:8:3-4",
+     "teks": "بِأَحْكَمِ ٱلْحَٰكِمِينَ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "8.14",
+   "tahap": 8,
+   "judul": "Isim makan, zaman, dan alat",
+   "kaidah": "Untuk tempat dan waktu: مَفْعِل bila mudhari’nya kasrah atau akarnya diawali و, kecuali yang berakhiran huruf ‘illat (مَأْوَىٰ). Selain itu umumnya مَفْعَل. Untuk alat: مِفْعَال، مِفْعَل، مِفْعَلَة.",
+   "jebakan": "مَسْجِد, مَشْرِق, dan مَغْرِب berkasrah karena begitulah didengar dari orang Arab, walaupun mudhari’nya dhammah.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "2:60:18",
+     "teks": "مَّشْرَبَهُمْ"
+    },
+    {
+     "lokasi": "2:115:1-3",
+     "teks": "وَلِلَّهِ ٱلْمَشْرِقُ وَٱلْمَغْرِبُ"
+    },
+    {
+     "lokasi": "55:7:4",
+     "teks": "ٱلْمِيزَانَ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "9.1",
+   "tahap": 9,
+   "judul": "Peta shahih dan mu’tal",
+   "kaidah": "Shahih: salim, mahmuz, mudha’af. Mu’tal: mitsal, ajwaf, naqish, dan lafif, menurut letak و atau ي.",
+   "jebakan": "Kelas ditentukan dari akar, dan bisa rangkap: جَآءَ ajwaf sekaligus mahmuz. Soal menerima kedua jawaban.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "110:1:2",
+     "teks": "جَآءَ"
+    },
+    {
+     "lokasi": "111:1:1",
+     "teks": "تَبَّتْ"
+    },
+    {
+     "lokasi": "99:3:1",
+     "teks": "وَقَالَ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 19356
+  },
+  {
+   "id": "9.2",
+   "tahap": 9,
+   "judul": "Mitsal",
+   "kaidah": "و di awal akar umumnya hilang di mudhari’ bila ‘ainnya kasrah: وَلَدَ menjadi يَلِدُ.",
+   "jebakan": "Di bentuk majhul wawunya kembali: يُولَدْ. يَضَعُ juga kehilangan wawu walaupun ‘ainnya fathah.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "112:3",
+     "teks": "لَمْ يَلِدْ وَلَمْ يُولَدْ"
+    },
+    {
+     "lokasi": "93:6:1-2",
+     "teks": "أَلَمْ يَجِدْكَ"
+    },
+    {
+     "lokasi": "93:7:1",
+     "teks": "وَوَجَدَكَ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 522
+  },
+  {
+   "id": "9.3",
+   "tahap": 9,
+   "judul": "Ajwaf",
+   "kaidah": "و atau ي di tengah menjadi alif di madhi, dan hilang saat huruf sesudahnya mati: قَالَ، يَقُولُ، قُلْ.",
+   "jebakan": "Awal قُلْتُ dhammah. Awalnya kasrah bila hurufnya ya’ (جِئْتُ) atau wawu yang asalnya berkasrah (خِفْتُ).",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "99:3:1",
+     "teks": "وَقَالَ"
+    },
+    {
+     "lokasi": "89:15:9",
+     "teks": "فَيَقُولُ"
+    },
+    {
+     "lokasi": "112:1:1",
+     "teks": "قُلْ"
+    },
+    {
+     "lokasi": "28:7:7-8",
+     "teks": "فَإِذَا خِفْتِ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 4998
+  },
+  {
+   "id": "9.4",
+   "tahap": 9,
+   "judul": "Naqish",
+   "kaidah": "و atau ي di akhir menjadi alif atau ya’, dan hilang saat jazm, saat amr, serta sebelum wawu jamak: تَوَاصَوْا۟.",
+   "jebakan": "ى yang dibaca alif bisa berasal dari و, seperti ضُحَىٰ dari ض ح و.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "96:9:3",
+     "teks": "يَنْهَىٰ"
+    },
+    {
+     "lokasi": "1:6:1",
+     "teks": "ٱهْدِنَا"
+    },
+    {
+     "lokasi": "80:23:3",
+     "teks": "يَقْضِ"
+    },
+    {
+     "lokasi": "93:2:3",
+     "teks": "سَجَىٰ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 2860
+  },
+  {
+   "id": "9.5",
+   "tahap": 9,
+   "judul": "Lafif dan mahmuz",
+   "kaidah": "Lafif punya dua huruf ‘illat. Bila keduanya mengapit (و ق ي), amrnya tersisa satu huruf: قِ. Mahmuz punya hamzah, yang kadang hilang di amr.",
+   "jebakan": "قِنَا terdiri dari fi’il قِ dan dhamir نَا.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "2:201:12",
+     "teks": "وَقِنَا"
+    },
+    {
+     "lokasi": "7:199:1",
+     "teks": "خُذِ"
+    },
+    {
+     "lokasi": "2:57:8",
+     "teks": "كُلُوا۟"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 1986
+  },
+  {
+   "id": "9.6",
+   "tahap": 9,
+   "judul": "Mudha’af dan idgham",
+   "kaidah": "Dua huruf kembar digabung dengan tasydid, dan terurai saat huruf kedua mati: رَدَّ menjadi رَدَدْنَا.",
+   "jebakan": "Saat jazm, kedua bentuk ada di al-Quran: يَرْتَدِدْ dan يَرْتَدَّ.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "111:1:1",
+     "teks": "تَبَّتْ"
+    },
+    {
+     "lokasi": "95:5:2",
+     "teks": "رَدَدْنَٰهُ"
+    },
+    {
+     "lokasi": "2:217:38-39",
+     "teks": "وَمَن يَرْتَدِدْ"
+    },
+    {
+     "lokasi": "5:54:5",
+     "teks": "يَرْتَدَّ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 945
+  },
+  {
+   "id": "9.7",
+   "tahap": 9,
+   "judul": "Ibdal pada اِفْتَعَلَ",
+   "kaidah": "Dua perubahan: ta’ tambahan menjadi ط atau د (ٱصْطَفَىٰ، وَٱزْدُجِرَ), dan wawu di awal akar menjadi ta’ lalu diidghamkan (ٱتَّقَىٰ dari و ق ي).",
+   "jebakan": "يَذَّكَّرُ asalnya يَتَذَكَّرُ. Wazannya تَفَعَّلَ, bukan اِفْتَعَلَ.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "2:132:9",
+     "teks": "ٱصْطَفَىٰ"
+    },
+    {
+     "lokasi": "54:9:9",
+     "teks": "وَٱزْدُجِرَ"
+    },
+    {
+     "lokasi": "92:5:4",
+     "teks": "وَٱتَّقَىٰ"
+    },
+    {
+     "lokasi": "87:10:1",
+     "teks": "سَيَذَّكَّرُ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "10.1",
+   "tahap": 10,
+   "judul": "Maf’ul muthlaq",
+   "kaidah": "Mashdar nashab dari fi’il yang sama, untuk menguatkan atau menjelaskan jenis dan bilangannya.",
+   "jebakan": "Bisa memakai mashdar lain yang semakna atau seakar.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "4:164:11-14",
+     "teks": "وَكَلَّمَ ٱللَّهُ مُوسَىٰ تَكْلِيمًا"
+    },
+    {
+     "lokasi": "89:19",
+     "teks": "وَتَأْكُلُونَ ٱلتُّرَاثَ أَكْلًا لَّمًّا"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "10.2",
+   "tahap": 10,
+   "judul": "Zharaf zaman dan makan",
+   "kaidah": "Keterangan waktu atau tempat yang nashab dengan makna “di” atau “pada”.",
+   "jebakan": "يَوْم tidak selalu zharaf. Ia bisa menjadi maf’ul bih: وَٱتَّقُوا۟ يَوْمًا.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "12:16:1-3",
+     "teks": "وَجَآءُوٓ أَبَاهُمْ عِشَآءً"
+    },
+    {
+     "lokasi": "48:18:8-9",
+     "teks": "تَحْتَ ٱلشَّجَرَةِ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "10.3",
+   "tahap": 10,
+   "judul": "Hal",
+   "kaidah": "Menjelaskan keadaan saat perbuatan terjadi: isim nashab nakirah, atau kalimat. Pemiliknya umumnya ma’rifah.",
+   "jebakan": "Na’at mengikuti nakirah atau ma’rifahnya man’ut. Hal tetap nakirah walau pemiliknya ma’rifah.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "28:21:1-3",
+     "teks": "فَخَرَجَ مِنْهَا خَآئِفًا"
+    },
+    {
+     "lokasi": "4:28:6-8",
+     "teks": "وَخُلِقَ ٱلْإِنسَٰنُ ضَعِيفًا"
+    },
+    {
+     "lokasi": "4:43:7-8",
+     "teks": "وَأَنتُمْ سُكَٰرَىٰ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "10.4",
+   "tahap": 10,
+   "judul": "Tamyiz",
+   "kaidah": "Isim nakirah yang memperjelas sesuatu yang samar, sering setelah bilangan atau takaran.",
+   "jebakan": "Hal menjawab “bagaimana”, tamyiz menjawab “apanya” atau “berapa apa”.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "12:4:8-10",
+     "teks": "أَحَدَ عَشَرَ كَوْكَبًا"
+    },
+    {
+     "lokasi": "19:4:7-9",
+     "teks": "وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "10.5",
+   "tahap": 10,
+   "judul": "Maf’ul li ajlih dan maf’ul ma’ah",
+   "kaidah": "Maf’ul li ajlih menjelaskan sebab perbuatan. Maf’ul ma’ah cukup satu layar: ia datang setelah wawu bermakna “bersama”.",
+   "jebakan": "Contoh maf’ul ma’ah di al-Quran diperselisihkan, jadi memakai contoh matan: جَاءَ الأَمِيرُ وَالجَيْشَ.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "2:19:15-16",
+     "teks": "حَذَرَ ٱلْمَوْتِ"
+    },
+    {
+     "lokasi": "17:31:1-5",
+     "teks": "وَلَا تَقْتُلُوٓا۟ أَوْلَٰدَكُمْ خَشْيَةَ إِمْلَٰقٍ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "10.6",
+   "tahap": 10,
+   "judul": "Istitsna’",
+   "kaidah": "Setelah إِلَّا: nashab bila kalimatnya positif dan lengkap. Bila negatif dan lengkap, boleh mengikuti sebelumnya atau nashab.",
+   "jebakan": "Bila yang dikecualikan darinya tidak disebut, i’rabnya mengikuti kebutuhan kalimat: وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ. Isim setelah غَيْر selalu jar.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "2:249:25-29",
+     "teks": "فَشَرِبُوا۟ مِنْهُ إِلَّا قَلِيلًا مِّنْهُمْ"
+    },
+    {
+     "lokasi": "4:66:12-16",
+     "teks": "مَّا فَعَلُوهُ إِلَّا قَلِيلٌ مِّنْهُمْ"
+    },
+    {
+     "lokasi": "3:144:1-4",
+     "teks": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "10.7",
+   "tahap": 10,
+   "judul": "Lā nafiyah lil jins",
+   "kaidah": "لَا yang meniadakan seluruh jenis: isimnya nakirah, langsung setelah لَا, dan tanpa tanwin.",
+   "jebakan": "Bila ada pemisah, isimnya rafa’ dan لَا diulang. Bila diulang tanpa pemisah, boleh fathah boleh rafa’: فَلَا خَوْفٌ عَلَيْهِمْ.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "2:256:1-4",
+     "teks": "لَآ إِكْرَاهَ فِى ٱلدِّينِ"
+    },
+    {
+     "lokasi": "2:2:3-5",
+     "teks": "لَا رَيْبَ فِيهِ"
+    },
+    {
+     "lokasi": "37:47:1-3",
+     "teks": "لَا فِيهَا غَوْلٌ"
+    },
+    {
+     "lokasi": "2:38:12-14",
+     "teks": "فَلَا خَوْفٌ عَلَيْهِمْ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "10.8",
+   "tahap": 10,
+   "judul": "Munada",
+   "kaidah": "Bukan mudhaf (nama atau nakirah yang dituju): mabni dhammah. Mudhaf: nashab. Isim ber-ال didahului أَيُّهَا atau أَيَّتُهَا. Huruf يَا sering dibuang: رَبَّنَا.",
+   "jebakan": "رَبِّ dan يَٰقَوْمِ berkasrah karena ya’ mutakallimnya dibuang, bukan karena jar.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "11:48:2",
+     "teks": "يَٰنُوحُ"
+    },
+    {
+     "lokasi": "11:44:2",
+     "teks": "يَٰٓأَرْضُ"
+    },
+    {
+     "lokasi": "3:64:2-3",
+     "teks": "يَٰٓأَهْلَ ٱلْكِتَٰبِ"
+    },
+    {
+     "lokasi": "89:27:1-2",
+     "teks": "يَٰٓأَيَّتُهَا ٱلنَّفْسُ"
+    },
+    {
+     "lokasi": "2:127:8",
+     "teks": "رَبَّنَا"
+    },
+    {
+     "lokasi": "7:151:2",
+     "teks": "رَبِّ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "10.9",
+   "tahap": 10,
+   "judul": "Taukid",
+   "kaidah": "Penguat dengan نَفْس، عَيْن، كُلّ، أَجْمَع, mengikuti i’rab yang dikuatkan.",
+   "jebakan": "كُلّ belum tentu taukid. Ia harus bersambung dhamir yang kembali ke kata sebelumnya.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "15:30",
+     "teks": "فَسَجَدَ ٱلْمَلَٰٓئِكَةُ كُلُّهُمْ أَجْمَعُونَ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "10.10",
+   "tahap": 10,
+   "judul": "Badal",
+   "kaidah": "Pengganti yang menjelaskan kata sebelumnya, dengan i’rab yang sama. Jenis keempat di matan (badal ghalath) tidak dilatihkan.",
+   "jebakan": "Na’at memberi sifat, sedangkan badal menyebut hal yang sama, sebagiannya, atau yang terkait dengannya.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "1:6:2-3",
+     "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"
+    },
+    {
+     "lokasi": "1:7:1-2",
+     "teks": "صِرَٰطَ ٱلَّذِينَ"
+    },
+    {
+     "lokasi": "2:217:1-6",
+     "teks": "يَسْـَٔلُونَكَ عَنِ ٱلشَّهْرِ ٱلْحَرَامِ قِتَالٍ فِيهِ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "10.11",
+   "tahap": 10,
+   "judul": "Bilangan dan yang dihitung",
+   "kaidah": "3–10: yang dihitung jamak dan jar. 11–99: tunggal dan nashab. 100 dan 1000: tunggal dan jar.",
+   "jebakan": "Bilangan 3–10 berlawanan jenis dengan bentuk tunggal yang dihitung: سَبْعَ لَيَالٍ وَثَمَٰنِيَةَ أَيَّامٍ.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "69:7:3-6",
+     "teks": "سَبْعَ لَيَالٍ وَثَمَٰنِيَةَ أَيَّامٍ"
+    },
+    {
+     "lokasi": "38:23:5-7",
+     "teks": "تِسْعٌ وَتِسْعُونَ نَعْجَةً"
+    },
+    {
+     "lokasi": "2:261:15-17",
+     "teks": "سُنۢبُلَةٍ مِّا۟ئَةُ حَبَّةٍ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "10.12",
+   "tahap": 10,
+   "judul": "Satu huruf, banyak tugas",
+   "kaidah": "وَ bisa ‘athaf, sumpah, hal, atau pembuka kalimat. لَـ bisa jar atau penguat. مِنْ dan بِـ bisa berupa tambahan secara i’rab yang menguatkan makna.",
+   "jebakan": "Jangan menghafal satu arti per huruf. Tentukan dari kata sesudahnya dan i’rabnya.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "103:1",
+     "teks": "وَٱلْعَصْرِ"
+    },
+    {
+     "lokasi": "110:1:5",
+     "teks": "وَٱلْفَتْحُ"
+    },
+    {
+     "lokasi": "4:43:7-8",
+     "teks": "وَأَنتُمْ سُكَٰرَىٰ"
+    },
+    {
+     "lokasi": "103:2:3",
+     "teks": "لَفِى"
+    },
+    {
+     "lokasi": "95:8:2-3",
+     "teks": "ٱللَّهُ بِأَحْكَمِ"
+    }
+   ],
+   "kunci": "Otomatis",
+   "calon_soal": 13441
+  },
+  {
+   "id": "10.13",
+   "tahap": 10,
+   "judul": "Fi’il khusus: كَادَ، عَسَىٰ، نِعْمَ، بِئْسَ",
+   "kaidah": "كَادَ (hampir) dan عَسَىٰ (semoga) beramal seperti kana dengan khabar berupa fi’il. نِعْمَ memuji dan بِئْسَ mencela.",
+   "jebakan": "نِعْمَ dan بِئْسَ tidak ditashrif seperti fi’il biasa. Tahap ini cukup mengenalinya.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "2:20:1-3",
+     "teks": "يَكَادُ ٱلْبَرْقُ يَخْطَفُ"
+    },
+    {
+     "lokasi": "17:8:1-4",
+     "teks": "عَسَىٰ رَبُّكُمْ أَن يَرْحَمَكُمْ"
+    },
+    {
+     "lokasi": "38:30:4-5",
+     "teks": "نِعْمَ ٱلْعَبْدُ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "11.1",
+   "tahap": 11,
+   "judul": "Urutan bertanya",
+   "kaidah": "Lima langkah tetap: belah kata, tentukan jenisnya, temukan akar dan wazannya, cari ‘amilnya, sebut kedudukan dan tandanya.",
+   "jebakan": "Jangan mulai dari harakat akhir. Mulai dari jenis kata.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "1:2",
+     "teks": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "11.2",
+   "tahap": 11,
+   "judul": "Bedah al-Fatihah",
+   "kaidah": "Kembali ke surah pertama, kini dengan i’rab lengkap.",
+   "jebakan": "Kata yang i’rabnya diperselisihkan ditandai, bukan dinilai salah.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "1:6",
+     "teks": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "11.3",
+   "tahap": 11,
+   "judul": "Bedah al-Ikhlas dan al-Kautsar",
+   "kaidah": "Kalimat ismiyyah, jazm, inna, khabar yang didahulukan, dan dhamir pemisah.",
+   "jebakan": "هُوَ ٱللَّهُ أَحَدٌ punya lebih dari satu i’rab yang sah.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "112:1",
+     "teks": "قُلْ هُوَ ٱللَّهُ أَحَدٌ"
+    },
+    {
+     "lokasi": "108:3",
+     "teks": "إِنَّ شَانِئَكَ هُوَ ٱلْأَبْتَرُ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "11.4",
+   "tahap": 11,
+   "judul": "Bedah an-Nashr dan al-‘Ashr",
+   "kaidah": "Syarat, ‘athaf, hal, dan istitsna’.",
+   "jebakan": "أَفْوَاجًا adalah hal, bukan maf’ul bih.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "110:2",
+     "teks": "وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًا"
+    },
+    {
+     "lokasi": "103:2",
+     "teks": "إِنَّ ٱلْإِنسَٰنَ لَفِى خُسْرٍ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  },
+  {
+   "id": "11.5",
+   "tahap": 11,
+   "judul": "Bedah mandiri",
+   "kaidah": "Surah pendek yang belum pernah dilatih, dengan bantuan yang dibuka bertahap.",
+   "jebakan": "Bantuan dihitung, tetapi tidak menggagalkan.",
+   "istilah_baru": [],
+   "contoh": [
+    {
+     "lokasi": "113:1",
+     "teks": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ"
+    }
+   ],
+   "kunci": "Kurasi",
+   "calon_soal": null
+  }
+ ]
+}

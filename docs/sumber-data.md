@@ -1,0 +1,10 @@
+# Sumber data
+
+| Data | Sumber | Syarat pakai |
+| --- | --- | --- |
+| Teks ayat | [Tanzil](https://tanzil.net) | CC BY 3.0. Teks tidak diubah, sumber dan tautan dicantumkan |
+| Jenis kata, akar, bentuk | [Quranic Arabic Corpus 0.4](https://corpus.quran.com/download/default.jsp) | GPL. Data tidak diubah, sumber dan tautan dicantumkan |
+| Kedudukan i'rab | [Quranic Treebank](https://github.com/NoorBayan/Quranic) | MIT. Dipakai setelah disaring |
+| Arti ayat | [QuranEnc](https://quranenc.com), terjemah Kompleks King Fahd | Tidak diubah, sumber dan nomor versi dicantumkan |
+
+Arti per kata dari pihak lain belum dipakai karena sumber dan lisensinya belum jelas.
