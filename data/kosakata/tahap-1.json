@@ -19,10 +19,10 @@
       {"arti": "cobaan", "lokasi": "8:28:5", "kutipan": "hanyalah sebagai cobaan"},
       {"arti": "ujian", "lokasi": "39:49:18", "kutipan": "itu adalah ujian"}
     ]},
-    {"id": "amwal", "ar": "أَمْوَٰل", "pelajaran": "1.1", "arti": [
+    {"id": "amwal", "ar": "أَمْوَٰل", "pelajaran": "1.7", "arti": [
       {"arti": "harta", "lokasi": "8:28:3", "kutipan": "hartamu"}
     ]},
-    {"id": "awlad", "ar": "أَوْلَٰد", "pelajaran": "1.1", "arti": [
+    {"id": "awlad", "ar": "أَوْلَٰد", "pelajaran": "1.7", "arti": [
       {"arti": "anak-anak", "lokasi": "8:28:4", "kutipan": "anak-anakmu"}
     ]},
     {"id": "min", "ar": "مِنْ", "pelajaran": "1.2", "arti": [
