@@ -23,11 +23,11 @@
 - `giliran.ulang` memulai soal yang sama dari awal, untuk tombol "Coba soal ini lagi". Hasil terakhir yang dipakai, tetapi soalnya tetap tercatat pernah keliru.
 - Kalau hanya ada satu latihan, garis kemajuan dihitung per soal dan hanya bertambah saat jawabannya benar. Kalau ada beberapa latihan, garisnya dihitung per latihan, seperti "Latihan 1 dari 2" di desain.
 - `selesai` menerima id soal yang pernah keliru, untuk disimpan (A6) dan dijadwalkan ulang (C13).
-- Tombol "Tandai" hanya tampil kalau `tandai` diisi. Lembarnya dibuat di B9.
+- Tombol "Tandai" hanya tampil kalau `tandai` diisi dengan `Penanda`, lihat [tanda.md](tanda.md).
 
 ## Menambah jenis latihan
 
-1. Buat satu berkas di `lib/latihan/` berisi turunan `Latihan`: pembaca datanya, `idSoal`, dan `tampilkan`.
+1. Buat satu berkas di `lib/latihan/` berisi turunan `Latihan`: pembaca datanya, `idSoal`, `kataSoal`, dan `tampilkan`.
 2. Di tampilannya, panggil `giliran.jawab(benar: ...)` sekali begitu hasilnya diketahui, lalu `giliran.lanjut()` dari tombol di bawah.
 3. Daftarkan di `lib/latihan/daftar.dart`. Pemeriksa datanya didaftarkan di `LATIHAN` di `alat/pelajaran/soal.mjs`.
 

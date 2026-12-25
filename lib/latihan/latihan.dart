@@ -1,6 +1,7 @@
 import 'package:flutter/widgets.dart';
 
 import '../data/pelajaran.dart';
+import '../data/tanda.dart';
 
 /// Satu latihan dari berkas data. Setiap jenis latihan adalah satu turunan yang
 /// didaftarkan di `daftar.dart`.
@@ -12,6 +13,9 @@ abstract class Latihan {
 
   /// Id semua soalnya, menurut urutan di berkas.
   List<String> get idSoal;
+
+  /// Kata Arab soal nomor [soal], supaya soalnya dikenali di daftar tanda.
+  String kataSoal(int soal);
 
   /// Tampilan soal nomor [soal] di bawah baris atas, biasanya `KerangkaSoal`.
   Widget tampilkan(int soal, Giliran giliran);
@@ -54,6 +58,6 @@ class Giliran {
   /// terakhir, tetapi soal yang pernah keliru tetap dicatat.
   final VoidCallback ulang;
 
-  /// Kosong selama soal belum bisa ditandai.
-  final VoidCallback? tandai;
+  /// Untuk tombol "Tandai". Kosong kalau tidak ada tempat menyimpannya.
+  final SoalDitandai? tandai;
 }

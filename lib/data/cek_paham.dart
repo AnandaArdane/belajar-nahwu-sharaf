@@ -33,6 +33,9 @@ class SoalCek {
   /// Nomor pilihan yang benar, mulai dari 0.
   final int jawab;
 
+  /// Kata yang ditanyakan, atau kata yang benar kalau pilihannya kata.
+  String get kataUtama => kata?.teks ?? pilihan[jawab].teks;
+
   /// Penjelasan jawabannya, juga untuk yang mengetuk "Saya belum yakin".
   String get penjelasan => pilihan[jawab].umpan;
 }

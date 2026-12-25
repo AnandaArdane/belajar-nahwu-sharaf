@@ -1,4 +1,5 @@
 import 'package:belajar_nahwu_sharaf/data/ketuk_tanda.dart';
+import 'package:belajar_nahwu_sharaf/data/tanda.dart';
 import 'package:belajar_nahwu_sharaf/gaya/warna.dart';
 import 'package:belajar_nahwu_sharaf/komponen/ketuk_tanda.dart';
 import 'package:belajar_nahwu_sharaf/komponen/tombol.dart';
@@ -14,6 +15,7 @@ class ContohKetukTanda extends StatefulWidget {
     this.mulai = 0,
     this.kepala,
     this.lapor,
+    this.tandai,
   });
 
   final LatihanKetukTanda latihan;
@@ -22,6 +24,7 @@ class ContohKetukTanda extends StatefulWidget {
   /// Pengganti baris atas latihan, untuk papan desain yang memakai baris lain.
   final Widget? kepala;
   final void Function(String id, bool pernahKeliru)? lapor;
+  final Penanda? tandai;
 
   @override
   State<ContohKetukTanda> createState() => _ContohKetukTandaState();
@@ -77,7 +80,7 @@ class _ContohKetukTandaState extends State<ContohKetukTanda> {
                     setState(() => _ke = (_ke + 1) % semua.length);
                   },
                   ulang: () {},
-                  tandai: () {},
+                  tandai: widget.tandai?.soal(soal.id, soal.kata.teks),
                 ),
               ),
             ),

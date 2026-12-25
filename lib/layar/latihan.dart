@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../data/tanda.dart';
 import '../komponen/kepala_latihan.dart';
 import '../latihan/antrean.dart';
 import '../latihan/latihan.dart';
@@ -24,8 +25,8 @@ class LayarLatihan extends StatefulWidget {
   /// Lihat [Giliran.teksAkhir].
   final String? teksAkhir;
 
-  /// Menandai soal yang meragukan menurut id-nya.
-  final ValueChanged<String>? tandai;
+  /// Menandai soal yang meragukan. Kalau kosong, tombolnya tidak ada.
+  final Penanda? tandai;
 
   @override
   State<LayarLatihan> createState() => _LayarLatihanState();
@@ -90,7 +91,6 @@ class _LayarLatihanState extends State<LayarLatihan> {
   Widget build(BuildContext context) {
     final banyak = widget.latihan.length > 1;
     final soal = _antrean.sekarang;
-    final tandai = widget.tandai;
     return Scaffold(
       // Jarak bawahnya diurus tampilan soal, supaya panelnya sampai ke tepi layar.
       body: SafeArea(
@@ -119,9 +119,10 @@ class _LayarLatihanState extends State<LayarLatihan> {
                     jawab: _jawab,
                     lanjut: _lanjut,
                     ulang: _ulang,
-                    tandai: tandai == null
-                        ? null
-                        : () => tandai(_latihan.idSoal[soal]),
+                    tandai: widget.tandai?.soal(
+                      _latihan.idSoal[soal],
+                      _latihan.kataSoal(soal),
+                    ),
                   ),
                 ),
               ),

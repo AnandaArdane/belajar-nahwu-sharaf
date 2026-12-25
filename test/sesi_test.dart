@@ -2,6 +2,7 @@ import 'package:belajar_nahwu_sharaf/data/jalur.dart';
 import 'package:belajar_nahwu_sharaf/data/kemajuan.dart';
 import 'package:belajar_nahwu_sharaf/data/pelajaran.dart';
 import 'package:belajar_nahwu_sharaf/data/pemuat.dart';
+import 'package:belajar_nahwu_sharaf/data/tanda.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kartu.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kepala_latihan.dart';
 import 'package:belajar_nahwu_sharaf/komponen/teks_arab.dart';
@@ -11,6 +12,7 @@ import 'package:belajar_nahwu_sharaf/layar/jalur.dart';
 import 'package:belajar_nahwu_sharaf/layar/ringkasan.dart';
 import 'package:belajar_nahwu_sharaf/layar/selesai.dart';
 import 'package:belajar_nahwu_sharaf/layar/sesi.dart';
+import 'package:belajar_nahwu_sharaf/layar/sumber.dart';
 import 'package:belajar_nahwu_sharaf/main.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -50,7 +52,13 @@ void main() {
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
     final kemajuan = await Kemajuan.buka(null, jam);
     await tester.pumpWidget(
-      BelajarApp(isi, kemajuan, jam: jam, key: UniqueKey()),
+      BelajarApp(
+        isi,
+        kemajuan,
+        await DaftarTanda.buka(),
+        jam: jam,
+        key: UniqueKey(),
+      ),
     );
     await tester.pumpAndSettle();
     return kemajuan;
@@ -184,6 +192,13 @@ void main() {
       find.byType(MaterialApp),
       matchesGoldenFile('gambar/jalur.png'),
     );
+    // Tombol di kanan judul membuka sumber data.
+    await ketuk(
+      tester,
+      find.bySemanticsLabel('Sumber data dan soal yang ditandai'),
+    );
+    expect(find.byType(LayarSumber), findsOneWidget);
+    await ketuk(tester, find.bySemanticsLabel('Kembali'));
     await ketuk(tester, find.text('Tanda isim: ال dan tanwin'));
     expect(find.byType(LayarSesi), findsOneWidget);
     await ketuk(tester, find.bySemanticsLabel('Keluar dari pelajaran'));
@@ -272,6 +287,7 @@ void main() {
                 ),
             ]),
             surah: isi.surah,
+            sumber: isi.sumber,
           ),
           ukuran: const Size(320, 568),
           skala: skala,

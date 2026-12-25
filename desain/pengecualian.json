@@ -21,6 +21,11 @@
   ],
   "Buru": [{ "x": 20, "y": 118, "lebar": 180, "tinggi": 22, "alasan": "Nama surah ditulis Al-Fatihah di papan ini, sedangkan aplikasi memakai al-Fatihah seperti papan lain" }],
   "JawabBuru": [{ "x": 20, "y": 118, "lebar": 180, "tinggi": 22, "alasan": "Nama surah ditulis Al-Fatihah di papan ini, sedangkan aplikasi memakai al-Fatihah seperti papan lain" }],
+  "TandaiLembar": [
+    { "x": 20, "y": 80, "lebar": 225, "tinggi": 27, "alasan": "Judul di bawah tirai berselisih 1 tingkat warna dari 255 karena mesin gambarnya berbeda. Isinya sudah dibandingkan di P11CekSalah" },
+    { "x": 20, "y": 121, "lebar": 350, "tinggi": 89, "alasan": "Kotak lembut di bawah tirai berselisih 1 tingkat warna dari 255 karena mesin gambarnya berbeda. Isinya sudah dibandingkan di P11CekSalah" },
+    { "x": 20, "y": 224, "lebar": 350, "tinggi": 168, "alasan": "Kartu ungu di bawah tirai berselisih 1 tingkat warna dari 255 karena mesin gambarnya berbeda. Isinya sudah dibandingkan di P11CekSalah" }
+  ],
   "Main": [
     { "x": 186, "y": 102, "lebar": 24, "tinggi": 16, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
     { "x": 20, "y": 142, "lebar": 350, "tinggi": 44, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },

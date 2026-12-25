@@ -7,9 +7,14 @@ import '../latihan/latihan.dart';
 import 'jalur.dart';
 import 'menyala.dart';
 import 'pelajaran.dart';
+import 'sumber.dart';
 
 /// Isi aplikasi dari folder `data/`.
-typedef Isi = ({Jalur jalur, List<SurahMenyala> surah});
+typedef Isi = ({
+  Jalur jalur,
+  List<SurahMenyala> surah,
+  List<SumberData> sumber,
+});
 
 /// Membaca berkas `data/` yang ikut di dalam aplikasi. Berkas baru di folder
 /// yang terdaftar di `pubspec.yaml` langsung terbaca tanpa mengubah kode.
@@ -43,6 +48,7 @@ class Pemuat {
           id: (await pelajaran(id), await latihan(id)),
       }),
       surah: bacaMenyala(await _baca('data/materi/menyala.json'), materi),
+      sumber: bacaSumber(await _baca('data/materi/sumber.json')),
     );
   }
 

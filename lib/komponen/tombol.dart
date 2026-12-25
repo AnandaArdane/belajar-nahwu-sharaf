@@ -115,8 +115,20 @@ class TombolIkon extends StatelessWidget {
 }
 
 /// Tombol silang tanpa garis tepi, untuk keluar atau menutup.
-class TombolSilang extends StatelessWidget {
+class TombolSilang extends TombolPolos {
   const TombolSilang({
+    super.key,
+    required super.nama,
+    required super.ketuk,
+    super.ukuran,
+    super.warna,
+  }) : super(GambarIkon.silang);
+}
+
+/// Ikon tanpa garis tepi, misalnya untuk kembali.
+class TombolPolos extends StatelessWidget {
+  const TombolPolos(
+    this.gambar, {
     super.key,
     required this.nama,
     required this.ketuk,
@@ -124,10 +136,11 @@ class TombolSilang extends StatelessWidget {
     this.warna = Warna.ungu,
   });
 
+  final GambarIkon gambar;
   final String nama;
   final VoidCallback ketuk;
 
-  /// Ukuran silangnya. Tempat ketuknya selalu 48.
+  /// Ukuran ikonnya. Tempat ketuknya selalu 48.
   final double ukuran;
   final Color warna;
 
@@ -144,7 +157,7 @@ class TombolSilang extends StatelessWidget {
       ),
       child: Semantics(
         label: nama,
-        child: Ikon(GambarIkon.silang, ukuran: ukuran, warna: warna),
+        child: Ikon(gambar, ukuran: ukuran, warna: warna),
       ),
     );
   }
