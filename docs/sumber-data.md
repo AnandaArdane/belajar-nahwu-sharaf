@@ -10,3 +10,5 @@
 Arti per kata dari pihak lain belum dipakai karena sumber dan lisensinya belum jelas.
 
 Berkas asli yang sudah diunduh ada di [`data/sumber`](../data/sumber/README.md), lengkap dengan versi, lisensi, dan cara memeriksa keutuhannya.
+
+Tabel kata yang disusun dari teks Tanzil dan data morfologi ada di [`data/olahan`](../data/olahan/README.md). Isi pelajaran dan soal mengambil teks, jenis, akar, dan bentuk kata dari sana.
