@@ -4,6 +4,9 @@ plugins {
     id("dev.flutter.flutter-gradle-plugin")
 }
 
+// Diisi oleh .github/workflows/apk.yml. Tanpa kunci, APK memakai kunci debug.
+val berkasKunci: String? = System.getenv("KUNCI_APK_BERKAS")
+
 android {
     namespace = "io.github.anandaardane.belajar_nahwu_sharaf"
     compileSdk = flutter.compileSdkVersion
@@ -28,11 +31,21 @@ android {
         versionName = flutter.versionName
     }
 
+    signingConfigs {
+        if (berkasKunci != null) {
+            create("rilis") {
+                storeFile = file(berkasKunci)
+                storeType = "PKCS12"
+                storePassword = System.getenv("KUNCI_APK_SANDI")
+                keyAlias = "aplikasi"
+                keyPassword = System.getenv("KUNCI_APK_SANDI")
+            }
+        }
+    }
+
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.getByName(if (berkasKunci != null) "rilis" else "debug")
         }
     }
 }
