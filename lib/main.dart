@@ -3,19 +3,27 @@ import 'package:material_ui/material_ui.dart';
 
 import 'data/kemajuan.dart';
 import 'data/pemuat.dart';
+import 'data/tanda.dart';
 import 'gaya/tema.dart';
 import 'komponen/kepala_ungu.dart';
 import 'layar/utama.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  runApp(BelajarApp(await Pemuat(rootBundle).isi(), await Kemajuan.buka()));
+  runApp(
+    BelajarApp(
+      await Pemuat(rootBundle).isi(),
+      await Kemajuan.buka(),
+      await DaftarTanda.buka(),
+    ),
+  );
 }
 
 class BelajarApp extends StatelessWidget {
   const BelajarApp(
     this.isi,
-    this.kemajuan, {
+    this.kemajuan,
+    this.tanda, {
     super.key,
     this.jam = DateTime.now,
   });
@@ -24,6 +32,7 @@ class BelajarApp extends StatelessWidget {
 
   final Isi isi;
   final Kemajuan kemajuan;
+  final DaftarTanda tanda;
 
   /// Hanya diganti di tes.
   final DateTime Function() jam;
@@ -37,7 +46,7 @@ class BelajarApp extends StatelessWidget {
       // Layar berkepala ungu menggantinya sendiri.
       builder: (context, layar) =>
           AnnotatedRegion(value: gayaBarTerang, child: layar!),
-      home: LayarUtama(isi, kemajuan: kemajuan, jam: jam),
+      home: LayarUtama(isi, kemajuan: kemajuan, tanda: tanda, jam: jam),
     );
   }
 }
