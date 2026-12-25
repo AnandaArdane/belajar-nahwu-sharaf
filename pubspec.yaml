@@ -25,6 +25,7 @@ flutter:
     - data/kosakata/
     - data/materi/
     - data/pelajaran/
+    - data/penutup/
   fonts:
     - family: Readex Pro
       fonts:

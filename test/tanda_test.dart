@@ -25,7 +25,7 @@ const _papan = [
     alasan: AlasanTanda.arti,
   ),
   Tanda(
-    id: 'penutup-1/tutup-1',
+    id: 'tahap-1/tutup-1',
     asal: 'Penutup Tahap 1',
     kata: 'لِلَّهِ',
     alasan: AlasanTanda.penjelasan,

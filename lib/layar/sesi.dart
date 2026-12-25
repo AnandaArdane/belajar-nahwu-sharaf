@@ -10,14 +10,16 @@ import 'latihan.dart';
 import 'penjelasan.dart';
 import 'ringkasan.dart';
 import 'selesai.dart';
+import 'tahap_selesai.dart';
 
 /// Menjalankan satu sesi: penjelasan dan cek paham setiap pelajarannya, lalu
-/// ringkasan, latihan, dan hasilnya.
+/// ringkasan, latihan, dan hasilnya. Penutup tahap langsung ke latihannya.
 class LayarSesi extends StatefulWidget {
   const LayarSesi(
     this.sesi, {
     super.key,
     required this.surah,
+    this.tahapLanjut,
     required this.kemajuan,
     required this.tanda,
     required this.keluar,
@@ -28,6 +30,9 @@ class LayarSesi extends StatefulWidget {
 
   /// Surah di Beranda, untuk kata yang dinyalakan sesi ini.
   final List<SurahMenyala> surah;
+
+  /// Nomor tahap setelah [Penutup]. Kosong kalau tidak ada.
+  final int? tahapLanjut;
   final Kemajuan kemajuan;
   final DaftarTanda tanda;
 
@@ -159,12 +164,23 @@ class _LayarSesiState extends State<LayarSesi> {
         ),
         _Latihan() => LayarLatihan(
           sesi.latihan,
-          tandai: Penanda(tanda, AsalSoal.latihan(sesi.idLatihan)),
+          tandai: Penanda(
+            tanda,
+            sesi is Penutup
+                ? AsalSoal(sesi.idLatihan, 'Penutup Tahap ${sesi.tahap}')
+                : AsalSoal.latihan(sesi.idLatihan),
+          ),
           keluar: keluar,
+          teksAkhir: sesi is Penutup ? 'Lihat hasilnya' : null,
           selesai: (keliru) {
             kemajuan.catatLatihan(sesi.idLatihan, keliru);
             _lanjut();
           },
+        ),
+        _Selesai() when sesi is Penutup => LayarTahapSelesai(
+          sesi,
+          lanjut: widget.tahapLanjut,
+          selesai: widget.selesai,
         ),
         _Selesai() => LayarSelesai.dari(
           widget.surah,

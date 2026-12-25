@@ -54,11 +54,16 @@ class _LayarUtamaState extends State<LayarUtama> {
       builder: (context) => LayarSesi(
         sesi,
         surah: widget.isi.surah,
+        tahapLanjut: switch (sesi) {
+          Penutup(:final tahap) => widget.isi.jalur.sesudah(tahap),
+          _ => null,
+        },
         kemajuan: widget.kemajuan,
         tanda: widget.tanda,
         keluar: () => Navigator.pop(context),
         selesai: () {
-          _pilih(HalamanUtama.beranda);
+          // Tahap berikutnya dibuka dari jalur.
+          _pilih(sesi is Penutup ? HalamanUtama.jalur : HalamanUtama.beranda);
           Navigator.pop(context);
         },
       ),

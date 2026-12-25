@@ -17,7 +17,7 @@ Isi `tandai` di `LayarCekPaham` atau `LayarLatihan`:
 tandai: Penanda(tanda, AsalSoal.latihan('2.3')),
 ```
 
-Tempat lain, misalnya penutup tahap, memakai `AsalSoal(id, nama)`. `nama` tampil di daftar, dan `id` harus tetap sama antarversi. Jenis latihan baru mengisi `kataSoal`, yaitu kata Arab yang tampil di daftar.
+Tempat lain memakai `AsalSoal(id, nama)`. `nama` tampil di daftar, misalnya "Penutup Tahap 1", dan `id` harus tetap sama antarversi. Jenis latihan baru mengisi `kataSoal`, yaitu kata Arab yang tampil di daftar.
 
 ## Bentuk simpanan
 
