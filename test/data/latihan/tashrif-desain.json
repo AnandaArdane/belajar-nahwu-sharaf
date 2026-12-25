@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "id": "3.7",
+  "latihan": [
+    {
+      "jenis": "tashrif",
+      "judul": "Pasang bentuk untuk",
+      "petunjuk": "Coba tiap bentuk dan lihat bagian mana yang berubah.",
+      "soal": [
+        {
+          "id": "tashrif-1",
+          "akar": "ع ب د",
+          "syarat": "mudhari=kami",
+          "pilihan": [
+            {"lokasi": "109:2:2", "teks": "أَعْبُدُ"},
+            {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ"},
+            {"lokasi": "1:5:2", "teks": "نَعْبُدُ"},
+            {"lokasi": "11:109:9", "teks": "يَعْبُدُونَ"}
+          ],
+          "jawab": 2,
+          "alasan": "Awalan {awalan} menandai pelaku “{pelaku}”."
+        }
+      ]
+    }
+  ]
+}

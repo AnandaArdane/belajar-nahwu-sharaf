@@ -12,6 +12,7 @@
 | `lib/latihan/buru.dart` | Jenis `buru`: mencari kata di dalam ayatnya |
 | `lib/latihan/pasang_arti.dart` | Jenis `pasang-arti`: memasangkan lima kata dengan artinya |
 | `lib/latihan/pilah.dart` | Jenis `pilah`: memilih isim, fi'il, atau huruf untuk kata yang menyala |
+| `lib/latihan/tashrif.dart` | Jenis `tashrif`: memilih bentuk fi'il untuk satu pelaku |
 | `lib/latihan/ketuk_tanda.dart` | Jenis `ketuk-tanda`. Tampilannya di [`KetukTanda`](latihan-ketuk.md) |
 | `lib/komponen/kerangka_soal.dart` | Judul, isi, penjelasan, dan tombol. Bergulir sendiri ke penjelasannya di layar kecil |
 | `lib/komponen/umpan_balik.dart` | Penjelasan jawaban |
@@ -56,10 +57,18 @@ Jenis yang belum terdaftar ditolak saat berkasnya dibaca.
 - Nama jenis dan padanannya diambil dari `data/materi/syarat.json`.
 - `alat/pelajaran/uji/pilah-fatihah.json` berisi sembilan soal dari al-Fatihah, tiga untuk setiap jenis, seperti di prototipe. Isi pelajarannya sendiri ditulis di C12.
 
+## Mesin tashrif
+
+- Mengetuk pilihan hanya mencobanya: awalan, akhiran, dan katanya berganti. Dinilai setelah "Periksa".
+- Awalan dan akhirannya dipecah dari katanya dengan huruf akar, jadi tidak ditulis di berkas. Kotak awalan kosong untuk madhi, karena bentuknya langsung diawali akarnya.
+- Pemeriksa hanya menerima fi'il dari ayat yang berdiri sendiri: huruf akarnya tampak berurutan, tanpa huruf atau kata ganti objek yang menempel, bukan majhul, dan mudhari'-nya bukan nashab atau jazm. Keempat pilihannya seakar, sewaktu, dan sewazan.
+- Pilihan yang tulisannya juga bisa berarti pelaku yang ditanyakan ditolak, misalnya تَعْبُدُ untuk "dia perempuan".
+- Belum ada pelajaran yang memakainya. Soalnya ditulis di isi 3.3 sampai 3.8 (C6 dan C7). Contohnya `test/data/latihan/tashrif-desain.json`.
+
 ## Mencobanya di ponsel
 
 ```sh
 flutter run -t test/uji_latihan.dart --dart-define=berkas=$(base64 -w0 alat/pelajaran/uji/tahap-1.json)
 ```
 
-`test/pilah_test.dart` membandingkan papan Pilah, JawabBenar, dan JawabKeliru. `test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, dan semua papan berburu di ayat. `test/pasang_arti_test.dart` membandingkan keempat papan pasangkan arti, lalu memainkan ke-40 kata Tahap 1. Isi papan lain disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.
+`test/pilah_test.dart` membandingkan papan Pilah, JawabBenar, dan JawabKeliru. `test/tashrif_test.dart` membandingkan papan Tashrif dan JawabTashrif. `test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, dan semua papan berburu di ayat. `test/pasang_arti_test.dart` membandingkan keempat papan pasangkan arti, lalu memainkan ke-40 kata Tahap 1. Isi papan lain disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.

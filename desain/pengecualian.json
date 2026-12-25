@@ -35,5 +35,6 @@
     { "x": 186, "y": 143, "lebar": 24, "tinggi": 16, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
     { "x": 20, "y": 187, "lebar": 350, "tinggi": 44, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
     { "x": 330, "y": 245, "lebar": 28, "tinggi": 18, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }
-  ]
+  ],
+  "Tashrif": [{ "x": 256, "y": 768, "lebar": 114, "tinggi": 56, "alasan": "Tombol redup di gambar acuan sendiri berselisih 1 tingkat warna dari 255 antara kiri dan kanan x 256. Bagian kirinya sama persis dengan aplikasi" }]
 }

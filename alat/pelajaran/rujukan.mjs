@@ -96,7 +96,14 @@ export function kataDi(lokasi, { kata }) {
  * Apakah satu kata memenuhi syarat soal? true, false, atau null kalau datanya
  * tidak cukup jelas. Kata yang null tidak boleh dipakai di soal itu.
  */
-export function penuhi(syarat, k, { kelas }) {
+export function penuhi(syarat, k, r) {
+  // Syarat gabungan, misalnya "mudhari=kami".
+  const gabungan = r.syarat.syarat[syarat]?.bentuk;
+  if (gabungan) {
+    const hasil = gabungan.split(';').map((s) => penuhi(s, k, r));
+    return hasil.includes(false) ? false : hasil.includes(null) ? null : true;
+  }
+  const { kelas } = r;
   if (syarat === 'al') {
     if (kelas.get(k.lokasi).includes('DET')) return true;
     // ٱللَّه, ٱلَّذِينَ, dan sejenisnya: tampak berawalan ال, tetapi sumber tidak menandainya.

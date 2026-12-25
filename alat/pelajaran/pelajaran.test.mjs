@@ -4,6 +4,7 @@ import { periksaJalur, periksaKurikulum, periksaMateri, periksaPelajaran, periks
 import { Konteks } from './konteks.mjs';
 import { LATIHAN, periksaBabak } from './soal.mjs';
 import { bacaFolder, bacaJson, bacaRujukan, penuhi } from './rujukan.mjs';
+import { pecahBentuk } from './tashrif.mjs';
 
 const r = bacaRujukan();
 const salin = (o) => structuredClone(o);
@@ -271,4 +272,43 @@ test('jalur belajar dicocokkan dengan kurikulum dan berkas pelajaran', () => {
   assert.match(ubah((t) => { t.length = 1; }), /pelajaran 2\.2 tidak ada di jalur/);
   assert.match(ubah((_, p) => { p['2.3.json'].latihan = []; }), /2\.3 menutup sesi/);
   assert.match(ubah((_, p) => { p['2.2.json'].latihan = p['2.3.json'].latihan; }), /latihan 2\.2 tidak akan tampil/);
+});
+
+test('mesin tashrif', () => {
+  const babak = bacaJson('test/data/latihan/tashrif-desain.json').latihan[0];
+  const periksa = (ubah, sampai = '3.7') => {
+    const b = salin(babak);
+    ubah(b.soal[0], b);
+    const c = new Konteks(r, sampai);
+    periksaBabak(c, b, 'tashrif', LATIHAN);
+    return c.masalah.join('\n');
+  };
+  const pilihan = (i, lokasi) => (s) => { s.pilihan[i] = { lokasi, teks: r.kata.get(lokasi).teks }; };
+  // Papan Tashrif di desain bisa ditulis dengan format ini, mulai pelajaran 3.7.
+  assert.equal(periksa(() => {}), '');
+  assert.match(periksa(() => {}, '3.6'), /mudhari=kalian baru diajarkan di 3\.7/);
+  assert.match(periksa((s) => { s.jawab = 0; }), /أَعْبُدُ tidak memenuhi mudhari=kami[^]*نَعْبُدُ juga memenuhi/);
+  assert.match(periksa((s) => { s.syarat = 'waktu=mudhari'; }), /tidak menyebut pelaku/);
+  assert.match(periksa((s) => { s.alasan = 'Awalan {awal}.'; }), /isian \{awal\} tidak dikenal/);
+  assert.match(periksa(pilihan(0, '109:2:4')), /ada pilihan yang sama/);
+  assert.match(periksa(pilihan(0, '1:5:4')), /akarnya ع و ن/);
+  assert.match(periksa(pilihan(0, '109:4:3')), /bukan fi'il/);
+  assert.match(periksa(pilihan(0, '109:4:5')), /bukan mudhari seperti kuncinya/);
+  assert.match(periksa(pilihan(0, '43:45:13')), /majhul/);
+  assert.match(periksa(pilihan(0, '6:56:5')), /karena nashab/);
+  assert.match(periksa(pilihan(0, '10:18:1')), /menempel/); // وَيَعْبُدُونَ
+  assert.match(periksa(pilihan(0, '39:3:11')), /menempel/); // نَعْبُدُهُمْ
+  // تَعْبُدُ di 19:42 berarti "kamu", tetapi tulisannya sama dengan "dia perempuan".
+  assert.match(periksa((s) => { pilihan(0, '19:42:6')(s); s.syarat = 'mudhari=dia-pr'; }), /juga bisa berarti “dia perempuan”/);
+});
+
+test('bentuk dipecah menjadi awalan dan akhiran', () => {
+  const pecah = (lokasi) => {
+    const { teks, akar } = r.kata.get(lokasi);
+    return pecahBentuk(teks, akar);
+  };
+  assert.deepEqual(pecah('1:5:2'), { awalan: 'نَ', akhiran: 'ــُــ' });
+  assert.deepEqual(pecah('109:2:4'), { awalan: 'تَ', akhiran: 'ـُونَ' });
+  assert.deepEqual(pecah('95:4:2'), { awalan: '', akhiran: 'ـْـنَا' }); // خَلَقْنَا
+  assert.equal(pecah('7:23:1'), null); // قَالَا
 });
