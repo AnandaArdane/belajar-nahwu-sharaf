@@ -21,8 +21,8 @@ Acuannya [desain](https://claude.ai/artifact/DM5hVbBAB1bqVq5yeDhh1j), kanvas 390
 
 ## APK
 
-- Nan harus selalu bisa mengunduh APK terbaru dari [GitHub Releases](https://github.com/AnandaArdane/belajar-nahwu-sharaf/releases). APK dibuat otomatis di GitHub Actions setiap kali aplikasi di `main` berubah. Otomatisasinya dikerjakan di task P7. Sebelum P7 selesai, sesi yang mengubah tampilan melampirkan APK di threadnya.
-- Titik uji A7, B10, dan E15 mendapat rilis bernomor versi yang tidak ditimpa. Semuanya ditandai prarilis sampai rilis resmi di R5.
+- Nan harus selalu bisa mengunduh APK terbaru dari [GitHub Releases](https://github.com/AnandaArdane/belajar-nahwu-sharaf/releases). APK dibuat otomatis di GitHub Actions setiap kali aplikasi di `main` berubah. Caranya ada di `docs/rilis-apk.md`.
+- Titik uji A7, B10, dan E15 mendapat rilis bernomor versi yang tidak ditimpa. Caranya: naikkan `version` di `pubspec.yaml`. Semuanya ditandai prarilis sampai rilis resmi di R5.
 - Nomor build selalu naik, dan APK ditandatangani dengan kunci yang sama, supaya bisa dipasang di atas versi lama tanpa menghapus kemajuan. Kuncinya disimpan di GitHub Secrets, tidak pernah di repo.
 - Jangan menggabungkan perubahan yang membuat APK gagal dibuat.
 
