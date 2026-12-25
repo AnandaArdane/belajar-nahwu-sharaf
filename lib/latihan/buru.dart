@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../data/ayat.dart';
 import '../data/pelajaran.dart';
 import '../gaya/warna.dart';
+import '../komponen/garis_putus.dart';
 import '../komponen/kerangka_panel.dart';
 import '../komponen/teks_arab.dart';
 import 'latihan.dart';
@@ -306,7 +307,9 @@ class _Kata extends StatelessWidget {
       enabled: ketuk != null,
       selected: hasil != null,
       child: CustomPaint(
-        foregroundPainter: hasil == false ? const _GarisPutus() : null,
+        foregroundPainter: hasil == false
+            ? const GarisPutus(tebal: 3, lengkung: _lengkungBiasa)
+            : null,
         child: Material(
           color: latar,
           shape: bentuk,
@@ -343,45 +346,4 @@ class _Kata extends StatelessWidget {
       ),
     );
   }
-}
-
-/// Sama dengan `border: 3px dashed` di desain, untuk kata yang keliru.
-class _GarisPutus extends CustomPainter {
-  const _GarisPutus();
-
-  static const _tebal = 3.0;
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final kuas = Paint()
-      ..color = Warna.garisPudar
-      ..style = PaintingStyle.stroke
-      ..strokeWidth = _tebal;
-    final kotak = (Offset.zero & size).deflate(_tebal / 2);
-    const jari = Radius.circular(_lengkungBiasa - _tebal / 2);
-    // Dimulai dari ujung kiri sisi atas dan searah jarum jam, seperti peramban.
-    final tepi = Path()
-      ..moveTo(kotak.left + jari.x, kotak.top)
-      ..lineTo(kotak.right - jari.x, kotak.top)
-      ..arcToPoint(Offset(kotak.right, kotak.top + jari.y), radius: jari)
-      ..lineTo(kotak.right, kotak.bottom - jari.y)
-      ..arcToPoint(Offset(kotak.right - jari.x, kotak.bottom), radius: jari)
-      ..lineTo(kotak.left + jari.x, kotak.bottom)
-      ..arcToPoint(Offset(kotak.left, kotak.bottom - jari.y), radius: jari)
-      ..lineTo(kotak.left, kotak.top + jari.y)
-      ..arcToPoint(Offset(kotak.left + jari.x, kotak.top), radius: jari)
-      ..close();
-    for (final garis in tepi.computeMetrics()) {
-      // Panjang garisnya tetap. Jaraknya disesuaikan supaya ujungnya bertemu.
-      const panjang = _tebal * 2;
-      final langkah =
-          garis.length / (garis.length / (panjang + _tebal)).round();
-      for (var awal = 0.0; awal < garis.length - 1; awal += langkah) {
-        canvas.drawPath(garis.extractPath(awal, awal + panjang), kuas);
-      }
-    }
-  }
-
-  @override
-  bool shouldRepaint(_GarisPutus lama) => false;
 }

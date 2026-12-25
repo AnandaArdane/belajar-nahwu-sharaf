@@ -11,6 +11,7 @@ Status: tahap percobaan. Aplikasinya baru memuat pelajaran 2.2 dan 2.3.
 - `docs/acuan-desain.md`: gambar acuan tampilan dan cara membandingkannya dengan aplikasi
 - `docs/gaya-dasar.md`: warna, huruf, tombol, dan kartu yang dipakai semua layar
 - `docs/layar-penjelasan.md`: layar penjelasan dan cara membaca berkas pelajaran
+- `docs/beranda.md`: Beranda, jalur belajar, dan aturan kata yang menyala
 - `docs/sesi.md`: alur dari Beranda, penjelasan, cek paham, ringkasan, sampai latihan
 - `docs/kemajuan.md`: kemajuan belajar yang disimpan di ponsel
 - `docs/kerangka-latihan.md`: kerangka semua latihan dan cara menambah jenis baru

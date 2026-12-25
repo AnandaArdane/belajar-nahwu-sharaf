@@ -20,5 +20,15 @@
     { "x": 20, "y": 553, "lebar": 222, "tinggi": 23, "alasan": "Alif kecil tanpa tatweel di desain, dan lebar katanya menggeser sisa baris" }
   ],
   "Buru": [{ "x": 20, "y": 118, "lebar": 180, "tinggi": 22, "alasan": "Nama surah ditulis Al-Fatihah di papan ini, sedangkan aplikasi memakai al-Fatihah seperti papan lain" }],
-  "JawabBuru": [{ "x": 20, "y": 118, "lebar": 180, "tinggi": 22, "alasan": "Nama surah ditulis Al-Fatihah di papan ini, sedangkan aplikasi memakai al-Fatihah seperti papan lain" }]
+  "JawabBuru": [{ "x": 20, "y": 118, "lebar": 180, "tinggi": 22, "alasan": "Nama surah ditulis Al-Fatihah di papan ini, sedangkan aplikasi memakai al-Fatihah seperti papan lain" }],
+  "Main": [
+    { "x": 186, "y": 102, "lebar": 24, "tinggi": 16, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
+    { "x": 20, "y": 142, "lebar": 350, "tinggi": 44, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
+    { "x": 330, "y": 194, "lebar": 28, "tinggi": 18, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }
+  ],
+  "Selesai": [
+    { "x": 186, "y": 143, "lebar": 24, "tinggi": 16, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
+    { "x": 20, "y": 187, "lebar": 350, "tinggi": 44, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
+    { "x": 330, "y": 245, "lebar": 28, "tinggi": 18, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }
+  ]
 }

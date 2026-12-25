@@ -64,6 +64,7 @@ export function bacaRujukan() {
     istilah: bacaJson('data/materi/istilah.json'),
     syarat: bacaJson('data/materi/syarat.json'),
     surah: bacaJson('data/materi/surah.json'),
+    jalur: bacaJson('data/materi/jalur.json'),
   };
 }
 

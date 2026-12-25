@@ -140,6 +140,47 @@ export function periksaMateri(r) {
   return c.masalah;
 }
 
+/**
+ * Jalur belajar harus memuat semua pelajaran setiap tahapnya, berurutan. Latihan
+ * satu sesi hanya ada di pelajaran terakhirnya.
+ */
+export function periksaJalur(j, pelajaran, r) {
+  if (j?.format !== FORMAT) return [`format ${j?.format} tidak dikenal, seharusnya ${FORMAT}`];
+  const c = new Konteks(r, r.kurikulum.pelajaran.at(-1).id);
+  return jalankan(c, () => {
+    if (!c.bidang(j, 'jalur', ['format', 'tahap']) || !c.daftar(j.tahap, 'tahap')) return;
+    j.tahap.forEach((t, i) => {
+      const di = `tahap[${i}]`;
+      if (!c.bidang(t, di, ['nomor', 'nama', 'isi', 'sesi'], ['warna']) || !c.daftar(t.sesi, `${di}.sesi`)) return;
+      const rencana = r.kurikulum.tahap[i];
+      if (t.nomor !== rencana?.no) return c.catat(di, `nomornya harus ${rencana?.no}`);
+      c.teks(t.nama, `${di}.nama`, { maks: BATAS.pilihan });
+      c.teks(t.isi, `${di}.isi`, { maks: BATAS.jalur });
+      if (!rapikanIstilah(rencana.nama).startsWith(rapikanIstilah(t.nama))) c.catat(`${di}.nama`, `berbeda dari kurikulum (${rencana.nama})`);
+      if (t.warna !== undefined && !WARNA.includes(t.warna)) c.catat(`${di}.warna`, `${t.warna} tidak dikenal`);
+      t.sesi.forEach((s, n) => {
+        const d = `${di}.sesi[${n}]`;
+        if (!c.bidang(s, d, ['judul', 'pelajaran']) || !c.daftar(s.pelajaran, `${d}.pelajaran`)) return;
+        c.teks(s.judul, `${d}.judul`, { maks: BATAS.jalur });
+        for (const id of s.pelajaran) {
+          const p = pelajaran[`${id}.json`];
+          const terakhir = id === s.pelajaran.at(-1);
+          if (p && terakhir !== p.latihan?.length > 0) {
+            c.catat(d, terakhir ? `${id} menutup sesi, jadi harus punya latihan` : `latihan ${id} tidak akan tampil, pindahkan ke ${s.pelajaran.at(-1)}`);
+          }
+        }
+      });
+      const isi = t.sesi.flatMap((s) => s.pelajaran).join(' ');
+      const seharusnya = r.kurikulum.pelajaran.filter((p) => p.tahap === t.nomor).map((p) => p.id).join(' ');
+      if (isi !== seharusnya) c.catat(di, `pelajarannya harus ${seharusnya}`);
+    });
+    for (const n of Object.keys(pelajaran)) {
+      const id = n.replace('.json', '');
+      if (!j.tahap.some((t) => t.sesi.some((s) => s.pelajaran.includes(id)))) c.catat('tahap', `pelajaran ${id} tidak ada di jalur`);
+    }
+  });
+}
+
 /** Contoh di kurikulum harus sama persis dengan ayatnya, dengan atau tanpa tanda waqaf. */
 export function periksaKurikulum(r) {
   const masalah = [];
@@ -169,6 +210,7 @@ export function periksaSemua(r, pelajaran, penutup) {
       ...(n === `tahap-${p?.tahap}.json` ? [] : [`data/penutup/${n} namanya harus sama dengan tahapnya`]),
       ...beri(`data/penutup/${n}`, periksaPenutup(p, r)),
     ]),
+    ...beri('data/materi/jalur.json', periksaJalur(r.jalur, pelajaran, r)),
   ];
 }
 
