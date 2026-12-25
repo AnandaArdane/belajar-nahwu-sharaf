@@ -20,6 +20,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences_platform_interface/in_memory_shared_preferences_async.dart';
 import 'package:shared_preferences_platform_interface/shared_preferences_async_platform_interface.dart';
 
+import 'materi_uji.dart';
 import 'muat_huruf.dart';
 
 void main() {
@@ -314,7 +315,13 @@ void main() {
       await kemajuan.catatLulus('2.2');
       // Kata yang berawalan ال dan artinya belum diajarkan: ٱلدِّينِ sampai ٱلضَّآلِّينَ.
       expect(surah.menyala(kemajuan), {12, 18, 19, 25, 28});
-      expect(surah.dari(isi.jalur.sesi.first), {12, 18, 19, 25, 28});
+      expect(surah.dari(hanyaSesi(isi, '2.2').jalur.sesi.single), {
+        12,
+        18,
+        19,
+        25,
+        28,
+      });
     });
 
     test('surah berikutnya muncul setelah semuanya menyala', () async {

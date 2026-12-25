@@ -14,7 +14,7 @@ import 'package:material_ui/material_ui.dart';
 import 'materi_uji.dart';
 import 'muat_huruf.dart';
 
-const _contoh11 = 'alat/pelajaran/uji/1.1.json';
+const _contoh11 = 'data/pelajaran/1.1.json';
 
 void main() {
   setUpAll(muatHuruf);

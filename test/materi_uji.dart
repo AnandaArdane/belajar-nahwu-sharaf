@@ -1,7 +1,9 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:belajar_nahwu_sharaf/data/jalur.dart';
 import 'package:belajar_nahwu_sharaf/data/pelajaran.dart';
+import 'package:belajar_nahwu_sharaf/data/pemuat.dart';
 
 Json bacaJson(String berkas) => jsonDecode(File(berkas).readAsStringSync());
 
@@ -24,3 +26,27 @@ Materi materiUji() {
     ],
   );
 }
+
+/// Isi aplikasi seandainya hanya sesi yang memuat [pelajaran] yang berkasnya
+/// ada, supaya tesnya tidak berubah saat pelajaran lain ditambah.
+Isi hanyaSesi(Isi isi, String pelajaran) => (
+  jalur: Jalur([
+    for (final t in isi.jalur.tahap)
+      TahapJalur(
+        nomor: t.nomor,
+        nama: t.nama,
+        isi: t.isi,
+        jenis: t.jenis,
+        sesi: [
+          for (final s in t.sesi)
+            SesiJalur(
+              s.judul,
+              (s.sesi?.pelajaran.any((p) => p.id == pelajaran) ?? false)
+                  ? s.sesi
+                  : null,
+            ),
+        ],
+      ),
+  ]),
+  surah: isi.surah,
+);

@@ -56,7 +56,7 @@ void main() {
       ('2.2', (ke: 1, dari: 5), ['Belajar', 'BAl2', 'BAl3']),
       ('2.3', (ke: 3, dari: 5), ['JelasTanwin', 'BTanwin2', 'BTanwin3']),
       (
-        'alat/pelajaran/uji/1.1.json',
+        'data/pelajaran/1.1.json',
         (ke: 1, dari: 2),
         ['P11Jelas', 'P11Jelas2', 'P11Jelas3'],
       ),

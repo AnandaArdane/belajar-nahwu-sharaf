@@ -12,7 +12,7 @@ Satu pelajaran satu berkas, namanya sama dengan id di kurikulum. Menambah pelaja
 | `data/materi/menyala.json` | Pelajaran yang menyalakan setiap kata surah di Beranda. Disusun otomatis oleh `alat/menyala` |
 | `data/materi/surah.json` | Nama 114 surah untuk menampilkan letak ayat |
 
-Semua berkas punya `"format": 1`. Contoh lengkapnya: [2.2](2.2.json), [2.3](2.3.json), dan contoh uji [1.1](../../alat/pelajaran/uji/1.1.json) serta [penutup Tahap 1](../../alat/pelajaran/uji/tahap-1.json). Kedua contoh uji belum menjadi isi aplikasi.
+Semua berkas punya `"format": 1`. Contoh lengkapnya: [1.1](1.1.json) untuk pelajaran tentang arti kata, dan [2.2](2.2.json) serta [2.3](2.3.json) untuk satu sesi berisi dua pelajaran.
 
 ## Memeriksa
 
@@ -21,6 +21,8 @@ cd alat/pelajaran
 npm run periksa
 npm test
 ```
+
+Pelajaran Tahap 1 juga dimainkan dari awal sampai selesai oleh `flutter test test/pelajaran_test.dart`, di layar biasa dan layar kecil.
 
 Berkas ditolak kalau:
 
@@ -59,6 +61,7 @@ Yang tetap perlu dibaca manusia: kebenaran penjelasan kaidah, `rujukan`, dan art
 - `lokasi` adalah `surah:ayat:kata`, atau `surah:ayat:kata-kata` untuk frasa. `teks` disalin dari `data/olahan/kata.tsv`, bukan diketik, karena urutan harakatnya harus sama.
 - `kosakata` adalah id di [`data/kosakata`](../kosakata/README.md). Tulisan, arti, dan letaknya diambil dari sana.
 - `bagian` memotong tulisannya, dan `tandai` menyebut nomor bagian yang diwarnai, mulai dari 0.
+- Jangan menulis dua kata Arab yang hanya dipisah koma di dalam kalimat, karena urutannya tampak terbalik di layar.
 - `ayat` di latihan ditulis per kata: `{ "lokasi": "1:2", "kata": [...] }`. Tanda waqaf ikut di kata sebelumnya, dipisah spasi.
 
 ### Kalimat
