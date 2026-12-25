@@ -10,6 +10,7 @@
 
 - **Lulus** setelah `syaratLulus` (2) jawaban benar berturut-turut. Jawaban keliru dan "Saya belum yakin" mengembalikan hitungan ke nol. Setelah soal terakhir, soalnya kembali ke awal sampai lulus. Tidak ada tombol lewati.
 - **Yang membuka layar** mengisi `bagian`, `bacaLagi`, `lanjut`, dan tulisan tombolnya (`namaLanjut`), karena bagian berikutnya bisa pelajaran lain, ringkasan, atau latihan.
+- **Kemajuan.** `lulus` dipanggil begitu lulus, untuk [disimpan](kemajuan.md).
 - **"Tandai"** hanya tampil kalau `tandai` diisi. Lembarnya dibuat di task B9.
 - **Jenis baru.** Daftarkan pembacanya di `_jenis`, lalu tampilannya di `LayarCekPaham`. Pemeriksanya didaftarkan di `CEK` di `alat/pelajaran/soal.mjs`.
 - **Font pilihan.** Kalau ada satu saja pilihan bertanwin dhammah, semua pilihan di cek paham itu memakai Baloo Bhaijaan 2 seperti di desain. Dengan begitu bentuk hurufnya tidak membocorkan jawaban.

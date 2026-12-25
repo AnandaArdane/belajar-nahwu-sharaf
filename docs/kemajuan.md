@@ -1,0 +1,43 @@
+# Kemajuan belajar
+
+`Kemajuan` di `lib/data/kemajuan.dart` menyimpan hasil belajar di ponsel, menurut id pelajaran. Tidak ada akun, server, atau izin internet.
+
+```dart
+final kemajuan = await Kemajuan.buka(); // sekali, saat aplikasi dibuka
+kemajuan.sudahLulus('2.2');
+await kemajuan.catatLulus('2.2');
+await kemajuan.catatLatihan('2.2', keliru);
+```
+
+- **Lulus** dicatat dari `LayarCekPaham.lulus`, yang dipanggil begitu dua jawaban benar tercapai. Jadi kemajuannya aman walaupun aplikasi ditutup sebelum tombol lanjut diketuk. Mengulang pelajaran tidak mengganti waktu lulusnya.
+- **Latihan** dicatat dari `selesai` di `LayarLatihan` (A5). Yang disimpan hasil terakhir: waktunya dan id soal yang pernah keliru, untuk jadwal ulang (C13).
+- **Tidak disimpan:** langkah penjelasan yang sedang dibaca, dan cek paham atau latihan yang belum selesai. Bagian itu dimulai dari awal lagi.
+- `Kemajuan` adalah `ChangeNotifier`, jadi layar bisa ikut berubah saat ada hasil baru.
+
+## Bentuk simpanan
+
+Satu teks JSON di `shared_preferences`, dengan kunci `kemajuan`:
+
+```json
+{
+  "format": 1,
+  "pelajaran": {
+    "2.2": {
+      "lulus": "2026-12-25T07:00:00.000Z",
+      "latihan": { "waktu": "2026-12-25T07:10:00.000Z", "keliru": ["ketuk-1"] }
+    }
+  }
+}
+```
+
+- Bidang baru boleh ditambah tanpa menaikkan `format`. Pelajaran dan bidang yang tidak dikenal tetap disimpan.
+- Kalau arti bidang yang sudah ada berubah, naikkan `formatKemajuan` dan ubah simpanan lama saat dibaca. Kalau tidak, kemajuan pengguna dianggap tidak terbaca.
+- Simpanan yang tidak terbaca dipindah ke kunci `kemajuan-rusak`, lalu aplikasi mulai dari kosong.
+
+## Mencobanya di ponsel
+
+```sh
+flutter run -t test/uji_cek_paham.dart
+```
+
+Luluskan cek paham 2.2, tutup aplikasinya, lalu buka lagi. Yang terbuka penjelasan 2.3.

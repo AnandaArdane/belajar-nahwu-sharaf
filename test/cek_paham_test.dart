@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:belajar_nahwu_sharaf/data/cek_paham.dart';
+import 'package:belajar_nahwu_sharaf/data/kemajuan.dart';
 import 'package:belajar_nahwu_sharaf/data/pelajaran.dart';
 import 'package:belajar_nahwu_sharaf/data/pemuat.dart';
 import 'package:belajar_nahwu_sharaf/gaya/tema.dart';
@@ -14,6 +15,8 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences_platform_interface/in_memory_shared_preferences_async.dart';
+import 'package:shared_preferences_platform_interface/shared_preferences_async_platform_interface.dart';
 
 import 'muat_huruf.dart';
 import 'uji_cek_paham.dart';
@@ -22,6 +25,10 @@ const _contoh11 = 'alat/pelajaran/uji/1.1.json';
 
 void main() {
   setUpAll(muatHuruf);
+  setUp(
+    () => SharedPreferencesAsyncPlatform.instance =
+        InMemorySharedPreferencesAsync.empty(),
+  );
 
   final pemuat = Pemuat(rootBundle);
 
@@ -181,7 +188,7 @@ void main() {
     (tester) async {
       aturLayar(tester);
       final semua = [await baca(tester, '2.2'), await baca(tester, '2.3')];
-      await tester.pumpWidget(AlurUji(semua));
+      await tester.pumpWidget(AlurUji(semua, await Kemajuan.buka()));
       await tester.pumpAndSettle();
       await tombol(tester, 'Langsung cek');
       expect(find.byType(LayarCekPaham), findsOneWidget);
@@ -196,6 +203,31 @@ void main() {
       expect(find.text(semua[1].langkah.first.judul), findsOneWidget);
     },
   );
+
+  testWidgets('lulus tersimpan sebelum tombol lanjut diketuk', (tester) async {
+    aturLayar(tester);
+    final semua = [await baca(tester, '2.2'), await baca(tester, '2.3')];
+    // Setiap kali dibuka, kemajuannya dibaca lagi dari simpanan.
+    Future<void> bukaAplikasi() async {
+      await tester.pumpWidget(
+        AlurUji(semua, await Kemajuan.buka(), key: UniqueKey()),
+      );
+      await tester.pumpAndSettle();
+    }
+
+    await bukaAplikasi();
+    await tombol(tester, 'Langsung cek');
+    await pilih(tester, semua[0].cek.soal[0].jawab);
+    await bukaAplikasi();
+    expect(find.text(semua[0].langkah.first.judul), findsOneWidget);
+
+    await tombol(tester, 'Langsung cek');
+    await pilih(tester, semua[0].cek.soal[0].jawab);
+    await tombol(tester, 'Soal lain');
+    await pilih(tester, semua[0].cek.soal[1].jawab);
+    await bukaAplikasi();
+    expect(find.text(semua[1].langkah.first.judul), findsOneWidget);
+  });
 
   testWidgets('keliru dan belum yakin mengulang hitungan dari nol', (
     tester,

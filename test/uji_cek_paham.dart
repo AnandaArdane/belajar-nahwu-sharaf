@@ -1,3 +1,6 @@
+import 'dart:math';
+
+import 'package:belajar_nahwu_sharaf/data/kemajuan.dart';
 import 'package:belajar_nahwu_sharaf/data/pelajaran.dart';
 import 'package:belajar_nahwu_sharaf/data/pemuat.dart';
 import 'package:belajar_nahwu_sharaf/gaya/tema.dart';
@@ -7,7 +10,8 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// Penjelasan lalu cek paham untuk semua pelajaran di `data/`, berurutan.
-/// Silang kembali ke pelajaran pertama.
+/// Silang kembali ke pelajaran pertama. Kalau aplikasi ditutup lalu dibuka
+/// lagi, mulainya dari pelajaran pertama yang belum lulus.
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final pemuat = Pemuat(rootBundle);
@@ -15,22 +19,27 @@ Future<void> main() async {
     AlurUji([
       for (final id in await pemuat.daftarPelajaran())
         await pemuat.pelajaran(id),
-    ]),
+    ], await Kemajuan.buka()),
   );
 }
 
 /// Hanya untuk mencoba. Alur yang sebenarnya disambungkan di task A7.
 class AlurUji extends StatefulWidget {
-  const AlurUji(this.semua, {super.key});
+  const AlurUji(this.semua, this.kemajuan, {super.key});
 
   final List<Pelajaran> semua;
+  final Kemajuan kemajuan;
 
   @override
   State<AlurUji> createState() => _AlurUjiState();
 }
 
 class _AlurUjiState extends State<AlurUji> {
-  int _ke = 0;
+  /// Kalau semuanya sudah lulus, dari awal lagi.
+  late int _ke = max(
+    0,
+    widget.semua.indexWhere((p) => !widget.kemajuan.sudahLulus(p.id)),
+  );
   bool _cek = false;
 
   void _buka(int ke, {bool cek = false}) => setState(() {
@@ -53,6 +62,7 @@ class _AlurUjiState extends State<AlurUji> {
               keluar: () => _buka(0),
               bacaLagi: () => _buka(_ke),
               namaLanjut: terakhir ? 'Ulangi dari awal' : 'Lanjut',
+              lulus: () => widget.kemajuan.catatLulus(semua[_ke].id),
               lanjut: () => _buka(terakhir ? 0 : _ke + 1),
             )
           : LayarPenjelasan(

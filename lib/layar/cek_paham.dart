@@ -25,6 +25,7 @@ class LayarCekPaham extends StatefulWidget {
     required this.bacaLagi,
     required this.namaLanjut,
     required this.lanjut,
+    this.lulus,
     this.tandai,
   });
 
@@ -40,6 +41,10 @@ class LayarCekPaham extends StatefulWidget {
 
   /// Membuka bagian berikutnya. Hanya bisa diketuk setelah lulus.
   final VoidCallback lanjut;
+
+  /// Dipanggil begitu lulus, sebelum tombol lanjut diketuk, supaya kemajuannya
+  /// tersimpan walaupun aplikasi langsung ditutup.
+  final VoidCallback? lulus;
 
   /// Menandai soal yang meragukan. Kalau kosong, tombolnya tidak ada.
   final void Function(String idSoal)? tandai;
@@ -71,6 +76,7 @@ class _LayarCekPahamState extends State<LayarCekPaham> {
       };
       _runtut = _jawaban == _Jawaban.benar ? _runtut + 1 : 0;
     });
+    if (_lulus) widget.lulus?.call();
   }
 
   void _soalLain() => setState(() {

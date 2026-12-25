@@ -1,0 +1,89 @@
+import 'dart:convert';
+
+import 'package:belajar_nahwu_sharaf/data/kemajuan.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:shared_preferences_platform_interface/in_memory_shared_preferences_async.dart';
+import 'package:shared_preferences_platform_interface/shared_preferences_async_platform_interface.dart';
+
+void main() {
+  setUp(
+    () => SharedPreferencesAsyncPlatform.instance =
+        InMemorySharedPreferencesAsync.empty(),
+  );
+
+  Future<String?> isi(String kunci) =>
+      SharedPreferencesAsync().getString(kunci);
+
+  test('kosong saat pertama dibuka', () async {
+    final kemajuan = await Kemajuan.buka();
+    expect(kemajuan.sudahLulus('2.2'), isFalse);
+    expect(kemajuan.pelajaran('2.2').latihan, isNull);
+    expect(kemajuan.pelajaran('2.2').keliru, isEmpty);
+  });
+
+  test('lulus dan hasil latihan terbaca lagi setelah dibuka ulang', () async {
+    final awal = await Kemajuan.buka();
+    var kabar = 0;
+    awal.addListener(() => kabar++);
+    await awal.catatLulus('2.2');
+    await awal.catatLatihan('2.2', {'ketuk-1', 'buru-3'});
+    expect(kabar, 2);
+
+    final lagi = await Kemajuan.buka();
+    expect(lagi.sudahLulus('2.2'), isTrue);
+    expect(lagi.sudahLulus('2.3'), isFalse);
+    expect(lagi.pelajaran('2.2').latihan, awal.pelajaran('2.2').latihan);
+    expect(lagi.pelajaran('2.2').keliru, {'ketuk-1', 'buru-3'});
+  });
+
+  test('mengulang pelajaran tidak mengganti waktu lulus', () async {
+    const teks =
+        '{"format":1,"pelajaran":{"2.2":{"lulus":"2026-12-25T07:00:00.000Z"}}}';
+    await SharedPreferencesAsync().setString('kemajuan', teks);
+    final kemajuan = await Kemajuan.buka();
+    await kemajuan.catatLulus('2.2');
+    expect(kemajuan.pelajaran('2.2').lulus, DateTime.utc(2026, 12, 25, 7));
+    expect(await isi('kemajuan'), teks);
+  });
+
+  test('latihan yang diulang menyimpan hasil terakhir', () async {
+    final kemajuan = await Kemajuan.buka();
+    await kemajuan.catatLatihan('2.2', {'ketuk-1'});
+    await kemajuan.catatLatihan('2.2', {});
+    expect((await Kemajuan.buka()).pelajaran('2.2').keliru, isEmpty);
+  });
+
+  test('pelajaran dan bidang yang belum dikenal tidak hilang', () async {
+    await SharedPreferencesAsync().setString(
+      'kemajuan',
+      '{"format":1,"pelajaran":{"9.9":{"lulus":"2026-12-25T07:00:00.000Z",'
+          '"baru":1}}}',
+    );
+    final kemajuan = await Kemajuan.buka();
+    await kemajuan.catatLatihan('9.9', {});
+    await kemajuan.catatLulus('2.2');
+    final Map pelajaran = jsonDecode((await isi('kemajuan'))!)['pelajaran'];
+    expect(pelajaran.keys, ['9.9', '2.2']);
+    expect(pelajaran['9.9']['baru'], 1);
+    expect(kemajuan.sudahLulus('9.9'), isTrue);
+  });
+
+  for (final rusak in [
+    'bukan json',
+    '{"format":2,"pelajaran":{}}',
+    '{"format":1}',
+    '{"format":1,"pelajaran":{"2.2":true}}',
+    '{"format":1,"pelajaran":{"2.2":{"lulus":"kemarin"}}}',
+    '{"format":1,"pelajaran":{"2.2":{"latihan":{"keliru":[1]}}}}',
+  ]) {
+    test('simpanan yang tidak terbaca disisihkan: $rusak', () async {
+      await SharedPreferencesAsync().setString('kemajuan', rusak);
+      final kemajuan = await Kemajuan.buka();
+      expect(kemajuan.sudahLulus('2.2'), isFalse);
+      await kemajuan.catatLulus('2.2');
+      expect(await isi('kemajuan-rusak'), rusak);
+      expect((await Kemajuan.buka()).sudahLulus('2.2'), isTrue);
+    });
+  }
+}
