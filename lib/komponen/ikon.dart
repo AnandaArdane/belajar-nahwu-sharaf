@@ -11,6 +11,16 @@ enum GambarIkon {
   silang([
     [Offset(6, 6), Offset(18, 18)],
     [Offset(18, 6), Offset(6, 18)],
+  ]),
+  bendera([
+    [
+      Offset(6, 21),
+      Offset(6, 4),
+      Offset(17, 4),
+      Offset(15, 8),
+      Offset(17, 12),
+      Offset(6, 12),
+    ],
   ]);
 
   const GambarIkon(this.garis);
