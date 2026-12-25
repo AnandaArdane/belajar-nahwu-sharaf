@@ -43,6 +43,10 @@ class Materi {
   Json kosakata(String id) =>
       _kosakata[id] ?? (throw FormatException('Kosakata $id tidak ada'));
 
+  /// Id semua kosakata, dan pelajaran yang mengajarkannya.
+  Map<String, String> get pelajaranKosakata =>
+      _kosakata.map((id, k) => MapEntry(id, k['pelajaran']));
+
   /// Ringkasan istilah, dilihat dari [pelajaran] yang sedang dibuka.
   Istilah istilah(String id, {required String pelajaran}) =>
       switch (_istilah[id]) {
