@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'gaya/tema.dart';
+
 void main() {
   runApp(const BelajarApp());
 }
@@ -11,9 +13,10 @@ class BelajarApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
+    return MaterialApp(
       title: nama,
-      home: Scaffold(body: Center(child: Text(nama))),
+      theme: temaAplikasi,
+      home: const Scaffold(body: Center(child: Text(nama))),
     );
   }
 }

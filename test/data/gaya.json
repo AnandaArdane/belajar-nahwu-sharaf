@@ -1,0 +1,64 @@
+{
+  "kartu": [
+    {
+      "warna": "netral",
+      "bagian": [
+        "قَلْب"
+      ],
+      "tandai": [],
+      "sumber": "Qaf ayat 37"
+    },
+    {
+      "warna": "isim",
+      "bagian": [
+        "ٱلْ",
+        "بَيْتِ"
+      ],
+      "tandai": [
+        0
+      ],
+      "sumber": "Quraisy ayat 3"
+    },
+    {
+      "warna": "fiil",
+      "bagian": [
+        "سَ",
+        "يَصْلَىٰ"
+      ],
+      "tandai": [
+        0
+      ],
+      "sumber": "al-Masad ayat 3"
+    },
+    {
+      "warna": "huruf",
+      "bagian": [
+        "مِنْ"
+      ],
+      "tandai": [
+        0
+      ],
+      "sumber": "Huruf"
+    }
+  ],
+  "pilihan": [
+    {
+      "keadaan": "biasa",
+      "teks": "pena"
+    },
+    {
+      "keadaan": "dipilih",
+      "teks": "cobaan"
+    },
+    {
+      "keadaan": "benar",
+      "teks": "hati",
+      "label": "Benar"
+    },
+    {
+      "keadaan": "keliru",
+      "teks": "ilmu",
+      "label": "Bukan"
+    }
+  ]
+}

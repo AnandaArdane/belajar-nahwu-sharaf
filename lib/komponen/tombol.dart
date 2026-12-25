@@ -1,0 +1,149 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../gaya/huruf.dart';
+import '../gaya/warna.dart';
+import 'ikon.dart';
+
+enum GayaTombol {
+  /// Langkah berikutnya di bagian yang sama.
+  utama(Warna.ungu, Warna.latar),
+
+  /// Membuka bagian baru, misalnya "Saya paham, cek sekarang".
+  maju(Warna.kuning, Warna.ungu),
+
+  /// Pilihan kedua di samping tombol lain.
+  garis(Warna.latar, Warna.ungu, BorderSide(color: Warna.ungu, width: 2));
+
+  const GayaTombol(this.latar, this.tulisan, [this.tepi = BorderSide.none]);
+
+  final Color latar;
+  final Color tulisan;
+  final BorderSide tepi;
+}
+
+const _tinggi = 56.0;
+const _lengkung = RoundedRectangleBorder(
+  borderRadius: BorderRadius.all(Radius.circular(16)),
+);
+const _redup = 0.4;
+
+/// Tombol selebar tempatnya. Tanpa [ketuk], tombolnya redup dan tidak bisa ditekan.
+class Tombol extends StatelessWidget {
+  const Tombol(
+    this.teks, {
+    super.key,
+    required this.ketuk,
+    this.gaya = GayaTombol.utama,
+    this.panah = false,
+  });
+
+  final String teks;
+  final VoidCallback? ketuk;
+  final GayaTombol gaya;
+  final bool panah;
+
+  @override
+  Widget build(BuildContext context) {
+    final tulisan = Text(teks, textAlign: TextAlign.center);
+    return Opacity(
+      opacity: ketuk == null ? _redup : 1,
+      child: TextButton(
+        onPressed: ketuk,
+        style: _gayaDasar(gaya).copyWith(
+          minimumSize: const WidgetStatePropertyAll(
+            Size(double.infinity, _tinggi),
+          ),
+          padding: const WidgetStatePropertyAll(
+            EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+          ),
+        ),
+        child: !panah
+            ? tulisan
+            : Row(
+                mainAxisSize: MainAxisSize.min,
+                spacing: 8,
+                children: [
+                  Flexible(child: tulisan),
+                  const Ikon(GambarIkon.panahKanan, ukuran: 20),
+                ],
+              ),
+      ),
+    );
+  }
+}
+
+/// Tombol kotak berisi ikon saja. [nama] dibacakan pembaca layar.
+class TombolIkon extends StatelessWidget {
+  const TombolIkon(
+    this.gambar, {
+    super.key,
+    required this.nama,
+    required this.ketuk,
+  });
+
+  final GambarIkon gambar;
+  final String nama;
+  final VoidCallback? ketuk;
+
+  @override
+  Widget build(BuildContext context) {
+    return Opacity(
+      opacity: ketuk == null ? _redup : 1,
+      child: TextButton(
+        onPressed: ketuk,
+        style: _gayaDasar(GayaTombol.garis).copyWith(
+          fixedSize: const WidgetStatePropertyAll(Size.square(_tinggi)),
+          minimumSize: const WidgetStatePropertyAll(Size.square(_tinggi)),
+          padding: const WidgetStatePropertyAll(EdgeInsets.zero),
+        ),
+        child: Semantics(label: nama, child: Ikon(gambar)),
+      ),
+    );
+  }
+}
+
+/// Tulisan bergaris bawah yang bisa diketuk, misalnya "Baca lagi" di atas layar.
+class TombolTeks extends StatelessWidget {
+  const TombolTeks(this.teks, {super.key, required this.ketuk});
+
+  final String teks;
+  final VoidCallback? ketuk;
+
+  @override
+  Widget build(BuildContext context) {
+    return Opacity(
+      opacity: ketuk == null ? _redup : 1,
+      child: TextButton(
+        onPressed: ketuk,
+        style: _gayaDasar(GayaTombol.garis).copyWith(
+          backgroundColor: const WidgetStatePropertyAll(Colors.transparent),
+          side: const WidgetStatePropertyAll(BorderSide.none),
+          textStyle: const WidgetStatePropertyAll(Huruf.kecil),
+          minimumSize: const WidgetStatePropertyAll(Size(0, 48)),
+          padding: const WidgetStatePropertyAll(EdgeInsets.zero),
+        ),
+        // Garis bawah bawaan Flutter menempel di huruf, sedangkan di desain berjarak 4.
+        child: DecoratedBox(
+          decoration: const BoxDecoration(
+            border: Border(bottom: BorderSide(color: Warna.ungu)),
+          ),
+          child: Text(teks),
+        ),
+      ),
+    );
+  }
+}
+
+ButtonStyle _gayaDasar(GayaTombol gaya) => TextButton.styleFrom(
+  backgroundColor: gaya.latar,
+  foregroundColor: gaya.tulisan,
+  disabledBackgroundColor: gaya.latar,
+  disabledForegroundColor: gaya.tulisan,
+  iconColor: gaya.tulisan,
+  disabledIconColor: gaya.tulisan,
+  side: gaya.tepi,
+  shape: _lengkung,
+  textStyle: Huruf.tombol,
+  tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+  visualDensity: VisualDensity.standard,
+);
