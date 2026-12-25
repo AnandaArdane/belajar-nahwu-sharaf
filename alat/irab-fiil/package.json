@@ -1,0 +1,11 @@
+{
+  "name": "irab-fiil",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "susun": "node susun.mjs",
+    "periksa": "node periksa.mjs",
+    "test": "node --test"
+  }
+}
