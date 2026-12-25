@@ -43,6 +43,7 @@ jobs:
             (
               cd "$folder" || exit 1
               if [ -f package-lock.json ]; then npm ci --no-audit --no-fund || exit 1; fi
+              npm run periksa --if-present || exit 1
               npm test
             ) || { echo "::error::Tes di $folder gagal"; gagal=1; }
           done
