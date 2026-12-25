@@ -1,10 +1,12 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../data/pelajaran.dart';
+import '../data/tanda.dart';
 import '../gaya/huruf.dart';
 import '../gaya/warna.dart';
 import 'ikon.dart';
 import 'kalimat.dart';
+import 'lembar_tandai.dart';
 
 /// Petunjuk sebelum soal dijawab, lalu penjelasan setelahnya.
 class UmpanBalik extends StatelessWidget {
@@ -28,7 +30,7 @@ class UmpanBalik extends StatelessWidget {
   final List<PotonganKalimat>? kalimat;
 
   /// Menandai soal yang meragukan. Tombolnya hanya ada kalau ini diisi.
-  final VoidCallback? tandai;
+  final SoalDitandai? tandai;
 
   @override
   Widget build(BuildContext context) {
@@ -43,7 +45,7 @@ class UmpanBalik extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 Padding(
-                  padding: EdgeInsets.only(right: tandai == null ? 0 : 84),
+                  padding: EdgeInsets.only(right: tandai == null ? 0 : 106),
                   child: Text(judul, style: Huruf.judulKecil),
                 ),
                 const SizedBox(height: 4),
@@ -56,18 +58,19 @@ class UmpanBalik extends StatelessWidget {
             ),
           ),
         ),
-        if (tandai case final ketuk?)
+        if (tandai case final soal?)
           // Lebih tinggi dari judulnya supaya mudah diketuk.
-          Positioned(top: 10, right: 0, child: TombolTandai(ketuk: ketuk)),
+          Positioned(top: 10, right: 0, child: TombolTandai(soal)),
       ],
     );
   }
 }
 
+/// Membuka lembar tandai. Tulisannya "Ditandai" kalau soalnya sudah di daftar.
 class TombolTandai extends StatelessWidget {
-  const TombolTandai({super.key, required this.ketuk, this.jarakKanan = 22});
+  const TombolTandai(this.soal, {super.key, this.jarakKanan = 22});
 
-  final VoidCallback ketuk;
+  final SoalDitandai soal;
 
   /// Bagian yang bisa diketuk di kanan tulisannya.
   final double jarakKanan;
@@ -80,22 +83,28 @@ class TombolTandai extends StatelessWidget {
         button: true,
         child: GestureDetector(
           behavior: HitTestBehavior.opaque,
-          onTap: ketuk,
+          onTap: () => bukaLembarTandai(context, soal),
           child: Padding(
             padding: EdgeInsets.fromLTRB(12, 0, jarakKanan, 0),
-            child: const SizedBox(
+            child: SizedBox(
               height: 45,
               child: Row(
                 mainAxisSize: MainAxisSize.min,
                 spacing: 6,
                 children: [
-                  Ikon(
+                  const Ikon(
                     GambarIkon.bendera,
                     ukuran: 18,
                     tebal: 2,
                     warna: Warna.tinta,
                   ),
-                  Text('Tandai', style: Huruf.kecil),
+                  ListenableBuilder(
+                    listenable: soal.daftar,
+                    builder: (context, _) => Text(
+                      soal.alasan == null ? 'Tandai' : 'Ditandai',
+                      style: Huruf.kecil,
+                    ),
+                  ),
                 ],
               ),
             ),

@@ -36,6 +36,5 @@ Surah lain ditambah di `SURAH` di `alat/menyala/susun.mjs`. Surah berikutnya tam
 ## Yang belum ada
 
 - Bagian "Ulang" dan "Ayat" di "Sesi hari ini" tampil setelah layarnya ada.
-- Tombol sumber data di Jalur tampil kalau `LayarJalur.sumber` diisi (B9).
 - Hari libur selalu Jumat, karena layar untuk menggantinya belum didesain.
 - Lama sesi adalah perkiraan dari jumlah langkah dan soal, lihat `Sesi.menit`.

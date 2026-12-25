@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
+import '../data/tanda.dart';
 import '../gaya/huruf.dart';
 import '../gaya/warna.dart';
 import 'ikon.dart';
@@ -171,7 +172,7 @@ class PanelHasil extends StatelessWidget {
   final String? tambahan;
 
   /// Lihat [UmpanBalik.tandai].
-  final VoidCallback? tandai;
+  final SoalDitandai? tandai;
   final VoidCallback ulang;
   final String teksLanjut;
   final VoidCallback lanjut;
@@ -226,7 +227,7 @@ class PanelHasil extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               Padding(
-                padding: EdgeInsets.only(right: tandai == null ? 0 : 84),
+                padding: EdgeInsets.only(right: tandai == null ? 0 : 106),
                 child: Text(
                   judul,
                   style: Huruf.judulBagian.copyWith(height: 1.45),
@@ -247,12 +248,8 @@ class PanelHasil extends StatelessWidget {
           ),
         ),
       ),
-      if (tandai case final ketuk?)
-        Positioned(
-          top: 9,
-          right: 0,
-          child: TombolTandai(ketuk: ketuk, jarakKanan: 20),
-        ),
+      if (tandai case final soal?)
+        Positioned(top: 9, right: 0, child: TombolTandai(soal, jarakKanan: 20)),
     ],
   );
 }
