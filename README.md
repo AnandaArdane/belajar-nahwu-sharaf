@@ -11,6 +11,23 @@ Status: tahap pondasi. Aplikasinya belum bisa dipakai.
 - `docs/acuan-desain.md`: gambar acuan tampilan dan cara membandingkannya dengan aplikasi
 - `CLAUDE.md`: aturan kerja untuk setiap sesi
 
+## Menjalankan aplikasi
+
+Perlu [Flutter](https://docs.flutter.dev/get-started/install) 3.50.4 atau yang lebih baru, dan Android SDK (terpasang bersama Android Studio).
+
+1. Aktifkan **USB debugging** di ponsel Android, lalu sambungkan ke laptop dengan kabel.
+2. Jalankan perintah ini di folder repo:
+
+```sh
+flutter pub get
+flutter devices
+flutter run
+```
+
+`flutter devices` harus menampilkan ponselnya. Kalau tidak, `flutter doctor` menunjukkan bagian yang belum siap. Selama `flutter run` berjalan, tekan `r` untuk memuat perubahan kode tanpa memasang ulang.
+
+Sebelum membuka PR, jalankan `dart format .`, `flutter analyze`, dan `flutter test`.
+
 Penjelasan kaidah dan arti kata di kurikulum belum diperiksa ahli.
 
 Kode berlisensi GPL-3.0 (lihat `LICENSE`). Data al-Quran mengikuti lisensi sumbernya masing-masing.
