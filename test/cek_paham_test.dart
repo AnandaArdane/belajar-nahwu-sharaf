@@ -1,6 +1,7 @@
 import 'package:belajar_nahwu_sharaf/data/cek_paham.dart';
 import 'package:belajar_nahwu_sharaf/data/pelajaran.dart';
 import 'package:belajar_nahwu_sharaf/data/pemuat.dart';
+import 'package:belajar_nahwu_sharaf/data/tanda.dart';
 import 'package:belajar_nahwu_sharaf/gaya/tema.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kalimat.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kartu.dart';
@@ -13,11 +14,13 @@ import 'package:material_ui/material_ui.dart';
 
 import 'materi_uji.dart';
 import 'muat_huruf.dart';
+import 'tanda_uji.dart';
 
 const _contoh11 = 'data/pelajaran/1.1.json';
 
 void main() {
   setUpAll(muatHuruf);
+  setUp(siapkanTanda);
 
   final pemuat = Pemuat(rootBundle);
 
@@ -48,7 +51,7 @@ void main() {
     VoidCallback? keluar,
     VoidCallback? bacaLagi,
     VoidCallback? lanjut,
-    void Function(String)? tandai,
+    Penanda? tandai,
   }) async {
     await tester.pumpWidget(
       MaterialApp(
@@ -143,7 +146,7 @@ void main() {
           pelajaran,
           bagian: bagian,
           namaLanjut: namaLanjut,
-          tandai: (_) {},
+          tandai: penandaUji,
         );
         Future<void> cocok(String nama) => expectLater(
           find.byType(LayarCekPaham),
@@ -216,13 +219,12 @@ void main() {
     final pelajaran = await baca(tester, '2.2');
     var keluar = 0;
     var bacaLagi = 0;
-    final ditandai = <String>[];
     await pasang(
       tester,
       pelajaran,
       keluar: () => keluar++,
       bacaLagi: () => bacaLagi++,
-      tandai: ditandai.add,
+      tandai: penandaUji,
     );
     await ketuk(tester, find.bySemanticsLabel('Keluar dari pelajaran'));
     expect(keluar, 1);
@@ -234,7 +236,11 @@ void main() {
     await tombol(tester, 'Baca lagi');
     expect(bacaLagi, 2);
     await tombol(tester, 'Tandai');
-    expect(ditandai, [pelajaran.cek.soal.first.id]);
+    await tombol(tester, 'Jawabannya');
+    await tombol(tester, 'Tandai');
+    final soal = pelajaran.cek.soal.first;
+    final tanda = tandaUji.semua.single;
+    expect((tanda.id, tanda.kata), ('uji/${soal.id}', soal.kataUtama));
 
     // Tanpa tempat menyimpan tandanya, tombolnya tidak ditampilkan.
     await pasang(tester, pelajaran);
@@ -250,7 +256,7 @@ void main() {
       final pelajaran = await baca(tester, sumber);
       for (final skala in [1.0, 1.5, 2.0]) {
         aturLayar(tester, ukuran: const Size(320, 568), skala: skala);
-        await pasang(tester, pelajaran, tandai: (_) {});
+        await pasang(tester, pelajaran, tandai: penandaUji);
         for (final s in pelajaran.cek.soal) {
           await pilih(tester, (s.jawab + 1) % 4);
           // Penjelasannya langsung terlihat tanpa menggulir.

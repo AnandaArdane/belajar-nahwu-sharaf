@@ -23,6 +23,10 @@ class LatihanPasangArti extends Latihan {
   @override
   List<String> get idSoal => [for (final s in _soal) s.id];
 
+  /// Kata pertama di kolomnya.
+  @override
+  String kataSoal(int soal) => _soal[soal].kata.first.teks;
+
   @override
   ({String nama, int jumlah}) hitungan(int soal) =>
       (nama: 'Kata terpasang:', jumlah: _soal[soal].arti.length);

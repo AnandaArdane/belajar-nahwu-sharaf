@@ -1,4 +1,5 @@
 import 'package:belajar_nahwu_sharaf/data/pelajaran.dart';
+import 'package:belajar_nahwu_sharaf/data/tanda.dart';
 import 'package:belajar_nahwu_sharaf/gaya/tema.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kepala_latihan.dart';
 import 'package:belajar_nahwu_sharaf/komponen/teks_arab.dart';
@@ -11,6 +12,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'materi_uji.dart';
 import 'muat_huruf.dart';
+import 'tanda_uji.dart';
 
 // Isinya sama dengan papan P11Pasang di desain.
 const _desain = 'data/pelajaran/1.1.json';
@@ -20,6 +22,7 @@ const _semuaKata = 'alat/pelajaran/uji/pasang-tahap-1.json';
 
 void main() {
   setUpAll(muatHuruf);
+  setUp(siapkanTanda);
 
   final materi = materiUji();
   String ar(String id) => materi.kosakata(id)['ar'];
@@ -31,7 +34,7 @@ void main() {
     Size ukuran = const Size(390, 844),
     double skala = 1,
     ValueChanged<Set<String>>? selesai,
-    ValueChanged<String>? tandai,
+    Penanda? tandai,
     String? teksAkhir = 'Selesai',
   }) async {
     tester.view.devicePixelRatio = 1;
@@ -92,7 +95,7 @@ void main() {
       find.byType(LayarLatihan),
       matchesGoldenFile('golden/$papan.png'),
     );
-    await pasang(tester, bacaJson(_desain), tandai: (_) {});
+    await pasang(tester, bacaJson(_desain), tandai: penandaUji);
     await samakan('P11Pasang');
     await cocokkan(tester, 'kitab');
     await ketuk(tester, kartuKata('ilm'));
@@ -193,7 +196,7 @@ void main() {
         json,
         ukuran: const Size(320, 568),
         skala: skala,
-        tandai: (_) {},
+        tandai: penandaUji,
       );
       for (final Json b in json['latihan'][0]['soal']) {
         for (final String id in b['kata']) {

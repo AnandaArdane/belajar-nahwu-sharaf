@@ -7,6 +7,8 @@
 | Kedudukan i'rab | [Quranic Treebank](https://github.com/NoorBayan/Quranic) | MIT. Dipakai setelah disaring |
 | Arti ayat | [QuranEnc](https://quranenc.com), terjemah Kompleks King Fahd | Tidak diubah, sumber dan nomor versi dicantumkan |
 
+Yang tampil di layar Sumber data berasal dari `data/materi/sumber.json`. Setiap sumber menyebut `berkas` yang diambil darinya, dan pemeriksa di `alat/sumber` gagal kalau ada folder di `data/sumber` atau huruf di `aset/font` yang belum tercantum, atau versi arti ayatnya berbeda dari `data/arti`. Menambah sumber cukup di berkas itu.
+
 Arti per kata dari pihak lain belum dipakai karena sumber dan lisensinya belum jelas.
 
 Berkas asli yang sudah diunduh ada di [`data/sumber`](../data/sumber/README.md), lengkap dengan versi, lisensi, dan cara memeriksa keutuhannya.
