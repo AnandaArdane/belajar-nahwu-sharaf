@@ -6,7 +6,7 @@ Satu sesi mengerjakan satu task dari [rencana development](https://claude.ai/art
 2. Kerjakan task itu saja. Masalah lain dicatat sebagai task baru di rencana, tidak diperbaiki di sesi yang sama.
 3. Kalau task terlalu besar untuk satu sesi, pecah dulu di rencana.
 4. Task selesai kalau tanda selesainya terbukti. Setelah itu, centang di rencana.
-5. Kerjakan di branch, buka PR, dan merge sendiri tanpa menunggu Nan begitu semua pemeriksaan lulus dan hasilnya sesuai spec, yaitu tanda selesai task-nya terbukti. Kalau PR-nya mengubah tampilan, merge hanya setelah layarnya terbukti pixel perfect menurut bagian di bawah. Jangan merge dengan pemeriksaan yang gagal, dan jangan melewati atau melemahkan tes supaya lulus.
+5. Kerjakan di branch, buka PR, dan merge sendiri tanpa menunggu Nan begitu semua pemeriksaan lulus dan hasilnya sesuai spec, yaitu tanda selesai task-nya terbukti. Kalau PR-nya mengubah tampilan, merge hanya setelah layarnya terbukti pixel perfect menurut bagian di bawah. Nan menyerahkan keputusan merge sepenuhnya kepada sesi dengan dua syarat itu, jadi jangan memintanya lewat kartu atau pesan. Kalau yang belum terbukti hanya percobaan Nan di perangkat, PR boleh digabung dan task-nya belum dicentang sampai Nan mencobanya. Pengecualiannya task yang intinya memang uji di ponsel, seperti P3: PR-nya menunggu hasil uji. Jangan merge dengan pemeriksaan yang gagal, dan jangan melewati atau melemahkan tes supaya lulus.
 6. Tetap butuh persetujuan Nan: mengunggah ke toko aplikasi, menghapus data atau repo, dan mengubah keputusan di `docs/keputusan.md`.
 
 ## Pixel perfect
