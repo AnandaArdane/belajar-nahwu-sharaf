@@ -46,10 +46,15 @@ class Pemuat {
   /// Semua yang diperlukan aplikasi.
   Future<Isi> isi() async {
     final materi = await this.materi;
-    final jalur = Jalur.baca(await _baca('data/materi/jalur.json'), {
-      for (final id in await daftarPelajaran())
-        id: (await pelajaran(id), await latihan(id)),
-    }, await penutup());
+    final jalur = Jalur.baca(
+      await _baca('data/materi/jalur.json'),
+      {
+        for (final id in await daftarPelajaran())
+          id: (await pelajaran(id), await latihan(id)),
+      },
+      judul: await _judul(),
+      penutup: await penutup(),
+    );
     return (
       jalur: jalur,
       surah: bacaMenyala(await _baca('data/materi/menyala.json'), materi),
@@ -76,6 +81,12 @@ class Pemuat {
       for (final j in json) j['tahap']: Penutup.baca(j, bacaLatihan(j, materi)),
     };
   }
+
+  /// Judul semua pelajaran di kurikulum, termasuk yang berkasnya belum ada.
+  Future<Map<String, String>> _judul() async => {
+    for (final Json p in (await _baca('kurikulum/kurikulum.json'))['pelajaran'])
+      p['id']: p['judul'],
+  };
 
   Future<Materi> _bacaMateri() async {
     final kosakata = (await _berkas).where((b) => b.startsWith(_kosakata));

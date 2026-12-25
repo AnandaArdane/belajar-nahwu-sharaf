@@ -207,6 +207,12 @@ class LatihanUlang extends Latihan {
   };
 
   @override
+  bool kepalaUnguSoal(int soal) => switch (this.soal[soal]) {
+    SoalKata() => false,
+    SoalLatihan(:final latihan, :final nomor) => latihan.kepalaUnguSoal(nomor),
+  };
+
+  @override
   Widget tampilkan(int soal, Giliran giliran) => switch (this.soal[soal]) {
     SoalLatihan(:final latihan, :final nomor) => latihan.tampilkan(
       nomor,

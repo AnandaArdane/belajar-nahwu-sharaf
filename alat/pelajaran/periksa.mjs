@@ -70,8 +70,9 @@ export function periksaPelajaran(p, r) {
   if (!rencana) return [`pelajaran ${p.id} tidak ada di kurikulum`];
   const c = new Konteks(r, p.id);
   return jalankan(c, () => {
-    c.bidang(p, 'pelajaran', ['format', 'id', 'judul', 'warna', 'langkah', 'cek', 'latihan'], ['ringkasan', 'sebutan']);
+    c.bidang(p, 'pelajaran', ['format', 'id', 'judul', 'tujuan', 'inti', 'warna', 'langkah', 'cek', 'latihan'], ['ringkasan', 'sebutan']);
     if (p.judul !== rencana.judul) c.catat('judul', `berbeda dari kurikulum (${rencana.judul})`);
+    for (const b of ['tujuan', 'inti']) c.teks(p[b], b, { maks: BATAS.pembuka });
     if (p.sebutan !== undefined) c.teks(p.sebutan, 'sebutan', { maks: BATAS.sebutan });
     if (!WARNA.includes(p.warna)) c.catat('warna', `${p.warna} tidak dikenal`);
     if (c.daftar(p.langkah, 'langkah', 3, 3)) {
@@ -161,7 +162,7 @@ export function periksaMateri(r) {
   for (const [id, s] of Object.entries(r.syarat.syarat)) {
     const di = `syarat.${id}`;
     if (!/^(al|tanwin|[a-z]+=[a-z0-9-]+)$/.test(id)) c.catat(di, 'syarat tidak dikenal');
-    if (!c.bidang(s, di, ['nama', 'pelajaran'], ['berarti', 'sebutan'])) continue;
+    if (!c.bidang(s, di, ['nama', 'pelajaran', ...(id.startsWith('jenis=') ? ['padanan'] : [])], ['berarti', 'sebutan'])) continue;
     if (!r.urutan.has(s.pelajaran)) c.catat(di, `pelajaran ${s.pelajaran} tidak ada di kurikulum`);
   }
   return c.masalah;

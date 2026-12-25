@@ -42,22 +42,29 @@ void main() {
 
   /// Jalur yang semua berkas pelajarannya ada, kecuali [tanpa].
   Jalur jalur({Set<String> tanpa = const {}, Map<int, Penutup>? penutupLain}) =>
-      Jalur.baca(berkasJalur, {
-        for (final t in berkasJalur['tahap'])
-          for (final s in t['sesi'])
-            for (final String id in s['pelajaran'])
-              if (!tanpa.contains(id))
-                id: (
-                  Pelajaran(
-                    id: id,
-                    judul: id,
-                    warna: contoh.warna,
-                    langkah: contoh.langkah,
-                    cek: contoh.cek,
+      Jalur.baca(
+        berkasJalur,
+        {
+          for (final t in berkasJalur['tahap'])
+            for (final s in t['sesi'])
+              for (final String id in s['pelajaran'])
+                if (!tanpa.contains(id))
+                  id: (
+                    Pelajaran(
+                      id: id,
+                      judul: id,
+                      tujuan: id,
+                      inti: id,
+                      warna: contoh.warna,
+                      langkah: contoh.langkah,
+                      cek: contoh.cek,
+                    ),
+                    const [],
                   ),
-                  const [],
-                ),
-      }, penutupLain ?? penutup);
+        },
+        judul: judulKurikulum(),
+        penutup: penutupLain ?? penutup,
+      );
 
   Penutup baca(String berkas) {
     final json = bacaJson(berkas);

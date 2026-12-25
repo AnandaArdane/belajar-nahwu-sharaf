@@ -14,7 +14,6 @@ class DaftarUlang extends StatelessWidget {
     this.baris, {
     super.key,
     this.tinggi = 72,
-    this.tinggiTeks = 1.8,
     this.terbanyak,
   });
 
@@ -23,9 +22,6 @@ class DaftarUlang extends StatelessWidget {
 
   /// Tinggi baris paling kecil.
   final double tinggi;
-
-  /// Tinggi baris teks Arabnya.
-  final double tinggiTeks;
 
   /// Paling banyak kata yang ditulis di satu baris. Sisanya menjadi "…".
   final int? terbanyak;
@@ -101,7 +97,7 @@ class DaftarUlang extends StatelessWidget {
     TextSpan tulisan(String teks) => susunTeksArab(
       [PotonganArab(teks)],
       ukuran: 22,
-      tinggi: tinggiTeks,
+      tinggi: 1.8,
       tebal: HurufArab.untuk(teks) == HurufArab.readexPro
           ? FontWeight.w500
           : FontWeight.w600,

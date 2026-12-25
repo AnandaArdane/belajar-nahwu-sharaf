@@ -13,6 +13,7 @@ await kemajuan.catatLatihan('2.2', keliru);
 - **Latihan** dicatat dari `selesai` di `LayarLatihan`, dengan id pelajaran terakhir di [sesinya](sesi.md). Yang disimpan hasil terakhir: waktunya dan id soal yang pernah keliru. Soal itu juga masuk [jadwal ulang](jadwal-ulang.md).
 - **Penutup tahap** dicatat seperti latihan, dengan id `tahap-1` dan seterusnya.
 - **Hari belajar** dicatat bersama ketiganya, menurut tanggal di ponsel. `belajarPada(hari)` dipakai "Pekan ini" di [Beranda](beranda.md).
+- **Ulangan harian** mencatat hari belajar lewat `catatUlanganSelesai`, setelah semua soalnya selesai.
 - **Jadwal ulang** dicatat dari `catatLatihan` dan `catatUlang`: tingkat jedanya dan tanggal muncul lagi.
 - **Tidak disimpan:** langkah penjelasan yang sedang dibaca, dan cek paham atau latihan yang belum selesai. Bagian itu dimulai dari awal lagi.
 - `Kemajuan` adalah `ChangeNotifier`, jadi layar bisa ikut berubah saat ada hasil baru.

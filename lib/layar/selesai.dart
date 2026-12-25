@@ -121,7 +121,6 @@ class LayarSelesai extends StatelessWidget {
                           'Diulang besok',
                           ulang,
                           tinggi: 54,
-                          tinggiTeks: 1,
                           terbanyak: 5,
                         ),
                       const SizedBox(height: 14),

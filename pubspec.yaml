@@ -26,6 +26,7 @@ flutter:
     - data/materi/
     - data/pelajaran/
     - data/penutup/
+    - kurikulum/kurikulum.json
   fonts:
     - family: Readex Pro
       fonts:

@@ -40,8 +40,8 @@ class KerangkaPanel extends StatelessWidget {
 
   // Bagian layar yang dipakai panel, supaya [isi] tetap terlihat. Di layar
   // pendek, ruang kosong di bawah petunjuknya ikut berkurang.
-  static const _panelTerkecil = 0.3;
-  static const _panelTerbesar = 0.55;
+  static const panelTerkecil = 0.3;
+  static const panelTerbesar = 0.55;
 
   @override
   Widget build(BuildContext context) {
@@ -63,8 +63,8 @@ class KerangkaPanel extends StatelessWidget {
             ),
             ConstrainedBox(
               constraints: BoxConstraints(
-                minHeight: min(tinggiPanel, batas.maxHeight * _panelTerkecil),
-                maxHeight: batas.maxHeight * _panelTerbesar,
+                minHeight: min(tinggiPanel, batas.maxHeight * panelTerkecil),
+                maxHeight: batas.maxHeight * panelTerbesar,
               ),
               child: panel,
             ),
@@ -145,7 +145,9 @@ class PanelHasil extends StatelessWidget {
   const PanelHasil({
     super.key,
     required this.judul,
+    this.pembuka,
     required this.isi,
+    this.benar = true,
     this.tambahan,
     this.tandai,
     required this.ulang,
@@ -154,7 +156,13 @@ class PanelHasil extends StatelessWidget {
   });
 
   final String judul;
+
+  /// Lihat [Kalimat.pembuka].
+  final String? pembuka;
   final String isi;
+
+  /// Panelnya kuning kalau benar, dan pudar kalau keliru.
+  final bool benar;
 
   /// Tulisan lebih kecil di bawah [isi], misalnya arti ayatnya.
   final String? tambahan;
@@ -168,9 +176,9 @@ class PanelHasil extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return DecoratedBox(
-      decoration: const BoxDecoration(
-        color: Warna.kuning,
-        borderRadius: BorderRadius.vertical(top: Radius.circular(28)),
+      decoration: BoxDecoration(
+        color: benar ? Warna.kuning : Warna.pudar,
+        borderRadius: const BorderRadius.vertical(top: Radius.circular(28)),
       ),
       child: Column(
         mainAxisSize: MainAxisSize.min,
@@ -221,7 +229,11 @@ class PanelHasil extends StatelessWidget {
                   style: Huruf.judulBagian.copyWith(height: 1.45),
                 ),
               ),
-              Kalimat([(teks: isi, istilah: null)], gaya: Huruf.keterangan),
+              Kalimat(
+                [(teks: isi, istilah: null)],
+                pembuka: pembuka,
+                gaya: Huruf.keterangan,
+              ),
               if (tambahan case final teks?)
                 Padding(
                   padding: const EdgeInsets.only(top: 6),

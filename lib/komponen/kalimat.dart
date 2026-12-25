@@ -12,11 +12,15 @@ class Kalimat extends StatefulWidget {
   const Kalimat(
     this.potongan, {
     super.key,
+    this.pembuka,
     this.gaya = Huruf.penjelasan,
     this.jarakTooltip = 5,
   });
 
   final List<PotonganKalimat> potongan;
+
+  /// Tulisan tebal sebelum kalimatnya, misalnya "Fi'il.".
+  final String? pembuka;
   final TextStyle gaya;
 
   /// Di desain 6. Baris [Huruf.penjelasan] setinggi 24,65 dibulatkan Flutter
@@ -114,6 +118,11 @@ class _KalimatState extends State<Kalimat> {
       key: _kunciKalimat,
       TextSpan(
         children: [
+          if (widget.pembuka case final pembuka?)
+            TextSpan(
+              text: '$pembuka ',
+              style: const TextStyle(fontWeight: FontWeight.w700),
+            ),
           for (final p in widget.potongan)
             if (p.istilah == null)
               ..._denganArab(p.teks)

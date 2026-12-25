@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "pilah-desain",
+  "latihan": [
+    {
+      "jenis": "pilah",
+      "judul": "Jenis kata apa yang menyala?",
+      "soal": [
+        {"id": "pilah-1", "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}, "jawab": "fiil", "alasan": "Kata ini menunjukkan perbuatan. Bentuknya fi'il mudhari', pelakunya “kami”."},
+        {"id": "pilah-2", "kata": {"lokasi": "1:2:3", "teks": "رَبِّ"}, "jawab": "isim", "alasan": "Tanda isimnya: i'rabnya jar (khafdh)."},
+        {"id": "pilah-3", "kata": {"lokasi": "1:5:3", "teks": "وَإِيَّاكَ", "bagian": ["وَ", "إِيَّاكَ"], "tandai": [0]}, "jawab": "huruf", "alasan": "Ini huruf 'athaf, yang menyambung kata atau kalimat."}
+      ]
+    }
+  ]
+}

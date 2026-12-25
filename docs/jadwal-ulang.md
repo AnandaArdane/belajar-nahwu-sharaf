@@ -1,6 +1,6 @@
 # Jadwal ulang
 
-`lib/data/jadwal_ulang.dart` menghitung kapan sebuah bahan muncul lagi. Hitungannya tanpa layar dan tanpa jam sendiri, jadi bisa diuji untuk tanggal mana pun. Hasilnya disimpan oleh [`Kemajuan`](kemajuan.md). Layarnya dikerjakan di C14.
+`lib/data/jadwal_ulang.dart` menghitung kapan sebuah bahan muncul lagi. Hitungannya tanpa layar dan tanpa jam sendiri, jadi bisa diuji untuk tanggal mana pun. Hasilnya disimpan oleh [`Kemajuan`](kemajuan.md). Layarnya [di bawah](#layar-ulang).
 
 ## Aturan
 
@@ -30,5 +30,22 @@ await kemajuan.catatUlang(jadwal, id, benar: true); // setiap kali dijawab
 kemajuan.jadwalUlang(materi.pelajaranKosakata).berikutnya; // {1: [...], 3: [...]}
 ```
 
-- `jatuhTempo` berisi semuanya, dari jeda terpendek lalu yang paling lama terlewat. Kalau layarnya membatasi jumlah soal sehari, ambil dari depan.
+- `jatuhTempo` berisi semuanya, dari jeda terpendek lalu yang paling lama terlewat.
 - `berikutnya` untuk bagian "Muncul lagi": kuncinya sisa hari, dan 1 berarti besok.
+
+## Layar Ulang
+
+| Berkas | Isi |
+| --- | --- |
+| `lib/latihan/ulang.dart` | `BahanUlang` memasangkan id di jadwal dengan kosakata dan soalnya, dan `LatihanUlang` menampilkannya |
+| `lib/layar/ulang.dart` | `LayarUlang`: soal, hasilnya, atau "Tidak ada ulangan hari ini" |
+| `lib/komponen/daftar_ulang.dart` | Daftar "Muncul lagi", "Berikutnya", dan "Diulang besok" |
+
+- Kosakata ditanyakan artinya. Soal latihan yang keliru tampil seperti di latihan aslinya.
+- Pengecohnya arti lain yang sudah diajarkan. Arti yang sama, atau yang memuat arti itu, tidak dipakai. Misalnya "mengetahui" bukan pengecoh untuk "yang mengetahui".
+- Pengingat di penjelasannya diambil dari `ingat` di latihan pasangkan arti. Kata yang belum ada di sana tampil tanpa pengingat.
+- Satu ulangan paling banyak 20 soal, `BahanUlang.batas`. Sisanya tetap jatuh tempo. Angka ini pilihan C14.
+- Setiap jawaban langsung dicatat, jadi ulangan yang ditinggal bisa dilanjutkan.
+- Bahan yang berkasnya sudah dihapus dilewati, tetapi jadwalnya tetap tersimpan.
+
+`test/ulang_test.dart` membandingkan kelima papannya dan memainkan ulangan dari Beranda. Isi papannya di `test/data/ulang-desain.json`, disalin dari desain.

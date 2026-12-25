@@ -59,6 +59,12 @@ test('contoh harus sama persis dengan ayatnya', () => {
   ditolak('2.2', (p) => { p.langkah[2].isi = 'Pada أَلْقُ, alif dan lam asli.'; }, /أَلْقُ tidak ada di data/);
 });
 
+test('halaman awal perlu tujuan dan inti', () => {
+  ditolak('2.2', (p) => { delete p.tujuan; }, /tujuan belum diisi/);
+  ditolak('2.2', (p) => { p.inti = 'Kata '.repeat(13); }, /inti: 65 huruf, batasnya 60/);
+  ditolak('2.2', (p) => { p.tujuan = 'Mengenali {isim|isim}.'; }, /tidak bisa diketuk di sini/);
+});
+
 test('contoh kurikulum yang ejaannya berbeda ditolak', () => {
   const k = salin(r.kurikulum);
   k.pelajaran[0].contoh[0].teks = 'ٱلْكِتَٰبُ';
@@ -149,6 +155,30 @@ test('berburu di ayat', () => {
   const benar = salin(berkas['2.3']);
   arti({ ayat: '103:1', teks: r.arti['103:1'].arti })(benar);
   assert.deepEqual(periksaPelajaran(benar, r), []);
+});
+
+test('pilah kata', () => {
+  const contoh = bacaJson('alat/pelajaran/uji/pilah-fatihah.json');
+  const periksa = (ubah = () => {}, sampai = contoh.id) => {
+    const b = salin(contoh.latihan[0]);
+    ubah(b.soal);
+    const c = new Konteks(r, sampai);
+    periksaBabak(c, b, 'pilah', LATIHAN);
+    return c.masalah.join('\n');
+  };
+  const kata = (lokasi, bagian, nyala) => ({ lokasi, teks: r.kata.get(lokasi).teks, bagian, tandai: [nyala] });
+  assert.equal(periksa(), '');
+  assert.match(periksa(undefined, '3.9'), /syarat jenis=huruf baru diajarkan di 4\.1/);
+  assert.match(periksa((s) => { s[0].jawab = 'isim'; }), /نَعْبُدُ menurut data: fiil/);
+  assert.match(periksa((s) => { s[0].jawab = 'harf'; }), /harus salah satu dari isim, fiil, huruf/);
+  assert.match(periksa((s) => { s[2].kata.tandai = [1]; }), /menurut data: isim/);
+  assert.match(periksa((s) => { delete s[2].kata.tandai; }), /tandai harus menunjuk satu bagian/);
+  // Tanpa dipotong, وَإِيَّاكَ punya dua jawaban.
+  assert.match(periksa((s) => { s[2].kata = { lokasi: '1:5:3', teks: s[2].kata.teks }; }), /berisi huruf dan isim, potong/);
+  const [al, hamd] = r.potongan.get('1:2:1').map((p) => p.teks);
+  assert.match(periksa((s) => { s[1].kata = kata('1:2:1', [al, hamd], 0); }), /menurut data: tidak bisa ditanyakan/);
+  assert.equal(periksa((s) => { s[1].kata = kata('1:2:1', [al, hamd], 1); }), '');
+  assert.match(periksa((s) => { s[1].kata = kata('1:2:1', [al + hamd.slice(0, 2), hamd.slice(2)], 0); }), /tidak dipotong di batas katanya/);
 });
 
 test('pengecoh yang artinya juga benar ditolak', () => {

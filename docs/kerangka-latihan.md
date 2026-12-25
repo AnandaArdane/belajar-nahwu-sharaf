@@ -7,14 +7,17 @@
 | `lib/latihan/latihan.dart` | `Latihan`, kelas dasar semua jenis, dan `Giliran`, hubungan satu soal dengan kerangkanya |
 | `lib/latihan/daftar.dart` | Satu-satunya tempat mendaftarkan jenis latihan |
 | `lib/latihan/antrean.dart` | Urutan soal, tanpa tampilan |
-| `lib/latihan/soal_beruntun.dart` | Soal dengan satu kartu dan pilihan arti. Bisa dipakai juga oleh ulangan harian |
+| `lib/latihan/soal_beruntun.dart` | Soal dengan satu kartu dan pilihan arti. Dipakai juga oleh ulangan harian |
+| `lib/latihan/ulang.dart` | Soal [ulangan harian](jadwal-ulang.md#layar-ulang) |
 | `lib/latihan/arti_ayat.dart` | Jenis `arti-ayat`, contoh jenis yang lengkap |
 | `lib/latihan/buru.dart` | Jenis `buru`: mencari kata di dalam ayatnya |
 | `lib/latihan/pasang_arti.dart` | Jenis `pasang-arti`: memasangkan lima kata dengan artinya |
+| `lib/latihan/pilah.dart` | Jenis `pilah`: memilih isim, fi'il, atau huruf untuk kata yang menyala |
 | `lib/latihan/ketuk_tanda.dart` | Jenis `ketuk-tanda`. Tampilannya di [`KetukTanda`](latihan-ketuk.md) |
 | `lib/komponen/kerangka_soal.dart` | Judul, isi, penjelasan, dan tombol. Bergulir sendiri ke penjelasannya di layar kecil |
 | `lib/komponen/umpan_balik.dart` | Penjelasan jawaban |
 | `lib/komponen/kerangka_panel.dart` | Susunan lain: soal di tengah, dan panel petunjuk atau hasil yang selalu terlihat di bawah |
+| `lib/komponen/kerangka_ungu.dart` | Susunan ketiga: judul dan soal di atas latar ungu, pilihan di tengah, dan panel di bawah |
 | `lib/komponen/kepala_latihan.dart` | Tombol keluar dan garis kemajuan |
 | `lib/data/isian.dart` | Mengisi `{kunci}` dan isian lain di kalimat dari data |
 
@@ -23,6 +26,7 @@
 - Soal yang keliru atau dijawab "Saya belum yakin" pindah ke akhir antrean, tanpa jawaban lamanya. Latihan baru habis setelah semua soalnya dijawab benar.
 - `giliran.ulang` memulai soal yang sama dari awal, untuk tombol "Coba soal ini lagi". Hasil terakhir yang dipakai, tetapi soalnya tetap tercatat pernah keliru.
 - Kalau hanya ada satu latihan, garis kemajuan dihitung per soal dan hanya bertambah saat jawabannya benar. Kalau ada beberapa latihan, garisnya dihitung per latihan, seperti "Latihan 1 dari 2" di desain. Kalau satu-satunya latihan hanya punya satu soal, `Latihan.hitungan` boleh membaginya lagi, misalnya lima kata di pasangkan arti.
+- `dijawab` dipanggil setiap kali soal dijawab. Ulangan harian memakainya supaya hasilnya tersimpan walaupun ditinggal di tengah jalan.
 - `selesai` menerima id soal yang pernah keliru, dan kata yang keliru sebagai `kata:kitab`, untuk disimpan (A6) dan dijadwalkan ulang (C13).
 - Tombol "Tandai" hanya tampil kalau `tandai` diisi dengan `Penanda`, lihat [tanda.md](tanda.md).
 
@@ -30,7 +34,8 @@
 
 1. Buat satu berkas di `lib/latihan/` berisi turunan `Latihan`: pembaca datanya, `idSoal`, `kataSoal`, dan `tampilkan`.
 2. Di tampilannya, panggil `giliran.jawab(benar: ...)` sekali begitu hasilnya diketahui, lalu `giliran.lanjut()` dari tombol di bawah.
-3. Daftarkan di `lib/latihan/daftar.dart`. Pemeriksa datanya didaftarkan di `LATIHAN` di `alat/pelajaran/soal.mjs`.
+3. Isi `namaSoal` dengan yang dilatih, misalnya "Tanda tanwin". Tulisan ini tampil di "Diulang besok".
+4. Daftarkan di `lib/latihan/daftar.dart`. Pemeriksa datanya didaftarkan di `LATIHAN` di `alat/pelajaran/soal.mjs`.
 
 Jenis yang belum terdaftar ditolak saat berkasnya dibaca.
 
@@ -47,10 +52,17 @@ Jenis yang belum terdaftar ditolak saat berkasnya dibaca.
 - "Saya belum yakin" membuka pasangan yang sedang dicari. Kalau belum ada yang dipilih, yang dibuka kata pertama yang belum terpasang.
 - `alat/pelajaran/uji/pasang-tahap-1.json` memuat ke-40 kata Tahap 1 dalam delapan babak. Di sana `ingat` hanya berisi letak ayatnya. Pengingat yang sebenarnya ditulis bersama isi pelajarannya.
 
+## Pilah kata
+
+- Tampilannya `KerangkaUngu`. Latihan lain yang bagian atasnya ungu memakai kerangka itu juga dan mengisi `kepalaUngu`, supaya baris kemajuannya ikut ungu.
+- Kuncinya dicocokkan dengan `data/olahan/potongan.tsv`. Yang menyala harus tepat di batas potongannya dan hanya berisi satu jenis kata, jadi وَإِيَّاكَ dan أَنْعَمْتَ dipotong dulu. ال mengikuti isimnya dan tidak ditanyakan sendiri.
+- Nama jenis dan padanannya diambil dari `data/materi/syarat.json`.
+- `alat/pelajaran/uji/pilah-fatihah.json` berisi sembilan soal dari al-Fatihah, tiga untuk setiap jenis, seperti di prototipe. Isi pelajarannya sendiri ditulis di C12.
+
 ## Mencobanya di ponsel
 
 ```sh
 flutter run -t test/uji_latihan.dart --dart-define=berkas=$(base64 -w0 alat/pelajaran/uji/tahap-1.json)
 ```
 
-`test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, dan semua papan berburu di ayat. `test/pasang_arti_test.dart` membandingkan keempat papan pasangkan arti, lalu memainkan ke-40 kata Tahap 1. Isi papan lain disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.
+`test/pilah_test.dart` membandingkan papan Pilah, JawabBenar, dan JawabKeliru. `test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, dan semua papan berburu di ayat. `test/pasang_arti_test.dart` membandingkan keempat papan pasangkan arti, lalu memainkan ke-40 kata Tahap 1. Isi papan lain disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.
