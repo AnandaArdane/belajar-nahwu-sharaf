@@ -1,7 +1,8 @@
 // Semua jenis cek paham dan latihan. Jenis baru didaftarkan di CEK atau LATIHAN,
 // dan pelajaran memakainya lewat bidang `jenis`.
-import { kerangka } from './rujukan.mjs';
+import { kerangka, penuhi } from './rujukan.mjs';
 import { BATAS, panjang } from './konteks.mjs';
+import { bacaBentuk, pecahBentuk, tolakTashrif, tulisanPelaku } from './tashrif.mjs';
 
 const isi = (pola, nilai) => (pola ?? '').replace(/\{(\w+)\}/g, (_, k) => nilai[k] ?? '');
 
@@ -249,8 +250,56 @@ function pilah(c, b, di) {
   };
 }
 
+function tashrif(c, b, di) {
+  c.bidang(b, di, ['jenis', 'judul', 'petunjuk', 'soal']);
+  c.teks(b.petunjuk, `${di}.petunjuk`, { maks: BATAS.umpan });
+  const semuaSyarat = c.r.syarat.syarat;
+  return (s, d) => {
+    if (!c.bidang(s, d, ['id', 'akar', 'syarat', 'pilihan', 'jawab', 'alasan'])) return;
+    c.teks(s.alasan, `${d}.alasan`, { isian: ['awalan', 'akhiran', 'pelaku'] });
+    if (!c.syarat(s.syarat, d)) return;
+    const { nama, bentuk } = semuaSyarat[s.syarat];
+    if (!bentuk) return c.catat(d, `syarat ${s.syarat} tidak menyebut pelaku`);
+    const judul = panjang(`${b.judul} “${nama}”`);
+    if (judul > BATAS.judul) c.catat(d, `judul dengan pelakunya ${judul} huruf, batasnya ${BATAS.judul}`);
+    if (!c.daftar(s.pilihan, `${d}.pilihan`, 4, 4) || !c.nomor(s.jawab, s.pilihan, d)) return;
+    if (new Set(s.pilihan.map((p) => p?.teks)).size < 4) c.catat(d, 'ada pilihan yang sama');
+    const kunci = bacaBentuk(bentuk);
+    const wazan = new Set();
+    s.pilihan.forEach((p, i) => {
+      const dp = `${d}.pilihan[${i}]`;
+      const kata = c.kata(p, dp);
+      if (!kata) return;
+      if (kata.length !== 1) return c.catat(dp, 'harus satu kata dari ayat');
+      const [k] = kata;
+      const tolak = tolakTashrif(k, s.akar, c.r.potongan.get(k.lokasi));
+      if (tolak) return c.catat(dp, `${k.teks} ${tolak}`);
+      const ini = bacaBentuk(k.bentuk);
+      wazan.add(ini.wazan);
+      if (ini.waktu !== kunci.waktu) c.catat(dp, `${k.teks} bukan ${kunci.waktu} seperti kuncinya`);
+      // Pilihan yang keliru pun bentuknya harus sudah diajarkan.
+      const pelaku = Object.keys(semuaSyarat).find((x) => semuaSyarat[x].bentuk && penuhi(x, k, c.r));
+      if (!pelaku) c.catat(dp, `pelaku ${k.teks} belum ada di syarat.json`);
+      else c.syarat(pelaku, dp);
+      const ya = c.uji(s.syarat, k, dp);
+      if (ya !== null && ya !== (i === s.jawab)) {
+        c.catat(dp, `${k.teks} ${ya ? 'juga memenuhi' : 'tidak memenuhi'} ${s.syarat} menurut data`);
+      } else if (!ya && tulisanPelaku(ini) === tulisanPelaku(kunci)) {
+        c.catat(dp, `${k.teks} juga bisa berarti “${nama}”`);
+      }
+      if (i !== s.jawab) return;
+      const [surah, ayat] = k.lokasi.split(':');
+      const alasan = isi(s.alasan, { ...pecahBentuk(k.teks, s.akar), pelaku: nama });
+      const letak = `ada di ${c.r.surah.nama[surah]} ayat ${ayat}.`;
+      muat(c, d, [alasan, `Bentuk ini ${letak}`], BATAS.umpan);
+      muat(c, d, [`Jawabannya ${k.teks},`, letak, alasan, 'Soal ini muncul lagi di akhir.'], BATAS.umpanTashrif);
+    });
+    if (wazan.size > 1) c.catat(d, 'semua pilihan harus dari bentuk dasar yang sama');
+  };
+}
+
 export const CEK = { 'pilih-kata': pilihKata, 'pilih-arti': pilihArti };
-export const LATIHAN = { 'ketuk-tanda': ketukTanda, buru, pilah, 'pasang-arti': pasangArti, 'arti-ayat': artiAyat };
+export const LATIHAN = { 'ketuk-tanda': ketukTanda, buru, pilah, 'pasang-arti': pasangArti, 'arti-ayat': artiAyat, tashrif };
 
 /** Lokasi kata yang ditanyakan, untuk hasil penutup. Jenis yang tidak menunjuk ayat tidak perlu didaftarkan. */
 export const DITANYA = {
