@@ -7,6 +7,7 @@ Status: tahap pondasi. Aplikasinya belum bisa dipakai.
 - `kurikulum/kurikulum.json`: 111 pelajaran dalam 11 tahap
 - `docs/keputusan.md`: keputusan yang berlaku di semua pekerjaan
 - `docs/sumber-data.md`: sumber data al-Quran dan syarat pakainya
+- `docs/acuan-desain.md`: gambar acuan tampilan dan cara membandingkannya dengan aplikasi
 - `CLAUDE.md`: aturan kerja untuk setiap sesi
 
 ## Menjalankan aplikasi
