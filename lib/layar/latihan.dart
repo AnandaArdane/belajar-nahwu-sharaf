@@ -1,6 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../data/jadwal_ulang.dart';
+import '../data/tanda.dart';
+import '../gaya/warna.dart';
 import '../komponen/kepala_latihan.dart';
+import '../komponen/kepala_ungu.dart';
 import '../latihan/antrean.dart';
 import '../latihan/latihan.dart';
 
@@ -25,8 +29,8 @@ class LayarLatihan extends StatefulWidget {
   /// Lihat [Giliran.teksAkhir].
   final String? teksAkhir;
 
-  /// Menandai soal yang meragukan menurut id-nya.
-  final ValueChanged<String>? tandai;
+  /// Menandai soal yang meragukan. Kalau kosong, tombolnya tidak ada.
+  final Penanda? tandai;
 
   @override
   State<LayarLatihan> createState() => _LayarLatihanState();
@@ -113,11 +117,17 @@ class _LayarLatihanState extends State<LayarLatihan> {
   }
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => AnnotatedRegion(
+    value: _latihan.kepalaUngu ? gayaBarUngu : gayaBarTerang,
+    child: _layar(),
+  );
+
+  Widget _layar() {
     final (:nama, :maju, :dari) = _kemajuan;
     final soal = _antrean.sekarang;
-    final tandai = widget.tandai;
+    final ungu = _latihan.kepalaUngu;
     return Scaffold(
+      backgroundColor: ungu ? Warna.ungu : null,
       // Jarak bawahnya diurus tampilan soal, supaya panelnya sampai ke tepi layar.
       body: SafeArea(
         bottom: false,
@@ -128,6 +138,7 @@ class _LayarLatihanState extends State<LayarLatihan> {
               maju: maju,
               dari: dari,
               keluar: widget.keluar,
+              ungu: ungu,
             ),
             Expanded(
               child: KeyedSubtree(
@@ -143,10 +154,11 @@ class _LayarLatihanState extends State<LayarLatihan> {
                     lanjut: _lanjut,
                     ulang: _ulang,
                     maju: (jumlah) => setState(() => _maju = jumlah),
-                    catatKata: (kata) => _keliru.add('kata:$kata'),
-                    tandai: tandai == null
-                        ? null
-                        : () => tandai(_latihan.idSoal[soal]),
+                    catatKata: (kata) => _keliru.add(idUlangKata(kata)),
+                    tandai: widget.tandai?.soal(
+                      _latihan.idSoal[soal],
+                      _latihan.kataSoal(soal),
+                    ),
                   ),
                 ),
               ),

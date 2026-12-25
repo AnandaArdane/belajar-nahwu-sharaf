@@ -3,10 +3,12 @@ import 'package:material_ui/material_ui.dart';
 import '../data/kemajuan.dart';
 import '../data/pemuat.dart';
 import '../data/sesi.dart';
+import '../data/tanda.dart';
 import '../komponen/menu_utama.dart';
 import 'beranda.dart';
 import 'jalur.dart';
 import 'sesi.dart';
+import 'sumber.dart';
 
 /// Halaman dengan menu di bawahnya.
 class LayarUtama extends StatefulWidget {
@@ -14,11 +16,13 @@ class LayarUtama extends StatefulWidget {
     this.isi, {
     super.key,
     required this.kemajuan,
+    required this.tanda,
     required this.jam,
   });
 
   final Isi isi;
   final Kemajuan kemajuan;
+  final DaftarTanda tanda;
   final DateTime Function() jam;
 
   @override
@@ -50,13 +54,26 @@ class _LayarUtamaState extends State<LayarUtama> {
       builder: (context) => LayarSesi(
         sesi,
         surah: widget.isi.surah,
+        tahapLanjut: switch (sesi) {
+          Penutup(:final tahap) => widget.isi.jalur.sesudah(tahap),
+          _ => null,
+        },
         kemajuan: widget.kemajuan,
+        tanda: widget.tanda,
         keluar: () => Navigator.pop(context),
         selesai: () {
-          _pilih(HalamanUtama.beranda);
+          // Tahap berikutnya dibuka dari jalur.
+          _pilih(sesi is Penutup ? HalamanUtama.jalur : HalamanUtama.beranda);
           Navigator.pop(context);
         },
       ),
+    ),
+  );
+
+  void _bukaSumber() => Navigator.push(
+    context,
+    MaterialPageRoute<void>(
+      builder: (context) => LayarSumber(widget.isi.sumber, tanda: widget.tanda),
     ),
   );
 
@@ -67,8 +84,12 @@ class _LayarUtamaState extends State<LayarUtama> {
     final halaman = <HalamanUtama, Widget Function()>{
       HalamanUtama.beranda: () =>
           LayarBeranda(isi, kemajuan: kemajuan, hariIni: jam(), buka: _buka),
-      HalamanUtama.jalur: () =>
-          LayarJalur(isi.jalur, kemajuan: kemajuan, buka: _buka),
+      HalamanUtama.jalur: () => LayarJalur(
+        isi.jalur,
+        kemajuan: kemajuan,
+        buka: _buka,
+        sumber: _bukaSumber,
+      ),
     };
     return PopScope(
       canPop: _halaman == HalamanUtama.beranda,

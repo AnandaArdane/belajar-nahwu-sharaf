@@ -1,6 +1,15 @@
 {
   "format": 1,
   "tahap": 1,
+  "judul": "al-Fatihah ayat 1–3",
+  "hasil": {
+    "isi": "Bagian kuning sudah kamu artikan sendiri. Bagian yang redup dipelajari nanti.",
+    "ayat": [
+      {"lokasi": "1:1", "kata": ["بِسْمِ", "ٱللَّهِ", "ٱلرَّحْمَٰنِ", "ٱلرَّحِيمِ"], "tandai": [0, 1, 3], "arti": "Dengan menyebut nama Allah Yang Maha Pemurah lagi Maha Penyayang."},
+      {"lokasi": "1:2", "kata": ["ٱلْحَمْدُ", "لِلَّهِ", "رَبِّ", "ٱلْعَٰلَمِينَ"], "tandai": [1, 2, 3], "arti": "Segala puji bagi Allah, Tuhan semesta alam."},
+      {"lokasi": "1:3", "kata": ["ٱلرَّحْمَٰنِ", "ٱلرَّحِيمِ"], "tandai": [1], "arti": "Maha Pemurah lagi Maha Penyayang."}
+    ]
+  },
   "latihan": [
     {
       "jenis": "arti-ayat",

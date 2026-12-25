@@ -12,12 +12,20 @@ class Kalimat extends StatefulWidget {
   const Kalimat(
     this.potongan, {
     super.key,
+    this.pembuka,
     this.gaya = Huruf.penjelasan,
+    this.gayaArab,
     this.jarakTooltip = 5,
   });
 
   final List<PotonganKalimat> potongan;
+
+  /// Tulisan tebal sebelum kalimatnya, misalnya "Fi'il.".
+  final String? pembuka;
   final TextStyle gaya;
+
+  /// Tambahan untuk kata Arab, misalnya kalau di desain lebih besar.
+  final TextStyle? gayaArab;
 
   /// Di desain 6. Baris [Huruf.penjelasan] setinggi 24,65 dibulatkan Flutter
   /// menjadi 25 dan dimulai 1 lebih atas, jadi di sana jaraknya 5.
@@ -114,9 +122,14 @@ class _KalimatState extends State<Kalimat> {
       key: _kunciKalimat,
       TextSpan(
         children: [
+          if (widget.pembuka case final pembuka?)
+            TextSpan(
+              text: '$pembuka ',
+              style: const TextStyle(fontWeight: FontWeight.w700),
+            ),
           for (final p in widget.potongan)
             if (p.istilah == null)
-              ..._denganArab(p.teks)
+              ..._denganArab(p.teks, widget.gayaArab)
             else
               WidgetSpan(
                 alignment: PlaceholderAlignment.baseline,
@@ -182,7 +195,7 @@ final _tandaBaca = RegExp(r'^[.,:;?!]');
 const _kiriKeKanan = '\u200E';
 
 /// Kata Arab di tengah kalimat memakai huruf yang harakatnya terbaca.
-List<TextSpan> _denganArab(String teks) {
+List<TextSpan> _denganArab(String teks, TextStyle? gaya) {
   final hasil = <TextSpan>[];
   teks.splitMapJoin(
     _kataArab,
@@ -191,7 +204,9 @@ List<TextSpan> _denganArab(String teks) {
       hasil.add(
         TextSpan(
           text: kata,
-          style: TextStyle(fontFamily: HurufArab.untuk(kata).keluarga),
+          style: (gaya ?? const TextStyle()).copyWith(
+            fontFamily: HurufArab.untuk(kata).keluarga,
+          ),
         ),
       );
       return '';

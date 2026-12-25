@@ -66,6 +66,7 @@ class Jalur {
     Json json,
     Map<String, (Pelajaran, List<Latihan>)> pelajaran, {
     required Map<String, String> judul,
+    Map<int, Penutup> penutup = const {},
   }) {
     final posisi = _bacaPosisi(
       periksaFormat(json, 'jalur')['tahap'],
@@ -83,22 +84,33 @@ class Jalur {
             );
     }
 
-    return Jalur([
-      for (final Json t in json['tahap'])
-        TahapJalur(
-          nomor: t['nomor'],
-          nama: t['nama'],
-          isi: t['isi'],
-          jenis: switch (t['warna']) {
-            final String warna => JenisKartu.values.byName(warna),
-            _ => null,
-          },
-          sesi: [
-            for (final Json s in t['sesi'])
-              SesiJalur(s['judul'], sesi([...s['pelajaran']])),
-          ],
-        ),
-    ]);
+    TahapJalur tahap(Json t) {
+      final baris = [
+        for (final Json s in t['sesi'])
+          SesiJalur(s['judul'], sesi([...s['pelajaran']])),
+      ];
+      return TahapJalur(
+        nomor: t['nomor'],
+        nama: t['nama'],
+        isi: t['isi'],
+        jenis: switch (t['warna']) {
+          final String warna => JenisKartu.values.byName(warna),
+          _ => null,
+        },
+        sesi: [
+          ...baris,
+          // Belum bisa dibuka selama masih ada pelajaran yang belum tersedia,
+          // karena katanya belum semua diajarkan.
+          if (penutup[t['nomor']] case final p?)
+            SesiJalur(
+              'Penutup: ${p.judul}',
+              baris.every((s) => s.sesi != null) ? p : null,
+            ),
+        ],
+      );
+    }
+
+    return Jalur([for (final Json t in json['tahap']) tahap(t)]);
   }
 
   static Map<String, Posisi> _bacaPosisi(
@@ -149,14 +161,18 @@ class Jalur {
     orElse: () => sesi.last,
   );
 
+  /// Nomor tahap sesudah [tahap]. Kosong kalau itu yang terakhir.
+  int? sesudah(int tahap) =>
+      this.tahap.skipWhile((t) => t.nomor != tahap).elementAtOrNull(1)?.nomor;
+
   /// Tahap yang memuat [sekarang].
   TahapJalur tahapSekarang(Kemajuan kemajuan) {
     final sekarang = this.sekarang(kemajuan);
     return tahap.firstWhere((t) => t.sesi.any((s) => s.sesi == sekarang));
   }
 
-  /// Sesi terbuka setelah semua cek paham sebelumnya lulus. Sesi yang berkasnya
-  /// belum ada tidak menghalangi sesi sesudahnya.
+  /// Sesi terbuka setelah semua cek paham dan penutup sebelumnya lulus. Sesi
+  /// yang berkasnya belum ada tidak menghalangi sesi sesudahnya.
   KeadaanSesi keadaan(SesiJalur baris, Kemajuan kemajuan) {
     final sesi = baris.sesi;
     if (sesi == null) return KeadaanSesi.belumAda;

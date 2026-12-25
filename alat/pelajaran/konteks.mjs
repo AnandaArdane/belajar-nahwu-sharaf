@@ -11,9 +11,11 @@ export const BATAS = {
   pilihan: 25,
   umpan: 120, // 3 baris
   umpanBeruntun: 200, // 5 baris
+  umpanTashrif: 170, // 4 baris
   arabDaftar: 14,
   jalur: 40, // 2 baris di jalur belajar
   pembuka: 60, // 2 baris di halaman awal pelajaran
+  penutup: 31, // sesudah “Penutup: ” di jalur belajar
   sebutan: 16, // sesudah “Lanjut ke” di tombol
 };
 

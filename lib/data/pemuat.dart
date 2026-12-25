@@ -7,9 +7,15 @@ import '../latihan/latihan.dart';
 import 'jalur.dart';
 import 'menyala.dart';
 import 'pelajaran.dart';
+import 'sesi.dart';
+import 'sumber.dart';
 
 /// Isi aplikasi dari folder `data/`.
-typedef Isi = ({Jalur jalur, List<SurahMenyala> surah});
+typedef Isi = ({
+  Jalur jalur,
+  List<SurahMenyala> surah,
+  List<SumberData> sumber,
+});
 
 /// Membaca berkas `data/` yang ikut di dalam aplikasi. Berkas baru di folder
 /// yang terdaftar di `pubspec.yaml` langsung terbaca tanpa mengubah kode.
@@ -17,6 +23,7 @@ class Pemuat {
   Pemuat(this._bundel);
 
   static const _pelajaran = 'data/pelajaran/';
+  static const _penutup = 'data/penutup/';
   static const _kosakata = 'data/kosakata/';
 
   final AssetBundle _bundel;
@@ -38,11 +45,17 @@ class Pemuat {
   Future<Isi> isi() async {
     final materi = await this.materi;
     return (
-      jalur: Jalur.baca(await _baca('data/materi/jalur.json'), {
-        for (final id in await daftarPelajaran())
-          id: (await pelajaran(id), await latihan(id)),
-      }, judul: await _judul()),
+      jalur: Jalur.baca(
+        await _baca('data/materi/jalur.json'),
+        {
+          for (final id in await daftarPelajaran())
+            id: (await pelajaran(id), await latihan(id)),
+        },
+        judul: await _judul(),
+        penutup: await penutup(),
+      ),
       surah: bacaMenyala(await _baca('data/materi/menyala.json'), materi),
+      sumber: bacaSumber(await _baca('data/materi/sumber.json')),
     );
   }
 
@@ -52,6 +65,18 @@ class Pemuat {
   /// Bidang `latihan` di berkas pelajaran.
   Future<List<Latihan>> latihan(String id) async =>
       bacaLatihan(await _baca('$_pelajaran$id.json'), await materi);
+
+  /// Semua penutup yang sudah punya berkas, menurut nomor tahapnya.
+  Future<Map<int, Penutup>> penutup() async {
+    final materi = await this.materi;
+    final json = await Future.wait([
+      for (final b in await _berkas)
+        if (b.startsWith(_penutup)) _baca(b),
+    ]);
+    return {
+      for (final j in json) j['tahap']: Penutup.baca(j, bacaLatihan(j, materi)),
+    };
+  }
 
   /// Judul semua pelajaran di kurikulum, termasuk yang berkasnya belum ada.
   Future<Map<String, String>> _judul() async => {

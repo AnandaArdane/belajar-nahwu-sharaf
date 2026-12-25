@@ -4,6 +4,7 @@ import { periksaJalur, periksaKurikulum, periksaMateri, periksaPelajaran, periks
 import { Konteks } from './konteks.mjs';
 import { LATIHAN, periksaBabak } from './soal.mjs';
 import { bacaFolder, bacaJson, bacaRujukan, penuhi } from './rujukan.mjs';
+import { pecahBentuk } from './tashrif.mjs';
 
 const r = bacaRujukan();
 const salin = (o) => structuredClone(o);
@@ -38,7 +39,10 @@ test('pelajaran 1.1 dan penutup Tahap 1 dari contoh isi B2 bisa ditulis dengan f
 
 test('semua kata Tahap 1 bisa dipasangkan tepat sekali', () => {
   const p = bacaJson('alat/pelajaran/uji/pasang-tahap-1.json');
-  assert.deepEqual(periksaPenutup(p, r), []);
+  // Berkas ini hanya daftar latihan, jadi diperiksa seperti di akhir Tahap 1.
+  const c = new Konteks(r, '1.10');
+  p.latihan.forEach((b, i) => periksaBabak(c, b, `latihan[${i}]`, LATIHAN));
+  assert.deepEqual(c.masalah, []);
   const dipakai = p.latihan[0].soal.flatMap((s) => s.arti).sort();
   assert.deepEqual(dipakai, bacaJson('data/kosakata/tahap-1.json').kata.map((k) => k.id).sort());
   assert.equal(dipakai.length, 40);
@@ -107,6 +111,34 @@ test('kunci jawaban dicocokkan dengan data', () => {
   ditolak('penutup', (p) => { p.latihan[0].soal[3].nyala = '1:4:1'; }, /nyala 1:4:1 tidak ada/);
 });
 
+test('hasil penutup dicocokkan dengan ayat, terjemahan, dan latihannya', () => {
+  const ayat = (p) => p.hasil.ayat;
+  ditolak('penutup', (p) => { ayat(p)[0].tandai = [0, 1, 2, 3]; }, /hasil\.ayat\[0\]: tandai menurut latihannya: 0, 1, 3/);
+  ditolak('penutup', (p) => { p.latihan[0].soal.pop(); p.latihan[0].soal.splice(1, 1); }, /hasil\.ayat\[2\]: tandai menurut latihannya: tidak ada/);
+  ditolak('penutup', (p) => { ayat(p)[1].arti = r.arti['1:2'].arti; }, /arti 1:2 tidak sama dengan terjemahannya/);
+  ditolak('penutup', (p) => { ayat(p)[0].kata.pop(); }, /katanya tidak sama dengan 1:1/);
+  ditolak('penutup', (p) => { ayat(p)[0].lokasi = '1:1:1-4'; }, /harus satu ayat utuh/);
+  ditolak('penutup', (p) => { p.judul = 'a'.repeat(32); }, /batasnya 31/);
+  // Penutup tahap lain dengan jenis latihan lain cukup berkasnya.
+  const buru = salin(berkas['2.3'].latihan[1]);
+  const { ayat: sumber, jawab } = buru.soal[0];
+  const p = {
+    format: 1,
+    tahap: 2,
+    judul: 'al-\'Ashr ayat 1 dan 2',
+    latihan: [buru],
+    hasil: {
+      isi: 'Bagian kuning isim yang kamu temukan.',
+      ayat: sumber.map((a) => ({
+        ...a,
+        tandai: a.kata.flatMap((_, n) => (jawab.includes(`${a.lokasi}:${n + 1}`) ? [n] : [])),
+        arti: r.arti[a.lokasi].arti.replace(/\[\d+\]/g, ''),
+      })),
+    },
+  };
+  assert.deepEqual(periksaPenutup(p, r), []);
+});
+
 test('berburu di ayat', () => {
   ditolak('2.3', (p) => { p.latihan[1].syarat = ['al', 'jenis=huruf']; }, /jenis kata yang sama/, { ...r, syarat: semuaSyarat });
   ditolak('2.3', (p) => { p.latihan[1].syarat = ['jenis=huruf']; }, /وَٱلْعَصْرِ \(103:1:1\) memuat huruf yang menempel/, { ...r, syarat: semuaSyarat });
@@ -124,6 +156,30 @@ test('berburu di ayat', () => {
   const benar = salin(berkas['2.3']);
   arti({ ayat: '103:1', teks: r.arti['103:1'].arti })(benar);
   assert.deepEqual(periksaPelajaran(benar, r), []);
+});
+
+test('pilah kata', () => {
+  const contoh = bacaJson('alat/pelajaran/uji/pilah-fatihah.json');
+  const periksa = (ubah = () => {}, sampai = contoh.id) => {
+    const b = salin(contoh.latihan[0]);
+    ubah(b.soal);
+    const c = new Konteks(r, sampai);
+    periksaBabak(c, b, 'pilah', LATIHAN);
+    return c.masalah.join('\n');
+  };
+  const kata = (lokasi, bagian, nyala) => ({ lokasi, teks: r.kata.get(lokasi).teks, bagian, tandai: [nyala] });
+  assert.equal(periksa(), '');
+  assert.match(periksa(undefined, '3.9'), /syarat jenis=huruf baru diajarkan di 4\.1/);
+  assert.match(periksa((s) => { s[0].jawab = 'isim'; }), /نَعْبُدُ menurut data: fiil/);
+  assert.match(periksa((s) => { s[0].jawab = 'harf'; }), /harus salah satu dari isim, fiil, huruf/);
+  assert.match(periksa((s) => { s[2].kata.tandai = [1]; }), /menurut data: isim/);
+  assert.match(periksa((s) => { delete s[2].kata.tandai; }), /tandai harus menunjuk satu bagian/);
+  // Tanpa dipotong, وَإِيَّاكَ punya dua jawaban.
+  assert.match(periksa((s) => { s[2].kata = { lokasi: '1:5:3', teks: s[2].kata.teks }; }), /berisi huruf dan isim, potong/);
+  const [al, hamd] = r.potongan.get('1:2:1').map((p) => p.teks);
+  assert.match(periksa((s) => { s[1].kata = kata('1:2:1', [al, hamd], 0); }), /menurut data: tidak bisa ditanyakan/);
+  assert.equal(periksa((s) => { s[1].kata = kata('1:2:1', [al, hamd], 1); }), '');
+  assert.match(periksa((s) => { s[1].kata = kata('1:2:1', [al + hamd.slice(0, 2), hamd.slice(2)], 0); }), /tidak dipotong di batas katanya/);
 });
 
 test('pengecoh yang artinya juga benar ditolak', () => {
@@ -222,4 +278,43 @@ test('kunci kata perbuatan di 1.5 cocok dengan jenis katanya di data', () => {
   for (const s of pelajaran['1.5.json'].cek.soal) {
     s.pilihan.forEach((p, i) => assert.equal(r.kata.get(p.lokasi).jenis, i === s.jawab ? 'fiil' : 'isim', `${s.id} ${p.teks}`));
   }
+});
+
+test('mesin tashrif', () => {
+  const babak = bacaJson('test/data/latihan/tashrif-desain.json').latihan[0];
+  const periksa = (ubah, sampai = '3.7') => {
+    const b = salin(babak);
+    ubah(b.soal[0], b);
+    const c = new Konteks(r, sampai);
+    periksaBabak(c, b, 'tashrif', LATIHAN);
+    return c.masalah.join('\n');
+  };
+  const pilihan = (i, lokasi) => (s) => { s.pilihan[i] = { lokasi, teks: r.kata.get(lokasi).teks }; };
+  // Papan Tashrif di desain bisa ditulis dengan format ini, mulai pelajaran 3.7.
+  assert.equal(periksa(() => {}), '');
+  assert.match(periksa(() => {}, '3.6'), /mudhari=kalian baru diajarkan di 3\.7/);
+  assert.match(periksa((s) => { s.jawab = 0; }), /أَعْبُدُ tidak memenuhi mudhari=kami[^]*نَعْبُدُ juga memenuhi/);
+  assert.match(periksa((s) => { s.syarat = 'waktu=mudhari'; }), /tidak menyebut pelaku/);
+  assert.match(periksa((s) => { s.alasan = 'Awalan {awal}.'; }), /isian \{awal\} tidak dikenal/);
+  assert.match(periksa(pilihan(0, '109:2:4')), /ada pilihan yang sama/);
+  assert.match(periksa(pilihan(0, '1:5:4')), /akarnya ع و ن/);
+  assert.match(periksa(pilihan(0, '109:4:3')), /bukan fi'il/);
+  assert.match(periksa(pilihan(0, '109:4:5')), /bukan mudhari seperti kuncinya/);
+  assert.match(periksa(pilihan(0, '43:45:13')), /majhul/);
+  assert.match(periksa(pilihan(0, '6:56:5')), /karena nashab/);
+  assert.match(periksa(pilihan(0, '10:18:1')), /menempel/); // وَيَعْبُدُونَ
+  assert.match(periksa(pilihan(0, '39:3:11')), /menempel/); // نَعْبُدُهُمْ
+  // تَعْبُدُ di 19:42 berarti "kamu", tetapi tulisannya sama dengan "dia perempuan".
+  assert.match(periksa((s) => { pilihan(0, '19:42:6')(s); s.syarat = 'mudhari=dia-pr'; }), /juga bisa berarti “dia perempuan”/);
+});
+
+test('bentuk dipecah menjadi awalan dan akhiran', () => {
+  const pecah = (lokasi) => {
+    const { teks, akar } = r.kata.get(lokasi);
+    return pecahBentuk(teks, akar);
+  };
+  assert.deepEqual(pecah('1:5:2'), { awalan: 'نَ', akhiran: 'ــُــ' });
+  assert.deepEqual(pecah('109:2:4'), { awalan: 'تَ', akhiran: 'ـُونَ' });
+  assert.deepEqual(pecah('95:4:2'), { awalan: '', akhiran: 'ـْـنَا' }); // خَلَقْنَا
+  assert.equal(pecah('7:23:1'), null); // قَالَا
 });

@@ -4,6 +4,8 @@ import 'buru.dart';
 import 'ketuk_tanda.dart';
 import 'latihan.dart';
 import 'pasang_arti.dart';
+import 'pilah.dart';
+import 'tashrif.dart';
 
 /// Semua jenis latihan. Kuncinya sama dengan `LATIHAN` di
 /// `alat/pelajaran/soal.mjs`.
@@ -13,6 +15,8 @@ final _jenis = <String, BacaLatihan>{
   'ketuk-tanda': (json, materi, pelajaran) =>
       JenisKetukTanda.baca(json, materi, pelajaran: pelajaran),
   'pasang-arti': (json, materi, _) => LatihanPasangArti.baca(json, materi),
+  'pilah': (json, materi, _) => LatihanPilah.baca(json, materi),
+  'tashrif': (json, materi, _) => LatihanTashrif.baca(json, materi),
 };
 
 /// Membaca bidang `latihan` di berkas pelajaran atau penutup.

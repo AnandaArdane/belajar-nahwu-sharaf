@@ -11,10 +11,13 @@
 | `lib/latihan/arti_ayat.dart` | Jenis `arti-ayat`, contoh jenis yang lengkap |
 | `lib/latihan/buru.dart` | Jenis `buru`: mencari kata di dalam ayatnya |
 | `lib/latihan/pasang_arti.dart` | Jenis `pasang-arti`: memasangkan lima kata dengan artinya |
+| `lib/latihan/pilah.dart` | Jenis `pilah`: memilih isim, fi'il, atau huruf untuk kata yang menyala |
+| `lib/latihan/tashrif.dart` | Jenis `tashrif`: memilih bentuk fi'il untuk satu pelaku |
 | `lib/latihan/ketuk_tanda.dart` | Jenis `ketuk-tanda`. Tampilannya di [`KetukTanda`](latihan-ketuk.md) |
 | `lib/komponen/kerangka_soal.dart` | Judul, isi, penjelasan, dan tombol. Bergulir sendiri ke penjelasannya di layar kecil |
 | `lib/komponen/umpan_balik.dart` | Penjelasan jawaban |
 | `lib/komponen/kerangka_panel.dart` | Susunan lain: soal di tengah, dan panel petunjuk atau hasil yang selalu terlihat di bawah |
+| `lib/komponen/kerangka_ungu.dart` | Susunan ketiga: judul dan soal di atas latar ungu, pilihan di tengah, dan panel di bawah |
 | `lib/komponen/kepala_latihan.dart` | Tombol keluar dan garis kemajuan |
 | `lib/data/isian.dart` | Mengisi `{kunci}` dan isian lain di kalimat dari data |
 
@@ -24,11 +27,11 @@
 - `giliran.ulang` memulai soal yang sama dari awal, untuk tombol "Coba soal ini lagi". Hasil terakhir yang dipakai, tetapi soalnya tetap tercatat pernah keliru.
 - Kalau hanya ada satu latihan, garis kemajuan dihitung per soal dan hanya bertambah saat jawabannya benar. Kalau ada beberapa latihan, garisnya dihitung per latihan, seperti "Latihan 1 dari 2" di desain. Kalau satu-satunya latihan hanya punya satu soal, `Latihan.hitungan` boleh membaginya lagi, misalnya lima kata di pasangkan arti.
 - `selesai` menerima id soal yang pernah keliru, dan kata yang keliru sebagai `kata:kitab`, untuk disimpan (A6) dan dijadwalkan ulang (C13).
-- Tombol "Tandai" hanya tampil kalau `tandai` diisi. Lembarnya dibuat di B9.
+- Tombol "Tandai" hanya tampil kalau `tandai` diisi dengan `Penanda`, lihat [tanda.md](tanda.md).
 
 ## Menambah jenis latihan
 
-1. Buat satu berkas di `lib/latihan/` berisi turunan `Latihan`: pembaca datanya, `idSoal`, dan `tampilkan`.
+1. Buat satu berkas di `lib/latihan/` berisi turunan `Latihan`: pembaca datanya, `idSoal`, `kataSoal`, dan `tampilkan`.
 2. Di tampilannya, panggil `giliran.jawab(benar: ...)` sekali begitu hasilnya diketahui, lalu `giliran.lanjut()` dari tombol di bawah.
 3. Daftarkan di `lib/latihan/daftar.dart`. Pemeriksa datanya didaftarkan di `LATIHAN` di `alat/pelajaran/soal.mjs`.
 
@@ -47,10 +50,25 @@ Jenis yang belum terdaftar ditolak saat berkasnya dibaca.
 - "Saya belum yakin" membuka pasangan yang sedang dicari. Kalau belum ada yang dipilih, yang dibuka kata pertama yang belum terpasang.
 - `alat/pelajaran/uji/pasang-tahap-1.json` memuat ke-40 kata Tahap 1 dalam delapan babak. Di sana `ingat` hanya berisi letak ayatnya. Pengingat yang sebenarnya ditulis bersama isi pelajarannya.
 
+## Pilah kata
+
+- Tampilannya `KerangkaUngu`. Latihan lain yang bagian atasnya ungu memakai kerangka itu juga dan mengisi `kepalaUngu`, supaya baris kemajuannya ikut ungu.
+- Kuncinya dicocokkan dengan `data/olahan/potongan.tsv`. Yang menyala harus tepat di batas potongannya dan hanya berisi satu jenis kata, jadi وَإِيَّاكَ dan أَنْعَمْتَ dipotong dulu. ال mengikuti isimnya dan tidak ditanyakan sendiri.
+- Nama jenis dan padanannya diambil dari `data/materi/syarat.json`.
+- `alat/pelajaran/uji/pilah-fatihah.json` berisi sembilan soal dari al-Fatihah, tiga untuk setiap jenis, seperti di prototipe. Isi pelajarannya sendiri ditulis di C12.
+
+## Mesin tashrif
+
+- Mengetuk pilihan hanya mencobanya: awalan, akhiran, dan katanya berganti. Dinilai setelah "Periksa".
+- Awalan dan akhirannya dipecah dari katanya dengan huruf akar, jadi tidak ditulis di berkas. Kotak awalan kosong untuk madhi, karena bentuknya langsung diawali akarnya.
+- Pemeriksa hanya menerima fi'il dari ayat yang berdiri sendiri: huruf akarnya tampak berurutan, tanpa huruf atau kata ganti objek yang menempel, bukan majhul, dan mudhari'-nya bukan nashab atau jazm. Keempat pilihannya seakar, sewaktu, dan sewazan.
+- Pilihan yang tulisannya juga bisa berarti pelaku yang ditanyakan ditolak, misalnya تَعْبُدُ untuk "dia perempuan".
+- Belum ada pelajaran yang memakainya. Soalnya ditulis di isi 3.3 sampai 3.8 (C6 dan C7). Contohnya `test/data/latihan/tashrif-desain.json`.
+
 ## Mencobanya di ponsel
 
 ```sh
 flutter run -t test/uji_latihan.dart --dart-define=berkas=$(base64 -w0 alat/pelajaran/uji/tahap-1.json)
 ```
 
-`test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, dan semua papan berburu di ayat. `test/pasang_arti_test.dart` membandingkan keempat papan pasangkan arti, lalu memainkan ke-40 kata Tahap 1. Isi papan lain disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.
+`test/pilah_test.dart` membandingkan papan Pilah, JawabBenar, dan JawabKeliru. `test/tashrif_test.dart` membandingkan papan Tashrif dan JawabTashrif. `test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, dan semua papan berburu di ayat. `test/pasang_arti_test.dart` membandingkan keempat papan pasangkan arti, lalu memainkan ke-40 kata Tahap 1. Isi papan lain disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.

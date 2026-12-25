@@ -7,6 +7,12 @@ import 'package:belajar_nahwu_sharaf/data/pemuat.dart';
 
 Json bacaJson(String berkas) => jsonDecode(File(berkas).readAsStringSync());
 
+/// Judul semua pelajaran di kurikulum menurut id-nya.
+Map<String, String> judulKurikulum() => {
+  for (final Json p in bacaJson('kurikulum/kurikulum.json')['pelajaran'])
+    p['id']: p['judul'],
+};
+
 /// Materi aplikasi, ditambah istilah yang pelajarannya belum ada di `data/`.
 Materi materiUji() {
   final istilah = bacaJson('data/materi/istilah.json');
@@ -49,4 +55,5 @@ Isi hanyaSesi(Isi isi, String pelajaran) => (
       ),
   ]),
   surah: isi.surah,
+  sumber: isi.sumber,
 );

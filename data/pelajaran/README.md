@@ -12,7 +12,7 @@ Satu pelajaran satu berkas, namanya sama dengan id di kurikulum. Menambah pelaja
 | `data/materi/menyala.json` | Pelajaran yang menyalakan setiap kata surah di Beranda. Disusun otomatis oleh `alat/menyala` |
 | `data/materi/surah.json` | Nama 114 surah untuk menampilkan letak ayat |
 
-Semua berkas punya `"format": 1`. Contoh lengkapnya: [1.1](1.1.json) untuk pelajaran tentang arti kata, dan [2.2](2.2.json) serta [2.3](2.3.json) untuk satu sesi berisi dua pelajaran.
+Semua berkas punya `"format": 1`. Contoh lengkapnya: [1.1](1.1.json) untuk pelajaran tentang arti kata, [2.2](2.2.json) serta [2.3](2.3.json) untuk satu sesi berisi dua pelajaran, dan [penutup Tahap 1](../penutup/tahap-1.json). Berkas di `alat/pelajaran/uji` hanya dipakai tes, bukan isi aplikasi.
 
 ## Memeriksa
 
@@ -30,6 +30,7 @@ Berkas ditolak kalau:
 - soalnya memakai syarat, kosakata, atau istilah dari pelajaran yang lebih baru
 - kuncinya tidak cocok dengan data, atau pengecohnya ternyata juga benar
 - teksnya melewati batas panjang layar
+- hasil penutupnya tidak cocok dengan latihannya, ayatnya, atau terjemahannya
 - pembagian sesinya di `jalur.json` tidak cocok dengan kurikulum, atau latihannya bukan di pelajaran terakhir sesi
 - ada bidang yang kurang, salah tulis, atau jenis yang belum terdaftar
 
@@ -61,7 +62,6 @@ Yang tetap perlu dibaca manusia: kebenaran penjelasan kaidah, `rujukan`, dan art
 - `lokasi` adalah `surah:ayat:kata`, atau `surah:ayat:kata-kata` untuk frasa. `teks` disalin dari `data/olahan/kata.tsv`, bukan diketik, karena urutan harakatnya harus sama.
 - `kosakata` adalah id di [`data/kosakata`](../kosakata/README.md). Tulisan, arti, dan letaknya diambil dari sana.
 - `bagian` memotong tulisannya, dan `tandai` menyebut nomor bagian yang diwarnai, mulai dari 0.
-- Jangan menulis dua kata Arab yang hanya dipisah koma di dalam kalimat, karena urutannya tampak terbalik di layar.
 - `ayat` di latihan ditulis per kata: `{ "lokasi": "1:2", "kata": [...] }`. Tanda waqaf ikut di kata sebelumnya, dipisah spasi.
 
 ### Kalimat
@@ -94,22 +94,33 @@ Pilihan arti ditulis sebagai id kosakata. Gabungan kata ditulis `{ "teks": "dari
 
 ## Latihan dan penutup
 
-Penutup berisi `format`, `tahap`, dan `latihan`. Jenis latihannya sama dengan di pelajaran.
+Jenis latihan di penutup sama dengan di pelajaran. Menambah penutup cukup dengan menambah `data/penutup/tahap-N.json`:
+
+| Bidang | Isi |
+| --- | --- |
+| `format`, `tahap` | Nomor tahapnya sama dengan nama berkasnya |
+| `judul` | Ayat yang diujikan, misalnya “al-Fatihah ayat 1–3”. Tampil di jalur belajar sesudah “Penutup: ” |
+| `latihan` | Semua materi sampai akhir tahapnya boleh ditanyakan |
+| `hasil` | `isi`, satu kalimat di layar hasil, dan `ayat` yang utuh |
+
+`hasil.ayat` berisi `lokasi`, `kata`, `arti` tanpa nomor catatan kaki, dan `tandai`, yaitu nomor kata yang tampil kuning, mulai dari 0. Yang ditandai harus tepat kata yang ditanyakan di `latihan`, termasuk yang tulisannya sama di ayat lain. Kalau keliru, pemeriksa menyebut nomor yang benar.
 
 | `jenis` | Isi |
 | --- | --- |
 | `ketuk-tanda` | `syarat`, tiga petunjuk (`petunjuk`, `bukan`, `terlewat`), dan soal berisi `kata` yang sudah dipotong. `jawab` memasangkan nomor bagian dengan syaratnya, atau `{}` kalau tidak ada |
 | `buru` | `syarat`, dan soal berisi `ayat`, `petunjuk`, `umpan` untuk setiap kata, dan `jawab` berupa lokasi. `arti` boleh diisi `{ "ayat": "1:6", "teks": … }`, sama dengan terjemahannya tanpa nomor catatan kaki |
+| `pilah` | Soal berisi `kata`, `jawab` (`isim`, `fiil`, atau `huruf`), dan `alasan`. Kata yang memuat huruf atau kata ganti yang menempel dipotong dengan `bagian`, lalu `tandai` menunjuk satu bagian yang menyala. Baru bisa dipakai mulai 4.1 |
 | `pasang-arti` | Urutan 5 id kosakata di kolom `arti` dan `kata`, serta `ingat` untuk kelimanya |
 | `arti-ayat` | `benar`, `ayat`, dan soal berisi `nyala` (lokasi kata yang menyala) dan 4 pilihan arti. Kunci berupa gabungan kata perlu `kutipan` dari arti ayatnya |
+| `tashrif` | `petunjuk`, dan soal berisi `akar`, `syarat` pelakunya, 4 `pilihan` kata dari ayat, `jawab`, dan `alasan` yang boleh memuat `{awalan}`, `{akhiran}`, dan `{pelaku}`. Pelakunya ditulis aplikasi di belakang `judul` |
 
 Ulangan harian memakai soal dari pelajaran dan kosakata. “Tandai” menyimpan id pelajaran dan id soal. Keduanya tidak punya berkas sendiri.
 
 ### Menambah yang baru
 
-- **Syarat:** tambahkan di `syarat.json`, misalnya `"jins=pr"`. Nilainya mengikuti kolom `bentuk` di [`data/olahan`](../olahan/README.md). `berarti` dipakai kalau semua kata yang memenuhinya harus berjenis itu, dan menentukan warnanya di latihan `buru`.
+- **Syarat:** tambahkan di `syarat.json`, misalnya `"jins=pr"`. Nilainya mengikuti kolom `bentuk` di [`data/olahan`](../olahan/README.md). `berarti` dipakai kalau semua kata yang memenuhinya harus berjenis itu, dan menentukan warnanya di latihan `buru`. Syarat `jenis=` juga punya `padanan`, misalnya “kata benda”, untuk latihan `pilah`. `bentuk` menggabungkan beberapa nilai untuk pelaku fi'il, misalnya `mudhari=kami`.
 - **Istilah:** tambahkan di `istilah.json`. Tanpa `arti` dan `contoh`, istilahnya hanya dipakai untuk mencegahnya muncul terlalu awal. `umum` untuk kata yang juga punya arti sehari-hari, misalnya “huruf”. `dikenalkan` untuk istilah yang di pelajarannya baru dikenalkan sekilas, misalnya “tanwin” di 1.2. Contoh tanpa `label` tampil katanya saja.
-- **Jenis latihan:** daftarkan di `LATIHAN` di `alat/pelajaran/soal.mjs`, bersama layarnya di aplikasi. Lihat [kerangka latihan](../../docs/kerangka-latihan.md).
+- **Jenis latihan:** daftarkan di `LATIHAN` di `alat/pelajaran/soal.mjs`, bersama layarnya di aplikasi. Kalau jenisnya bertanya tentang kata di ayat, daftarkan juga di `DITANYA`. Lihat [kerangka latihan](../../docs/kerangka-latihan.md).
 
 ## Batas panjang
 
