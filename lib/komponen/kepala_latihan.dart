@@ -11,6 +11,7 @@ class KepalaLatihan extends StatelessWidget {
     required this.maju,
     required this.dari,
     required this.keluar,
+    this.ungu = false,
   });
 
   /// Yang dihitung, untuk pembaca layar, misalnya "Latihan".
@@ -19,6 +20,9 @@ class KepalaLatihan extends StatelessWidget {
   final int dari;
   final VoidCallback keluar;
 
+  /// Di atas latar ungu, lihat `Latihan.kepalaUngu`.
+  final bool ungu;
+
   @override
   Widget build(BuildContext context) {
     return Padding(
@@ -26,7 +30,11 @@ class KepalaLatihan extends StatelessWidget {
       child: Row(
         spacing: 10,
         children: [
-          TombolSilang(nama: 'Keluar dari latihan', ketuk: keluar),
+          TombolSilang(
+            nama: 'Keluar dari latihan',
+            ketuk: keluar,
+            warna: ungu ? Warna.latar : Warna.ungu,
+          ),
           Expanded(
             child: Semantics(
               label: '$nama $maju dari $dari',
@@ -38,7 +46,11 @@ class KepalaLatihan extends StatelessWidget {
                       child: Container(
                         height: 8,
                         decoration: BoxDecoration(
-                          color: i < maju ? Warna.kuning : Warna.pudar,
+                          color: i < maju
+                              ? Warna.kuning
+                              : ungu
+                              ? Warna.unguSedang
+                              : Warna.pudar,
                           borderRadius: BorderRadius.circular(4),
                         ),
                       ),
