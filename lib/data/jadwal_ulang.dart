@@ -5,8 +5,10 @@ const jedaUlang = [1, 3, 7, 14, 30, 60];
 /// Id bahan ulangan untuk satu kosakata.
 String idUlangKata(String kosakata) => 'kata:$kosakata';
 
-/// Id bahan ulangan untuk satu soal latihan di [pelajaran].
-String idUlangSoal(String pelajaran, String soal) => 'soal:$pelajaran/$soal';
+/// Id bahan ulangan untuk satu soal latihan di [pelajaran]. Kata yang keliru di
+/// latihan sudah berbentuk [idUlangKata], jadi dipakai apa adanya.
+String idUlangSoal(String pelajaran, String soal) =>
+    soal.startsWith(idUlangKata('')) ? soal : 'soal:$pelajaran/$soal';
 
 /// Tanggal [waktu] di ponsel. Memakai UTC supaya selisihnya selalu hari utuh,
 /// juga di tempat yang mengubah jam musim panas.

@@ -18,6 +18,7 @@ Jeda 1, 3, dan 7 hari mengikuti contoh di desain. Jeda sesudahnya pilihan C13 da
 | Bahan | Id | Mulai |
 | --- | --- | --- |
 | Kosakata | `kata:kitab` | Sehari setelah cek paham pelajarannya lulus. Kata yang baru ditambahkan ke pelajaran lama ikut masuk |
+| Kosakata yang keliru di latihan | `kata:kitab` | Kembali ke jeda pertama, sehari setelah latihannya selesai |
 | Soal latihan atau penutup yang keliru | `soal:2.3/ketuk-1`, `soal:tahap-1/tutup-1` | Sehari setelah latihannya selesai |
 
 ## Memakainya di layar

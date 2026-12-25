@@ -136,6 +136,20 @@ void main() {
       });
     });
 
+    test('kata latihan yang keliru memakai jadwal katanya sendiri', () async {
+      final kemajuan = await buka();
+      await kemajuan.catatLulus('1.1');
+      jam = DateTime(2026, 12, 26);
+      final jadwal = kemajuan.jadwalUlang(kosakata);
+      await kemajuan.catatUlang(jadwal, 'kata:kitab', benar: true);
+      await kemajuan.catatUlang(jadwal, 'kata:qalb', benar: true);
+      await kemajuan.catatLatihan('1.1', {idUlangKata('qalb')});
+      expect(kemajuan.jadwalUlang(kosakata).berikutnya, {
+        1: ['kata:qalb'],
+        3: ['kata:kitab'],
+      });
+    });
+
     test('hasil ulangan terbaca lagi setelah aplikasi dibuka ulang', () async {
       final awal = await buka();
       await awal.catatLulus('1.1');
