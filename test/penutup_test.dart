@@ -216,6 +216,23 @@ void main() {
     expect(find.text(sesudah.judul), findsOneWidget);
   });
 
+  test(
+    'penutup Tahap 1 terbuka setelah semua pelajaran di berkasnya',
+    () async {
+      final kemajuan = await Kemajuan.buka();
+      final [...pelajaran, ujian] = isi.jalur.tahap.first.sesi;
+      expect(pelajaran, hasLength(10));
+      for (final s in pelajaran) {
+        expect(isi.jalur.keadaan(ujian, kemajuan), KeadaanSesi.terkunci);
+        expect(isi.jalur.keadaan(s, kemajuan), KeadaanSesi.sekarang);
+        final id = s.sesi!.pelajaran.single.id;
+        await kemajuan.catatLulus(id);
+        await kemajuan.catatLatihan(id, const {});
+      }
+      expect(isi.jalur.keadaan(ujian, kemajuan), KeadaanSesi.sekarang);
+    },
+  );
+
   test('belum terbuka selama pelajaran tahapnya belum lengkap', () async {
     final kemajuan = await Kemajuan.buka();
     final j = jalur(tanpa: {'1.7'});

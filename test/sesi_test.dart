@@ -2,6 +2,7 @@ import 'package:belajar_nahwu_sharaf/data/jalur.dart';
 import 'package:belajar_nahwu_sharaf/data/kemajuan.dart';
 import 'package:belajar_nahwu_sharaf/data/pelajaran.dart';
 import 'package:belajar_nahwu_sharaf/data/pemuat.dart';
+import 'package:belajar_nahwu_sharaf/data/sesi.dart';
 import 'package:belajar_nahwu_sharaf/data/tanda.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kartu.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kepala_latihan.dart';
@@ -317,7 +318,7 @@ void main() {
           ukuran: const Size(320, 568),
           skala: skala,
         );
-        await tombol(tester, 'Lanjutkan sesi');
+        await tombol(tester, sesi is Penutup ? 'Mulai sesi' : 'Lanjutkan sesi');
         if (sesi.ringkasan != null) {
           expect(find.byType(LayarRingkasan), findsOneWidget);
         }
