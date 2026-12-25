@@ -8,3 +8,5 @@
 | Arti ayat | [QuranEnc](https://quranenc.com), terjemah Kompleks King Fahd | Tidak diubah, sumber dan nomor versi dicantumkan |
 
 Arti per kata dari pihak lain belum dipakai karena sumber dan lisensinya belum jelas.
+
+Berkas asli yang sudah diunduh ada di [`data/sumber`](../data/sumber/README.md), lengkap dengan versi, lisensi, dan cara memeriksa keutuhannya.
