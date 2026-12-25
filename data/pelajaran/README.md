@@ -113,6 +113,7 @@ Jenis latihan di penutup sama dengan di pelajaran. Menambah penutup cukup dengan
 | `pasang-arti` | Urutan 5 id kosakata di kolom `arti` dan `kata`, serta `ingat` untuk kelimanya |
 | `arti-ayat` | `benar`, `ayat`, dan soal berisi `nyala` (lokasi kata yang menyala) dan 4 pilihan arti. Kunci berupa gabungan kata perlu `kutipan` dari arti ayatnya |
 | `tashrif` | `petunjuk`, dan soal berisi `akar`, `syarat` pelakunya, 4 `pilihan` kata dari ayat, `jawab`, dan `alasan` yang boleh memuat `{awalan}`, `{akhiran}`, dan `{pelaku}`. Pelakunya ditulis aplikasi di belakang `judul` |
+| `akar` | `petunjuk`, `penjelasan` dengan isian `{akar}` dan `{seakar}`, dan soal berisi `kata`, `huruf` (ubinnya, mulai dari kanan), `akar`, dan `seakar` (banyaknya kata seakar). Kalau ketiganya tidak cocok, pemeriksa menyebut nilai yang benar, jadi tinggal disalin |
 
 Ulangan harian memakai soal dari pelajaran dan kosakata. “Tandai” menyimpan id pelajaran dan id soal. Keduanya tidak punya berkas sendiri.
 
