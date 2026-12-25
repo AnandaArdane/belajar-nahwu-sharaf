@@ -3,7 +3,7 @@
 import { fileURLToPath } from 'node:url';
 import { BATAS, FORMAT, Konteks } from './konteks.mjs';
 import { bacaFolder, bacaRujukan, kataDi, rapikanIstilah } from './rujukan.mjs';
-import { CEK, LATIHAN, periksaBabak } from './soal.mjs';
+import { CEK, DITANYA, LATIHAN, periksaBabak } from './soal.mjs';
 
 const WARNA = ['netral', 'isim', 'fiil', 'huruf'];
 
@@ -94,6 +94,30 @@ export function periksaPelajaran(p, r) {
   });
 }
 
+/**
+ * Hasil penutup: ayat utuh dengan terjemahannya. Yang ditandai harus tepat kata yang ditanyakan di latihannya,
+ * termasuk kata yang tulisannya sama di ayat lain.
+ */
+function periksaHasil(c, h, latihan, di) {
+  if (!c.bidang(h, di, ['isi', 'ayat'])) return;
+  c.teks(h.isi, `${di}.isi`, { maks: BATAS.umpan });
+  if (!c.daftar(h.ayat, `${di}.ayat`)) return;
+  const ditanya = new Set(
+    latihan.flatMap((l) => l.soal.flatMap((s) => DITANYA[l.jenis]?.(s) ?? [])).flatMap((x) => kataDi(x, c.r) ?? []).map((k) => k.teks),
+  );
+  h.ayat.forEach((a, i) => {
+    const d = `${di}.ayat[${i}]`;
+    if (!c.bidang(a, d, ['lokasi', 'kata', 'tandai', 'arti'])) return;
+    if (!/^\d+:\d+$/.test(a.lokasi)) return c.catat(d, 'harus satu ayat utuh');
+    const kata = [...c.ayat([{ lokasi: a.lokasi, kata: a.kata }], d).values()];
+    if (!kata.length) return;
+    // Nomor catatan kaki seperti [8] tidak ikut ditampilkan.
+    if (a.arti !== c.r.arti[a.lokasi]?.arti.replace(/\[\d+\]/g, '')) c.catat(d, `arti ${a.lokasi} tidak sama dengan terjemahannya`);
+    const tandai = kata.flatMap((k, n) => (ditanya.has(k.teks) ? [n] : []));
+    if (JSON.stringify(a.tandai) !== JSON.stringify(tandai)) c.catat(d, `tandai menurut latihannya: ${tandai.join(', ') || 'tidak ada'}`);
+  });
+}
+
 /** Memeriksa satu berkas penutup tahap. Semua materi tahap itu dianggap sudah diajarkan. */
 export function periksaPenutup(p, r) {
   if (p?.format !== FORMAT) return [`format ${p?.format} tidak dikenal, seharusnya ${FORMAT}`];
@@ -101,8 +125,11 @@ export function periksaPenutup(p, r) {
   if (!terakhir) return [`tahap ${p.tahap} tidak ada di kurikulum`];
   const c = new Konteks(r, terakhir.id);
   return jalankan(c, () => {
-    c.bidang(p, 'penutup', ['format', 'tahap', 'latihan']);
-    if (c.daftar(p.latihan, 'latihan')) p.latihan.forEach((b, i) => periksaBabak(c, b, `latihan[${i}]`, LATIHAN));
+    c.bidang(p, 'penutup', ['format', 'tahap', 'judul', 'latihan', 'hasil']);
+    c.teks(p.judul, 'judul', { maks: BATAS.penutup });
+    if (!c.daftar(p.latihan, 'latihan')) return;
+    p.latihan.forEach((b, i) => periksaBabak(c, b, `latihan[${i}]`, LATIHAN));
+    periksaHasil(c, p.hasil, p.latihan, 'hasil');
   });
 }
 

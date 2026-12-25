@@ -12,7 +12,7 @@ Satu pelajaran satu berkas, namanya sama dengan id di kurikulum. Menambah pelaja
 | `data/materi/menyala.json` | Pelajaran yang menyalakan setiap kata surah di Beranda. Disusun otomatis oleh `alat/menyala` |
 | `data/materi/surah.json` | Nama 114 surah untuk menampilkan letak ayat |
 
-Semua berkas punya `"format": 1`. Contoh lengkapnya: [2.2](2.2.json), [2.3](2.3.json), dan contoh uji [1.1](../../alat/pelajaran/uji/1.1.json) serta [penutup Tahap 1](../../alat/pelajaran/uji/tahap-1.json). Kedua contoh uji belum menjadi isi aplikasi.
+Semua berkas punya `"format": 1`. Contoh lengkapnya: [2.2](2.2.json), [2.3](2.3.json), dan [penutup Tahap 1](../penutup/tahap-1.json). Berkas di `alat/pelajaran/uji` hanya dipakai tes, bukan isi aplikasi.
 
 ## Memeriksa
 
@@ -28,6 +28,7 @@ Berkas ditolak kalau:
 - soalnya memakai syarat, kosakata, atau istilah dari pelajaran yang lebih baru
 - kuncinya tidak cocok dengan data, atau pengecohnya ternyata juga benar
 - teksnya melewati batas panjang layar
+- hasil penutupnya tidak cocok dengan latihannya, ayatnya, atau terjemahannya
 - pembagian sesinya di `jalur.json` tidak cocok dengan kurikulum, atau latihannya bukan di pelajaran terakhir sesi
 - ada bidang yang kurang, salah tulis, atau jenis yang belum terdaftar
 
@@ -91,7 +92,16 @@ Pilihan arti ditulis sebagai id kosakata. Gabungan kata ditulis `{ "teks": "dari
 
 ## Latihan dan penutup
 
-Penutup berisi `format`, `tahap`, dan `latihan`. Jenis latihannya sama dengan di pelajaran.
+Jenis latihan di penutup sama dengan di pelajaran. Menambah penutup cukup dengan menambah `data/penutup/tahap-N.json`:
+
+| Bidang | Isi |
+| --- | --- |
+| `format`, `tahap` | Nomor tahapnya sama dengan nama berkasnya |
+| `judul` | Ayat yang diujikan, misalnya “al-Fatihah ayat 1–3”. Tampil di jalur belajar sesudah “Penutup: ” |
+| `latihan` | Semua materi sampai akhir tahapnya boleh ditanyakan |
+| `hasil` | `isi`, satu kalimat di layar hasil, dan `ayat` yang utuh |
+
+`hasil.ayat` berisi `lokasi`, `kata`, `arti` tanpa nomor catatan kaki, dan `tandai`, yaitu nomor kata yang tampil kuning, mulai dari 0. Yang ditandai harus tepat kata yang ditanyakan di `latihan`, termasuk yang tulisannya sama di ayat lain. Kalau keliru, pemeriksa menyebut nomor yang benar.
 
 | `jenis` | Isi |
 | --- | --- |
@@ -106,7 +116,7 @@ Ulangan harian memakai soal dari pelajaran dan kosakata. “Tandai” menyimpan 
 
 - **Syarat:** tambahkan di `syarat.json`, misalnya `"jins=pr"`. Nilainya mengikuti kolom `bentuk` di [`data/olahan`](../olahan/README.md). `berarti` dipakai kalau semua kata yang memenuhinya harus berjenis itu, dan menentukan warnanya di latihan `buru`.
 - **Istilah:** tambahkan di `istilah.json`. Tanpa `arti` dan `contoh`, istilahnya hanya dipakai untuk mencegahnya muncul terlalu awal. `umum` untuk kata yang juga punya arti sehari-hari, misalnya “huruf”. `dikenalkan` untuk istilah yang di pelajarannya baru dikenalkan sekilas, misalnya “tanwin” di 1.2. Contoh tanpa `label` tampil katanya saja.
-- **Jenis latihan:** daftarkan di `LATIHAN` di `alat/pelajaran/soal.mjs`, bersama layarnya di aplikasi. Lihat [kerangka latihan](../../docs/kerangka-latihan.md).
+- **Jenis latihan:** daftarkan di `LATIHAN` di `alat/pelajaran/soal.mjs`, bersama layarnya di aplikasi. Kalau jenisnya bertanya tentang kata di ayat, daftarkan juga di `DITANYA`. Lihat [kerangka latihan](../../docs/kerangka-latihan.md).
 
 ## Batas panjang
 
