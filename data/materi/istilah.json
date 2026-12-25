@@ -1,0 +1,81 @@
+{
+  "format": 1,
+  "istilah": {
+    "isim": {
+      "nama": "Isim",
+      "pelajaran": "2.1",
+      "arti": "Kata yang menamai orang, benda, tempat, atau sifat.",
+      "contoh": [
+        {"kata": {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"}},
+        {"kata": {"lokasi": "24:35:9", "teks": "مِصْبَاحٌ"}},
+        {"kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ"}}
+      ]
+    },
+    "tanwin": {
+      "nama": "Tanwin",
+      "pelajaran": "1.2",
+      "arti": "Harakat rangkap di akhir kata, dibaca seperti ada bunyi n.",
+      "contoh": [
+        {"kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ"}, "label": "akhir -un"},
+        {"kata": {"lokasi": "73:15:11", "teks": "رَسُولًا"}, "label": "akhir -an"},
+        {"kata": {"lokasi": "106:4:4", "teks": "جُوعٍ"}, "label": "akhir -in"}
+      ]
+    },
+    "hurufjar": {
+      "nama": "Huruf jar",
+      "pelajaran": "4.2",
+      "arti": "Huruf di depan isim yang membuat isim itu jar. Akhirnya umumnya menjadi kasrah.",
+      "contoh": [
+        {"kata": {"kosakata": "min"}, "label": "min"},
+        {"kata": {"kosakata": "fi"}, "label": "fi"},
+        {"kata": {"kosakata": "bi"}, "label": "bi-"},
+        {"kata": {"kosakata": "li"}, "label": "li-"}
+      ]
+    },
+    "jar": {
+      "nama": "Jar",
+      "pelajaran": "4.2",
+      "arti": "Keadaan isim yang tandanya umumnya kasrah di akhir kata.",
+      "contoh": [{"kata": {"lokasi": "1:1:1", "teks": "بِسْمِ"}, "label": "setelah بِ"}, {"kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ"}, "label": "setelah بِ"}]
+    },
+    "irab": {
+      "nama": "I'rab",
+      "pelajaran": "5.1",
+      "arti": "Perubahan di akhir kata karena pengaruh kata lain dalam kalimat.",
+      "contoh": [
+        {"kata": {"lokasi": "42:15:19", "teks": "ٱللَّهُ"}, "label": "akhir -u"},
+        {"kata": {"lokasi": "3:51:2", "teks": "ٱللَّهَ"}, "label": "akhir -a"},
+        {"kata": {"lokasi": "1:1:2", "teks": "ٱللَّهِ"}, "label": "akhir -i"}
+      ]
+    },
+    "huruf": {"nama": "Huruf", "pelajaran": "4.1", "umum": true},
+    "murab": {"nama": "Mu'rab", "pelajaran": "5.2"},
+    "mabni": {"nama": "Mabni", "pelajaran": "5.2"},
+    "rafa": {"nama": "Rafa'", "pelajaran": "5.3"},
+    "nashab": {"nama": "Nashab", "pelajaran": "5.3"},
+    "jazm": {"nama": "Jazm", "pelajaran": "5.3"},
+    "majrur": {"nama": "Majrur", "pelajaran": "5.5"},
+    "idhafah": {"nama": "Idhafah", "pelajaran": "5.6"},
+    "mudhaf": {"nama": "Mudhaf", "pelajaran": "5.6"},
+    "ghairumunsharif": {"nama": "Ghairu munsharif", "pelajaran": "5.10"},
+    "naat": {"nama": "Na'at", "pelajaran": "5.12"},
+    "manut": {"nama": "Man'ut", "pelajaran": "5.12"},
+    "ismiyyah": {"nama": "Ismiyyah", "pelajaran": "6.1"},
+    "filiyyah": {"nama": "Fi'liyyah", "pelajaran": "6.1"},
+    "mubtada": {"nama": "Mubtada", "pelajaran": "6.2"},
+    "khabar": {"nama": "Khabar", "pelajaran": "6.2"},
+    "fail": {"nama": "Fa'il", "pelajaran": "6.4"},
+    "mutaaddi": {"nama": "Muta'addi", "pelajaran": "6.5"},
+    "mafulbih": {"nama": "Maf'ul bih", "pelajaran": "6.6"},
+    "malum": {"nama": "Ma'lum", "pelajaran": "6.7"},
+    "majhul": {"nama": "Majhul", "pelajaran": "6.7"},
+    "naibulfail": {"nama": "Na'ibul fa'il", "pelajaran": "6.8"},
+    "wazan": {"nama": "Wazan", "pelajaran": "8.1"},
+    "mashdar": {"nama": "Mashdar", "pelajaran": "8.10"},
+    "tamyiz": {"nama": "Tamyiz", "pelajaran": "10.4"},
+    "istitsna": {"nama": "Istitsna'", "pelajaran": "10.6"},
+    "munada": {"nama": "Munada", "pelajaran": "10.8"},
+    "taukid": {"nama": "Taukid", "pelajaran": "10.9"},
+    "badal": {"nama": "Badal", "pelajaran": "10.10"}
+  }
+}

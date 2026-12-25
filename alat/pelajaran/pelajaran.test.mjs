@@ -1,0 +1,160 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import { periksaKurikulum, periksaMateri, periksaPelajaran, periksaPenutup, periksaSemua } from './periksa.mjs';
+import { bacaFolder, bacaJson, bacaRujukan, penuhi } from './rujukan.mjs';
+
+const r = bacaRujukan();
+const salin = (o) => structuredClone(o);
+const pelajaran = bacaFolder('data/pelajaran/');
+const berkas = {
+  2.2: pelajaran['2.2.json'],
+  2.3: pelajaran['2.3.json'],
+  1.1: bacaJson('alat/pelajaran/uji/1.1.json'),
+  penutup: bacaJson('alat/pelajaran/uji/tahap-1.json'),
+};
+
+/** Mengubah satu hal di berkas yang lulus, lalu memastikan masalah yang dimaksud ditemukan. */
+function ditolak(nama, ubah, pesan, rujukan = r) {
+  const p = salin(berkas[nama]);
+  ubah(p);
+  const masalah = (nama === 'penutup' ? periksaPenutup : periksaPelajaran)(p, rujukan);
+  assert.ok(masalah.some((m) => pesan.test(m)), `${pesan} tidak ada di:\n${masalah.join('\n') || '(lulus)'}`);
+}
+
+test('semua berkas yang tersimpan lulus', () => {
+  assert.deepEqual(periksaSemua(r, pelajaran, bacaFolder('data/penutup/')), []);
+});
+
+test('pelajaran 1.1 dan penutup Tahap 1 dari contoh isi B2 bisa ditulis dengan format ini', () => {
+  assert.deepEqual(periksaPelajaran(berkas['1.1'], r), []);
+  assert.deepEqual(periksaPenutup(berkas.penutup, r), []);
+});
+
+test('contoh harus sama persis dengan ayatnya', () => {
+  const visual = (p) => p.langkah[0].visual.kata;
+  ditolak('2.2', (p) => { visual(p).lokasi = '106:3:3'; }, /tidak sama dengan 106:3:3/);
+  ditolak('2.2', (p) => { visual(p).lokasi = '106:9:1'; }, /lokasi 106:9:1 tidak ada/);
+  ditolak('2.2', (p) => { p.langkah[1].visual.baris[0].kata.teks = 'ٱلْإِنسَٰنَ'; }, /tidak sama dengan 55:3:2/);
+  ditolak('2.2', (p) => { p.langkah[1].visual.baris[1].kata.teks = r.kata.get('1:1:4').teks.normalize('NFC'); }, /urutan harakat/);
+  ditolak('2.2', (p) => { visual(p).bagian = ['ٱل', 'ْبَيْتِ']; }, /memisahkan harakat/);
+  ditolak('2.2', (p) => { visual(p).bagian = ['ٱلْ', 'بَيْت']; }, /tidak menyusun kata/);
+  ditolak('2.3', (p) => { p.latihan[1].soal[0].ayat[1].kata.pop(); }, /katanya tidak sama dengan 103:2/);
+  ditolak('2.2', (p) => { p.langkah[2].isi = 'Pada أَلْقُ, alif dan lam asli.'; }, /أَلْقُ tidak ada di data/);
+});
+
+test('contoh kurikulum yang ejaannya berbeda ditolak', () => {
+  const k = salin(r.kurikulum);
+  k.pelajaran[0].contoh[0].teks = 'ٱلْكِتَٰبُ';
+  assert.match(periksaKurikulum({ ...r, kurikulum: k })[0], /1\.1.*tidak sama dengan 2:2:2/);
+});
+
+test('soal hanya memakai materi yang sudah diajarkan', () => {
+  // Syarat
+  ditolak('2.2', (p) => { p.cek.syarat = 'tanwin'; }, /syarat tanwin baru diajarkan di 2\.3/);
+  ditolak('2.3', (p) => { p.latihan[1].syarat.push('jenis=fiil'); }, /syarat jenis=fiil baru diajarkan di 3\.1/);
+  // Istilah, dengan ejaan apostrof mana pun
+  ditolak('2.2', (p) => { p.cek.tanya = 'Mana yang nakirah?'; }, /“nakirah” baru diajarkan di 2\.4/);
+  ditolak('2.3', (p) => { p.latihan[0].soal[0].alasan = 'Ini fi’il.'; }, /baru diajarkan di 3\.1/);
+  ditolak('2.3', (p) => { p.latihan[0].soal[0].alasan = "Ini fa'il."; }, /baru diajarkan di 6\.4/);
+  // Kosakata: soal, pengecoh, gabungan kata, dan pasangan
+  ditolak('1.1', (p) => { p.cek.soal[0].pilihan[0] = 'ard'; }, /kata ard baru diajarkan di 1\.4/);
+  ditolak('1.1', (p) => { p.cek.soal[0].pilihan[0] = { teks: 'dari hati', dari: ['min', 'qalb'], alasan: 'x' }; }, /kata min baru/);
+  ditolak('1.1', (p) => { p.latihan[0].soal[0].arti[0] = 'min'; }, /kata min baru diajarkan di 1\.2/);
+});
+
+test('istilah yang belum sampai hanya boleh muncul sebagai tautan di penjelasan', () => {
+  ditolak('2.3', (p) => { p.ringkasan.nanti = 'Tanda lain datang dari huruf jar.'; }, /baru diajarkan di 4\.2/);
+  ditolak('2.3', (p) => { p.latihan[0].petunjuk = 'Cari {hurufjar|huruf jar}.'; }, /tidak bisa diketuk di sini/);
+  ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {mubtada|mubtada}.'; }, /belum punya ringkasan/);
+  ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {isim|isim.'; }, /tidak berpasangan/);
+});
+
+test('kunci jawaban dicocokkan dengan data', () => {
+  ditolak('2.2', (p) => { p.cek.soal[0].jawab = 0; }, /نَعْبُدُ tidak memenuhi al/);
+  ditolak('2.2', (p) => { p.cek.soal[0].pilihan[0] = { lokasi: '1:4:3', teks: r.kata.get('1:4:3').teks }; }, /juga memenuhi al/);
+  ditolak('2.2', (p) => { p.cek.soal[0].pilihan[0] = { lokasi: '1:1:2', teks: r.kata.get('1:1:2').teks }; }, /meragukan untuk al/);
+  ditolak('2.2', (p) => { delete p.cek.syarat; p.cek.rujukan = 'x'; }, /harus memakai syarat/);
+  ditolak('2.3', (p) => { delete p.cek.syarat; }, /syarat atau rujukan/);
+  ditolak('2.3', (p) => { p.latihan[0].soal[3].jawab = { 2: 'tanwin' }; }, /menurut data: tidak ada/);
+  ditolak('2.3', (p) => { p.latihan[0].soal[0].jawab = { 1: 'al' }; }, /bagian 1 tidak memuat al/);
+  ditolak('2.3', (p) => { p.latihan[1].soal[0].jawab.pop(); }, /menurut data: 103:1:1, 103:2:2, 103:2:4/);
+  ditolak('1.1', (p) => { p.cek.soal[0].jawab = 0; }, /jawabannya bukan arti kitab/);
+  ditolak('penutup', (p) => { p.latihan[0].soal[1].jawab = 0; }, /tidak ada di \S+$/);
+  ditolak('penutup', (p) => { p.latihan[0].soal[0].pilihan[1].kutipan = 'dengan nama Allah'; }, /kutipan .* tidak ada di arti 1:1/);
+  ditolak('penutup', (p) => { p.latihan[0].soal[3].nyala = '1:4:1'; }, /nyala 1:4:1 tidak ada/);
+});
+
+test('pengecoh yang artinya juga benar ditolak', () => {
+  const soal = (p) => p.latihan[0].soal[1];
+  ditolak('penutup', (p) => { soal(p).pilihan[0] = { teks: 'Maha Penyayang', alasan: 'x' }; }, /juga arti yang benar/);
+  ditolak('1.1', (p) => { p.cek.soal[2].pilihan[1] = { teks: 'ujian', alasan: 'x' }; }, /“ujian” juga arti yang benar/);
+});
+
+test('teks yang terlalu panjang ditolak, termasuk setelah isiannya terisi', () => {
+  ditolak('2.2', (p) => { p.langkah[0].isi = 'a '.repeat(81); }, /162 huruf, batasnya 160/);
+  ditolak('2.2', (p) => { p.cek.benar = `{kunci} ${'a'.repeat(115)}`; }, /penjelasannya \d+ huruf, batasnya 120/);
+  ditolak('1.1', (p) => { p.cek.soal[2].pilihan[1].teks = 'tuduhan yang sama sekali palsu'; }, /batasnya 25/);
+});
+
+test('bentuk berkas yang salah ditolak', () => {
+  ditolak('2.2', (p) => { p.format = 2; }, /format 2 tidak dikenal/);
+  ditolak('2.2', (p) => { p.id = '2.99'; }, /tidak ada di kurikulum/);
+  ditolak('2.2', (p) => { p.judul = 'Lain'; }, /berbeda dari kurikulum/);
+  ditolak('2.2', (p) => { p.warna = 'merah'; }, /merah tidak dikenal/);
+  ditolak('2.2', (p) => { p.lankah = []; }, /lankah tidak dikenal/);
+  ditolak('2.2', (p) => { delete p.langkah; }, /langkah belum diisi/);
+  ditolak('2.2', (p) => { p.langkah[0].visual.jenis = 'video'; }, /jenis video belum terdaftar/);
+  ditolak('2.2', (p) => { p.cek.jenis = 'toString'; }, /jenis toString belum terdaftar/);
+  ditolak('2.2', (p) => { p.cek.soal.pop(); }, /minimal 5/);
+  ditolak('2.2', (p) => { p.cek.soal[1].id = 'cek-1'; }, /id cek-1 sudah dipakai/);
+  ditolak('2.2', (p) => { p.cek.soal[1].jawab = 4; }, /tidak menunjuk pilihan/);
+  ditolak('2.2', (p) => { p.cek.benar = '{kuncinya} benar.'; }, /isian \{kuncinya\} tidak dikenal/);
+  assert.match(periksaSemua(r, { '9.json': berkas['2.2'] }, {})[0], /namanya harus sama dengan id/);
+});
+
+test('berkas yang bidangnya hilang atau salah jenis dilaporkan, tidak membuat pemeriksa berhenti', () => {
+  // Menghapus dan mengganti setiap nilai di keempat berkas, satu per satu.
+  const jalur = (o, awal = []) =>
+    o && typeof o === 'object' ? Object.keys(o).flatMap((k) => [[...awal, k], ...jalur(o[k], [...awal, k])]) : [];
+  for (const [nama, asli] of Object.entries(berkas)) {
+    const periksa = nama === 'penutup' ? periksaPenutup : periksaPelajaran;
+    for (const j of jalur(asli)) {
+      for (const nilai of [undefined, null, 7, {}]) {
+        const p = salin(asli);
+        const induk = j.slice(0, -1).reduce((o, k) => o[k], p);
+        if (nilai === undefined) delete induk[j.at(-1)];
+        else induk[j.at(-1)] = nilai;
+        const masalah = periksa(p, r);
+        // Kosong atau angka tidak pernah benar, kecuali nomor tahap.
+        if ((nilai === null || nilai === 7) && j.join() !== 'tahap') {
+          assert.ok(masalah.length, `${nama} ${j.join('.')} = ${nilai} lulus`);
+        }
+      }
+    }
+  }
+});
+
+test('istilah dan syarat dicocokkan dengan kurikulum', () => {
+  const ubah = (bidang, f) => {
+    const x = salin(r[bidang]);
+    f(x[bidang]);
+    return periksaMateri({ ...r, [bidang]: x }).join('\n');
+  };
+  assert.match(ubah('istilah', (i) => { i.isim.pelajaran = '3.1'; }), /di kurikulum diajarkan di 2\.1/);
+  assert.match(ubah('istilah', (i) => { delete i.isim.contoh; }), /contoh belum diisi/);
+  assert.match(ubah('syarat', (s) => { s.al.pelajaran = '12.1'; }), /tidak ada di kurikulum/);
+});
+
+test('syarat dibaca dari tabel kata', () => {
+  const uji = (syarat, lokasi) => penuhi(syarat, r.kata.get(lokasi), r);
+  assert.equal(uji('al', '96:4:3'), true); // بِٱلْقَلَمِ
+  assert.equal(uji('al', '7:117:5'), false); // أَلْقِ
+  assert.equal(uji('al', '1:2:2'), null); // لِلَّهِ
+  assert.equal(uji('al', '1:7:2'), null); // ٱلَّذِينَ
+  assert.equal(uji('tanwin', '112:1:4'), true);
+  assert.equal(uji('jenis=isim', '1:1:1'), true);
+  assert.equal(uji('jenis=isim', '78:1:1'), null); // عَمَّ, huruf dan isim
+  assert.equal(uji('waktu=amr', '7:117:5'), true);
+  assert.equal(uji('waktu=amr', '1:1:1'), false);
+  assert.equal(uji('jumlah=satu', '106:3:4'), null); // sumber tidak menyebut jumlahnya
+});

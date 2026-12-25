@@ -1,0 +1,107 @@
+# Isi pelajaran
+
+Satu pelajaran satu berkas, namanya sama dengan id di kurikulum. Menambah pelajaran cukup dengan menambah berkas di sini.
+
+| Folder | Isi |
+| --- | --- |
+| `data/pelajaran/2.2.json` | Penjelasan, cek paham, ringkasan, dan latihan satu pelajaran |
+| `data/penutup/tahap-1.json` | Ujian penutup satu tahap |
+| `data/materi/istilah.json` | Ringkasan istilah yang bisa diketuk, dan pelajaran yang mengajarkannya |
+| `data/materi/syarat.json` | Syarat yang bisa ditanyakan di soal, dan pelajaran yang mengajarkannya |
+| `data/materi/surah.json` | Nama 114 surah untuk menampilkan letak ayat |
+
+Semua berkas punya `"format": 1`. Contoh lengkapnya: [2.2](2.2.json), [2.3](2.3.json), dan contoh uji [1.1](../../alat/pelajaran/uji/1.1.json) serta [penutup Tahap 1](../../alat/pelajaran/uji/tahap-1.json). Kedua contoh uji belum menjadi isi aplikasi.
+
+## Memeriksa
+
+```
+cd alat/pelajaran
+npm run periksa
+npm test
+```
+
+Berkas ditolak kalau:
+
+- katanya tidak sama persis dengan ayat di `lokasi`-nya, atau kata berharakat di dalam kalimat tidak ada di data
+- soalnya memakai syarat, kosakata, atau istilah dari pelajaran yang lebih baru
+- kuncinya tidak cocok dengan data, atau pengecohnya ternyata juga benar
+- teksnya melewati batas panjang layar
+- ada bidang yang kurang, salah tulis, atau jenis yang belum terdaftar
+
+Yang tetap perlu dibaca manusia: kebenaran penjelasan kaidah, `rujukan`, dan arti di `teks` yang ditulis sendiri.
+
+## Satu pelajaran
+
+| Bidang | Isi |
+| --- | --- |
+| `id`, `judul` | Sama dengan kurikulum. Tahap dan urutannya juga dibaca dari sana |
+| `warna` | `netral`, `isim`, `fiil`, atau `huruf` |
+| `langkah` | Tiga penjelasan, masing-masing `judul`, `isi`, dan `visual` |
+| `cek` | Cek paham, minimal 5 soal |
+| `ringkasan` | Boleh tidak ada. `judul`, `baris`, `isi`, lalu `selain` dan `nanti` kalau perlu |
+| `latihan` | Daftar latihan, boleh kosong |
+
+`id` pelajaran dan `id` soal tidak diganti setelah dirilis, karena kemajuan dan soal yang ditandai disimpan dengan id itu.
+
+### Kata Arab
+
+```json
+{ "lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "bagian": ["ٱلْ", "بَيْتِ"], "tandai": [0] }
+{ "kosakata": "kitab" }
+```
+
+- `lokasi` adalah `surah:ayat:kata`, atau `surah:ayat:kata-kata` untuk frasa. `teks` disalin dari `data/olahan/kata.tsv`, bukan diketik, karena urutan harakatnya harus sama.
+- `kosakata` adalah id di [`data/kosakata`](../kosakata/README.md). Tulisan, arti, dan letaknya diambil dari sana.
+- `bagian` memotong tulisannya, dan `tandai` menyebut nomor bagian yang diwarnai, mulai dari 0.
+- `ayat` di latihan ditulis per kata: `{ "lokasi": "1:2", "kata": [...] }`. Tanda waqaf ikut di kata sebelumnya, dipisah spasi.
+
+### Kalimat
+
+- `{isim|isim}` adalah istilah yang bisa diketuk: id di `istilah.json`, lalu tulisannya. Hanya di `langkah.isi`, `ringkasan.isi`, dan `ringkasan.nanti`.
+- Istilah yang belum diajarkan hanya boleh muncul sebagai tautan seperti itu, karena ringkasannya bisa langsung dibuka. Di soal tidak boleh sama sekali.
+- `{kunci}`, `{pilihan}`, `{kata}`, dan `{katanya}` diisi aplikasi saat soal dijawab. Huruf pertama kalimat dibesarkan.
+
+### Visual
+
+| `jenis` | Isi |
+| --- | --- |
+| `kata` | `kata` |
+| `daftar` | 3 `baris` berisi `kata`, dan `label` kalau bukan letak ayatnya |
+| `banding` | 2 `baris` berisi `label` dan `kata` |
+| `geser` | `kata`, dan 2 `baris` berisi `label` dan `teks` |
+
+## Cek paham
+
+`tanya`, `benar`, `salah`, `lulus`, dan `soal` dengan 4 `pilihan`. `jawab` adalah nomor pilihan yang benar, mulai dari 0.
+
+| `jenis` | Soal | Penjelasan setelah dijawab |
+| --- | --- | --- |
+| `pilih-kata` | Pilihannya kata dari ayat | Benar: `benar`, lalu `alasan` soal. Keliru: `alasan` pilihan itu atau `salah`, lalu `benar` |
+| `pilih-arti` | `kata` adalah id kosakata, pilihannya arti | Benar: `benar`, lalu `alasan` soal. Keliru: `benar`, lalu `alasan` pilihan itu atau `salah` |
+
+Kunci `pilih-kata` berasal dari `syarat`, yang dihitung dari tabel kata, atau dari `rujukan` kalau dipilih sendiri. Pelajaran yang `kunci`-nya `Otomatis` di kurikulum wajib memakai `syarat`.
+
+Pilihan arti ditulis sebagai id kosakata. Gabungan kata ditulis `{ "teks": "dari Allah", "dari": ["min", "allah"] }`. Pengecoh khusus ditulis dengan `alasan`-nya sendiri.
+
+## Latihan dan penutup
+
+Penutup berisi `format`, `tahap`, dan `latihan`. Jenis latihannya sama dengan di pelajaran.
+
+| `jenis` | Isi |
+| --- | --- |
+| `ketuk-tanda` | `syarat`, tiga petunjuk (`petunjuk`, `bukan`, `terlewat`), dan soal berisi `kata` yang sudah dipotong. `jawab` memasangkan nomor bagian dengan syaratnya, atau `{}` kalau tidak ada |
+| `buru` | `syarat`, dan soal berisi `ayat`, `petunjuk`, `umpan` untuk setiap kata, dan `jawab` berupa lokasi |
+| `pasang-arti` | Urutan 5 id kosakata di kolom `arti` dan `kata`, serta `ingat` untuk kelimanya |
+| `arti-ayat` | `benar`, `ayat`, dan soal berisi `nyala` (lokasi kata yang menyala) dan 4 pilihan arti. Kunci berupa gabungan kata perlu `kutipan` dari arti ayatnya |
+
+Ulangan harian memakai soal dari pelajaran dan kosakata. “Tandai” menyimpan id pelajaran dan id soal. Keduanya tidak punya berkas sendiri.
+
+### Menambah yang baru
+
+- **Syarat:** tambahkan di `syarat.json`, misalnya `"jins=pr"`. Nilainya mengikuti kolom `bentuk` di [`data/olahan`](../olahan/README.md). `berarti` dipakai kalau semua kata yang memenuhinya harus berjenis itu.
+- **Istilah:** tambahkan di `istilah.json`. Tanpa `arti` dan `contoh`, istilahnya hanya dipakai untuk mencegahnya muncul terlalu awal. `umum` untuk kata yang juga punya arti sehari-hari, misalnya “huruf”.
+- **Jenis latihan:** daftarkan di `LATIHAN` di `alat/pelajaran/soal.mjs`, bersama layarnya di aplikasi.
+
+## Batas panjang
+
+Dihitung untuk layar 390 × 844 tanpa menghitung harakat, dan diuji lagi di ponsel kecil pada task R2. Angkanya ada di `BATAS` di `alat/pelajaran/konteks.mjs`. Batas dari pola layar B2 hanya perkiraan, dan batas `judul` serta `tanya` ditaksir dari judul terpanjang di desain.
