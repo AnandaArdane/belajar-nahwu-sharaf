@@ -47,17 +47,21 @@ class LayarBeranda extends StatelessWidget {
       keterangan: selesai ? 'Selesai' : 'sekitar ${sesi.menit} menit',
       // Ulang dan Ayat menyusul setelah layarnya ada.
       bagian: [
-        (
-          nama: 'Belajar',
-          isi: sesi.ringkasan?.judul ?? sesi.pelajaran.first.judul,
-          menyala: true,
-        ),
-        if (sesi.latihan case final latihan when latihan.isNotEmpty)
+        if (sesi is Penutup)
+          (nama: 'Penutup', isi: sesi.judul, menyala: true)
+        else ...[
           (
-            nama: 'Latihan',
-            isi: '${latihan.length} jenis',
-            menyala: sesi.sudahLulus(kemajuan),
+            nama: 'Belajar',
+            isi: sesi.ringkasan?.judul ?? sesi.pelajaran.first.judul,
+            menyala: true,
           ),
+          if (sesi.latihan case final latihan when latihan.isNotEmpty)
+            (
+              nama: 'Latihan',
+              isi: '${latihan.length} jenis',
+              menyala: sesi.sudahLulus(kemajuan),
+            ),
+        ],
       ],
       tombol: selesai
           ? 'Ulangi sesi'

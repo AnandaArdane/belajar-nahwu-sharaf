@@ -38,7 +38,10 @@ test('pelajaran 1.1 dan penutup Tahap 1 dari contoh isi B2 bisa ditulis dengan f
 
 test('semua kata Tahap 1 bisa dipasangkan tepat sekali', () => {
   const p = bacaJson('alat/pelajaran/uji/pasang-tahap-1.json');
-  assert.deepEqual(periksaPenutup(p, r), []);
+  // Berkas ini hanya daftar latihan, jadi diperiksa seperti di akhir Tahap 1.
+  const c = new Konteks(r, '1.10');
+  p.latihan.forEach((b, i) => periksaBabak(c, b, `latihan[${i}]`, LATIHAN));
+  assert.deepEqual(c.masalah, []);
   const dipakai = p.latihan[0].soal.flatMap((s) => s.arti).sort();
   assert.deepEqual(dipakai, bacaJson('data/kosakata/tahap-1.json').kata.map((k) => k.id).sort());
   assert.equal(dipakai.length, 40);
@@ -105,6 +108,34 @@ test('kunci jawaban dicocokkan dengan data', () => {
   ditolak('penutup', (p) => { p.latihan[0].soal[1].jawab = 0; }, /tidak ada di \S+$/);
   ditolak('penutup', (p) => { p.latihan[0].soal[0].pilihan[1].kutipan = 'dengan nama Allah'; }, /kutipan .* tidak ada di arti 1:1/);
   ditolak('penutup', (p) => { p.latihan[0].soal[3].nyala = '1:4:1'; }, /nyala 1:4:1 tidak ada/);
+});
+
+test('hasil penutup dicocokkan dengan ayat, terjemahan, dan latihannya', () => {
+  const ayat = (p) => p.hasil.ayat;
+  ditolak('penutup', (p) => { ayat(p)[0].tandai = [0, 1, 2, 3]; }, /hasil\.ayat\[0\]: tandai menurut latihannya: 0, 1, 3/);
+  ditolak('penutup', (p) => { p.latihan[0].soal.pop(); p.latihan[0].soal.splice(1, 1); }, /hasil\.ayat\[2\]: tandai menurut latihannya: tidak ada/);
+  ditolak('penutup', (p) => { ayat(p)[1].arti = r.arti['1:2'].arti; }, /arti 1:2 tidak sama dengan terjemahannya/);
+  ditolak('penutup', (p) => { ayat(p)[0].kata.pop(); }, /katanya tidak sama dengan 1:1/);
+  ditolak('penutup', (p) => { ayat(p)[0].lokasi = '1:1:1-4'; }, /harus satu ayat utuh/);
+  ditolak('penutup', (p) => { p.judul = 'a'.repeat(32); }, /batasnya 31/);
+  // Penutup tahap lain dengan jenis latihan lain cukup berkasnya.
+  const buru = salin(berkas['2.3'].latihan[1]);
+  const { ayat: sumber, jawab } = buru.soal[0];
+  const p = {
+    format: 1,
+    tahap: 2,
+    judul: 'al-\'Ashr ayat 1 dan 2',
+    latihan: [buru],
+    hasil: {
+      isi: 'Bagian kuning isim yang kamu temukan.',
+      ayat: sumber.map((a) => ({
+        ...a,
+        tandai: a.kata.flatMap((_, n) => (jawab.includes(`${a.lokasi}:${n + 1}`) ? [n] : [])),
+        arti: r.arti[a.lokasi].arti.replace(/\[\d+\]/g, ''),
+      })),
+    },
+  };
+  assert.deepEqual(periksaPenutup(p, r), []);
 });
 
 test('berburu di ayat', () => {

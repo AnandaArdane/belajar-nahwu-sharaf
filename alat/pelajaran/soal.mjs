@@ -210,6 +210,13 @@ function buru(c, b, di) {
 export const CEK = { 'pilih-kata': pilihKata, 'pilih-arti': pilihArti };
 export const LATIHAN = { 'ketuk-tanda': ketukTanda, buru, 'pasang-arti': pasangArti, 'arti-ayat': artiAyat };
 
+/** Lokasi kata yang ditanyakan, untuk hasil penutup. Jenis yang tidak menunjuk ayat tidak perlu didaftarkan. */
+export const DITANYA = {
+  'ketuk-tanda': (s) => [s.kata.lokasi],
+  buru: (s) => s.jawab,
+  'arti-ayat': (s) => [s.nyala],
+};
+
 /** Memeriksa satu cek paham atau satu latihan, lalu semua soalnya. */
 export function periksaBabak(c, b, di, jenis, minimal = 1) {
   if (!Object.hasOwn(jenis, b?.jenis ?? '')) return c.catat(di, `jenis ${b?.jenis} belum terdaftar`);
