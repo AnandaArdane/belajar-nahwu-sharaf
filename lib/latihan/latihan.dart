@@ -13,6 +13,10 @@ abstract class Latihan {
   /// Id semua soalnya, menurut urutan di berkas.
   List<String> get idSoal;
 
+  /// Bagian di dalam soal nomor [soal] yang dihitung di garis kemajuan, misalnya
+  /// lima kata yang dipasangkan. Hanya dipakai kalau itu satu-satunya soal.
+  ({String nama, int jumlah})? hitungan(int soal) => null;
+
   /// Baris kemajuannya ungu, menyambung dengan `KerangkaUngu`.
   bool get kepalaUngu => false;
 
@@ -36,6 +40,8 @@ class Giliran {
     required this.jawab,
     required this.lanjut,
     required this.ulang,
+    required this.maju,
+    required this.catatKata,
     this.tandai,
   });
 
@@ -56,6 +62,13 @@ class Giliran {
   /// Mengerjakan soal ini lagi dari awal. Hasil yang dipakai adalah yang
   /// terakhir, tetapi soal yang pernah keliru tetap dicatat.
   final VoidCallback ulang;
+
+  /// Banyaknya bagian soal ini yang sudah selesai, lihat [Latihan.hitungan].
+  final ValueChanged<int> maju;
+
+  /// Mencatat id kosakata yang keliru di dalam soal ini, tanpa mengulang
+  /// soalnya.
+  final ValueChanged<String> catatKata;
 
   /// Kosong selama soal belum bisa ditandai.
   final VoidCallback? tandai;

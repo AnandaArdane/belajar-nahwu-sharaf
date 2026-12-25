@@ -186,21 +186,24 @@ class _KataMenyala extends StatelessWidget {
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        // Mengecil kalau lebih lebar dari layarnya.
-        FittedBox(
-          fit: BoxFit.scaleDown,
-          child: TeksArab(
-            [
-              for (final (i, teks) in bagian.indexed)
-                PotonganArab(
-                  teks,
-                  warna: tandai.isEmpty || tandai.contains(i)
-                      ? Warna.kuning
-                      : Warna.garisPudar,
-                ),
-            ],
-            ukuran: 87,
-            tinggi: 1.75,
+        // Mengecil kalau lebih lebar dari layarnya. Tidak ikut membesar dengan
+        // huruf ponselnya, supaya pilihannya tetap terlihat.
+        MediaQuery.withNoTextScaling(
+          child: FittedBox(
+            fit: BoxFit.scaleDown,
+            child: TeksArab(
+              [
+                for (final (i, teks) in bagian.indexed)
+                  PotonganArab(
+                    teks,
+                    warna: tandai.isEmpty || tandai.contains(i)
+                        ? Warna.kuning
+                        : Warna.garisPudar,
+                  ),
+              ],
+              ukuran: 87,
+              tinggi: 1.75,
+            ),
           ),
         ),
         // Tinggi baris yang dibulatkan Flutter menurunkan katanya 2 px.

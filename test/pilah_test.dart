@@ -4,6 +4,7 @@ import 'package:belajar_nahwu_sharaf/gaya/tema.dart';
 import 'package:belajar_nahwu_sharaf/gaya/warna.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kepala_latihan.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kerangka_panel.dart';
+import 'package:belajar_nahwu_sharaf/komponen/kerangka_ungu.dart';
 import 'package:belajar_nahwu_sharaf/komponen/teks_arab.dart';
 import 'package:belajar_nahwu_sharaf/komponen/tombol.dart';
 import 'package:belajar_nahwu_sharaf/latihan/daftar.dart';
@@ -171,6 +172,12 @@ void main() {
         final kata = tester.getRect(find.byType(TeksArab));
         expect(kata.left, greaterThanOrEqualTo(0));
         expect(kata.right, lessThanOrEqualTo(320));
+        // Pilihannya mulai terlihat tanpa digulir. Pada huruf dua kali lipat,
+        // judulnya sendiri memenuhi layar sekecil ini.
+        if (skala < 2) {
+          final petunjuk = tester.getRect(find.byType(PetunjukPolos));
+          expect(tester.getRect(find.text('Isim')).top, lessThan(petunjuk.top));
+        }
         await ketuk(tester, _nama[s['jawab']]!);
         expect(find.text('Benar'), findsOneWidget);
         // Tombolnya selalu terlihat, juga dengan huruf besar.

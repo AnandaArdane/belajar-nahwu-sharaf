@@ -20,7 +20,8 @@ class LayarLatihan extends StatefulWidget {
   final List<Latihan> latihan;
   final VoidCallback keluar;
 
-  /// Dipanggil setelah soal terakhir, dengan id soal yang pernah keliru.
+  /// Dipanggil setelah soal terakhir, dengan id soal yang pernah keliru. Kata
+  /// yang keliru ditulis seperti "kata:kitab".
   final ValueChanged<Set<String>> selesai;
 
   /// Lihat [Giliran.teksAkhir].
@@ -44,6 +45,9 @@ class _LayarLatihanState extends State<LayarLatihan> {
   /// Hasil soal yang sekarang. Kosong selama belum dijawab.
   bool? _benar;
 
+  /// Lihat [Giliran.maju].
+  int _maju = 0;
+
   bool _selesai = false;
 
   Latihan get _latihan => widget.latihan[_ke];
@@ -54,23 +58,28 @@ class _LayarLatihanState extends State<LayarLatihan> {
     if (_benar == null) setState(() => _benar = benar);
   }
 
-  void _catatKeliru() {
+  void _catatKata() {
     if (_benar == false) _keliru.add(_latihan.idSoal[_antrean.sekarang]);
   }
 
   void _ulang() {
     if (_selesai) return;
-    _catatKeliru();
+    _catatKata();
     setState(() {
-      _giliran++;
-      _benar = null;
+      _mulaiGiliran();
     });
+  }
+
+  void _mulaiGiliran() {
+    _giliran++;
+    _benar = null;
+    _maju = 0;
   }
 
   void _lanjut() {
     final benar = _benar;
     if (benar == null || _selesai) return;
-    _catatKeliru();
+    _catatKata();
     if (benar && _antrean.terakhir && _ke == widget.latihan.length - 1) {
       // Soal terakhir tetap tampil sampai layar berikutnya dibuka.
       _selesai = true;
@@ -83,9 +92,26 @@ class _LayarLatihanState extends State<LayarLatihan> {
         _ke++;
         _antrean = _mulai();
       }
-      _giliran++;
-      _benar = null;
+      _mulaiGiliran();
     });
+  }
+
+  /// Satu latihan dihitung per soal, atau per bagian kalau soalnya hanya satu.
+  /// Beberapa latihan dihitung per latihan.
+  ({String nama, int maju, int dari}) get _kemajuan {
+    if (widget.latihan.length > 1) {
+      return (nama: 'Latihan', maju: _ke + 1, dari: widget.latihan.length);
+    }
+    if (_antrean.jumlah == 1) {
+      if (_latihan.hitungan(0) case (:final nama, :final jumlah)) {
+        return (nama: nama, maju: _maju, dari: jumlah);
+      }
+    }
+    return (
+      nama: 'Soal selesai:',
+      maju: _antrean.selesai + (_benar == true ? 1 : 0),
+      dari: _antrean.jumlah,
+    );
   }
 
   @override
@@ -95,7 +121,7 @@ class _LayarLatihanState extends State<LayarLatihan> {
   );
 
   Widget _layar() {
-    final banyak = widget.latihan.length > 1;
+    final (:nama, :maju, :dari) = _kemajuan;
     final soal = _antrean.sekarang;
     final tandai = widget.tandai;
     final ungu = _latihan.kepalaUngu;
@@ -106,13 +132,10 @@ class _LayarLatihanState extends State<LayarLatihan> {
         bottom: false,
         child: Column(
           children: [
-            // Satu latihan dihitung per soal, beberapa latihan per latihan.
             KepalaLatihan(
-              nama: banyak ? 'Latihan' : 'Soal selesai:',
-              maju: banyak
-                  ? _ke + 1
-                  : _antrean.selesai + (_benar == true ? 1 : 0),
-              dari: banyak ? widget.latihan.length : _antrean.jumlah,
+              nama: nama,
+              maju: maju,
+              dari: dari,
               keluar: widget.keluar,
               ungu: ungu,
             ),
@@ -129,6 +152,8 @@ class _LayarLatihanState extends State<LayarLatihan> {
                     jawab: _jawab,
                     lanjut: _lanjut,
                     ulang: _ulang,
+                    maju: (jumlah) => setState(() => _maju = jumlah),
+                    catatKata: (kata) => _keliru.add('kata:$kata'),
                     tandai: tandai == null
                         ? null
                         : () => tandai(_latihan.idSoal[soal]),
