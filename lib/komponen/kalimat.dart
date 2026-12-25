@@ -187,7 +187,8 @@ class _KalimatState extends State<Kalimat> {
   }
 }
 
-final _kataArab = RegExp(r'[\u0600-\u06FF]+');
+/// Huruf yang dipisah spasi tetap, misalnya ع ل م, dianggap satu kata.
+final _kataArab = RegExp(r'[\u0600-\u06FF]+(?:\u00A0[\u0600-\u06FF]+)*');
 final _tandaBaca = RegExp(r'^[.,:;?!]');
 
 /// Tanpa penanda kiri-ke-kanan ini, "tidak ada ال. ٱلْحَمْدُ diawali" tampil

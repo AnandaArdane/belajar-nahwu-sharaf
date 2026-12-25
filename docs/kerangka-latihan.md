@@ -13,6 +13,7 @@
 | `lib/latihan/pasang_arti.dart` | Jenis `pasang-arti`: memasangkan lima kata dengan artinya |
 | `lib/latihan/pilah.dart` | Jenis `pilah`: memilih isim, fi'il, atau huruf untuk kata yang menyala |
 | `lib/latihan/tashrif.dart` | Jenis `tashrif`: memilih bentuk fi'il untuk satu pelaku |
+| `lib/latihan/akar.dart` | Jenis `akar`: detektif akar, memilih tiga huruf akar satu kata |
 | `lib/latihan/ketuk_tanda.dart` | Jenis `ketuk-tanda`. Tampilannya di [`KetukTanda`](latihan-ketuk.md) |
 | `lib/komponen/kerangka_soal.dart` | Judul, isi, penjelasan, dan tombol. Bergulir sendiri ke penjelasannya di layar kecil |
 | `lib/komponen/umpan_balik.dart` | Penjelasan jawaban |
@@ -65,10 +66,17 @@ Jenis yang belum terdaftar ditolak saat berkasnya dibaca.
 - Pilihan yang tulisannya juga bisa berarti pelaku yang ditanyakan ditolak, misalnya تَعْبُدُ untuk "dia perempuan".
 - Belum ada pelajaran yang memakainya. Soalnya ditulis di isi 3.3 sampai 3.8 (C6 dan C7). Contohnya `test/data/latihan/tashrif-desain.json`.
 
+## Detektif akar
+
+- Jawabannya langsung diperiksa setelah huruf ketiga. Sebelum itu, huruf terakhir bisa dihapus. Yang dibandingkan hurufnya, jadi kedua ل di ٱلْعَـٰلَمِينَ sama-sama diterima.
+- Pemeriksa hanya menerima isim dan fi'il yang ketiga huruf akarnya tampak utuh dan berurutan, dengan 4 sampai 8 huruf. Aturannya ada di `alat/pelajaran/akar.mjs`, dan 19.000 lebih kata lolos.
+- Yang ditolak: isim tanpa akar di sumbernya, nama, akar yang memuat و, ي, atau hamzah, dan kata yang asalnya diperselisihkan, misalnya شَيْطَـٰن. Akar yang hurufnya berubah menunggu Tahap 9.
+- Contohnya ada di `alat/pelajaran/uji/akar.json`. Isi yang sebenarnya ditulis di pelajaran 4.9.
+
 ## Mencobanya di ponsel
 
 ```sh
 flutter run -t test/uji_latihan.dart --dart-define=berkas=$(base64 -w0 alat/pelajaran/uji/tahap-1.json)
 ```
 
-`test/pilah_test.dart` membandingkan papan Pilah, JawabBenar, dan JawabKeliru. `test/tashrif_test.dart` membandingkan papan Tashrif dan JawabTashrif. `test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, dan semua papan berburu di ayat. `test/pasang_arti_test.dart` membandingkan keempat papan pasangkan arti, lalu memainkan ke-40 kata Tahap 1. Isi papan lain disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.
+`test/pilah_test.dart` membandingkan papan Pilah, JawabBenar, dan JawabKeliru. `test/tashrif_test.dart` membandingkan papan Tashrif dan JawabTashrif. `test/akar_test.dart` membandingkan papan Akar dan JawabAkar. `test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, dan semua papan berburu di ayat. `test/pasang_arti_test.dart` membandingkan keempat papan pasangkan arti, lalu memainkan ke-40 kata Tahap 1. Isi papan lain disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.

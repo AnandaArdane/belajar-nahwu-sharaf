@@ -1,4 +1,5 @@
 import '../data/pelajaran.dart';
+import 'akar.dart';
 import 'arti_ayat.dart';
 import 'buru.dart';
 import 'ketuk_tanda.dart';
@@ -10,6 +11,7 @@ import 'tashrif.dart';
 /// Semua jenis latihan. Kuncinya sama dengan `LATIHAN` di
 /// `alat/pelajaran/soal.mjs`.
 final _jenis = <String, BacaLatihan>{
+  'akar': (json, materi, _) => LatihanAkar.baca(json, materi),
   'arti-ayat': (json, materi, _) => LatihanArtiAyat.baca(json, materi),
   'buru': (json, materi, _) => LatihanBuru.baca(json, materi),
   'ketuk-tanda': (json, materi, pelajaran) =>
