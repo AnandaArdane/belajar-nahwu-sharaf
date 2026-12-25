@@ -3,9 +3,9 @@
   "syarat": {
     "al": {"nama": "Awalan ال", "pelajaran": "2.2", "berarti": "isim"},
     "tanwin": {"nama": "Tanwin", "pelajaran": "2.3", "berarti": "isim"},
-    "jenis=isim": {"nama": "Isim", "pelajaran": "2.1", "berarti": "isim"},
-    "jenis=fiil": {"nama": "Fi'il", "pelajaran": "3.1", "berarti": "fiil"},
-    "jenis=huruf": {"nama": "Huruf", "pelajaran": "4.1", "berarti": "huruf"},
+    "jenis=isim": {"nama": "Isim", "padanan": "kata benda", "pelajaran": "2.1", "berarti": "isim"},
+    "jenis=fiil": {"nama": "Fi'il", "padanan": "kata kerja", "pelajaran": "3.1", "berarti": "fiil"},
+    "jenis=huruf": {"nama": "Huruf", "padanan": "kata tugas", "pelajaran": "4.1", "berarti": "huruf"},
     "waktu=madhi": {"nama": "Fi'il madhi", "pelajaran": "3.1", "berarti": "fiil"},
     "waktu=mudhari": {"nama": "Fi'il mudhari'", "pelajaran": "3.1", "berarti": "fiil"},
     "waktu=amr": {"nama": "Fi'il amr", "pelajaran": "3.1", "berarti": "fiil"}

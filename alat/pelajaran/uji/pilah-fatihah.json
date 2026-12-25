@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "id": "4.11",
+  "latihan": [
+    {
+      "jenis": "pilah",
+      "judul": "Jenis kata apa yang menyala?",
+      "soal": [
+        {"id": "pilah-1", "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}, "jawab": "fiil", "alasan": "Kata ini menunjukkan perbuatan. Bentuknya fi'il mudhari', pelakunya “kami”."},
+        {"id": "pilah-2", "kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ"}, "jawab": "isim", "alasan": "Tanda isimnya: diawali ال."},
+        {"id": "pilah-3", "kata": {"lokasi": "1:5:3", "teks": "وَإِيَّاكَ", "bagian": ["وَ", "إِيَّاكَ"], "tandai": [0]}, "jawab": "huruf", "alasan": "Ini huruf 'athaf, yang menyambung kata atau kalimat."},
+        {"id": "pilah-4", "kata": {"lokasi": "1:5:1", "teks": "إِيَّاكَ"}, "jawab": "isim", "alasan": "Ini kata ganti. Kata ganti termasuk isim walaupun tandanya tidak tampak."},
+        {"id": "pilah-5", "kata": {"lokasi": "1:1:1", "teks": "بِسْمِ", "bagian": ["بِ", "سْمِ"], "tandai": [0]}, "jawab": "huruf", "alasan": "Ini huruf jar. Artinya baru lengkap bersama kata sesudahnya."},
+        {"id": "pilah-6", "kata": {"lokasi": "1:6:1", "teks": "ٱهْدِنَا", "bagian": ["ٱهْدِ", "نَا"], "tandai": [0]}, "jawab": "fiil", "alasan": "Kata ini menunjukkan perbuatan. Bentuknya fi'il amr, pelakunya “Engkau”."},
+        {"id": "pilah-7", "kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"}, "jawab": "isim", "alasan": "Ini kata sambung “yang”. Kata ini termasuk isim walaupun tandanya tidak tampak."},
+        {"id": "pilah-8", "kata": {"lokasi": "1:7:3", "teks": "أَنْعَمْتَ", "bagian": ["أَنْعَمْ", "تَ"], "tandai": [0]}, "jawab": "fiil", "alasan": "Kata ini menunjukkan perbuatan. Bentuknya fi'il madhi, pelakunya “Engkau”."},
+        {"id": "pilah-9", "kata": {"lokasi": "1:7:8", "teks": "وَلَا", "bagian": ["وَ", "لَا"], "tandai": [1]}, "jawab": "huruf", "alasan": "Ini huruf nafi, yang dipakai untuk meniadakan."}
+      ]
+    }
+  ]
+}
