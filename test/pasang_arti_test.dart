@@ -15,7 +15,7 @@ import 'muat_huruf.dart';
 import 'tanda_uji.dart';
 
 // Isinya sama dengan papan P11Pasang di desain.
-const _desain = 'alat/pelajaran/uji/1.1.json';
+const _desain = 'data/pelajaran/1.1.json';
 
 // Ke-40 kata di data/kosakata/tahap-1.json, delapan babak.
 const _semuaKata = 'alat/pelajaran/uji/pasang-tahap-1.json';

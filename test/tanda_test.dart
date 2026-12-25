@@ -108,7 +108,7 @@ void main() {
   }
 
   Widget cek11() => LayarCekPaham(
-    Pelajaran.baca(bacaJson('alat/pelajaran/uji/1.1.json'), materiUji()),
+    Pelajaran.baca(bacaJson('data/pelajaran/1.1.json'), materiUji()),
     bagian: (ke: 2, dari: 2),
     keluar: () {},
     bacaLagi: () {},
@@ -284,4 +284,4 @@ void main() {
 }
 
 String _soalKedua() =>
-    bacaJson('alat/pelajaran/uji/1.1.json')['cek']['soal'][1]['id'];
+    bacaJson('data/pelajaran/1.1.json')['cek']['soal'][1]['id'];

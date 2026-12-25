@@ -15,6 +15,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'muat_huruf.dart';
+import 'tanda_uji.dart';
 
 const _desain = 'test/data/latihan/tashrif-desain.json';
 
@@ -22,6 +23,7 @@ Json _berkas() => jsonDecode(File(_desain).readAsStringSync());
 
 void main() {
   setUpAll(muatHuruf);
+  setUp(siapkanTanda);
 
   final pemuat = Pemuat(rootBundle);
 
@@ -49,7 +51,7 @@ void main() {
           key: UniqueKey(),
           keluar: () {},
           selesai: selesai ?? (_) {},
-          tandai: (_) {},
+          tandai: penandaUji,
           teksAkhir: 'Lihat hasilnya',
         ),
       ),
@@ -170,6 +172,9 @@ class _Lewat extends Latihan {
 
   @override
   List<String> get idSoal => ['lewat'];
+
+  @override
+  String kataSoal(int soal) => 'lewat';
 
   @override
   Widget tampilkan(int soal, Giliran giliran) => TextButton(
