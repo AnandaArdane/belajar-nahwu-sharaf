@@ -13,6 +13,10 @@ const berkas = {
   penutup: bacaJson('alat/pelajaran/uji/tahap-1.json'),
 };
 
+// Semua syarat dianggap sudah diajarkan, untuk aturan yang baru berlaku di tahap berikutnya.
+const semuaSyarat = salin(r.syarat);
+for (const s of Object.values(semuaSyarat.syarat)) s.pelajaran = '1.1';
+
 /** Mengubah satu hal di berkas yang lulus, lalu memastikan masalah yang dimaksud ditemukan. */
 function ditolak(nama, ubah, pesan, rujukan = r) {
   const p = salin(berkas[nama]);
@@ -85,6 +89,18 @@ test('kunci jawaban dicocokkan dengan data', () => {
   ditolak('penutup', (p) => { p.latihan[0].soal[1].jawab = 0; }, /tidak ada di \S+$/);
   ditolak('penutup', (p) => { p.latihan[0].soal[0].pilihan[1].kutipan = 'dengan nama Allah'; }, /kutipan .* tidak ada di arti 1:1/);
   ditolak('penutup', (p) => { p.latihan[0].soal[3].nyala = '1:4:1'; }, /nyala 1:4:1 tidak ada/);
+});
+
+test('berburu di ayat', () => {
+  ditolak('2.3', (p) => { p.latihan[1].syarat = ['al', 'jenis=huruf']; }, /jenis kata yang sama/, { ...r, syarat: semuaSyarat });
+  ditolak('2.3', (p) => { p.latihan[1].syarat = ['jenis=huruf']; }, /berburu huruf belum ada desainnya/, { ...r, syarat: semuaSyarat });
+  const arti = (nilai) => (p) => { p.latihan[1].soal[0].arti = nilai; };
+  ditolak('2.3', arti({ ayat: '1:6', teks: 'Tunjukilah kami jalan yang lurus,' }), /bukan arti ayat di soal ini/);
+  ditolak('2.3', arti({ ayat: '103:1', teks: 'Demi waktu' }), /tidak sama dengan terjemahannya/);
+  ditolak('2.3', arti({ ayat: '103:1' }), /teks belum diisi/);
+  const benar = salin(berkas['2.3']);
+  arti({ ayat: '103:1', teks: r.arti['103:1'].arti })(benar);
+  assert.deepEqual(periksaPelajaran(benar, r), []);
 });
 
 test('pengecoh yang artinya juga benar ditolak', () => {

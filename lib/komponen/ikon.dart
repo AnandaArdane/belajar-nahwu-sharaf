@@ -24,11 +24,20 @@ enum GambarIkon {
       Offset(17, 12),
       Offset(6, 12),
     ],
-  ]);
+  ]),
+  ulang(
+    [
+      [Offset(4, 4), Offset(4, 8), Offset(8, 8)],
+    ],
+    busur: (dari: Offset(4, 12), ke: Offset(7, 5.8), jari: 8),
+  );
 
-  const GambarIkon(this.garis);
+  const GambarIkon(this.garis, {this.busur});
 
   final List<List<Offset>> garis;
+
+  /// Lengkungan yang lebih dari setengah lingkaran, berlawanan arah jarum jam.
+  final ({Offset dari, Offset ke, double jari})? busur;
 }
 
 /// Warnanya mengikuti [IconTheme] kalau [warna] kosong.
@@ -79,6 +88,19 @@ class _PelukisIkon extends CustomPainter {
       ..strokeJoin = StrokeJoin.round;
     for (final titik in gambar.garis) {
       canvas.drawPath(Path()..addPolygon(titik, false), kuas);
+    }
+    if (gambar.busur case (:final dari, :final ke, :final jari)) {
+      canvas.drawPath(
+        Path()
+          ..moveTo(dari.dx, dari.dy)
+          ..arcToPoint(
+            ke,
+            radius: Radius.circular(jari),
+            largeArc: true,
+            clockwise: false,
+          ),
+        kuas,
+      );
     }
   }
 

@@ -53,6 +53,15 @@ class Materi {
         ),
         _ => throw FormatException('Istilah $id belum punya ringkasan'),
       };
+
+  /// Jenis kata yang memenuhi semua [syarat] ini, untuk warnanya.
+  JenisKartu jenisSyarat(Iterable<String> syarat) {
+    final jenis = {for (final id in syarat) _syarat[id]?['berarti'] as String?};
+    return switch (jenis.toList()) {
+      [final String satu] => JenisKartu.values.byName(satu),
+      _ => throw FormatException('Jenis kata $syarat tidak jelas'),
+    };
+  }
 }
 
 /// Kata atau frasa Arab dari ayat atau kosakata.

@@ -68,9 +68,12 @@ class _KerangkaSoalState extends State<KerangkaSoal> {
             ),
           ),
         ),
-        Padding(
-          padding: const EdgeInsets.fromLTRB(20, 12, 20, 20),
-          child: widget.tombol,
+        SafeArea(
+          top: false,
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(20, 12, 20, 20),
+            child: widget.tombol,
+          ),
         ),
       ],
     );

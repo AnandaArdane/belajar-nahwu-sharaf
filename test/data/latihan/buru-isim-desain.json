@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "id": "buru-isim-desain",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru isim bertanda",
+      "syarat": ["al", "tanwin"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "103:1", "kata": ["وَٱلْعَصْرِ"]}, {"lokasi": "103:2", "kata": ["إِنَّ", "ٱلْإِنسَٰنَ", "لَفِى", "خُسْرٍ"]}],
+          "petunjuk": "Ketuk kata yang punya ال atau tanwin. Ada tiga.",
+          "jawab": ["103:1:1", "103:2:2", "103:2:4"],
+          "umpan": {
+            "103:1:1": "Benar. وَ hanya menempel di depan, sesudahnya ada ال. Cari lagi.",
+            "103:2:1": "Kata ini tidak punya ال atau tanwin.",
+            "103:2:2": "Benar, diawali ال. Cari lagi.",
+            "103:2:3": "Kata ini tidak punya ال atau tanwin.",
+            "103:2:4": "Benar, akhirnya bertanwin. Cari lagi."
+          },
+          "alasan": "Dua kata diawali ال, satu kata bertanwin. Ketiganya isim."
+        }
+      ]
+    }
+  ]
+}

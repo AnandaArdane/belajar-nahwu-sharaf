@@ -9,3 +9,4 @@ Perbedaan yang disengaja antara aplikasi dan desain.
 | Tooltip istilah, kalau istilahnya di baris kedua atau seterusnya | Kotaknya tetap di atas seluruh kalimat, jadi panahnya tidak menyambung dan menutupi baris di atasnya | Kotaknya tepat di atas baris yang diketuk. Kalau di atas tidak muat, kotaknya di bawah baris itu |
 | Cek paham, penjelasan yang keliru, misalnya "Di awal نَعْبُدُ tidak ada ال." disusul "ٱلْحَمْدُ diawali ال" | Dua kata Arab yang hanya dipisah titik bertukar tempat, jadi kalimatnya terbaca salah | `Kalimat` menjaga urutannya. Ini berlaku di semua layar yang memakainya |
 | CekFiil dan CekHuruf, pilihan ٱلْقَلَمِ | Bentuk ini tidak pernah berdiri sendiri di al-Quran, selalu didahului و atau ب | Contoh uji memakai ٱلْبَيْتِ. Soalnya tidak tergambar di papan, jadi tidak ada beda di gambar |
+| Buru dan JawabBuru | Nama surah ditulis Al-Fatihah, sedangkan papan lain memakai al-Fatihah | Memakai al-Fatihah dari `data/materi/surah.json` |
