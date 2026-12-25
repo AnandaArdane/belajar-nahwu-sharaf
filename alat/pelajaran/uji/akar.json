@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "id": "4.9",
+  "latihan": [
+    {
+      "jenis": "akar",
+      "judul": "Temukan tiga huruf akarnya",
+      "petunjuk": "Mulai dari kanan. Sisanya huruf tambahan.",
+      "penjelasan": "Akarnya {akar}. Kata seakar muncul {seakar} kali di al-Quran. Huruf lainnya tambahan.",
+      "soal": [
+        {"id": "akar-1", "kata": {"lokasi": "1:2:4", "teks": "ٱلْعَـٰلَمِينَ"}, "huruf": ["ا", "ل", "ع", "ل", "م", "ي", "ن"], "akar": "ع ل م", "seakar": 854},
+        {"id": "akar-2", "kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ"}, "huruf": ["ا", "ل", "ح", "م", "د"], "akar": "ح م د", "seakar": 63},
+        {"id": "akar-3", "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}, "huruf": ["ن", "ع", "ب", "د"], "akar": "ع ب د", "seakar": 275},
+        {"id": "akar-4", "kata": {"lokasi": "1:7:3", "teks": "أَنْعَمْتَ"}, "huruf": ["أ", "ن", "ع", "م", "ت"], "akar": "ن ع م", "seakar": 139},
+        {"id": "akar-5", "kata": {"lokasi": "1:7:6", "teks": "ٱلْمَغْضُوبِ"}, "huruf": ["ا", "ل", "م", "غ", "ض", "و", "ب"], "akar": "غ ض ب", "seakar": 24}
+      ]
+    }
+  ]
+}

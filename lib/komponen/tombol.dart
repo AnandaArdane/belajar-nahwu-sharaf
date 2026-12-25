@@ -156,21 +156,31 @@ class TombolSilang extends StatelessWidget {
 
 /// Tulisan bergaris bawah yang bisa diketuk, misalnya "Baca lagi" di atas layar.
 class TombolTeks extends StatelessWidget {
-  const TombolTeks(this.teks, {super.key, required this.ketuk});
+  const TombolTeks(
+    this.teks, {
+    super.key,
+    required this.ketuk,
+    this.gaya = Huruf.kecil,
+    this.redup = _redup,
+  });
 
   final String teks;
   final VoidCallback? ketuk;
+  final TextStyle gaya;
+
+  /// Kepekatannya selama tidak bisa ditekan.
+  final double redup;
 
   @override
   Widget build(BuildContext context) {
     return Opacity(
-      opacity: ketuk == null ? _redup : 1,
+      opacity: ketuk == null ? redup : 1,
       child: TextButton(
         onPressed: ketuk,
         style: _gayaDasar(GayaTombol.garis).copyWith(
           backgroundColor: const WidgetStatePropertyAll(Colors.transparent),
           side: const WidgetStatePropertyAll(BorderSide.none),
-          textStyle: const WidgetStatePropertyAll(Huruf.kecil),
+          textStyle: WidgetStatePropertyAll(gaya),
           minimumSize: const WidgetStatePropertyAll(Size(0, 48)),
           padding: const WidgetStatePropertyAll(EdgeInsets.zero),
         ),

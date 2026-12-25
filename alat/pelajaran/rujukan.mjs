@@ -42,6 +42,8 @@ export function bacaRujukan() {
     kelas.get(lokasi).push(p.kelas);
     potonganKata.get(lokasi).push(p);
   }
+  const seakar = new Map();
+  for (const k of kata) seakar.set(k.akar, (seakar.get(k.akar) ?? 0) + 1);
   const kosakata = new Map(
     Object.values(bacaFolder('data/kosakata/')).flatMap((b) => b.kata.map((k) => [k.id, k])),
   );
@@ -50,6 +52,8 @@ export function bacaRujukan() {
     kata: petaKata,
     kelas,
     potongan: potonganKata,
+    // Banyaknya kata untuk setiap akar.
+    seakar,
     // Kata yang diawali huruf seperti بِـ atau وَ. ال tidak dihitung.
     diawaliHuruf: new Set(
       potongan

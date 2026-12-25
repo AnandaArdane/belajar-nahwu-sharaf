@@ -1,5 +1,6 @@
 // Semua jenis cek paham dan latihan. Jenis baru didaftarkan di CEK atau LATIHAN,
 // dan pelajaran memakainya lewat bidang `jenis`.
+import { akar } from './akar.mjs';
 import { kerangka, penuhi } from './rujukan.mjs';
 import { BATAS, panjang } from './konteks.mjs';
 import { bacaBentuk, pecahBentuk, tolakTashrif, tulisanPelaku } from './tashrif.mjs';
@@ -299,7 +300,7 @@ function tashrif(c, b, di) {
 }
 
 export const CEK = { 'pilih-kata': pilihKata, 'pilih-arti': pilihArti };
-export const LATIHAN = { 'ketuk-tanda': ketukTanda, buru, pilah, 'pasang-arti': pasangArti, 'arti-ayat': artiAyat, tashrif };
+export const LATIHAN = { 'ketuk-tanda': ketukTanda, buru, pilah, 'pasang-arti': pasangArti, 'arti-ayat': artiAyat, tashrif, akar };
 
 /** Lokasi kata yang ditanyakan, untuk hasil penutup. Jenis yang tidak menunjuk ayat tidak perlu didaftarkan. */
 export const DITANYA = {
