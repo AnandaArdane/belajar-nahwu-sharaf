@@ -1,0 +1,135 @@
+{
+  "format": 1,
+  "tahap": 1,
+  "kata": [
+    {"id": "kitab", "ar": "كِتَٰب", "pelajaran": "1.1", "arti": [
+      {"arti": "kitab", "lokasi": "2:2:2", "kutipan": "Kitab (Al-Qur`ān)"}
+    ]},
+    {"id": "ilm", "ar": "عِلْم", "pelajaran": "1.1", "arti": [
+      {"arti": "ilmu", "lokasi": "27:15:5", "kutipan": "memberi ilmu kepada Dāwūd"}
+    ]},
+    {"id": "qalb", "ar": "قَلْب", "pelajaran": "1.1", "arti": [
+      {"arti": "hati", "lokasi": "50:37:8", "kutipan": "mempunyai hati"}
+    ]},
+    {"id": "qalam", "ar": "قَلَم", "pelajaran": "1.1", "arti": [
+      {"arti": "pena", "lokasi": "68:1:2", "kutipan": "demi pena"},
+      {"arti": "kalam", "lokasi": "96:4:3", "kutipan": "perantaran kalam"}
+    ]},
+    {"id": "fitnah", "ar": "فِتْنَة", "pelajaran": "1.1", "arti": [
+      {"arti": "cobaan", "lokasi": "8:28:5", "kutipan": "hanyalah sebagai cobaan"},
+      {"arti": "ujian", "lokasi": "39:49:18", "kutipan": "itu adalah ujian"}
+    ]},
+    {"id": "amwal", "ar": "أَمْوَٰل", "pelajaran": "1.1", "arti": [
+      {"arti": "harta", "lokasi": "8:28:3", "kutipan": "hartamu"}
+    ]},
+    {"id": "awlad", "ar": "أَوْلَٰد", "pelajaran": "1.1", "arti": [
+      {"arti": "anak-anak", "lokasi": "8:28:4", "kutipan": "anak-anakmu"}
+    ]},
+    {"id": "min", "ar": "مِنْ", "pelajaran": "1.2", "arti": [
+      {"arti": "dari", "lokasi": "114:6:1", "kutipan": "dari (golongan) jin"}
+    ]},
+    {"id": "man", "ar": "مَنْ", "pelajaran": "1.2", "arti": [
+      {"arti": "siapa", "lokasi": "75:27:2", "kutipan": "Siapakah yang dapat menyembuhkan"},
+      {"arti": "orang yang", "lokasi": "79:37:2", "kutipan": "orang yang melampaui batas"}
+    ]},
+    {"id": "nas", "ar": "نَاس", "pelajaran": "1.2", "arti": [
+      {"arti": "manusia", "lokasi": "114:6:3", "kutipan": "dan manusia"}
+    ]},
+    {"id": "yaqulu", "ar": "يَقُولُ", "pelajaran": "1.2", "arti": [
+      {"arti": "berkata", "lokasi": "75:10:1", "kutipan": "manusia berkata"},
+      {"arti": "mengatakan", "lokasi": "2:8:4", "kutipan": "ada yang mengatakan"}
+    ]},
+    {"id": "wa", "ar": "وَ", "pelajaran": "1.3", "arti": [
+      {"arti": "dan", "lokasi": "114:6:3", "kutipan": "dan manusia"}
+    ]},
+    {"id": "bi", "ar": "بِـ", "pelajaran": "1.3", "arti": [
+      {"arti": "dengan", "lokasi": "1:1:1", "kutipan": "Dengan menyebut nama"}
+    ]},
+    {"id": "li", "ar": "لِـ", "pelajaran": "1.3", "arti": [
+      {"arti": "bagi", "lokasi": "1:2:2", "kutipan": "bagi Allah"},
+      {"arti": "untuk", "lokasi": "6:162:7", "kutipan": "untuk Allah"},
+      {"arti": "milik", "lokasi": "7:180:1", "kutipan": "milik Allah"}
+    ]},
+    {"id": "ism", "ar": "ٱسْم", "pelajaran": "1.3", "arti": [
+      {"arti": "nama", "lokasi": "96:1:2", "kutipan": "nama Tuhan-mu"}
+    ]},
+    {"id": "allah", "ar": "ٱللَّه", "pelajaran": "1.3", "arti": [
+      {"arti": "Allah", "lokasi": "1:1:2", "kutipan": "nama Allah"}
+    ]},
+    {"id": "yawm", "ar": "يَوْم", "pelajaran": "1.3", "arti": [
+      {"arti": "hari", "lokasi": "2:8:7", "kutipan": "hari kemudian"}
+    ]},
+    {"id": "wajada", "ar": "وَجَدَ", "pelajaran": "1.3", "arti": [
+      {"arti": "mendapati", "lokasi": "93:7:1", "kutipan": "Dia mendapatimu"},
+      {"arti": "menjumpai", "lokasi": "28:23:5", "kutipan": "ia menjumpai di sana"}
+    ]},
+    {"id": "muhammad", "ar": "مُحَمَّد", "pelajaran": "1.4", "arti": [
+      {"arti": "Muhammad", "lokasi": "48:29:1", "kutipan": "Muhammad itu adalah utusan Allah"}
+    ]},
+    {"id": "ard", "ar": "أَرْض", "pelajaran": "1.4", "arti": [
+      {"arti": "bumi", "lokasi": "2:30:8", "kutipan": "di muka bumi"}
+    ]},
+    {"id": "rahim", "ar": "رَحِيم", "pelajaran": "1.4", "arti": [
+      {"arti": "Maha Penyayang", "lokasi": "1:1:4", "kutipan": "Maha Penyayang"}
+    ]},
+    {"id": "rahman", "ar": "رَحْمَٰن", "pelajaran": "1.4", "arti": [
+      {"arti": "Maha Pemurah", "lokasi": "1:1:3", "kutipan": "Maha Pemurah"}
+    ]},
+    {"id": "alhamd", "ar": "ٱلْحَمْد", "pelajaran": "1.4", "arti": [
+      {"arti": "segala puji", "lokasi": "1:2:1", "kutipan": "Segala puji"}
+    ]},
+    {"id": "khalaqa", "ar": "خَلَقَ", "pelajaran": "1.5", "arti": [
+      {"arti": "menciptakan", "lokasi": "55:3:1", "kutipan": "Dia menciptakan manusia"}
+    ]},
+    {"id": "qala", "ar": "قَالَ", "pelajaran": "1.5", "arti": [
+      {"arti": "berkata", "lokasi": "26:117:1", "kutipan": "Nūḥ berkata"},
+      {"arti": "berfirman", "lokasi": "2:30:2", "kutipan": "Tuhan-mu berfirman"}
+    ]},
+    {"id": "yalamu", "ar": "يَعْلَمُ", "pelajaran": "1.5", "arti": [
+      {"arti": "mengetahui", "lokasi": "100:9:2", "kutipan": "tidak mengetahui"}
+    ]},
+    {"id": "insan", "ar": "إِنسَٰن", "pelajaran": "1.5", "arti": [
+      {"arti": "manusia", "lokasi": "55:3:2", "kutipan": "menciptakan manusia"}
+    ]},
+    {"id": "rabbuka", "ar": "رَبُّكَ", "pelajaran": "1.5", "arti": [
+      {"arti": "Tuhanmu", "lokasi": "2:30:3", "kutipan": "Tuhan-mu berfirman"}
+    ]},
+    {"id": "fi", "ar": "فِى", "pelajaran": "1.6", "arti": [
+      {"arti": "di", "lokasi": "2:30:7", "kutipan": "di muka bumi"}
+    ]},
+    {"id": "ila", "ar": "إِلَىٰ", "pelajaran": "1.6", "arti": [
+      {"arti": "ke", "lokasi": "37:140:3", "kutipan": "ke kapal"},
+      {"arti": "kepada", "lokasi": "73:15:9", "kutipan": "kepada Firʻawn"}
+    ]},
+    {"id": "la", "ar": "لَا", "pelajaran": "1.6", "arti": [
+      {"arti": "tidak", "lokasi": "109:2:1", "kutipan": "tidak akan menyembah"}
+    ]},
+    {"id": "firawn", "ar": "فِرْعَوْن", "pelajaran": "1.6", "arti": [
+      {"arti": "Fir’aun", "lokasi": "73:15:10", "kutipan": "kepada Firʻawn"}
+    ]},
+    {"id": "jinnah", "ar": "جِنَّة", "pelajaran": "1.6", "arti": [
+      {"arti": "jin", "lokasi": "114:6:2", "kutipan": "(golongan) jin"}
+    ]},
+    {"id": "rabbuna", "ar": "رَبُّنَا", "pelajaran": "1.7", "arti": [
+      {"arti": "Tuhan kami", "lokasi": "42:15:20", "kutipan": "Allah-lah Tuhan kami"}
+    ]},
+    {"id": "rabb", "ar": "رَبّ", "pelajaran": "1.8", "arti": [
+      {"arti": "Tuhan", "lokasi": "1:2:3", "kutipan": "Tuhan[3] semesta alam"}
+    ]},
+    {"id": "alamin", "ar": "عَٰلَمِين", "pelajaran": "1.8", "arti": [
+      {"arti": "semesta alam", "lokasi": "1:2:4", "kutipan": "semesta alam"}
+    ]},
+    {"id": "inna", "ar": "إِنَّ", "pelajaran": "1.9", "arti": [
+      {"arti": "sesungguhnya", "lokasi": "3:51:1", "kutipan": "Sesungguhnya Allah"}
+    ]},
+    {"id": "rabbi", "ar": "رَبِّى", "pelajaran": "1.9", "arti": [
+      {"arti": "Tuhanku", "lokasi": "3:51:3", "kutipan": "Tuhan-ku"}
+    ]},
+    {"id": "alim", "ar": "عَٰلِم", "pelajaran": "1.10", "arti": [
+      {"arti": "yang mengetahui", "lokasi": "59:22:8", "kutipan": "Yang Mengetahui yang gaib"}
+    ]},
+    {"id": "kalb", "ar": "كَلْب", "pelajaran": "1.10", "arti": [
+      {"arti": "anjing", "lokasi": "18:18:10", "kutipan": "anjing mereka"}
+    ]}
+  ]
+}

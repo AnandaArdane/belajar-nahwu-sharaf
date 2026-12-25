@@ -1,0 +1,163 @@
+{
+  "format": 1,
+  "id": "2.3",
+  "judul": "Tanda kedua: tanwin",
+  "warna": "isim",
+  "langkah": [
+    {
+      "judul": "Tanda kedua: tanwin",
+      "isi": "Harakat rangkap di akhir kata disebut {tanwin|tanwin}. Kata bertanwin hampir selalu {isim|isim}.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ", "bagian": ["أَحَ", "دٌ"], "tandai": [1]}}
+    },
+    {
+      "judul": "Bunyinya -un, -an, -in",
+      "isi": "Tiga bentuk ini semuanya {tanwin|tanwin}. Pada bunyi -an, biasanya ada tambahan alif di akhir.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "akhir -un", "kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ", "bagian": ["أَحَ", "دٌ"], "tandai": [1]}},
+          {"label": "akhir -an", "kata": {"lokasi": "73:15:11", "teks": "رَسُولًا", "bagian": ["رَسُو", "لًا"], "tandai": [1]}},
+          {"label": "akhir -in", "kata": {"lokasi": "106:4:4", "teks": "جُوعٍ", "bagian": ["جُو", "عٍ"], "tandai": [1]}}
+        ]
+      }
+    },
+    {
+      "judul": "ال dan tanwin tidak bersama",
+      "isi": "Begitu kata ini diawali ال, tanwinnya hilang. Jadi satu tanda saja sudah cukup.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "Tanwin", "kata": {"lokasi": "73:15:11", "teks": "رَسُولًا", "bagian": ["رَسُو", "لًا"], "tandai": [1]}},
+          {"label": "Ada ال", "kata": {"lokasi": "73:16:3", "teks": "ٱلرَّسُولَ", "bagian": ["ٱل", "رَّسُولَ"], "tandai": [0]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang bertanwin?",
+    "syarat": "tanwin",
+    "benar": "Harakat akhir {kunci} rangkap, jadi bertanwin.",
+    "salah": "Harakat akhir {pilihan} tidak rangkap.",
+    "lulus": "Kamu sudah bisa mengenali ال dan tanwin. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ"},
+          {"lokasi": "112:1:4", "teks": "أَحَدٌ"},
+          {"lokasi": "1:5:2", "teks": "نَعْبُدُ"},
+          {"lokasi": "1:2:3", "teks": "رَبِّ"}
+        ],
+        "jawab": 1
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "73:16:3", "teks": "ٱلرَّسُولَ"},
+          {"lokasi": "1:4:2", "teks": "يَوْمِ"},
+          {"lokasi": "73:15:11", "teks": "رَسُولًا"},
+          {"lokasi": "110:1:3", "teks": "نَصْرُ"}
+        ],
+        "jawab": 2
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "106:4:4", "teks": "جُوعٍ"},
+          {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ"},
+          {"lokasi": "1:4:1", "teks": "مَـٰلِكِ"},
+          {"lokasi": "1:4:2", "teks": "يَوْمِ"}
+        ],
+        "jawab": 0
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "110:1:3", "teks": "نَصْرُ"},
+          {"lokasi": "1:4:3", "teks": "ٱلدِّينِ"},
+          {"lokasi": "1:2:3", "teks": "رَبِّ"},
+          {"lokasi": "24:35:9", "teks": "مِصْبَاحٌ"}
+        ],
+        "jawab": 3
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "1:5:4", "teks": "نَسْتَعِينُ"},
+          {"lokasi": "103:2:4", "teks": "خُسْرٍ"},
+          {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"},
+          {"lokasi": "1:2:3", "teks": "رَبِّ"}
+        ],
+        "jawab": 1
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Dua tanda isim",
+    "baris": [
+      {"kata": {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "bagian": ["ٱلْ", "بَيْتِ"], "tandai": [0]}, "teks": "Diawali ال"},
+      {"kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ", "bagian": ["أَحَ", "دٌ"], "tandai": [1]}, "teks": "Bertanwin"}
+    ],
+    "isi": "Satu tanda saja sudah cukup. Keduanya tidak pernah ada di satu kata.",
+    "selain": {"kata": {"lokasi": "2:30:3", "teks": "رَبُّكَ"}, "teks": "Isim tanpa kedua tanda ini juga ada."},
+    "nanti": "Tanda lain datang dari {hurufjar|huruf jar}. Itu pelajaran sendiri nanti."
+  },
+  "latihan": [
+    {
+      "jenis": "ketuk-tanda",
+      "judul": "Ketuk bagian yang jadi tanda",
+      "syarat": ["al", "tanwin"],
+      "petunjuk": "Ketuk ال atau tanwin yang ada di kata ini.",
+      "bukan": "Cari ال di awal, atau harakat rangkap di akhir.",
+      "terlewat": "Lihat lagi: ada ال di awal, atau tanwin di akhir?",
+      "soal": [
+        {
+          "id": "ketuk-1",
+          "kata": {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "bagian": ["ٱلْ", "بَيْ", "تِ"]},
+          "jawab": {"0": "al"},
+          "alasan": "Diawali ال, jadi kata ini isim."
+        },
+        {
+          "id": "ketuk-2",
+          "kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ", "bagian": ["أَ", "حَ", "دٌ"]},
+          "jawab": {"2": "tanwin"},
+          "alasan": "Akhirnya bertanwin, jadi kata ini isim."
+        },
+        {
+          "id": "ketuk-3",
+          "kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ", "bagian": ["ٱل", "رَّحِي", "مِ"]},
+          "jawab": {"0": "al"},
+          "alasan": "Diawali ال, jadi kata ini isim."
+        },
+        {
+          "id": "ketuk-4",
+          "kata": {"lokasi": "2:30:3", "teks": "رَبُّكَ", "bagian": ["رَ", "بُّ", "كَ"]},
+          "jawab": {},
+          "alasan": "Kata ini tetap isim walaupun tidak punya ال atau tanwin."
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru isim bertanda",
+      "syarat": ["al", "tanwin"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "103:1", "kata": ["وَٱلْعَصْرِ"]}, {"lokasi": "103:2", "kata": ["إِنَّ", "ٱلْإِنسَـٰنَ", "لَفِى", "خُسْرٍ"]}],
+          "petunjuk": "Ketuk kata yang punya ال atau tanwin. Ada tiga.",
+          "jawab": ["103:1:1", "103:2:2", "103:2:4"],
+          "umpan": {
+            "103:1:1": "Benar. وَ hanya menempel di depan, sesudahnya ada ال. Cari lagi.",
+            "103:2:1": "Kata ini tidak punya ال atau tanwin.",
+            "103:2:2": "Benar, diawali ال. Cari lagi.",
+            "103:2:3": "Kata ini tidak punya ال atau tanwin.",
+            "103:2:4": "Benar, akhirnya bertanwin. Cari lagi."
+          },
+          "alasan": "Dua kata diawali ال, satu kata bertanwin. Ketiganya isim."
+        }
+      ]
+    }
+  ]
+}

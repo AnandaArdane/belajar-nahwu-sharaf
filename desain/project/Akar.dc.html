@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Detektif akar</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#3A1145;text-decoration:none}a:hover{color:#54255F}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #FFCF33;outline-offset:2px}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; display: flex; flex-direction: column; background: #FFFFFF; color: #2A0D33; font-family: 'Readex Pro', system-ui, sans-serif; font-size: 16px; line-height: 1.45">
+<header style="background: #3A1145; color: #FFFFFF; height: 392px; box-sizing: border-box; flex: none; border-radius: 0 0 28px 28px; display: flex; flex-direction: column"><div style="display: flex; align-items: center; gap: 10px; padding: 18px 20px 6px 10px"><a href="Main.dc.html" aria-label="Keluar dari sesi" style="width: 48px; height: 48px; display: grid; place-items: center; color: #FFFFFF"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 6l12 12M18 6 6 18"/></svg></a><div role="img" aria-label="Latihan 2 dari 6" style="flex: 1; display: flex; gap: 5px"><span style="flex: 1; height: 8px; border-radius: 4px; background: #FFCF33"></span><span style="flex: 1; height: 8px; border-radius: 4px; background: #FFCF33"></span><span style="flex: 1; height: 8px; border-radius: 4px; background: #54255F"></span><span style="flex: 1; height: 8px; border-radius: 4px; background: #54255F"></span><span style="flex: 1; height: 8px; border-radius: 4px; background: #54255F"></span><span style="flex: 1; height: 8px; border-radius: 4px; background: #54255F"></span></div></div><h1 style="margin: 4px 20px 0; font-size: 22px; line-height: 1.25; font-weight: 700">Temukan tiga huruf akarnya</h1><div style="flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center"><span lang="ar" dir="rtl" style="font-family: 'Readex Pro', sans-serif; font-weight: 600; direction: rtl; font-size: 54px; line-height: 2; color: inherit; line-height: 1.7">ٱلْعَٰلَمِينَ</span><div dir="rtl" style="display: flex; gap: 10px; margin-top: 8px"><span lang="ar" style="font-family: 'Readex Pro', sans-serif; font-weight: 600; direction: rtl; width: 80px; height: 84px; box-sizing: border-box; padding-bottom: 2px; border-radius: 16px; border: 3px {{g0}} #FFCF33; background: {{b0}}; color: #3A1145; display: grid; place-items: center; font-size: 37px; line-height: 1">{{s0}}</span><span lang="ar" style="font-family: 'Readex Pro', sans-serif; font-weight: 600; direction: rtl; width: 80px; height: 84px; box-sizing: border-box; padding-bottom: 2px; border-radius: 16px; border: 3px {{g1}} #FFCF33; background: {{b1}}; color: #3A1145; display: grid; place-items: center; font-size: 37px; line-height: 1">{{s1}}</span><span lang="ar" style="font-family: 'Readex Pro', sans-serif; font-weight: 600; direction: rtl; width: 80px; height: 84px; box-sizing: border-box; padding-bottom: 2px; border-radius: 16px; border: 3px {{g2}} #FFCF33; background: {{b2}}; color: #3A1145; display: grid; place-items: center; font-size: 37px; line-height: 1">{{s2}}</span></div></div></header>
+<div dir="rtl" style="padding: 24px 27px 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px"><sc-for list="{{huruf}}" as="x" hint-placeholder-count="7"><button onClick="{{x.pilih}}" disabled="{{x.mati}}" lang="ar" style="font-family: 'Readex Pro', sans-serif; font-weight: 600; direction: rtl; width: 72px; height: 72px; border: 0; border-radius: 16px; background: #E2D3E7; color: #3A1145; font-size: 30px; line-height: 1; padding: 0 0 2px; opacity: {{x.op}}">{{x.t}}</button></sc-for></div>
+<section aria-live="polite" style="margin-top: auto; height: 214px; flex: none; box-sizing: border-box; display: flex; flex-direction: column">
+<sc-if value="{{belum}}" hint-placeholder-val="{{ true }}"><div style="flex: 1; padding: 0 20px 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; text-align: center; color: #6B4F74"><p style="margin: 0; font-size: 15px">Mulai dari kanan. Sisanya huruf tambahan.</p><button onClick="{{hapus}}" disabled="{{kosong}}" style="min-height: 48px; border: 0; background: transparent; color: #3A1145; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; opacity: {{opHapus}}">Hapus huruf terakhir</button></div></sc-if>
+<sc-if value="{{sudah}}" hint-placeholder-val="{{ false }}"><div style="flex: 1; padding: 16px 20px 20px; border-radius: 28px 28px 0 0; background: {{fbBg}}; display: flex; flex-direction: column">
+<div style="display: flex; align-items: center; justify-content: space-between"><h2 style="margin: 0; font-size: 21px; font-weight: 700">{{fbJudul}}</h2><sc-if value="{{bisaTandai}}" hint-placeholder-val="{{ false }}"><button onClick="{{bukaTandai}}" style="border: 0; background: transparent; min-height: 44px; margin: -8px 0; padding: 0 0 0 12px; display: flex; align-items: center; gap: 6px; font-size: 14px; white-space: nowrap"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 21V4h11l-2 4 2 4H6"/></svg>{{teksTandai}}</button></sc-if></div>
+<div style="flex: 1; font-size: 15px"><p style="margin: 0">Akarnya <strong lang="ar">ع ل م</strong>. Kata seakar muncul 854 kali di al-Quran. Huruf lainnya tambahan.</p></div>
+<div style="display: flex; gap: 10px"><button onClick="{{ulang}}" aria-label="Coba soal ini lagi" style="width: 56px; min-height: 56px; border: 2px solid #3A1145; border-radius: 16px; background: transparent; display: grid; place-items: center; padding: 0"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3A1145" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M4 12a8 8 0 1 0 3-6.2M4 4v4h4"/></svg></button><a href="Buru.dc.html" style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 56px; box-sizing: border-box; border-radius: 16px; background: #3A1145; color: #FFFFFF; font-weight: 600; font-size: 17px; flex: 1">Lanjut</a></div>
+</div></sc-if>
+</section>
+<sc-if value="{{lembar}}" hint-placeholder-val="{{ false }}"><div role="dialog" aria-label="Tandai soal ini" style="position: absolute; inset: 0; z-index: 5; background: rgba(42, 13, 51, 0.6); display: flex; flex-direction: column; justify-content: flex-end"><button onClick="{{tutupTandai}}" aria-label="Batal" tabindex="-1" style="flex: 1; border: 0; background: transparent"></button><div style="padding: 24px 20px 20px; border-radius: 28px 28px 0 0; background: #FFFFFF"><h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700">Apa yang meragukan?</h2><p style="margin: 4px 0 14px; font-size: 15px; color: #6B4F74">Soal ini masuk ke daftarmu supaya bisa diperiksa.</p><div role="radiogroup" aria-label="Bagian yang meragukan" style="display: flex; flex-direction: column; gap: 8px"><sc-for list="{{alasanTandai}}" as="a" hint-placeholder-count="4"><button onClick="{{a.pilih}}" role="radio" aria-checked="{{a.on}}" style="min-height: 56px; box-sizing: border-box; padding: 0 16px; border: 3px solid {{a.tepi}}; border-radius: 16px; background: {{a.latar}}; font-size: 16px; font-weight: 500; text-align: left; display: flex; align-items: center; justify-content: space-between">{{a.t}}<span style="display: flex; opacity: {{a.o}}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3A1145" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l5 5L20 7"/></svg></span></button></sc-for></div><div style="margin-top: 16px; display: flex; gap: 10px"><button onClick="{{tutupTandai}}" style="min-height: 56px; box-sizing: border-box; border-radius: 16px; font-weight: 600; font-size: 17px; flex: 1; border: 2px solid #3A1145; background: #FFFFFF; color: #3A1145">Batal</button><button onClick="{{simpanTandai}}" style="min-height: 56px; box-sizing: border-box; border-radius: 16px; font-weight: 600; font-size: 17px; flex: 1; border: 0; background: #3A1145; color: #FFFFFF; opacity: {{siapTandai}}">Tandai</button></div></div></div></sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"awal":{"editor":null},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+state = { p: [], tanda: {} };
+componentDidMount() { if (this.props.awal) this.setState({ p: [2, 3, 4] }); }
+renderVals() {
+const H = ['ا','ل','ع','ل','م','ي','ن'], p = this.state.p, d = p.length === 3, ok = p.map((i) => H[i]).join('') === 'علم';
+const o = { belum: !(d), sudah: !!(d), fbBg: (ok) ? '#FFCF33' : '#E2D3E7', fbJudul: (ok) ? 'Benar' : 'Belum tepat',
+kosong: !p.length, opHapus: p.length ? 1 : 0.45, hapus: () => this.setState({ p: p.slice(0, -1) }), ulang: () => this.setState({ p: [], tanda: {} }),
+huruf: H.map((t, i) => ({ t, mati: d || p.includes(i), op: p.includes(i) ? 0.25 : 1, pilih: () => this.setState({ p: [...p, i] }) })) };
+[0, 1, 2].forEach((n) => { const f = p[n] !== undefined; o['s' + n] = f ? H[p[n]] : ''; o['b' + n] = f ? '#FFCF33' : 'transparent'; o['g' + n] = f ? 'solid' : 'dashed'; });
+const td = this.state.tanda || {}, ub = (x) => this.setState({ tanda: { ...td, ...x } });
+o.bisaTandai = o.sudah; o.lembar = !!td.buka; o.teksTandai = td.sudah ? 'Ditandai' : 'Tandai';
+o.bukaTandai = () => ub({ buka: true }); o.tutupTandai = () => ub({ buka: false }); o.siapTandai = td.pilih >= 0 ? 1 : 0.4;
+o.simpanTandai = () => { if (td.pilih >= 0) ub({ buka: false, sudah: true }); };
+o.alasanTandai = ["Arti katanya", "Jawabannya", "Penjelasannya", "Tulisan Arabnya"].map((t, j) => { const on = td.pilih === j; return { t, on: on ? 'true' : 'false', o: on ? 1 : 0, tepi: on ? '#3A1145' : 'transparent', latar: on ? '#FFCF33' : '#F6F0F8', pilih: () => ub({ pilih: j }) }; });
+return o;
+}
+}
+</script>
+</body>
+</html>

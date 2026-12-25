@@ -14,7 +14,8 @@
 | Cek paham | Dua jawaban benar berturut-turut membuka bagian berikutnya. Ada "Saya belum yakin" dan "Baca lagi", tidak ada tombol lewati |
 | Tampilan | Pixel perfect terhadap desain, kecuali bug di desainnya |
 | Isi | Terpisah dari kode, supaya data mudah ditambah |
-| Merge | Sesi boleh merge sendiri kalau sudah sesuai |
+| Merge | Otomatis begitu sesuai spec. Kalau ada tampilan, setelah pixel perfect |
+| APK | Selalu ada APK terbaru yang bisa diunduh dari GitHub Releases |
 | Repo | Terbuka untuk umum |
 
 ## Belum diputuskan

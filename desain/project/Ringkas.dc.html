@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Belajar: ringkasan</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600&amp;family=Readex+Pro:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#3A1145;text-decoration:none}a:hover{color:#54255F}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #FFCF33;outline-offset:2px}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; display: flex; flex-direction: column; background: #FFFFFF; color: #2A0D33; font-family: 'Readex Pro', system-ui, sans-serif; font-size: 16px; line-height: 1.45">
+<div style="display: flex; align-items: center; gap: 8px; padding: 18px 20px 6px 10px"><a href="Main.dc.html" aria-label="Keluar dari pelajaran" style="width: 48px; height: 48px; display: grid; place-items: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3A1145" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 6l12 12M18 6 6 18"/></svg></a><span style="font-size: 15px; font-weight: 600; color: #3A1145">Belajar</span><div role="img" aria-label="Bagian 5 dari 5" style="flex: 1; display: flex; gap: 5px; padding-left: 4px"><span style="width: 10px; height: 10px; border-radius: 5px; background: #FFCF33"></span><span style="width: 10px; height: 10px; border-radius: 5px; background: #FFCF33"></span><span style="width: 10px; height: 10px; border-radius: 5px; background: #FFCF33"></span><span style="width: 10px; height: 10px; border-radius: 5px; background: #FFCF33"></span><span style="width: 22px; height: 10px; border-radius: 5px; background: #FFCF33"></span></div><a href="Belajar.dc.html" style="min-height: 48px; display: flex; align-items: center; font-size: 14px; color: #3A1145; text-decoration: underline; text-underline-offset: 4px">Baca lagi</a></div><sc-if value="{{tipBuka}}" hint-placeholder-val="{{ false }}"><button onClick="{{tutup}}" aria-label="Tutup arti istilah" tabindex="-1" style="position: absolute; inset: 0; z-index: 1; border: 0; background: transparent"></button></sc-if>
+<h1 style="margin: 4px 20px 14px; font-size: 26px; line-height: 1.2; font-weight: 700">Dua tanda isim</h1>
+<section aria-label="Kartu tanda isim" style="margin: 0 20px; padding: 16px; border-radius: 28px; background: #2F5FE3; color: #FFFFFF"><ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px"><li style="height: 150px; border-radius: 18px; background: #2249B8; display: flex; flex-direction: column; align-items: center; justify-content: center"><span lang="ar" dir="rtl" style="font-family: 'Readex Pro', sans-serif; font-weight: 600; font-size: 44px; line-height: 1.75; white-space: nowrap; "><span style="color: #FFCF33">ٱلْ</span>بَيْتِ</span><span style="font-size: 15px; font-weight: 600">Diawali ال</span></li><li style="height: 150px; border-radius: 18px; background: #2249B8; display: flex; flex-direction: column; align-items: center; justify-content: center"><span lang="ar" dir="rtl" style="font-family: 'Baloo Bhaijaan 2', 'Readex Pro', sans-serif; font-weight: 600; font-size: 44px; line-height: 1.75; white-space: nowrap; ">أَحَ<span style="color: #FFCF33">دٌ</span></span><span style="font-size: 15px; font-weight: 600">Bertanwin</span></li></ul><p style="margin: 14px 4px 0; font-size: 16px">Satu tanda saja sudah cukup. Keduanya tidak pernah ada di satu kata.</p></section>
+<div style="margin: 16px 20px 0; padding: 14px 16px; border-radius: 20px; background: #F6F0F8; display: flex; align-items: center; gap: 14px"><span lang="ar" dir="rtl" style="font-family: 'Readex Pro', sans-serif; font-weight: 600; font-size: 34px; line-height: 1.75; white-space: nowrap; ">رَبُّكَ</span><span style="font-size: 16px">Isim tanpa kedua tanda ini juga ada.</span></div>
+<div style="padding: 0 22px"><div style="position: relative; z-index: 2; margin: 16px 0 0; font-size: 16px">
+<sc-if value="{{tipBuka}}" hint-placeholder-val="{{ false }}"><div role="note" aria-label="Arti istilah" style="position: absolute; left: -6px; right: -6px; bottom: calc(100% + 6px); box-sizing: border-box; padding: 12px 16px 14px; border-radius: 22px; background: #3A1145; color: #FFFFFF; box-shadow: 0 10px 28px rgba(42, 13, 51, 0.35)"><div style="display: flex; align-items: baseline; gap: 10px; padding-right: 36px"><span style="font-size: 20px; line-height: 1.3; font-weight: 700; color: #FFCF33">{{tipNama}}</span><span style="font-size: 13px; color: #E9DCEE">{{tipNanti}}</span><button onClick="{{tutup}}" aria-label="Tutup arti istilah" style="position: absolute; top: 0; right: 2px; width: 48px; height: 48px; border: 0; background: transparent; display: grid; place-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><p style="margin: 4px 0 0; font-size: 16px; line-height: 1.4">{{tipArti}}</p><div style="margin-top: 10px; padding: 2px 6px 7px; border-radius: 14px; background: #54255F; display: flex; direction: rtl"><sc-for list="{{tipContoh}}" as="k" hint-placeholder-count="3"><div style="flex: 1; display: flex; flex-direction: column; align-items: center"><span lang="ar" dir="rtl" style="font-family: 'Baloo Bhaijaan 2', 'Readex Pro', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.7; white-space: nowrap">{{k.a}}</span><span dir="ltr" style="font-size: 13px; color: #E9DCEE">{{k.b}}</span></div></sc-for></div></div></sc-if>
+<div aria-live="polite"><sc-for list="{{bagian}}" as="b" hint-placeholder-count="1"><span>{{b.awal}}</span><sc-if value="{{b.ada}}" hint-placeholder-val="{{ false }}"><button onClick="{{b.ketuk}}" aria-expanded="{{b.buka}}" style="position: relative; border: 0; margin: -11px -3px; padding: 11px 3px; background: transparent; font-weight: 600; line-height: inherit"><span style="padding: 1px 2px; border-radius: 5px; background: {{b.latar}}; border-bottom: 2px dotted #3A1145">{{b.kata}}</span><span aria-hidden="true" style="position: absolute; left: 50%; top: -1px; width: 12px; height: 12px; margin-left: -6px; background: #3A1145; transform: rotate(45deg); opacity: {{b.panah}}; pointer-events: none"></span></button></sc-if></sc-for></div></div></div>
+<div style="margin: auto 20px 20px; display: flex"><a href="LatKetuk.dc.html" style="min-height: 56px; box-sizing: border-box; border-radius: 16px; font-weight: 600; font-size: 17px; display: flex; align-items: center; justify-content: center; background: #FFCF33; color: #3A1145; flex: 1">Mulai latihan</a></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"awal":{"editor":null},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+state = { tip: '' };
+renderVals() {
+const o = { isi: 'Tanda lain datang dari {hurufjar|huruf jar}. Itu pelajaran sendiri nanti.' };
+const T = {
+isim: ['Isim', 'Kata yang menamai orang, benda, tempat, atau sifat.', [['ٱلْإِنسَٰنَ', ''], ['مِصْبَاحٌ', ''], ['ٱلرَّحِيمِ', '']], 'sudah dipelajari'],
+irab: ["I'rab", 'Perubahan di akhir kata karena pengaruh kata lain dalam kalimat.', [['ٱللَّهُ', 'akhir -u'], ['ٱللَّهَ', 'akhir -a'], ['ٱللَّهِ', 'akhir -i']], 'dipelajari di Tahap 5'],
+jar: ['Jar', "Keadaan isim yang tandanya umumnya kasrah di akhir kata.", [['بِسْمِ', 'setelah بِ'], ['بِٱلْقَلَمِ', 'setelah بِ']], 'dipelajari di Tahap 4'],
+hurufjar: ['Huruf jar', 'Huruf di depan isim yang membuat isim itu jar. Akhirnya umumnya menjadi kasrah.', [['مِنْ', 'min'], ['فِى', 'fi'], ['بِـ', 'bi-'], ['لِـ', 'li-']], 'dipelajari di Tahap 4'],
+tanwin: ['Tanwin', 'Harakat rangkap di akhir kata, dibaca seperti ada bunyi n.', [['أَحَدٌ', 'akhir -un'], ['رَسُولًا', 'akhir -an'], ['جُوعٍ', 'akhir -in']], 'dikenalkan di Tahap 1']};
+const tip = this.state.tip, tt = T[tip];
+o.tipBuka = !!tt; o.tipNama = tt ? tt[0] : ''; o.tipArti = tt ? tt[1] : ''; o.tipNanti = tt ? tt[3] : '';
+o.tipContoh = tt ? tt[2].map((k) => ({ a: k[0], b: k[1] })) : [];
+o.tutup = () => this.setState({ tip: '' });
+o.bagian = o.isi.split(/(?<=\})/).map((s) => { const m = s.match(/^([^{]*)\{(\w+)\|([^}]*)\}$/), b = !!m && m[2] === tip;
+return { awal: m ? m[1] : s, ada: !!m, kata: m ? m[3] : '', buka: b ? 'true' : 'false', latar: b ? '#FFCF33' : 'transparent', panah: b ? 1 : 0,
+ketuk: () => this.setState({ tip: m && !b ? m[2] : '' }) }; });
+return o;
+}
+}
+</script>
+</body>
+</html>

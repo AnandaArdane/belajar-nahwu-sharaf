@@ -1,0 +1,1187 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-23T15:14:03Z"
+ },
+ "title": "Desain aplikasi nahwu dan sharaf",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [
+  {
+   "id": "desain",
+   "name": "Desain"
+  },
+  {
+   "id": "tahap1",
+   "name": "Tahap 1 dan pendukung"
+  },
+  {
+   "id": "kartu",
+   "name": "Kartu fi'il dan huruf"
+  },
+  {
+   "id": "huruf",
+   "name": "Variasi huruf Arab"
+  },
+  {
+   "id": "tanda",
+   "name": "Versi layar tanda"
+  },
+  {
+   "id": "istilah",
+   "name": "Tooltip istilah"
+  },
+  {
+   "id": "nanti",
+   "name": "Latihan tahap berikutnya"
+  },
+  {
+   "id": "lama",
+   "name": "Pelajaran versi lama"
+  }
+ ],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Beranda",
+   "is_interactive": true
+  },
+  "Jalur.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Jalur belajar",
+   "is_interactive": true
+  },
+  "Latihan.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Pilihan latihan",
+   "is_interactive": true
+  },
+  "Kosakata.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Kosakata per akar",
+   "is_interactive": true
+  },
+  "Kaidah.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "2. Tebak polanya",
+   "is_interactive": true,
+   "page": "lama"
+  },
+  "Pilah.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Tahap 4. Pilah kata",
+   "is_interactive": true,
+   "page": "nanti"
+  },
+  "Akar.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Tahap 4. Detektif akar",
+   "is_interactive": true,
+   "page": "nanti"
+  },
+  "Buru.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Tahap 3. Berburu fi'il",
+   "is_interactive": true,
+   "page": "nanti"
+  },
+  "Tashrif.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Tahap 3. Mesin tashrif",
+   "is_interactive": true,
+   "page": "nanti"
+  },
+  "Kembar.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Tahap 6. Kembar beda",
+   "is_interactive": true,
+   "page": "nanti"
+  },
+  "Kenapa.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Tahap 6. Kenapa harakatnya?",
+   "is_interactive": true,
+   "page": "nanti"
+  },
+  "Selesai.dc.html": {
+   "x": 1880,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "Sesi selesai",
+   "is_interactive": true
+  },
+  "JawabKaidah.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Polanya terlihat",
+   "is_interactive": true,
+   "page": "lama"
+  },
+  "JawabBenar.dc.html": {
+   "x": 1410,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Sesudah dijawab",
+   "is_interactive": true,
+   "page": "nanti"
+  },
+  "JawabKeliru.dc.html": {
+   "x": 2820,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Pilah kata, belum tepat",
+   "is_interactive": true,
+   "page": "nanti"
+  },
+  "JawabAkar.dc.html": {
+   "x": 940,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Sesudah dijawab",
+   "is_interactive": true,
+   "page": "nanti"
+  },
+  "JawabBuru.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Sesudah dijawab",
+   "is_interactive": true,
+   "page": "nanti"
+  },
+  "JawabTashrif.dc.html": {
+   "x": 470,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Sesudah dijawab",
+   "is_interactive": true,
+   "page": "nanti"
+  },
+  "JawabKembar.dc.html": {
+   "x": 1880,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Sesudah dijawab",
+   "is_interactive": true,
+   "page": "nanti"
+  },
+  "JawabKenapa.dc.html": {
+   "x": 2350,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Sesudah dijawab",
+   "is_interactive": true,
+   "page": "nanti"
+  },
+  "A-Main.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "A. Beranda",
+   "page": "huruf",
+   "is_interactive": true
+  },
+  "A-Pilah.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "A. Pilah kata",
+   "page": "huruf",
+   "is_interactive": true
+  },
+  "A-Buru.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "A. Berburu di ayat",
+   "page": "huruf",
+   "is_interactive": true
+  },
+  "A-Kenapa.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "A. Kenapa harakatnya?",
+   "page": "huruf",
+   "is_interactive": true
+  },
+  "B-Main.dc.html": {
+   "x": 470,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "B. Beranda",
+   "page": "huruf",
+   "is_interactive": true
+  },
+  "B-Pilah.dc.html": {
+   "x": 940,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "B. Pilah kata",
+   "page": "huruf",
+   "is_interactive": true
+  },
+  "B-Buru.dc.html": {
+   "x": 1410,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "B. Berburu di ayat",
+   "page": "huruf",
+   "is_interactive": true
+  },
+  "B-Kenapa.dc.html": {
+   "x": 1880,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "B. Kenapa harakatnya?",
+   "page": "huruf",
+   "is_interactive": true
+  },
+  "C-Main.dc.html": {
+   "x": 470,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "C. Beranda",
+   "page": "huruf",
+   "is_interactive": true
+  },
+  "C-Pilah.dc.html": {
+   "x": 940,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "C. Pilah kata",
+   "page": "huruf",
+   "is_interactive": true
+  },
+  "C-Buru.dc.html": {
+   "x": 1410,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "C. Berburu di ayat",
+   "page": "huruf",
+   "is_interactive": true
+  },
+  "C-Kenapa.dc.html": {
+   "x": 1880,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "C. Kenapa harakatnya?",
+   "page": "huruf",
+   "is_interactive": true
+  },
+  "Banding.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Perbandingan",
+   "page": "huruf",
+   "is_interactive": true
+  },
+  "Belajar.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "1. Penjelasan ال",
+   "is_interactive": true
+  },
+  "Tanda.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "3. Empat tanda",
+   "is_interactive": true,
+   "page": "lama"
+  },
+  "Pindai.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "4. Ketuk tandanya",
+   "is_interactive": true,
+   "page": "lama"
+  },
+  "Ringkas.dc.html": {
+   "x": 2350,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "5. Ringkasan",
+   "is_interactive": true
+  },
+  "JawabPindai.dc.html": {
+   "x": 2820,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Tanda sesudah diketuk",
+   "is_interactive": true,
+   "page": "lama"
+  },
+  "VTebak.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1. Tebak jumlahnya",
+   "page": "tanda",
+   "is_interactive": true
+  },
+  "JTebak.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "1. Tebak jumlahnya (dijawab)",
+   "page": "tanda",
+   "is_interactive": true
+  },
+  "VPilih.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "2. Pilih tandanya",
+   "page": "tanda",
+   "is_interactive": true
+  },
+  "JPilih.dc.html": {
+   "x": 470,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "2. Pilih tandanya (dijawab)",
+   "page": "tanda",
+   "is_interactive": true
+  },
+  "VBagian.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "3. Ketuk bagian katanya (dipakai)",
+   "page": "tanda",
+   "is_interactive": true
+  },
+  "JBagian.dc.html": {
+   "x": 940,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "3. Ketuk bagian katanya (dijawab)",
+   "page": "tanda",
+   "is_interactive": true
+  },
+  "VCari.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "4. Cari katanya",
+   "page": "tanda",
+   "is_interactive": true
+  },
+  "JCari.dc.html": {
+   "x": 1410,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "4. Cari katanya (dijawab)",
+   "page": "tanda",
+   "is_interactive": true
+  },
+  "TIrab.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "I'rab",
+   "page": "istilah",
+   "is_interactive": true
+  },
+  "TJar.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Jar",
+   "page": "istilah",
+   "is_interactive": true
+  },
+  "THurufJar.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Huruf jar",
+   "page": "istilah",
+   "is_interactive": true
+  },
+  "TTanwin.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Tanwin",
+   "page": "istilah",
+   "is_interactive": true
+  },
+  "TPindai.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Di layar ketuk tandanya",
+   "page": "istilah",
+   "is_interactive": true
+  },
+  "BAl2.dc.html": {
+   "x": 470,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Penjelasan ال, langkah 2",
+   "is_interactive": true
+  },
+  "BAl3.dc.html": {
+   "x": 940,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Penjelasan ال, langkah 3",
+   "is_interactive": true
+  },
+  "CekAl.dc.html": {
+   "x": 1410,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "2. Cek paham ال",
+   "is_interactive": true
+  },
+  "CekAlSalah.dc.html": {
+   "x": 1880,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Kalau belum tepat",
+   "is_interactive": true
+  },
+  "CekAlLulus.dc.html": {
+   "x": 2350,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Kalau sudah paham",
+   "is_interactive": true
+  },
+  "JelasTanwin.dc.html": {
+   "x": 0,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "3. Penjelasan tanwin",
+   "is_interactive": true
+  },
+  "BTanwin2.dc.html": {
+   "x": 470,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "Penjelasan tanwin, langkah 2",
+   "is_interactive": true
+  },
+  "BTanwin3.dc.html": {
+   "x": 940,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "Penjelasan tanwin, langkah 3",
+   "is_interactive": true
+  },
+  "CekTanwin.dc.html": {
+   "x": 1410,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "4. Cek paham tanwin",
+   "is_interactive": true
+  },
+  "CekTanwinLulus.dc.html": {
+   "x": 1880,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "Kalau sudah paham",
+   "is_interactive": true
+  },
+  "LatKetuk.dc.html": {
+   "x": 0,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "Latihan 1. Ketuk tandanya",
+   "is_interactive": true
+  },
+  "JLatKetuk.dc.html": {
+   "x": 470,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "Ketuk tandanya, dijawab",
+   "is_interactive": true
+  },
+  "LatBuru.dc.html": {
+   "x": 940,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "Latihan 2. Buru isim bertanda",
+   "is_interactive": true
+  },
+  "JLatBuru.dc.html": {
+   "x": 1410,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "Buru isim, dijawab",
+   "is_interactive": true
+  },
+  "LamaBelajar.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1. Tiga jenis kata",
+   "is_interactive": true,
+   "page": "lama"
+  },
+  "LamaRingkas.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "5. Ringkasan",
+   "is_interactive": true,
+   "page": "lama"
+  },
+  "P11Jelas.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Penjelasan 1",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "P11Jelas2.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Penjelasan 2",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "P11Jelas3.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Penjelasan 3",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "P11Cek.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Cek paham: pilih arti",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "P11CekSalah.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Kalau keliru",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "P11CekLulus.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Dua kali benar",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "P11Pasang.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Pasangkan arti",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "PasangPilih.dc.html": {
+   "x": 470,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Satu kata dipilih",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "PasangSalah.dc.html": {
+   "x": 940,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Kalau keliru",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "PasangHabis.dc.html": {
+   "x": 1410,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Semua terpasang",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "Penutup.dc.html": {
+   "x": 0,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "Penutup tahap",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "PenutupSalah.dc.html": {
+   "x": 470,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "Kalau keliru",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "PenutupLulus.dc.html": {
+   "x": 940,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "Tahap selesai",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "Ulang.dc.html": {
+   "x": 0,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "Ulangan harian",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "UlangBenar.dc.html": {
+   "x": 470,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "Kalau benar",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "UlangSalah.dc.html": {
+   "x": 940,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "Kalau keliru",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "UlangSelesai.dc.html": {
+   "x": 1410,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "Ulangan selesai",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "UlangKosong.dc.html": {
+   "x": 1880,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "Tidak ada ulangan",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "TandaiLembar.dc.html": {
+   "x": 0,
+   "y": 4800,
+   "w": 390,
+   "h": 844,
+   "title": "Tandai soal",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "TandaiDaftar.dc.html": {
+   "x": 470,
+   "y": 4800,
+   "w": 390,
+   "h": 844,
+   "title": "Soal yang ditandai",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "TandaiSalin.dc.html": {
+   "x": 940,
+   "y": 4800,
+   "w": 390,
+   "h": 844,
+   "title": "Sesudah disalin",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "TandaiKosong.dc.html": {
+   "x": 1410,
+   "y": 4800,
+   "w": 390,
+   "h": 844,
+   "title": "Belum ada tanda",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "Sumber.dc.html": {
+   "x": 1880,
+   "y": 4800,
+   "w": 390,
+   "h": 844,
+   "title": "Sumber data",
+   "is_interactive": true,
+   "page": "tahap1"
+  },
+  "FiilJelas.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Penjelasan 1",
+   "is_interactive": true,
+   "page": "kartu"
+  },
+  "FiilJelas2.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Penjelasan 2",
+   "is_interactive": true,
+   "page": "kartu"
+  },
+  "FiilJelas3.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Penjelasan 3",
+   "is_interactive": true,
+   "page": "kartu"
+  },
+  "CekFiil.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Cek paham",
+   "is_interactive": true,
+   "page": "kartu"
+  },
+  "CekFiilSalah.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Kalau keliru",
+   "is_interactive": true,
+   "page": "kartu"
+  },
+  "HurufJelas.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Penjelasan 1",
+   "is_interactive": true,
+   "page": "kartu"
+  },
+  "HurufJelas2.dc.html": {
+   "x": 470,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Penjelasan 2",
+   "is_interactive": true,
+   "page": "kartu"
+  },
+  "HurufJelas3.dc.html": {
+   "x": 940,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Penjelasan 3",
+   "is_interactive": true,
+   "page": "kartu"
+  },
+  "CekHuruf.dc.html": {
+   "x": 1410,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Cek paham",
+   "is_interactive": true,
+   "page": "kartu"
+  },
+  "CekHurufSalah.dc.html": {
+   "x": 1880,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Kalau keliru",
+   "is_interactive": true,
+   "page": "kartu"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Jalur.dc.html",
+  "Latihan.dc.html",
+  "Kosakata.dc.html",
+  "Kaidah.dc.html",
+  "Pilah.dc.html",
+  "Akar.dc.html",
+  "Buru.dc.html",
+  "Tashrif.dc.html",
+  "Kembar.dc.html",
+  "Kenapa.dc.html",
+  "Selesai.dc.html",
+  "JawabKaidah.dc.html",
+  "JawabBenar.dc.html",
+  "JawabKeliru.dc.html",
+  "JawabAkar.dc.html",
+  "JawabBuru.dc.html",
+  "JawabTashrif.dc.html",
+  "JawabKembar.dc.html",
+  "JawabKenapa.dc.html",
+  "A-Main.dc.html",
+  "A-Pilah.dc.html",
+  "A-Buru.dc.html",
+  "A-Kenapa.dc.html",
+  "B-Main.dc.html",
+  "B-Pilah.dc.html",
+  "B-Buru.dc.html",
+  "B-Kenapa.dc.html",
+  "C-Main.dc.html",
+  "C-Pilah.dc.html",
+  "C-Buru.dc.html",
+  "C-Kenapa.dc.html",
+  "Banding.dc.html",
+  "Belajar.dc.html",
+  "Tanda.dc.html",
+  "Pindai.dc.html",
+  "Ringkas.dc.html",
+  "JawabPindai.dc.html",
+  "VTebak.dc.html",
+  "JTebak.dc.html",
+  "VPilih.dc.html",
+  "JPilih.dc.html",
+  "VBagian.dc.html",
+  "JBagian.dc.html",
+  "VCari.dc.html",
+  "JCari.dc.html",
+  "TIrab.dc.html",
+  "TJar.dc.html",
+  "THurufJar.dc.html",
+  "TTanwin.dc.html",
+  "TPindai.dc.html",
+  "BAl2.dc.html",
+  "BAl3.dc.html",
+  "CekAl.dc.html",
+  "CekAlSalah.dc.html",
+  "CekAlLulus.dc.html",
+  "JelasTanwin.dc.html",
+  "BTanwin2.dc.html",
+  "BTanwin3.dc.html",
+  "CekTanwin.dc.html",
+  "CekTanwinLulus.dc.html",
+  "LatKetuk.dc.html",
+  "JLatKetuk.dc.html",
+  "LatBuru.dc.html",
+  "JLatBuru.dc.html",
+  "LamaBelajar.dc.html",
+  "LamaRingkas.dc.html",
+  "P11Jelas.dc.html",
+  "P11Jelas2.dc.html",
+  "P11Jelas3.dc.html",
+  "P11Cek.dc.html",
+  "P11CekSalah.dc.html",
+  "P11CekLulus.dc.html",
+  "P11Pasang.dc.html",
+  "PasangPilih.dc.html",
+  "PasangSalah.dc.html",
+  "PasangHabis.dc.html",
+  "Penutup.dc.html",
+  "PenutupSalah.dc.html",
+  "PenutupLulus.dc.html",
+  "Ulang.dc.html",
+  "UlangBenar.dc.html",
+  "UlangSalah.dc.html",
+  "UlangSelesai.dc.html",
+  "UlangKosong.dc.html",
+  "TandaiLembar.dc.html",
+  "TandaiDaftar.dc.html",
+  "TandaiSalin.dc.html",
+  "TandaiKosong.dc.html",
+  "Sumber.dc.html",
+  "FiilJelas.dc.html",
+  "FiilJelas2.dc.html",
+  "FiilJelas3.dc.html",
+  "CekFiil.dc.html",
+  "CekFiilSalah.dc.html",
+  "HurufJelas.dc.html",
+  "HurufJelas2.dc.html",
+  "HurufJelas3.dc.html",
+  "CekHuruf.dc.html",
+  "CekHurufSalah.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": -260,
+   "text": "Layar utama",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "hA": {
+   "x": 470,
+   "y": -260,
+   "text": "A. Readex Pro",
+   "kind": "title1",
+   "maxW": 1800,
+   "page": "huruf"
+  },
+  "hB": {
+   "x": 470,
+   "y": 940,
+   "text": "B. Baloo Bhaijaan 2",
+   "kind": "title1",
+   "maxW": 1800,
+   "page": "huruf"
+  },
+  "hC": {
+   "x": 470,
+   "y": 2140,
+   "text": "C. Scheherazade New",
+   "kind": "title1",
+   "maxW": 1800,
+   "page": "huruf"
+  },
+  "v1": {
+   "x": 0,
+   "y": -260,
+   "text": "Empat versi layar tanda isim",
+   "kind": "title1",
+   "maxW": 1800,
+   "page": "tanda"
+  },
+  "v2": {
+   "x": 0,
+   "y": 940,
+   "text": "Sesudah dijawab",
+   "kind": "title1",
+   "maxW": 1800,
+   "page": "tanda"
+  },
+  "i1": {
+   "x": 0,
+   "y": -260,
+   "text": "Ketuk istilah bergaris titik untuk melihat ringkasannya",
+   "kind": "title1",
+   "maxW": 2270,
+   "page": "istilah"
+  },
+  "t2": {
+   "x": 0,
+   "y": 940,
+   "text": "Tanda pertama: jelaskan, lalu cek paham",
+   "kind": "title1",
+   "maxW": 2740
+  },
+  "t3": {
+   "x": 0,
+   "y": 2140,
+   "text": "Tanda kedua: baru terbuka setelah yang pertama dipahami",
+   "kind": "title1",
+   "maxW": 2740
+  },
+  "t4": {
+   "x": 0,
+   "y": 3340,
+   "text": "Latihan hanya memakai yang sudah diajarkan",
+   "kind": "title1",
+   "maxW": 2270
+  },
+  "n1": {
+   "x": 0,
+   "y": -260,
+   "text": "Terbuka setelah materinya diajarkan",
+   "kind": "title1",
+   "maxW": 2740,
+   "page": "nanti"
+  },
+  "n2": {
+   "x": 0,
+   "y": 940,
+   "text": "Sesudah dijawab",
+   "kind": "title1",
+   "maxW": 2740,
+   "page": "nanti"
+  },
+  "l1": {
+   "x": 0,
+   "y": -260,
+   "text": "Empat tanda sekaligus, sebelum dipecah",
+   "kind": "title1",
+   "maxW": 3210,
+   "page": "lama"
+  },
+  "h10": {
+   "x": 0,
+   "y": -260,
+   "text": "Pelajaran 1.1: jelaskan, lalu cek paham",
+   "kind": "title1",
+   "maxW": 2740,
+   "page": "tahap1"
+  },
+  "h11": {
+   "x": 0,
+   "y": 940,
+   "text": "Latihan pasangkan arti",
+   "kind": "title1",
+   "maxW": 1800,
+   "page": "tahap1"
+  },
+  "h12": {
+   "x": 0,
+   "y": 2140,
+   "text": "Penutup tahap: artikan al-Fatihah 1–3",
+   "kind": "title1",
+   "maxW": 1330,
+   "page": "tahap1"
+  },
+  "h13": {
+   "x": 0,
+   "y": 3340,
+   "text": "Ulangan harian",
+   "kind": "title1",
+   "maxW": 2270,
+   "page": "tahap1"
+  },
+  "h14": {
+   "x": 0,
+   "y": 4540,
+   "text": "Tandai meragukan dan sumber data",
+   "kind": "title1",
+   "maxW": 2270,
+   "page": "tahap1"
+  },
+  "k10": {
+   "x": 0,
+   "y": -260,
+   "text": "Fi'il: jelaskan, lalu cek paham",
+   "kind": "title1",
+   "maxW": 2270,
+   "page": "kartu"
+  },
+  "k11": {
+   "x": 0,
+   "y": 940,
+   "text": "Huruf: jelaskan, lalu cek paham",
+   "kind": "title1",
+   "maxW": 2270,
+   "page": "kartu"
+  }
+ },
+ "designSystems": []
+}

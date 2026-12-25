@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Belajar: ketuk tandanya</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600&amp;family=Readex+Pro:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#3A1145;text-decoration:none}a:hover{color:#54255F}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #FFCF33;outline-offset:2px}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; display: flex; flex-direction: column; background: #FFFFFF; color: #2A0D33; font-family: 'Readex Pro', system-ui, sans-serif; font-size: 16px; line-height: 1.45">
+<div style="display: flex; align-items: center; gap: 8px; padding: 18px 20px 6px 10px"><a href="Main.dc.html" aria-label="Keluar dari pelajaran" style="width: 48px; height: 48px; display: grid; place-items: center; color: #3A1145"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3A1145" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 6l12 12M18 6 6 18"/></svg></a><span style="font-size: 15px; font-weight: 600; color: #3A1145">Belajar</span><div role="img" aria-label="Bagian 4 dari 5" style="flex: 1; display: flex; gap: 5px; padding-left: 4px"><span style="width: 10px; height: 10px; border-radius: 5px; background: #FFCF33"></span><span style="width: 10px; height: 10px; border-radius: 5px; background: #FFCF33"></span><span style="width: 10px; height: 10px; border-radius: 5px; background: #FFCF33"></span><span style="width: 22px; height: 10px; border-radius: 5px; background: #FFCF33"></span><span style="width: 10px; height: 10px; border-radius: 5px; background: #E2D3E7"></span></div><a href="Pilah.dc.html" style="min-height: 48px; display: flex; align-items: center; font-size: 14px; color: #3A1145; text-decoration: underline; text-underline-offset: 4px">Lewati</a></div>
+<sc-if value="{{tipBuka}}" hint-placeholder-val="{{ false }}"><button onClick="{{tutup}}" aria-label="Tutup arti istilah" tabindex="-1" style="position: absolute; inset: 0; z-index: 1; border: 0; background: transparent"></button></sc-if>
+<h1 style="margin: 4px 20px 14px; font-size: 26px; line-height: 1.2; font-weight: 700">Ketuk bagian yang jadi tanda</h1>
+<div style="margin: 0 20px; padding: 14px 14px 14px; flex: none; border-radius: 28px; background: #2F5FE3; color: #FFFFFF; display: flex; flex-direction: column; align-items: center"><span lang="ar" dir="rtl" style="font-family: {{huruf}}; font-weight: 600; font-size: 60px; line-height: 1.8; white-space: nowrap">{{kata}}</span><p style="margin: 4px 0 16px; font-size: 14px">{{dari}}</p><div dir="rtl" role="group" aria-label="Bagian kata" style="align-self: stretch; display: flex; gap: 8px"><button onClick="{{t0}}" style="flex: 1; min-width: 0; height: 142px; border: 0; border-radius: 20px; padding: 0 4px; background: {{l0}}; color: #3A1145; display: flex; flex-direction: column; align-items: center; justify-content: center"><span lang="ar" dir="rtl" style="font-family: {{huruf}}; font-weight: 600; font-size: 48px; line-height: 1.8; white-space: nowrap">{{p0}}</span><span dir="ltr" style="min-height: 20px; font-size: 13px; font-weight: 600">{{s0}}</span></button><button onClick="{{t1}}" style="flex: 1; min-width: 0; height: 142px; border: 0; border-radius: 20px; padding: 0 4px; background: {{l1}}; color: #3A1145; display: flex; flex-direction: column; align-items: center; justify-content: center"><span lang="ar" dir="rtl" style="font-family: {{huruf}}; font-weight: 600; font-size: 48px; line-height: 1.8; white-space: nowrap">{{p1}}</span><span dir="ltr" style="min-height: 20px; font-size: 13px; font-weight: 600">{{s1}}</span></button><button onClick="{{t2}}" style="flex: 1; min-width: 0; height: 142px; border: 0; border-radius: 20px; padding: 0 4px; background: {{l2}}; color: #3A1145; display: flex; flex-direction: column; align-items: center; justify-content: center"><span lang="ar" dir="rtl" style="font-family: {{huruf}}; font-weight: 600; font-size: 48px; line-height: 1.8; white-space: nowrap">{{p2}}</span><span dir="ltr" style="min-height: 20px; font-size: 13px; font-weight: 600">{{s2}}</span></button></div></div>
+<div style="padding: 18px 22px 0"><h2 style="margin: 0; font-size: 20px; font-weight: 700">{{judul}}</h2><div style="position: relative; z-index: 2; margin: 4px 0 0; font-size: 16px">
+<sc-if value="{{tipBuka}}" hint-placeholder-val="{{ false }}"><div role="note" aria-label="Arti istilah" style="position: absolute; left: -6px; right: -6px; bottom: calc(100% + 6px); box-sizing: border-box; padding: 12px 16px 14px; border-radius: 22px; background: #3A1145; color: #FFFFFF; box-shadow: 0 10px 28px rgba(42, 13, 51, 0.35)"><div style="display: flex; align-items: baseline; gap: 10px; padding-right: 36px"><span style="font-size: 20px; line-height: 1.3; font-weight: 700; color: #FFCF33">{{tipNama}}</span><span style="font-size: 13px; color: #E9DCEE">{{tipNanti}}</span><button onClick="{{tutup}}" aria-label="Tutup arti istilah" style="position: absolute; top: 0; right: 2px; width: 48px; height: 48px; border: 0; background: transparent; display: grid; place-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><p style="margin: 4px 0 0; font-size: 16px; line-height: 1.4">{{tipArti}}</p><div style="margin-top: 10px; padding: 2px 6px 7px; border-radius: 14px; background: #54255F; display: flex; direction: rtl"><sc-for list="{{tipContoh}}" as="k" hint-placeholder-count="3"><div style="flex: 1; display: flex; flex-direction: column; align-items: center"><span lang="ar" dir="rtl" style="font-family: 'Baloo Bhaijaan 2', 'Readex Pro', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.7; white-space: nowrap">{{k.a}}</span><span dir="ltr" style="font-size: 13px; color: #E9DCEE">{{k.b}}</span></div></sc-for></div></div></sc-if>
+<div aria-live="polite"><sc-for list="{{bagian}}" as="b" hint-placeholder-count="1"><span>{{b.awal}}</span><sc-if value="{{b.ada}}" hint-placeholder-val="{{ false }}"><button onClick="{{b.ketuk}}" aria-expanded="{{b.buka}}" style="position: relative; border: 0; margin: -11px -3px; padding: 11px 3px; background: transparent; font-weight: 600; line-height: inherit"><span style="padding: 1px 2px; border-radius: 5px; background: {{b.latar}}; border-bottom: 2px dotted #3A1145">{{b.kata}}</span><span aria-hidden="true" style="position: absolute; left: 50%; top: -1px; width: 12px; height: 12px; margin-left: -6px; background: #3A1145; transform: rotate(45deg); opacity: {{b.panah}}; pointer-events: none"></span></button></sc-if></sc-for></div></div></div>
+<div style="margin: auto 20px 20px">
+<sc-if value="{{belum}}" hint-placeholder-val="{{ true }}"><button onClick="{{nihil}}" style="width: 100%; min-height: 56px; border-radius: 16px; font-weight: 600; font-size: 17px; border: 2px solid #3A1145; background: #FFFFFF; color: #3A1145">Tidak ada tanda</button></sc-if>
+<sc-if value="{{lagi}}" hint-placeholder-val="{{ false }}"><button onClick="{{berikut}}" style="width: 100%; min-height: 56px; border-radius: 16px; font-weight: 600; font-size: 17px; border: 0; background: #3A1145; color: #FFFFFF">Kata berikutnya</button></sc-if>
+<sc-if value="{{habis}}" hint-placeholder-val="{{ false }}"><a href="LamaRingkas.dc.html" style="display: flex; align-items: center; justify-content: center; min-height: 56px; box-sizing: border-box; border-radius: 16px; background: #3A1145; color: #FFFFFF; font-weight: 600; font-size: 17px">Lanjut</a></sc-if></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"awal":{"editor":null},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+state = { i: 0, ketuk: [], akhir: -1, nihil: false, tip: '' };
+componentDidMount() { if (this.props.awal) this.setState({ i: 1, ketuk: [0, 1, 2], akhir: 2, tip: this.props.awal === 'tip' ? 'irab' : '' }); }
+renderVals() {
+const D = [
+['بِسْمِ', 'al-Fatihah ayat 1', ['بِـ', 'ـسْـ', 'ـمِ'], { 0: 'Huruf jar', 2: 'Kasrah jar' }, "{irab|I'rab}nya {jar|jar}, karena ada {hurufjar|huruf jar} بِ di depannya."],
+['ٱلدِّينِ', 'al-Fatihah ayat 4', ['ٱلـ', 'ـدِّيـ', 'ـنِ'], { 0: 'Awalan ال', 2: 'Kasrah jar' }, "Diawali ال, dan {irab|i'rab}nya {jar|jar} dengan tanda kasrah."],
+['أَحَدٌ', 'al-Ikhlas ayat 1', ['أَ', 'حَـ', 'ـدٌ'], { 2: 'Tanwin' }, 'Akhirnya {tanwin|tanwin}. Satu tanda saja sudah cukup.'],
+['إِيَّاكَ', 'al-Fatihah ayat 5', ['إِ', 'يَّا', 'كَ'], {}, 'Ini kata ganti. Kata ganti tetap isim walaupun tandanya tidak tampak.']];
+const { i, ketuk, akhir, nihil } = this.state, c = D[i], ya = Object.keys(c[3]).map(Number);
+const temu = ya.filter((j) => ketuk.includes(j)).length, beres = ya.length ? temu === ya.length : nihil;
+const o = { huruf: c[0].includes('ٌ') ? "'Baloo Bhaijaan 2', 'Readex Pro', sans-serif" : "'Readex Pro', sans-serif", kata: c[0], dari: c[1],
+belum: !beres, lagi: beres && i < 3, habis: beres && i === 3,
+judul: beres ? (ya.length ? 'Semua tanda ketemu' : 'Benar, tidak ada') : nihil ? 'Masih ada tandanya' : akhir < 0 ? 'Di mana tandanya?' : ya.includes(akhir) ? 'Benar, masih ada lagi' : 'Bukan di situ',
+isi: beres ? c[4] : nihil ? 'Lihat lagi awal dan akhir katanya.' : akhir < 0 ? 'Ketuk potongan yang menunjukkan kata ini isim.' : ya.includes(akhir) ? 'Cari satu tanda lagi di kata ini.' : 'Tanda isim dicari di awal dan di akhir kata.',
+nihil: () => this.setState({ nihil: true }),
+berikut: () => this.setState({ i: i + 1, ketuk: [], akhir: -1, nihil: false, tip: '' }) };
+[0, 1, 2].forEach((j) => { const k = ketuk.includes(j), y = ya.includes(j);
+o['p' + j] = c[2][j]; o['l' + j] = k ? (y ? '#FFCF33' : '#BFCDF6') : '#FFFFFF'; o['s' + j] = k ? (y ? c[3][j] : 'Bukan') : '';
+o['t' + j] = () => { if (!beres) this.setState({ ketuk: ketuk.includes(j) ? ketuk : ketuk.concat(j), akhir: j, nihil: false }); }; });
+const T = {
+irab: ["I'rab", 'Perubahan di akhir kata karena pengaruh kata lain dalam kalimat.', [['ٱللَّهُ', 'akhir -u'], ['ٱللَّهَ', 'akhir -a'], ['ٱللَّهِ', 'akhir -i']], 'dipelajari di Tahap 5'],
+jar: ['Jar', "Keadaan isim yang tandanya umumnya kasrah di akhir kata.", [['بِسْمِ', 'setelah بِ'], ['بِٱلْقَلَمِ', 'setelah بِ']], 'dipelajari di Tahap 4'],
+hurufjar: ['Huruf jar', 'Huruf di depan isim yang membuat isim itu jar. Akhirnya umumnya menjadi kasrah.', [['مِنْ', 'min'], ['فِى', 'fi'], ['بِـ', 'bi-'], ['لِـ', 'li-']], 'dipelajari di Tahap 4'],
+tanwin: ['Tanwin', 'Harakat rangkap di akhir kata, dibaca seperti ada bunyi n.', [['أَحَدٌ', 'akhir -un'], ['رَسُولًا', 'akhir -an'], ['جُوعٍ', 'akhir -in']], 'dikenalkan di Tahap 1']};
+const tip = this.state.tip, tt = T[tip];
+o.tipBuka = !!tt; o.tipNama = tt ? tt[0] : ''; o.tipArti = tt ? tt[1] : ''; o.tipNanti = tt ? tt[3] : '';
+o.tipContoh = tt ? tt[2].map((k) => ({ a: k[0], b: k[1] })) : [];
+o.tutup = () => this.setState({ tip: '' });
+o.bagian = o.isi.split(/(?<=\})/).map((s) => { const m = s.match(/^([^{]*)\{(\w+)\|([^}]*)\}$/), b = !!m && m[2] === tip;
+return { awal: m ? m[1] : s, ada: !!m, kata: m ? m[3] : '', buka: b ? 'true' : 'false', latar: b ? '#FFCF33' : 'transparent', panah: b ? 1 : 0,
+ketuk: () => this.setState({ tip: m && !b ? m[2] : '' }) }; });
+return o;
+}
+}
+</script>
+</body>
+</html>

@@ -8,3 +8,15 @@
 | Arti ayat | [QuranEnc](https://quranenc.com), terjemah Kompleks King Fahd | Tidak diubah, sumber dan nomor versi dicantumkan |
 
 Arti per kata dari pihak lain belum dipakai karena sumber dan lisensinya belum jelas.
+
+Berkas asli yang sudah diunduh ada di [`data/sumber`](../data/sumber/README.md), lengkap dengan versi, lisensi, dan cara memeriksa keutuhannya.
+
+Tabel kata yang disusun dari teks Tanzil dan data morfologi ada di [`data/olahan`](../data/olahan/README.md). Isi pelajaran dan soal mengambil teks, jenis, akar, dan bentuk kata dari sana.
+
+Kedudukan isim yang sudah disaring ada di `data/olahan/irab-isim.tsv`, dan cara menyaringnya di [`alat/irab-isim`](../alat/irab-isim/README.md).
+
+Arti ayat yang siap dipakai aplikasi ada di [`data/arti`](../data/arti/README.md).
+
+Arti kata yang diajarkan, beserta rujukannya ke arti ayat, ada di [`data/kosakata`](../data/kosakata/README.md).
+
+Isi pelajaran yang disusun dari semua data itu, beserta format dan pemeriksanya, ada di [`data/pelajaran`](../data/pelajaran/README.md).

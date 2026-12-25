@@ -1,0 +1,97 @@
+{
+  "format": 1,
+  "id": "2.2",
+  "judul": "Tanda pertama: ال",
+  "warna": "isim",
+  "langkah": [
+    {
+      "judul": "Tanda pertama: ال",
+      "isi": "Kata yang diawali ال tambahan pasti {isim|isim}. Lihat bagian yang kuning.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "bagian": ["ٱلْ", "بَيْتِ"], "tandai": [0]}}
+    },
+    {
+      "judul": "Tandanya selalu di awal",
+      "isi": "Tiga kata berbeda, tandanya sama. Cukup lihat awal katanya untuk tahu bahwa itu {isim|isim}.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"kata": {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْ", "إِنسَـٰنَ"], "tandai": [0]}},
+          {"kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ", "bagian": ["ٱل", "رَّحِيمِ"], "tandai": [0]}},
+          {"kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ", "bagian": ["ٱلْ", "حَمْدُ"], "tandai": [0]}}
+        ]
+      }
+    },
+    {
+      "judul": "Awas yang mirip",
+      "isi": "Pada أَلْقِ, alif dan lam adalah huruf asli katanya, bukan ال tambahan. Alifnya pun berbeda: أ, bukan ٱ.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "Isim", "kata": {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "bagian": ["ٱلْ", "بَيْتِ"], "tandai": [0]}},
+          {"label": "Bukan isim", "kata": {"lokasi": "7:117:5", "teks": "أَلْقِ"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang diawali ال?",
+    "syarat": "al",
+    "benar": "{kunci} diawali ال, jadi isim.",
+    "salah": "Di awal {pilihan} tidak ada ال.",
+    "lulus": "Kamu bisa mengenali ال dua kali berturut-turut. Sekarang kita ke tanda kedua.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "1:5:2", "teks": "نَعْبُدُ"},
+          {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ"},
+          {"lokasi": "1:2:3", "teks": "رَبِّ"},
+          {"lokasi": "1:4:2", "teks": "يَوْمِ"}
+        ],
+        "jawab": 1
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "7:117:5", "teks": "أَلْقِ", "alasan": "Pada أَلْقِ, alif dan lam adalah huruf asli katanya."},
+          {"lokasi": "110:1:3", "teks": "نَصْرُ"},
+          {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ"},
+          {"lokasi": "1:4:1", "teks": "مَـٰلِكِ"}
+        ],
+        "jawab": 2
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "1:4:3", "teks": "ٱلدِّينِ"},
+          {"lokasi": "7:117:5", "teks": "أَلْقِ", "alasan": "Pada أَلْقِ, alif dan lam adalah huruf asli katanya."},
+          {"lokasi": "1:5:4", "teks": "نَسْتَعِينُ"},
+          {"lokasi": "1:2:3", "teks": "رَبِّ"}
+        ],
+        "jawab": 0
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "1:4:2", "teks": "يَوْمِ"},
+          {"lokasi": "1:4:1", "teks": "مَـٰلِكِ"},
+          {"lokasi": "110:1:3", "teks": "نَصْرُ"},
+          {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ"}
+        ],
+        "jawab": 3
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "7:117:5", "teks": "أَلْقِ", "alasan": "Pada أَلْقِ, alif dan lam adalah huruf asli katanya."},
+          {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"},
+          {"lokasi": "1:5:2", "teks": "نَعْبُدُ"},
+          {"lokasi": "1:4:2", "teks": "يَوْمِ"}
+        ],
+        "jawab": 1
+      }
+    ]
+  },
+  "latihan": []
+}
