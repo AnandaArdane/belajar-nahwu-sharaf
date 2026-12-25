@@ -8,6 +8,8 @@ import 'package:belajar_nahwu_sharaf/komponen/teks_arab.dart';
 import 'package:belajar_nahwu_sharaf/komponen/tooltip_istilah.dart';
 import 'package:belajar_nahwu_sharaf/layar/beranda.dart';
 import 'package:belajar_nahwu_sharaf/layar/jalur.dart';
+import 'package:belajar_nahwu_sharaf/layar/pembuka.dart';
+import 'package:belajar_nahwu_sharaf/layar/penjelasan.dart';
 import 'package:belajar_nahwu_sharaf/layar/ringkasan.dart';
 import 'package:belajar_nahwu_sharaf/layar/selesai.dart';
 import 'package:belajar_nahwu_sharaf/layar/sesi.dart';
@@ -96,6 +98,19 @@ void main() {
       (al, ['Belajar', 'BAl2', 'BAl3'], 'CekAl'),
       (tanwin, ['JelasTanwin', 'BTanwin2', 'BTanwin3'], 'CekTanwin'),
     ]) {
+      // Pelajaran 2.1 belum lulus, jadi baru ada bekal di 2.3.
+      expect(find.byType(LayarPembuka), findsOneWidget);
+      expect(
+        find.text('Sudah dipelajari'),
+        pelajaran == al ? findsNothing : findsOneWidget,
+      );
+      if (pelajaran == al) {
+        await expectLater(
+          find.byType(MaterialApp),
+          matchesGoldenFile('gambar/pembuka.png'),
+        );
+      }
+      await tombol(tester, 'Mulai belajar');
       for (final (i, nama) in papan.indexed) {
         if (i > 0) await tombol(tester, 'Lanjut');
         await cocok(nama);
@@ -153,7 +168,8 @@ void main() {
     await bukaAplikasi(tester, isi);
     expect(find.text('Selesai'), findsOneWidget);
     await tombol(tester, 'Ulangi sesi');
-    expect(find.text(al.langkah.first.judul), findsOneWidget);
+    expect(find.byType(LayarPembuka), findsOneWidget);
+    expect(find.text(al.tujuan), findsOneWidget);
   });
 
   testWidgets('sesi yang diulang tidak menyalakan kata baru', (tester) async {
@@ -195,13 +211,16 @@ void main() {
     final [al, tanwin] = isi.jalur.sesi.first.pelajaran;
     await bukaAplikasi(tester, isi);
     await tombol(tester, 'Mulai sesi');
+    await tombol(tester, 'Mulai belajar');
     await tombol(tester, 'Langsung cek');
     await luluskan(tester, al);
 
     // Ditutup sebelum tombol lanjut diketuk.
     await bukaAplikasi(tester, isi);
     await tombol(tester, 'Lanjutkan sesi');
-    expect(find.text(tanwin.langkah.first.judul), findsOneWidget);
+    expect(find.text(tanwin.tujuan), findsOneWidget);
+    await tombol(tester, 'Mulai belajar');
+    expect(find.byType(LayarPenjelasan), findsOneWidget);
     await tombol(tester, 'Langsung cek');
     await tombol(tester, 'Baca lagi');
     expect(find.text(tanwin.langkah.first.judul), findsOneWidget);
@@ -212,6 +231,7 @@ void main() {
     await tombol(tester, 'Lanjutkan sesi');
     expect(find.byType(LayarRingkasan), findsOneWidget);
     await tombol(tester, 'Baca lagi');
+    expect(find.byType(LayarPenjelasan), findsOneWidget);
     expect(find.text(al.langkah.first.judul), findsOneWidget);
 
     await ketuk(tester, find.bySemanticsLabel('Keluar dari pelajaran'));

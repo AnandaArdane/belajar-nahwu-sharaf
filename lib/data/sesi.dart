@@ -1,13 +1,18 @@
 import '../latihan/latihan.dart';
 import 'kemajuan.dart';
 import 'pelajaran.dart';
+import 'posisi.dart';
 
 /// Pelajaran yang dikerjakan sekali jalan, lalu ditutup latihannya, seperti 2.2
 /// dan 2.3. Pengelompokannya dari `data/materi/jalur.json`.
 class Sesi {
-  Sesi(this.pelajaran, this.latihan) : assert(pelajaran.isNotEmpty);
+  Sesi(this.pelajaran, this.latihan, {required this.posisi})
+    : assert(pelajaran.isNotEmpty && pelajaran.length == posisi.length);
 
   final List<Pelajaran> pelajaran;
+
+  /// Letak setiap [pelajaran], dengan urutan yang sama.
+  final List<Posisi> posisi;
 
   /// Berasal dari pelajaran terakhir. Kosong kalau berkasnya belum ada.
   final List<Latihan> latihan;

@@ -10,6 +10,7 @@ class KartuKata extends StatelessWidget {
     required this.jenis,
     required this.child,
     this.tinggi = 0,
+    this.lengkung = 28,
     this.jarak = EdgeInsets.zero,
   });
 
@@ -18,13 +19,14 @@ class KartuKata extends StatelessWidget {
 
   /// Tinggi paling kecil. Kartunya memanjang kalau isinya tidak muat.
   final double tinggi;
+  final double lengkung;
   final EdgeInsets jarak;
 
   @override
   Widget build(BuildContext context) {
     return _Kotak(
       warna: jenis.latar,
-      lengkung: 28,
+      lengkung: lengkung,
       tinggi: tinggi,
       jarak: jarak,
       tulisan: Huruf.kecil.copyWith(color: jenis.tulisan),

@@ -14,6 +14,10 @@
    "name": "Desain"
   },
   {
+   "id": "pembuka",
+   "name": "Halaman awal pelajaran"
+  },
+  {
    "id": "tahap1",
    "name": "Tahap 1 dan pendukung"
   },
@@ -948,6 +952,69 @@
    "title": "Berburu huruf, salah ketuk",
    "is_interactive": true,
    "page": "nanti"
+  },
+  "BukaSampul.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "A. Sampul",
+   "is_interactive": true,
+   "page": "pembuka"
+  },
+  "BukaPosisi.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "B. Posisi (dipilih)",
+   "is_interactive": true,
+   "page": "pembuka"
+  },
+  "BukaAyat.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "C. Ayat",
+   "is_interactive": true,
+   "page": "pembuka"
+  },
+  "BukaSampulAwal.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "A. Sampul, pelajaran pertama",
+   "is_interactive": true,
+   "page": "pembuka"
+  },
+  "BukaPosisiAwal.dc.html": {
+   "x": 470,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "B. Posisi (dipilih), pelajaran pertama",
+   "is_interactive": true,
+   "page": "pembuka"
+  },
+  "BukaAyatAwal.dc.html": {
+   "x": 940,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "C. Ayat, pelajaran pertama",
+   "is_interactive": true,
+   "page": "pembuka"
+  },
+  "BukaPosisi3.dc.html": {
+   "x": 470,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "B. Posisi, pelajaran 2.3",
+   "is_interactive": true,
+   "page": "pembuka"
   }
  },
  "order": [
@@ -1053,7 +1120,14 @@
   "CekHurufSalah.dc.html",
   "BuruHuruf.dc.html",
   "JawabBuruHuruf.dc.html",
-  "BuruHurufKeliru.dc.html"
+  "BuruHurufKeliru.dc.html",
+  "BukaSampul.dc.html",
+  "BukaPosisi.dc.html",
+  "BukaAyat.dc.html",
+  "BukaSampulAwal.dc.html",
+  "BukaPosisiAwal.dc.html",
+  "BukaAyatAwal.dc.html",
+  "BukaPosisi3.dc.html"
  ],
  "notes": {
   "t1": {
@@ -1211,6 +1285,30 @@
    "kind": "title1",
    "maxW": 2270,
    "page": "kartu"
+  },
+  "p10": {
+   "x": 0,
+   "y": -260,
+   "text": "Pelajaran 2.2: ada pelajaran sebelumnya",
+   "kind": "title1",
+   "maxW": 1330,
+   "page": "pembuka"
+  },
+  "p11": {
+   "x": 0,
+   "y": 940,
+   "text": "Pelajaran 1.1: baru pertama belajar",
+   "kind": "title1",
+   "maxW": 1330,
+   "page": "pembuka"
+  },
+  "p12": {
+   "x": 0,
+   "y": 2140,
+   "text": "Pelajaran 2.3: setelah lulus 2.2",
+   "kind": "title1",
+   "maxW": 1330,
+   "page": "pembuka"
   }
  },
  "designSystems": []
