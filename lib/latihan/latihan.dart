@@ -1,0 +1,59 @@
+import 'package:flutter/widgets.dart';
+
+import '../data/pelajaran.dart';
+
+/// Satu latihan dari berkas data. Setiap jenis latihan adalah satu turunan yang
+/// didaftarkan di `daftar.dart`.
+///
+/// Jenis latihan hanya mengurus satu soal. Urutan soal, kemajuan, dan
+/// pengulangan soal yang keliru diurus `LayarLatihan`.
+abstract class Latihan {
+  const Latihan();
+
+  /// Id semua soalnya, menurut urutan di berkas.
+  List<String> get idSoal;
+
+  /// Tampilan soal nomor [soal] di bawah baris atas, biasanya `KerangkaSoal`.
+  Widget tampilkan(int soal, Giliran giliran);
+}
+
+/// [pelajaran] adalah id pelajaran yang sedang dibuka, untuk ringkasan istilah.
+typedef BacaLatihan = Latihan Function(
+  Json json,
+  Materi materi,
+  String pelajaran,
+);
+
+/// Hubungan satu soal dengan latihannya selama soal itu tampil. Soal yang
+/// diulang mendapat giliran baru dan mulai dari awal lagi.
+class Giliran {
+  const Giliran({
+    required this.terakhir,
+    required this.teksAkhir,
+    required this.jawab,
+    required this.lanjut,
+    required this.ulang,
+    this.tandai,
+  });
+
+  /// Tinggal soal ini di antrean, jadi latihan selesai kalau dijawab benar.
+  final bool terakhir;
+
+  /// Tulisan tombol yang mengakhiri semua latihan, misalnya "Lihat hasilnya".
+  /// Kosong kalau sesudahnya masih ada latihan atau bagian lain.
+  final String? teksAkhir;
+
+  /// Dipanggil sekali, begitu jawabannya diketahui. Kemajuan bertambah kalau
+  /// benar, dan soal yang keliru diulang di akhir.
+  final void Function({required bool benar}) jawab;
+
+  /// Membuka soal berikutnya, setelah [jawab].
+  final VoidCallback lanjut;
+
+  /// Mengerjakan soal ini lagi dari awal. Hasil yang dipakai adalah yang
+  /// terakhir, tetapi soal yang pernah keliru tetap dicatat.
+  final VoidCallback ulang;
+
+  /// Kosong selama soal belum bisa ditandai.
+  final VoidCallback? tandai;
+}

@@ -35,11 +35,12 @@ Yang tetap perlu dibaca manusia: kebenaran penjelasan kaidah, `rujukan`, dan art
 | Bidang | Isi |
 | --- | --- |
 | `id`, `judul` | Sama dengan kurikulum. Tahap dan urutannya juga dibaca dari sana |
+| `sebutan` | Boleh tidak ada. Nama pendek di tombol yang membuka pelajaran ini, misalnya “tanwin” di “Lanjut ke tanwin” |
 | `warna` | `netral`, `isim`, `fiil`, atau `huruf` |
 | `langkah` | Tiga penjelasan, masing-masing `judul`, `isi`, dan `visual` |
 | `cek` | Cek paham, minimal 5 soal |
 | `ringkasan` | Boleh tidak ada. `judul`, `baris`, `isi`, lalu `selain` dan `nanti` kalau perlu |
-| `latihan` | Daftar latihan, boleh kosong |
+| `latihan` | Daftar latihan. Kalau kosong, pelajaran ini satu sesi dengan pelajaran berikutnya, seperti 2.2 dan 2.3 |
 
 `id` pelajaran dan `id` soal tidak diganti setelah dirilis, karena kemajuan dan soal yang ditandai disimpan dengan id itu.
 
@@ -57,8 +58,8 @@ Yang tetap perlu dibaca manusia: kebenaran penjelasan kaidah, `rujukan`, dan art
 
 ### Kalimat
 
-- `{isim|isim}` adalah istilah yang bisa diketuk: id di `istilah.json`, lalu tulisannya. Hanya di `langkah.isi`, `ringkasan.isi`, dan `ringkasan.nanti`.
-- Istilah yang belum diajarkan hanya boleh muncul sebagai tautan seperti itu, karena ringkasannya bisa langsung dibuka. Di soal tidak boleh sama sekali.
+- `{isim|isim}` adalah istilah yang bisa diketuk: id di `istilah.json`, lalu tulisannya. Hanya di `langkah.isi`, `ringkasan.isi`, `ringkasan.nanti`, dan `alasan` soal `ketuk-tanda`, yang baru muncul setelah dijawab.
+- Istilah yang belum diajarkan hanya boleh muncul sebagai tautan seperti itu, karena ringkasannya bisa langsung dibuka. Di soal yang belum dijawab tidak boleh sama sekali.
 - `{kunci}`, `{pilihan}`, `{kata}`, dan `{katanya}` diisi aplikasi saat soal dijawab. Huruf pertama kalimat dibesarkan.
 
 ### Visual
@@ -90,7 +91,7 @@ Penutup berisi `format`, `tahap`, dan `latihan`. Jenis latihannya sama dengan di
 | `jenis` | Isi |
 | --- | --- |
 | `ketuk-tanda` | `syarat`, tiga petunjuk (`petunjuk`, `bukan`, `terlewat`), dan soal berisi `kata` yang sudah dipotong. `jawab` memasangkan nomor bagian dengan syaratnya, atau `{}` kalau tidak ada |
-| `buru` | `syarat`, dan soal berisi `ayat`, `petunjuk`, `umpan` untuk setiap kata, dan `jawab` berupa lokasi |
+| `buru` | `syarat`, dan soal berisi `ayat`, `petunjuk`, `umpan` untuk setiap kata, dan `jawab` berupa lokasi. `arti` boleh diisi `{ "ayat": "1:6", "teks": … }`, sama dengan terjemahannya tanpa nomor catatan kaki |
 | `pasang-arti` | Urutan 5 id kosakata di kolom `arti` dan `kata`, serta `ingat` untuk kelimanya |
 | `arti-ayat` | `benar`, `ayat`, dan soal berisi `nyala` (lokasi kata yang menyala) dan 4 pilihan arti. Kunci berupa gabungan kata perlu `kutipan` dari arti ayatnya |
 
@@ -98,9 +99,9 @@ Ulangan harian memakai soal dari pelajaran dan kosakata. “Tandai” menyimpan 
 
 ### Menambah yang baru
 
-- **Syarat:** tambahkan di `syarat.json`, misalnya `"jins=pr"`. Nilainya mengikuti kolom `bentuk` di [`data/olahan`](../olahan/README.md). `berarti` dipakai kalau semua kata yang memenuhinya harus berjenis itu.
-- **Istilah:** tambahkan di `istilah.json`. Tanpa `arti` dan `contoh`, istilahnya hanya dipakai untuk mencegahnya muncul terlalu awal. `umum` untuk kata yang juga punya arti sehari-hari, misalnya “huruf”.
-- **Jenis latihan:** daftarkan di `LATIHAN` di `alat/pelajaran/soal.mjs`, bersama layarnya di aplikasi.
+- **Syarat:** tambahkan di `syarat.json`, misalnya `"jins=pr"`. Nilainya mengikuti kolom `bentuk` di [`data/olahan`](../olahan/README.md). `berarti` dipakai kalau semua kata yang memenuhinya harus berjenis itu, dan menentukan warnanya di latihan `buru`.
+- **Istilah:** tambahkan di `istilah.json`. Tanpa `arti` dan `contoh`, istilahnya hanya dipakai untuk mencegahnya muncul terlalu awal. `umum` untuk kata yang juga punya arti sehari-hari, misalnya “huruf”. `dikenalkan` untuk istilah yang di pelajarannya baru dikenalkan sekilas, misalnya “tanwin” di 1.2. Contoh tanpa `label` tampil katanya saja.
+- **Jenis latihan:** daftarkan di `LATIHAN` di `alat/pelajaran/soal.mjs`, bersama layarnya di aplikasi. Lihat [kerangka latihan](../../docs/kerangka-latihan.md).
 
 ## Batas panjang
 

@@ -65,16 +65,23 @@ class PanelKartu extends StatelessWidget {
 
 /// Kotak keterangan berwarna lembut di luar kartu kata.
 class KartuKeterangan extends StatelessWidget {
-  const KartuKeterangan({super.key, required this.child});
+  const KartuKeterangan({
+    super.key,
+    required this.child,
+    this.lengkung = 18,
+    this.jarak = const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+  });
 
   final Widget child;
+  final double lengkung;
+  final EdgeInsets jarak;
 
   @override
   Widget build(BuildContext context) {
     return _Kotak(
       warna: Warna.lembut,
-      lengkung: 18,
-      jarak: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+      lengkung: lengkung,
+      jarak: jarak,
       tulisan: Huruf.keterangan.copyWith(color: Warna.tinta),
       child: child,
     );

@@ -2,7 +2,7 @@
 
 Aplikasi Flutter untuk belajar nahwu dan sharaf dari ayat al-Quran, dalam bahasa Indonesia. Gratis, tanpa AI di dalam aplikasi, dan bisa dipakai tanpa internet.
 
-Status: tahap pondasi. Aplikasinya belum bisa dipakai.
+Status: tahap percobaan. Aplikasinya baru memuat pelajaran 2.2 dan 2.3.
 
 - `kurikulum/kurikulum.json`: 111 pelajaran dalam 11 tahap
 - `docs/keputusan.md`: keputusan yang berlaku di semua pekerjaan
@@ -10,6 +10,10 @@ Status: tahap pondasi. Aplikasinya belum bisa dipakai.
 - `data/olahan/`: tabel semua kata al-Quran dengan jenis, akar, dan bentuknya
 - `docs/acuan-desain.md`: gambar acuan tampilan dan cara membandingkannya dengan aplikasi
 - `docs/gaya-dasar.md`: warna, huruf, tombol, dan kartu yang dipakai semua layar
+- `docs/layar-penjelasan.md`: layar penjelasan dan cara membaca berkas pelajaran
+- `docs/sesi.md`: alur dari Beranda, penjelasan, cek paham, ringkasan, sampai latihan
+- `docs/kemajuan.md`: kemajuan belajar yang disimpan di ponsel
+- `docs/kerangka-latihan.md`: kerangka semua latihan dan cara menambah jenis baru
 - `CLAUDE.md`: aturan kerja untuk setiap sesi
 
 ## Menjalankan aplikasi

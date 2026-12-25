@@ -124,3 +124,28 @@ bool _membelahGabungan(List<PotonganArab> potongan) {
   var letak = 0;
   return potongan.any((p) => batas.contains(letak += p.teks.length));
 }
+
+const _bersambungKeDepan =
+    '\u0626\u0628\u062A-\u062E\u0633-\u063A\u0640-\u0647\u0649\u064A';
+const _bersambungKeBelakang = '\u0622-\u064A\u0671';
+final _ujungBersambung = RegExp('[$_bersambungKeDepan][$_harakat]*\$');
+final _ujungTatweel = RegExp('\u0640[$_harakat]*\$');
+final _awalBersambung = RegExp('^[$_bersambungKeBelakang]');
+
+/// Bentuk setiap bagian kata kalau ditampilkan terpisah. Huruf yang di dalam
+/// katanya bersambung diberi garis sambung, supaya bentuknya tidak berubah.
+List<String> bagianTerpisah(List<String> bagian) {
+  bool sambung(int i) =>
+      i > 0 &&
+      i < bagian.length &&
+      _ujungBersambung.hasMatch(bagian[i - 1]) &&
+      _awalBersambung.hasMatch(bagian[i]);
+  return [
+    for (final (i, teks) in bagian.indexed)
+      [
+        if (sambung(i) && !teks.startsWith('\u0640')) '\u0640',
+        teks,
+        if (sambung(i + 1) && !_ujungTatweel.hasMatch(teks)) '\u0640',
+      ].join(),
+  ];
+}

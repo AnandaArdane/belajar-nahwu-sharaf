@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "id": "buru-fiil-desain",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua fi'il",
+      "syarat": ["jenis=fiil"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [
+            {"lokasi": "1:5", "kata": ["إِيَّاكَ", "نَعْبُدُ", "وَإِيَّاكَ", "نَسْتَعِينُ"]},
+            {"lokasi": "1:6", "kata": ["ٱهْدِنَا", "ٱلصِّرَٰطَ", "ٱلْمُسْتَقِيمَ"]}
+          ],
+          "petunjuk": "Ketuk kata yang menunjukkan perbuatan. Ada tiga.",
+          "jawab": ["1:5:2", "1:5:4", "1:6:1"],
+          "umpan": {
+            "1:5:1": "Itu kata ganti. Kata ganti termasuk isim.",
+            "1:5:2": "Dapat satu. Cari lagi.",
+            "1:5:3": "Itu huruf 'athaf yang menempel pada kata ganti.",
+            "1:5:4": "Dapat satu. Cari lagi.",
+            "1:6:1": "Dapat satu. Cari lagi.",
+            "1:6:2": "Itu isim, karena diawali ال.",
+            "1:6:3": "Itu isim, karena diawali ال."
+          },
+          "alasan": "Dua yang pertama fi’il mudhari’, yang terakhir fi’il amr (perintah).",
+          "arti": {"ayat": "1:6", "teks": "Tunjukilah kami jalan yang lurus,"}
+        }
+      ]
+    }
+  ]
+}

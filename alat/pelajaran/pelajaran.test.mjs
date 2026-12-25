@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { periksaKurikulum, periksaMateri, periksaPelajaran, periksaPenutup, periksaSemua } from './periksa.mjs';
+import { Konteks } from './konteks.mjs';
+import { LATIHAN, periksaBabak } from './soal.mjs';
 import { bacaFolder, bacaJson, bacaRujukan, penuhi } from './rujukan.mjs';
 
 const r = bacaRujukan();
@@ -12,6 +14,10 @@ const berkas = {
   1.1: bacaJson('alat/pelajaran/uji/1.1.json'),
   penutup: bacaJson('alat/pelajaran/uji/tahap-1.json'),
 };
+
+// Semua syarat dianggap sudah diajarkan, untuk aturan yang baru berlaku di tahap berikutnya.
+const semuaSyarat = salin(r.syarat);
+for (const s of Object.values(semuaSyarat.syarat)) s.pelajaran = '1.1';
 
 /** Mengubah satu hal di berkas yang lulus, lalu memastikan masalah yang dimaksud ditemukan. */
 function ditolak(nama, ubah, pesan, rujukan = r) {
@@ -65,6 +71,9 @@ test('soal hanya memakai materi yang sudah diajarkan', () => {
 test('istilah yang belum sampai hanya boleh muncul sebagai tautan di penjelasan', () => {
   ditolak('2.3', (p) => { p.ringkasan.nanti = 'Tanda lain datang dari huruf jar.'; }, /baru diajarkan di 4\.2/);
   ditolak('2.3', (p) => { p.latihan[0].petunjuk = 'Cari {hurufjar|huruf jar}.'; }, /tidak bisa diketuk di sini/);
+  const p = salin(berkas['2.3']);
+  p.latihan[0].soal[0].alasan = 'Diawali ال, seperti isim setelah {hurufjar|huruf jar}.';
+  assert.deepEqual(periksaPelajaran(p, r), []);
   ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {mubtada|mubtada}.'; }, /belum punya ringkasan/);
   ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {isim|isim.'; }, /tidak berpasangan/);
 });
@@ -82,6 +91,25 @@ test('kunci jawaban dicocokkan dengan data', () => {
   ditolak('penutup', (p) => { p.latihan[0].soal[1].jawab = 0; }, /tidak ada di \S+$/);
   ditolak('penutup', (p) => { p.latihan[0].soal[0].pilihan[1].kutipan = 'dengan nama Allah'; }, /kutipan .* tidak ada di arti 1:1/);
   ditolak('penutup', (p) => { p.latihan[0].soal[3].nyala = '1:4:1'; }, /nyala 1:4:1 tidak ada/);
+});
+
+test('berburu di ayat', () => {
+  ditolak('2.3', (p) => { p.latihan[1].syarat = ['al', 'jenis=huruf']; }, /jenis kata yang sama/, { ...r, syarat: semuaSyarat });
+  ditolak('2.3', (p) => { p.latihan[1].syarat = ['jenis=huruf']; }, /وَٱلْعَصْرِ \(103:1:1\) memuat huruf yang menempel/, { ...r, syarat: semuaSyarat });
+  const tanpaJenis = salin(semuaSyarat);
+  delete tanpaJenis.syarat.al.berarti;
+  ditolak('2.3', (p) => { p.latihan[1].syarat = ['al']; }, /belum punya `berarti`/, { ...r, syarat: tanpaJenis });
+  // Papan BuruHuruf di desain bisa ditulis dengan format ini, mulai pelajaran 4.3.
+  const huruf = new Konteks(r, '4.3');
+  periksaBabak(huruf, bacaJson('test/data/latihan/buru-huruf-desain.json').latihan[0], 'buru', LATIHAN);
+  assert.deepEqual(huruf.masalah, []);
+  const arti = (nilai) => (p) => { p.latihan[1].soal[0].arti = nilai; };
+  ditolak('2.3', arti({ ayat: '1:6', teks: 'Tunjukilah kami jalan yang lurus,' }), /bukan arti ayat di soal ini/);
+  ditolak('2.3', arti({ ayat: '103:1', teks: 'Demi waktu' }), /tidak sama dengan terjemahannya/);
+  ditolak('2.3', arti({ ayat: '103:1' }), /teks belum diisi/);
+  const benar = salin(berkas['2.3']);
+  arti({ ayat: '103:1', teks: r.arti['103:1'].arti })(benar);
+  assert.deepEqual(periksaPelajaran(benar, r), []);
 });
 
 test('pengecoh yang artinya juga benar ditolak', () => {

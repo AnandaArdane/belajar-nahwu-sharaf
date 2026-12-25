@@ -22,6 +22,10 @@ abstract final class Warna {
 
   static const isim = Color(0xFF2F5FE3);
   static const isimPanel = Color(0xFF2249B8);
+
+  /// Potongan kata yang keliru diketuk, di atas [isim].
+  static const isimPudar = Color(0xFFBFCDF6);
+  static const isimTanda = Color(0xFF1D4ED8);
   static const fiil = Color(0xFFFF9A4D);
   static const fiilPanel = Color(0xFFFFE6D3);
   static const fiilTanda = Color(0xFFB8400A);
@@ -31,6 +35,9 @@ abstract final class Warna {
 
   /// Latar gelap di belakang lembar.
   static const tirai = Color(0x992A0D33);
+
+  /// Bayangan di bawah kotak yang melayang.
+  static const bayangan = Color(0x592A0D33);
 }
 
 /// Warna kartu menurut jenis kata. Namanya sama dengan nilai `warna` di berkas
@@ -77,4 +84,10 @@ enum JenisKartu {
   /// Bagian kata yang menjadi tanda. Di kartu fi'il dan huruf hanya terbaca di
   /// atas [panel], tidak langsung di atas [latar].
   final Color tanda;
+
+  /// Kartu berwarna terang dengan tulisan gelap.
+  bool get terang => tulisan == Warna.tinta;
+
+  /// Tulisan pendukung di atas [latar] atau [panel].
+  Color get redup => terang ? tulisan : Warna.terangRedup;
 }

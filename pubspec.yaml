@@ -1,7 +1,7 @@
 name: belajar_nahwu_sharaf
 description: "Belajar nahwu dan sharaf dari ayat al-Quran, dalam bahasa Indonesia."
 publish_to: 'none'
-version: 0.1.0+1
+version: 0.2.0+1
 
 environment:
   sdk: ^3.14.4
@@ -10,14 +10,20 @@ dependencies:
   flutter:
     sdk: flutter
   material_ui: ^1.1.0
+  shared_preferences: ^2.5.6
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
+  shared_preferences_platform_interface: ^2.4.2
 
 flutter:
   uses-material-design: true
+  assets:
+    - data/kosakata/
+    - data/materi/
+    - data/pelajaran/
   fonts:
     - family: Readex Pro
       fonts:

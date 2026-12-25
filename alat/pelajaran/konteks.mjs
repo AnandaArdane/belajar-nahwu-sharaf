@@ -12,6 +12,7 @@ export const BATAS = {
   umpan: 120, // 3 baris
   umpanBeruntun: 200, // 5 baris
   arabDaftar: 14,
+  sebutan: 16, // sesudah “Lanjut ke” di tombol
 };
 
 export const panjang = (s) => s.replace(/\{[^|{}]*\|([^{}]*)\}/g, '$1').replace(/[\p{M}\u0640]/gu, '').length;

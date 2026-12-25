@@ -79,11 +79,19 @@ class TombolIkon extends StatelessWidget {
     super.key,
     required this.nama,
     required this.ketuk,
+    this.tebal = 2.5,
+    this.latar,
   });
 
   final GambarIkon gambar;
   final String nama;
   final VoidCallback? ketuk;
+
+  /// Lihat [Ikon.tebal].
+  final double tebal;
+
+  /// Kalau kosong, putih.
+  final Color? latar;
 
   @override
   Widget build(BuildContext context) {
@@ -92,11 +100,51 @@ class TombolIkon extends StatelessWidget {
       child: TextButton(
         onPressed: ketuk,
         style: _gayaDasar(GayaTombol.garis).copyWith(
+          backgroundColor: latar == null ? null : WidgetStatePropertyAll(latar),
           fixedSize: const WidgetStatePropertyAll(Size.square(_tinggi)),
           minimumSize: const WidgetStatePropertyAll(Size.square(_tinggi)),
           padding: const WidgetStatePropertyAll(EdgeInsets.zero),
         ),
-        child: Semantics(label: nama, child: Ikon(gambar)),
+        child: Semantics(
+          label: nama,
+          child: Ikon(gambar, tebal: tebal),
+        ),
+      ),
+    );
+  }
+}
+
+/// Tombol silang tanpa garis tepi, untuk keluar atau menutup.
+class TombolSilang extends StatelessWidget {
+  const TombolSilang({
+    super.key,
+    required this.nama,
+    required this.ketuk,
+    this.ukuran = 24,
+    this.warna = Warna.ungu,
+  });
+
+  final String nama;
+  final VoidCallback ketuk;
+
+  /// Ukuran silangnya. Tempat ketuknya selalu 48.
+  final double ukuran;
+  final Color warna;
+
+  @override
+  Widget build(BuildContext context) {
+    return TextButton(
+      onPressed: ketuk,
+      style: _gayaDasar(GayaTombol.garis).copyWith(
+        backgroundColor: const WidgetStatePropertyAll(Colors.transparent),
+        side: const WidgetStatePropertyAll(BorderSide.none),
+        fixedSize: const WidgetStatePropertyAll(Size.square(48)),
+        minimumSize: const WidgetStatePropertyAll(Size.square(48)),
+        padding: const WidgetStatePropertyAll(EdgeInsets.zero),
+      ),
+      child: Semantics(
+        label: nama,
+        child: Ikon(GambarIkon.silang, ukuran: ukuran, warna: warna),
       ),
     );
   }

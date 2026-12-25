@@ -155,7 +155,8 @@ function ketukTanda(c, b, di) {
   for (const k of ['petunjuk', 'bukan', 'terlewat']) c.teks(b[k], `${di}.${k}`, { maks: BATAS.umpan });
   return (s, d) => {
     if (!c.bidang(s, d, ['id', 'kata', 'jawab', 'alasan'])) return;
-    c.teks(s.alasan, `${d}.alasan`, { maks: BATAS.umpan });
+    // Muncul setelah dijawab, jadi istilahnya boleh bisa diketuk.
+    c.teks(s.alasan, `${d}.alasan`, { maks: BATAS.umpan, tautan: true });
     const kata = c.kata(s.kata, `${d}.kata`);
     if (!kata) return;
     if (kata.length !== 1) return c.catat(d, 'harus satu kata dari ayat');
@@ -175,18 +176,34 @@ function ketukTanda(c, b, di) {
 function buru(c, b, di) {
   c.bidang(b, di, ['jenis', 'judul', 'syarat', 'soal']);
   const syarat = syaratLatihan(c, b, di);
+  const jenis = new Set(syarat.map((x) => c.r.syarat.syarat[x].berarti));
+  if (jenis.size > 1) c.catat(di, 'semua syaratnya harus berarti jenis kata yang sama');
+  if (jenis.has(undefined)) c.catat(di, 'syaratnya belum punya `berarti` di syarat.json');
   return (s, d) => {
-    if (!c.bidang(s, d, ['id', 'ayat', 'petunjuk', 'jawab', 'umpan', 'alasan'])) return;
+    if (!c.bidang(s, d, ['id', 'ayat', 'petunjuk', 'jawab', 'umpan', 'alasan'], ['arti'])) return;
     c.teks(s.petunjuk, `${d}.petunjuk`, { maks: BATAS.umpan });
     c.teks(s.alasan, `${d}.alasan`, { maks: BATAS.umpan });
     const ayat = c.ayat(s.ayat, `${d}.ayat`);
     if (!ayat.size || !c.daftar(s.jawab, `${d}.jawab`)) return;
+    // Satu ubin tidak boleh berisi huruf dan kata lain sekaligus.
+    if (jenis.has('huruf')) {
+      for (const k of ayat.values()) {
+        if (k.jenis !== 'huruf' && c.r.diawaliHuruf.has(k.lokasi)) c.catat(d, `${k.teks} (${k.lokasi}) memuat huruf yang menempel, pakai ayat lain`);
+      }
+    }
     const sasaran = [...ayat.values()].filter((k) => syarat.map((x) => c.uji(x, k, d)).includes(true));
     if (JSON.stringify(sasaran.map((k) => k.lokasi)) !== JSON.stringify(s.jawab)) {
       c.catat(d, `jawabannya menurut data: ${sasaran.map((k) => k.lokasi).join(', ') || 'tidak ada'}`);
     }
     for (const lokasi of ayat.keys()) c.teks(s.umpan[lokasi], `${d}.umpan.${lokasi}`, { maks: BATAS.umpan });
     for (const lokasi of Object.keys(s.umpan)) if (!ayat.has(lokasi)) c.catat(d, `umpan ${lokasi} tidak ada di ayatnya`);
+    if (s.arti !== undefined && c.bidang(s.arti, `${d}.arti`, ['ayat', 'teks'])) {
+      const { ayat: nomor, teks } = s.arti;
+      if (![...ayat.keys()].some((l) => l.startsWith(`${nomor}:`))) c.catat(d, `arti ${nomor} bukan arti ayat di soal ini`);
+      // Nomor catatan kaki seperti [8] tidak ikut ditampilkan.
+      else if (teks !== c.r.arti[nomor]?.arti.replace(/\[\d+\]/g, '')) c.catat(d, `arti ${nomor} tidak sama dengan terjemahannya`);
+      else if (teks.length > BATAS.isi) c.catat(d, `arti ${nomor} ${teks.length} huruf, batasnya ${BATAS.isi}`);
+    }
   };
 }
 

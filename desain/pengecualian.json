@@ -1,1 +1,24 @@
-{}
+{
+  "BAl2": [{ "x": 220, "y": 164, "lebar": 54, "tinggi": 46, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }],
+  "CekAlLulus": [{ "x": 246, "y": 380, "lebar": 78, "tinggi": 48, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }],
+  "CekAlSalah": [{ "x": 246, "y": 380, "lebar": 78, "tinggi": 48, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }],
+  "CekFiil": [{ "x": 66, "y": 234, "lebar": 78, "tinggi": 64, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }],
+  "CekFiilSalah": [{ "x": 246, "y": 362, "lebar": 78, "tinggi": 64, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }],
+  "FiilJelas3": [
+    { "x": 240, "y": 256, "lebar": 54, "tinggi": 84, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
+    { "x": 64, "y": 436, "lebar": 254, "tinggi": 26, "alasan": "Tanwin dhammah tampak seperti dhammah di desain, dan lebar katanya menggeser sisa baris" }
+  ],
+  "TPindai": [{ "x": 20, "y": 308, "lebar": 350, "tinggi": 21, "alasan": "Bayangan tooltip di atas kartu biru dan potongan kata berselisih 1 sampai 3 tingkat warna dari 255 karena mesin gambarnya berbeda" }],
+  "TTanwin": [{ "x": 20, "y": 314, "lebar": 350, "tinggi": 21, "alasan": "Bayangan tooltip di atas kartu biru berselisih 1 tingkat warna dari 255 karena mesin gambarnya berbeda" }],
+  "THurufJar": [{ "x": 20, "y": 314, "lebar": 350, "tinggi": 21, "alasan": "Bayangan tooltip di atas kartu biru berselisih 1 tingkat warna dari 255 karena mesin gambarnya berbeda" }],
+  "TIrab": [
+    { "x": 20, "y": 314, "lebar": 350, "tinggi": 21, "alasan": "Bayangan tooltip di atas kartu biru berselisih 1 tingkat warna dari 255 karena mesin gambarnya berbeda" },
+    { "x": 20, "y": 553, "lebar": 222, "tinggi": 23, "alasan": "Alif kecil tanpa tatweel di desain, dan lebar katanya menggeser sisa baris" }
+  ],
+  "TJar": [
+    { "x": 20, "y": 314, "lebar": 350, "tinggi": 21, "alasan": "Bayangan tooltip di atas kartu biru berselisih 1 tingkat warna dari 255 karena mesin gambarnya berbeda" },
+    { "x": 20, "y": 553, "lebar": 222, "tinggi": 23, "alasan": "Alif kecil tanpa tatweel di desain, dan lebar katanya menggeser sisa baris" }
+  ],
+  "Buru": [{ "x": 20, "y": 118, "lebar": 180, "tinggi": 22, "alasan": "Nama surah ditulis Al-Fatihah di papan ini, sedangkan aplikasi memakai al-Fatihah seperti papan lain" }],
+  "JawabBuru": [{ "x": 20, "y": 118, "lebar": 180, "tinggi": 22, "alasan": "Nama surah ditulis Al-Fatihah di papan ini, sedangkan aplikasi memakai al-Fatihah seperti papan lain" }]
+}
