@@ -70,7 +70,7 @@ class _ContohKetukTandaState extends State<ContohKetukTanda> {
                 key: ValueKey(soal.id),
                 giliran: Giliran(
                   maju: (_) {},
-                  catatKeliru: (_) {},
+                  catatKata: (_) {},
                   terakhir: _ke == semua.length - 1,
                   teksAkhir: null,
                   jawab: ({required benar}) => _benar = benar,

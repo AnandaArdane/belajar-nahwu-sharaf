@@ -23,7 +23,7 @@
 - Soal yang keliru atau dijawab "Saya belum yakin" pindah ke akhir antrean, tanpa jawaban lamanya. Latihan baru habis setelah semua soalnya dijawab benar.
 - `giliran.ulang` memulai soal yang sama dari awal, untuk tombol "Coba soal ini lagi". Hasil terakhir yang dipakai, tetapi soalnya tetap tercatat pernah keliru.
 - Kalau hanya ada satu latihan, garis kemajuan dihitung per soal dan hanya bertambah saat jawabannya benar. Kalau ada beberapa latihan, garisnya dihitung per latihan, seperti "Latihan 1 dari 2" di desain. Kalau satu-satunya latihan hanya punya satu soal, `Latihan.hitungan` boleh membaginya lagi, misalnya lima kata di pasangkan arti.
-- `selesai` menerima id soal yang pernah keliru, untuk disimpan (A6) dan dijadwalkan ulang (C13).
+- `selesai` menerima id soal yang pernah keliru, dan kata yang keliru sebagai `kata:kitab`, untuk disimpan (A6) dan dijadwalkan ulang (C13).
 - Tombol "Tandai" hanya tampil kalau `tandai` diisi. Lembarnya dibuat di B9.
 
 ## Menambah jenis latihan
@@ -43,7 +43,7 @@ Jenis yang belum terdaftar ditolak saat berkasnya dibaca.
 ## Pasangkan arti
 
 - Satu soal adalah satu babak berisi lima kata. Tulisan dan artinya diambil dari `data/kosakata/`, dan pengingatnya dari `ingat` di berkas latihannya.
-- Babaknya tidak diulang. Kata yang keliru atau dijawab "Saya belum yakin" dicatat dengan `giliran.catatKeliru`, lalu masuk [jadwal ulang](jadwal-ulang.md) besok.
+- Babaknya tidak diulang. Kata yang keliru atau dijawab "Saya belum yakin" dicatat dengan `giliran.catatKata`, untuk jadwal ulang (C13).
 - "Saya belum yakin" membuka pasangan yang sedang dicari. Kalau belum ada yang dipilih, yang dibuka kata pertama yang belum terpasang.
 - `alat/pelajaran/uji/pasang-tahap-1.json` memuat ke-40 kata Tahap 1 dalam delapan babak. Di sana `ingat` hanya berisi letak ayatnya. Pengingat yang sebenarnya ditulis bersama isi pelajarannya.
 

@@ -152,7 +152,7 @@ class _SoalPasangState extends State<_SoalPasang> {
 
   void _catatKeliru(_Kata kata) {
     _perluDiulang.add(kata);
-    widget.giliran.catatKeliru(kata.id);
+    widget.giliran.catatKata(kata.id);
   }
 
   void _pasangkan(_Kata kata) {

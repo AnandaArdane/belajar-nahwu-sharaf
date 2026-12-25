@@ -38,7 +38,7 @@ class Giliran {
     required this.lanjut,
     required this.ulang,
     required this.maju,
-    required this.catatKeliru,
+    required this.catatKata,
     this.tandai,
   });
 
@@ -63,9 +63,9 @@ class Giliran {
   /// Banyaknya bagian soal ini yang sudah selesai, lihat [Latihan.hitungan].
   final ValueChanged<int> maju;
 
-  /// Mencatat bahan yang keliru di dalam soal ini tanpa mengulang soalnya,
-  /// dengan id dari `idUlangKata`.
-  final ValueChanged<String> catatKeliru;
+  /// Mencatat id kosakata yang keliru di dalam soal ini, tanpa mengulang
+  /// soalnya.
+  final ValueChanged<String> catatKata;
 
   /// Kosong selama soal belum bisa ditandai.
   final VoidCallback? tandai;

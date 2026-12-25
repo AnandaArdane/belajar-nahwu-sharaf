@@ -18,8 +18,8 @@ class LayarLatihan extends StatefulWidget {
   final List<Latihan> latihan;
   final VoidCallback keluar;
 
-  /// Dipanggil setelah soal terakhir, dengan id soal dan kata yang pernah
-  /// keliru.
+  /// Dipanggil setelah soal terakhir, dengan id soal yang pernah keliru. Kata
+  /// yang keliru ditulis seperti "kata:kitab".
   final ValueChanged<Set<String>> selesai;
 
   /// Lihat [Giliran.teksAkhir].
@@ -56,13 +56,13 @@ class _LayarLatihanState extends State<LayarLatihan> {
     if (_benar == null) setState(() => _benar = benar);
   }
 
-  void _catatKeliru() {
+  void _catatKata() {
     if (_benar == false) _keliru.add(_latihan.idSoal[_antrean.sekarang]);
   }
 
   void _ulang() {
     if (_selesai) return;
-    _catatKeliru();
+    _catatKata();
     setState(() {
       _mulaiGiliran();
     });
@@ -77,7 +77,7 @@ class _LayarLatihanState extends State<LayarLatihan> {
   void _lanjut() {
     final benar = _benar;
     if (benar == null || _selesai) return;
-    _catatKeliru();
+    _catatKata();
     if (benar && _antrean.terakhir && _ke == widget.latihan.length - 1) {
       // Soal terakhir tetap tampil sampai layar berikutnya dibuka.
       _selesai = true;
@@ -143,7 +143,7 @@ class _LayarLatihanState extends State<LayarLatihan> {
                     lanjut: _lanjut,
                     ulang: _ulang,
                     maju: (jumlah) => setState(() => _maju = jumlah),
-                    catatKeliru: _keliru.add,
+                    catatKata: (kata) => _keliru.add('kata:$kata'),
                     tandai: tandai == null
                         ? null
                         : () => tandai(_latihan.idSoal[soal]),
