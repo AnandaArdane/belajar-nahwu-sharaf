@@ -14,7 +14,7 @@ Satu sesi mengerjakan satu task dari [rencana development](https://claude.ai/art
 Acuannya [desain](https://claude.ai/artifact/DM5hVbBAB1bqVq5yeDhh1j), kanvas 390 × 844. Nilai ukuran, warna, jarak, dan font diambil dari berkas `project/*.dc.html` di desain, bukan ditaksir dari gambar. Halaman "Pelajaran versi lama", "Versi layar tanda", dan "Variasi huruf Arab" di kanvas bukan acuan.
 
 - Setiap layar punya tes golden 390 × 844 untuk setiap keadaan yang digambar di desain, misalnya belum dijawab, benar, dan keliru.
-- Hasilnya dibandingkan dengan gambar desain: posisi dan ukuran elemen berselisih paling banyak 1 px, dan warna sama persis. Beda halus di tepi huruf karena mesin gambarnya berbeda boleh. Lampirkan perbandingannya di PR.
+- Hasilnya dibandingkan dengan gambar desain: posisi dan ukuran elemen berselisih paling banyak 1 px, dan warna sama persis. Beda halus di tepi huruf karena mesin gambarnya berbeda boleh. Lampirkan perbandingannya di PR. Caranya ada di `docs/acuan-desain.md`.
 - Di ukuran layar lain, susunannya menyesuaikan tanpa teks terpotong.
 - Bug di desain tidak ditiru, misalnya teks terpotong, kontras kurang, harakat hilang, atau alur buntu. Perbaiki seperlunya, lalu catat di `docs/bug-desain.md`: layar, masalah, dan perbaikannya.
 - Layar yang belum ada desainnya tidak dikarang di kode. Catat sebagai task desain dulu.
