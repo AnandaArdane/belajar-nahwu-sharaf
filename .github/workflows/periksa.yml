@@ -33,14 +33,20 @@ jobs:
       - name: Tes aplikasi
         run: flutter test --no-pub
 
-      - name: Tes alat pembanding desain
-        working-directory: alat/acuan
+      # Folder baru di alat/ otomatis ikut dites.
+      - name: Tes data dan alat
         run: |
-          npm ci --no-audit --no-fund
-          npm test
-      - name: Tes arti ayat
-        working-directory: alat/arti
-        run: npm test
+          gagal=0
+          for paket in alat/*/package.json; do
+            folder=$(dirname "$paket")
+            echo "== $folder"
+            (
+              cd "$folder" || exit 1
+              if [ -f package-lock.json ]; then npm ci --no-audit --no-fund || exit 1; fi
+              npm test
+            ) || { echo "::error::Tes di $folder gagal"; gagal=1; }
+          done
+          exit $gagal
       # Berjalan sendiri begitu ada gambar layar di test/golden.
       - name: Bandingkan layar dengan desain
         if: hashFiles('test/golden/*.png') != ''
