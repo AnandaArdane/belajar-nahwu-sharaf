@@ -109,7 +109,7 @@ void main() {
     testWidgets('pelajaran pertama', (tester) async {
       await pasang(
         tester,
-        baca('alat/pelajaran/uji/1.1.json'),
+        baca('data/pelajaran/1.1.json'),
         Posisi(
           id: '1.1',
           tahap: 1,
@@ -161,7 +161,7 @@ void main() {
     for (final (pelajaran, posisi) in [
       for (final s in isi.jalur.sesi)
         for (final (i, p) in s.pelajaran.indexed) (p, s.posisi[i]),
-      (baca('alat/pelajaran/uji/1.1.json'), posisi22()),
+      (baca('data/pelajaran/1.1.json'), posisi22()),
       (baca('test/data/pelajaran/fiil.json'), posisi22()),
       (baca('test/data/pelajaran/huruf.json'), posisi22()),
     ]) {

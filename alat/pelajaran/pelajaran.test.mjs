@@ -12,7 +12,7 @@ const pelajaran = bacaFolder('data/pelajaran/');
 const berkas = {
   2.2: pelajaran['2.2.json'],
   2.3: pelajaran['2.3.json'],
-  1.1: bacaJson('alat/pelajaran/uji/1.1.json'),
+  1.1: bacaJson('data/pelajaran/1.1.json'),
   penutup: bacaJson('alat/pelajaran/uji/tahap-1.json'),
 };
 

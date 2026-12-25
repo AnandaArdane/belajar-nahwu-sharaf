@@ -22,6 +22,36 @@
         {"kata": {"lokasi": "106:4:4", "teks": "جُوعٍ"}, "label": "akhir -in"}
       ]
     },
+    "fathah": {
+      "nama": "Fathah",
+      "pelajaran": "1.2",
+      "arti": "Tanda di atas huruf, dibaca a.",
+      "contoh": [{"kata": {"kosakata": "man"}, "label": "ma pada man"}]
+    },
+    "kasrah": {
+      "nama": "Kasrah",
+      "pelajaran": "1.2",
+      "arti": "Tanda di bawah huruf, dibaca i.",
+      "contoh": [{"kata": {"kosakata": "min"}, "label": "mi pada min"}]
+    },
+    "dhammah": {
+      "nama": "Dhammah",
+      "pelajaran": "1.2",
+      "arti": "Tanda di atas huruf, dibaca u.",
+      "contoh": [{"kata": {"kosakata": "yaqulu"}, "label": "lu di akhir"}]
+    },
+    "sukun": {
+      "nama": "Sukun",
+      "pelajaran": "1.2",
+      "arti": "Tanda huruf mati, dibaca tanpa bunyi a, i, atau u.",
+      "contoh": [{"kata": {"kosakata": "min"}, "label": "n pada min"}]
+    },
+    "tasydid": {
+      "nama": "Tasydid",
+      "pelajaran": "1.2",
+      "arti": "Tanda huruf dobel, dibaca seperti ada dua huruf.",
+      "contoh": [{"kata": {"lokasi": "2:8:2", "teks": "ٱلنَّاسِ"}, "label": "nun dobel"}]
+    },
     "hurufjar": {
       "nama": "Huruf jar",
       "pelajaran": "4.2",

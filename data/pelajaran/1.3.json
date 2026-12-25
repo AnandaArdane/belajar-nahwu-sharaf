@@ -1,0 +1,147 @@
+{
+  "format": 1,
+  "id": "1.3",
+  "judul": "Kata yang menempel",
+  "tujuan": "Memisahkan kata tempelan di awal kata, lalu mengartikannya.",
+  "inti": "Ada kata kecil yang selalu menempel pada kata sesudahnya.",
+  "warna": "netral",
+  "langkah": [
+    {
+      "judul": "Satu tulisan, dua kata",
+      "isi": "بِـ berarti dengan, dan selalu menempel pada kata sesudahnya. بِسْمِ berarti “dengan nama”.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "1:1:1", "teks": "بِسْمِ", "bagian": ["بِ", "سْمِ"], "tandai": [0]}}
+    },
+    {
+      "judul": "Tiga kata yang menempel",
+      "isi": "وَ berarti dan. بِـ berarti dengan. لِـ berarti bagi atau untuk. Bagian yang kuning adalah kata yang menempel.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "dan manusia", "kata": {"lokasi": "114:6:3", "teks": "وَٱلنَّاسِ", "bagian": ["وَ", "ٱلنَّاسِ"], "tandai": [0]}},
+          {"label": "dengan pena", "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]}},
+          {"label": "bagi Allah", "kata": {"lokasi": "1:2:2", "teks": "لِلَّهِ", "bagian": ["لِ", "لَّهِ"], "tandai": [0]}}
+        ]
+      }
+    },
+    {
+      "judul": "Awas yang mirip",
+      "isi": "Tidak semua وَ di depan berarti dan. وَجَدَ berarti mendapati, dan wawunya bagian dari katanya sendiri.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "berarti dan", "kata": {"lokasi": "114:6:3", "teks": "وَٱلنَّاسِ", "bagian": ["وَ", "ٱلنَّاسِ"], "tandai": [0]}},
+          {"label": "bagian katanya", "kata": {"kosakata": "wajada"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-arti",
+    "tanya": "Apa arti kata ini?",
+    "benar": "{kata} berarti {kunci}.",
+    "salah": "{pilihan} adalah {katanya}.",
+    "lulus": "Kamu mengenali artinya dua kali berturut-turut. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {"id": "cek-1", "kata": "bi", "pilihan": ["li", "wa", "bi", "min"], "jawab": 2, "alasan": "Ingat بِسْمِ, dengan nama."},
+      {
+        "id": "cek-2",
+        "kata": "wajada",
+        "pilihan": ["wajada", {"teks": "dan", "alasan": "Wawunya bagian dari katanya sendiri, bukan kata yang menempel."}, "yaqulu", "bi"],
+        "jawab": 0,
+        "alasan": "Wawunya bagian dari katanya sendiri."
+      },
+      {"id": "cek-3", "kata": "li", "pilihan": ["bi", "li", "wa", "man"], "jawab": 1, "alasan": "Ingat لِلَّهِ, bagi Allah."},
+      {"id": "cek-4", "kata": "wa", "pilihan": ["min", "bi", "li", "wa"], "jawab": 3, "alasan": "Ingat وَٱلنَّاسِ, dan manusia."},
+      {"id": "cek-5", "kata": "ism", "pilihan": ["nas", "ism", "kitab", "qalam"], "jawab": 1, "alasan": "Kata ini ada di بِسْمِ, dengan nama."}
+    ]
+  },
+  "ringkasan": {
+    "judul": "Pisahkan dulu, baru artikan",
+    "baris": [
+      {"kata": {"kosakata": "wa"}, "teks": "Menempel, berarti dan"},
+      {"kata": {"kosakata": "bi"}, "teks": "Menempel, berarti dengan"},
+      {"kata": {"kosakata": "li"}, "teks": "Menempel, berarti bagi atau untuk"},
+      {"kata": {"kosakata": "yawm"}, "teks": "Kata baru, berarti hari"}
+    ],
+    "isi": "Lihat awal katanya. Kalau ada kata yang menempel, artikan itu dulu, lalu kata sesudahnya.",
+    "selain": {"kata": {"kosakata": "wajada"}, "teks": "Wawunya asli, artinya mendapati."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["yawm", "li", "wajada", "wa", "bi"],
+          "kata": ["wa", "yawm", "bi", "wajada", "li"],
+          "ingat": {
+            "wa": "Ingat وَٱلنَّاسِ, dan manusia.",
+            "bi": "Ingat بِسْمِ, dengan nama.",
+            "li": "Ingat لِلَّهِ, bagi Allah.",
+            "yawm": "Ada di al-Fatihah ayat 4.",
+            "wajada": "Wawunya bagian dari katanya sendiri."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "1:1", "kata": ["بِسْمِ", "ٱللَّهِ", "ٱلرَّحْمَـٰنِ", "ٱلرَّحِيمِ"]},
+        {"lokasi": "1:2", "kata": ["ٱلْحَمْدُ", "لِلَّهِ", "رَبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "114:6", "kata": ["مِنَ", "ٱلْجِنَّةِ", "وَٱلنَّاسِ"]},
+        {"lokasi": "1:4", "kata": ["مَـٰلِكِ", "يَوْمِ", "ٱلدِّينِ"]},
+        {"lokasi": "28:23:5-9", "kata": ["وَجَدَ", "عَلَيْهِ", "أُمَّةً", "مِّنَ", "ٱلنَّاسِ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "1:1:1",
+          "pilihan": [
+            {"teks": "bagi nama", "dari": ["li", "ism"]},
+            {"teks": "dan nama", "dari": ["wa", "ism"]},
+            {"teks": "dengan nama", "dari": ["bi", "ism"], "kutipan": "Dengan menyebut nama"},
+            {"teks": "dari nama", "dari": ["min", "ism"]}
+          ],
+          "jawab": 2,
+          "alasan": "بِـ berarti dengan, dan menempel pada kata nama."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "1:2:2",
+          "pilihan": [
+            {"teks": "bagi Allah", "dari": ["li", "allah"], "kutipan": "bagi Allah"},
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]},
+            {"teks": "dan Allah", "dari": ["wa", "allah"]},
+            {"teks": "dari Allah", "dari": ["min", "allah"]}
+          ],
+          "jawab": 0,
+          "alasan": "لِـ berarti bagi, dan menempel pada nama Allah."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "114:6:3",
+          "pilihan": [
+            {"teks": "bagi manusia", "dari": ["li", "nas"]},
+            {"teks": "dengan manusia", "dari": ["bi", "nas"]},
+            {"teks": "dari manusia", "dari": ["min", "nas"]},
+            {"teks": "dan manusia", "dari": ["wa", "nas"], "kutipan": "dan manusia"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ berarti dan, lalu disusul kata manusia."
+        },
+        {"id": "ayat-4", "nyala": "1:4:2", "pilihan": ["ism", "yawm", "nas", "kitab"], "jawab": 1, "alasan": "Di kata ini tidak ada yang menempel."},
+        {
+          "id": "ayat-5",
+          "nyala": "28:23:5",
+          "pilihan": ["yaqulu", {"teks": "dan", "alasan": "Wawunya bagian dari katanya sendiri."}, "wajada", "yawm"],
+          "jawab": 2,
+          "alasan": "Wawunya bagian dari katanya sendiri, bukan kata yang menempel."
+        }
+      ]
+    }
+  ]
+}
