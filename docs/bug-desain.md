@@ -13,3 +13,4 @@ Perbedaan yang disengaja antara aplikasi dan desain.
 | Main dan Jalur, menu bawah | Latihan dan Kosakata membuka layar yang belum dibuat | Menu hanya menampilkan halaman yang sudah ada. Gambar acuannya tetap dicocokkan dengan keempatnya |
 | Main dan Selesai | Kata yang menyala berurutan dari awal surah, padahal pelajarannya tidak berurutan seperti itu | Kata menyala menurut pelajaran yang lulus, lihat `docs/beranda.md` |
 | Jalur | Sesi yang sudah selesai tidak bisa dibuka lagi | Bisa diketuk untuk mengulang. Tampilannya sama |
+| Penutup dan PenutupLulus | ٱلْحَمْدُ dan ٱلرَّحْمَـٰنِ tidak ditanyakan dan ditulis "dipelajari nanti", padahal keduanya diajarkan di 1.4. Arti لِلَّهِ ditulis "milik Allah" | Keduanya ikut ditanyakan, jadi semua kata kuning dan kalimatnya menyesuaikan. Artinya "bagi Allah", sesuai terjemahan. Papannya tetap dicocokkan dengan isi aslinya |

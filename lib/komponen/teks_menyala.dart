@@ -10,7 +10,10 @@ class TeksMenyala extends StatelessWidget {
     super.key,
     required this.menyala,
     this.baru = const {},
+    this.ukuran = 24,
     this.tinggi = 1.95,
+    this.tebal = FontWeight.w500,
+    this.rata = TextAlign.center,
   });
 
   final List<String> kata;
@@ -21,18 +24,20 @@ class TeksMenyala extends StatelessWidget {
   /// Yang baru menyala, ditandai dengan latar kuning.
   final Set<int> baru;
 
+  final double ukuran;
+
   /// Tinggi baris.
   final double tinggi;
-
-  static const _ukuran = 24.0;
+  final FontWeight tebal;
+  final TextAlign rata;
 
   @override
   Widget build(BuildContext context) {
     TextSpan tulisan(String teks, double tinggi, Color warna) => susunTeksArab(
       [PotonganArab(teks)],
-      ukuran: _ukuran,
+      ukuran: ukuran,
       tinggi: tinggi,
-      tebal: FontWeight.w500,
+      tebal: tebal,
       warna: warna,
     );
     return Text.rich(
@@ -70,7 +75,7 @@ class TeksMenyala extends StatelessWidget {
           ],
         ],
       ),
-      textAlign: TextAlign.center,
+      textAlign: rata,
       textDirection: TextDirection.rtl,
       locale: const Locale('ar'),
     );
