@@ -32,10 +32,13 @@ export function bacaRujukan() {
   const { kata, potongan } = bacaTabel();
   const petaKata = new Map(kata.map((k) => [k.lokasi, k]));
   const kelas = new Map();
+  const petaPotongan = new Map();
   for (const p of potongan) {
     const lokasi = p.lokasi.slice(0, p.lokasi.lastIndexOf(':'));
     if (!kelas.has(lokasi)) kelas.set(lokasi, []);
     kelas.get(lokasi).push(p.kelas);
+    if (!petaPotongan.has(lokasi)) petaPotongan.set(lokasi, []);
+    petaPotongan.get(lokasi).push(p);
   }
   const kosakata = new Map(
     Object.values(bacaFolder('data/kosakata/')).flatMap((b) => b.kata.map((k) => [k.id, k])),
@@ -44,6 +47,7 @@ export function bacaRujukan() {
   return {
     kata: petaKata,
     kelas,
+    potongan: petaPotongan,
     // Kata yang diawali huruf seperti بِـ atau وَ. ال tidak dihitung.
     diawaliHuruf: new Set(
       potongan
@@ -90,7 +94,14 @@ export function kataDi(lokasi, { kata }) {
  * Apakah satu kata memenuhi syarat soal? true, false, atau null kalau datanya
  * tidak cukup jelas. Kata yang null tidak boleh dipakai di soal itu.
  */
-export function penuhi(syarat, k, { kelas }) {
+export function penuhi(syarat, k, r) {
+  // Syarat gabungan, misalnya "mudhari=kami".
+  const gabungan = r.syarat.syarat[syarat]?.bentuk;
+  if (gabungan) {
+    const hasil = gabungan.split(';').map((s) => penuhi(s, k, r));
+    return hasil.includes(false) ? false : hasil.includes(null) ? null : true;
+  }
+  const { kelas } = r;
   if (syarat === 'al') {
     if (kelas.get(k.lokasi).includes('DET')) return true;
     // ٱللَّه, ٱلَّذِينَ, dan sejenisnya: tampak berawalan ال, tetapi sumber tidak menandainya.
