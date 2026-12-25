@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "tahap": 1,
+  "judul": "al-Fatihah ayat 1–3",
+  "hasil": {
+    "isi": "Semua kata di tiga ayat ini sudah kamu artikan sendiri.",
+    "ayat": [
+      {"lokasi": "1:1", "kata": ["بِسْمِ", "ٱللَّهِ", "ٱلرَّحْمَـٰنِ", "ٱلرَّحِيمِ"], "tandai": [0, 1, 2, 3], "arti": "Dengan menyebut nama Allah Yang Maha Pemurah lagi Maha Penyayang."},
+      {"lokasi": "1:2", "kata": ["ٱلْحَمْدُ", "لِلَّهِ", "رَبِّ", "ٱلْعَـٰلَمِينَ"], "tandai": [0, 1, 2, 3], "arti": "Segala puji bagi Allah, Tuhan semesta alam."},
+      {"lokasi": "1:3", "kata": ["ٱلرَّحْمَـٰنِ", "ٱلرَّحِيمِ"], "tandai": [0, 1], "arti": "Maha Pemurah lagi Maha Penyayang."}
+    ]
+  },
+  "latihan": [
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "1:1", "kata": ["بِسْمِ", "ٱللَّهِ", "ٱلرَّحْمَـٰنِ", "ٱلرَّحِيمِ"]},
+        {"lokasi": "1:2", "kata": ["ٱلْحَمْدُ", "لِلَّهِ", "رَبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "1:3", "kata": ["ٱلرَّحْمَـٰنِ", "ٱلرَّحِيمِ"]}
+      ],
+      "soal": [
+        {
+          "id": "tutup-1",
+          "nyala": "1:1:1-2",
+          "pilihan": [
+            {"teks": "bagi Allah", "dari": ["li", "allah"]},
+            {"teks": "dengan nama Allah", "dari": ["bi", "ism", "allah"], "kutipan": "Dengan menyebut nama Allah"},
+            {"teks": "dari Allah", "dari": ["min", "allah"]},
+            "rabbuna"
+          ],
+          "jawab": 1,
+          "alasan": "بِـ berarti dengan, lalu disusul nama Allah."
+        },
+        {"id": "tutup-2", "nyala": "1:1:3", "pilihan": ["rahman", "rahim", "alim", "rabbuna"], "jawab": 0, "alasan": "Kata ini menamai sifat."},
+        {"id": "tutup-3", "nyala": "1:1:4", "pilihan": ["alamin", "alim", "rahim", "rabbuna"], "jawab": 2, "alasan": "Kata ini juga menamai sifat."},
+        {"id": "tutup-4", "nyala": "1:2:1", "pilihan": ["alim", "ism", "rahman", "alhamd"], "jawab": 3, "alasan": "Terjemahan ayat ini juga dimulai dengan segala puji."},
+        {
+          "id": "tutup-5",
+          "nyala": "1:2:2",
+          "pilihan": [
+            {"teks": "bagi Allah", "dari": ["li", "allah"], "kutipan": "bagi Allah"},
+            {"teks": "dengan nama Allah", "dari": ["bi", "ism", "allah"]},
+            {"teks": "dari Allah", "dari": ["min", "allah"]},
+            "rabbuna"
+          ],
+          "jawab": 0,
+          "alasan": "لِـ berarti bagi, lalu disusul nama Allah."
+        },
+        {
+          "id": "tutup-6",
+          "nyala": "1:2:3-4",
+          "pilihan": [
+            "rabbuna",
+            {"teks": "nama Allah", "dari": ["ism", "allah"]},
+            "alim",
+            {"teks": "Tuhan semesta alam", "dari": ["rabb", "alamin"], "kutipan": "Tuhan[3] semesta alam"}
+          ],
+          "jawab": 3,
+          "alasan": "Dua kata ini berpasangan, jadi dibaca bersambung."
+        },
+        {"id": "tutup-7", "nyala": "1:3:2", "pilihan": ["rabbuna", "rahim", "ism", "alamin"], "jawab": 1, "alasan": "Kata ini sama dengan yang ada di ayat 1."}
+      ]
+    }
+  ]
+}

@@ -7,6 +7,8 @@ import 'pelajaran.dart';
 class Sesi {
   Sesi(this.pelajaran, this.latihan) : assert(pelajaran.isNotEmpty);
 
+  Sesi._tanpaPelajaran(this.latihan) : pelajaran = const [];
+
   final List<Pelajaran> pelajaran;
 
   /// Berasal dari pelajaran terakhir. Kosong kalau berkasnya belum ada.
@@ -32,4 +34,55 @@ class Sesi {
   bool sudahSelesai(Kemajuan kemajuan) =>
       sudahLulus(kemajuan) &&
       (latihan.isEmpty || kemajuan.pelajaran(idLatihan).latihan != null);
+}
+
+/// Satu ayat di hasil penutup. [menyala] adalah nomor kata yang ditanyakan di
+/// latihannya, mulai dari 0.
+typedef AyatHasil = ({List<String> kata, Set<int> menyala, String arti});
+
+/// Ujian penutup satu tahap, dikerjakan setelah semua sesi tahapnya. Isinya
+/// dari `data/penutup/`.
+class Penutup extends Sesi {
+  Penutup({
+    required this.tahap,
+    required this.judul,
+    required List<Latihan> latihan,
+    required this.isi,
+    required this.ayat,
+  }) : assert(latihan.isNotEmpty),
+       super._tanpaPelajaran(latihan);
+
+  factory Penutup.baca(Json json, List<Latihan> latihan) {
+    final Json hasil = periksaFormat(json, 'penutup')['hasil'];
+    return Penutup(
+      tahap: json['tahap'],
+      judul: json['judul'],
+      latihan: latihan,
+      isi: hasil['isi'],
+      ayat: [
+        for (final Json a in hasil['ayat'])
+          (kata: [...a['kata']], menyala: {...a['tandai']}, arti: a['arti']),
+      ],
+    );
+  }
+
+  final int tahap;
+
+  /// Ayat yang diujikan, misalnya "al-Fatihah ayat 1–3".
+  final String judul;
+
+  /// Kalimat di layar hasilnya.
+  final String isi;
+  final List<AyatHasil> ayat;
+
+  @override
+  Ringkasan? get ringkasan => null;
+
+  @override
+  String get idLatihan => 'tahap-$tahap';
+
+  /// Tidak ada cek pahamnya, jadi lulus berarti semua soalnya sudah benar.
+  @override
+  bool sudahLulus(Kemajuan kemajuan) =>
+      kemajuan.pelajaran(idLatihan).latihan != null;
 }
