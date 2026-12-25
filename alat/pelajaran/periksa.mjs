@@ -162,7 +162,8 @@ export function periksaMateri(r) {
   for (const [id, s] of Object.entries(r.syarat.syarat)) {
     const di = `syarat.${id}`;
     if (!/^(al|tanwin|[a-z]+=[a-z0-9-]+)$/.test(id)) c.catat(di, 'syarat tidak dikenal');
-    if (!c.bidang(s, di, ['nama', 'pelajaran', ...(id.startsWith('jenis=') ? ['padanan'] : [])], ['berarti', 'sebutan'])) continue;
+    if (!c.bidang(s, di, ['nama', 'pelajaran', ...(id.startsWith('jenis=') ? ['padanan'] : [])], ['berarti', 'bentuk', 'sebutan'])) continue;
+    if (s.bentuk !== undefined && !/^[a-z]+=[a-z0-9-]+(;[a-z]+=[a-z0-9-]+)+$/.test(s.bentuk)) c.catat(di, `bentuk ${s.bentuk} salah tulis`);
     if (!r.urutan.has(s.pelajaran)) c.catat(di, `pelajaran ${s.pelajaran} tidak ada di kurikulum`);
   }
   return c.masalah;
