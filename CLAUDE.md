@@ -6,7 +6,7 @@ Satu sesi mengerjakan satu task dari [rencana development](https://claude.ai/art
 2. Kerjakan task itu saja. Masalah lain dicatat sebagai task baru di rencana, tidak diperbaiki di sesi yang sama.
 3. Kalau task terlalu besar untuk satu sesi, pecah dulu di rencana.
 4. Task selesai kalau tanda selesainya terbukti. Setelah itu, centang di rencana.
-5. Kerjakan di branch, buka PR, dan merge sendiri kalau semua pemeriksaan lulus dan tanda selesainya terbukti. Jangan merge dengan pemeriksaan yang gagal, dan jangan melewati atau melemahkan tes supaya lulus.
+5. Kerjakan di branch, buka PR, dan merge sendiri tanpa menunggu Nan begitu semua pemeriksaan lulus dan hasilnya sesuai spec, yaitu tanda selesai task-nya terbukti. Kalau PR-nya mengubah tampilan, merge hanya setelah layarnya terbukti pixel perfect menurut bagian di bawah. Jangan merge dengan pemeriksaan yang gagal, dan jangan melewati atau melemahkan tes supaya lulus.
 6. Tetap butuh persetujuan Nan: mengunggah ke toko aplikasi, menghapus data atau repo, dan mengubah keputusan di `docs/keputusan.md`.
 
 ## Pixel perfect
@@ -18,6 +18,13 @@ Acuannya [desain](https://claude.ai/artifact/DM5hVbBAB1bqVq5yeDhh1j), kanvas 390
 - Di ukuran layar lain, susunannya menyesuaikan tanpa teks terpotong.
 - Bug di desain tidak ditiru, misalnya teks terpotong, kontras kurang, harakat hilang, atau alur buntu. Perbaiki seperlunya, lalu catat di `docs/bug-desain.md`: layar, masalah, dan perbaikannya.
 - Layar yang belum ada desainnya tidak dikarang di kode. Catat sebagai task desain dulu.
+
+## APK
+
+- Nan harus selalu bisa mengunduh APK terbaru dari [GitHub Releases](https://github.com/AnandaArdane/belajar-nahwu-sharaf/releases). APK dibuat otomatis di GitHub Actions setiap kali aplikasi di `main` berubah. Otomatisasinya dikerjakan di task P7. Sebelum P7 selesai, sesi yang mengubah tampilan melampirkan APK di threadnya.
+- Titik uji A7, B10, dan E15 mendapat rilis bernomor versi yang tidak ditimpa. Semuanya ditandai prarilis sampai rilis resmi di R5.
+- Nomor build selalu naik, dan APK ditandatangani dengan kunci yang sama, supaya bisa dipasang di atas versi lama tanpa menghapus kemajuan. Kuncinya disimpan di GitHub Secrets, tidak pernah di repo.
+- Jangan menggabungkan perubahan yang membuat APK gagal dibuat.
 
 ## Isi terpisah dari kode
 
