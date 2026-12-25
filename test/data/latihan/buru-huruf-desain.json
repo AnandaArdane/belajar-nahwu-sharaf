@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "id": "buru-huruf-desain",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua huruf",
+      "syarat": ["jenis=huruf"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "40:72", "kata": ["فِى", "ٱلْحَمِيمِ", "ثُمَّ", "فِى", "ٱلنَّارِ", "يُسْجَرُونَ"]}],
+          "petunjuk": "Ketuk kata kecil yang artinya baru lengkap bersama kata lain. Ada tiga.",
+          "jawab": ["40:72:1", "40:72:3", "40:72:4"],
+          "umpan": {
+            "40:72:1": "Dapat satu. Cari lagi.",
+            "40:72:2": "Itu isim, karena diawali ال.",
+            "40:72:3": "Dapat satu. Cari lagi.",
+            "40:72:4": "Dapat satu. Cari lagi.",
+            "40:72:5": "Itu isim, karena diawali ال.",
+            "40:72:6": "Itu fi'il, karena menunjukkan perbuatan."
+          },
+          "alasan": "Kedua فِى adalah huruf jar. ثُمَّ (kemudian) menyambung.",
+          "arti": {"ayat": "40:72", "teks": "ke dalam air yang sangat panas, kemudian mereka dibakar dalam api,"}
+        }
+      ]
+    }
+  ]
+}

@@ -8,6 +8,7 @@ import 'package:belajar_nahwu_sharaf/data/pemuat.dart';
 import 'package:belajar_nahwu_sharaf/gaya/tema.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kepala_latihan.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kerangka_panel.dart';
+import 'package:belajar_nahwu_sharaf/komponen/teks_arab.dart';
 import 'package:belajar_nahwu_sharaf/komponen/tombol.dart';
 import 'package:belajar_nahwu_sharaf/latihan/antrean.dart';
 import 'package:belajar_nahwu_sharaf/latihan/daftar.dart';
@@ -28,6 +29,7 @@ const _contoh = 'alat/pelajaran/uji/tahap-1.json';
 
 const _buruIsim = 'test/data/latihan/buru-isim-desain.json';
 const _buruFiil = 'test/data/latihan/buru-fiil-desain.json';
+const _buruHuruf = 'test/data/latihan/buru-huruf-desain.json';
 
 Json _berkas(String nama) => jsonDecode(File(nama).readAsStringSync());
 
@@ -153,6 +155,36 @@ void main() {
       find.byType(LayarLatihan),
       matchesGoldenFile('golden/JawabBuru.png'),
     );
+  });
+
+  testWidgets('berburu huruf sama dengan desain', (tester) async {
+    const lain = _LatihanUji(['a']);
+    final buru = await baca(tester, _buruHuruf);
+    for (final (papan, diketuk) in [
+      ('BuruHuruf', <int>[]),
+      ('BuruHurufKeliru', [0, 1]),
+      ('JawabBuruHuruf', [0, 2, 3]),
+    ]) {
+      await pasang(tester, [
+        lain,
+        lain,
+        ...buru,
+        lain,
+        lain,
+        lain,
+      ], tandai: (_) {});
+      await ketuk(tester, 'benar a akhir=true null');
+      await ketuk(tester, 'benar a akhir=true null');
+      // Satu katanya muncul dua kali, jadi diketuk menurut urutannya.
+      for (final i in diketuk) {
+        await tester.tap(find.byType(TeksArab).at(i));
+        await tester.pumpAndSettle();
+      }
+      await expectLater(
+        find.byType(LayarLatihan),
+        matchesGoldenFile('golden/$papan.png'),
+      );
+    }
   });
 
   testWidgets('berburu sampai semua kata ditemukan', (tester) async {
@@ -427,7 +459,6 @@ void main() {
       expect(() => bacaLatihan(json, materi), throwsFormatException);
     }
     for (final syarat in [
-      ['jenis=huruf'],
       ['al', 'jenis=fiil'],
       ['lain'],
     ]) {
