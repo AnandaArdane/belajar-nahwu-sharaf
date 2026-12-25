@@ -10,9 +10,10 @@ await kemajuan.catatLatihan('2.2', keliru);
 ```
 
 - **Lulus** dicatat dari `LayarCekPaham.lulus`, yang dipanggil begitu dua jawaban benar tercapai. Jadi kemajuannya aman walaupun aplikasi ditutup sebelum tombol lanjut diketuk. Mengulang pelajaran tidak mengganti waktu lulusnya.
-- **Latihan** dicatat dari `selesai` di `LayarLatihan`, dengan id pelajaran terakhir di [sesinya](sesi.md). Yang disimpan hasil terakhir: waktunya dan id soal yang pernah keliru, untuk jadwal ulang (C13).
+- **Latihan** dicatat dari `selesai` di `LayarLatihan`, dengan id pelajaran terakhir di [sesinya](sesi.md). Yang disimpan hasil terakhir: waktunya dan id soal yang pernah keliru. Soal itu juga masuk [jadwal ulang](jadwal-ulang.md).
 - **Penutup tahap** dicatat seperti latihan, dengan id `tahap-1` dan seterusnya.
-- **Hari belajar** dicatat bersama keduanya, menurut tanggal di ponsel. `belajarPada(hari)` dipakai "Pekan ini" di [Beranda](beranda.md).
+- **Hari belajar** dicatat bersama ketiganya, menurut tanggal di ponsel. `belajarPada(hari)` dipakai "Pekan ini" di [Beranda](beranda.md).
+- **Jadwal ulang** dicatat dari `catatLatihan` dan `catatUlang`: tingkat jedanya dan tanggal muncul lagi.
 - **Tidak disimpan:** langkah penjelasan yang sedang dibaca, dan cek paham atau latihan yang belum selesai. Bagian itu dimulai dari awal lagi.
 - `Kemajuan` adalah `ChangeNotifier`, jadi layar bisa ikut berubah saat ada hasil baru.
 
@@ -29,7 +30,10 @@ Satu teks JSON di `shared_preferences`, dengan kunci `kemajuan`:
       "latihan": { "waktu": "2026-12-25T07:10:00.000Z", "keliru": ["ketuk-1"] }
     }
   },
-  "hari": ["2026-12-25"]
+  "hari": ["2026-12-25"],
+  "ulang": {
+    "soal:2.3/ketuk-1": { "tingkat": 0, "tempo": "2026-12-26" }
+  }
 }
 ```
 
