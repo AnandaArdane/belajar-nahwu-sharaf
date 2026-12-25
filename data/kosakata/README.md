@@ -1,0 +1,53 @@
+# Kosakata
+
+Kata yang diajarkan di setiap tahap, beserta artinya. Satu tahap satu berkas. Semua arti punya rujukan ke [arti ayat](../arti/README.md) dari QuranEnc.
+
+```json
+{
+  "format": 1,
+  "tahap": 1,
+  "kata": [
+    {
+      "id": "li", "ar": "لِـ", "pelajaran": "1.3",
+      "arti": [
+        { "arti": "bagi", "lokasi": "1:2:2", "kutipan": "bagi Allah" },
+        { "arti": "untuk", "lokasi": "6:162:7", "kutipan": "untuk Allah" }
+      ]
+    }
+  ]
+}
+```
+
+- `id` tidak diganti setelah dirilis, karena kemajuan pengguna disimpan dengan id ini.
+- `ar` adalah tulisan yang diajarkan, tanpa harakat akhir kalau harakatnya berganti menurut kalimat.
+- `pelajaran` adalah pelajaran pertama yang mengajarkan kata itu.
+- `arti` yang pertama adalah arti utama untuk soal. Arti berikutnya muncul di terjemahan ayat lain, jadi jangan dijadikan pengecoh untuk kata yang sama.
+- `lokasi` adalah `surah:ayat:kata`. Tanda waqaf yang berdiri sendiri tidak dihitung sebagai kata.
+- `kutipan` disalin persis dari terjemahan ayat itu, termasuk salah ketik dan nomor catatan kakinya.
+
+Ada kata yang artinya sama, misalnya نَاس dan إِنسَٰن (manusia), serta قَالَ dan يَقُولُ (berkata). Jangan menaruh keduanya dalam satu babak pasangkan arti, dan jangan memakai salah satunya sebagai pengecoh yang lain.
+
+## Pilihan untuk Tahap 1
+
+Kurikulum hanya menyebut "40 kata pertama" tanpa daftarnya. Isi `tahap-1.json` disusun dari kata-kata di kaidah dan contoh pelajaran 1.1–1.10, ditambah kata al-Fatihah 1–3 untuk penutup tahap. رَحْمَٰن dan ٱلْحَمْد belum disebut di pelajaran mana pun, jadi keduanya ditempatkan di 1.4.
+
+Arti yang diganti atau dirujuk ke ayat lain, karena terjemahan ayat contohnya berbeda:
+
+| Kata | Yang dipakai | Alasan |
+| --- | --- | --- |
+| لِـ | bagi | Kurikulum memakai "milik". Di al-Fatihah 2 terjemahannya "bagi Allah" |
+| عِلْم | ilmu, dari 27:15 | Di 24:15 diterjemahkan "ketahui" |
+| قَلَم | pena, dari 68:1 | Di 96:4 diterjemahkan "kalam" |
+| قَالَ | berkata, dari 26:117 | Di 2:30 diterjemahkan "berfirman" karena yang berkata adalah Allah |
+| وَجَدَ | mendapati, dari 93:7 | Di 28:23 diterjemahkan "menjumpai" |
+| إِلَىٰ | ke, dari 37:140 | Di 73:15 diterjemahkan "kepada" |
+
+## Memeriksa
+
+```
+cd alat/kosakata
+npm run periksa
+npm test
+```
+
+Pemeriksanya memastikan katanya ada di `lokasi`, `kutipan` ada di terjemahan ayat itu, dan `arti` ada di kutipannya. Apakah kutipan itu memang terjemahan kata tersebut tetap perlu dibaca manusia.
