@@ -11,6 +11,7 @@ Status: tahap pondasi. Aplikasinya belum bisa dipakai.
 - `docs/acuan-desain.md`: gambar acuan tampilan dan cara membandingkannya dengan aplikasi
 - `docs/gaya-dasar.md`: warna, huruf, tombol, dan kartu yang dipakai semua layar
 - `docs/layar-penjelasan.md`: layar penjelasan dan cara membaca berkas pelajaran
+- `docs/kerangka-latihan.md`: kerangka semua latihan dan cara menambah jenis baru
 - `CLAUDE.md`: aturan kerja untuk setiap sesi
 
 ## Menjalankan aplikasi

@@ -1,0 +1,138 @@
+import 'package:flutter/widgets.dart';
+
+import '../komponen/kartu.dart';
+import '../komponen/kerangka_soal.dart';
+import '../komponen/tombol.dart';
+import '../komponen/umpan_balik.dart';
+import 'latihan.dart';
+
+/// Soal dengan satu kartu dan beberapa pilihan arti. Dijawab sekali, lalu
+/// langsung dijelaskan.
+class SoalBeruntun extends StatefulWidget {
+  const SoalBeruntun({
+    super.key,
+    required this.judul,
+    required this.kartu,
+    required this.pilihan,
+    required this.kunci,
+    required this.penjelasan,
+    required this.giliran,
+  });
+
+  final String judul;
+  final Widget kartu;
+  final List<String> pilihan;
+
+  /// Nomor pilihan yang benar, mulai dari 0.
+  final int kunci;
+
+  /// Tampil setelah dijawab, baik benar maupun keliru.
+  final String penjelasan;
+  final Giliran giliran;
+
+  @override
+  State<SoalBeruntun> createState() => _SoalBeruntunState();
+}
+
+class _SoalBeruntunState extends State<SoalBeruntun> {
+  bool _dijawab = false;
+
+  /// Tetap kosong kalau pengguna belum yakin.
+  int? _pilih;
+
+  bool get _benar => _pilih == widget.kunci;
+
+  void _jawab(int? pilih) {
+    setState(() {
+      _dijawab = true;
+      _pilih = pilih;
+    });
+    widget.giliran.jawab(benar: _benar);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final Giliran(:terakhir, :teksAkhir, :lanjut, :tandai) = widget.giliran;
+    return KerangkaSoal(
+      judul: widget.judul,
+      isi: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        spacing: 14,
+        children: [
+          widget.kartu,
+          Semantics(
+            container: true,
+            label: 'Pilihan arti',
+            explicitChildNodes: true,
+            child: _pilihan(),
+          ),
+        ],
+      ),
+      umpan: _dijawab
+          ? UmpanBalik(
+              judul: _benar
+                  ? 'Benar'
+                  : _pilih == null
+                  ? 'Tidak apa-apa'
+                  : 'Belum tepat',
+              isi: _benar
+                  ? widget.penjelasan
+                  : '${widget.penjelasan} Soal ini muncul lagi di akhir.',
+              tandai: tandai,
+            )
+          : const UmpanBalik(
+              judul: 'Pilih satu arti',
+              isi: 'Kalau ragu, jangan menebak. Ketuk tombol di bawah.',
+            ),
+      tombol: !_dijawab
+          ? Tombol(
+              'Saya belum yakin',
+              gaya: GayaTombol.garis,
+              ketuk: () => _jawab(null),
+            )
+          : _benar && terakhir && teksAkhir != null
+          ? Tombol(teksAkhir, gaya: GayaTombol.maju, ketuk: lanjut)
+          : Tombol('Lanjut', ketuk: lanjut),
+    );
+  }
+
+  Widget _pilihan() {
+    const kolom = 2;
+    return Column(
+      spacing: 10,
+      children: [
+        for (var awal = 0; awal < widget.pilihan.length; awal += kolom)
+          IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              spacing: 10,
+              children: [
+                for (var i = awal; i < awal + kolom; i++)
+                  Expanded(
+                    child: i < widget.pilihan.length
+                        ? _satuPilihan(i)
+                        : const SizedBox(),
+                  ),
+              ],
+            ),
+          ),
+      ],
+    );
+  }
+
+  Widget _satuPilihan(int i) {
+    final (keadaan, label) = !_dijawab
+        ? (KeadaanPilihan.biasa, null)
+        : i == widget.kunci
+        ? (KeadaanPilihan.benar, _benar ? 'Benar' : 'Ini jawabannya')
+        : i == _pilih
+        ? (KeadaanPilihan.keliru, 'Bukan')
+        : (KeadaanPilihan.biasa, null);
+    return KartuPilihan(
+      keadaan: keadaan,
+      label: label,
+      ketuk: _dijawab ? null : () => _jawab(i),
+      child: Text(widget.pilihan[i]),
+    );
+  }
+}
