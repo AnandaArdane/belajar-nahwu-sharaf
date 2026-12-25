@@ -9,6 +9,7 @@ Status: tahap pondasi. Aplikasinya belum bisa dipakai.
 - `docs/sumber-data.md`: sumber data al-Quran dan syarat pakainya
 - `data/olahan/`: tabel semua kata al-Quran dengan jenis, akar, dan bentuknya
 - `docs/acuan-desain.md`: gambar acuan tampilan dan cara membandingkannya dengan aplikasi
+- `docs/gaya-dasar.md`: warna, huruf, tombol, dan kartu yang dipakai semua layar
 - `CLAUDE.md`: aturan kerja untuk setiap sesi
 
 ## Menjalankan aplikasi
