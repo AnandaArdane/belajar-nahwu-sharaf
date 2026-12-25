@@ -21,6 +21,7 @@
   ],
   "Buru": [{ "x": 20, "y": 118, "lebar": 180, "tinggi": 22, "alasan": "Nama surah ditulis Al-Fatihah di papan ini, sedangkan aplikasi memakai al-Fatihah seperti papan lain" }],
   "JawabBuru": [{ "x": 20, "y": 118, "lebar": 180, "tinggi": 22, "alasan": "Nama surah ditulis Al-Fatihah di papan ini, sedangkan aplikasi memakai al-Fatihah seperti papan lain" }],
+  "Latihan": [{ "x": 221, "y": 97, "lebar": 71, "tinggi": 56, "alasan": "Latar biru di desain lebih kecil dari katanya, jadi dhammah dan tanwinnya putih di atas kuning" }],
   "Main": [
     { "x": 186, "y": 102, "lebar": 24, "tinggi": 16, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
     { "x": 20, "y": 142, "lebar": 350, "tinggi": 44, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },

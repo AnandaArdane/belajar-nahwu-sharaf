@@ -272,6 +272,7 @@ void main() {
                 ),
             ]),
             surah: isi.surah,
+            latihan: isi.latihan,
           ),
           ukuran: const Size(320, 568),
           skala: skala,

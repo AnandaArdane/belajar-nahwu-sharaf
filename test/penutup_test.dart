@@ -128,7 +128,7 @@ void main() {
 
     await tester.pumpWidget(
       BelajarApp(
-        (jalur: j, surah: isi.surah),
+        (jalur: j, surah: isi.surah, latihan: isi.latihan),
         kemajuan,
         jam: () => DateTime(2026, 12, 23, 9),
       ),

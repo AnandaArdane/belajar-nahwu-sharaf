@@ -208,6 +208,49 @@ export function periksaJalur(j, pelajaran, r) {
   });
 }
 
+/** Jenis latihan pelajaran yang sengaja tidak ada di layar “Mau latihan apa?”, karena tidak ada di desainnya. */
+const TANPA_PILIHAN = ['arti-ayat'];
+
+/**
+ * Pilihan di layar “Mau latihan apa?”. Setiap latihan di pelajaran harus masuk tepat satu pilihan yang sudah
+ * punya kartu, dan tahapnya harus tahap pertama yang memuatnya.
+ */
+export function periksaPilihan(l, pelajaran, r) {
+  if (l?.format !== FORMAT) return [`format ${l?.format} tidak dikenal, seharusnya ${FORMAT}`];
+  const c = new Konteks(r, r.kurikulum.pelajaran.at(-1).id);
+  return jalankan(c, () => {
+    if (!c.bidang(l, 'latihan', ['format', 'latihan']) || !c.daftar(l.latihan, 'latihan')) return;
+    l.latihan.forEach((p, i) => {
+      const di = `latihan[${i}]`;
+      if (!c.bidang(p, di, ['tahap', 'judul', 'isi'], ['jenis', 'cari', 'kartu'])) return;
+      if (!r.kurikulum.tahap.some((t) => t.no === p.tahap)) c.catat(`${di}.tahap`, `${p.tahap} tidak ada di kurikulum`);
+      c.teks(p.judul, `${di}.judul`, { maks: BATAS.pilihan });
+      c.teks(p.isi, `${di}.isi`, { maks: BATAS.jalur });
+      if (p.jenis !== undefined && (typeof p.jenis !== 'string' || !p.jenis)) c.catat(`${di}.jenis`, 'salah tulis');
+      if (p.cari !== undefined && (p.jenis !== 'buru' || !WARNA.includes(p.cari))) c.catat(`${di}.cari`, `${p.cari} tidak dikenal`);
+      if (p.kartu === undefined) return;
+      if (!c.bidang(p.kartu, `${di}.kartu`, ['gaya', 'kata'])) return;
+      if (!['biru', 'kuning', 'ungu'].includes(p.kartu.gaya)) c.catat(`${di}.kartu.gaya`, `${p.kartu.gaya} tidak dikenal`);
+      c.kata(p.kartu.kata, `${di}.kartu.kata`, { maks: BATAS.arabDaftar });
+    });
+    const pertama = new Map();
+    for (const { id, tahap } of r.kurikulum.pelajaran) {
+      for (const x of pelajaran[`${id}.json`]?.latihan ?? []) {
+        if (TANPA_PILIHAN.includes(x.jenis)) continue;
+        const cocok = l.latihan.filter(
+          (p) => p.jenis === x.jenis && (p.cari === undefined || x.syarat?.every((s) => r.syarat.syarat[s]?.berarti === p.cari)),
+        );
+        if (cocok.length !== 1) c.catat('latihan', `latihan ${x.jenis} di ${id} harus masuk satu pilihan, sekarang ${cocok.length}`);
+        else if (!pertama.has(cocok[0])) pertama.set(cocok[0], { id, tahap });
+      }
+    }
+    for (const [p, { id, tahap }] of pertama) {
+      if (!p.kartu) c.catat(p.judul, `sudah dipakai di ${id}, jadi harus punya kartu`);
+      if (p.tahap !== tahap) c.catat(p.judul, `tahapnya harus ${tahap}, karena pertama dipakai di ${id}`);
+    }
+  });
+}
+
 /** Contoh di kurikulum harus sama persis dengan ayatnya, dengan atau tanpa tanda waqaf. */
 export function periksaKurikulum(r) {
   const masalah = [];
@@ -238,6 +281,7 @@ export function periksaSemua(r, pelajaran, penutup) {
       ...beri(`data/penutup/${n}`, periksaPenutup(p, r)),
     ]),
     ...beri('data/materi/jalur.json', periksaJalur(r.jalur, pelajaran, r)),
+    ...beri('data/materi/latihan.json', periksaPilihan(r.latihan, pelajaran, r)),
   ];
 }
 

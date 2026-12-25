@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "latihan": [
+    {
+      "jenis": "ketuk-tanda", "tahap": 2, "judul": "Ketuk tandanya", "isi": "Di mana ال atau tanwinnya?",
+      "kartu": { "gaya": "biru", "kata": { "lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "bagian": ["ٱلْ", "بَيْتِ"], "tandai": [0] } }
+    },
+    {
+      "jenis": "buru", "cari": "isim", "tahap": 2, "judul": "Buru isim bertanda", "isi": "Ketuk semua di dalam ayat",
+      "kartu": { "gaya": "kuning", "kata": { "lokasi": "103:2:3-4", "teks": "لَفِى خُسْرٍ", "bagian": ["لَفِى ", "خُسْرٍ"], "tandai": [1] } }
+    },
+    {
+      "jenis": "pasang-arti", "tahap": 1, "judul": "Pasangkan arti", "isi": "Kata Arab dan artinya",
+      "kartu": { "gaya": "ungu", "kata": { "kosakata": "kitab" } }
+    },
+    { "jenis": "buru", "cari": "fiil", "tahap": 3, "judul": "Berburu fi'il", "isi": "Ketuk semua yang dicari" },
+    { "jenis": "tashrif", "tahap": 3, "judul": "Mesin tashrif", "isi": "Ganti pelaku, ganti bentuk" },
+    { "tahap": 4, "judul": "Detektif akar", "isi": "Temukan tiga huruf asal" },
+    { "jenis": "pilah", "tahap": 4, "judul": "Pilah kata", "isi": "Isim, fi'il, atau huruf?" },
+    { "tahap": 6, "judul": "Kembar beda", "isi": "Mirip, tapi maknanya lain" },
+    { "tahap": 6, "judul": "Kenapa harakatnya?", "isi": "Cari alasan harakat akhir" }
+  ]
+}

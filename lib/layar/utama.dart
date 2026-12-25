@@ -2,10 +2,13 @@ import 'package:material_ui/material_ui.dart';
 
 import '../data/kemajuan.dart';
 import '../data/pemuat.dart';
+import '../data/pilihan_latihan.dart';
 import '../data/sesi.dart';
 import '../komponen/menu_utama.dart';
 import 'beranda.dart';
 import 'jalur.dart';
+import 'latihan.dart';
+import 'pilih_latihan.dart';
 import 'sesi.dart';
 
 /// Halaman dengan menu di bawahnya.
@@ -65,6 +68,25 @@ class _LayarUtamaState extends State<LayarUtama> {
     ),
   );
 
+  void _latih(BahanLatihan bahan) => Navigator.push(
+    context,
+    MaterialPageRoute<void>(
+      builder: (context) => LayarLatihan(
+        [bahan.latihan],
+        keluar: () => Navigator.pop(context),
+        teksAkhir: 'Selesai',
+        selesai: (keliru) {
+          widget.kemajuan.catatLatihanBebas(
+            bahan.sesi.idLatihan,
+            bahan.latihan.idSoal,
+            keliru,
+          );
+          Navigator.pop(context);
+        },
+      ),
+    ),
+  );
+
   @override
   Widget build(BuildContext context) {
     final LayarUtama(:isi, :kemajuan, :jam) = widget;
@@ -74,6 +96,8 @@ class _LayarUtamaState extends State<LayarUtama> {
           LayarBeranda(isi, kemajuan: kemajuan, hariIni: jam(), buka: _buka),
       HalamanUtama.jalur: () =>
           LayarJalur(isi.jalur, kemajuan: kemajuan, buka: _buka),
+      HalamanUtama.latihan: () =>
+          LayarPilihLatihan(isi.latihan, kemajuan: kemajuan, buka: _latih),
     };
     return PopScope(
       canPop: _halaman == HalamanUtama.beranda,
