@@ -32,6 +32,20 @@
     { "x": 20, "y": 142, "lebar": 350, "tinggi": 44, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
     { "x": 330, "y": 194, "lebar": 28, "tinggi": 18, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }
   ],
+  "LiburPilih": [
+    { "x": 0, "y": 0, "lebar": 390, "tinggi": 395, "alasan": "Bagian ungu di bawah tirai berselisih 1 tingkat warna dari 255 karena mesin gambarnya berbeda. Isinya sudah dibandingkan di Main" },
+    { "x": 110, "y": 458, "lebar": 260, "tinggi": 6, "alasan": "Garis bagian sesi di bawah tirai berselisih 1 tingkat warna dari 255 karena mesin gambarnya berbeda. Isinya sudah dibandingkan di Main" }
+  ],
+  "LiburGanti": [
+    { "x": 186, "y": 102, "lebar": 24, "tinggi": 16, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
+    { "x": 20, "y": 142, "lebar": 350, "tinggi": 44, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
+    { "x": 330, "y": 194, "lebar": 28, "tinggi": 18, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }
+  ],
+  "LiburTanpa": [
+    { "x": 186, "y": 102, "lebar": 24, "tinggi": 16, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
+    { "x": 20, "y": 142, "lebar": 350, "tinggi": 44, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
+    { "x": 330, "y": 194, "lebar": 28, "tinggi": 18, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }
+  ],
   "Selesai": [
     { "x": 186, "y": 143, "lebar": 24, "tinggi": 16, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
     { "x": 20, "y": 187, "lebar": 350, "tinggi": 44, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },

@@ -15,6 +15,7 @@ await kemajuan.catatLatihan('2.2', keliru);
 - **Penutup tahap** dicatat seperti latihan, dengan id `tahap-1` dan seterusnya.
 - **Hari belajar** dicatat bersama semuanya, menurut tanggal di ponsel. `belajarPada(hari)` dipakai "Pekan ini" di [Beranda](beranda.md).
 - **Ulangan harian** mencatat hari belajar lewat `catatUlanganSelesai`, setelah semua soalnya selesai.
+- **Hari libur** diganti dengan `gantiLibur` dan dibaca dengan `liburPada(hari)`. Yang disimpan setiap perubahan beserta tanggal mulainya, jadi hari yang sudah lewat tidak berubah. `hari` 1 sampai 7 untuk Senin sampai Ahad, 0 untuk tanpa hari libur. Bidang ini belum ada selama hari liburnya masih Jumat bawaan.
 - **Jadwal ulang** dicatat dari `catatLatihan` dan `catatUlang`: tingkat jedanya dan tanggal muncul lagi.
 - **Tidak disimpan:** langkah penjelasan yang sedang dibaca, dan cek paham atau latihan yang belum selesai. Bagian itu dimulai dari awal lagi.
 - `Kemajuan` adalah `ChangeNotifier`, jadi layar bisa ikut berubah saat ada hasil baru.
@@ -36,7 +37,8 @@ Satu teks JSON di `shared_preferences`, dengan kunci `kemajuan`:
   "hari": ["2026-12-25"],
   "ulang": {
     "soal:2.3/ketuk-1": { "tingkat": 0, "tempo": "2026-12-26" }
-  }
+  },
+  "libur": [{ "mulai": "2026-12-25", "hari": 7 }]
 }
 ```
 

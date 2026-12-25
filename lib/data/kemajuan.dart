@@ -45,7 +45,8 @@ class Kemajuan extends ChangeNotifier {
   Kemajuan._(this._simpanan, this._jam, [Json isi = const {}])
     : _pelajaran = _peta(isi['pelajaran']),
       _hari = _bacaHari(isi),
-      _ulang = _peta(isi['ulang']);
+      _ulang = _peta(isi['ulang']),
+      _libur = _bacaLibur(isi);
 
   static const _kunci = 'kemajuan';
 
@@ -63,6 +64,10 @@ class Kemajuan extends ChangeNotifier {
 
   /// Jadwal ulang menurut id bahannya, juga disimpan apa adanya.
   final Map<String, Json> _ulang;
+
+  /// Hari libur sejak tanggalnya, berurutan. 1 sampai 7 seperti
+  /// [DateTime.weekday], atau 0 kalau tanpa hari libur.
+  final List<({String mulai, int hari})> _libur;
 
   /// [jam] hanya diganti di tes.
   static Future<Kemajuan> buka([
@@ -92,6 +97,7 @@ class Kemajuan extends ChangeNotifier {
       (k.lulus, k.latihan, k.keliru, k.bebas);
     }
     _bacaHari(json);
+    _bacaLibur(json);
     _peta(json['ulang']).values.forEach(_bacaUlangan);
     return json;
   }
@@ -102,6 +108,12 @@ class Kemajuan extends ChangeNotifier {
 
   /// Simpanan dari versi 0.2.0 belum punya bidang ini.
   static Set<String> _bacaHari(Json json) => {...?json['hari']};
+
+  /// Kosong selama hari liburnya belum pernah diganti.
+  static List<({String mulai, int hari})> _bacaLibur(Json json) => [
+    for (final l in json['libur'] ?? const [])
+      (mulai: l['mulai'], hari: l['hari']),
+  ];
 
   static Ulangan _bacaUlangan(Json json) =>
       Ulangan(json['tingkat'], DateTime.parse('${json['tempo']}T00:00:00Z'));
@@ -114,6 +126,27 @@ class Kemajuan extends ChangeNotifier {
   /// Ada cek paham yang lulus, atau latihan atau ulangan yang selesai, di
   /// tanggal [hari].
   bool belajarPada(DateTime hari) => _hari.contains(_teks(tanggal(hari)));
+
+  /// Hari libur yang berlaku di tanggal [hari], seperti [DateTime.weekday].
+  /// Kosong kalau tanpa hari libur.
+  int? liburPada(DateTime hari) {
+    final teks = _teks(tanggal(hari));
+    final berlaku = _libur.lastWhere(
+      (l) => l.mulai.compareTo(teks) <= 0,
+      orElse: () => (mulai: '', hari: DateTime.friday),
+    );
+    return berlaku.hari == 0 ? null : berlaku.hari;
+  }
+
+  /// Mengganti hari libur mulai hari ini. Hari yang sudah lewat tetap memakai
+  /// hari libur yang lama.
+  Future<void> gantiLibur(int? hari) {
+    final mulai = _teks(_hariIni);
+    _libur
+      ..removeWhere((l) => l.mulai.compareTo(mulai) >= 0)
+      ..add((mulai: mulai, hari: hari ?? 0));
+    return _simpan();
+  }
 
   /// Mencatat lulus cek paham. Mengulang pelajaran tidak mengganti waktunya.
   Future<void> catatLulus(String id) async {
@@ -228,6 +261,11 @@ class Kemajuan extends ChangeNotifier {
         'pelajaran': _pelajaran,
         'hari': _hari.toList(),
         if (_ulang.isNotEmpty) 'ulang': _ulang,
+        if (_libur.isNotEmpty)
+          'libur': [
+            for (final (:mulai, :hari) in _libur)
+              {'mulai': mulai, 'hari': hari},
+          ],
       }),
     );
   }

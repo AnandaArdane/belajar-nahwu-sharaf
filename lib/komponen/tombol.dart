@@ -175,6 +175,7 @@ class TombolTeks extends StatelessWidget {
     required this.ketuk,
     this.gaya = Huruf.kecil,
     this.redup = _redup,
+    this.letak = Alignment.center,
   });
 
   final String teks;
@@ -183,6 +184,9 @@ class TombolTeks extends StatelessWidget {
 
   /// Kepekatannya selama tidak bisa ditekan.
   final double redup;
+
+  /// Letak tulisannya di tempat ketuk yang tingginya paling sedikit 48.
+  final Alignment letak;
 
   @override
   Widget build(BuildContext context) {
@@ -194,6 +198,7 @@ class TombolTeks extends StatelessWidget {
           backgroundColor: const WidgetStatePropertyAll(Colors.transparent),
           side: const WidgetStatePropertyAll(BorderSide.none),
           textStyle: WidgetStatePropertyAll(gaya),
+          alignment: letak,
           minimumSize: const WidgetStatePropertyAll(Size(0, 48)),
           padding: const WidgetStatePropertyAll(EdgeInsets.zero),
         ),

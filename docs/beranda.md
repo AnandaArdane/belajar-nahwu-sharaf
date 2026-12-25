@@ -3,12 +3,14 @@
 | Berkas | Isi |
 | --- | --- |
 | `data/materi/jalur.json` | Tahap, sesi, dan pelajarannya, berurutan. Ditulis tangan |
-| `data/materi/menyala.json` | Pelajaran yang menyalakan setiap kata surah. Disusun `alat/menyala`, jangan diedit |
+| `data/materi/menyala.json` | Pelajaran yang menyalakan setiap kata surah, keterangan katanya, dan arti ayatnya. Disusun `alat/menyala`, jangan diedit |
 | `lib/data/jalur.dart` | `Jalur`: sesi yang sekarang, dan keadaan setiap sesi |
-| `lib/data/menyala.dart` | `SurahMenyala`: kata yang menyala menurut kemajuan |
+| `lib/data/menyala.dart` | `SurahMenyala` dan `AyatMenyala`: kata yang menyala menurut kemajuan |
 | `lib/layar/utama.dart` | Menu bawah. Halaman baru didaftarkan di sini |
 | `lib/layar/beranda.dart` | `LayarBeranda` menghitung isinya, `TampilanBeranda` menggambarnya |
 | `lib/layar/jalur.dart` | `LayarJalur` |
+| `lib/layar/ayat.dart` | `LayarAyat`, bagian Ayat |
+| `lib/komponen/lembar_libur.dart` | Lembar untuk mengganti hari libur |
 
 ## Sesi yang terbuka
 
@@ -39,8 +41,22 @@ Semuanya dihitung dari data, jadi tidak ada kata yang dinyalakan satu per satu. 
 
 Surah lain ditambah di `SURAH` di `alat/menyala/susun.mjs`. Surah berikutnya tampil setelah semua kata sebelumnya menyala.
 
+## Bagian "Ayat"
+
+Satu ayat dibaca setelah latihan terakhir, sebelum "Sesi selesai", tanpa soal. Bagian ini juga bisa dibuka langsung dari Beranda.
+
+- **Ayatnya** yang paling banyak katanya dinyalakan sesi itu. Kalau sama banyak, yang terakhir. Sesi yang tidak menyalakan kata mendapat ayat yang sudah punya kata menyala, bergantian menurut urutan sesinya.
+- **Tidak ada** selama belum ada kata yang menyala, misalnya di 1.1 dan 1.2, dan di penutup tahap, karena hasil penutup sudah menampilkan ayat dan artinya.
+- **Kata menyala** yang diketuk menampilkan `isi` dan judul pelajarannya. Isinya arti dari kosakata, atau jenis katanya. Jenis yang belum diajarkan di pelajaran itu tidak disebut.
+- **Kata redup** yang diketuk menampilkan tahap yang mengajarkannya.
+- **Arti ayat** disalin `alat/menyala` dari `data/arti/arti-ayat.json` tanpa nomor catatan kaki, supaya aplikasi tidak perlu memuat arti 6.236 ayat. Sumbernya disebut di layar Sumber data.
+
+## Hari libur
+
+- Satu hari atau tanpa hari libur, bawaannya Jumat. Disimpan di [kemajuan](kemajuan.md).
+- Perubahan berlaku mulai hari ini. Hari yang sudah lewat tetap memakai hari libur yang lama.
+- Belajar di hari libur tetap dicatat. Kalau hari ini libur dan belum belajar, yang tampil kotak liburnya, mengikuti desain.
+
 ## Yang belum ada
 
-- Bagian "Ayat" di "Sesi hari ini" tampil setelah layarnya ada.
-- Hari libur selalu Jumat, karena layar untuk menggantinya belum didesain.
 - Lama sesi adalah perkiraan dari jumlah langkah dan soal, lihat `Sesi.menit`.

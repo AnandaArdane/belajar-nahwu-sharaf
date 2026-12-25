@@ -7,6 +7,7 @@ import 'package:belajar_nahwu_sharaf/komponen/kartu.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kepala_latihan.dart';
 import 'package:belajar_nahwu_sharaf/komponen/teks_arab.dart';
 import 'package:belajar_nahwu_sharaf/komponen/tooltip_istilah.dart';
+import 'package:belajar_nahwu_sharaf/layar/ayat.dart';
 import 'package:belajar_nahwu_sharaf/layar/beranda.dart';
 import 'package:belajar_nahwu_sharaf/layar/jalur.dart';
 import 'package:belajar_nahwu_sharaf/layar/pembuka.dart';
@@ -161,6 +162,11 @@ void main() {
     expect(kemajuan.pelajaran('2.3').latihan, isNull);
     await tombol(tester, 'Lanjut');
 
+    expect(find.byType(LayarAyat), findsOneWidget);
+    expect(find.text('al-Fatihah ayat 7'), findsOneWidget);
+    await tombol(tester, 'Lihat arti ayat');
+    await tombol(tester, 'Selesai');
+
     // Lima kata di al-Fatihah berawalan ال dan artinya belum diajarkan.
     expect(find.byType(LayarSelesai), findsOneWidget);
     expect(find.textContaining('5 kata baru'), findsOneWidget);
@@ -281,6 +287,10 @@ void main() {
 
   testWidgets('sesi hari ini', (tester) async {
     await bukaAplikasi(tester, await baca(tester));
+    // Bagian Ayat bisa dibuka langsung, lalu kembali ke Beranda.
+    await ketuk(tester, find.text('Ayat'));
+    expect(find.byType(LayarAyat), findsOneWidget);
+    await ketuk(tester, find.bySemanticsLabel('Tutup'));
     await expectLater(
       find.byType(MaterialApp),
       matchesGoldenFile('gambar/beranda.png'),
