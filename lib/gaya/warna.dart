@@ -31,6 +31,9 @@ abstract final class Warna {
 
   /// Latar gelap di belakang lembar.
   static const tirai = Color(0x992A0D33);
+
+  /// Bayangan di bawah kotak yang melayang.
+  static const bayangan = Color(0x592A0D33);
 }
 
 /// Warna kartu menurut jenis kata. Namanya sama dengan nilai `warna` di berkas

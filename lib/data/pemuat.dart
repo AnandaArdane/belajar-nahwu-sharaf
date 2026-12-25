@@ -34,6 +34,7 @@ class Pemuat {
     final kosakata = (await _berkas).where((b) => b.startsWith(_kosakata));
     return Materi(
       surah: await _baca('data/materi/surah.json'),
+      istilah: await _baca('data/materi/istilah.json'),
       kosakata: await Future.wait(kosakata.map(_baca)),
     );
   }

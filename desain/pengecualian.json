@@ -3,5 +3,15 @@
   "FiilJelas3": [
     { "x": 240, "y": 256, "lebar": 54, "tinggi": 84, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
     { "x": 64, "y": 436, "lebar": 254, "tinggi": 26, "alasan": "Tanwin dhammah tampak seperti dhammah di desain, dan lebar katanya menggeser sisa baris" }
+  ],
+  "TTanwin": [{ "x": 20, "y": 314, "lebar": 350, "tinggi": 21, "alasan": "Bayangan tooltip di atas kartu biru berselisih 1 tingkat warna dari 255 karena mesin gambarnya berbeda" }],
+  "THurufJar": [{ "x": 20, "y": 314, "lebar": 350, "tinggi": 21, "alasan": "Bayangan tooltip di atas kartu biru berselisih 1 tingkat warna dari 255 karena mesin gambarnya berbeda" }],
+  "TIrab": [
+    { "x": 20, "y": 314, "lebar": 350, "tinggi": 21, "alasan": "Bayangan tooltip di atas kartu biru berselisih 1 tingkat warna dari 255 karena mesin gambarnya berbeda" },
+    { "x": 20, "y": 553, "lebar": 222, "tinggi": 23, "alasan": "Alif kecil tanpa tatweel di desain, dan lebar katanya menggeser sisa baris" }
+  ],
+  "TJar": [
+    { "x": 20, "y": 314, "lebar": 350, "tinggi": 21, "alasan": "Bayangan tooltip di atas kartu biru berselisih 1 tingkat warna dari 255 karena mesin gambarnya berbeda" },
+    { "x": 20, "y": 553, "lebar": 222, "tinggi": 23, "alasan": "Alif kecil tanpa tatweel di desain, dan lebar katanya menggeser sisa baris" }
   ]
 }

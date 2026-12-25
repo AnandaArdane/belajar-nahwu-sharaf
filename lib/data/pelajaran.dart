@@ -10,17 +10,22 @@ Json periksaFormat(Json json, String nama) => json['format'] == formatData
     ? json
     : throw FormatException('$nama: format ${json['format']} tidak dikenal');
 
-/// Data bersama yang dirujuk berkas pelajaran: nama surah dan kosakata.
+/// Data bersama yang dirujuk berkas pelajaran: nama surah, istilah, dan kosakata.
 class Materi {
-  Materi({required Json surah, required Iterable<Json> kosakata})
-    : _surah = periksaFormat(surah, 'surah')['nama'],
-      _kosakata = {
-        for (final berkas in kosakata)
-          for (final Json k in periksaFormat(berkas, 'kosakata')['kata'])
-            k['id']: k,
-      };
+  Materi({
+    required Json surah,
+    required Json istilah,
+    required Iterable<Json> kosakata,
+  }) : _surah = periksaFormat(surah, 'surah')['nama'],
+       _istilah = periksaFormat(istilah, 'istilah')['istilah'],
+       _kosakata = {
+         for (final berkas in kosakata)
+           for (final Json k in periksaFormat(berkas, 'kosakata')['kata'])
+             k['id']: k,
+       };
 
   final Json _surah;
+  final Json _istilah;
   final Map<String, Json> _kosakata;
 
   String surah(String nomor) =>
@@ -28,6 +33,17 @@ class Materi {
 
   Json kosakata(String id) =>
       _kosakata[id] ?? (throw FormatException('Kosakata $id tidak ada'));
+
+  /// Ringkasan istilah, dilihat dari [pelajaran] yang sedang dibuka.
+  Istilah istilah(String id, {required String pelajaran}) =>
+      switch (_istilah[id]) {
+        {'arti': String _} && final Json json => Istilah.baca(
+          json,
+          this,
+          pelajaran: pelajaran,
+        ),
+        _ => throw FormatException('Istilah $id belum punya ringkasan'),
+      };
 }
 
 /// Kata atau frasa Arab dari ayat atau kosakata.
@@ -88,8 +104,8 @@ sealed class Visual {
 
 final _visual = <String, Visual Function(Json, Materi)>{
   'kata': (json, materi) => VisualKata(KataArab.baca(json['kata'], materi)),
-  'daftar': (json, materi) => VisualDaftar(_bacaBaris(json, materi)),
-  'banding': (json, materi) => VisualBanding(_bacaBaris(json, materi)),
+  'daftar': (json, materi) => VisualDaftar(_bacaBaris(json['baris'], materi)),
+  'banding': (json, materi) => VisualBanding(_bacaBaris(json['baris'], materi)),
   'geser': (json, materi) => VisualGeser(KataArab.baca(json['kata'], materi), [
     for (final b in json['baris']) (label: b['label'], teks: b['teks']),
   ]),
@@ -97,8 +113,8 @@ final _visual = <String, Visual Function(Json, Materi)>{
 
 typedef BarisKata = ({String? label, KataArab kata});
 
-List<BarisKata> _bacaBaris(Json json, Materi materi) => [
-  for (final b in json['baris'])
+List<BarisKata> _bacaBaris(List baris, Materi materi) => [
+  for (final b in baris)
     (label: b['label'], kata: KataArab.baca(b['kata'], materi)),
 ];
 
@@ -131,14 +147,63 @@ class VisualGeser extends Visual {
   final List<({String label, String teks})> baris;
 }
 
-/// Sepotong kalimat. [istilah] adalah id di `istilah.json` kalau potongan ini
-/// istilah yang punya ringkasan.
-typedef PotonganKalimat = ({String teks, String? istilah});
+/// Kapan sebuah istilah diajarkan, dilihat dari pelajaran yang sedang dibuka.
+enum WaktuIstilah { nanti, sekarang, sudah, dikenalkan }
+
+/// Ringkasan satu istilah di `istilah.json`.
+class Istilah {
+  const Istilah({
+    required this.nama,
+    required this.arti,
+    required this.contoh,
+    required this.tahap,
+    required this.waktu,
+  });
+
+  factory Istilah.baca(Json json, Materi materi, {required String pelajaran}) {
+    final (tahap, nomor) = _urutan(json['pelajaran']);
+    final (tahapIni, nomorIni) = _urutan(pelajaran);
+    final selisih = tahap == tahapIni ? nomor - nomorIni : tahap - tahapIni;
+    return Istilah(
+      nama: json['nama'],
+      arti: json['arti'],
+      contoh: _bacaBaris(json['contoh'], materi),
+      tahap: tahap,
+      waktu: switch (selisih) {
+        > 0 => WaktuIstilah.nanti,
+        0 => WaktuIstilah.sekarang,
+        _ when json['dikenalkan'] == true => WaktuIstilah.dikenalkan,
+        _ => WaktuIstilah.sudah,
+      },
+    );
+  }
+
+  final String nama;
+  final String arti;
+  final List<BarisKata> contoh;
+
+  /// Tahap yang mengajarkannya.
+  final int tahap;
+  final WaktuIstilah waktu;
+}
+
+/// "5.10" menjadi 5 dan 10, supaya 5.10 terhitung setelah 5.9.
+(int, int) _urutan(String pelajaran) {
+  final [tahap, nomor] = pelajaran.split('.');
+  return (int.parse(tahap), int.parse(nomor));
+}
+
+/// Sepotong kalimat. [istilah] terisi kalau potongan ini bisa diketuk.
+typedef PotonganKalimat = ({String teks, Istilah? istilah});
 
 final _tautan = RegExp(r'\{(\w+)\|([^{}]+)\}');
 
 /// Memecah "Kata ini {isim|isim}." menjadi teks biasa dan istilah.
-List<PotonganKalimat> bacaKalimat(String kalimat) {
+List<PotonganKalimat> bacaKalimat(
+  String kalimat,
+  Materi materi, {
+  required String pelajaran,
+}) {
   final hasil = <PotonganKalimat>[];
   var awal = 0;
   void teksSampai(int akhir) {
@@ -149,7 +214,10 @@ List<PotonganKalimat> bacaKalimat(String kalimat) {
 
   for (final m in _tautan.allMatches(kalimat)) {
     teksSampai(m.start);
-    hasil.add((teks: m[2]!, istilah: m[1]));
+    hasil.add((
+      teks: m[2]!,
+      istilah: materi.istilah(m[1]!, pelajaran: pelajaran),
+    ));
     awal = m.end;
   }
   teksSampai(kalimat.length);
@@ -183,7 +251,7 @@ class Pelajaran {
         for (final l in json['langkah'])
           Langkah(
             judul: l['judul'],
-            isi: bacaKalimat(l['isi']),
+            isi: bacaKalimat(l['isi'], materi, pelajaran: json['id']),
             visual: Visual.baca(l['visual'], materi),
           ),
       ],

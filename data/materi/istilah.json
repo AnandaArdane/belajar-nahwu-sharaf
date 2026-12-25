@@ -14,6 +14,7 @@
     "tanwin": {
       "nama": "Tanwin",
       "pelajaran": "1.2",
+      "dikenalkan": true,
       "arti": "Harakat rangkap di akhir kata, dibaca seperti ada bunyi n.",
       "contoh": [
         {"kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ"}, "label": "akhir -un"},

@@ -1,0 +1,22 @@
+{
+  "pelajaran": "2.3",
+  "judul": "Empat tanda isim",
+  "kaki": "Semua tanda sudah kamu lihat.",
+  "tanda": [
+    {
+      "papan": {"TTanwin": "tanwin"},
+      "kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ", "bagian": ["أَحَ", "دٌ"], "tandai": [1]},
+      "isi": "Akhirnya {tanwin|tanwin}. Bunyi -un, -an, atau -in seperti ini menandai isim."
+    },
+    {
+      "papan": {"THurufJar": "huruf jar"},
+      "kata": {"lokasi": "1:1:1", "teks": "بِسْمِ", "bagian": ["بِ", "سْمِ"], "tandai": [0]},
+      "isi": "Ada {hurufjar|huruf jar} seperti بِ atau لِ tepat di depannya? Kata sesudahnya isim."
+    },
+    {
+      "papan": {"TIrab": "I'rab", "TJar": "jar"},
+      "kata": {"lokasi": "1:2:3", "teks": "رَبِّ", "bagian": ["رَ", "بِّ"], "tandai": [1]},
+      "isi": "{irab|I'rab}nya {jar|jar}, jadi akhirnya kasrah. Pada ٱلْعَـٰلَمِينَ, tandanya huruf ya'."
+    }
+  ]
+}
