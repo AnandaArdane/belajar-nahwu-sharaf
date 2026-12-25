@@ -1,6 +1,6 @@
 # Rilis APK
 
-`.github/workflows/apk.yml` membuat APK di setiap PR dan setiap kali `main` berubah. Di `main`, perubahan yang hanya menyentuh dokumen, `alat/`, `desain/`, `kurikulum/`, atau `test/` dilewati.
+`.github/workflows/apk.yml` membuat APK di setiap PR dan setiap kali `main` berubah. Di `main`, perubahan yang hanya menyentuh dokumen, `alat/`, `desain/`, atau `test/` dilewati.
 
 | Rilis | Isi |
 | --- | --- |

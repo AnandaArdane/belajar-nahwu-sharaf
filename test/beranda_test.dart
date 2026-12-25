@@ -20,6 +20,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences_platform_interface/in_memory_shared_preferences_async.dart';
 import 'package:shared_preferences_platform_interface/shared_preferences_async_platform_interface.dart';
 
+import 'materi_uji.dart';
 import 'muat_huruf.dart';
 
 void main() {
@@ -56,13 +57,15 @@ void main() {
                 Pelajaran(
                   id: id,
                   judul: id,
+                  tujuan: id,
+                  inti: id,
                   warna: contoh.warna,
                   langkah: contoh.langkah,
                   cek: contoh.cek,
                 ),
                 const [_LatihanKosong()],
               ),
-    });
+    }, judul: judulKurikulum());
   }
 
   Future<void> selesaikan(Kemajuan kemajuan, Sesi sesi) async {

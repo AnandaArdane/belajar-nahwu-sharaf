@@ -60,6 +60,12 @@ test('contoh harus sama persis dengan ayatnya', () => {
   ditolak('2.2', (p) => { p.langkah[2].isi = 'Pada أَلْقُ, alif dan lam asli.'; }, /أَلْقُ tidak ada di data/);
 });
 
+test('halaman awal perlu tujuan dan inti', () => {
+  ditolak('2.2', (p) => { delete p.tujuan; }, /tujuan belum diisi/);
+  ditolak('2.2', (p) => { p.inti = 'Kata '.repeat(13); }, /inti: 65 huruf, batasnya 60/);
+  ditolak('2.2', (p) => { p.tujuan = 'Mengenali {isim|isim}.'; }, /tidak bisa diketuk di sini/);
+});
+
 test('contoh kurikulum yang ejaannya berbeda ditolak', () => {
   const k = salin(r.kurikulum);
   k.pelajaran[0].contoh[0].teks = 'ٱلْكِتَٰبُ';
