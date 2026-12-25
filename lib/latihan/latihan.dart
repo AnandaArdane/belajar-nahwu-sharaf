@@ -17,6 +17,10 @@ abstract class Latihan {
   /// Kata Arab soal nomor [soal], supaya soalnya dikenali di daftar tanda.
   String kataSoal(int soal);
 
+  /// Bagian di dalam soal nomor [soal] yang dihitung di garis kemajuan, misalnya
+  /// lima kata yang dipasangkan. Hanya dipakai kalau itu satu-satunya soal.
+  ({String nama, int jumlah})? hitungan(int soal) => null;
+
   /// Tampilan soal nomor [soal] di bawah baris atas, biasanya `KerangkaSoal`.
   Widget tampilkan(int soal, Giliran giliran);
 }
@@ -37,6 +41,8 @@ class Giliran {
     required this.jawab,
     required this.lanjut,
     required this.ulang,
+    required this.maju,
+    required this.catatKata,
     this.tandai,
   });
 
@@ -57,6 +63,13 @@ class Giliran {
   /// Mengerjakan soal ini lagi dari awal. Hasil yang dipakai adalah yang
   /// terakhir, tetapi soal yang pernah keliru tetap dicatat.
   final VoidCallback ulang;
+
+  /// Banyaknya bagian soal ini yang sudah selesai, lihat [Latihan.hitungan].
+  final ValueChanged<int> maju;
+
+  /// Mencatat id kosakata yang keliru di dalam soal ini, tanpa mengulang
+  /// soalnya.
+  final ValueChanged<String> catatKata;
 
   /// Untuk tombol "Tandai". Kosong kalau tidak ada tempat menyimpannya.
   final SoalDitandai? tandai;
