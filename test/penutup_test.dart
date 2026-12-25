@@ -137,7 +137,7 @@ void main() {
 
     await tester.pumpWidget(
       BelajarApp(
-        (jalur: j, surah: isi.surah, sumber: isi.sumber),
+        (jalur: j, surah: isi.surah, sumber: isi.sumber, latihan: isi.latihan),
         kemajuan,
         await DaftarTanda.buka(),
         jam: () => DateTime(2026, 12, 23, 9),

@@ -2,11 +2,14 @@ import 'package:material_ui/material_ui.dart';
 
 import '../data/kemajuan.dart';
 import '../data/pemuat.dart';
+import '../data/pilihan_latihan.dart';
 import '../data/sesi.dart';
 import '../data/tanda.dart';
 import '../komponen/menu_utama.dart';
 import 'beranda.dart';
 import 'jalur.dart';
+import 'latihan.dart';
+import 'pilih_latihan.dart';
 import 'sesi.dart';
 import 'sumber.dart';
 
@@ -70,6 +73,26 @@ class _LayarUtamaState extends State<LayarUtama> {
     ),
   );
 
+  void _latih(BahanLatihan bahan) => Navigator.push(
+    context,
+    MaterialPageRoute<void>(
+      builder: (context) => LayarLatihan(
+        [bahan.latihan],
+        tandai: Penanda(widget.tanda, AsalSoal.latihan(bahan.sesi.idLatihan)),
+        keluar: () => Navigator.pop(context),
+        teksAkhir: 'Selesai',
+        selesai: (keliru) {
+          widget.kemajuan.catatLatihanBebas(
+            bahan.sesi.idLatihan,
+            bahan.latihan.idSoal,
+            keliru,
+          );
+          Navigator.pop(context);
+        },
+      ),
+    ),
+  );
+
   void _bukaSumber() => Navigator.push(
     context,
     MaterialPageRoute<void>(
@@ -90,6 +113,8 @@ class _LayarUtamaState extends State<LayarUtama> {
         buka: _buka,
         sumber: _bukaSumber,
       ),
+      HalamanUtama.latihan: () =>
+          LayarPilihLatihan(isi.latihan, kemajuan: kemajuan, buka: _latih),
     };
     return PopScope(
       canPop: _halaman == HalamanUtama.beranda,

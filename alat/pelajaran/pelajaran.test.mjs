@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { periksaJalur, periksaKurikulum, periksaMateri, periksaPelajaran, periksaPenutup, periksaSemua } from './periksa.mjs';
+import { periksaJalur, periksaKurikulum, periksaMateri, periksaPelajaran, periksaPenutup, periksaPilihan, periksaSemua } from './periksa.mjs';
 import { tolakAkar } from './akar.mjs';
 import { Konteks } from './konteks.mjs';
 import { LATIHAN, periksaBabak } from './soal.mjs';
@@ -304,6 +304,26 @@ test('jalur belajar dicocokkan dengan kurikulum dan berkas pelajaran', () => {
   assert.match(ubah((t) => { t.length = 1; }), /pelajaran 2\.2 tidak ada di jalur/);
   assert.match(ubah((_, p) => { p['2.3.json'].latihan = []; }), /2\.3 menutup sesi/);
   assert.match(ubah((_, p) => { p['2.2.json'].latihan = p['2.3.json'].latihan; }), /latihan 2\.2 tidak akan tampil/);
+});
+
+test('pilihan latihan dicocokkan dengan latihan di pelajaran', () => {
+  const ubah = (f) => {
+    const l = salin(r.latihan);
+    const p = salin(pelajaran);
+    f(l.latihan, p['2.3.json'].latihan);
+    return periksaPilihan(l, p, r).join('\n');
+  };
+  assert.equal(ubah(() => {}), '');
+  assert.match(ubah((l) => { l.shift(); }), /ketuk-tanda di 2\.3 harus masuk satu pilihan, sekarang 0/);
+  assert.match(ubah((l) => { l.push(l[0]); }), /sekarang 2/);
+  assert.match(ubah((l) => { delete l[1].cari; }), /^$/);
+  assert.match(ubah((l) => { l[1].cari = 'huruf'; }), /buru di 2\.3 harus masuk satu pilihan/);
+  assert.match(ubah((l) => { delete l[0].kartu; }), /harus punya kartu/);
+  assert.match(ubah((l) => { l[0].tahap = 3; }), /tahapnya harus 2/);
+  assert.match(ubah((l) => { l[0].kartu.kata.teks = 'ٱلْبَيْتُ'; }), /tidak sama dengan 106:3:4/);
+  assert.match(ubah((l) => { l[0].kartu.gaya = 'hijau'; }), /hijau tidak dikenal/);
+  // Dipakai lebih dulu dari jenis yang belum punya kartu.
+  assert.match(ubah((_, x) => { x.push({ jenis: 'tashrif' }); }), /Mesin tashrif: sudah dipakai di 2\.3/);
 });
 
 test('kunci kata perbuatan di 1.5 cocok dengan jenis katanya di data', () => {

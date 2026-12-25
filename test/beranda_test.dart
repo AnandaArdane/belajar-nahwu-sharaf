@@ -376,6 +376,7 @@ void main() {
     expect(tester.widget<MenuUtama>(find.byType(MenuUtama)).halaman, [
       HalamanUtama.beranda,
       HalamanUtama.jalur,
+      HalamanUtama.latihan,
     ]);
     await tester.tap(find.text('Jalur'));
     await tester.pump();

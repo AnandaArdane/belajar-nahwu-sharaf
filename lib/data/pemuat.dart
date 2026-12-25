@@ -7,6 +7,7 @@ import '../latihan/latihan.dart';
 import 'jalur.dart';
 import 'menyala.dart';
 import 'pelajaran.dart';
+import 'pilihan_latihan.dart';
 import 'sesi.dart';
 import 'sumber.dart';
 
@@ -14,6 +15,7 @@ import 'sumber.dart';
 typedef Isi = ({
   Jalur jalur,
   List<SurahMenyala> surah,
+  List<PilihanLatihan> latihan,
   List<SumberData> sumber,
 });
 
@@ -44,17 +46,27 @@ class Pemuat {
   /// Semua yang diperlukan aplikasi.
   Future<Isi> isi() async {
     final materi = await this.materi;
+    final jalur = Jalur.baca(
+      await _baca('data/materi/jalur.json'),
+      {
+        for (final id in await daftarPelajaran())
+          id: (await pelajaran(id), await latihan(id)),
+      },
+      judul: await _judul(),
+      penutup: await penutup(),
+    );
     return (
-      jalur: Jalur.baca(
-        await _baca('data/materi/jalur.json'),
-        {
-          for (final id in await daftarPelajaran())
-            id: (await pelajaran(id), await latihan(id)),
-        },
-        judul: await _judul(),
-        penutup: await penutup(),
-      ),
+      jalur: jalur,
       surah: bacaMenyala(await _baca('data/materi/menyala.json'), materi),
+      latihan: bacaPilihanLatihan(
+        await _baca('data/materi/latihan.json'),
+        materi,
+        jalur: jalur,
+        berkas: {
+          for (final id in await daftarPelajaran())
+            id: await _baca('$_pelajaran$id.json'),
+        },
+      ),
       sumber: bacaSumber(await _baca('data/materi/sumber.json')),
     );
   }
