@@ -1,0 +1,214 @@
+name: APK
+
+# Penjelasannya di docs/rilis-apk.md.
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths-ignore:
+      - '**.md'
+      - 'alat/**'
+      - 'desain/**'
+      - 'docs/**'
+      - 'kurikulum/**'
+      - 'test/**'
+      - '.github/workflows/periksa.yml'
+  # APK uji dari PR yang belum digabung.
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: Nomor PR
+        required: true
+
+permissions:
+  contents: read
+
+# Ditulis eksplisit supaya kegagalan di tengah pipa ikut menggagalkan langkahnya.
+defaults:
+  run:
+    shell: bash
+
+concurrency:
+  group: apk-${{ github.ref }}-${{ inputs.pr }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  buat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      versi: ${{ steps.nomor.outputs.versi }}
+      build: ${{ steps.nomor.outputs.build }}
+      commit-pr: ${{ steps.pr.outputs.commit }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          # Nomor build dihitung dari seluruh riwayat.
+          fetch-depth: 0
+          filter: blob:none
+      # Hasilnya sama dengan main seandainya PR itu digabung.
+      - name: Gabungkan PR ke main
+        id: pr
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ inputs.pr }}
+        run: |
+          [[ "$PR" =~ ^[0-9]+$ ]]
+          asal=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR" --jq .head.repo.full_name)
+          if [ "$asal" != "$GITHUB_REPOSITORY" ]; then
+            echo "::error::PR dari fork tidak boleh memakai kunci."
+            exit 1
+          fi
+          git fetch origin "refs/pull/$PR/head"
+          echo "commit=$(git rev-parse FETCH_HEAD)" >> "$GITHUB_OUTPUT"
+          git -c user.name=apk -c user.email=apk@localhost merge --no-edit FETCH_HEAD
+
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
+        with:
+          flutter-version: 3.50.4
+          cache: true
+
+      - name: Nomor versi dan build
+        id: nomor
+        env:
+          PR: ${{ inputs.pr }}
+        run: |
+          versi=$(sed -n 's/^version: *\([0-9][0-9.]*\).*/\1/p' pubspec.yaml)
+          test -n "$versi"
+          echo "versi=$versi${PR:+-pr$PR}" >> "$GITHUB_OUTPUT"
+          # APK dari PR memakai nomor main, supaya APK main berikutnya tetap bisa dipasang di atasnya.
+          utama=$GITHUB_SHA
+          if [ "$GITHUB_EVENT_NAME" = pull_request ]; then utama=HEAD^1; fi
+          echo "build=$(git rev-list --count "$utama")" >> "$GITHUB_OUTPUT"
+
+      - name: Siapkan kunci
+        env:
+          KUNCI_APK: ${{ secrets.KUNCI_APK }}
+        run: |
+          if [ -z "$KUNCI_APK" ]; then
+            if [ "$GITHUB_EVENT_NAME" != pull_request ]; then
+              echo "::error::Secret KUNCI_APK belum ada. Lihat docs/rilis-apk.md."
+              exit 1
+            fi
+            echo "::warning::Tanpa KUNCI_APK, APK ini memakai kunci debug."
+            exit 0
+          fi
+          kunci=$(printf '%s' "$KUNCI_APK" | tr -d '[:space:]')
+          sandi=${kunci%%:*}
+          echo "::add-mask::$sandi"
+          (umask 077; printf '%s' "${kunci#*:}" | base64 -d > "$RUNNER_TEMP/kunci.p12")
+          echo "KUNCI_APK_BERKAS=$RUNNER_TEMP/kunci.p12" >> "$GITHUB_ENV"
+          echo "KUNCI_APK_SANDI=$sandi" >> "$GITHUB_ENV"
+
+      - run: flutter pub get --enforce-lockfile
+      - name: Buat APK
+        env:
+          VERSI: ${{ steps.nomor.outputs.versi }}
+          BUILD: ${{ steps.nomor.outputs.build }}
+        run: |
+          flutter build apk --release --no-pub \
+            --target-platform android-arm,android-arm64 \
+            --build-name "$VERSI" --build-number "$BUILD"
+          mv build/app/outputs/flutter-apk/app-release.apk belajar-nahwu-sharaf.apk
+
+      - name: Periksa tanda tangan dan nomor build
+        env:
+          BUILD: ${{ steps.nomor.outputs.build }}
+        run: |
+          alat=$(find "$ANDROID_HOME/build-tools" -mindepth 1 -maxdepth 1 | sort -V | tail -1)
+          "$alat/aapt2" dump badging belajar-nahwu-sharaf.apk > badging.txt
+          head -1 badging.txt
+          grep -q "versionCode='$BUILD'" badging.txt
+          "$alat/apksigner" verify --print-certs belajar-nahwu-sharaf.apk | tee sertifikat.txt
+          if [ -n "$KUNCI_APK_BERKAS" ]; then
+            grep -qi "SHA-256 digest: $(cat android/sidik-kunci.txt)" sertifikat.txt || {
+              echo "::error::Kunci APK berbeda dari android/sidik-kunci.txt."
+              exit 1
+            }
+          fi
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: apk
+          path: belajar-nahwu-sharaf.apk
+          if-no-files-found: error
+          retention-days: 7
+
+  rilis:
+    if: github.event_name == 'push'
+    needs: buat
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          filter: blob:none
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: apk
+      - name: Terbitkan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSI: ${{ needs.buat.outputs.versi }}
+          BUILD: ${{ needs.buat.outputs.build }}
+        run: |
+          apk=belajar-nahwu-sharaf.apk
+          printf 'Versi %s, build %s, dari commit %s.\n\nUnduh `%s` di bawah, lalu buka di ponsel Android. Pasang langsung di atas versi lama, tanpa menghapusnya.\n' \
+            "$VERSI" "$BUILD" "$GITHUB_SHA" "$apk" > catatan.md
+
+          if ! gh release view "v$VERSI" > /dev/null 2>&1; then
+            gh release create "v$VERSI" "$apk" --target "$GITHUB_SHA" --prerelease \
+              --title "Versi $VERSI" --notes-file catatan.md
+          fi
+
+          if ! gh release view terbaru > /dev/null 2>&1; then
+            gh release create terbaru "$apk" --target "$GITHUB_SHA" --prerelease \
+              --title "APK terbaru" --notes-file catatan.md
+            exit 0
+          fi
+          # Menjalankan ulang commit lama tidak boleh menimpa APK yang lebih baru.
+          if ! git merge-base --is-ancestor refs/tags/terbaru "$GITHUB_SHA"; then
+            echo "::warning::Rilis terbaru sudah lebih baru dari commit ini, jadi tidak ditimpa."
+            exit 0
+          fi
+          gh release upload terbaru "$apk" --clobber
+          gh api -X PATCH "repos/$GITHUB_REPOSITORY/git/refs/tags/terbaru" -f sha="$GITHUB_SHA" --silent
+          gh release edit terbaru --prerelease --title "APK terbaru" --notes-file catatan.md
+
+  rilis-uji:
+    if: github.event_name == 'workflow_dispatch'
+    needs: buat
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: apk
+      - name: Terbitkan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          PR: ${{ inputs.pr }}
+          VERSI: ${{ needs.buat.outputs.versi }}
+          BUILD: ${{ needs.buat.outputs.build }}
+          COMMIT_PR: ${{ needs.buat.outputs.commit-pr }}
+        run: |
+          apk=belajar-nahwu-sharaf.apk
+          printf 'APK uji dari #%s yang belum digabung, untuk dicoba di ponsel. Versi %s, build %s, dari commit %s.\n\nUnduh `%s` di bawah, lalu buka di ponsel Android.\n' \
+            "$PR" "$VERSI" "$BUILD" "$COMMIT_PR" "$apk" > catatan.md
+          if gh release view "uji-pr-$PR" > /dev/null 2>&1; then
+            gh release upload "uji-pr-$PR" "$apk" --clobber
+            gh release edit "uji-pr-$PR" --notes-file catatan.md
+          else
+            # Tagnya di main. Commit PR yang dibuat ditulis di catatan.
+            gh release create "uji-pr-$PR" "$apk" --target "$GITHUB_SHA" --prerelease \
+              --title "Uji PR $PR" --notes-file catatan.md
+          fi
