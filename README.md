@@ -28,6 +28,12 @@ flutter run
 
 Sebelum membuka PR, jalankan `dart format .`, `flutter analyze`, dan `flutter test`.
 
+Setiap PR menjalankan pemeriksaan yang sama di GitHub (`.github/workflows/periksa.yml`), ditambah `npm run periksa` dan `npm test` di setiap folder `alat/` dan perbandingan layar di `test/golden/` dengan desain. Versi Flutter-nya ditulis di berkas itu.
+
+## APK
+
+[Unduh APK terbaru](https://github.com/AnandaArdane/belajar-nahwu-sharaf/releases/tag/terbaru) untuk Android. Cara APK dibuat, ditandatangani, dan diberi nomor ada di `docs/rilis-apk.md`.
+
 Penjelasan kaidah dan arti kata di kurikulum belum diperiksa ahli.
 
 Kode berlisensi GPL-3.0 (lihat `LICENSE`). Data al-Quran mengikuti lisensi sumbernya masing-masing.
