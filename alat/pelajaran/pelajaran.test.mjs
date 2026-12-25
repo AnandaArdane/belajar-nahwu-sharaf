@@ -280,6 +280,12 @@ test('kunci kata perbuatan di 1.5 cocok dengan jenis katanya di data', () => {
   }
 });
 
+test('kunci satu keluarga kata di 1.10 cocok dengan akarnya di data', () => {
+  for (const s of pelajaran['1.10.json'].cek.soal) {
+    s.pilihan.forEach((p, i) => assert.equal(r.kata.get(p.lokasi).akar === 'ع ل م', i === s.jawab, `${s.id} ${p.teks}`));
+  }
+});
+
 test('mesin tashrif', () => {
   const babak = bacaJson('test/data/latihan/tashrif-desain.json').latihan[0];
   const periksa = (ubah, sampai = '3.7') => {

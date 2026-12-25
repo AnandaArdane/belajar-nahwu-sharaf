@@ -1,0 +1,169 @@
+{
+  "format": 1,
+  "id": "1.8",
+  "judul": "Dua kata yang berpasangan",
+  "tujuan": "Mengartikan dua kata yang bersambung menjadi satu pasangan.",
+  "inti": "Dua kata bisa bersambung tanpa kata tambahan.",
+  "warna": "netral",
+  "langkah": [
+    {
+      "judul": "Dua kata yang berpasangan",
+      "isi": "Dua kata bisa bersambung untuk menunjukkan “milik” atau “dari”, tanpa kata tambahan. بِسْمِ ٱللَّهِ berarti “dengan nama Allah”.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "1:1:1-2", "teks": "بِسْمِ ٱللَّهِ", "bagian": ["بِسْمِ", " ٱللَّهِ"], "tandai": [1]}}
+    },
+    {
+      "judul": "Baca berdua, artikan berdua",
+      "isi": "رَبّ berarti Tuhan, dan عَٰلَمِين berarti semesta alam. Kata kuning melengkapi kata sebelumnya.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "Tuhan semesta alam",
+            "kata": {"lokasi": "1:2:3-4", "teks": "رَبِّ ٱلْعَـٰلَمِينَ", "bagian": ["رَبِّ", " ٱلْعَـٰلَمِينَ"], "tandai": [1]}
+          },
+          {
+            "label": "dengan nama Tuhanmu",
+            "kata": {"lokasi": "96:1:2-3", "teks": "بِٱسْمِ رَبِّكَ", "bagian": ["بِٱسْمِ", " رَبِّكَ"], "tandai": [1]}
+          },
+          {"label": "hari pembalasan", "kata": {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ", "bagian": ["يَوْمِ", " ٱلدِّينِ"], "tandai": [1]}}
+        ]
+      }
+    },
+    {
+      "judul": "Pasangan belum menjadi kalimat",
+      "isi": "Pasangan hanya menyebut sesuatu, belum memberi beritanya. Baris kedua sudah kalimat, karena ada yang dibicarakan dan ada beritanya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "Tuhan semesta alam", "kata": {"lokasi": "1:2:3-4", "teks": "رَبِّ ٱلْعَـٰلَمِينَ"}},
+          {"label": "Allah adalah Tuhan kami", "kata": {"lokasi": "42:15:19-20", "teks": "ٱللَّهُ رَبُّنَا"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-arti",
+    "tanya": "Apa arti kata ini?",
+    "benar": "{kata} berarti {kunci}.",
+    "salah": "{pilihan} adalah {katanya}.",
+    "lulus": "Kamu mengenali artinya dua kali berturut-turut. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {"id": "cek-1", "kata": "rabb", "pilihan": ["rabbuna", "alamin", "rabb", "rabbuka"], "jawab": 2, "alasan": "Tanpa akhiran, artinya Tuhan saja."},
+      {"id": "cek-2", "kata": "alamin", "pilihan": ["alamin", "nas", "ard", "rabb"], "jawab": 0, "alasan": "Kata ini menutup al-Fatihah ayat 2."},
+      {"id": "cek-3", "kata": "ism", "pilihan": ["yawm", "ism", "rabb", "alhamd"], "jawab": 1, "alasan": "Ingat بِسْمِ ٱللَّهِ, dengan nama Allah."},
+      {"id": "cek-4", "kata": "rabb", "pilihan": ["rabbuka", "ism", "rabbuna", "rabb"], "jawab": 3, "alasan": "Tanpa akhiran, artinya Tuhan saja."},
+      {
+        "id": "cek-5",
+        "kata": "alamin",
+        "pilihan": ["rahim", "ard", "alamin", "nas"],
+        "jawab": 2,
+        "alasan": "Ingat رَبِّ ٱلْعَـٰلَمِينَ, Tuhan semesta alam."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Pasangan kata",
+    "baris": [
+      {"kata": {"kosakata": "rabb"}, "teks": "Berarti Tuhan"},
+      {"kata": {"kosakata": "alamin"}, "teks": "Berarti semesta alam"},
+      {"kata": {"lokasi": "1:2:3-4", "teks": "رَبِّ ٱلْعَـٰلَمِينَ"}, "teks": "Pasangan, berarti Tuhan semesta alam"},
+      {"kata": {"lokasi": "1:1:1-2", "teks": "بِسْمِ ٱللَّهِ"}, "teks": "Pasangan, berarti dengan nama Allah"}
+    ],
+    "isi": "Kalau dua kata berpasangan, artikan yang pertama, lalu lengkapi dengan yang kedua. Kadang terasa ada “milik” atau “dari” di antaranya.",
+    "selain": {"kata": {"lokasi": "42:15:19-20", "teks": "ٱللَّهُ رَبُّنَا"}, "teks": "Ini kalimat: Allah adalah Tuhan kami."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["alamin", "yawm", "rabb", "ism", "rabbuna"],
+          "kata": ["rabb", "ism", "alamin", "rabbuna", "yawm"],
+          "ingat": {
+            "rabb": "Tanpa akhiran, artinya Tuhan saja.",
+            "ism": "Ingat “dengan nama Allah”.",
+            "alamin": "Kata ini menutup al-Fatihah ayat 2.",
+            "rabbuna": "Akhirannya berarti kami.",
+            "yawm": "Ada di al-Fatihah ayat 4."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "1:2", "kata": ["ٱلْحَمْدُ", "لِلَّهِ", "رَبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "1:1", "kata": ["بِسْمِ", "ٱللَّهِ", "ٱلرَّحْمَـٰنِ", "ٱلرَّحِيمِ"]},
+        {"lokasi": "56:80", "kata": ["تَنزِيلٌ", "مِّن", "رَّبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "96:1", "kata": ["ٱقْرَأْ", "بِٱسْمِ", "رَبِّكَ", "ٱلَّذِى", "خَلَقَ"]},
+        {"lokasi": "42:15:19-20", "kata": ["ٱللَّهُ", "رَبُّنَا"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "1:2:3-4",
+          "pilihan": [
+            "rabbuna",
+            {"teks": "Tuhan semesta alam", "dari": ["rabb", "alamin"], "kutipan": "semesta alam"},
+            {"teks": "Tuhan manusia", "dari": ["rabb", "nas"]},
+            {"teks": "nama Tuhan", "dari": ["ism", "rabb"]}
+          ],
+          "jawab": 1,
+          "alasan": "Kata kedua melengkapi kata pertama."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "1:1:1-2",
+          "pilihan": [
+            {"teks": "dengan nama Allah", "dari": ["bi", "ism", "allah"], "kutipan": "Dengan menyebut nama Allah"},
+            {"teks": "dengan nama Tuhan", "dari": ["bi", "ism", "rabb"]},
+            {"teks": "bagi Allah", "dari": ["li", "allah"]},
+            {"teks": "dari nama Allah", "dari": ["min", "ism", "allah"]}
+          ],
+          "jawab": 0,
+          "alasan": "Nama siapa? Kata kedua melengkapinya: nama Allah."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "56:80:2-4",
+          "pilihan": [
+            {"teks": "bagi Tuhan semesta alam", "dari": ["li", "rabb", "alamin"]},
+            {"teks": "dan Tuhan semesta alam", "dari": ["wa", "rabb", "alamin"]},
+            {"teks": "di semesta alam", "dari": ["fi", "alamin"]},
+            {"teks": "dari Tuhan semesta alam", "dari": ["min", "rabb", "alamin"], "kutipan": "dari Tuhan semesta alam"}
+          ],
+          "jawab": 3,
+          "alasan": "مِنْ berarti dari, lalu disusul pasangan yang sudah kamu kenal."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "96:1:2-3",
+          "pilihan": [
+            {"teks": "dengan nama Allah", "dari": ["bi", "ism", "allah"]},
+            {"teks": "dari nama Tuhanmu", "dari": ["min", "ism", "rabbuka"]},
+            {"teks": "dengan nama Tuhanmu", "dari": ["bi", "ism", "rabbuka"], "kutipan": "dengan (menyebut) nama Tuhan-mu"},
+            {"teks": "dengan nama Tuhan kami", "dari": ["bi", "ism", "rabbuna"]}
+          ],
+          "jawab": 2,
+          "alasan": "Nama siapa? Kata kedua melengkapinya: Tuhanmu."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "42:15:19-20",
+          "pilihan": [
+            {"teks": "nama Allah", "dari": ["ism", "allah"]},
+            {"teks": "Allah adalah Tuhan kami", "dari": ["allah", "rabbuna"], "kutipan": "Allah-lah Tuhan kami"},
+            {"teks": "Tuhan semesta alam", "dari": ["rabb", "alamin"]},
+            {"teks": "Allah adalah Tuhanmu", "dari": ["allah", "rabbuka"]}
+          ],
+          "jawab": 1,
+          "alasan": "Ini bukan pasangan, tetapi kalimat. Tuhan kami adalah beritanya."
+        }
+      ]
+    }
+  ]
+}

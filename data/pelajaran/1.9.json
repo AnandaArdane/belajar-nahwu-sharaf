@@ -1,0 +1,156 @@
+{
+  "format": 1,
+  "id": "1.9",
+  "judul": "Kata sama, akhirnya berbeda",
+  "tujuan": "Mengenali kata yang sama walau harakat akhirnya berganti.",
+  "inti": "Harakat akhir bisa berganti, artinya tetap sama.",
+  "warna": "netral",
+  "langkah": [
+    {
+      "judul": "Kata sama, akhirnya berbeda",
+      "isi": "Harakat terakhir sebuah kata bisa berganti sesuai tempatnya di kalimat. Artinya tetap: ketiganya berarti Allah.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "akhirnya dhammah", "kata": {"lokasi": "42:15:19", "teks": "ٱللَّهُ", "bagian": ["ٱللَّ", "هُ"], "tandai": [1]}},
+          {"label": "akhirnya fathah", "kata": {"lokasi": "3:51:2", "teks": "ٱللَّهَ", "bagian": ["ٱللَّ", "هَ"], "tandai": [1]}},
+          {"label": "akhirnya kasrah", "kata": {"lokasi": "1:1:2", "teks": "ٱللَّهِ", "bagian": ["ٱللَّ", "هِ"], "tandai": [1]}}
+        ]
+      }
+    },
+    {
+      "judul": "Lihat di dalam kalimat",
+      "isi": "إِنَّ berarti sesungguhnya, dan رَبِّى berarti Tuhanku. Jadi artinya “sesungguhnya Allah adalah Tuhanku”.",
+      "visual": {
+        "jenis": "kata",
+        "kata": {"lokasi": "3:51:1-3", "teks": "إِنَّ ٱللَّهَ رَبِّى", "bagian": ["إِنَّ", " ٱللَّهَ", " رَبِّى"], "tandai": [1]}
+      }
+    },
+    {
+      "judul": "Alasannya belum perlu dicari",
+      "isi": "Cukup kenali bahwa ini kata yang sama. Kenapa harakatnya berganti dijelaskan di Tahap 5.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "manusia, dengan dhammah", "kata": {"lokasi": "75:10:2", "teks": "ٱلْإِنسَـٰنُ", "bagian": ["ٱلْإِنسَـٰ", "نُ"], "tandai": [1]}},
+          {"label": "manusia, dengan fathah", "kata": {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْإِنسَـٰ", "نَ"], "tandai": [1]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-arti",
+    "tanya": "Apa arti kata ini?",
+    "benar": "{kata} berarti {kunci}.",
+    "salah": "{pilihan} adalah {katanya}.",
+    "lulus": "Kamu mengenali artinya dua kali berturut-turut. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {"id": "cek-1", "kata": "inna", "pilihan": ["rabbi", "min", "inna", "la"], "jawab": 2, "alasan": "Kata ini sering membuka kalimat."},
+      {"id": "cek-2", "kata": "rabbi", "pilihan": ["rabbi", "rabbuna", "rabb", "rabbuka"], "jawab": 0, "alasan": "Akhirannya berarti -ku."},
+      {"id": "cek-3", "kata": "rabbuna", "pilihan": ["rabbuka", "rabbi", "allah", "rabbuna"], "jawab": 3, "alasan": "Akhirannya berarti kami."},
+      {"id": "cek-4", "kata": "inna", "pilihan": ["ila", "inna", "fi", "rabbi"], "jawab": 1, "alasan": "Ingat إِنَّ ٱللَّهَ, sesungguhnya Allah."},
+      {"id": "cek-5", "kata": "rabbi", "pilihan": ["rabbuka", "rabb", "rabbi", "rabbuna"], "jawab": 2, "alasan": "Akhirannya berarti -ku."},
+      {"id": "cek-6", "kata": "rabbuka", "pilihan": ["rabbuka", "rabbuna", "rabbi", "rabb"], "jawab": 0, "alasan": "Akhirannya berarti -mu."}
+    ]
+  },
+  "ringkasan": {
+    "judul": "Akhirnya berganti, artinya tetap",
+    "baris": [
+      {"kata": {"lokasi": "42:15:19", "teks": "ٱللَّهُ", "bagian": ["ٱللَّ", "هُ"], "tandai": [1]}, "teks": "Berarti Allah, akhirnya dhammah"},
+      {"kata": {"lokasi": "3:51:2", "teks": "ٱللَّهَ", "bagian": ["ٱللَّ", "هَ"], "tandai": [1]}, "teks": "Berarti Allah, akhirnya fathah"},
+      {"kata": {"lokasi": "1:1:2", "teks": "ٱللَّهِ", "bagian": ["ٱللَّ", "هِ"], "tandai": [1]}, "teks": "Berarti Allah, akhirnya kasrah"},
+      {"kata": {"kosakata": "inna"}, "teks": "Kata baru, berarti sesungguhnya"}
+    ],
+    "isi": "Kalau hanya harakat terakhirnya yang berbeda, artikan sebagai kata yang sama. Alasannya ada di Tahap 5.",
+    "selain": {"kata": {"kosakata": "rabbi"}, "teks": "Akhirannya yang berbeda, berarti Tuhanku."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["rabbi", "inna", "rabbuka", "rabb", "rabbuna"],
+          "kata": ["rabbuna", "rabb", "inna", "rabbi", "rabbuka"],
+          "ingat": {
+            "rabbuna": "Akhirannya berarti kami.",
+            "rabb": "Tanpa akhiran, artinya Tuhan saja.",
+            "inna": "Kata ini sering membuka kalimat.",
+            "rabbi": "Akhirannya berarti -ku.",
+            "rabbuka": "Akhirannya berarti -mu."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "3:51:1-3", "kata": ["إِنَّ", "ٱللَّهَ", "رَبِّى"]},
+        {"lokasi": "43:14", "kata": ["وَإِنَّآ", "إِلَىٰ", "رَبِّنَا", "لَمُنقَلِبُونَ"]},
+        {"lokasi": "87:1:1-3", "kata": ["سَبِّحِ", "ٱسْمَ", "رَبِّكَ"]},
+        {"lokasi": "75:10:1-2", "kata": ["يَقُولُ", "ٱلْإِنسَـٰنُ"]},
+        {"lokasi": "37:99", "kata": ["وَقَالَ", "إِنِّى", "ذَاهِبٌ", "إِلَىٰ", "رَبِّى", "سَيَهْدِينِ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "3:51:1-2",
+          "pilihan": [
+            {"teks": "dari Allah", "dari": ["min", "allah"]},
+            {"teks": "sesungguhnya Allah", "dari": ["inna", "allah"], "kutipan": "Sesungguhnya Allah"},
+            {"teks": "bagi Allah", "dari": ["li", "allah"]},
+            {"teks": "sesungguhnya Tuhanku", "dari": ["inna", "rabbi"]}
+          ],
+          "jawab": 1,
+          "alasan": "Akhirnya fathah, tetapi tetap nama Allah."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "43:14:2-3",
+          "pilihan": [
+            {"teks": "kepada Tuhanku", "dari": ["ila", "rabbi"]},
+            {"teks": "dari Tuhan kami", "dari": ["min", "rabbuna"]},
+            {"teks": "kepada Tuhanmu", "dari": ["ila", "rabbuka"]},
+            {"teks": "kepada Tuhan kami", "dari": ["ila", "rabbuna"], "kutipan": "kepada Tuhan kami"}
+          ],
+          "jawab": 3,
+          "alasan": "Harakat ba berganti kasrah, tetapi akhirannya tetap berarti kami."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "87:1:2-3",
+          "pilihan": [
+            {"teks": "nama Tuhanmu", "dari": ["ism", "rabbuka"], "kutipan": "nama Tuhan-mu"},
+            {"teks": "nama Tuhanku", "dari": ["ism", "rabbi"]},
+            {"teks": "nama Allah", "dari": ["ism", "allah"]},
+            {"teks": "hari Tuhanmu", "dari": ["yawm", "rabbuka"]}
+          ],
+          "jawab": 0,
+          "alasan": "Harakat kedua kata berganti, tetapi artinya tetap."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "75:10:2",
+          "pilihan": ["ard", "rabb", "insan", "inna"],
+          "jawab": 2,
+          "alasan": "Di surah ar-Rahman ayat 3 akhirnya fathah, dan artinya sama."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "37:99:4-5",
+          "pilihan": [
+            {"teks": "sesungguhnya Tuhanku", "dari": ["inna", "rabbi"]},
+            {"teks": "kepada Tuhanku", "dari": ["ila", "rabbi"], "kutipan": "kepada Tuhan-ku"},
+            {"teks": "kepada Tuhan kami", "dari": ["ila", "rabbuna"]},
+            {"teks": "dari Tuhanku", "dari": ["min", "rabbi"]}
+          ],
+          "jawab": 1,
+          "alasan": "Akhirannya berarti -ku."
+        }
+      ]
+    }
+  ]
+}
