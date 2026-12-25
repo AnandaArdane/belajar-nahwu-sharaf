@@ -1,4 +1,5 @@
 import '../gaya/warna.dart';
+import 'cek_paham.dart';
 
 /// Versi format berkas di `data/`. Sama dengan `FORMAT` di `alat/pelajaran/konteks.mjs`.
 const formatData = 1;
@@ -171,6 +172,7 @@ class Pelajaran {
     required this.judul,
     required this.warna,
     required this.langkah,
+    required this.cek,
   });
 
   factory Pelajaran.baca(Json json, Materi materi) {
@@ -187,6 +189,7 @@ class Pelajaran {
             visual: Visual.baca(l['visual'], materi),
           ),
       ],
+      cek: CekPaham.baca(json['cek'], materi),
     );
   }
 
@@ -194,4 +197,5 @@ class Pelajaran {
   final String judul;
   final JenisKartu warna;
   final List<Langkah> langkah;
+  final CekPaham cek;
 }
