@@ -15,7 +15,7 @@
     },
     { "jenis": "buru", "cari": "fiil", "tahap": 3, "judul": "Berburu fi'il", "isi": "Ketuk semua yang dicari" },
     { "jenis": "tashrif", "tahap": 3, "judul": "Mesin tashrif", "isi": "Ganti pelaku, ganti bentuk" },
-    { "tahap": 4, "judul": "Detektif akar", "isi": "Temukan tiga huruf asal" },
+    { "jenis": "akar", "tahap": 4, "judul": "Detektif akar", "isi": "Temukan tiga huruf asal" },
     { "jenis": "pilah", "tahap": 4, "judul": "Pilah kata", "isi": "Isim, fi'il, atau huruf?" },
     { "tahap": 6, "judul": "Kembar beda", "isi": "Mirip, tapi maknanya lain" },
     { "tahap": 6, "judul": "Kenapa harakatnya?", "isi": "Cari alasan harakat akhir" }
