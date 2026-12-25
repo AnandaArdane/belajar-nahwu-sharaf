@@ -29,6 +29,9 @@ class LatihanArtiAyat extends Latihan {
   List<String> get idSoal => [for (final s in _soal) s.id];
 
   @override
+  String kataSoal(int soal) => _soal[soal].kata;
+
+  @override
   Widget tampilkan(int soal, Giliran giliran) {
     final s = _soal[soal];
     return SoalBeruntun(
@@ -45,6 +48,7 @@ class LatihanArtiAyat extends Latihan {
 class _Soal {
   const _Soal({
     required this.id,
+    required this.kata,
     required this.ayat,
     required this.nyala,
     required this.pilihan,
@@ -75,24 +79,29 @@ class _Soal {
             : p['teks'] as String,
     ];
     final int kunci = json['jawab'];
+    // Tanda waqaf ikut di kata sebelumnya, dipisah spasi.
+    final kata = a.kata
+        .sublist(dari, sampai + 1)
+        .map((k) => k.split(' ').first)
+        .join(' ');
     return _Soal(
       id: json['id'],
+      kata: kata,
       ayat: a,
       nyala: (dari: dari, sampai: sampai),
       pilihan: pilihan,
       kunci: kunci,
       penjelasan: isiKalimat('$benar ${json['alasan']}', {
-        // Tanda waqaf ikut di kata sebelumnya, dipisah spasi.
-        'kata': a.kata
-            .sublist(dari, sampai + 1)
-            .map((k) => k.split(' ').first)
-            .join(' '),
+        'kata': kata,
         'kunci': pilihan[kunci],
       }),
     );
   }
 
   final String id;
+
+  /// Kata yang menyala.
+  final String kata;
   final Ayat ayat;
   final ({int dari, int sampai}) nyala;
   final List<String> pilihan;

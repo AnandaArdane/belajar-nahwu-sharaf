@@ -9,12 +9,14 @@ import 'menyala.dart';
 import 'pelajaran.dart';
 import 'pilihan_latihan.dart';
 import 'sesi.dart';
+import 'sumber.dart';
 
 /// Isi aplikasi dari folder `data/`.
 typedef Isi = ({
   Jalur jalur,
   List<SurahMenyala> surah,
   List<PilihanLatihan> latihan,
+  List<SumberData> sumber,
 });
 
 /// Membaca berkas `data/` yang ikut di dalam aplikasi. Berkas baru di folder
@@ -65,6 +67,7 @@ class Pemuat {
             id: await _baca('$_pelajaran$id.json'),
         },
       ),
+      sumber: bacaSumber(await _baca('data/materi/sumber.json')),
     );
   }
 

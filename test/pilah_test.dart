@@ -16,6 +16,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'materi_uji.dart';
 import 'muat_huruf.dart';
+import 'tanda_uji.dart';
 
 // Isi papan Pilah di desain. Alasan soal keduanya memakai istilah Tahap 5.
 const _desain = 'test/data/latihan/pilah-desain.json';
@@ -27,6 +28,7 @@ const _nama = {'isim': 'Isim', 'fiil': "Fi'il", 'huruf': 'Huruf'};
 
 void main() {
   setUpAll(muatHuruf);
+  setUp(siapkanTanda);
 
   final pemuat = Pemuat(rootBundle);
 
@@ -56,7 +58,7 @@ void main() {
           key: UniqueKey(),
           keluar: () {},
           selesai: selesai ?? (_) {},
-          tandai: (_) {},
+          tandai: penandaUji,
           teksAkhir: 'Lihat hasilnya',
         ),
       ),

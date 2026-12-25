@@ -4,12 +4,14 @@ import '../data/kemajuan.dart';
 import '../data/pemuat.dart';
 import '../data/pilihan_latihan.dart';
 import '../data/sesi.dart';
+import '../data/tanda.dart';
 import '../komponen/menu_utama.dart';
 import 'beranda.dart';
 import 'jalur.dart';
 import 'latihan.dart';
 import 'pilih_latihan.dart';
 import 'sesi.dart';
+import 'sumber.dart';
 
 /// Halaman dengan menu di bawahnya.
 class LayarUtama extends StatefulWidget {
@@ -17,11 +19,13 @@ class LayarUtama extends StatefulWidget {
     this.isi, {
     super.key,
     required this.kemajuan,
+    required this.tanda,
     required this.jam,
   });
 
   final Isi isi;
   final Kemajuan kemajuan;
+  final DaftarTanda tanda;
   final DateTime Function() jam;
 
   @override
@@ -58,6 +62,7 @@ class _LayarUtamaState extends State<LayarUtama> {
           _ => null,
         },
         kemajuan: widget.kemajuan,
+        tanda: widget.tanda,
         keluar: () => Navigator.pop(context),
         selesai: () {
           // Tahap berikutnya dibuka dari jalur.
@@ -73,6 +78,7 @@ class _LayarUtamaState extends State<LayarUtama> {
     MaterialPageRoute<void>(
       builder: (context) => LayarLatihan(
         [bahan.latihan],
+        tandai: Penanda(widget.tanda, AsalSoal.latihan(bahan.sesi.idLatihan)),
         keluar: () => Navigator.pop(context),
         teksAkhir: 'Selesai',
         selesai: (keliru) {
@@ -87,6 +93,13 @@ class _LayarUtamaState extends State<LayarUtama> {
     ),
   );
 
+  void _bukaSumber() => Navigator.push(
+    context,
+    MaterialPageRoute<void>(
+      builder: (context) => LayarSumber(widget.isi.sumber, tanda: widget.tanda),
+    ),
+  );
+
   @override
   Widget build(BuildContext context) {
     final LayarUtama(:isi, :kemajuan, :jam) = widget;
@@ -94,8 +107,12 @@ class _LayarUtamaState extends State<LayarUtama> {
     final halaman = <HalamanUtama, Widget Function()>{
       HalamanUtama.beranda: () =>
           LayarBeranda(isi, kemajuan: kemajuan, hariIni: jam(), buka: _buka),
-      HalamanUtama.jalur: () =>
-          LayarJalur(isi.jalur, kemajuan: kemajuan, buka: _buka),
+      HalamanUtama.jalur: () => LayarJalur(
+        isi.jalur,
+        kemajuan: kemajuan,
+        buka: _buka,
+        sumber: _bukaSumber,
+      ),
       HalamanUtama.latihan: () =>
           LayarPilihLatihan(isi.latihan, kemajuan: kemajuan, buka: _latih),
     };

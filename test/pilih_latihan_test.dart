@@ -7,6 +7,7 @@ import 'package:belajar_nahwu_sharaf/data/pelajaran.dart';
 import 'package:belajar_nahwu_sharaf/data/pemuat.dart';
 import 'package:belajar_nahwu_sharaf/data/pilihan_latihan.dart';
 import 'package:belajar_nahwu_sharaf/data/sesi.dart';
+import 'package:belajar_nahwu_sharaf/data/tanda.dart';
 import 'package:belajar_nahwu_sharaf/gaya/tema.dart';
 import 'package:belajar_nahwu_sharaf/komponen/menu_utama.dart';
 import 'package:belajar_nahwu_sharaf/komponen/teks_arab.dart';
@@ -216,7 +217,10 @@ void main() {
     DateTime jam() => DateTime(2026, 12, 23, 9);
     final kemajuan = await Kemajuan.buka(null, jam);
     await luluskan(kemajuan, isi.jalur.sesi);
-    await tampilkan(tester, BelajarApp(isi, kemajuan, jam: jam));
+    await tampilkan(
+      tester,
+      BelajarApp(isi, kemajuan, await DaftarTanda.buka(), jam: jam),
+    );
     await tester.tap(find.text('Latihan').last);
     await tester.pumpAndSettle();
     await tester.tap(find.text('Buru isim bertanda'));
@@ -238,6 +242,7 @@ void main() {
     // Kata kedua bukan isim bertanda, jadi soalnya diulang sekali.
     await ketuk(find.byType(TeksArab).at(1));
     await buru();
+    expect(find.text('Tandai'), findsOneWidget);
     await ketuk(find.text('Lanjut'));
     await buru();
     await ketuk(find.text('Selesai'));

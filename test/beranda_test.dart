@@ -6,6 +6,7 @@ import 'package:belajar_nahwu_sharaf/data/menyala.dart';
 import 'package:belajar_nahwu_sharaf/data/pelajaran.dart';
 import 'package:belajar_nahwu_sharaf/data/pemuat.dart';
 import 'package:belajar_nahwu_sharaf/data/sesi.dart';
+import 'package:belajar_nahwu_sharaf/data/tanda.dart';
 import 'package:belajar_nahwu_sharaf/gaya/tema.dart';
 import 'package:belajar_nahwu_sharaf/komponen/menu_utama.dart';
 import 'package:belajar_nahwu_sharaf/komponen/pekan_ini.dart';
@@ -359,7 +360,12 @@ void main() {
   testWidgets('menu hanya berisi halaman yang sudah ada', (tester) async {
     await tampilkan(
       tester,
-      LayarUtama(isi, kemajuan: await Kemajuan.buka(), jam: () => rabu),
+      LayarUtama(
+        isi,
+        kemajuan: await Kemajuan.buka(),
+        tanda: await DaftarTanda.buka(),
+        jam: () => rabu,
+      ),
     );
     expect(tester.widget<MenuUtama>(find.byType(MenuUtama)).halaman, [
       HalamanUtama.beranda,
@@ -381,6 +387,9 @@ class _LatihanKosong extends Latihan {
 
   @override
   List<String> get idSoal => const [];
+
+  @override
+  String kataSoal(int soal) => '';
 
   @override
   Widget tampilkan(int soal, Giliran giliran) => const SizedBox();
