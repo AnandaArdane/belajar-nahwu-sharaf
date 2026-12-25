@@ -1,0 +1,190 @@
+{
+  "format": 1,
+  "id": "1.10",
+  "judul": "Satu keluarga kata",
+  "tujuan": "Mengenali kata yang sekeluarga dari huruf intinya.",
+  "inti": "Kata yang berbagi huruf inti biasanya berkerabat arti.",
+  "warna": "netral",
+  "langkah": [
+    {
+      "judul": "Satu keluarga kata",
+      "isi": "Kata yang berbagi huruf inti biasanya berkerabat arti. Ketiganya punya huruf inti ع ل م.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "ilmu", "kata": {"kosakata": "ilm", "bagian": ["عِ", "لْم"], "tandai": [0, 1]}},
+          {"label": "mengetahui", "kata": {"kosakata": "yalamu", "bagian": ["يَ", "عْلَمُ"], "tandai": [1]}},
+          {"label": "yang mengetahui", "kata": {"kosakata": "alim", "bagian": ["عَٰ", "لِم"], "tandai": [0, 1]}}
+        ]
+      }
+    },
+    {
+      "judul": "Keluarga yang sudah kamu kenal",
+      "isi": "Dua sifat Allah ini berbagi huruf inti ر ح م. Artinya berdekatan, dan keduanya kamu baca di basmalah.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [{"label": "Maha Pemurah", "kata": {"kosakata": "rahman"}}, {"label": "Maha Penyayang", "kata": {"kosakata": "rahim"}}]
+      }
+    },
+    {
+      "judul": "Mirip bunyi belum tentu sekeluarga",
+      "isi": "قَلْب berarti hati, sedangkan كَلْب berarti anjing. Huruf pertamanya berbeda, jadi keduanya bukan satu keluarga.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "hati", "kata": {"kosakata": "qalb", "bagian": ["قَ", "لْب"], "tandai": [0]}},
+          {"label": "anjing", "kata": {"kosakata": "kalb", "bagian": ["كَ", "لْب"], "tandai": [0]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana keluarga kata ilmu?",
+    "rujukan": "Kolom akar di data/olahan/kata.tsv: kuncinya ع ل م, pengecohnya akar lain",
+    "benar": "{kunci} punya huruf inti ع ل م.",
+    "salah": "{pilihan} punya huruf inti lain.",
+    "lulus": "Kamu mengenali satu keluarga kata dua kali berturut-turut. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "alasan": "بِٱلْقَلَمِ berarti dengan pena. Huruf intinya berbeda."},
+          {"lokasi": "75:10:1", "teks": "يَقُولُ", "alasan": "يَقُولُ berarti berkata. Huruf intinya berbeda."},
+          {"lokasi": "100:9:2", "teks": "يَعْلَمُ"},
+          {"lokasi": "2:2:2", "teks": "ٱلْكِتَـٰبُ", "alasan": "ٱلْكِتَـٰبُ berarti kitab. Huruf intinya berbeda."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya mengetahui."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "59:22:8", "teks": "عَـٰلِمُ"},
+          {"lokasi": "7:176:13", "teks": "ٱلْكَلْبِ", "alasan": "ٱلْكَلْبِ berarti anjing. Huruf intinya berbeda."},
+          {"lokasi": "26:117:1", "teks": "قَالَ", "alasan": "قَالَ berarti berkata. Huruf intinya berbeda."},
+          {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ", "alasan": "ٱلرَّحِيمِ berarti Maha Penyayang. Huruf intinya berbeda."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya yang mengetahui."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "55:3:1", "teks": "خَلَقَ", "alasan": "خَلَقَ berarti menciptakan. Huruf intinya berbeda."},
+          {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ", "alasan": "ٱلْحَمْدُ berarti segala puji. Huruf intinya berbeda."},
+          {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "alasan": "بِٱلْقَلَمِ berarti dengan pena. Huruf intinya berbeda."},
+          {"lokasi": "67:26:3", "teks": "ٱلْعِلْمُ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya ilmu."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "26:117:1", "teks": "قَالَ", "alasan": "قَالَ berarti berkata. Huruf intinya berbeda."},
+          {"lokasi": "23:92:1", "teks": "عَـٰلِمِ"},
+          {"lokasi": "26:89:5", "teks": "بِقَلْبٍ", "alasan": "بِقَلْبٍ berarti dengan hati. Huruf intinya berbeda."},
+          {"lokasi": "1:4:2", "teks": "يَوْمِ", "alasan": "يَوْمِ berarti hari. Huruf intinya berbeda."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya yang mengetahui."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "75:10:1", "teks": "يَقُولُ", "alasan": "يَقُولُ berarti berkata. Huruf intinya berbeda."},
+          {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ", "alasan": "ٱلرَّحِيمِ berarti Maha Penyayang. Huruf intinya berbeda."},
+          {"lokasi": "16:19:2", "teks": "يَعْلَمُ"},
+          {"lokasi": "7:176:13", "teks": "ٱلْكَلْبِ", "alasan": "ٱلْكَلْبِ berarti anjing. Huruf intinya berbeda."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya mengetahui."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Satu keluarga, huruf intinya sama",
+    "baris": [
+      {"kata": {"kosakata": "ilm"}, "teks": "Berarti ilmu"},
+      {"kata": {"kosakata": "yalamu"}, "teks": "Berarti mengetahui"},
+      {"kata": {"kosakata": "alim"}, "teks": "Berarti yang mengetahui"},
+      {"kata": {"kosakata": "qalb"}, "teks": "Keluarga lain, berarti hati"}
+    ],
+    "isi": "Cari huruf yang sama di setiap kata, dengan urutan yang sama. Huruf lain di depan, tengah, atau belakang bisa berbeda.",
+    "selain": {"kata": {"kosakata": "kalb"}, "teks": "Mirip bunyinya dengan hati, artinya anjing."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["alim", "qalb", "yalamu", "kalb", "ilm"],
+          "kata": ["ilm", "kalb", "alim", "yalamu", "qalb"],
+          "ingat": {
+            "ilm": "Bunyinya dekat dengan kata ilmu.",
+            "kalb": "Diawali kaf, bukan qaf.",
+            "alim": "Kata ini menamai yang punya ilmu.",
+            "yalamu": "Kata ini menceritakan perbuatan.",
+            "qalb": "Diawali qaf. Ingat kata kalbu."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "16:19:1-4", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "مَا", "تُسِرُّونَ"]},
+        {"lokasi": "64:18", "kata": ["عَـٰلِمُ", "ٱلْغَيْبِ", "وَٱلشَّهَـٰدَةِ", "ٱلْعَزِيزُ", "ٱلْحَكِيمُ"]},
+        {"lokasi": "67:26:3-5", "kata": ["ٱلْعِلْمُ", "عِندَ", "ٱللَّهِ"]},
+        {"lokasi": "26:89", "kata": ["إِلَّا", "مَنْ", "أَتَى", "ٱللَّهَ", "بِقَلْبٍ", "سَلِيمٍ"]},
+        {"lokasi": "7:176:12-13", "kata": ["كَمَثَلِ", "ٱلْكَلْبِ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "16:19:1-2",
+          "pilihan": [
+            {"teks": "dan Allah berkata", "dari": ["wa", "allah", "yaqulu"]},
+            {"teks": "dan Allah menciptakan", "dari": ["wa", "allah", "khalaqa"]},
+            {"teks": "dan Allah mengetahui", "dari": ["wa", "allah", "yalamu"], "kutipan": "Dan Allah mengetahui"},
+            {"teks": "bagi Allah, ilmu", "dari": ["li", "allah", "ilm"]}
+          ],
+          "jawab": 2,
+          "alasan": "Huruf intinya ع ل م, dan kata ini menceritakan perbuatan."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "64:18:1",
+          "pilihan": ["alim", "kitab", "rahim", "kalb"],
+          "jawab": 0,
+          "alasan": "Huruf intinya ع ل م, sekeluarga dengan ilmu."
+        },
+        {"id": "ayat-3", "nyala": "67:26:3", "pilihan": ["qalam", "ilm", "qalb", "alhamd"], "jawab": 1, "alasan": "Huruf intinya ع ل م."},
+        {
+          "id": "ayat-4",
+          "nyala": "26:89:5",
+          "pilihan": [
+            {"teks": "dengan pena", "dari": ["bi", "qalam"]},
+            {"teks": "dengan ilmu", "dari": ["bi", "ilm"]},
+            {"teks": "dari hati", "dari": ["min", "qalb"]},
+            {"teks": "dengan hati", "dari": ["bi", "qalb"], "kutipan": "dengan hati"}
+          ],
+          "jawab": 3,
+          "alasan": "Setelah بِـ, katanya diawali qaf, jadi artinya hati."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "7:176:13",
+          "pilihan": ["qalb", "ilm", "kalb", "qalam"],
+          "jawab": 2,
+          "alasan": "Setelah ال, katanya diawali kaf, jadi artinya anjing."
+        }
+      ]
+    }
+  ]
+}
