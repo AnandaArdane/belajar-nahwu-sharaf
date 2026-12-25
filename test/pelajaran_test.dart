@@ -52,7 +52,13 @@ void main() {
       for (final String id in soal['kata']) {
         final kata = materi.kosakata(id);
         await ketuk(tester, find.text(kata['ar']).first);
-        await ketuk(tester, find.text(kata['arti'][0]['arti']).first);
+        // Dengan huruf besar, setiap kata di artinya mendapat baris sendiri.
+        final arti = find.byWidgetPredicate(
+          (w) =>
+              w is Text &&
+              w.data?.replaceAll('\n', ' ') == kata['arti'][0]['arti'],
+        );
+        await ketuk(tester, arti.first);
       }
     },
     'arti-ayat': jawab,
