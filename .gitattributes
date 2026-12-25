@@ -1,2 +1,4 @@
 # Berkas sumber harus tersimpan persis seperti aslinya, tanpa konversi akhir baris.
 data/sumber/** -text
+# Tabel olahan dibuat ulang oleh alat/kata, jadi bedanya tidak perlu tampil baris per baris.
+data/olahan/*.tsv text eol=lf -diff linguist-generated

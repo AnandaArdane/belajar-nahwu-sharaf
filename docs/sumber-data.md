@@ -11,6 +11,8 @@ Arti per kata dari pihak lain belum dipakai karena sumber dan lisensinya belum j
 
 Berkas asli yang sudah diunduh ada di [`data/sumber`](../data/sumber/README.md), lengkap dengan versi, lisensi, dan cara memeriksa keutuhannya.
 
+Tabel kata yang disusun dari teks Tanzil dan data morfologi ada di [`data/olahan`](../data/olahan/README.md). Isi pelajaran dan soal mengambil teks, jenis, akar, dan bentuk kata dari sana.
+
 Arti ayat yang siap dipakai aplikasi ada di [`data/arti`](../data/arti/README.md).
 
 Arti kata yang diajarkan, beserta rujukannya ke arti ayat, ada di [`data/kosakata`](../data/kosakata/README.md).
