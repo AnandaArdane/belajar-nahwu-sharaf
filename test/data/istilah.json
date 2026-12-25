@@ -1,0 +1,22 @@
+{
+  "fiil": {
+    "nama": "Fi'il",
+    "pelajaran": "3.1",
+    "arti": "Kata yang menceritakan perbuatan atau kejadian.",
+    "contoh": [
+      {"kata": {"lokasi": "2:29:3", "teks": "خَلَقَ"}},
+      {"kata": {"lokasi": "2:77:5", "teks": "يَعْلَمُ"}},
+      {"kata": {"lokasi": "17:14:1", "teks": "ٱقْرَأْ"}}
+    ]
+  },
+  "huruf": {
+    "nama": "Huruf",
+    "pelajaran": "4.1",
+    "arti": "Kata kecil penghubung. Artinya baru lengkap bersama kata lain.",
+    "contoh": [
+      {"label": "dari", "kata": {"kosakata": "min"}},
+      {"label": "di", "kata": {"kosakata": "fi"}},
+      {"label": "ke", "kata": {"kosakata": "ila"}}
+    ]
+  }
+}

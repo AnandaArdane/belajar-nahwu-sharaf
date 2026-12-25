@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../data/pelajaran.dart';
 import '../gaya/huruf.dart';
 import '../gaya/warna.dart';
 import 'ikon.dart';
@@ -12,10 +13,19 @@ class UmpanBalik extends StatelessWidget {
     required this.judul,
     required this.isi,
     this.tandai,
-  });
+  }) : kalimat = null;
+
+  /// Penjelasan yang istilahnya bisa diketuk.
+  const UmpanBalik.berIstilah({
+    super.key,
+    required this.judul,
+    required List<PotonganKalimat> this.kalimat,
+    this.tandai,
+  }) : isi = '';
 
   final String judul;
   final String isi;
+  final List<PotonganKalimat>? kalimat;
 
   /// Menandai soal yang meragukan. Tombolnya hanya ada kalau ini diisi.
   final VoidCallback? tandai;
@@ -37,7 +47,11 @@ class UmpanBalik extends StatelessWidget {
                   child: Text(judul, style: Huruf.judulKecil),
                 ),
                 const SizedBox(height: 4),
-                Kalimat([(teks: isi, istilah: null)], gaya: Huruf.isi),
+                Kalimat(
+                  kalimat ?? [(teks: isi, istilah: null)],
+                  gaya: Huruf.isi,
+                  jarakTooltip: 6,
+                ),
               ],
             ),
           ),

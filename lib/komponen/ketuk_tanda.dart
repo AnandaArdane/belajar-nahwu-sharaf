@@ -61,26 +61,31 @@ class _KetukTandaState extends State<KetukTanda> {
     _keliru |= _tanda.isNotEmpty;
   });
 
-  (String, String) get _umpan {
-    final KetukTanda(:latihan, :soal) = widget;
+  UmpanBalik get _umpan {
+    final KetukTanda(:latihan, :soal, :tandai) = widget;
     if (_beres) {
-      return (_tanda.isEmpty ? 'Benar, tidak ada' : 'Benar', soal.alasan);
+      return UmpanBalik.berIstilah(
+        judul: _tanda.isEmpty ? 'Benar, tidak ada' : 'Benar',
+        kalimat: soal.alasan,
+        tandai: tandai,
+      );
     }
-    if (_tidakAda) return ('Masih ada tandanya', latihan.terlewat);
+    if (_tidakAda) {
+      return UmpanBalik(judul: 'Masih ada tandanya', isi: latihan.terlewat);
+    }
     return switch (_terakhirDiketuk) {
-      null => ('Di mana tandanya?', latihan.petunjuk),
-      final i when _tanda.containsKey(i) => (
-        'Benar, masih ada lagi',
-        'Cari satu tanda lagi di kata ini.',
+      null => UmpanBalik(judul: 'Di mana tandanya?', isi: latihan.petunjuk),
+      final i when _tanda.containsKey(i) => const UmpanBalik(
+        judul: 'Benar, masih ada lagi',
+        isi: 'Cari satu tanda lagi di kata ini.',
       ),
-      _ => ('Bukan di situ', latihan.bukan),
+      _ => UmpanBalik(judul: 'Bukan di situ', isi: latihan.bukan),
     };
   }
 
   @override
   Widget build(BuildContext context) {
     final KetukTanda(:latihan, :soal, :terakhir, :selesai) = widget;
-    final (judul, isi) = _umpan;
     return KerangkaSoal(
       judul: latihan.judul,
       isi: _KartuPotongan(
@@ -88,11 +93,7 @@ class _KetukTandaState extends State<KetukTanda> {
         diketuk: _diketuk,
         ketuk: _beres ? null : _ketuk,
       ),
-      umpan: UmpanBalik(
-        judul: judul,
-        isi: isi,
-        tandai: _beres ? widget.tandai : null,
-      ),
+      umpan: _umpan,
       tombol: _beres
           ? Tombol(
               terakhir && !_keliru ? 'Lanjut' : 'Kata berikutnya',

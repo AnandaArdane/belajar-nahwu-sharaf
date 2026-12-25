@@ -1,0 +1,8 @@
+{
+  "papan": "TPindai",
+  "pelajaran": "2.3",
+  "istilah": "i'rab",
+  "kata": {"lokasi": "1:4:3", "teks": "ٱلدِّينِ", "bagian": ["ٱل", "دِّي", "نِ"]},
+  "tanda": {"0": "Awalan ال", "2": "Kasrah jar"},
+  "alasan": "Diawali ال, dan {irab|i'rab}nya {jar|jar} dengan tanda kasrah."
+}

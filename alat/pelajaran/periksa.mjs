@@ -116,8 +116,9 @@ export function periksaMateri(r) {
   for (const [id, i] of Object.entries(r.istilah.istilah)) {
     const di = `istilah.${id}`;
     if (!/^[a-z]+$/.test(id)) c.catat(di, 'id hanya boleh huruf kecil');
-    if (!c.bidang(i, di, ['nama', 'pelajaran', ...(i.arti || i.contoh ? ['arti', 'contoh'] : [])], ['umum'])) continue;
+    if (!c.bidang(i, di, ['nama', 'pelajaran', ...(i.arti || i.contoh ? ['arti', 'contoh'] : [])], ['umum', 'dikenalkan'])) continue;
     if (!r.urutan.has(i.pelajaran)) c.catat(di, `pelajaran ${i.pelajaran} tidak ada di kurikulum`);
+    for (const b of ['umum', 'dikenalkan']) if (i[b] !== undefined && i[b] !== true) c.catat(di, `${b} hanya boleh true`);
     const seharusnya = diKurikulum.get(rapikanIstilah(i.nama));
     if (seharusnya && seharusnya !== i.pelajaran) c.catat(di, `di kurikulum diajarkan di ${seharusnya}`);
     if (!i.arti) continue;

@@ -4,9 +4,10 @@
 
 - **Potongan kata.** `bagian` ditulis tanpa garis sambung, persis seperti di ayat. `bagianTerpisah` di `teks_arab.dart` menambahkannya di layar kalau hurufnya memang bersambung, jadi بَيْ dari ٱلْبَيْتِ tampil sebagai ـبَيْـ.
 - **Nama tanda** di bawah potongan yang benar diambil dari `nama` di `data/materi/syarat.json`.
+- **Istilah** boleh diberi tautan di `alasan`, misalnya `{jar|jar}`, dan membuka ringkasannya setelah soal dijawab. Tautan di `petunjuk`, `bukan`, dan `terlewat` ditolak pemeriksa.
 - **Keliru** berarti pernah mengetuk bagian yang bukan tanda, atau memilih "Tidak ada tanda" padahal ada. Setelah keliru, tombolnya tetap "Kata berikutnya" di soal terakhir, karena soalnya masih akan diulang.
 
-`test/ketuk_tanda_test.dart` membandingkan papan `LatKetuk` dan `JLatKetuk`, dan memainkan semua latihan ketuk di `data/` di layar 320 × 568 dengan huruf sampai dua kali lipat.
+`test/ketuk_tanda_test.dart` membandingkan papan `LatKetuk`, `JLatKetuk`, dan `TPindai` (contohnya di `test/data/ketuk_istilah.json`), dan memainkan semua latihan ketuk di `data/` di layar 320 × 568 dengan huruf sampai dua kali lipat.
 
 Untuk mencobanya di ponsel:
 

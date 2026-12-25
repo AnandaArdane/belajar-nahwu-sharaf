@@ -10,12 +10,19 @@ class LatihanKetukTanda {
     required this.soal,
   });
 
-  factory LatihanKetukTanda.baca(Json json, Materi materi) => LatihanKetukTanda(
+  factory LatihanKetukTanda.baca(
+    Json json,
+    Materi materi, {
+    required String pelajaran,
+  }) => LatihanKetukTanda(
     judul: json['judul'],
     petunjuk: json['petunjuk'],
     bukan: json['bukan'],
     terlewat: json['terlewat'],
-    soal: [for (final s in json['soal']) SoalKetukTanda.baca(s, materi)],
+    soal: [
+      for (final s in json['soal'])
+        SoalKetukTanda.baca(s, materi, pelajaran: pelajaran),
+    ],
   );
 
   final String judul;
@@ -39,7 +46,11 @@ class SoalKetukTanda {
     required this.alasan,
   });
 
-  factory SoalKetukTanda.baca(Json json, Materi materi) {
+  factory SoalKetukTanda.baca(
+    Json json,
+    Materi materi, {
+    required String pelajaran,
+  }) {
     final Json jawab = json['jawab'];
     return SoalKetukTanda(
       id: json['id'],
@@ -48,7 +59,7 @@ class SoalKetukTanda {
         for (final MapEntry(:key, :value) in jawab.entries)
           int.parse(key): materi.syarat(value),
       },
-      alasan: json['alasan'],
+      alasan: bacaKalimat(json['alasan'], materi, pelajaran: pelajaran),
     );
   }
 
@@ -58,5 +69,7 @@ class SoalKetukTanda {
   /// Nomor bagian yang menjadi tanda, dan nama tandanya. Kosong kalau katanya
   /// tidak punya tanda.
   final Map<int, String> tanda;
-  final String alasan;
+
+  /// Penjelasan setelah dijawab. Istilahnya bisa diketuk.
+  final List<PotonganKalimat> alasan;
 }

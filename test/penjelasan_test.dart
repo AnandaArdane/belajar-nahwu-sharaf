@@ -1,6 +1,3 @@
-import 'dart:convert';
-import 'dart:io';
-
 import 'package:belajar_nahwu_sharaf/data/pelajaran.dart';
 import 'package:belajar_nahwu_sharaf/data/pemuat.dart';
 import 'package:belajar_nahwu_sharaf/gaya/tema.dart';
@@ -10,17 +7,13 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'materi_uji.dart';
 import 'muat_huruf.dart';
 
 void main() {
   setUpAll(muatHuruf);
 
   final pemuat = Pemuat(rootBundle);
-
-  Future<Pelajaran> bacaContoh(String berkas) async => Pelajaran.baca(
-    jsonDecode(File(berkas).readAsStringSync()),
-    await pemuat.materi,
-  );
 
   Future<void> pasang(
     WidgetTester tester,
@@ -79,12 +72,10 @@ void main() {
       ),
     ]) {
       testWidgets(papan.first, (tester) async {
-        final pelajaran = await tester.runAsync(
-          () => sumber.endsWith('.json')
-              ? bacaContoh(sumber)
-              : pemuat.pelajaran(sumber),
-        );
-        await pasang(tester, pelajaran!, bagian: bagian);
+        final pelajaran = sumber.endsWith('.json')
+            ? Pelajaran.baca(bacaJson(sumber), materiUji())
+            : (await tester.runAsync(() => pemuat.pelajaran(sumber)))!;
+        await pasang(tester, pelajaran, bagian: bagian);
         for (final (i, nama) in papan.indexed) {
           if (i > 0) await lanjut(tester);
           await expectLater(
@@ -149,12 +140,15 @@ void main() {
   });
 
   test('istilah di dalam kalimat dipisah dari teks biasa', () {
-    expect(bacaKalimat('{huruf|Huruf} dan {isim|isim}.'), [
-      (teks: 'Huruf', istilah: 'huruf'),
-      (teks: ' dan ', istilah: null),
-      (teks: 'isim', istilah: 'isim'),
-      (teks: '.', istilah: null),
-    ]);
+    final potongan = bacaKalimat(
+      '{huruf|Huruf} dan {isim|isim}.',
+      materiUji(),
+      pelajaran: '4.1',
+    );
+    expect(
+      [for (final (:teks, :istilah) in potongan) (teks, istilah?.nama)],
+      [('Huruf', 'Huruf'), (' dan ', null), ('isim', 'Isim'), ('.', null)],
+    );
   });
 
   test('format atau visual yang tidak dikenal ditolak', () async {

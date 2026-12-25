@@ -4,12 +4,15 @@ import 'package:belajar_nahwu_sharaf/data/ketuk_tanda.dart';
 import 'package:belajar_nahwu_sharaf/data/pelajaran.dart';
 import 'package:belajar_nahwu_sharaf/data/pemuat.dart';
 import 'package:belajar_nahwu_sharaf/gaya/tema.dart';
+import 'package:belajar_nahwu_sharaf/komponen/kepala_pelajaran.dart';
 import 'package:belajar_nahwu_sharaf/komponen/teks_arab.dart';
+import 'package:belajar_nahwu_sharaf/komponen/tooltip_istilah.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'contoh_ketuk_tanda.dart';
+import 'materi_uji.dart';
 import 'muat_huruf.dart';
 
 void main() {
@@ -26,7 +29,7 @@ void main() {
           await rootBundle.loadString('data/pelajaran/$id.json'),
         )['latihan'])
           if (l['jenis'] == 'ketuk-tanda')
-            id: LatihanKetukTanda.baca(l, materi),
+            id: LatihanKetukTanda.baca(l, materi, pelajaran: id),
     };
   }
 
@@ -36,6 +39,7 @@ void main() {
     int mulai = 0,
     Size ukuran = const Size(390, 844),
     double skala = 1,
+    Widget? kepala,
     void Function(String id, bool pernahKeliru)? lapor,
   }) async {
     tester.view.devicePixelRatio = 1;
@@ -51,6 +55,7 @@ void main() {
           latihan,
           key: UniqueKey(),
           mulai: mulai,
+          kepala: kepala,
           lapor: lapor,
         ),
       ),
@@ -89,6 +94,57 @@ void main() {
       find.byType(ContohKetukTanda),
       matchesGoldenFile('golden/JLatKetuk.png'),
     );
+  });
+
+  testWidgets('istilah di penjelasan jawaban membuka ringkasannya', (
+    tester,
+  ) async {
+    final asli = await latihan23(tester);
+    final data = bacaJson('test/data/ketuk_istilah.json');
+    final materi = materiUji();
+    final soal = SoalKetukTanda(
+      id: 'istilah',
+      kata: KataArab.baca(data['kata'], materi),
+      tanda: {
+        for (final MapEntry(:key, :value) in (data['tanda'] as Json).entries)
+          int.parse(key): value,
+      },
+      alasan: bacaKalimat(data['alasan'], materi, pelajaran: data['pelajaran']),
+    );
+    final latihan = LatihanKetukTanda(
+      judul: asli.judul,
+      petunjuk: asli.petunjuk,
+      bukan: asli.bukan,
+      terlewat: asli.terlewat,
+      // Soal kedua supaya tombolnya "Kata berikutnya".
+      soal: [soal, asli.soal.first],
+    );
+    // Tes biasanya menggambar bayangan sebagai bidang hitam.
+    debugDisableShadows = false;
+    try {
+      await pasang(
+        tester,
+        latihan,
+        kepala: KepalaPelajaran(
+          nama: 'Belajar',
+          bagian: (ke: 4, dari: 5),
+          keluar: () {},
+          pintasan: 'Lewati',
+          ketukPintasan: () {},
+        ),
+      );
+      for (final i in [0, 1, 2]) {
+        await ketuk(tester, bagian(soal, i));
+      }
+      await ketuk(tester, find.text(data['istilah']));
+      expect(find.byType(TooltipIstilah), findsOneWidget);
+      await expectLater(
+        find.byType(MaterialApp),
+        matchesGoldenFile('golden/${data['papan']}.png'),
+      );
+    } finally {
+      debugDisableShadows = true;
+    }
   });
 
   testWidgets('setiap ketukan langsung dijelaskan', (tester) async {

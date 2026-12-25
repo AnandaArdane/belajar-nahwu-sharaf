@@ -7,10 +7,19 @@ import 'package:material_ui/material_ui.dart';
 /// Memasang soal `ketuk-tanda` satu per satu, dengan baris atas seperti di
 /// desain. Baris atas dan urutan soal yang sebenarnya dikerjakan di task A5.
 class ContohKetukTanda extends StatefulWidget {
-  const ContohKetukTanda(this.latihan, {super.key, this.mulai = 0, this.lapor});
+  const ContohKetukTanda(
+    this.latihan, {
+    super.key,
+    this.mulai = 0,
+    this.kepala,
+    this.lapor,
+  });
 
   final LatihanKetukTanda latihan;
   final int mulai;
+
+  /// Pengganti baris atas latihan, untuk papan desain yang memakai baris lain.
+  final Widget? kepala;
   final void Function(String id, bool pernahKeliru)? lapor;
 
   @override
@@ -28,29 +37,30 @@ class _ContohKetukTandaState extends State<ContohKetukTanda> {
       body: SafeArea(
         child: Column(
           children: [
-            Padding(
-              padding: const EdgeInsets.fromLTRB(10, 18, 20, 6),
-              child: Row(
-                spacing: 5,
-                children: [
-                  TombolSilang(
-                    nama: 'Keluar dari latihan',
-                    ketuk: () => setState(() => _ke = 0),
-                  ),
-                  const SizedBox(),
-                  for (final warna in [Warna.kuning, Warna.pudar])
-                    Expanded(
-                      child: Container(
-                        height: 8,
-                        decoration: BoxDecoration(
-                          color: warna,
-                          borderRadius: BorderRadius.circular(4),
-                        ),
+            widget.kepala ??
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(10, 18, 20, 6),
+                  child: Row(
+                    spacing: 5,
+                    children: [
+                      TombolSilang(
+                        nama: 'Keluar dari latihan',
+                        ketuk: () => setState(() => _ke = 0),
                       ),
-                    ),
-                ],
-              ),
-            ),
+                      const SizedBox(),
+                      for (final warna in [Warna.kuning, Warna.pudar])
+                        Expanded(
+                          child: Container(
+                            height: 8,
+                            decoration: BoxDecoration(
+                              color: warna,
+                              borderRadius: BorderRadius.circular(4),
+                            ),
+                          ),
+                        ),
+                    ],
+                  ),
+                ),
             Expanded(
               child: KetukTanda(
                 widget.latihan,

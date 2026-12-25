@@ -65,6 +65,9 @@ test('soal hanya memakai materi yang sudah diajarkan', () => {
 test('istilah yang belum sampai hanya boleh muncul sebagai tautan di penjelasan', () => {
   ditolak('2.3', (p) => { p.ringkasan.nanti = 'Tanda lain datang dari huruf jar.'; }, /baru diajarkan di 4\.2/);
   ditolak('2.3', (p) => { p.latihan[0].petunjuk = 'Cari {hurufjar|huruf jar}.'; }, /tidak bisa diketuk di sini/);
+  const p = salin(berkas['2.3']);
+  p.latihan[0].soal[0].alasan = 'Diawali ال, seperti isim setelah {hurufjar|huruf jar}.';
+  assert.deepEqual(periksaPelajaran(p, r), []);
   ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {mubtada|mubtada}.'; }, /belum punya ringkasan/);
   ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {isim|isim.'; }, /tidak berpasangan/);
 });

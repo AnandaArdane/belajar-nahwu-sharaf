@@ -21,7 +21,9 @@ Future<void> main() async {
   runApp(
     MaterialApp(
       theme: temaAplikasi,
-      home: ContohKetukTanda(LatihanKetukTanda.baca(latihan, materi)),
+      home: ContohKetukTanda(
+        LatihanKetukTanda.baca(latihan, materi, pelajaran: '2.3'),
+      ),
     ),
   );
 }

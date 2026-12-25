@@ -57,8 +57,8 @@ Yang tetap perlu dibaca manusia: kebenaran penjelasan kaidah, `rujukan`, dan art
 
 ### Kalimat
 
-- `{isim|isim}` adalah istilah yang bisa diketuk: id di `istilah.json`, lalu tulisannya. Hanya di `langkah.isi`, `ringkasan.isi`, dan `ringkasan.nanti`.
-- Istilah yang belum diajarkan hanya boleh muncul sebagai tautan seperti itu, karena ringkasannya bisa langsung dibuka. Di soal tidak boleh sama sekali.
+- `{isim|isim}` adalah istilah yang bisa diketuk: id di `istilah.json`, lalu tulisannya. Hanya di `langkah.isi`, `ringkasan.isi`, `ringkasan.nanti`, dan `alasan` soal `ketuk-tanda`, yang baru muncul setelah dijawab.
+- Istilah yang belum diajarkan hanya boleh muncul sebagai tautan seperti itu, karena ringkasannya bisa langsung dibuka. Di soal yang belum dijawab tidak boleh sama sekali.
 - `{kunci}`, `{pilihan}`, `{kata}`, dan `{katanya}` diisi aplikasi saat soal dijawab. Huruf pertama kalimat dibesarkan.
 
 ### Visual
@@ -99,7 +99,7 @@ Ulangan harian memakai soal dari pelajaran dan kosakata. “Tandai” menyimpan 
 ### Menambah yang baru
 
 - **Syarat:** tambahkan di `syarat.json`, misalnya `"jins=pr"`. Nilainya mengikuti kolom `bentuk` di [`data/olahan`](../olahan/README.md). `berarti` dipakai kalau semua kata yang memenuhinya harus berjenis itu.
-- **Istilah:** tambahkan di `istilah.json`. Tanpa `arti` dan `contoh`, istilahnya hanya dipakai untuk mencegahnya muncul terlalu awal. `umum` untuk kata yang juga punya arti sehari-hari, misalnya “huruf”.
+- **Istilah:** tambahkan di `istilah.json`. Tanpa `arti` dan `contoh`, istilahnya hanya dipakai untuk mencegahnya muncul terlalu awal. `umum` untuk kata yang juga punya arti sehari-hari, misalnya “huruf”. `dikenalkan` untuk istilah yang di pelajarannya baru dikenalkan sekilas, misalnya “tanwin” di 1.2. Contoh tanpa `label` tampil katanya saja.
 - **Jenis latihan:** daftarkan di `LATIHAN` di `alat/pelajaran/soal.mjs`, bersama layarnya di aplikasi.
 
 ## Batas panjang
