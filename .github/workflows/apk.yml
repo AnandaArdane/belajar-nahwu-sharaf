@@ -10,7 +10,6 @@ on:
       - 'alat/**'
       - 'desain/**'
       - 'docs/**'
-      - 'kurikulum/**'
       - 'test/**'
       - '.github/workflows/periksa.yml'
   # APK uji dari PR yang belum digabung.

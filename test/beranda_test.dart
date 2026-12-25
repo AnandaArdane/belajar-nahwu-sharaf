@@ -26,6 +26,7 @@ void main() {
   late Isi isi;
   late Json berkasJalur;
   late Pelajaran contoh;
+  late Map<String, String> judul;
 
   setUpAll(() async {
     await muatHuruf();
@@ -35,6 +36,10 @@ void main() {
     berkasJalur = jsonDecode(
       await rootBundle.loadString('data/materi/jalur.json'),
     );
+    final kurikulum = jsonDecode(
+      await rootBundle.loadString('kurikulum/kurikulum.json'),
+    );
+    judul = {for (final p in kurikulum['pelajaran']) p['id']: p['judul']};
   });
   setUp(
     () => SharedPreferencesAsyncPlatform.instance =
@@ -56,13 +61,15 @@ void main() {
                 Pelajaran(
                   id: id,
                   judul: id,
+                  tujuan: id,
+                  inti: id,
                   warna: contoh.warna,
                   langkah: contoh.langkah,
                   cek: contoh.cek,
                 ),
                 const [_LatihanKosong()],
               ),
-    });
+    }, judul: judul);
   }
 
   Future<void> selesaikan(Kemajuan kemajuan, Sesi sesi) async {

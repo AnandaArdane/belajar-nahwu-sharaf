@@ -11,6 +11,8 @@ export const TINGGI = 844;
 
 // Halaman kanvas yang bukan acuan, lihat CLAUDE.md. Halaman baru otomatis ikut menjadi acuan.
 const BUKAN_ACUAN = ['huruf', 'tanda', 'lama'];
+// Pilihan halaman awal pelajaran yang tidak dipakai. Papannya sehalaman dengan BukaPosisi yang dipilih.
+const PAPAN_BUKAN_ACUAN = /^Buka(Sampul|Ayat)/;
 
 export function bacaKanvas(folder = SUMBER) {
   return JSON.parse(readFileSync(join(folder, 'canvas.json'), 'utf8'));
@@ -28,7 +30,7 @@ export function daftarLayar(kanvas) {
       lebar: b.w,
       tinggi: b.h,
     }))
-    .filter((l) => !BUKAN_ACUAN.includes(l.halaman));
+    .filter((l) => !BUKAN_ACUAN.includes(l.halaman) && !PAPAN_BUKAN_ACUAN.test(l.nama));
 }
 
 // Layar acuan beserta komponen yang dipakainya lewat <dc-import>.
