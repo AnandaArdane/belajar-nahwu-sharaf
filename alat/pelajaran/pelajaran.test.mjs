@@ -152,6 +152,30 @@ test('berburu di ayat', () => {
   assert.deepEqual(periksaPelajaran(benar, r), []);
 });
 
+test('pilah kata', () => {
+  const contoh = bacaJson('alat/pelajaran/uji/pilah-fatihah.json');
+  const periksa = (ubah = () => {}, sampai = contoh.id) => {
+    const b = salin(contoh.latihan[0]);
+    ubah(b.soal);
+    const c = new Konteks(r, sampai);
+    periksaBabak(c, b, 'pilah', LATIHAN);
+    return c.masalah.join('\n');
+  };
+  const kata = (lokasi, bagian, nyala) => ({ lokasi, teks: r.kata.get(lokasi).teks, bagian, tandai: [nyala] });
+  assert.equal(periksa(), '');
+  assert.match(periksa(undefined, '3.9'), /syarat jenis=huruf baru diajarkan di 4\.1/);
+  assert.match(periksa((s) => { s[0].jawab = 'isim'; }), /نَعْبُدُ menurut data: fiil/);
+  assert.match(periksa((s) => { s[0].jawab = 'harf'; }), /harus salah satu dari isim, fiil, huruf/);
+  assert.match(periksa((s) => { s[2].kata.tandai = [1]; }), /menurut data: isim/);
+  assert.match(periksa((s) => { delete s[2].kata.tandai; }), /tandai harus menunjuk satu bagian/);
+  // Tanpa dipotong, وَإِيَّاكَ punya dua jawaban.
+  assert.match(periksa((s) => { s[2].kata = { lokasi: '1:5:3', teks: s[2].kata.teks }; }), /berisi huruf dan isim, potong/);
+  const [al, hamd] = r.potongan.get('1:2:1').map((p) => p.teks);
+  assert.match(periksa((s) => { s[1].kata = kata('1:2:1', [al, hamd], 0); }), /menurut data: tidak bisa ditanyakan/);
+  assert.equal(periksa((s) => { s[1].kata = kata('1:2:1', [al, hamd], 1); }), '');
+  assert.match(periksa((s) => { s[1].kata = kata('1:2:1', [al + hamd.slice(0, 2), hamd.slice(2)], 0); }), /tidak dipotong di batas katanya/);
+});
+
 test('pengecoh yang artinya juga benar ditolak', () => {
   const soal = (p) => p.latihan[0].soal[1];
   ditolak('penutup', (p) => { soal(p).pilihan[0] = { teks: 'Maha Penyayang', alasan: 'x' }; }, /juga arti yang benar/);

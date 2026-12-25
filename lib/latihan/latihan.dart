@@ -13,12 +13,12 @@ abstract class Latihan {
   /// Id semua soalnya, menurut urutan di berkas.
   List<String> get idSoal;
 
-  /// Baris kemajuannya ungu, menyambung dengan `KerangkaUngu`.
-  bool get kepalaUngu => false;
-
   /// Bagian di dalam soal nomor [soal] yang dihitung di garis kemajuan, misalnya
   /// lima kata yang dipasangkan. Hanya dipakai kalau itu satu-satunya soal.
   ({String nama, int jumlah})? hitungan(int soal) => null;
+
+  /// Baris kemajuannya ungu, menyambung dengan `KerangkaUngu`.
+  bool get kepalaUngu => false;
 
   /// Tampilan soal nomor [soal] di bawah baris atas, biasanya `KerangkaSoal`.
   Widget tampilkan(int soal, Giliran giliran);

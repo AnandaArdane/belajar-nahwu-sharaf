@@ -45,11 +45,14 @@ class KerangkaUngu extends StatelessWidget {
   // Tinggi layar di desain dan tinggi `KepalaLatihan`.
   static const _tinggiLayar = 844.0;
   static const _barisKemajuan = 72.0;
+  static const _lengkung = 28.0;
 
   @override
   Widget build(BuildContext context) {
-    return Material(
-      color: Warna.latar,
+    // Putihnya mulai di bawah tepi atas. Kalau tepat di tepinya, di layar yang
+    // pikselnya pecahan tampak garis tipis di bawah baris kemajuan.
+    return _DiAtasPutih(
+      mulai: _lengkung,
       child: LayoutBuilder(
         builder: (context, batas) {
           final tinggi = batas.maxHeight;
@@ -59,12 +62,15 @@ class KerangkaUngu extends StatelessWidget {
             children: [
               Expanded(
                 child: SingleChildScrollView(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      _kepala((tinggiKepala - _barisKemajuan) * skala),
-                      isi,
-                    ],
+                  child: _DiAtasPutih(
+                    mulai: 2,
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        _kepala((tinggiKepala - _barisKemajuan) * skala),
+                        isi,
+                      ],
+                    ),
                   ),
                 ),
               ),
@@ -89,14 +95,15 @@ class KerangkaUngu extends StatelessWidget {
     constraints: BoxConstraints(minHeight: tinggiTerkecil),
     decoration: const BoxDecoration(
       color: Warna.ungu,
-      borderRadius: BorderRadius.vertical(bottom: Radius.circular(28)),
+      borderRadius: BorderRadius.vertical(bottom: Radius.circular(_lengkung)),
     ),
     child: IntrinsicHeight(
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Padding(
-            padding: const EdgeInsets.fromLTRB(20, 4, 20, 0),
+            // Di desain 4 di atas. Flutter membulatkan tinggi baris ke atas.
+            padding: const EdgeInsets.fromLTRB(20, 3, 20, 1),
             child: Semantics(
               header: true,
               child: Text.rich(
@@ -117,6 +124,25 @@ class KerangkaUngu extends StatelessWidget {
         ],
       ),
     ),
+  );
+}
+
+/// Latar putih yang baru [mulai] sekian piksel di bawah tepi atasnya.
+class _DiAtasPutih extends StatelessWidget {
+  const _DiAtasPutih({required this.mulai, required this.child});
+
+  final double mulai;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => Stack(
+    children: [
+      Positioned.fill(
+        top: mulai,
+        child: const ColoredBox(color: Warna.latar),
+      ),
+      child,
+    ],
   );
 }
 

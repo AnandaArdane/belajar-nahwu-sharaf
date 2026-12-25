@@ -32,13 +32,15 @@ export function bacaRujukan() {
   const { kata, potongan } = bacaTabel();
   const petaKata = new Map(kata.map((k) => [k.lokasi, k]));
   const kelas = new Map();
-  const petaPotongan = new Map();
+  const potonganKata = new Map();
   for (const p of potongan) {
     const lokasi = p.lokasi.slice(0, p.lokasi.lastIndexOf(':'));
-    if (!kelas.has(lokasi)) kelas.set(lokasi, []);
+    if (!kelas.has(lokasi)) {
+      kelas.set(lokasi, []);
+      potonganKata.set(lokasi, []);
+    }
     kelas.get(lokasi).push(p.kelas);
-    if (!petaPotongan.has(lokasi)) petaPotongan.set(lokasi, []);
-    petaPotongan.get(lokasi).push(p);
+    potonganKata.get(lokasi).push(p);
   }
   const kosakata = new Map(
     Object.values(bacaFolder('data/kosakata/')).flatMap((b) => b.kata.map((k) => [k.id, k])),
@@ -47,7 +49,7 @@ export function bacaRujukan() {
   return {
     kata: petaKata,
     kelas,
-    potongan: petaPotongan,
+    potongan: potonganKata,
     // Kata yang diawali huruf seperti بِـ atau وَ. ال tidak dihitung.
     diawaliHuruf: new Set(
       potongan
