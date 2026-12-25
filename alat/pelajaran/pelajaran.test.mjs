@@ -217,3 +217,9 @@ test('jalur belajar dicocokkan dengan kurikulum dan berkas pelajaran', () => {
   assert.match(ubah((_, p) => { p['2.3.json'].latihan = []; }), /2\.3 menutup sesi/);
   assert.match(ubah((_, p) => { p['2.2.json'].latihan = p['2.3.json'].latihan; }), /latihan 2\.2 tidak akan tampil/);
 });
+
+test('kunci kata perbuatan di 1.5 cocok dengan jenis katanya di data', () => {
+  for (const s of pelajaran['1.5.json'].cek.soal) {
+    s.pilihan.forEach((p, i) => assert.equal(r.kata.get(p.lokasi).jenis, i === s.jawab ? 'fiil' : 'isim', `${s.id} ${p.teks}`));
+  }
+});

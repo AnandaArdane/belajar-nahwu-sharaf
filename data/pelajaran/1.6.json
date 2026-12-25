@@ -1,0 +1,148 @@
+{
+  "format": 1,
+  "id": "1.6",
+  "judul": "Kata kecil penghubung",
+  "tujuan": "Mengartikan kata kecil bersama kata sesudahnya.",
+  "inti": "Kata kecil baru jelas artinya bersama kata lain.",
+  "warna": "netral",
+  "langkah": [
+    {
+      "judul": "Kata kecil penghubung",
+      "isi": "Kata kecil baru jelas artinya bersama kata lain. فِى berarti di, jadi فِى ٱلْأَرْضِ berarti “di bumi”.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "2:30:7-8", "teks": "فِى ٱلْأَرْضِ", "bagian": ["فِى", " ٱلْأَرْضِ"], "tandai": [0]}}
+    },
+    {
+      "judul": "Tiga kata kecil lagi",
+      "isi": "مِنْ berarti dari, إِلَىٰ berarti ke atau kepada, dan لَا berarti tidak. Bagian yang kuning adalah kata kecilnya.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "dari jin", "kata": {"lokasi": "114:6:1-2", "teks": "مِنَ ٱلْجِنَّةِ", "bagian": ["مِنَ", " ٱلْجِنَّةِ"], "tandai": [0]}},
+          {
+            "label": "kepada Fir’aun",
+            "kata": {"lokasi": "73:15:9-10", "teks": "إِلَىٰ فِرْعَوْنَ", "bagian": ["إِلَىٰ", " فِرْعَوْنَ"], "tandai": [0]}
+          },
+          {"label": "tidak mau beriman", "kata": {"lokasi": "84:20:3-4", "teks": "لَا يُؤْمِنُونَ", "bagian": ["لَا", " يُؤْمِنُونَ"], "tandai": [0]}}
+        ]
+      }
+    },
+    {
+      "judul": "Satu kata, beberapa arti",
+      "isi": "Kata kecil yang sama bisa punya beberapa arti. Hafalkan dulu arti yang paling sering, lalu lihat ayatnya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "ke kapal", "kata": {"lokasi": "37:140:3-4", "teks": "إِلَى ٱلْفُلْكِ", "bagian": ["إِلَى", " ٱلْفُلْكِ"], "tandai": [0]}},
+          {
+            "label": "kepada Fir’aun",
+            "kata": {"lokasi": "73:15:9-10", "teks": "إِلَىٰ فِرْعَوْنَ", "bagian": ["إِلَىٰ", " فِرْعَوْنَ"], "tandai": [0]}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-arti",
+    "tanya": "Apa arti kata ini?",
+    "benar": "{kata} berarti {kunci}.",
+    "salah": "{pilihan} adalah {katanya}.",
+    "lulus": "Kamu mengenali artinya dua kali berturut-turut. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {"id": "cek-1", "kata": "fi", "pilihan": ["min", "ila", "fi", "la"], "jawab": 2, "alasan": "Ingat فِى ٱلْأَرْضِ, di bumi."},
+      {"id": "cek-2", "kata": "la", "pilihan": ["la", "fi", "wa", "ila"], "jawab": 0, "alasan": "Ingat “tidak mau beriman”."},
+      {"id": "cek-3", "kata": "ila", "pilihan": ["wa", "ila", "min", "fi"], "jawab": 1, "alasan": "Bisa juga berarti kepada."},
+      {"id": "cek-4", "kata": "min", "pilihan": ["la", "wa", "ila", "min"], "jawab": 3, "alasan": "Kata ini sudah kamu kenal di pelajaran 1.2."},
+      {"id": "cek-5", "kata": "wa", "pilihan": ["fi", "wa", "la", "min"], "jawab": 1, "alasan": "Kata ini menempel pada kata sesudahnya."},
+      {"id": "cek-6", "kata": "fi", "pilihan": ["fi", "la", "min", "wa"], "jawab": 0, "alasan": "Ingat فِى ٱلْأَرْضِ, di bumi."}
+    ]
+  },
+  "ringkasan": {
+    "judul": "Kata kecil dan artinya",
+    "baris": [
+      {"kata": {"kosakata": "min"}, "teks": "Berarti dari"},
+      {"kata": {"kosakata": "fi"}, "teks": "Berarti di"},
+      {"kata": {"kosakata": "ila"}, "teks": "Berarti ke atau kepada"},
+      {"kata": {"kosakata": "la"}, "teks": "Berarti tidak"}
+    ],
+    "isi": "Artikan kata kecil bersama kata sesudahnya. Kalau artinya terasa janggal, lihat ayatnya lagi.",
+    "selain": {"kata": {"kosakata": "wa"}, "teks": "Juga kata kecil, tetapi menempel. Berarti dan."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["la", "firawn", "fi", "jinnah", "ila"],
+          "kata": ["fi", "ila", "jinnah", "la", "firawn"],
+          "ingat": {
+            "fi": "Ingat فِى ٱلْأَرْضِ, di bumi.",
+            "ila": "Bisa juga berarti kepada.",
+            "jinnah": "Bunyinya dekat dengan kata jin.",
+            "la": "Ingat “tidak mau beriman”.",
+            "firawn": "Kata ini menamai orang."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "114:6", "kata": ["مِنَ", "ٱلْجِنَّةِ", "وَٱلنَّاسِ"]},
+        {"lokasi": "73:15:9-11", "kata": ["إِلَىٰ", "فِرْعَوْنَ", "رَسُولًا"]},
+        {"lokasi": "23:79", "kata": ["وَهُوَ", "ٱلَّذِى", "ذَرَأَكُمْ", "فِى", "ٱلْأَرْضِ", "وَإِلَيْهِ", "تُحْشَرُونَ"]},
+        {"lokasi": "84:20", "kata": ["فَمَا", "لَهُمْ", "لَا", "يُؤْمِنُونَ"]},
+        {"lokasi": "37:140", "kata": ["إِذْ", "أَبَقَ", "إِلَى", "ٱلْفُلْكِ", "ٱلْمَشْحُونِ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "114:6:1-2",
+          "pilihan": [
+            {"teks": "di jin", "dari": ["fi", "jinnah"]},
+            {"teks": "kepada jin", "dari": ["ila", "jinnah"]},
+            {"teks": "dari jin", "dari": ["min", "jinnah"], "kutipan": "dari (golongan) jin"},
+            {"teks": "dan jin", "dari": ["wa", "jinnah"]}
+          ],
+          "jawab": 2,
+          "alasan": "Ini kata مِنْ. Sukunnya berganti fathah karena kata sesudahnya."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "73:15:9-10",
+          "pilihan": [
+            {"teks": "kepada Fir’aun", "dari": ["ila", "firawn"], "kutipan": "kepada Firʻawn"},
+            {"teks": "dari Fir’aun", "dari": ["min", "firawn"]},
+            {"teks": "dengan Fir’aun", "dari": ["bi", "firawn"]},
+            {"teks": "dan Fir’aun", "dari": ["wa", "firawn"]}
+          ],
+          "jawab": 0,
+          "alasan": "Yang dituju orang, jadi artinya kepada."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "23:79:4-5",
+          "pilihan": [
+            {"teks": "dari bumi", "dari": ["min", "ard"]},
+            {"teks": "di bumi", "dari": ["fi", "ard"], "kutipan": "di bumi"},
+            {"teks": "ke bumi", "dari": ["ila", "ard"]},
+            {"teks": "dan bumi", "dari": ["wa", "ard"]}
+          ],
+          "jawab": 1,
+          "alasan": "فِى berarti di, lalu disusul kata bumi."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "84:20:3",
+          "pilihan": ["min", "wa", "ila", "la"],
+          "jawab": 3,
+          "alasan": "Bersama kata sesudahnya, artinya tidak mau beriman."
+        },
+        {"id": "ayat-5", "nyala": "37:140:3", "pilihan": ["fi", "la", "ila", "min"], "jawab": 2, "alasan": "Yang dituju kapal, jadi artinya ke."}
+      ]
+    }
+  ]
+}
