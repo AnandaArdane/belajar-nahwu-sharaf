@@ -21,6 +21,9 @@ abstract class Latihan {
   /// lima kata yang dipasangkan. Hanya dipakai kalau itu satu-satunya soal.
   ({String nama, int jumlah})? hitungan(int soal) => null;
 
+  /// Baris kemajuannya ungu, menyambung dengan `KerangkaUngu`.
+  bool get kepalaUngu => false;
+
   /// Tampilan soal nomor [soal] di bawah baris atas, biasanya `KerangkaSoal`.
   Widget tampilkan(int soal, Giliran giliran);
 }

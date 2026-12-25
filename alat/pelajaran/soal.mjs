@@ -207,8 +207,50 @@ function buru(c, b, di) {
   };
 }
 
+const JENIS_KATA = ['isim', 'fiil', 'huruf'];
+
+/** Potongan kata di sumber yang tepat ditutupi bagian ke-`n`. null kalau batasnya tidak sama. */
+function potonganDi(potongan, bagian, n) {
+  const awal = bagian.slice(0, n).join('').length;
+  const akhir = awal + bagian[n].length;
+  const isi = [];
+  let letak = 0;
+  for (const p of potongan) {
+    const ujung = letak + p.teks.length;
+    if (letak >= awal && ujung <= akhir) isi.push(p);
+    else if (letak < akhir && ujung > awal) return null;
+    letak = ujung;
+  }
+  return isi;
+}
+
+function pilah(c, b, di) {
+  c.bidang(b, di, ['jenis', 'judul', 'soal']);
+  // Ketiganya menjadi pilihan jawaban, jadi semuanya harus sudah diajarkan.
+  for (const j of JENIS_KATA) c.syarat(`jenis=${j}`, di);
+  return (s, d) => {
+    if (!c.bidang(s, d, ['id', 'kata', 'jawab', 'alasan'])) return;
+    c.teks(s.alasan, `${d}.alasan`);
+    if (!JENIS_KATA.includes(s.jawab)) return c.catat(d, `jawab harus salah satu dari ${JENIS_KATA.join(', ')}`);
+    muat(c, `${d}.alasan`, [`${c.r.syarat.syarat[`jenis=${s.jawab}`].nama}.`, s.alasan], BATAS.umpan);
+    const kata = c.kata(s.kata, `${d}.kata`);
+    if (!kata) return;
+    if (kata.length !== 1) return c.catat(d, 'harus satu kata dari ayat');
+    const { bagian = [s.kata.teks], tandai = [] } = s.kata;
+    if (s.kata.bagian !== undefined && tandai.length !== 1) return c.catat(d, 'tandai harus menunjuk satu bagian yang menyala');
+    const nyala = tandai[0] ?? 0;
+    if (bagian[nyala] === undefined) return;
+    const isi = potonganDi(c.r.potongan.get(kata[0].lokasi), bagian, nyala);
+    if (!isi) return c.catat(d, `${bagian[nyala]} tidak dipotong di batas katanya`);
+    // ال mengikuti isimnya. Selain itu, yang menyala tidak boleh berisi dua jenis kata.
+    const ada = [...new Set(isi.filter((p) => p.kelas !== 'DET').map((p) => p.jenis))];
+    if (ada.length > 1) c.catat(d, `${bagian[nyala]} berisi ${ada.join(' dan ')}, potong lalu nyalakan satu saja`);
+    else if (ada[0] !== s.jawab) c.catat(d, `${bagian[nyala]} menurut data: ${ada[0] ?? 'tidak bisa ditanyakan'}`);
+  };
+}
+
 export const CEK = { 'pilih-kata': pilihKata, 'pilih-arti': pilihArti };
-export const LATIHAN = { 'ketuk-tanda': ketukTanda, buru, 'pasang-arti': pasangArti, 'arti-ayat': artiAyat };
+export const LATIHAN = { 'ketuk-tanda': ketukTanda, buru, pilah, 'pasang-arti': pasangArti, 'arti-ayat': artiAyat };
 
 /** Lokasi kata yang ditanyakan, untuk hasil penutup. Jenis yang tidak menunjuk ayat tidak perlu didaftarkan. */
 export const DITANYA = {
