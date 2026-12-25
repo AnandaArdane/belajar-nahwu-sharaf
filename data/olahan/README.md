@@ -66,7 +66,7 @@ Di `kata.tsv`, `jenis`, `akar`, dan `bentuk` diambil dari inti katanya. 483 kata
 
 Hanya yang ditulis sumber yang dicantumkan. Menurut [penjelasan sumber](https://corpus.quran.com/documentation/morphologicalfeatures.jsp), fi'il tanpa `wazan` berarti bentuk I, tanpa `bina` berarti ma'lum, dan mudhari' tanpa `irab` berarti rafa'. Isim tanpa `jumlah` atau `tertentu` berarti sumber tidak menyebutnya, bukan berarti tunggal atau ma'rifah. `-` berarti sumber tidak memberi keterangan bentuk apa pun.
 
-Label ini disalin dari sumber dan belum disaring. Penyaringan i'rab ada di task E1 dan E2.
+Label ini disalin dari sumber dan belum disaring. Hasil saringan i'rabnya ada di `irab-isim.tsv` ([penjelasan](../../alat/irab-isim/README.md)) dan `irab-fiil.tsv` ([penjelasan](../../alat/irab-fiil/README.md)).
 
 ## Satu hal yang tidak mengikuti sumber
 
