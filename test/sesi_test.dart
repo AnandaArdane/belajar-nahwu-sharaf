@@ -310,6 +310,7 @@ void main() {
                 ),
             ]),
             surah: isi.surah,
+            latihan: isi.latihan,
             sumber: isi.sumber,
             ulang: isi.ulang,
           ),

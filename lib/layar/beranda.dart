@@ -43,7 +43,8 @@ class LayarBeranda extends StatelessWidget {
   }
 
   SesiHariIni _sesi() {
-    final (:jalur, :ulang, surah: _, sumber: _) = isi;
+    final jalur = isi.jalur;
+    final ulang = isi.ulang;
     final jadwal = ulang.jadwal(kemajuan);
     final tempo = jadwal.jatuhTempo;
     final berikutnya = jalur.sekarang(kemajuan);
