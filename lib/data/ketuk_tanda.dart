@@ -42,6 +42,7 @@ class SoalKetukTanda {
   const SoalKetukTanda({
     required this.id,
     required this.kata,
+    required this.nama,
     required this.tanda,
     required this.alasan,
   });
@@ -55,6 +56,9 @@ class SoalKetukTanda {
     return SoalKetukTanda(
       id: json['id'],
       kata: KataArab.baca(json['kata'], materi),
+      nama: jawab.isEmpty
+          ? 'Tanpa tanda'
+          : 'Tanda ${jawab.values.map((s) => materi.sebutanSyarat(s)).join(' dan ')}',
       tanda: {
         for (final MapEntry(:key, :value) in jawab.entries)
           int.parse(key): materi.syarat(value),
@@ -65,6 +69,9 @@ class SoalKetukTanda {
 
   final String id;
   final KataArab kata;
+
+  /// Yang dilatih soal ini, misalnya "Tanda tanwin".
+  final String nama;
 
   /// Nomor bagian yang menjadi tanda, dan nama tandanya. Kosong kalau katanya
   /// tidak punya tanda.

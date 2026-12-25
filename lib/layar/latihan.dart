@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../data/jadwal_ulang.dart';
+import '../data/tanda.dart';
 import '../komponen/kepala_latihan.dart';
 import '../latihan/antrean.dart';
 import '../latihan/latihan.dart';
@@ -12,6 +13,7 @@ class LayarLatihan extends StatefulWidget {
     super.key,
     required this.keluar,
     required this.selesai,
+    this.dijawab,
     this.teksAkhir,
     this.tandai,
   }) : assert(latihan.length > 0);
@@ -23,11 +25,15 @@ class LayarLatihan extends StatefulWidget {
   /// yang keliru ditulis seperti "kata:kitab".
   final ValueChanged<Set<String>> selesai;
 
+  /// Dipanggil setiap kali sebuah soal dijawab, dengan id-nya. Soal yang diulang
+  /// dilaporkan lagi.
+  final void Function(String id, {required bool benar})? dijawab;
+
   /// Lihat [Giliran.teksAkhir].
   final String? teksAkhir;
 
-  /// Menandai soal yang meragukan menurut id-nya.
-  final ValueChanged<String>? tandai;
+  /// Menandai soal yang meragukan. Kalau kosong, tombolnya tidak ada.
+  final Penanda? tandai;
 
   @override
   State<LayarLatihan> createState() => _LayarLatihanState();
@@ -54,7 +60,9 @@ class _LayarLatihanState extends State<LayarLatihan> {
   Antrean _mulai() => Antrean(_latihan.idSoal.length);
 
   void _jawab({required bool benar}) {
-    if (_benar == null) setState(() => _benar = benar);
+    if (_benar != null) return;
+    widget.dijawab?.call(_latihan.idSoal[_antrean.sekarang], benar: benar);
+    setState(() => _benar = benar);
   }
 
   void _catatKata() {
@@ -117,7 +125,6 @@ class _LayarLatihanState extends State<LayarLatihan> {
   Widget build(BuildContext context) {
     final (:nama, :maju, :dari) = _kemajuan;
     final soal = _antrean.sekarang;
-    final tandai = widget.tandai;
     return Scaffold(
       // Jarak bawahnya diurus tampilan soal, supaya panelnya sampai ke tepi layar.
       body: SafeArea(
@@ -145,9 +152,10 @@ class _LayarLatihanState extends State<LayarLatihan> {
                     ulang: _ulang,
                     maju: (jumlah) => setState(() => _maju = jumlah),
                     catatKata: (kata) => _keliru.add(idUlangKata(kata)),
-                    tandai: tandai == null
-                        ? null
-                        : () => tandai(_latihan.idSoal[soal]),
+                    tandai: widget.tandai?.soal(
+                      _latihan.idSoal[soal],
+                      _latihan.kataSoal(soal),
+                    ),
                   ),
                 ),
               ),

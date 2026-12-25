@@ -40,6 +40,9 @@ class Materi {
   String syarat(String id) =>
       _syarat[id]?['nama'] ?? (throw FormatException('Syarat $id tidak ada'));
 
+  /// Nama syarat di tengah kalimat, misalnya "tanwin".
+  String sebutanSyarat(String id) => _syarat[id]?['sebutan'] ?? syarat(id);
+
   Json kosakata(String id) =>
       _kosakata[id] ?? (throw FormatException('Kosakata $id tidak ada'));
 

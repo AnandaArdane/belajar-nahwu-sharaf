@@ -14,9 +14,11 @@ import 'package:material_ui/material_ui.dart';
 import 'contoh_ketuk_tanda.dart';
 import 'materi_uji.dart';
 import 'muat_huruf.dart';
+import 'tanda_uji.dart';
 
 void main() {
   setUpAll(muatHuruf);
+  setUp(siapkanTanda);
 
   final pemuat = Pemuat(rootBundle);
 
@@ -57,6 +59,7 @@ void main() {
           mulai: mulai,
           kepala: kepala,
           lapor: lapor,
+          tandai: penandaUji,
         ),
       ),
     );
@@ -103,6 +106,7 @@ void main() {
     final data = bacaJson('test/data/ketuk_istilah.json');
     final materi = materiUji();
     final soal = SoalKetukTanda(
+      nama: 'Tanda ال',
       id: 'istilah',
       kata: KataArab.baca(data['kata'], materi),
       tanda: {
@@ -204,6 +208,7 @@ void main() {
   ) async {
     final asli = await latihan23(tester);
     final soal = SoalKetukTanda(
+      nama: 'Tanda ال',
       id: 'dua',
       kata: asli.soal.first.kata,
       tanda: const {0: 'A', 2: 'B'},

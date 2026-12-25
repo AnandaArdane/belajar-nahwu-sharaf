@@ -4,13 +4,20 @@ import 'package:flutter/services.dart';
 
 import '../latihan/daftar.dart';
 import '../latihan/latihan.dart';
+import '../latihan/ulang.dart';
 import 'jalur.dart';
 import 'menyala.dart';
 import 'pelajaran.dart';
 import 'sesi.dart';
+import 'sumber.dart';
 
 /// Isi aplikasi dari folder `data/`.
-typedef Isi = ({Jalur jalur, List<SurahMenyala> surah});
+typedef Isi = ({
+  Jalur jalur,
+  List<SurahMenyala> surah,
+  List<SumberData> sumber,
+  BahanUlang ulang,
+});
 
 /// Membaca berkas `data/` yang ikut di dalam aplikasi. Berkas baru di folder
 /// yang terdaftar di `pubspec.yaml` langsung terbaca tanpa mengubah kode.
@@ -39,12 +46,15 @@ class Pemuat {
   /// Semua yang diperlukan aplikasi.
   Future<Isi> isi() async {
     final materi = await this.materi;
+    final jalur = Jalur.baca(await _baca('data/materi/jalur.json'), {
+      for (final id in await daftarPelajaran())
+        id: (await pelajaran(id), await latihan(id)),
+    }, await penutup());
     return (
-      jalur: Jalur.baca(await _baca('data/materi/jalur.json'), {
-        for (final id in await daftarPelajaran())
-          id: (await pelajaran(id), await latihan(id)),
-      }, await penutup()),
+      jalur: jalur,
       surah: bacaMenyala(await _baca('data/materi/menyala.json'), materi),
+      sumber: bacaSumber(await _baca('data/materi/sumber.json')),
+      ulang: BahanUlang(materi, jalur.sesi),
     );
   }
 

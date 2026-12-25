@@ -3,10 +3,13 @@ import 'package:material_ui/material_ui.dart';
 import '../data/kemajuan.dart';
 import '../data/pemuat.dart';
 import '../data/sesi.dart';
+import '../data/tanda.dart';
 import '../komponen/menu_utama.dart';
 import 'beranda.dart';
 import 'jalur.dart';
 import 'sesi.dart';
+import 'sumber.dart';
+import 'ulang.dart';
 
 /// Halaman dengan menu di bawahnya.
 class LayarUtama extends StatefulWidget {
@@ -14,11 +17,13 @@ class LayarUtama extends StatefulWidget {
     this.isi, {
     super.key,
     required this.kemajuan,
+    required this.tanda,
     required this.jam,
   });
 
   final Isi isi;
   final Kemajuan kemajuan;
+  final DaftarTanda tanda;
   final DateTime Function() jam;
 
   @override
@@ -50,11 +55,13 @@ class _LayarUtamaState extends State<LayarUtama> {
       builder: (context) => LayarSesi(
         sesi,
         surah: widget.isi.surah,
+        ulang: widget.isi.ulang,
         tahapLanjut: switch (sesi) {
           Penutup(:final tahap) => widget.isi.jalur.sesudah(tahap),
           _ => null,
         },
         kemajuan: widget.kemajuan,
+        tanda: widget.tanda,
         keluar: () => Navigator.pop(context),
         selesai: () {
           // Tahap berikutnya dibuka dari jalur.
@@ -65,15 +72,47 @@ class _LayarUtamaState extends State<LayarUtama> {
     ),
   );
 
+  void _bukaUlang() => Navigator.push(
+    context,
+    MaterialPageRoute<void>(
+      builder: (context) => LayarUlang(
+        widget.isi.ulang,
+        kemajuan: widget.kemajuan,
+        tanda: widget.tanda,
+        keluar: () => Navigator.pop(context),
+        belajar: () {
+          _pilih(HalamanUtama.jalur);
+          Navigator.pop(context);
+        },
+      ),
+    ),
+  );
+
+  void _bukaSumber() => Navigator.push(
+    context,
+    MaterialPageRoute<void>(
+      builder: (context) => LayarSumber(widget.isi.sumber, tanda: widget.tanda),
+    ),
+  );
+
   @override
   Widget build(BuildContext context) {
     final LayarUtama(:isi, :kemajuan, :jam) = widget;
     // Halaman baru didaftarkan di sini. Yang belum ada tidak tampil di menu.
     final halaman = <HalamanUtama, Widget Function()>{
-      HalamanUtama.beranda: () =>
-          LayarBeranda(isi, kemajuan: kemajuan, hariIni: jam(), buka: _buka),
-      HalamanUtama.jalur: () =>
-          LayarJalur(isi.jalur, kemajuan: kemajuan, buka: _buka),
+      HalamanUtama.beranda: () => LayarBeranda(
+        isi,
+        kemajuan: kemajuan,
+        hariIni: jam(),
+        buka: _buka,
+        bukaUlang: _bukaUlang,
+      ),
+      HalamanUtama.jalur: () => LayarJalur(
+        isi.jalur,
+        kemajuan: kemajuan,
+        buka: _buka,
+        sumber: _bukaSumber,
+      ),
     };
     return PopScope(
       canPop: _halaman == HalamanUtama.beranda,

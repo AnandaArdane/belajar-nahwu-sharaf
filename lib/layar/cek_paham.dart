@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../data/cek_paham.dart';
 import '../data/pelajaran.dart';
+import '../data/tanda.dart';
 import '../gaya/warna.dart';
 import '../komponen/dua_kolom.dart';
 import '../komponen/ikon.dart';
@@ -48,7 +49,7 @@ class LayarCekPaham extends StatefulWidget {
   final VoidCallback? lulus;
 
   /// Menandai soal yang meragukan. Kalau kosong, tombolnya tidak ada.
-  final void Function(String idSoal)? tandai;
+  final Penanda? tandai;
 
   @override
   State<LayarCekPaham> createState() => _LayarCekPahamState();
@@ -134,7 +135,6 @@ class _LayarCekPahamState extends State<LayarCekPaham> {
   }
 
   UmpanBalik _umpan(SoalCek soal) {
-    final tandai = widget.tandai;
     final (judul, isi) = switch (_jawaban) {
       _Jawaban.belum => (
         switch (_cek.jenis) {
@@ -151,9 +151,9 @@ class _LayarCekPahamState extends State<LayarCekPaham> {
     return UmpanBalik(
       judul: judul,
       isi: isi,
-      tandai: _jawaban == _Jawaban.belum || tandai == null
+      tandai: _jawaban == _Jawaban.belum
           ? null
-          : () => tandai(soal.id),
+          : widget.tandai?.soal(soal.id, soal.kataUtama),
     );
   }
 

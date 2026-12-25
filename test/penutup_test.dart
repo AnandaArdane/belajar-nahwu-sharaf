@@ -3,7 +3,9 @@ import 'package:belajar_nahwu_sharaf/data/kemajuan.dart';
 import 'package:belajar_nahwu_sharaf/data/pelajaran.dart';
 import 'package:belajar_nahwu_sharaf/data/pemuat.dart';
 import 'package:belajar_nahwu_sharaf/data/sesi.dart';
+import 'package:belajar_nahwu_sharaf/data/tanda.dart';
 import 'package:belajar_nahwu_sharaf/gaya/tema.dart';
+import 'package:belajar_nahwu_sharaf/komponen/tombol.dart';
 import 'package:belajar_nahwu_sharaf/latihan/daftar.dart';
 import 'package:belajar_nahwu_sharaf/layar/beranda.dart';
 import 'package:belajar_nahwu_sharaf/layar/jalur.dart';
@@ -128,8 +130,9 @@ void main() {
 
     await tester.pumpWidget(
       BelajarApp(
-        (jalur: j, surah: isi.surah),
+        (jalur: j, surah: isi.surah, sumber: isi.sumber, ulang: isi.ulang),
         kemajuan,
+        await DaftarTanda.buka(),
         jam: () => DateTime(2026, 12, 23, 9),
       ),
     );
@@ -154,6 +157,12 @@ void main() {
 
     // Ditinggal di tengah jalan: belum tercatat.
     await ketuk('dengan nama Allah');
+    await ketuk('Tandai');
+    await ketuk('Penjelasannya');
+    await tester.tap(find.widgetWithText(Tombol, 'Tandai'));
+    await tester.pumpAndSettle();
+    final tanda = (await DaftarTanda.buka()).semua.single;
+    expect((tanda.id, tanda.asal), ('tahap-1/tutup-1', 'Penutup Tahap 1'));
     await ketuk('Lanjut');
     await tester.tap(find.bySemanticsLabel('Keluar dari latihan'));
     await tester.pumpAndSettle();

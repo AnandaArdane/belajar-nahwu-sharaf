@@ -161,7 +161,7 @@ export function periksaMateri(r) {
   for (const [id, s] of Object.entries(r.syarat.syarat)) {
     const di = `syarat.${id}`;
     if (!/^(al|tanwin|[a-z]+=[a-z0-9-]+)$/.test(id)) c.catat(di, 'syarat tidak dikenal');
-    if (!c.bidang(s, di, ['nama', 'pelajaran'], ['berarti'])) continue;
+    if (!c.bidang(s, di, ['nama', 'pelajaran'], ['berarti', 'sebutan'])) continue;
     if (!r.urutan.has(s.pelajaran)) c.catat(di, `pelajaran ${s.pelajaran} tidak ada di kurikulum`);
   }
   return c.masalah;

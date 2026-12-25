@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../data/jalur.dart';
+import '../data/jadwal_ulang.dart';
 import '../data/kemajuan.dart';
 import '../data/menyala.dart';
 import '../data/pemuat.dart';
@@ -11,6 +11,7 @@ import '../komponen/kepala_ungu.dart';
 import '../komponen/pekan_ini.dart';
 import '../komponen/teks_menyala.dart';
 import '../komponen/tombol.dart';
+import '../latihan/ulang.dart';
 
 /// Kata yang sudah menyala, sesi berikutnya, dan hari belajar pekan ini.
 class LayarBeranda extends StatelessWidget {
@@ -20,12 +21,14 @@ class LayarBeranda extends StatelessWidget {
     required this.kemajuan,
     required this.hariIni,
     required this.buka,
+    required this.bukaUlang,
   });
 
   final Isi isi;
   final Kemajuan kemajuan;
   final DateTime hariIni;
   final ValueChanged<Sesi> buka;
+  final VoidCallback bukaUlang;
 
   @override
   Widget build(BuildContext context) {
@@ -34,43 +37,74 @@ class LayarBeranda extends StatelessWidget {
       surah: surah.nama,
       kata: surah.kata,
       menyala: surah.menyala(kemajuan),
-      sesi: _sesi(isi.jalur),
+      sesi: _sesi(),
       pekan: PekanIni(hariIni: hariIni, belajar: kemajuan.belajarPada),
     );
   }
 
-  SesiHariIni _sesi(Jalur jalur) {
-    final sesi = jalur.sekarang(kemajuan);
+  SesiHariIni _sesi() {
+    final (:jalur, :ulang, surah: _, sumber: _) = isi;
+    final jadwal = ulang.jadwal(kemajuan);
+    final tempo = jadwal.jatuhTempo;
+    final berikutnya = jalur.sekarang(kemajuan);
+    // Ulangan adalah bagian sesi sesudah latihan. Jadi sesi yang selesai hari
+    // ini tetap tampil sampai ulangannya selesai juga.
+    final sesi = tempo.isEmpty
+        ? berikutnya
+        : jalur.sesi.lastWhere(_selesaiHariIni, orElse: () => berikutnya);
     final selesai = sesi.sudahSelesai(kemajuan);
+    final mengulang = selesai && tempo.isNotEmpty;
     final mulai = sesi.pelajaran.any((p) => kemajuan.sudahLulus(p.id));
     return SesiHariIni(
-      keterangan: selesai ? 'Selesai' : 'sekitar ${sesi.menit} menit',
-      // Ulang dan Ayat menyusul setelah layarnya ada.
+      keterangan: mengulang
+          ? 'sekitar ${BahanUlang.menit(tempo.length)} menit'
+          : selesai
+          ? 'Selesai'
+          : 'sekitar ${sesi.menit} menit',
+      // Ayat menyusul setelah layarnya ada.
       bagian: [
         if (sesi is Penutup)
-          (nama: 'Penutup', isi: sesi.judul, menyala: true)
+          BagianSesi('Penutup', sesi.judul, menyala: true)
         else ...[
-          (
-            nama: 'Belajar',
-            isi: sesi.ringkasan?.judul ?? sesi.pelajaran.first.judul,
+          BagianSesi(
+            'Belajar',
+            sesi.ringkasan?.judul ?? sesi.pelajaran.first.judul,
             menyala: true,
           ),
           if (sesi.latihan case final latihan when latihan.isNotEmpty)
-            (
-              nama: 'Latihan',
-              isi: '${latihan.length} jenis',
+            BagianSesi(
+              'Latihan',
+              '${latihan.length} jenis',
               menyala: sesi.sudahLulus(kemajuan),
             ),
         ],
+        if (jadwal.bahan.isNotEmpty)
+          BagianSesi(
+            'Ulang',
+            tempo.isEmpty
+                ? kapanUlang(jadwal.berikutnya.keys.first)
+                : ulang.jumlah(tempo),
+            menyala: mengulang,
+            ketuk: bukaUlang,
+          ),
       ],
-      tombol: selesai
+      tombol: mengulang
+          ? 'Mulai ulangan'
+          : selesai
           ? 'Ulangi sesi'
           : mulai
           ? 'Lanjutkan sesi'
           : 'Mulai sesi',
-      ketuk: () => buka(sesi),
+      ketuk: mengulang ? bukaUlang : () => buka(sesi),
     );
   }
+
+  bool _selesaiHariIni(Sesi sesi) =>
+      switch (kemajuan.pelajaran(sesi.idLatihan).latihan) {
+        final waktu? =>
+          sesi.sudahSelesai(kemajuan) && tanggal(waktu) == tanggal(hariIni),
+        null => false,
+      };
 }
 
 /// Susunan Beranda. Isinya sudah dihitung.
@@ -147,8 +181,19 @@ class TampilanBeranda extends StatelessWidget {
   }
 }
 
-/// Bagian sesi. [menyala] kalau sudah sampai di sana.
-typedef BagianSesi = ({String nama, String isi, bool menyala});
+/// Satu bagian sesi, misalnya "Ulang" berisi "8 kata".
+class BagianSesi {
+  const BagianSesi(this.nama, this.isi, {required this.menyala, this.ketuk});
+
+  final String nama;
+  final String isi;
+
+  /// Sudah sampai di bagian ini.
+  final bool menyala;
+
+  /// Membuka bagian ini langsung. Kosong kalau hanya lewat tombol sesinya.
+  final VoidCallback? ketuk;
+}
 
 /// Isi sesi berikutnya dan tombol untuk memulainya.
 class SesiHariIni extends StatelessWidget {
@@ -214,7 +259,7 @@ class _Bagian extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
+    final kotak = Container(
       padding: const EdgeInsets.only(top: 10),
       decoration: BoxDecoration(
         border: Border(
@@ -239,6 +284,16 @@ class _Bagian extends StatelessWidget {
             ),
           ),
         ],
+      ),
+    );
+    final ketuk = isi.ketuk;
+    if (ketuk == null) return kotak;
+    return Semantics(
+      button: true,
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: ketuk,
+        child: kotak,
       ),
     );
   }

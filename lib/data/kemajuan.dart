@@ -102,7 +102,8 @@ class Kemajuan extends ChangeNotifier {
 
   bool sudahLulus(String id) => pelajaran(id).lulus != null;
 
-  /// Ada cek paham yang lulus atau latihan yang selesai di tanggal [hari].
+  /// Ada cek paham yang lulus, atau latihan atau ulangan yang selesai, di
+  /// tanggal [hari].
   bool belajarPada(DateTime hari) => _hari.contains(_teks(tanggal(hari)));
 
   /// Mencatat lulus cek paham. Mengulang pelajaran tidak mengganti waktunya.
@@ -144,12 +145,27 @@ class Kemajuan extends ChangeNotifier {
     String id, {
     required bool benar,
   }) {
+    _jadwalkan(id, _jawab(jadwal, id, benar: benar));
+    return _simpan();
+  }
+
+  /// Sisa hari sampai [id] muncul lagi kalau dijawab benar sekarang. Hasilnya
+  /// sama sebelum dan sesudah jawaban benarnya dicatat.
+  int jedaKalauBenar(JadwalUlang jadwal, String id) =>
+      _jawab(jadwal, id, benar: true).sisa(_hariIni);
+
+  Ulangan _jawab(JadwalUlang jadwal, String id, {required bool benar}) {
     // Dibaca dari simpanan dulu, karena [jadwal] tidak ikut berubah.
     final lama = switch (_ulang[id]) {
       final json? => _bacaUlangan(json),
       null => jadwal.bahan[id]!,
     };
-    _jadwalkan(id, lama.jawab(benar: benar, hari: _hariIni));
+    return lama.jawab(benar: benar, hari: _hariIni);
+  }
+
+  /// Mencatat hari ini sebagai hari belajar, setelah ulangannya selesai.
+  Future<void> catatUlanganSelesai() {
+    _hari.add(_teks(_hariIni));
     return _simpan();
   }
 
