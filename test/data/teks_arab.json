@@ -1,0 +1,22 @@
+{
+  "diwarnai": [
+    { "potongan": ["نَ", "عْ", "بُدُ"], "sumber": "al-Fatihah ayat 5" },
+    { "potongan": ["ٱلْمُسْ", "تَ", "قِيمَ"], "sumber": "al-Fatihah ayat 6" },
+    { "potongan": ["", "سَ", "يَصْلَىٰ"], "sumber": "al-Masad ayat 3" },
+    { "potongan": ["تَبَّ", "تْ", ""], "sumber": "al-Masad ayat 1" },
+    { "potongan": ["أَحَ", "دٌ", ""], "sumber": "al-Ikhlas ayat 1" },
+    { "potongan": ["", "ٱلْ", "إِنسَٰنَ"], "sumber": "ar-Rahman ayat 3" },
+    { "potongan": ["", "ٱلْ", "إِنسَٰنَ"], "huruf": "balooBhaijaan", "sumber": "ar-Rahman ayat 3" }
+  ],
+  "harakat": [
+    { "kata": "نَعْبُدُ", "tanda": "fathah, sukun, dhammah" },
+    { "kata": "ٱلْبَيْتِ", "tanda": "hamzah washal, kasrah" },
+    { "kata": "تُحَدِّثُ", "tanda": "syaddah dengan kasrah" },
+    { "kata": "تَبَّتْ", "tanda": "syaddah dengan fathah" },
+    { "kata": "أَحَدٌ", "tanda": "tanwin dhammah" },
+    { "kata": "رَسُولًا", "tanda": "tanwin fathah" },
+    { "kata": "جُوعٍ", "tanda": "tanwin kasrah" },
+    { "kata": "ٱلْإِنسَٰنَ", "tanda": "alif kecil" },
+    { "kata": "هَٰٓؤُلَآءِ", "tanda": "tanda panjang" }
+  ]
+}
