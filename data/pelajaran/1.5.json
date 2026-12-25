@@ -1,0 +1,189 @@
+{
+  "format": 1,
+  "id": "1.5",
+  "judul": "Kata yang menceritakan perbuatan",
+  "tujuan": "Membedakan kata perbuatan dari kata yang menamai.",
+  "inti": "Sebagian kata menceritakan yang dilakukan atau terjadi.",
+  "warna": "netral",
+  "langkah": [
+    {
+      "judul": "Kata yang menceritakan perbuatan",
+      "isi": "Sebagian kata menceritakan sesuatu yang dilakukan atau terjadi. خَلَقَ berarti menciptakan, dan إِنسَٰن berarti manusia.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "55:3:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "bagian": ["خَلَقَ", " ٱلْإِنسَـٰنَ"], "tandai": [0]}}
+    },
+    {
+      "judul": "Dua lagi, dan satu yang kamu kenal",
+      "isi": "Ketiganya menceritakan perbuatan. Kalau yang berkata Allah, قَالَ diterjemahkan “berfirman”.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "berkata", "kata": {"kosakata": "qala"}},
+          {"label": "mengetahui", "kata": {"kosakata": "yalamu"}},
+          {"label": "mendapati", "kata": {"kosakata": "wajada"}}
+        ]
+      }
+    },
+    {
+      "judul": "Pelakunya bisa di dalam kata",
+      "isi": "Di kalimat pertama, “Dia” sudah termasuk di خَلَقَ. Di kalimat kedua, pelakunya disebut: رَبُّكَ, artinya Tuhanmu.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "Dia menciptakan manusia",
+            "kata": {"lokasi": "55:3:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "bagian": ["خَلَقَ", " ٱلْإِنسَـٰنَ"], "tandai": [0]}
+          },
+          {"label": "Tuhanmu berfirman", "kata": {"lokasi": "2:30:2-3", "teks": "قَالَ رَبُّكَ", "bagian": ["قَالَ", " رَبُّكَ"], "tandai": [0]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang perbuatan?",
+    "rujukan": "Kolom jenis di data/olahan/kata.tsv: kuncinya fiil, pengecohnya isim",
+    "benar": "{kunci} menceritakan perbuatan.",
+    "salah": "{pilihan} menamai sesuatu.",
+    "lulus": "Kamu mengenali kata perbuatan dua kali berturut-turut. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "84:3:2", "teks": "ٱلْأَرْضُ", "alasan": "ٱلْأَرْضُ berarti bumi, nama tempat."},
+          {"lokasi": "55:3:1", "teks": "خَلَقَ"},
+          {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ", "alasan": "ٱلرَّحِيمِ berarti Maha Penyayang, nama sifat."},
+          {"lokasi": "2:2:2", "teks": "ٱلْكِتَـٰبُ", "alasan": "ٱلْكِتَـٰبُ berarti kitab, nama benda."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya menciptakan."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "1:4:2", "teks": "يَوْمِ", "alasan": "يَوْمِ berarti hari, bukan perbuatan."},
+          {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ", "alasan": "مُّحَمَّدٌ adalah nama orang."},
+          {"lokasi": "26:117:1", "teks": "قَالَ"},
+          {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ", "alasan": "ٱلْحَمْدُ berarti segala puji, bukan perbuatan."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya berkata."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "100:9:2", "teks": "يَعْلَمُ"},
+          {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ", "alasan": "ٱلْإِنسَـٰنَ berarti manusia, bukan perbuatan."},
+          {"lokasi": "50:37:8", "teks": "قَلْبٌ", "alasan": "قَلْبٌ berarti hati, bukan perbuatan."},
+          {"lokasi": "1:1:3", "teks": "ٱلرَّحْمَـٰنِ", "alasan": "ٱلرَّحْمَـٰنِ berarti Maha Pemurah, nama sifat."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya mengetahui."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ", "alasan": "ٱلرَّحِيمِ berarti Maha Penyayang, nama sifat."},
+          {"lokasi": "2:2:2", "teks": "ٱلْكِتَـٰبُ", "alasan": "ٱلْكِتَـٰبُ berarti kitab, nama benda."},
+          {"lokasi": "84:3:2", "teks": "ٱلْأَرْضُ", "alasan": "ٱلْأَرْضُ berarti bumi, nama tempat."},
+          {"lokasi": "28:23:5", "teks": "وَجَدَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya mendapati."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ", "alasan": "ٱلْإِنسَـٰنَ berarti manusia, bukan perbuatan."},
+          {"lokasi": "75:10:1", "teks": "يَقُولُ"},
+          {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ", "alasan": "ٱلْحَمْدُ berarti segala puji, bukan perbuatan."},
+          {"lokasi": "1:4:2", "teks": "يَوْمِ", "alasan": "يَوْمِ berarti hari, bukan perbuatan."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya juga berkata."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Kata yang menceritakan perbuatan",
+    "baris": [
+      {"kata": {"kosakata": "khalaqa"}, "teks": "Berarti menciptakan"},
+      {"kata": {"kosakata": "qala"}, "teks": "Berarti berkata, atau berfirman"},
+      {"kata": {"kosakata": "yalamu"}, "teks": "Berarti mengetahui"},
+      {"kata": {"kosakata": "rabbuka"}, "teks": "Pelaku, berarti Tuhanmu"}
+    ],
+    "isi": "Tanyakan: kata ini menceritakan sesuatu yang dilakukan atau terjadi? Kalau ya, itu kata perbuatan.",
+    "selain": {"kata": {"kosakata": "insan"}, "teks": "Berarti manusia. Ini menamai, bukan perbuatan."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["qala", "insan", "khalaqa", "rabbuka", "yalamu"],
+          "kata": ["khalaqa", "rabbuka", "yalamu", "qala", "insan"],
+          "ingat": {
+            "khalaqa": "Ingat “Dia menciptakan manusia”.",
+            "rabbuka": "Kata ini menamai, bukan perbuatan.",
+            "yalamu": "Bunyinya dekat dengan عِلْم, ilmu.",
+            "qala": "Kadang diterjemahkan berfirman.",
+            "insan": "Bunyinya dekat dengan kata insan."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "55:3", "kata": ["خَلَقَ", "ٱلْإِنسَـٰنَ"]},
+        {"lokasi": "26:117", "kata": ["قَالَ", "رَبِّ", "إِنَّ", "قَوْمِى", "كَذَّبُونِ"]},
+        {"lokasi": "28:69", "kata": ["وَرَبُّكَ", "يَعْلَمُ", "مَا", "تُكِنُّ", "صُدُورُهُمْ", "وَمَا", "يُعْلِنُونَ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "55:3:1",
+          "pilihan": ["qala", "khalaqa", "yalamu", "wajada"],
+          "jawab": 1,
+          "alasan": "“Dia” sudah termasuk di dalam katanya."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "55:3:2",
+          "pilihan": ["rabbuka", "ard", "insan", "yawm"],
+          "jawab": 2,
+          "alasan": "Kata ini menamai, bukan perbuatan."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "26:117:1",
+          "pilihan": ["qala", "wajada", "khalaqa", "yalamu"],
+          "jawab": 0,
+          "alasan": "Kata ini menceritakan perbuatan."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "28:69:1",
+          "pilihan": [
+            {"teks": "bagi Tuhanmu", "dari": ["li", "rabbuka"]},
+            {"teks": "dengan Tuhanmu", "dari": ["bi", "rabbuka"]},
+            {"teks": "dari Tuhanmu", "dari": ["min", "rabbuka"]},
+            {"teks": "dan Tuhanmu", "dari": ["wa", "rabbuka"], "kutipan": "Dan Tuhan-mu"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Kata sesudahnya menyebut pelakunya."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "28:69:2",
+          "pilihan": ["khalaqa", "yalamu", "qala", "insan"],
+          "jawab": 1,
+          "alasan": "Pelakunya disebut di kata sebelumnya."
+        }
+      ]
+    }
+  ]
+}

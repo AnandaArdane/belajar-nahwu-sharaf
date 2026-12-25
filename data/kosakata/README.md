@@ -29,7 +29,7 @@ Ada kata yang artinya sama, misalnya نَاس dan إِنسَٰن (manusia), sert
 
 ## Pilihan untuk Tahap 1
 
-Kurikulum hanya menyebut "40 kata pertama" tanpa daftarnya. Isi `tahap-1.json` disusun dari kata-kata di kaidah dan contoh pelajaran 1.1–1.10, ditambah kata al-Fatihah 1–3 untuk penutup tahap. رَحْمَٰن dan ٱلْحَمْد belum disebut di pelajaran mana pun, jadi keduanya ditempatkan di 1.4. أَمْوَٰل dan أَوْلَٰد ditempatkan di 1.7, karena baru dijelaskan di sana. Contoh ayatnya di 1.1 hanya untuk فِتْنَة.
+Kurikulum hanya menyebut "40 kata pertama" tanpa daftarnya. Isi `tahap-1.json` disusun dari kata-kata di kaidah dan contoh pelajaran 1.1–1.10, ditambah kata al-Fatihah 1–3 untuk penutup tahap. رَحْمَٰن dan ٱلْحَمْد tidak disebut di kurikulum, jadi keduanya ditempatkan dan dijelaskan di 1.4. أَمْوَٰل dan أَوْلَٰد ditempatkan di 1.7, karena baru dijelaskan di sana. Contoh ayatnya di 1.1 hanya untuk فِتْنَة.
 
 Arti yang diganti atau dirujuk ke ayat lain, karena terjemahan ayat contohnya berbeda:
 

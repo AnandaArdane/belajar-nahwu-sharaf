@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "akar-desain",
+  "latihan": [
+    {
+      "jenis": "akar",
+      "judul": "Temukan tiga huruf akarnya",
+      "petunjuk": "Mulai dari kanan. Sisanya huruf tambahan.",
+      "penjelasan": "Akarnya {akar}. Kata seakar muncul {seakar} kali di al-Quran. Huruf lainnya tambahan.",
+      "soal": [
+        {"id": "akar-1", "kata": {"lokasi": "1:2:4", "teks": "ٱلْعَٰلَمِينَ"}, "huruf": ["ا", "ل", "ع", "ل", "م", "ي", "ن"], "akar": "ع ل م", "seakar": 854}
+      ]
+    }
+  ]
+}

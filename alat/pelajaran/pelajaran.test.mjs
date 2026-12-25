@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { periksaJalur, periksaKurikulum, periksaMateri, periksaPelajaran, periksaPenutup, periksaSemua } from './periksa.mjs';
+import { tolakAkar } from './akar.mjs';
 import { Konteks } from './konteks.mjs';
 import { LATIHAN, periksaBabak } from './soal.mjs';
 import { bacaFolder, bacaJson, bacaRujukan, penuhi } from './rujukan.mjs';
@@ -182,6 +183,37 @@ test('pilah kata', () => {
   assert.match(periksa((s) => { s[1].kata = kata('1:2:1', [al + hamd.slice(0, 2), hamd.slice(2)], 0); }), /tidak dipotong di batas katanya/);
 });
 
+test('detektif akar', () => {
+  const contoh = bacaJson('alat/pelajaran/uji/akar.json').latihan[0];
+  const periksa = (ubah = () => {}, sampai = '4.9') => {
+    const c = new Konteks(r, sampai);
+    const b = salin(contoh);
+    ubah(b.soal[0], b);
+    periksaBabak(c, b, 'akar', LATIHAN);
+    return c.masalah.join('\n');
+  };
+  assert.equal(periksa(), '');
+  assert.match(periksa(undefined, '4.8'), /baru diajarkan di 4\.9/);
+  assert.match(periksa((s) => { s.huruf.pop(); }), /hurufnya menurut data: \["ا","ل","ع","ل","م","ي","ن"\]/);
+  assert.match(periksa((s) => { s.akar = 'ع م ل'; }), /akarnya menurut data: ع ل م/);
+  assert.match(periksa((s) => { s.seakar = 853; }), /menurut data: 854/);
+  assert.match(periksa((s) => { s.kata.bagian = ['ٱلْ', 'عَـٰلَمِينَ']; }), /hanya berisi lokasi dan teks/);
+  assert.match(periksa((_, b) => { b.penjelasan = 'Kata seakar muncul {seakar} kali.'; }), /harus menyebut \{akar\}/);
+  assert.match(periksa((_, b) => { b.penjelasan += 'a'.repeat(60); }), /batasnya 120/);
+
+  const tolak = (lokasi) => tolakAkar(r.kata.get(lokasi), r);
+  assert.equal(tolak('1:2:4'), null); // ٱلْعَـٰلَمِينَ
+  assert.match(tolak('1:5:1'), /satu akar yang jelas/); // إِيَّاكَ
+  assert.match(tolak('2:34:8'), /satu akar yang jelas/); // إِبْلِيسَ, tanpa akar di sumber
+  assert.match(tolak('78:1:1'), /satu akar yang jelas/); // عَمَّ, dua inti
+  assert.match(tolak('114:4:3'), /akarnya 4 huruf/); // ٱلْوَسْوَاسِ
+  assert.match(tolak('2:30:4'), /diperselisihkan/); // لِلْمَلَـٰٓئِكَةِ
+  assert.match(tolak('1:2:2'), /nama/); // لِلَّهِ
+  assert.match(tolak('1:1:1'), /bisa berubah/); // بِسْمِ
+  assert.match(tolak('1:2:3'), /tidak tampak semuanya/); // رَبِّ
+  assert.match(tolak('110:1:3'), /tidak punya huruf tambahan/); // نَصْرُ
+});
+
 test('pengecoh yang artinya juga benar ditolak', () => {
   const soal = (p) => p.latihan[0].soal[1];
   ditolak('penutup', (p) => { soal(p).pilihan[0] = { teks: 'Maha Penyayang', alasan: 'x' }; }, /juga arti yang benar/);
@@ -272,6 +304,12 @@ test('jalur belajar dicocokkan dengan kurikulum dan berkas pelajaran', () => {
   assert.match(ubah((t) => { t.length = 1; }), /pelajaran 2\.2 tidak ada di jalur/);
   assert.match(ubah((_, p) => { p['2.3.json'].latihan = []; }), /2\.3 menutup sesi/);
   assert.match(ubah((_, p) => { p['2.2.json'].latihan = p['2.3.json'].latihan; }), /latihan 2\.2 tidak akan tampil/);
+});
+
+test('kunci kata perbuatan di 1.5 cocok dengan jenis katanya di data', () => {
+  for (const s of pelajaran['1.5.json'].cek.soal) {
+    s.pilihan.forEach((p, i) => assert.equal(r.kata.get(p.lokasi).jenis, i === s.jawab ? 'fiil' : 'isim', `${s.id} ${p.teks}`));
+  }
 });
 
 test('mesin tashrif', () => {
