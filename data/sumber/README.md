@@ -8,6 +8,7 @@ Berkas di folder ini adalah salinan utuh dari situs resminya. Jangan diubah, ter
 | `tanzil/quran-data.xml` | Nama surah, jumlah ayat, juz, dan halaman | Metadata Tanzil 1.0 | CC BY | 25 Desember 2026 dari [tanzil.net](https://tanzil.net/res/text/metadata/quran-data.xml) |
 | `quranic-corpus/quranic-corpus-morphology-0.4.txt` | Jenis kata, akar, dan bentuk untuk 128.219 potongan kata | Quranic Arabic Corpus 0.4 (2011) | GNU GPL, salinan harus utuh | 25 Desember 2026 dari [corpus.quran.com/download](https://corpus.quran.com/download/default.jsp) |
 | `quranenc/indonesian_complex_v1.0.1-xml.1.xml` | Terjemahan Berbahasa Indonesia, Kompleks King Fahd: arti dan catatan kaki 6.236 ayat | 1.0.1 (26 Juni 2025) | Boleh diterbitkan ulang dengan syarat di bawah | 25 Desember 2026 dari [quranenc.com](https://quranenc.com/en/browse/indonesian_complex) |
+| `quranic-treebank/Quranic.rar` | Kedudukan i'rab dan hubungan antarkata untuk 128.219 potongan kata, dalam `Quranic.csv` | Commit [`e791af7`](https://github.com/NoorBayan/Quranic/tree/e791af79b8e4f853610da455b87442cedec49118) | MIT, teksnya di `quranic-treebank/LICENSE` | 25 Desember 2026 dari [NoorBayan/Quranic](https://github.com/NoorBayan/Quranic) |
 
 Pilihan saat mengunduh teks: jenis Uthmani, keluaran XML, dengan tanda waqaf, tanda sajdah, alif kecil, dan tatweel. Tanda rubu' hizb tidak disertakan. Basmalah pembuka 112 surah ada di atribut `bismillah`, bukan di teks ayat 1.
 
