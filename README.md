@@ -4,11 +4,14 @@ Aplikasi Flutter untuk belajar nahwu dan sharaf dari ayat al-Quran, dalam bahasa
 
 Status: tahap pondasi. Aplikasinya belum bisa dipakai.
 
+APK terbaru untuk Android: [unduh](https://github.com/AnandaArdane/belajar-nahwu-sharaf/releases/tag/terbaru)
+
 - `kurikulum/kurikulum.json`: 111 pelajaran dalam 11 tahap
 - `docs/keputusan.md`: keputusan yang berlaku di semua pekerjaan
 - `docs/sumber-data.md`: sumber data al-Quran dan syarat pakainya
 - `data/olahan/`: tabel semua kata al-Quran dengan jenis, akar, dan bentuknya
 - `docs/acuan-desain.md`: gambar acuan tampilan dan cara membandingkannya dengan aplikasi
+- `docs/rilis-apk.md`: cara APK dibuat, ditandatangani, dan diberi nomor
 - `CLAUDE.md`: aturan kerja untuk setiap sesi
 
 ## Menjalankan aplikasi
