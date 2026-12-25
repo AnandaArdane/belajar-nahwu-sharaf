@@ -10,21 +10,30 @@ Json periksaFormat(Json json, String nama) => json['format'] == formatData
     ? json
     : throw FormatException('$nama: format ${json['format']} tidak dikenal');
 
-/// Data bersama yang dirujuk berkas pelajaran: nama surah dan kosakata.
+/// Data bersama yang dirujuk berkas pelajaran: nama surah, kosakata, dan syarat.
 class Materi {
-  Materi({required Json surah, required Iterable<Json> kosakata})
-    : _surah = periksaFormat(surah, 'surah')['nama'],
-      _kosakata = {
-        for (final berkas in kosakata)
-          for (final Json k in periksaFormat(berkas, 'kosakata')['kata'])
-            k['id']: k,
-      };
+  Materi({
+    required Json surah,
+    required Iterable<Json> kosakata,
+    required Json syarat,
+  }) : _surah = periksaFormat(surah, 'surah')['nama'],
+       _syarat = periksaFormat(syarat, 'syarat')['syarat'],
+       _kosakata = {
+         for (final berkas in kosakata)
+           for (final Json k in periksaFormat(berkas, 'kosakata')['kata'])
+             k['id']: k,
+       };
 
   final Json _surah;
+  final Json _syarat;
   final Map<String, Json> _kosakata;
 
   String surah(String nomor) =>
       _surah[nomor] ?? (throw FormatException('Surah $nomor tidak ada'));
+
+  /// Nama syarat untuk pengguna, misalnya "Tanwin".
+  String syarat(String id) =>
+      _syarat[id]?['nama'] ?? (throw FormatException('Syarat $id tidak ada'));
 
   Json kosakata(String id) =>
       _kosakata[id] ?? (throw FormatException('Kosakata $id tidak ada'));
