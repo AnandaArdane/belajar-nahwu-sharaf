@@ -6,6 +6,7 @@ import '../data/pelajaran.dart';
 import '../data/posisi.dart';
 import '../data/sesi.dart';
 import '../data/tanda.dart';
+import '../latihan/ulang.dart';
 import 'cek_paham.dart';
 import 'latihan.dart';
 import 'pembuka.dart';
@@ -22,6 +23,7 @@ class LayarSesi extends StatefulWidget {
     this.sesi, {
     super.key,
     required this.surah,
+    required this.ulang,
     this.tahapLanjut,
     required this.kemajuan,
     required this.tanda,
@@ -33,6 +35,9 @@ class LayarSesi extends StatefulWidget {
 
   /// Surah di Beranda, untuk kata yang dinyalakan sesi ini.
   final List<SurahMenyala> surah;
+
+  /// Untuk yang diulang besok.
+  final BahanUlang ulang;
 
   /// Nomor tahap setelah [Penutup]. Kosong kalau tidak ada.
   final int? tahapLanjut;
@@ -208,6 +213,7 @@ class _LayarSesiState extends State<LayarSesi> {
         ),
         _Selesai() => LayarSelesai.dari(
           widget.surah,
+          ulang: widget.ulang,
           sesi: sesi,
           kemajuan: kemajuan,
           pertama: _pertama,

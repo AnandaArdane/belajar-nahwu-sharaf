@@ -92,6 +92,7 @@ void main() {
             home: LayarSesi(
               sesi,
               surah: isi.surah,
+              ulang: isi.ulang,
               kemajuan: kemajuan,
               tanda: await DaftarTanda.buka(),
               keluar: () {},

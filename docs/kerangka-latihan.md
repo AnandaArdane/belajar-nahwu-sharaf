@@ -7,7 +7,8 @@
 | `lib/latihan/latihan.dart` | `Latihan`, kelas dasar semua jenis, dan `Giliran`, hubungan satu soal dengan kerangkanya |
 | `lib/latihan/daftar.dart` | Satu-satunya tempat mendaftarkan jenis latihan |
 | `lib/latihan/antrean.dart` | Urutan soal, tanpa tampilan |
-| `lib/latihan/soal_beruntun.dart` | Soal dengan satu kartu dan pilihan arti. Bisa dipakai juga oleh ulangan harian |
+| `lib/latihan/soal_beruntun.dart` | Soal dengan satu kartu dan pilihan arti. Dipakai juga oleh ulangan harian |
+| `lib/latihan/ulang.dart` | Soal [ulangan harian](jadwal-ulang.md#layar-ulang) |
 | `lib/latihan/arti_ayat.dart` | Jenis `arti-ayat`, contoh jenis yang lengkap |
 | `lib/latihan/buru.dart` | Jenis `buru`: mencari kata di dalam ayatnya |
 | `lib/latihan/pasang_arti.dart` | Jenis `pasang-arti`: memasangkan lima kata dengan artinya |
@@ -27,6 +28,7 @@
 - Soal yang keliru atau dijawab "Saya belum yakin" pindah ke akhir antrean, tanpa jawaban lamanya. Latihan baru habis setelah semua soalnya dijawab benar.
 - `giliran.ulang` memulai soal yang sama dari awal, untuk tombol "Coba soal ini lagi". Hasil terakhir yang dipakai, tetapi soalnya tetap tercatat pernah keliru.
 - Kalau hanya ada satu latihan, garis kemajuan dihitung per soal dan hanya bertambah saat jawabannya benar. Kalau ada beberapa latihan, garisnya dihitung per latihan, seperti "Latihan 1 dari 2" di desain. Kalau satu-satunya latihan hanya punya satu soal, `Latihan.hitungan` boleh membaginya lagi, misalnya lima kata di pasangkan arti.
+- `dijawab` dipanggil setiap kali soal dijawab. Ulangan harian memakainya supaya hasilnya tersimpan walaupun ditinggal di tengah jalan.
 - `selesai` menerima id soal yang pernah keliru, dan kata yang keliru sebagai `kata:kitab`, untuk disimpan (A6) dan dijadwalkan ulang (C13).
 - Tombol "Tandai" hanya tampil kalau `tandai` diisi dengan `Penanda`, lihat [tanda.md](tanda.md).
 
@@ -34,7 +36,8 @@
 
 1. Buat satu berkas di `lib/latihan/` berisi turunan `Latihan`: pembaca datanya, `idSoal`, `kataSoal`, dan `tampilkan`.
 2. Di tampilannya, panggil `giliran.jawab(benar: ...)` sekali begitu hasilnya diketahui, lalu `giliran.lanjut()` dari tombol di bawah.
-3. Daftarkan di `lib/latihan/daftar.dart`. Pemeriksa datanya didaftarkan di `LATIHAN` di `alat/pelajaran/soal.mjs`.
+3. Isi `namaSoal` dengan yang dilatih, misalnya "Tanda tanwin". Tulisan ini tampil di "Diulang besok".
+4. Daftarkan di `lib/latihan/daftar.dart`. Pemeriksa datanya didaftarkan di `LATIHAN` di `alat/pelajaran/soal.mjs`.
 
 Jenis yang belum terdaftar ditolak saat berkasnya dibaca.
 

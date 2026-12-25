@@ -26,6 +26,9 @@ class JenisKetukTanda extends Latihan {
   String kataSoal(int soal) => _isi.soal[soal].kata.teks;
 
   @override
+  String namaSoal(int soal) => _isi.soal[soal].nama;
+
+  @override
   Widget tampilkan(int soal, Giliran giliran) =>
       KetukTanda(_isi, _isi.soal[soal], giliran: giliran);
 }

@@ -38,6 +38,9 @@ class LatihanPilah extends Latihan {
   String kataSoal(int soal) => _soal[soal].kata.teks;
 
   @override
+  String namaSoal(int soal) => judul;
+
+  @override
   bool get kepalaUngu => true;
 
   @override

@@ -36,6 +36,9 @@ class LatihanTashrif extends Latihan {
   };
 
   @override
+  String namaSoal(int soal) => judul;
+
+  @override
   bool get kepalaUngu => true;
 
   @override

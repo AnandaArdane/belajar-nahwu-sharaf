@@ -30,6 +30,6 @@ Satu sesi adalah satu pelajaran atau lebih yang dikerjakan sekali jalan, lalu di
 
 `test/pembuka_test.dart` membandingkan tiga papan desainnya.
 
-Sesi yang diulang tidak menyalakan kata baru, jadi judul hasilnya "Sesi hari ini selesai". Bagian "Diulang besok" tampil kalau `LayarSelesai.ulang` diisi, menunggu hitungan jadwal ulang (C13).
+Sesi yang diulang tidak menyalakan kata baru, jadi judul hasilnya "Sesi hari ini selesai". Bagian "Diulang besok" berisi semua yang dijadwalkan besok: soal yang keliru menurut yang dilatih, misalnya "Tanda ال", lalu kosakatanya di satu baris. Bagian ini tidak tampil kalau besok tidak ada ulangan.
 
 `test/sesi_test.dart` memainkan 2.2 dan 2.3 dari Beranda sampai selesai, dan mencocokkan setiap layar yang belum dijawab dengan papan desainnya.

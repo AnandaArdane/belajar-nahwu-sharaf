@@ -34,6 +34,9 @@ class LatihanAkar extends Latihan {
   String kataSoal(int soal) => _soal[soal].kata;
 
   @override
+  String namaSoal(int soal) => judul;
+
+  @override
   bool get kepalaUngu => true;
 
   @override

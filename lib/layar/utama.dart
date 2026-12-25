@@ -2,13 +2,17 @@ import 'package:material_ui/material_ui.dart';
 
 import '../data/kemajuan.dart';
 import '../data/pemuat.dart';
+import '../data/pilihan_latihan.dart';
 import '../data/sesi.dart';
 import '../data/tanda.dart';
 import '../komponen/menu_utama.dart';
 import 'beranda.dart';
 import 'jalur.dart';
+import 'latihan.dart';
+import 'pilih_latihan.dart';
 import 'sesi.dart';
 import 'sumber.dart';
+import 'ulang.dart';
 
 /// Halaman dengan menu di bawahnya.
 class LayarUtama extends StatefulWidget {
@@ -54,6 +58,7 @@ class _LayarUtamaState extends State<LayarUtama> {
       builder: (context) => LayarSesi(
         sesi,
         surah: widget.isi.surah,
+        ulang: widget.isi.ulang,
         tahapLanjut: switch (sesi) {
           Penutup(:final tahap) => widget.isi.jalur.sesudah(tahap),
           _ => null,
@@ -64,6 +69,42 @@ class _LayarUtamaState extends State<LayarUtama> {
         selesai: () {
           // Tahap berikutnya dibuka dari jalur.
           _pilih(sesi is Penutup ? HalamanUtama.jalur : HalamanUtama.beranda);
+          Navigator.pop(context);
+        },
+      ),
+    ),
+  );
+
+  void _bukaUlang() => Navigator.push(
+    context,
+    MaterialPageRoute<void>(
+      builder: (context) => LayarUlang(
+        widget.isi.ulang,
+        kemajuan: widget.kemajuan,
+        tanda: widget.tanda,
+        keluar: () => Navigator.pop(context),
+        belajar: () {
+          _pilih(HalamanUtama.jalur);
+          Navigator.pop(context);
+        },
+      ),
+    ),
+  );
+
+  void _latih(BahanLatihan bahan) => Navigator.push(
+    context,
+    MaterialPageRoute<void>(
+      builder: (context) => LayarLatihan(
+        [bahan.latihan],
+        tandai: Penanda(widget.tanda, AsalSoal.latihan(bahan.sesi.idLatihan)),
+        keluar: () => Navigator.pop(context),
+        teksAkhir: 'Selesai',
+        selesai: (keliru) {
+          widget.kemajuan.catatLatihanBebas(
+            bahan.sesi.idLatihan,
+            bahan.latihan.idSoal,
+            keliru,
+          );
           Navigator.pop(context);
         },
       ),
@@ -82,14 +123,21 @@ class _LayarUtamaState extends State<LayarUtama> {
     final LayarUtama(:isi, :kemajuan, :jam) = widget;
     // Halaman baru didaftarkan di sini. Yang belum ada tidak tampil di menu.
     final halaman = <HalamanUtama, Widget Function()>{
-      HalamanUtama.beranda: () =>
-          LayarBeranda(isi, kemajuan: kemajuan, hariIni: jam(), buka: _buka),
+      HalamanUtama.beranda: () => LayarBeranda(
+        isi,
+        kemajuan: kemajuan,
+        hariIni: jam(),
+        buka: _buka,
+        bukaUlang: _bukaUlang,
+      ),
       HalamanUtama.jalur: () => LayarJalur(
         isi.jalur,
         kemajuan: kemajuan,
         buka: _buka,
         sumber: _bukaSumber,
       ),
+      HalamanUtama.latihan: () =>
+          LayarPilihLatihan(isi.latihan, kemajuan: kemajuan, buka: _latih),
     };
     return PopScope(
       canPop: _halaman == HalamanUtama.beranda,

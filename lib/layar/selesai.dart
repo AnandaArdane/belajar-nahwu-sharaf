@@ -2,17 +2,14 @@ import 'package:material_ui/material_ui.dart';
 
 import '../data/kemajuan.dart';
 import '../data/menyala.dart';
-import '../data/pelajaran.dart';
 import '../data/sesi.dart';
 import '../gaya/huruf.dart';
 import '../gaya/warna.dart';
+import '../komponen/daftar_ulang.dart';
 import '../komponen/kepala_ungu.dart';
-import '../komponen/teks_arab.dart';
 import '../komponen/teks_menyala.dart';
 import '../komponen/tombol.dart';
-
-/// Yang akan diulang, misalnya "Tanda ال" dengan contoh ٱلْبَيْتِ.
-typedef BarisUlang = ({String nama, KataArab kata});
+import '../latihan/ulang.dart';
 
 /// Hasil satu sesi: kata yang baru menyala dan yang diulang besok.
 class LayarSelesai extends StatelessWidget {
@@ -28,6 +25,7 @@ class LayarSelesai extends StatelessWidget {
 
   factory LayarSelesai.dari(
     List<SurahMenyala> surah, {
+    required BahanUlang ulang,
     required Sesi sesi,
     required Kemajuan kemajuan,
     required bool pertama,
@@ -44,6 +42,9 @@ class LayarSelesai extends StatelessWidget {
       kata: tampil.kata,
       menyala: tampil.menyala(kemajuan),
       baru: pertama ? tampil.dari(sesi) : const {},
+      ulang: ulang.menurutNama(
+        ulang.jadwal(kemajuan).berikutnya[1] ?? const [],
+      ),
       selesai: selesai,
     );
   }
@@ -56,7 +57,7 @@ class LayarSelesai extends StatelessWidget {
   final Set<int> menyala;
   final Set<int> baru;
 
-  /// Kosong selama jadwal ulangnya belum ada.
+  /// Yang diulang besok. Kosong kalau tidak ada.
   final List<BarisUlang> ulang;
   final VoidCallback selesai;
 
@@ -115,7 +116,13 @@ class LayarSelesai extends StatelessWidget {
                       ),
                       const SizedBox(height: 14),
                       const Spacer(),
-                      if (ulang.isNotEmpty) _Ulang(ulang),
+                      if (ulang.isNotEmpty)
+                        DaftarUlang(
+                          'Diulang besok',
+                          ulang,
+                          tinggi: 54,
+                          terbanyak: 5,
+                        ),
                       const SizedBox(height: 14),
                       Tombol('Selesai', gaya: GayaTombol.maju, ketuk: selesai),
                     ],
@@ -125,69 +132,6 @@ class LayarSelesai extends StatelessWidget {
             ],
           ),
         ),
-      ),
-    );
-  }
-}
-
-class _Ulang extends StatelessWidget {
-  const _Ulang(this.baris);
-
-  final List<BarisUlang> baris;
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.fromLTRB(18, 14, 18, 4),
-      decoration: const BoxDecoration(
-        color: Warna.unguSedang,
-        borderRadius: BorderRadius.all(Radius.circular(22)),
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Semantics(
-            header: true,
-            child: Text(
-              'Diulang besok',
-              style: Huruf.tombol.copyWith(color: Warna.latar),
-            ),
-          ),
-          for (final (i, b) in baris.indexed)
-            Container(
-              // Garisnya menambah tinggi baris, sama dengan di desain.
-              constraints: BoxConstraints(minHeight: i == 0 ? 54 : 55),
-              decoration: i == 0
-                  ? null
-                  : const BoxDecoration(
-                      border: Border(top: BorderSide(color: Warna.ungu)),
-                    ),
-              child: Row(
-                spacing: 12,
-                children: [
-                  Expanded(
-                    // Tanpa jarak ini, pembulatan tinggi baris menurunkannya.
-                    child: Padding(
-                      padding: const EdgeInsets.only(bottom: 2),
-                      child: Text(
-                        b.nama,
-                        style: Huruf.isi.copyWith(color: Warna.latar),
-                      ),
-                    ),
-                  ),
-                  TeksArab(
-                    [PotonganArab(b.kata.teks)],
-                    ukuran: 22,
-                    tinggi: 1,
-                    tebal: HurufArab.untuk(b.kata.teks) == HurufArab.readexPro
-                        ? FontWeight.w500
-                        : FontWeight.w600,
-                    warna: Warna.latar,
-                  ),
-                ],
-              ),
-            ),
-        ],
       ),
     );
   }

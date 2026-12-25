@@ -27,6 +27,12 @@ class LatihanPasangArti extends Latihan {
   @override
   String kataSoal(int soal) => _soal[soal].kata.first.teks;
 
+  /// Pengingat arti menurut id kosakatanya.
+  Map<String, String> get ingat => {
+    for (final s in _soal)
+      for (final k in s.kata) k.id: k.ingat,
+  };
+
   @override
   ({String nama, int jumlah}) hitungan(int soal) =>
       (nama: 'Kata terpasang:', jumlah: _soal[soal].arti.length);
