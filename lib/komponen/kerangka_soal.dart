@@ -11,12 +11,16 @@ class KerangkaSoal extends StatefulWidget {
     required this.isi,
     required this.umpan,
     required this.tombol,
+    this.gulirKeUmpan = true,
   });
 
   final String judul;
   final Widget isi;
   final UmpanBalik umpan;
   final Widget tombol;
+
+  /// Di layar kecil, bergulir ke [umpan] setiap kali isinya berubah.
+  final bool gulirKeUmpan;
 
   @override
   State<KerangkaSoal> createState() => _KerangkaSoalState();
@@ -29,6 +33,7 @@ class _KerangkaSoalState extends State<KerangkaSoal> {
   void didUpdateWidget(KerangkaSoal lama) {
     super.didUpdateWidget(lama);
     final umpan = widget.umpan;
+    if (!widget.gulirKeUmpan) return;
     if (umpan.judul == lama.umpan.judul && umpan.isi == lama.umpan.isi) return;
     // Di layar kecil, penjelasannya bisa berada di bawah batas layar.
     WidgetsBinding.instance.addPostFrameCallback((_) {

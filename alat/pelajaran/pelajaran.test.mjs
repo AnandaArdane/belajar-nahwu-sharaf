@@ -36,6 +36,14 @@ test('pelajaran 1.1 dan penutup Tahap 1 dari contoh isi B2 bisa ditulis dengan f
   assert.deepEqual(periksaPenutup(berkas.penutup, r), []);
 });
 
+test('semua kata Tahap 1 bisa dipasangkan tepat sekali', () => {
+  const p = bacaJson('alat/pelajaran/uji/pasang-tahap-1.json');
+  assert.deepEqual(periksaPenutup(p, r), []);
+  const dipakai = p.latihan[0].soal.flatMap((s) => s.arti).sort();
+  assert.deepEqual(dipakai, bacaJson('data/kosakata/tahap-1.json').kata.map((k) => k.id).sort());
+  assert.equal(dipakai.length, 40);
+});
+
 test('contoh harus sama persis dengan ayatnya', () => {
   const visual = (p) => p.langkah[0].visual.kata;
   ditolak('2.2', (p) => { visual(p).lokasi = '106:3:3'; }, /tidak sama dengan 106:3:3/);

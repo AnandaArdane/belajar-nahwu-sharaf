@@ -10,6 +10,7 @@
 | `lib/latihan/soal_beruntun.dart` | Soal dengan satu kartu dan pilihan arti. Bisa dipakai juga oleh ulangan harian |
 | `lib/latihan/arti_ayat.dart` | Jenis `arti-ayat`, contoh jenis yang lengkap |
 | `lib/latihan/buru.dart` | Jenis `buru`: mencari kata di dalam ayatnya |
+| `lib/latihan/pasang_arti.dart` | Jenis `pasang-arti`: memasangkan lima kata dengan artinya |
 | `lib/latihan/ketuk_tanda.dart` | Jenis `ketuk-tanda`. Tampilannya di [`KetukTanda`](latihan-ketuk.md) |
 | `lib/komponen/kerangka_soal.dart` | Judul, isi, penjelasan, dan tombol. Bergulir sendiri ke penjelasannya di layar kecil |
 | `lib/komponen/umpan_balik.dart` | Penjelasan jawaban |
@@ -21,7 +22,7 @@
 
 - Soal yang keliru atau dijawab "Saya belum yakin" pindah ke akhir antrean, tanpa jawaban lamanya. Latihan baru habis setelah semua soalnya dijawab benar.
 - `giliran.ulang` memulai soal yang sama dari awal, untuk tombol "Coba soal ini lagi". Hasil terakhir yang dipakai, tetapi soalnya tetap tercatat pernah keliru.
-- Kalau hanya ada satu latihan, garis kemajuan dihitung per soal dan hanya bertambah saat jawabannya benar. Kalau ada beberapa latihan, garisnya dihitung per latihan, seperti "Latihan 1 dari 2" di desain.
+- Kalau hanya ada satu latihan, garis kemajuan dihitung per soal dan hanya bertambah saat jawabannya benar. Kalau ada beberapa latihan, garisnya dihitung per latihan, seperti "Latihan 1 dari 2" di desain. Kalau satu-satunya latihan hanya punya satu soal, `Latihan.hitungan` boleh membaginya lagi, misalnya lima kata di pasangkan arti.
 - `selesai` menerima id soal yang pernah keliru, untuk disimpan (A6) dan dijadwalkan ulang (C13).
 - Tombol "Tandai" hanya tampil kalau `tandai` diisi. Lembarnya dibuat di B9.
 
@@ -39,10 +40,17 @@ Jenis yang belum terdaftar ditolak saat berkasnya dibaca.
 - Warna, bentuk, dan font katanya mengikuti `berarti` dari `syarat` di `data/materi/syarat.json`. Untuk huruf, pemeriksa menolak ayat yang memuat huruf menempel, misalnya بِٱلْقَلَمِ, karena satu ubin jadi punya dua jawaban.
 - `arti` di soal boleh dikosongkan. Kalau diisi, teksnya harus sama dengan `data/arti/arti-ayat.json` tanpa nomor catatan kakinya.
 
+## Pasangkan arti
+
+- Satu soal adalah satu babak berisi lima kata. Tulisan dan artinya diambil dari `data/kosakata/`, dan pengingatnya dari `ingat` di berkas latihannya.
+- Babaknya tidak diulang. Kata yang keliru atau dijawab "Saya belum yakin" dicatat dengan `giliran.catatKeliru`, lalu masuk [jadwal ulang](jadwal-ulang.md) besok.
+- "Saya belum yakin" membuka pasangan yang sedang dicari. Kalau belum ada yang dipilih, yang dibuka kata pertama yang belum terpasang.
+- `alat/pelajaran/uji/pasang-tahap-1.json` memuat ke-40 kata Tahap 1 dalam delapan babak. Di sana `ingat` hanya berisi letak ayatnya. Pengingat yang sebenarnya ditulis bersama isi pelajarannya.
+
 ## Mencobanya di ponsel
 
 ```sh
 flutter run -t test/uji_latihan.dart --dart-define=berkas=$(base64 -w0 alat/pelajaran/uji/tahap-1.json)
 ```
 
-`test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, dan semua papan berburu di ayat. Isinya disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.
+`test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, dan semua papan berburu di ayat. `test/pasang_arti_test.dart` membandingkan keempat papan pasangkan arti, lalu memainkan ke-40 kata Tahap 1. Isi papan lain disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.
