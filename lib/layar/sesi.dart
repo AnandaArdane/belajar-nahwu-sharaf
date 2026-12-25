@@ -5,6 +5,7 @@ import '../data/menyala.dart';
 import '../data/pelajaran.dart';
 import '../data/posisi.dart';
 import '../data/sesi.dart';
+import '../data/tanda.dart';
 import 'cek_paham.dart';
 import 'latihan.dart';
 import 'pembuka.dart';
@@ -23,6 +24,7 @@ class LayarSesi extends StatefulWidget {
     required this.surah,
     this.tahapLanjut,
     required this.kemajuan,
+    required this.tanda,
     required this.keluar,
     required this.selesai,
   });
@@ -35,6 +37,7 @@ class LayarSesi extends StatefulWidget {
   /// Nomor tahap setelah [Penutup]. Kosong kalau tidak ada.
   final int? tahapLanjut;
   final Kemajuan kemajuan;
+  final DaftarTanda tanda;
 
   /// Dipanggil dari tombol silang, sebelum sesinya selesai.
   final VoidCallback keluar;
@@ -139,7 +142,7 @@ class _LayarSesiState extends State<LayarSesi> {
 
   @override
   Widget build(BuildContext context) {
-    final LayarSesi(:sesi, :kemajuan, :keluar) = widget;
+    final LayarSesi(:sesi, :kemajuan, :tanda, :keluar) = widget;
     // Halaman awal dan latihan punya hitungannya sendiri, dan hasil bukan
     // bagian belajar.
     bool dihitung(_Bagian b) =>
@@ -170,6 +173,7 @@ class _LayarSesiState extends State<LayarSesi> {
           keluar: keluar,
           bacaLagi: () => _buka(_ke - 1),
           namaLanjut: _namaLanjut,
+          tandai: Penanda(tanda, AsalSoal.cek(pelajaran.id)),
           lulus: () => kemajuan.catatLulus(pelajaran.id),
           lanjut: _lanjut,
         ),
@@ -184,6 +188,12 @@ class _LayarSesiState extends State<LayarSesi> {
         ),
         _Latihan() => LayarLatihan(
           sesi.latihan,
+          tandai: Penanda(
+            tanda,
+            sesi is Penutup
+                ? AsalSoal(sesi.idLatihan, 'Penutup Tahap ${sesi.tahap}')
+                : AsalSoal.latihan(sesi.idLatihan),
+          ),
           keluar: keluar,
           teksAkhir: sesi is Penutup ? 'Lihat hasilnya' : null,
           selesai: (keliru) {

@@ -14,9 +14,11 @@ import 'package:material_ui/material_ui.dart';
 import 'contoh_ketuk_tanda.dart';
 import 'materi_uji.dart';
 import 'muat_huruf.dart';
+import 'tanda_uji.dart';
 
 void main() {
   setUpAll(muatHuruf);
+  setUp(siapkanTanda);
 
   final pemuat = Pemuat(rootBundle);
 
@@ -57,6 +59,7 @@ void main() {
           mulai: mulai,
           kepala: kepala,
           lapor: lapor,
+          tandai: penandaUji,
         ),
       ),
     );

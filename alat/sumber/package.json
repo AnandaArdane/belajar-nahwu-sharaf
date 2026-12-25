@@ -1,0 +1,9 @@
+{
+  "name": "sumber",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "periksa": "node periksa.mjs",
+    "test": "node --test"
+  }
+}

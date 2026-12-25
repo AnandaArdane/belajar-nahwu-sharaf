@@ -29,6 +29,11 @@ class LatihanBuru extends Latihan {
   @override
   List<String> get idSoal => [for (final s in _soal) s.id];
 
+  /// Kata pertama yang diburu.
+  @override
+  String kataSoal(int soal) =>
+      _soal[soal].kata.firstWhere((k) => k.sasaran).teks.split(' ').first;
+
   @override
   Widget tampilkan(int soal, Giliran giliran) =>
       _SoalBuru(judul: judul, gaya: _gaya, soal: _soal[soal], giliran: giliran);

@@ -5,6 +5,7 @@ import 'package:belajar_nahwu_sharaf/data/ayat.dart';
 import 'package:belajar_nahwu_sharaf/data/isian.dart';
 import 'package:belajar_nahwu_sharaf/data/pelajaran.dart';
 import 'package:belajar_nahwu_sharaf/data/pemuat.dart';
+import 'package:belajar_nahwu_sharaf/data/tanda.dart';
 import 'package:belajar_nahwu_sharaf/gaya/tema.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kepala_latihan.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kerangka_panel.dart';
@@ -19,6 +20,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'muat_huruf.dart';
+import 'tanda_uji.dart';
 
 // Isi papan Penutup di desain, termasuk ejaan tanpa tatweel dan arti "milik
 // Allah" yang tidak dipakai di data, supaya gambarnya bisa dibandingkan.
@@ -35,6 +37,7 @@ Json _berkas(String nama) => jsonDecode(File(nama).readAsStringSync());
 
 void main() {
   setUpAll(muatHuruf);
+  setUp(siapkanTanda);
 
   final pemuat = Pemuat(rootBundle);
 
@@ -50,7 +53,7 @@ void main() {
     double skala = 1,
     VoidCallback? keluar,
     ValueChanged<Set<String>>? selesai,
-    ValueChanged<String>? tandai,
+    Penanda? tandai,
     String? teksAkhir = 'Lihat hasilnya',
   }) async {
     tester.view.devicePixelRatio = 1;
@@ -90,7 +93,7 @@ void main() {
   }
 
   testWidgets('sama dengan desain', (tester) async {
-    await pasang(tester, await baca(tester, _desain), tandai: (_) {});
+    await pasang(tester, await baca(tester, _desain), tandai: penandaUji);
     await expectLater(
       find.byType(LayarLatihan),
       matchesGoldenFile('golden/Penutup.png'),
@@ -114,7 +117,7 @@ void main() {
         const _LatihanUji(['a']),
         ...buru,
       ],
-      tandai: (_) {},
+      tandai: penandaUji,
       teksAkhir: null,
     );
     await ketuk(tester, 'benar a akhir=true null');
@@ -141,7 +144,7 @@ void main() {
       lain,
       lain,
       lain,
-    ], tandai: (_) {});
+    ], tandai: penandaUji);
     await ketuk(tester, 'benar a akhir=true null');
     await ketuk(tester, 'benar a akhir=true null');
     await expectLater(
@@ -172,7 +175,7 @@ void main() {
         lain,
         lain,
         lain,
-      ], tandai: (_) {});
+      ], tandai: penandaUji);
       await ketuk(tester, 'benar a akhir=true null');
       await ketuk(tester, 'benar a akhir=true null');
       // Satu katanya muncul dua kali, jadi diketuk menurut urutannya.
@@ -264,7 +267,7 @@ void main() {
             [l],
             ukuran: const Size(320, 568),
             skala: skala,
-            tandai: (_) {},
+            tandai: penandaUji,
             selesai: (_) => selesai = true,
           );
           for (final Json soal in json['latihan'][i]['soal']) {
@@ -381,15 +384,18 @@ void main() {
   });
 
   testWidgets('keluar dan menandai soal', (tester) async {
-    final ditandai = <String>[];
     var keluar = 0;
     final latihan = await baca(tester, _contoh);
-    await pasang(tester, latihan, keluar: () => keluar++, tandai: ditandai.add);
+    await pasang(tester, latihan, keluar: () => keluar++, tandai: penandaUji);
     // Hanya bisa ditandai setelah dijawab.
     expect(find.text('Tandai'), findsNothing);
     await ketuk(tester, 'dengan nama Allah');
     await ketuk(tester, 'Tandai');
-    expect(ditandai, ['tutup-1']);
+    await ketuk(tester, 'Penjelasannya');
+    await tester.tap(find.widgetWithText(Tombol, 'Tandai'));
+    await tester.pumpAndSettle();
+    final tanda = tandaUji.semua.single;
+    expect((tanda.id, tanda.kata), ('uji/tutup-1', latihan.first.kataSoal(0)));
     await tester.tap(find.bySemanticsLabel('Keluar dari latihan'));
     expect(keluar, 1);
 
@@ -407,7 +413,7 @@ void main() {
         latihan,
         ukuran: const Size(320, 568),
         skala: skala,
-        tandai: (_) {},
+        tandai: penandaUji,
       );
       await ketuk(tester, 'dari Allah');
       final penjelasan = tester.getRect(find.textContaining('muncul lagi'));
@@ -501,6 +507,9 @@ class _LatihanUji extends Latihan {
 
   @override
   final List<String> idSoal;
+
+  @override
+  String kataSoal(int soal) => idSoal[soal];
 
   @override
   Widget tampilkan(int soal, Giliran giliran) => Column(
