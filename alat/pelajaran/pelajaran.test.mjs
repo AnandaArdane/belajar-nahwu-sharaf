@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { periksaKurikulum, periksaMateri, periksaPelajaran, periksaPenutup, periksaSemua } from './periksa.mjs';
+import { periksaJalur, periksaKurikulum, periksaMateri, periksaPelajaran, periksaPenutup, periksaSemua } from './periksa.mjs';
 import { Konteks } from './konteks.mjs';
 import { LATIHAN, periksaBabak } from './soal.mjs';
 import { bacaFolder, bacaJson, bacaRujukan, penuhi } from './rujukan.mjs';
@@ -185,4 +185,21 @@ test('syarat dibaca dari tabel kata', () => {
   assert.equal(uji('waktu=amr', '7:117:5'), true);
   assert.equal(uji('waktu=amr', '1:1:1'), false);
   assert.equal(uji('jumlah=satu', '106:3:4'), null); // sumber tidak menyebut jumlahnya
+});
+
+test('jalur belajar dicocokkan dengan kurikulum dan berkas pelajaran', () => {
+  const ubah = (f) => {
+    const j = salin(r.jalur);
+    const p = salin(pelajaran);
+    f(j.tahap, p);
+    return periksaJalur(j, p, r).join('\n');
+  };
+  assert.equal(ubah(() => {}), '');
+  assert.match(ubah((t) => { t[0].sesi.pop(); }), /pelajarannya harus 1\.1/);
+  assert.match(ubah((t) => { t[1].sesi.reverse(); }), /pelajarannya harus 2\.1/);
+  assert.match(ubah((t) => { t.splice(1, 1); }), /nomornya harus 2/);
+  assert.match(ubah((t) => { t[1].nama = 'Mengenal huruf'; }), /berbeda dari kurikulum/);
+  assert.match(ubah((t) => { t.length = 1; }), /pelajaran 2\.2 tidak ada di jalur/);
+  assert.match(ubah((_, p) => { p['2.3.json'].latihan = []; }), /2\.3 menutup sesi/);
+  assert.match(ubah((_, p) => { p['2.2.json'].latihan = p['2.3.json'].latihan; }), /latihan 2\.2 tidak akan tampil/);
 });

@@ -1,0 +1,126 @@
+{
+  "format": 1,
+  "tahap": [
+    {
+      "nomor": 1,
+      "nama": "Langkah pertama",
+      "isi": "Kata pertama dan kalimat pendek",
+      "sesi": [
+        {"judul": "Kata Arab yang sudah kamu kenal", "pelajaran": ["1.1"]},
+        {"judul": "Tanda bunyi bisa mengubah arti", "pelajaran": ["1.2"]},
+        {"judul": "Kata yang menempel", "pelajaran": ["1.3"]},
+        {"judul": "Kata yang menamai", "pelajaran": ["1.4"]},
+        {"judul": "Kata yang menceritakan perbuatan", "pelajaran": ["1.5"]},
+        {"judul": "Kata kecil penghubung", "pelajaran": ["1.6"]},
+        {"judul": "Kalimat tanpa “adalah”", "pelajaran": ["1.7"]},
+        {"judul": "Dua kata yang berpasangan", "pelajaran": ["1.8"]},
+        {"judul": "Kata sama, akhirnya berbeda", "pelajaran": ["1.9"]},
+        {"judul": "Satu keluarga kata", "pelajaran": ["1.10"]}
+      ]
+    },
+    {
+      "nomor": 2,
+      "nama": "Mengenal isim",
+      "isi": "Tanda, jumlah, dan kata ganti",
+      "warna": "isim",
+      "sesi": [
+        {"judul": "Isim, kata yang menamai", "pelajaran": ["2.1"]},
+        {"judul": "Tanda isim: ال dan tanwin", "pelajaran": ["2.2", "2.3"]},
+        {"judul": "Sesuatu dan yang itu", "pelajaran": ["2.4"]},
+        {"judul": "Laki-laki dan perempuan", "pelajaran": ["2.5"]},
+        {"judul": "Untuk dua dan untuk banyak", "pelajaran": ["2.6", "2.7", "2.8"]},
+        {"judul": "Kata ganti yang berdiri sendiri", "pelajaran": ["2.9"]},
+        {"judul": "Kata ganti milik", "pelajaran": ["2.10"]},
+        {"judul": "Kata tunjuk", "pelajaran": ["2.11"]},
+        {"judul": "Sifat datang setelah yang disifati", "pelajaran": ["2.12"]}
+      ]
+    },
+    {
+      "nomor": 3,
+      "nama": "Mengenal fi'il",
+      "isi": "Perbuatan, waktu, dan pelakunya",
+      "warna": "fiil",
+      "sesi": [
+        {"judul": "Fi'il, perbuatan dan waktunya", "pelajaran": ["3.1"]},
+        {"judul": "Tanda fi'il", "pelajaran": ["3.2"]},
+        {"judul": "Madhi: dia dan mereka", "pelajaran": ["3.3"]},
+        {"judul": "Madhi: kamu, kalian, aku, kami", "pelajaran": ["3.4"]},
+        {"judul": "Madhi: berdua dan para perempuan", "pelajaran": ["3.5"]},
+        {"judul": "Mudhari': huruf depannya", "pelajaran": ["3.6"]},
+        {"judul": "Mudhari': akhirannya", "pelajaran": ["3.7"]},
+        {"judul": "Amr, bentuk perintah", "pelajaran": ["3.8"]},
+        {"judul": "Kata ganti yang dikenai perbuatan", "pelajaran": ["3.9"]}
+      ]
+    },
+    {
+      "nomor": 4,
+      "nama": "Mengenal huruf",
+      "isi": "Huruf jar, lalu memilah setiap kata",
+      "warna": "huruf",
+      "sesi": [
+        {"judul": "Huruf, kata kecil penghubung", "pelajaran": ["4.1"]},
+        {"judul": "Huruf jar, dan tanda isim ketiga", "pelajaran": ["4.2"]},
+        {"judul": "Menyambung dan bertanya", "pelajaran": ["4.3"]},
+        {"judul": "Meniadakan", "pelajaran": ["4.4"]},
+        {"judul": "Membelah kata yang menempel", "pelajaran": ["4.5"]},
+        {"judul": "Satu kata ganti, tiga tempat", "pelajaran": ["4.6"]},
+        {"judul": "Kata sambung “yang”", "pelajaran": ["4.7"]},
+        {"judul": "Kata tanya dan kata syarat", "pelajaran": ["4.8"]},
+        {"judul": "Akar kata", "pelajaran": ["4.9"]},
+        {"judul": "Akar yang hurufnya berubah", "pelajaran": ["4.10"]},
+        {"judul": "Memilah setiap kata", "pelajaran": ["4.11"]}
+      ]
+    },
+    {
+      "nomor": 5,
+      "nama": "I'rab dasar",
+      "isi": "Rafa', nashab, jar, jazm",
+      "sesi": [
+        {"judul": "Apa itu i'rab", "pelajaran": ["5.1"]},
+        {"judul": "Mu'rab dan mabni", "pelajaran": ["5.2"]},
+        {"judul": "Empat jenis i'rab", "pelajaran": ["5.3"]},
+        {"judul": "Tanda asli", "pelajaran": ["5.4"]},
+        {"judul": "Huruf jar dan majrurnya", "pelajaran": ["5.5"]},
+        {"judul": "Idhafah", "pelajaran": ["5.6"]},
+        {"judul": "Tanda mutsanna dan jamak mudzakkar salim", "pelajaran": ["5.7"]},
+        {"judul": "Tanda jamak muannats salim", "pelajaran": ["5.8"]},
+        {"judul": "Asma' khamsah", "pelajaran": ["5.9"]},
+        {"judul": "Isim ghairu munsharif", "pelajaran": ["5.10"]},
+        {"judul": "I'rab taqdiri", "pelajaran": ["5.11"]},
+        {"judul": "Na'at dan man'ut", "pelajaran": ["5.12"]},
+        {"judul": "I'rab mahalli", "pelajaran": ["5.13"]}
+      ]
+    },
+    {
+      "nomor": 6,
+      "nama": "Susunan kalimat",
+      "isi": "Mubtada, khabar, fa'il, maf'ul bih",
+      "sesi": [
+        {"judul": "Jumlah ismiyyah dan fi'liyyah", "pelajaran": ["6.1"]},
+        {"judul": "Mubtada dan khabar", "pelajaran": ["6.2"]},
+        {"judul": "Bentuk khabar", "pelajaran": ["6.3"]},
+        {"judul": "Fa'il", "pelajaran": ["6.4"]},
+        {"judul": "Lazim dan muta'addi", "pelajaran": ["6.5"]},
+        {"judul": "Maf'ul bih", "pelajaran": ["6.6"]},
+        {"judul": "Ma'lum dan majhul", "pelajaran": ["6.7"]},
+        {"judul": "Na'ibul fa'il", "pelajaran": ["6.8"]},
+        {"judul": "Kana dan saudaranya", "pelajaran": ["6.9"]},
+        {"judul": "Inna dan saudaranya", "pelajaran": ["6.10"]},
+        {"judul": "Zhanna dan saudaranya", "pelajaran": ["6.11"]},
+        {"judul": "'Athaf", "pelajaran": ["6.12"]}
+      ]
+    },
+    {
+      "nomor": 7,
+      "nama": "I'rab fi'il",
+      "isi": "Kapan mudhari' rafa', nashab, atau jazm",
+      "sesi": [
+        {"judul": "Mudhari' rafa' dan nashab", "pelajaran": ["7.1"]},
+        {"judul": "Af'al khamsah", "pelajaran": ["7.2"]},
+        {"judul": "Mudhari' jazm", "pelajaran": ["7.3"]},
+        {"judul": "Syarat dan jawabnya", "pelajaran": ["7.4"]},
+        {"judul": "Nun taukid", "pelajaran": ["7.5"]}
+      ]
+    }
+  ]
+}

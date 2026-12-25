@@ -8,6 +8,8 @@ Satu pelajaran satu berkas, namanya sama dengan id di kurikulum. Menambah pelaja
 | `data/penutup/tahap-1.json` | Ujian penutup satu tahap |
 | `data/materi/istilah.json` | Ringkasan istilah yang bisa diketuk, dan pelajaran yang mengajarkannya |
 | `data/materi/syarat.json` | Syarat yang bisa ditanyakan di soal, dan pelajaran yang mengajarkannya |
+| `data/materi/jalur.json` | Nama tahap dan pembagian pelajaran menjadi sesi, untuk jalur belajar |
+| `data/materi/menyala.json` | Pelajaran yang menyalakan setiap kata surah di Beranda. Disusun otomatis oleh `alat/menyala` |
 | `data/materi/surah.json` | Nama 114 surah untuk menampilkan letak ayat |
 
 Semua berkas punya `"format": 1`. Contoh lengkapnya: [2.2](2.2.json), [2.3](2.3.json), dan contoh uji [1.1](../../alat/pelajaran/uji/1.1.json) serta [penutup Tahap 1](../../alat/pelajaran/uji/tahap-1.json). Kedua contoh uji belum menjadi isi aplikasi.
@@ -26,6 +28,7 @@ Berkas ditolak kalau:
 - soalnya memakai syarat, kosakata, atau istilah dari pelajaran yang lebih baru
 - kuncinya tidak cocok dengan data, atau pengecohnya ternyata juga benar
 - teksnya melewati batas panjang layar
+- pembagian sesinya di `jalur.json` tidak cocok dengan kurikulum, atau latihannya bukan di pelajaran terakhir sesi
 - ada bidang yang kurang, salah tulis, atau jenis yang belum terdaftar
 
 Yang tetap perlu dibaca manusia: kebenaran penjelasan kaidah, `rujukan`, dan arti di `teks` yang ditulis sendiri.
@@ -40,7 +43,7 @@ Yang tetap perlu dibaca manusia: kebenaran penjelasan kaidah, `rujukan`, dan art
 | `langkah` | Tiga penjelasan, masing-masing `judul`, `isi`, dan `visual` |
 | `cek` | Cek paham, minimal 5 soal |
 | `ringkasan` | Boleh tidak ada. `judul`, `baris`, `isi`, lalu `selain` dan `nanti` kalau perlu |
-| `latihan` | Daftar latihan. Kalau kosong, pelajaran ini satu sesi dengan pelajaran berikutnya, seperti 2.2 dan 2.3 |
+| `latihan` | Daftar latihan. Hanya diisi di pelajaran terakhir setiap sesi di `jalur.json`, misalnya 2.3 untuk sesi 2.2 dan 2.3 |
 
 `id` pelajaran dan `id` soal tidak diganti setelah dirilis, karena kemajuan dan soal yang ditandai disimpan dengan id itu.
 

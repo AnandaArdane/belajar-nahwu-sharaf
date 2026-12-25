@@ -1,79 +1,143 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../data/jalur.dart';
 import '../data/kemajuan.dart';
+import '../data/menyala.dart';
+import '../data/pemuat.dart';
 import '../data/sesi.dart';
 import '../gaya/huruf.dart';
 import '../gaya/warna.dart';
+import '../komponen/kepala_ungu.dart';
+import '../komponen/pekan_ini.dart';
+import '../komponen/teks_menyala.dart';
 import '../komponen/tombol.dart';
-import 'sesi.dart';
 
-/// Baru bagian "Sesi hari ini" dari papan Beranda. Bagian lainnya, termasuk
-/// Ulang dan Ayat, dikerjakan di task B7.
+/// Kata yang sudah menyala, sesi berikutnya, dan hari belajar pekan ini.
 class LayarBeranda extends StatelessWidget {
-  const LayarBeranda(this.sesi, {super.key, required this.kemajuan});
+  const LayarBeranda(
+    this.isi, {
+    super.key,
+    required this.kemajuan,
+    required this.hariIni,
+    required this.buka,
+  });
 
-  /// Semua sesi, menurut urutan kurikulum.
-  final List<Sesi> sesi;
+  final Isi isi;
   final Kemajuan kemajuan;
-
-  void _buka(BuildContext context, Sesi sesi) => Navigator.push(
-    context,
-    MaterialPageRoute<void>(
-      builder: (context) => LayarSesi(
-        sesi,
-        kemajuan: kemajuan,
-        keluar: () => Navigator.pop(context),
-      ),
-    ),
-  );
+  final DateTime hariIni;
+  final ValueChanged<Sesi> buka;
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      body: SafeArea(
-        child: SingleChildScrollView(
-          padding: const EdgeInsets.all(20),
-          child: ListenableBuilder(
-            listenable: kemajuan,
-            builder: (context, _) {
-              // Kalau semuanya sudah selesai, sesi terakhir bisa diulang.
-              final sekarang = sesi.firstWhere(
-                (s) => !s.sudahSelesai(kemajuan),
-                orElse: () => sesi.last,
-              );
-              final lulus = sekarang.sudahLulus(kemajuan);
-              final selesai = sekarang.sudahSelesai(kemajuan);
-              final mulai = sekarang.pelajaran.any(
-                (p) => kemajuan.sudahLulus(p.id),
-              );
-              return SesiHariIni(
-                keterangan: selesai ? 'Selesai' : null,
-                bagian: [
-                  (
-                    nama: 'Belajar',
-                    isi:
-                        sekarang.ringkasan?.judul ??
-                        sekarang.pelajaran.first.judul,
-                    menyala: true,
-                  ),
-                  if (sekarang.latihan case final latihan
-                      when latihan.isNotEmpty)
-                    (
-                      nama: 'Latihan',
-                      isi: '${latihan.length} jenis',
-                      menyala: lulus,
-                    ),
-                ],
-                tombol: selesai
-                    ? 'Ulangi sesi'
-                    : mulai
-                    ? 'Lanjutkan sesi'
-                    : 'Mulai sesi',
-                ketuk: () => _buka(context, sekarang),
-              );
-            },
-          ),
+    final surah = isi.surah.sekarang(kemajuan);
+    return TampilanBeranda(
+      surah: surah.nama,
+      kata: surah.kata,
+      menyala: surah.menyala(kemajuan),
+      sesi: _sesi(isi.jalur),
+      pekan: PekanIni(hariIni: hariIni, belajar: kemajuan.belajarPada),
+    );
+  }
+
+  SesiHariIni _sesi(Jalur jalur) {
+    final sesi = jalur.sekarang(kemajuan);
+    final selesai = sesi.sudahSelesai(kemajuan);
+    final mulai = sesi.pelajaran.any((p) => kemajuan.sudahLulus(p.id));
+    return SesiHariIni(
+      keterangan: selesai ? 'Selesai' : 'sekitar ${sesi.menit} menit',
+      // Ulang dan Ayat menyusul setelah layarnya ada.
+      bagian: [
+        (
+          nama: 'Belajar',
+          isi: sesi.ringkasan?.judul ?? sesi.pelajaran.first.judul,
+          menyala: true,
         ),
+        if (sesi.latihan case final latihan when latihan.isNotEmpty)
+          (
+            nama: 'Latihan',
+            isi: '${latihan.length} jenis',
+            menyala: sesi.sudahLulus(kemajuan),
+          ),
+      ],
+      tombol: selesai
+          ? 'Ulangi sesi'
+          : mulai
+          ? 'Lanjutkan sesi'
+          : 'Mulai sesi',
+      ketuk: () => buka(sesi),
+    );
+  }
+}
+
+/// Susunan Beranda. Isinya sudah dihitung.
+class TampilanBeranda extends StatelessWidget {
+  const TampilanBeranda({
+    super.key,
+    required this.surah,
+    required this.kata,
+    required this.menyala,
+    required this.sesi,
+    required this.pekan,
+  });
+
+  /// Nama surahnya.
+  final String surah;
+  final List<String> kata;
+
+  /// Nomor [kata] yang menyala, mulai dari 0.
+  final Set<int> menyala;
+  final SesiHariIni sesi;
+  final PekanIni pekan;
+
+  @override
+  Widget build(BuildContext context) {
+    return SingleChildScrollView(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          KepalaUngu(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Row(
+                  crossAxisAlignment: CrossAxisAlignment.end,
+                  spacing: 12,
+                  children: [
+                    Expanded(
+                      child: Semantics(
+                        header: true,
+                        child: Text(
+                          '${menyala.length} dari ${kata.length} kata\n'
+                          'sudah menyala',
+                          style: Huruf.judulLayar.copyWith(
+                            height: 1.15,
+                            color: Warna.latar,
+                          ),
+                        ),
+                      ),
+                    ),
+                    Text(
+                      'Surah\n$surah',
+                      textAlign: TextAlign.end,
+                      style: Huruf.kecil.copyWith(color: Warna.terangRedup),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 8),
+                TeksMenyala(kata, menyala: menyala),
+              ],
+            ),
+          ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(20, 20, 20, 0),
+            child: sesi,
+          ),
+          Padding(
+            // Di desain 18, ditambah selisih pembulatan tinggi baris di atasnya.
+            padding: const EdgeInsets.fromLTRB(20, 19, 20, 12),
+            child: pekan,
+          ),
+        ],
       ),
     );
   }
