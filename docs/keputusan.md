@@ -11,11 +11,14 @@
 | Istilah | Istilah di penjelasan bisa diketuk untuk melihat ringkasan dan contohnya |
 | Layar tanda isim | "Ketuk bagian katanya" |
 | Font | Readex Pro. Kata yang bertanwin dhammah memakai Baloo Bhaijaan 2 di desain |
+| Cek paham | Dua jawaban benar berturut-turut membuka bagian berikutnya. Ada "Saya belum yakin" dan "Baca lagi", tidak ada tombol lewati |
+| Tampilan | Pixel perfect terhadap desain, kecuali bug di desainnya |
+| Isi | Terpisah dari kode, supaya data mudah ditambah |
+| Merge | Sesi boleh merge sendiri kalau sudah sesuai |
 | Repo | Terbuka untuk umum |
 
 ## Belum diputuskan
 
-- Isi versi pertama: Tahap 1–4 atau 1–7, diputuskan setelah uji coba Tahap 1.
-- Aturan lulus cek paham, menunggu desain alurnya.
+- Isi versi pertama. Pegangan sementara: Tahap 1–7. Bisa dikurangi menjadi Tahap 1–4 setelah uji coba.
 - Font untuk ayat utuh yang memuat tanda waqaf. Usulan desain: Scheherazade New.
 - Siapa ahli yang memeriksa penjelasan kaidah sebelum rilis.

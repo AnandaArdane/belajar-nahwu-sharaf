@@ -6,6 +6,26 @@ Satu sesi mengerjakan satu task dari [rencana development](https://claude.ai/art
 2. Kerjakan task itu saja. Masalah lain dicatat sebagai task baru di rencana, tidak diperbaiki di sesi yang sama.
 3. Kalau task terlalu besar untuk satu sesi, pecah dulu di rencana.
 4. Task selesai kalau tanda selesainya terbukti. Setelah itu, centang di rencana.
+5. Kerjakan di branch, buka PR, dan merge sendiri kalau semua pemeriksaan lulus dan tanda selesainya terbukti. Jangan merge dengan pemeriksaan yang gagal, dan jangan melewati atau melemahkan tes supaya lulus.
+6. Tetap butuh persetujuan Nan: mengunggah ke toko aplikasi, menghapus data atau repo, dan mengubah keputusan di `docs/keputusan.md`.
+
+## Pixel perfect
+
+Acuannya [desain](https://claude.ai/artifact/DM5hVbBAB1bqVq5yeDhh1j), kanvas 390 × 844. Nilai ukuran, warna, jarak, dan font diambil dari berkas `project/*.dc.html` di desain, bukan ditaksir dari gambar. Halaman "Pelajaran versi lama", "Versi layar tanda", dan "Variasi huruf Arab" di kanvas bukan acuan.
+
+- Setiap layar punya tes golden 390 × 844 untuk setiap keadaan yang digambar di desain, misalnya belum dijawab, benar, dan keliru.
+- Hasilnya dibandingkan dengan gambar desain: posisi dan ukuran elemen berselisih paling banyak 1 px, dan warna sama persis. Beda halus di tepi huruf karena mesin gambarnya berbeda boleh. Lampirkan perbandingannya di PR.
+- Di ukuran layar lain, susunannya menyesuaikan tanpa teks terpotong.
+- Bug di desain tidak ditiru, misalnya teks terpotong, kontras kurang, harakat hilang, atau alur buntu. Perbaiki seperlunya, lalu catat di `docs/bug-desain.md`: layar, masalah, dan perbaikannya.
+- Layar yang belum ada desainnya tidak dikarang di kode. Catat sebagai task desain dulu.
+
+## Isi terpisah dari kode
+
+- Pelajaran, soal, istilah, kosakata, dan surah penutup berada di berkas data. Tidak ada isi pelajaran atau teks Arab yang ditulis langsung di kode Dart.
+- Menambah pelajaran, tahap, atau surah cukup dengan menambah berkas data, tanpa mengubah kode.
+- Layar dan latihan dibuat sebagai komponen yang menerima data. Jenis latihan baru didaftarkan di satu tempat.
+- Format data punya nomor versi dan pemeriksa otomatis. Berkas yang salah gagal di pemeriksaan, bukan di ponsel pengguna.
+- Kemajuan pengguna disimpan menurut id pelajaran, supaya tidak hilang saat data ditambah. Id yang sudah dirilis tidak diganti.
 
 ## Isi dan data
 
