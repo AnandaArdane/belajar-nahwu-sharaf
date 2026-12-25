@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Soal yang kamu tandai</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600&amp;family=Readex+Pro:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#3A1145;text-decoration:none}a:hover{color:#54255F}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #FFCF33;outline-offset:2px}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; display: flex; flex-direction: column; background: #FFFFFF; color: #2A0D33; font-family: 'Readex Pro', system-ui, sans-serif; font-size: 16px; line-height: 1.45">
+<header style="padding: 18px 20px 0 10px; display: flex; align-items: center; gap: 4px"><a href="Sumber.dc.html" aria-label="Kembali" style="width: 48px; height: 48px; display: grid; place-items: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3A1145" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></a><h1 style="margin: 0; font-size: 26px; line-height: 1.2; font-weight: 700">Soal yang kamu tandai</h1></header><sc-if value="{{ada}}" hint-placeholder-val="{{ true }}"><p style="margin: 4px 20px 0; font-size: 16px; color: #6B4F74">Salin daftarnya, lalu kirim ke pembuat aplikasi. Tidak ada yang terkirim otomatis.</p></sc-if><ul style="list-style: none; margin: 16px 0 0; padding: 0 20px; display: flex; flex-direction: column; gap: 10px"><sc-for list="{{daftar}}" as="d" hint-placeholder-count="3"><li style="min-height: 88px; box-sizing: border-box; padding: 6px 4px 6px 18px; border-radius: 20px; background: #F6F0F8; display: flex; align-items: center; gap: 12px"><span style="flex: 1; min-width: 0"><span style="display: block; font-size: 16px; font-weight: 600">{{d.b}}</span><span style="display: block; font-size: 14px; color: #6B4F74">{{d.a}}</span></span><span lang="ar" dir="rtl" style="font-family: 'Readex Pro', sans-serif; font-weight: 600; font-size: 30px; line-height: 1.75; white-space: nowrap; ">{{d.ar}}</span><button onClick="{{d.hapus}}" aria-label="Hapus tanda" style="width: 48px; height: 48px; padding: 0; border: 0; background: transparent; display: grid; place-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3A1145" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 6l12 12M18 6 6 18"/></svg></button></li></sc-for></ul><sc-if value="{{kosong}}" hint-placeholder-val="{{ false }}"><div style="flex: 1; padding: 0 40px 60px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: #3A1145"><svg aria-hidden="true" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 21V4h11l-2 4 2 4H6"/></svg><h2 style="margin: 16px 0 4px; font-size: 20px; font-weight: 700">Belum ada yang ditandai</h2><p style="margin: 0; font-size: 16px; color: #2A0D33">Kalau ada soal yang meragukan, ketuk Tandai setelah menjawabnya.</p></div></sc-if><sc-if value="{{ada}}" hint-placeholder-val="{{ true }}"><div style="margin: auto 20px 20px; display: flex"><sc-if value="{{belumSalin}}" hint-placeholder-val="{{ true }}"><button onClick="{{salin}}" style="min-height: 56px; box-sizing: border-box; border-radius: 16px; font-weight: 600; font-size: 17px; flex: 1; border: 0; background: #3A1145; color: #FFFFFF">Salin semua</button></sc-if><sc-if value="{{sudahSalin}}" hint-placeholder-val="{{ false }}"><div role="status" style="min-height: 56px; box-sizing: border-box; border-radius: 16px; font-weight: 600; font-size: 17px; flex: 1; background: #FFCF33; color: #3A1145; display: flex; align-items: center; justify-content: center; gap: 8px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3A1145" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l5 5L20 7"/></svg>Sudah disalin</div></sc-if></div></sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"awal":{"editor":null},"$preview":{"width":390,"height":844}}'>
+const DT = [["قَلْب", "Pelajaran 1.1, cek paham", "Arti katanya"], ["لِلَّهِ", "Penutup Tahap 1", "Penjelasannya"], ["أَرْض", "Ulangan harian", "Jawabannya"]];
+const AWAL = { salin: { salin: true }, kosong: { sisa: [] } };
+class Component extends DCLogic {
+state = { sisa: [0, 1, 2], salin: false };
+componentDidMount() { const a = AWAL[this.props.awal]; if (a) this.setState(a); }
+renderVals() {
+const { sisa, salin } = this.state;
+return { ada: sisa.length > 0, kosong: !sisa.length, belumSalin: !salin, sudahSalin: salin, salin: () => this.setState({ salin: true }),
+daftar: sisa.map((j) => ({ ar: DT[j][0], a: DT[j][1], b: DT[j][2], hapus: () => this.setState({ sisa: sisa.filter((x) => x !== j), salin: false }) })) };
+}
+}
+</script>
+</body>
+</html>

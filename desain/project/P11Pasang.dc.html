@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Latihan: pasangkan arti</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600&amp;family=Readex+Pro:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#3A1145;text-decoration:none}a:hover{color:#54255F}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #FFCF33;outline-offset:2px}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; display: flex; flex-direction: column; background: #FFFFFF; color: #2A0D33; font-family: 'Readex Pro', system-ui, sans-serif; font-size: 16px; line-height: 1.45">
+<div style="display: flex; align-items: center; gap: 10px; padding: 18px 20px 6px 10px"><a href="Main.dc.html" aria-label="Keluar" style="width: 48px; height: 48px; display: grid; place-items: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3A1145" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 6l12 12M18 6 6 18"/></svg></a><div role="img" aria-label="Kata terpasang: {{maju}} dari {{total}}" style="flex: 1; display: flex; gap: 5px"><sc-for list="{{ruas}}" as="r" hint-placeholder-count="5"><span style="flex: 1; height: 8px; border-radius: 4px; background: {{r.w}}"></span></sc-for></div></div><h1 style="margin: 4px 20px 14px; font-size: 26px; line-height: 1.2; font-weight: 700">Pasangkan kata dan artinya</h1><div style="padding: 0 20px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px"><div role="group" aria-label="Arti" style="display: flex; flex-direction: column; gap: 10px"><sc-for list="{{kiri}}" as="a" hint-placeholder-count="5"><button onClick="{{a.ketuk}}" style="height: 84px; box-sizing: border-box; padding: 0 8px; border: 3px solid {{a.g}}; border-radius: 20px; background: {{a.l}}; display: flex; flex-direction: column; align-items: center; justify-content: center"><span style="font-size: 17px; line-height: 1.25; font-weight: 600">{{a.t}}</span><span style="font-size: 13px; font-weight: 600">{{a.s}}</span></button></sc-for></div><div role="group" aria-label="Kata" style="display: flex; flex-direction: column; gap: 10px"><sc-for list="{{kanan}}" as="b" hint-placeholder-count="5"><button onClick="{{b.ketuk}}" style="height: 84px; box-sizing: border-box; padding: 0 8px; border: 3px solid {{b.g}}; border-radius: 20px; background: {{b.l}}; display: flex; flex-direction: column; align-items: center; justify-content: center"><span lang="ar" dir="rtl" style="font-family: 'Readex Pro', sans-serif; font-weight: 600; font-size: 34px; line-height: 1.6; white-space: nowrap">{{b.t}}</span><span style="font-size: 13px; line-height: 1.2; font-weight: 600">{{b.s}}</span></button></sc-for></div></div><div aria-live="polite" style="padding: 18px 22px 0"><div style="display: flex; align-items: center; justify-content: space-between"><h2 style="margin: 0; font-size: 20px; font-weight: 700">{{judul}}</h2><sc-if value="{{bisaTandai}}" hint-placeholder-val="{{ false }}"><button onClick="{{bukaTandai}}" style="border: 0; background: transparent; min-height: 44px; margin: -8px 0; padding: 0 0 0 12px; display: flex; align-items: center; gap: 6px; font-size: 14px; white-space: nowrap"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 21V4h11l-2 4 2 4H6"/></svg>{{teksTandai}}</button></sc-if></div><p style="margin: 4px 0 0; font-size: 16px">{{isi}}</p></div><div style="margin: auto 20px 20px; display: flex"><sc-if value="{{belum}}" hint-placeholder-val="{{ true }}"><button onClick="{{ragu}}" style="min-height: 56px; box-sizing: border-box; border-radius: 16px; font-weight: 600; font-size: 17px; flex: 1; border: 2px solid #3A1145; background: #FFFFFF; color: #3A1145">Saya belum yakin</button></sc-if><sc-if value="{{habis}}" hint-placeholder-val="{{ false }}"><a href="Main.dc.html" style="min-height: 56px; box-sizing: border-box; border-radius: 16px; font-weight: 600; font-size: 17px; display: flex; align-items: center; justify-content: center; background: #3A1145; color: #FFFFFF; flex: 1">Selesai</a></sc-if></div><sc-if value="{{lembar}}" hint-placeholder-val="{{ false }}"><div role="dialog" aria-label="Tandai soal ini" style="position: absolute; inset: 0; z-index: 5; background: rgba(42, 13, 51, 0.6); display: flex; flex-direction: column; justify-content: flex-end"><button onClick="{{tutupTandai}}" aria-label="Batal" tabindex="-1" style="flex: 1; border: 0; background: transparent"></button><div style="padding: 24px 20px 20px; border-radius: 28px 28px 0 0; background: #FFFFFF"><h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700">Apa yang meragukan?</h2><p style="margin: 4px 0 14px; font-size: 15px; color: #6B4F74">Soal ini masuk ke daftarmu supaya bisa diperiksa.</p><div role="radiogroup" aria-label="Bagian yang meragukan" style="display: flex; flex-direction: column; gap: 8px"><sc-for list="{{alasanTandai}}" as="a" hint-placeholder-count="4"><button onClick="{{a.pilih}}" role="radio" aria-checked="{{a.on}}" style="min-height: 56px; box-sizing: border-box; padding: 0 16px; border: 3px solid {{a.tepi}}; border-radius: 16px; background: {{a.latar}}; font-size: 16px; font-weight: 500; text-align: left; display: flex; align-items: center; justify-content: space-between">{{a.t}}<span style="display: flex; opacity: {{a.o}}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3A1145" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l5 5L20 7"/></svg></span></button></sc-for></div><div style="margin-top: 16px; display: flex; gap: 10px"><button onClick="{{tutupTandai}}" style="min-height: 56px; box-sizing: border-box; border-radius: 16px; font-weight: 600; font-size: 17px; flex: 1; border: 2px solid #3A1145; background: #FFFFFF; color: #3A1145">Batal</button><button onClick="{{simpanTandai}}" style="min-height: 56px; box-sizing: border-box; border-radius: 16px; font-weight: 600; font-size: 17px; flex: 1; border: 0; background: #3A1145; color: #FFFFFF; opacity: {{siapTandai}}">Tandai</button></div></div></div></sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"awal":{"editor":null},"$preview":{"width":390,"height":844}}'>
+const K = {"hati": {"ar": "قَلْب", "arti": "hati", "lokasi": "Qaf ayat 37", "ingat": "Ingat kata kalbu."}, "kitab": {"ar": "كِتَٰب", "arti": "kitab", "lokasi": "al-Baqarah ayat 2", "ingat": "Bunyinya sama dengan kata kitab."}, "cobaan": {"ar": "فِتْنَة", "arti": "cobaan", "lokasi": "al-Anfal ayat 28", "ingat": "Artinya sudah bergeser dari kata fitnah."}, "ilmu": {"ar": "عِلْم", "arti": "ilmu", "lokasi": "an-Nur ayat 15", "ingat": "Bunyinya dekat dengan kata ilmu."}, "pena": {"ar": "قَلَم", "arti": "pena", "lokasi": "al-'Alaq ayat 4", "ingat": "Ingat kata kalam, alat untuk menulis."}};
+const KIRI = ["hati", "kitab", "cobaan", "ilmu", "pena"], KANAN = ["kitab", "ilmu", "hati", "pena", "cobaan"];
+const AWAL = { pilih: { cocok: ['kitab'], b: 'ilmu', akhir: 'pilih' }, salah: { cocok: ['kitab'], a: 'hati', b: 'ilmu', akhir: 'salah', ulang: ['ilmu'] }, habis: { cocok: KIRI, akhir: 'cocok', b: 'cobaan', ulang: ['ilmu'] } };
+class Component extends DCLogic {
+state = { cocok: [], a: '', b: '', akhir: '', ulang: [], tanda: {} };
+componentDidMount() { const a = AWAL[this.props.awal]; if (a) this.setState(a); }
+renderVals() {
+const s = this.state, habis = s.cocok.length === KIRI.length, salah = s.akhir === 'salah', k = K[s.b];
+const pilih = (sisi, id) => { if (s.cocok.includes(id)) return;
+const a = sisi === 'a' ? id : s.akhir !== 'pilih' ? '' : s.a, b = sisi === 'b' ? id : s.akhir !== 'pilih' ? '' : s.b;
+if (!a || !b) return this.setState({ a, b, akhir: 'pilih', tanda: {} });
+if (a === b) return this.setState({ a, b, akhir: 'cocok', cocok: s.cocok.concat(a), tanda: {} });
+this.setState({ a, b, akhir: 'salah', ulang: s.ulang.includes(b) ? s.ulang : s.ulang.concat(b), tanda: {} }); };
+const o = { belum: !habis, habis, maju: s.cocok.length, total: KIRI.length, ruas: KIRI.map((x, j) => ({ w: j < s.cocok.length ? '#FFCF33' : '#E2D3E7' })),
+judul: habis ? 'Semua terpasang' : salah ? 'Belum cocok' : s.akhir === 'cocok' ? 'Cocok' : s.akhir === 'ragu' ? 'Tidak apa-apa' : s.a || s.b ? 'Sekarang pasangannya' : 'Ketuk satu kata',
+isi: habis ? (s.ulang.length ? 'Yang masih perlu diulang: ' + s.ulang.map((x) => K[x].ar).join('، ') + '. Muncul lagi besok.' : 'Tidak ada yang keliru. Kelima kata ini muncul lagi besok.')
+: salah ? k.ar + ' bukan ' + K[s.a].arti + '. ' + k.ingat : s.akhir === 'cocok' || s.akhir === 'ragu' ? k.ar + ' berarti ' + k.arti + '. ' + k.ingat
+: s.b ? 'Apa arti ' + k.ar + '?' : s.a ? 'Kata mana yang berarti ' + K[s.a].arti + '?' : 'Lalu ketuk artinya. Kalau ragu, ketuk tombol di bawah.',
+ragu: () => { const b = s.b && !s.cocok.includes(s.b) ? s.b : KANAN.find((x) => !s.cocok.includes(x)); this.setState({ a: b, b, akhir: 'ragu', cocok: s.cocok.concat(b), ulang: s.ulang.includes(b) ? s.ulang : s.ulang.concat(b), tanda: {} }); } };
+const ubin = (sisi) => (id) => { const c = s.cocok.includes(id), p = s[sisi] === id && !c, x = p && salah;
+return { t: sisi === 'a' ? K[id].arti : K[id].ar, s: x ? 'Bukan' : c && sisi === 'b' ? K[id].arti : '', l: c ? '#FFCF33' : x ? '#E2D3E7' : p ? '#FFFFFF' : '#F6F0F8', g: p && !x ? '#3A1145' : 'transparent', ketuk: () => pilih(sisi, id) }; };
+o.kiri = KIRI.map(ubin('a')); o.kanan = KANAN.map(ubin('b'));
+const td = this.state.tanda || {}, ub = (x) => this.setState({ tanda: { ...td, ...x } });
+o.bisaTandai = !!k && ['salah', 'cocok', 'ragu'].includes(s.akhir); o.lembar = !!td.buka; o.teksTandai = td.sudah ? 'Ditandai' : 'Tandai';
+o.bukaTandai = () => ub({ buka: true }); o.tutupTandai = () => ub({ buka: false }); o.siapTandai = td.pilih >= 0 ? 1 : 0.4;
+o.simpanTandai = () => { if (td.pilih >= 0) ub({ buka: false, sudah: true }); };
+o.alasanTandai = ["Arti katanya", "Jawabannya", "Penjelasannya", "Tulisan Arabnya"].map((t, j) => { const on = td.pilih === j; return { t, on: on ? 'true' : 'false', o: on ? 1 : 0, tepi: on ? '#3A1145' : 'transparent', latar: on ? '#FFCF33' : '#F6F0F8', pilih: () => ub({ pilih: j }) }; });
+return o;
+}
+}
+</script>
+</body>
+</html>

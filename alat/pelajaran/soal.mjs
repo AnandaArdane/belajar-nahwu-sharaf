@@ -1,0 +1,210 @@
+// Semua jenis cek paham dan latihan. Jenis baru didaftarkan di CEK atau LATIHAN,
+// dan pelajaran memakainya lewat bidang `jenis`.
+import { kerangka } from './rujukan.mjs';
+import { BATAS, panjang } from './konteks.mjs';
+
+const isi = (pola, nilai) => (pola ?? '').replace(/\{(\w+)\}/g, (_, k) => nilai[k] ?? '');
+
+/** Penjelasan yang muncul setelah dijawab, dengan semua isiannya, harus muat. */
+function muat(c, di, kalimat, maks) {
+  const n = panjang(kalimat.filter(Boolean).join(' '));
+  if (n > maks) c.catat(di, `penjelasannya ${n} huruf, batasnya ${maks}`);
+}
+
+function pilihKata(c, b, di) {
+  c.bidang(b, di, ['jenis', 'tanya', 'benar', 'salah', 'lulus', 'soal'], ['syarat', 'rujukan']);
+  c.teks(b.benar, `${di}.benar`, { isian: ['kunci'] });
+  c.teks(b.salah, `${di}.salah`, { isian: ['pilihan'] });
+  // Kunci dari data lewat `syarat`, atau dipilih sendiri dengan `rujukan`.
+  if ((b.syarat === undefined) === (b.rujukan === undefined)) c.catat(di, 'isi salah satu: syarat atau rujukan');
+  else if (b.rujukan !== undefined && !String(b.rujukan).trim()) c.catat(di, 'rujukan kosong');
+  const syarat = b.syarat !== undefined && c.syarat(b.syarat, di) ? b.syarat : null;
+  return (s, d) => {
+    if (!c.bidang(s, d, ['id', 'pilihan', 'jawab'], ['alasan']) || !c.daftar(s.pilihan, `${d}.pilihan`, 4, 4)) return;
+    if (!c.nomor(s.jawab, s.pilihan, d)) return;
+    if (s.alasan !== undefined) c.teks(s.alasan, `${d}.alasan`);
+    if (new Set(s.pilihan.map((p) => p?.teks)).size < 4) c.catat(d, 'ada pilihan yang sama');
+    s.pilihan.forEach((p, i) => {
+      const dp = `${d}.pilihan[${i}]`;
+      const kata = c.kata(p, dp, { boleh: ['alasan'] });
+      if (p?.alasan !== undefined) c.teks(p.alasan, `${dp}.alasan`);
+      if (!kata) return;
+      if (kata.length !== 1) return c.catat(dp, 'harus satu kata dari ayat');
+      if (syarat) {
+        const ya = c.uji(syarat, kata[0], dp);
+        if (ya !== null && ya !== (i === s.jawab)) {
+          c.catat(dp, `${p.teks} ${ya ? 'juga memenuhi' : 'tidak memenuhi'} ${syarat} menurut data`);
+        }
+      }
+      const benar = [isi(b.benar, { kunci: s.pilihan[s.jawab].teks }), s.alasan];
+      muat(c, dp, i === s.jawab ? benar : [p.alasan ?? isi(b.salah, { pilihan: p.teks }), ...benar], BATAS.umpan);
+    });
+  };
+}
+
+/** Pilihan arti: id kosakata, atau { teks } untuk gabungan kata dan pengecoh khusus. */
+function pilihanArti(c, p, d) {
+  if (typeof p === 'string') {
+    const k = c.kosakata(p, d);
+    return k && { id: p, teks: k.arti[0].arti, semua: k.arti.map((a) => a.arti), ar: k.ar };
+  }
+  if (!c.bidang(p, d, ['teks'], ['dari', 'alasan', 'kutipan'])) return null;
+  c.teks(p.teks, `${d}.teks`);
+  if (p.dari === undefined && p.alasan === undefined) c.catat(d, 'isi dari (kosakata penyusunnya) atau alasan');
+  if (p.alasan !== undefined) c.teks(p.alasan, `${d}.alasan`);
+  const dari = p.dari !== undefined && c.daftar(p.dari, `${d}.dari`) ? p.dari.map((id) => c.kosakata(id, d)) : [];
+  return { teks: p.teks, semua: [p.teks], alasan: p.alasan, kutipan: p.kutipan, dari: dari.filter(Boolean) };
+}
+
+function semuaPilihanArti(c, s, d) {
+  if (!c.daftar(s.pilihan, `${d}.pilihan`, 4, 4) || !c.nomor(s.jawab, s.pilihan, d)) return null;
+  const pilihan = s.pilihan.map((p, i) => pilihanArti(c, p, `${d}.pilihan[${i}]`));
+  if (pilihan.some((p) => !p)) return null;
+  const kunci = pilihan[s.jawab];
+  pilihan.forEach((p, i) => {
+    const dp = `${d}.pilihan[${i}]`;
+    if (panjang(p.teks) > BATAS.pilihan) c.catat(dp, `${panjang(p.teks)} huruf, batasnya ${BATAS.pilihan}`);
+    if (p !== kunci && p.semua.some((a) => kunci.semua.includes(a))) c.catat(dp, `“${p.teks}” juga arti yang benar`);
+    if (pilihan.findIndex((x) => x.teks === p.teks) !== i) c.catat(dp, `pilihan “${p.teks}” ada dua`);
+  });
+  return pilihan;
+}
+
+function pilihArti(c, b, di) {
+  c.bidang(b, di, ['jenis', 'tanya', 'benar', 'salah', 'lulus', 'soal']);
+  c.teks(b.benar, `${di}.benar`, { isian: ['kata', 'kunci'] });
+  c.teks(b.salah, `${di}.salah`, { isian: ['pilihan', 'katanya'] });
+  return (s, d) => {
+    if (!c.bidang(s, d, ['id', 'kata', 'pilihan', 'jawab', 'alasan'])) return;
+    const kata = c.kosakata(s.kata, d);
+    c.teks(s.alasan, `${d}.alasan`);
+    const pilihan = semuaPilihanArti(c, s, d);
+    if (!kata || !pilihan) return;
+    c.surah(kata.arti[0].lokasi, d);
+    if (pilihan[s.jawab].id !== s.kata) c.catat(d, `jawabannya bukan arti ${s.kata}`);
+    pilihan.forEach((p, i) => {
+      // Pengecoh tanpa kosakata tidak punya {katanya}, jadi penjelasannya wajib ditulis.
+      if (!p.id && !p.alasan) c.catat(`${d}.pilihan[${i}]`, 'alasan belum diisi');
+      const benar = isi(b.benar, { kata: kata.ar, kunci: pilihan[s.jawab].teks });
+      const lanjut = i === s.jawab ? s.alasan : (p.alasan ?? isi(b.salah, { pilihan: p.teks, katanya: p.ar }));
+      muat(c, `${d}.pilihan[${i}]`, [benar, lanjut], BATAS.umpan);
+    });
+  };
+}
+
+function artiAyat(c, b, di) {
+  c.bidang(b, di, ['jenis', 'judul', 'benar', 'ayat', 'soal']);
+  c.teks(b.benar, `${di}.benar`, { isian: ['kata', 'kunci'] });
+  const ayat = c.ayat(b.ayat, `${di}.ayat`);
+  return (s, d) => {
+    if (!c.bidang(s, d, ['id', 'nyala', 'pilihan', 'jawab', 'alasan'])) return;
+    c.teks(s.alasan, `${d}.alasan`);
+    const [, awalan, awal, akhir = awal] = /^(\d+:\d+):(\d+)(?:-(\d+))?$/.exec(s.nyala) ?? [];
+    const kata = [];
+    for (let i = Number(awal); i <= Number(akhir); i++) kata.push(ayat.get(`${awalan}:${i}`));
+    if (!kata.length || kata.includes(undefined)) return c.catat(d, `nyala ${s.nyala} tidak ada di ayatnya`);
+    const pilihan = semuaPilihanArti(c, s, d);
+    if (!pilihan) return;
+    // Kunci harus tersusun dari kata yang menyala. Gabungan kata juga dikutip dari terjemahannya.
+    const kunci = pilihan[s.jawab];
+    const teks = kata.map((k) => k.teks).join(' ');
+    for (const k of kunci.id ? [kunci] : kunci.dari) {
+      if (!kerangka(teks).includes(kerangka(k.ar))) c.catat(d, `${k.ar} tidak ada di ${teks}`);
+    }
+    if (!kunci.id && !kunci.dari.length) c.catat(d, 'kunci harus berasal dari kosakata');
+    if (!kunci.id && !(kunci.kutipan && c.r.arti[awalan].arti.includes(kunci.kutipan))) {
+      c.catat(d, `kutipan “${kunci.kutipan ?? ''}” tidak ada di arti ${awalan}`);
+    }
+    muat(c, d, [isi(b.benar, { kata: teks, kunci: kunci.teks }), s.alasan], BATAS.umpanBeruntun);
+  };
+}
+
+function pasangArti(c, b, di) {
+  c.bidang(b, di, ['jenis', 'judul', 'soal']);
+  return (s, d) => {
+    if (!c.bidang(s, d, ['id', 'arti', 'kata', 'ingat'])) return;
+    if (!c.daftar(s.arti, `${d}.arti`, 5, 5) || !c.daftar(s.kata, `${d}.kata`, 5, 5)) return;
+    const urut = (x) => JSON.stringify([...x].sort());
+    if (new Set(s.arti).size < 5 || urut(s.arti) !== urut(s.kata)) c.catat(d, 'kedua kolom harus berisi lima kata yang sama');
+    if (urut(Object.keys(s.ingat)) !== urut(s.arti)) c.catat(d, 'ingat harus ada untuk kelima kata');
+    const artinya = new Set();
+    for (const id of s.arti) {
+      const k = c.kosakata(id, d);
+      if (!k) continue;
+      if (/\s/.test(k.ar)) c.catat(d, `${k.ar} lebih dari satu kata`);
+      for (const { arti } of k.arti) {
+        if (artinya.has(arti)) c.catat(d, `arti “${arti}” dipakai dua kata`);
+        artinya.add(arti);
+      }
+      if (s.ingat[id] === undefined) continue;
+      c.teks(s.ingat[id], `${d}.ingat.${id}`);
+      muat(c, `${d}.ingat.${id}`, [`${k.ar} berarti ${k.arti[0].arti}.`, s.ingat[id]], BATAS.umpan);
+    }
+  };
+}
+
+const syaratLatihan = (c, b, di) => (c.daftar(b.syarat, `${di}.syarat`) ? b.syarat.filter((s) => c.syarat(s, di)) : []);
+
+// Bagian yang boleh ditunjuk sebagai tandanya. Syarat lain belum bisa diketuk.
+const LETAK = { al: /[\u0671ل]\p{M}*ل/u, tanwin: /[\u064B-\u064D]/ };
+
+function ketukTanda(c, b, di) {
+  c.bidang(b, di, ['jenis', 'judul', 'syarat', 'petunjuk', 'bukan', 'terlewat', 'soal']);
+  const syarat = syaratLatihan(c, b, di);
+  for (const s of syarat) if (!LETAK[s]) c.catat(di, `letak ${s} di dalam kata belum bisa diperiksa`);
+  for (const k of ['petunjuk', 'bukan', 'terlewat']) c.teks(b[k], `${di}.${k}`, { maks: BATAS.umpan });
+  return (s, d) => {
+    if (!c.bidang(s, d, ['id', 'kata', 'jawab', 'alasan'])) return;
+    c.teks(s.alasan, `${d}.alasan`, { maks: BATAS.umpan });
+    const kata = c.kata(s.kata, `${d}.kata`);
+    if (!kata) return;
+    if (kata.length !== 1) return c.catat(d, 'harus satu kata dari ayat');
+    if (!c.daftar(s.kata.bagian, `${d}.kata.bagian`, 2)) return;
+    if (typeof s.jawab !== 'object') return c.catat(d, 'jawab harus berupa objek');
+    const ada = syarat.filter((x) => c.uji(x, kata[0], d));
+    const dijawab = Object.values(s.jawab);
+    if (JSON.stringify([...ada].sort()) !== JSON.stringify([...dijawab].sort())) {
+      c.catat(d, `tandanya menurut data: ${ada.join(', ') || 'tidak ada'}`);
+    }
+    for (const [i, x] of Object.entries(s.jawab)) {
+      if (!LETAK[x]?.test(s.kata.bagian[i] ?? '')) c.catat(d, `bagian ${i} tidak memuat ${x}`);
+    }
+  };
+}
+
+function buru(c, b, di) {
+  c.bidang(b, di, ['jenis', 'judul', 'syarat', 'soal']);
+  const syarat = syaratLatihan(c, b, di);
+  return (s, d) => {
+    if (!c.bidang(s, d, ['id', 'ayat', 'petunjuk', 'jawab', 'umpan', 'alasan'])) return;
+    c.teks(s.petunjuk, `${d}.petunjuk`, { maks: BATAS.umpan });
+    c.teks(s.alasan, `${d}.alasan`, { maks: BATAS.umpan });
+    const ayat = c.ayat(s.ayat, `${d}.ayat`);
+    if (!ayat.size || !c.daftar(s.jawab, `${d}.jawab`)) return;
+    const sasaran = [...ayat.values()].filter((k) => syarat.map((x) => c.uji(x, k, d)).includes(true));
+    if (JSON.stringify(sasaran.map((k) => k.lokasi)) !== JSON.stringify(s.jawab)) {
+      c.catat(d, `jawabannya menurut data: ${sasaran.map((k) => k.lokasi).join(', ') || 'tidak ada'}`);
+    }
+    for (const lokasi of ayat.keys()) c.teks(s.umpan[lokasi], `${d}.umpan.${lokasi}`, { maks: BATAS.umpan });
+    for (const lokasi of Object.keys(s.umpan)) if (!ayat.has(lokasi)) c.catat(d, `umpan ${lokasi} tidak ada di ayatnya`);
+  };
+}
+
+export const CEK = { 'pilih-kata': pilihKata, 'pilih-arti': pilihArti };
+export const LATIHAN = { 'ketuk-tanda': ketukTanda, buru, 'pasang-arti': pasangArti, 'arti-ayat': artiAyat };
+
+/** Memeriksa satu cek paham atau satu latihan, lalu semua soalnya. */
+export function periksaBabak(c, b, di, jenis, minimal = 1) {
+  if (!Object.hasOwn(jenis, b?.jenis ?? '')) return c.catat(di, `jenis ${b?.jenis} belum terdaftar`);
+  if (jenis === CEK) {
+    c.teks(b.tanya, `${di}.tanya`, { maks: BATAS.tanya });
+    c.teks(b.lulus, `${di}.lulus`, { maks: BATAS.umpan });
+  } else c.teks(b.judul, `${di}.judul`, { maks: BATAS.judul });
+  const periksaSoal = jenis[b.jenis](c, b, di);
+  if (!c.daftar(b.soal, `${di}.soal`, minimal)) return;
+  b.soal.forEach((s, i) => {
+    const d = `${di}.soal[${i}]`;
+    c.idSoal(s?.id, d);
+    periksaSoal(s, d);
+  });
+}

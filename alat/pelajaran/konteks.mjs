@@ -1,0 +1,228 @@
+// Pemeriksaan yang dipakai bersama oleh pelajaran, penutup, dan semua jenis latihan.
+import { kataDi, penuhi, rapikanIstilah, tampakSama } from './rujukan.mjs';
+
+export const FORMAT = 1;
+
+// Batas panjang di layar 390 × 844, dari pola layar B2. Harakat tidak dihitung.
+export const BATAS = {
+  judul: 48, // 2 baris
+  tanya: 26, // 1 baris
+  isi: 160,
+  pilihan: 25,
+  umpan: 120, // 3 baris
+  umpanBeruntun: 200, // 5 baris
+  arabDaftar: 14,
+};
+
+export const panjang = (s) => s.replace(/\{[^|{}]*\|([^{}]*)\}/g, '$1').replace(/[\p{M}\u0640]/gu, '').length;
+const objek = (o) => o !== null && typeof o === 'object' && !Array.isArray(o);
+
+export class Konteks {
+  /** `sampai` adalah id pelajaran terakhir yang sudah diajarkan saat berkas ini dibuka. */
+  constructor(rujukan, sampai) {
+    this.r = rujukan;
+    this.sampai = sampai;
+    this.masalah = [];
+    this.id = new Set();
+    this.istilahNanti = daftarIstilah(rujukan).filter((i) => !this.sudah(i.pelajaran));
+  }
+
+  catat(di, pesan) {
+    this.masalah.push(`${di}: ${pesan}`);
+  }
+
+  sudah(pelajaran) {
+    return this.r.urutan.get(pelajaran) <= this.r.urutan.get(this.sampai);
+  }
+
+  /** Memastikan bidangnya lengkap dan tidak ada yang salah tulis. */
+  bidang(o, di, wajib, boleh = []) {
+    if (!objek(o)) {
+      this.catat(di, 'harus berupa objek');
+      return false;
+    }
+    const kurang = wajib.filter((k) => o[k] === undefined);
+    for (const k of kurang) this.catat(di, `${k} belum diisi`);
+    for (const k of Object.keys(o)) {
+      if (!wajib.includes(k) && !boleh.includes(k)) this.catat(di, `${k} tidak dikenal`);
+    }
+    return !kurang.length;
+  }
+
+  daftar(d, di, min = 1, maks = Infinity) {
+    if (Array.isArray(d) && d.length >= min && d.length <= maks) return true;
+    const jumlah = min === maks ? `${min}` : maks === Infinity ? `minimal ${min}` : `${min} sampai ${maks}`;
+    this.catat(di, `harus berupa daftar berisi ${jumlah}`);
+    return false;
+  }
+
+  idSoal(id, di) {
+    if (typeof id !== 'string' || !/^[a-z0-9-]+$/.test(id)) this.catat(di, 'id kosong atau salah tulis');
+    else if (this.id.has(id)) this.catat(di, `id ${id} sudah dipakai`);
+    this.id.add(id);
+  }
+
+  /**
+   * Teks untuk pengguna. `isian` adalah nama isian seperti {kunci} yang boleh dipakai.
+   * `tautan` mengizinkan istilah {id|teks} yang bisa diketuk, hanya di penjelasan.
+   */
+  teks(s, di, { maks, isian = [], tautan = false } = {}) {
+    if (typeof s !== 'string' || !s.trim()) {
+      this.catat(di, 'teksnya kosong');
+      return;
+    }
+    const polos = s.replace(/\{([^{}]*)\}/g, (_, dalam) => {
+      const [id, kata] = dalam.split('|');
+      if (kata === undefined) {
+        if (!isian.includes(id)) this.catat(di, `isian {${id}} tidak dikenal`);
+      } else if (!tautan) this.catat(di, `istilah {${dalam}} tidak bisa diketuk di sini`);
+      else if (!kata || !this.r.istilah.istilah[id]?.arti) this.catat(di, `istilah ${id} belum punya ringkasan`);
+      return ' ';
+    });
+    if (/[{}]/.test(polos)) this.catat(di, 'kurung kurawalnya tidak berpasangan');
+    if (maks && panjang(s) > maks) this.catat(di, `${panjang(s)} huruf, batasnya ${maks}`);
+    this.arab(polos, di);
+    const rapi = rapikanIstilah(polos);
+    for (const i of this.istilahNanti) {
+      if (i.pola.test(rapi)) this.catat(di, `“${i.nama}” baru diajarkan di ${i.pelajaran}`);
+    }
+  }
+
+  /** Kata berharakat di dalam kalimat harus sama persis dengan data. Huruf lepas dan ال boleh. */
+  arab(s, di) {
+    for (const [k] of s.matchAll(/[\p{Script=Arabic}\p{M}\u0640]+/gu)) {
+      const kata = k.replace(/[،؟؛]/g, '');
+      if (!/\p{M}/u.test(kata)) continue;
+      if (!this.r.tulisan.has(kata) && !this.r.tulisan.has(kata.replace(/\u0640$/, ''))) {
+        this.catat(di, `${kata} tidak ada di data al-Quran atau kosakata`);
+      }
+    }
+  }
+
+  surah(lokasi, di) {
+    if (!this.r.surah.nama[lokasi.split(':')[0]]) this.catat(di, `nama surah ${lokasi} belum ada`);
+  }
+
+  /** Teks harus sama persis dengan lokasinya. Mengembalikan daftar katanya, atau null. */
+  cocok(lokasi, teks, di) {
+    const kata = kataDi(lokasi, this.r);
+    if (!kata) {
+      this.catat(di, `lokasi ${lokasi} tidak ada`);
+      return null;
+    }
+    const seharusnya = kata.map((k) => k.teks).join(' ');
+    if (teks !== seharusnya) {
+      const sebab = tampakSama(teks, seharusnya) ? ', urutan harakat atau garis sambungnya berbeda. Salin dari data' : '';
+      this.catat(di, `${teks} tidak sama dengan ${lokasi} (${seharusnya})${sebab}`);
+      return null;
+    }
+    this.surah(lokasi, di);
+    return kata;
+  }
+
+  /** Ayat yang ditampilkan per kata, tanda waqafnya ikut. Mengembalikan Map lokasi ke kata. */
+  ayat(daftar, di) {
+    const isi = new Map();
+    if (!this.daftar(daftar, di)) return isi;
+    daftar.forEach((a, i) => {
+      const d = `${di}[${i}]`;
+      if (!this.bidang(a, d, ['lokasi', 'kata']) || !this.daftar(a.kata, `${d}.kata`)) return;
+      const kata = kataDi(a.lokasi, this.r);
+      if (!kata) return this.catat(d, `lokasi ${a.lokasi} tidak ada`);
+      this.surah(a.lokasi, d);
+      const teks = kata.map((k) => (k.tanda === '-' ? k.teks : `${k.teks} ${k.tanda}`));
+      if (JSON.stringify(teks) !== JSON.stringify(a.kata)) {
+        return this.catat(d, `katanya tidak sama dengan ${a.lokasi} (${teks.join(' | ')})`);
+      }
+      for (const k of kata) isi.set(k.lokasi, k);
+    });
+    return isi;
+  }
+
+  /** Kosakata yang sudah diajarkan, atau null. */
+  kosakata(id, di) {
+    const k = this.r.kosakata.get(id);
+    if (!k) this.catat(di, `kosakata ${id} tidak ada`);
+    else if (!this.sudah(k.pelajaran)) this.catat(di, `kata ${id} baru diajarkan di ${k.pelajaran}`);
+    else return k;
+    return null;
+  }
+
+  /**
+   * Kata Arab di layar: { lokasi, teks } dari ayat, atau { kosakata }.
+   * `bagian` memotong tulisannya, dan `tandai` menyebut nomor bagian yang diwarnai.
+   */
+  kata(w, di, { maks, boleh = [], bebas = false } = {}) {
+    if (!objek(w)) {
+      this.catat(di, 'harus berupa objek');
+      return null;
+    }
+    const dariKosakata = w.kosakata !== undefined;
+    const lengkap = this.bidang(w, di, dariKosakata ? ['kosakata'] : ['lokasi', 'teks'], ['bagian', 'tandai', ...boleh]);
+    if (!lengkap) return null;
+    let hasil;
+    let teks;
+    if (dariKosakata) {
+      const k = bebas ? this.r.kosakata.get(w.kosakata) : this.kosakata(w.kosakata, di);
+      if (!k) {
+        if (bebas) this.catat(di, `kosakata ${w.kosakata} tidak ada`);
+        return null;
+      }
+      this.surah(k.arti[0].lokasi, di);
+      teks = k.ar;
+      hasil = [];
+    } else {
+      hasil = this.cocok(w.lokasi, w.teks, di);
+      teks = w.teks;
+    }
+    if (maks && panjang(teks) > maks) this.catat(di, `${teks} ${panjang(teks)} huruf, batasnya ${maks}`);
+    if (w.bagian !== undefined && this.daftar(w.bagian, `${di}.bagian`, 2)) {
+      if (w.bagian.join('') !== teks) this.catat(di, 'bagian tidak menyusun kata yang sama');
+      if (w.bagian.some((b) => !b || /^[\p{M}\u0640]/u.test(b))) this.catat(di, 'bagian memisahkan harakat dari hurufnya');
+    }
+    if (w.tandai !== undefined && this.daftar(w.tandai, `${di}.tandai`)) {
+      if (w.tandai.some((n) => w.bagian?.[n] === undefined)) this.catat(di, 'tandai menunjuk bagian yang tidak ada');
+    }
+    return hasil;
+  }
+
+  /** Syarat harus terdaftar dan sudah diajarkan. */
+  syarat(nama, di) {
+    const s = this.r.syarat.syarat[nama];
+    if (!s) this.catat(di, `syarat ${nama} belum terdaftar`);
+    else if (!this.sudah(s.pelajaran)) this.catat(di, `syarat ${nama} baru diajarkan di ${s.pelajaran}`);
+    else return true;
+    return false;
+  }
+
+  /** Jawaban satu kata menurut data. Kata yang datanya tidak jelas ditolak. */
+  uji(syarat, k, di) {
+    const ya = penuhi(syarat, k, this.r);
+    if (ya === null) this.catat(di, `${k.teks} (${k.lokasi}) meragukan untuk ${syarat}, pakai kata lain`);
+    const berarti = this.r.syarat.syarat[syarat].berarti;
+    if (ya && berarti && k.jenis !== berarti) this.catat(di, `${k.teks} memenuhi ${syarat} tetapi bukan ${berarti}`);
+    return ya;
+  }
+
+  /** Nomor jawaban harus menunjuk salah satu pilihan. */
+  nomor(jawab, pilihan, di) {
+    if (Number.isInteger(jawab) && jawab >= 0 && jawab < pilihan.length) return true;
+    this.catat(di, `jawab ${jawab} tidak menunjuk pilihan`);
+    return false;
+  }
+}
+
+function daftarIstilah({ kurikulum, istilah }) {
+  const semua = new Map();
+  for (const p of kurikulum.pelajaran) {
+    for (const i of p.istilah_baru) semua.set(rapikanIstilah(i), { nama: i, pelajaran: p.id });
+  }
+  for (const i of Object.values(istilah.istilah)) {
+    if (i.umum) semua.delete(rapikanIstilah(i.nama));
+    else semua.set(rapikanIstilah(i.nama), { nama: i.nama, pelajaran: i.pelajaran });
+  }
+  return [...semua].map(([kunci, i]) => ({
+    ...i,
+    pola: new RegExp(`(?<!\\p{L})${kunci.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?!\\p{L})`, 'u'),
+  }));
+}
