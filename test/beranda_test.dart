@@ -124,10 +124,10 @@ void main() {
       sesi: SesiHariIni(
         keterangan: 'sekitar 10 menit',
         bagian: const [
-          (nama: 'Belajar', isi: 'Tanda isim', menyala: true),
-          (nama: 'Latihan', isi: '2 jenis', menyala: false),
-          (nama: 'Ulang', isi: '8 kata', menyala: false),
-          (nama: 'Ayat', isi: 'al-Fatihah 7', menyala: false),
+          BagianSesi('Belajar', 'Tanda isim', menyala: true),
+          BagianSesi('Latihan', '2 jenis', menyala: false),
+          BagianSesi('Ulang', '8 kata', menyala: false),
+          BagianSesi('Ayat', 'al-Fatihah 7', menyala: false),
         ],
         tombol: 'Mulai sesi',
         ketuk: () {},
@@ -144,17 +144,9 @@ void main() {
     ulang: [
       (
         nama: 'Tanda ال',
-        kata: (contoh.langkah.first.visual as VisualKata).kata,
+        kata: [(contoh.langkah.first.visual as VisualKata).kata.teks],
       ),
-      (
-        nama: 'Tanda tanwin',
-        kata: const KataArab(
-          bagian: ['أَحَدٌ'],
-          tandai: {},
-          surah: 'al-Ikhlas',
-          ayat: '1',
-        ),
-      ),
+      (nama: 'Tanda tanwin', kata: const ['أَحَدٌ']),
     ],
     selesai: () {},
   );

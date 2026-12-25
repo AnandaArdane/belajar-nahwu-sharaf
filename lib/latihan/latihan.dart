@@ -17,12 +17,19 @@ abstract class Latihan {
   /// Kata Arab soal nomor [soal], supaya soalnya dikenali di daftar tanda.
   String kataSoal(int soal);
 
+  /// Yang dilatih soal nomor [soal], misalnya "Tanda ال". Tampil di daftar
+  /// yang diulang besok.
+  String namaSoal(int soal) => 'Soal latihan';
+
   /// Bagian di dalam soal nomor [soal] yang dihitung di garis kemajuan, misalnya
   /// lima kata yang dipasangkan. Hanya dipakai kalau itu satu-satunya soal.
   ({String nama, int jumlah})? hitungan(int soal) => null;
 
   /// Baris kemajuannya ungu, menyambung dengan `KerangkaUngu`.
   bool get kepalaUngu => false;
+
+  /// Sama dengan [kepalaUngu], kecuali soalnya berasal dari beberapa latihan.
+  bool kepalaUnguSoal(int soal) => kepalaUngu;
 
   /// Tampilan soal nomor [soal] di bawah baris atas, biasanya `KerangkaSoal`.
   Widget tampilkan(int soal, Giliran giliran);

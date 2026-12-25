@@ -32,6 +32,9 @@ class LatihanArtiAyat extends Latihan {
   String kataSoal(int soal) => _soal[soal].kata;
 
   @override
+  String namaSoal(int soal) => _soal[soal].pilihan[_soal[soal].kunci];
+
+  @override
   Widget tampilkan(int soal, Giliran giliran) {
     final s = _soal[soal];
     return SoalBeruntun(
@@ -39,7 +42,8 @@ class LatihanArtiAyat extends Latihan {
       kartu: _KartuAyat(s.ayat, nyala: s.nyala),
       pilihan: s.pilihan,
       kunci: s.kunci,
-      penjelasan: s.penjelasan,
+      benar: s.penjelasan,
+      keliru: '${s.penjelasan} Soal ini muncul lagi di akhir.',
       giliran: giliran,
     );
   }

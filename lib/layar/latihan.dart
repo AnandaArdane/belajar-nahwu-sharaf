@@ -15,6 +15,7 @@ class LayarLatihan extends StatefulWidget {
     super.key,
     required this.keluar,
     required this.selesai,
+    this.dijawab,
     this.teksAkhir,
     this.tandai,
   }) : assert(latihan.length > 0);
@@ -25,6 +26,10 @@ class LayarLatihan extends StatefulWidget {
   /// Dipanggil setelah soal terakhir, dengan id soal yang pernah keliru. Kata
   /// yang keliru ditulis seperti "kata:kitab".
   final ValueChanged<Set<String>> selesai;
+
+  /// Dipanggil setiap kali sebuah soal dijawab, dengan id-nya. Soal yang diulang
+  /// dilaporkan lagi.
+  final void Function(String id, {required bool benar})? dijawab;
 
   /// Lihat [Giliran.teksAkhir].
   final String? teksAkhir;
@@ -57,7 +62,9 @@ class _LayarLatihanState extends State<LayarLatihan> {
   Antrean _mulai() => Antrean(_latihan.idSoal.length);
 
   void _jawab({required bool benar}) {
-    if (_benar == null) setState(() => _benar = benar);
+    if (_benar != null) return;
+    widget.dijawab?.call(_latihan.idSoal[_antrean.sekarang], benar: benar);
+    setState(() => _benar = benar);
   }
 
   void _catatKata() {
@@ -118,14 +125,16 @@ class _LayarLatihanState extends State<LayarLatihan> {
 
   @override
   Widget build(BuildContext context) => AnnotatedRegion(
-    value: _latihan.kepalaUngu ? gayaBarUngu : gayaBarTerang,
+    value: _latihan.kepalaUnguSoal(_antrean.sekarang)
+        ? gayaBarUngu
+        : gayaBarTerang,
     child: _layar(),
   );
 
   Widget _layar() {
     final (:nama, :maju, :dari) = _kemajuan;
     final soal = _antrean.sekarang;
-    final ungu = _latihan.kepalaUngu;
+    final ungu = _latihan.kepalaUnguSoal(soal);
     return Scaffold(
       backgroundColor: ungu ? Warna.ungu : null,
       // Jarak bawahnya diurus tampilan soal, supaya panelnya sampai ke tepi layar.

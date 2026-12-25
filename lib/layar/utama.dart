@@ -12,6 +12,7 @@ import 'latihan.dart';
 import 'pilih_latihan.dart';
 import 'sesi.dart';
 import 'sumber.dart';
+import 'ulang.dart';
 
 /// Halaman dengan menu di bawahnya.
 class LayarUtama extends StatefulWidget {
@@ -57,6 +58,7 @@ class _LayarUtamaState extends State<LayarUtama> {
       builder: (context) => LayarSesi(
         sesi,
         surah: widget.isi.surah,
+        ulang: widget.isi.ulang,
         tahapLanjut: switch (sesi) {
           Penutup(:final tahap) => widget.isi.jalur.sesudah(tahap),
           _ => null,
@@ -67,6 +69,22 @@ class _LayarUtamaState extends State<LayarUtama> {
         selesai: () {
           // Tahap berikutnya dibuka dari jalur.
           _pilih(sesi is Penutup ? HalamanUtama.jalur : HalamanUtama.beranda);
+          Navigator.pop(context);
+        },
+      ),
+    ),
+  );
+
+  void _bukaUlang() => Navigator.push(
+    context,
+    MaterialPageRoute<void>(
+      builder: (context) => LayarUlang(
+        widget.isi.ulang,
+        kemajuan: widget.kemajuan,
+        tanda: widget.tanda,
+        keluar: () => Navigator.pop(context),
+        belajar: () {
+          _pilih(HalamanUtama.jalur);
           Navigator.pop(context);
         },
       ),
@@ -105,8 +123,13 @@ class _LayarUtamaState extends State<LayarUtama> {
     final LayarUtama(:isi, :kemajuan, :jam) = widget;
     // Halaman baru didaftarkan di sini. Yang belum ada tidak tampil di menu.
     final halaman = <HalamanUtama, Widget Function()>{
-      HalamanUtama.beranda: () =>
-          LayarBeranda(isi, kemajuan: kemajuan, hariIni: jam(), buka: _buka),
+      HalamanUtama.beranda: () => LayarBeranda(
+        isi,
+        kemajuan: kemajuan,
+        hariIni: jam(),
+        buka: _buka,
+        bukaUlang: _bukaUlang,
+      ),
       HalamanUtama.jalur: () => LayarJalur(
         isi.jalur,
         kemajuan: kemajuan,

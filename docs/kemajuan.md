@@ -14,6 +14,7 @@ await kemajuan.catatLatihan('2.2', keliru);
 - **Latihan di luar sesi** dicatat dengan `catatLatihanBebas`, di bidang `bebas`: waktu terakhir setiap latihan, menurut id soal pertamanya. Lihat [Pilihan latihan](pilihan-latihan.md).
 - **Penutup tahap** dicatat seperti latihan, dengan id `tahap-1` dan seterusnya.
 - **Hari belajar** dicatat bersama semuanya, menurut tanggal di ponsel. `belajarPada(hari)` dipakai "Pekan ini" di [Beranda](beranda.md).
+- **Ulangan harian** mencatat hari belajar lewat `catatUlanganSelesai`, setelah semua soalnya selesai.
 - **Jadwal ulang** dicatat dari `catatLatihan` dan `catatUlang`: tingkat jedanya dan tanggal muncul lagi.
 - **Tidak disimpan:** langkah penjelasan yang sedang dibaca, dan cek paham atau latihan yang belum selesai. Bagian itu dimulai dari awal lagi.
 - `Kemajuan` adalah `ChangeNotifier`, jadi layar bisa ikut berubah saat ada hasil baru.

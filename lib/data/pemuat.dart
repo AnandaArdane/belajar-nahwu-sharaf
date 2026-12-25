@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 
 import '../latihan/daftar.dart';
 import '../latihan/latihan.dart';
+import '../latihan/ulang.dart';
 import 'jalur.dart';
 import 'menyala.dart';
 import 'pelajaran.dart';
@@ -17,6 +18,7 @@ typedef Isi = ({
   List<SurahMenyala> surah,
   List<PilihanLatihan> latihan,
   List<SumberData> sumber,
+  BahanUlang ulang,
 });
 
 /// Membaca berkas `data/` yang ikut di dalam aplikasi. Berkas baru di folder
@@ -68,6 +70,7 @@ class Pemuat {
         },
       ),
       sumber: bacaSumber(await _baca('data/materi/sumber.json')),
+      ulang: BahanUlang(materi, jalur.sesi),
     );
   }
 

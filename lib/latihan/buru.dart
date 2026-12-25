@@ -35,6 +35,9 @@ class LatihanBuru extends Latihan {
       _soal[soal].kata.firstWhere((k) => k.sasaran).teks.split(' ').first;
 
   @override
+  String namaSoal(int soal) => judul;
+
+  @override
   Widget tampilkan(int soal, Giliran giliran) =>
       _SoalBuru(judul: judul, gaya: _gaya, soal: _soal[soal], giliran: giliran);
 }

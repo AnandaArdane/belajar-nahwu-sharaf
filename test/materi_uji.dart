@@ -56,5 +56,6 @@ Isi hanyaSesi(Isi isi, String pelajaran) => (
   ]),
   surah: isi.surah,
   sumber: isi.sumber,
+  ulang: isi.ulang,
   latihan: isi.latihan,
 );

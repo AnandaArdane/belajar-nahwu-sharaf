@@ -1,0 +1,10 @@
+[
+  {"ar": "كِتَٰب", "arti": "kitab", "lokasi": "al-Baqarah ayat 2", "ingat": "Bunyinya sama dengan kata kitab.", "opsi": ["hati", "bumi", "kitab", "pena"], "kunci": 2, "jeda": 7},
+  {"ar": "مِنْ", "arti": "dari", "lokasi": "an-Nas ayat 6", "ingat": "Kata kecil penghubung, dibaca min.", "opsi": ["dari", "di", "ilmu", "bumi"], "kunci": 0, "jeda": 3},
+  {"ar": "خَلَقَ", "arti": "menciptakan", "lokasi": "ar-Rahman ayat 3", "ingat": "Ingat kata makhluk, yang diciptakan.", "opsi": ["berkata", "menciptakan", "cobaan", "hati"], "kunci": 1, "jeda": 3},
+  {"ar": "قَلْب", "arti": "hati", "lokasi": "Qaf ayat 37", "ingat": "Ingat kata kalbu.", "opsi": ["pena", "kitab", "Tuhan kami", "hati"], "kunci": 3, "jeda": 7},
+  {"ar": "فِى", "arti": "di", "lokasi": "al-Baqarah ayat 30", "ingat": "Kata kecil penghubung, dibaca fi.", "opsi": ["dari", "di", "berkata", "ilmu"], "kunci": 1, "jeda": 3},
+  {"ar": "أَرْض", "arti": "bumi", "lokasi": "al-Baqarah ayat 30", "ingat": "Kata ini menamai tempat.", "opsi": ["bumi", "pena", "kitab", "cobaan"], "kunci": 0, "jeda": 3},
+  {"ar": "قَالَ", "arti": "berkata", "lokasi": "al-Baqarah ayat 30", "ingat": "Kata ini menceritakan perbuatan.", "opsi": ["menciptakan", "ilmu", "berkata", "dari"], "kunci": 2, "jeda": 7},
+  {"ar": "رَبُّنَا", "arti": "Tuhan kami", "lokasi": "asy-Syura ayat 15", "ingat": "Dihafal utuh dari kalimat ٱللَّهُ رَبُّنَا.", "opsi": ["hati", "Tuhan kami", "bumi", "kitab"], "kunci": 1, "jeda": 3}
+]

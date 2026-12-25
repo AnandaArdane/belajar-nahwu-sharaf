@@ -18,6 +18,12 @@
 - Penutup tahap adalah baris terakhir di tahapnya, dari `data/penutup/`. Baris ini tidak ada di papan Jalur, dan memakai tampilan baris sesi. Penutup terbuka setelah semua cek paham tahapnya lulus, dan tahap berikutnya terbuka setelah penutupnya selesai. Selama ada pelajaran di tahapnya yang belum tersedia, penutupnya “Segera” dan tidak menghalangi.
 - Tahap 8 sampai 11 belum masuk `jalur.json`, mengikuti isi versi pertama di `docs/keputusan.md`.
 
+## Bagian "Ulang"
+
+- Letaknya setelah Latihan, mengikuti desain. Isinya banyaknya yang jatuh tempo, atau kapan ulangan berikutnya. Bagian ini belum ada selama tidak ada yang dijadwalkan.
+- Mengetuk bagian Ulang membuka [ulangan harian](jadwal-ulang.md#layar-ulang) kapan saja.
+- Setelah latihan hari ini selesai, sesinya tetap tampil dan tombolnya menjadi "Mulai ulangan" sampai tidak ada yang jatuh tempo. Sesi berikutnya tetap bisa dibuka dari Jalur.
+
 ## Kata yang menyala
 
 Satu kata menyala setelah pelajaran paling awal yang memenuhi salah satu dari ini lulus:
@@ -35,6 +41,6 @@ Surah lain ditambah di `SURAH` di `alat/menyala/susun.mjs`. Surah berikutnya tam
 
 ## Yang belum ada
 
-- Bagian "Ulang" dan "Ayat" di "Sesi hari ini" tampil setelah layarnya ada.
+- Bagian "Ayat" di "Sesi hari ini" tampil setelah layarnya ada.
 - Hari libur selalu Jumat, karena layar untuk menggantinya belum didesain.
 - Lama sesi adalah perkiraan dari jumlah langkah dan soal, lihat `Sesi.menit`.

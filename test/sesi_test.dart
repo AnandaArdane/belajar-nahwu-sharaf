@@ -191,6 +191,7 @@ void main() {
     }
     final layar = LayarSelesai.dari(
       isi.surah,
+      ulang: isi.ulang,
       sesi: sesi,
       kemajuan: kemajuan,
       pertama: false,
@@ -311,6 +312,7 @@ void main() {
             surah: isi.surah,
             latihan: isi.latihan,
             sumber: isi.sumber,
+            ulang: isi.ulang,
           ),
           ukuran: const Size(320, 568),
           skala: skala,

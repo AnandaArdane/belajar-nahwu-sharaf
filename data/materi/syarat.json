@@ -1,8 +1,8 @@
 {
   "format": 1,
   "syarat": {
-    "al": {"nama": "Awalan ال", "pelajaran": "2.2", "berarti": "isim"},
-    "tanwin": {"nama": "Tanwin", "pelajaran": "2.3", "berarti": "isim"},
+    "al": {"nama": "Awalan ال", "sebutan": "ال", "pelajaran": "2.2", "berarti": "isim"},
+    "tanwin": {"nama": "Tanwin", "sebutan": "tanwin", "pelajaran": "2.3", "berarti": "isim"},
     "jenis=isim": {"nama": "Isim", "padanan": "kata benda", "pelajaran": "2.1", "berarti": "isim"},
     "jenis=fiil": {"nama": "Fi'il", "padanan": "kata kerja", "pelajaran": "3.1", "berarti": "fiil"},
     "jenis=huruf": {"nama": "Huruf", "padanan": "kata tugas", "pelajaran": "4.1", "berarti": "huruf"},

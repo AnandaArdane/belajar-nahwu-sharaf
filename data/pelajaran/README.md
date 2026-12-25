@@ -120,7 +120,7 @@ Ulangan harian memakai soal dari pelajaran dan kosakata. “Tandai” menyimpan 
 
 ### Menambah yang baru
 
-- **Syarat:** tambahkan di `syarat.json`, misalnya `"jins=pr"`. Nilainya mengikuti kolom `bentuk` di [`data/olahan`](../olahan/README.md). `berarti` dipakai kalau semua kata yang memenuhinya harus berjenis itu, dan menentukan warnanya di latihan `buru`. Syarat `jenis=` juga punya `padanan`, misalnya “kata benda”, untuk latihan `pilah`. `bentuk` menggabungkan beberapa nilai untuk pelaku fi'il, misalnya `mudhari=kami`.
+- **Syarat:** tambahkan di `syarat.json`, misalnya `"jins=pr"`. Nilainya mengikuti kolom `bentuk` di [`data/olahan`](../olahan/README.md). `berarti` dipakai kalau semua kata yang memenuhinya harus berjenis itu, dan menentukan warnanya di latihan `buru`. Syarat `jenis=` juga punya `padanan`, misalnya “kata benda”, untuk latihan `pilah`. `bentuk` menggabungkan beberapa nilai untuk pelaku fi'il, misalnya `mudhari=kami`. `sebutan` boleh diisi kalau namanya berbeda di tengah kalimat, misalnya “ال” untuk “Tanda ال”.
 - **Istilah:** tambahkan di `istilah.json`. Tanpa `arti` dan `contoh`, istilahnya hanya dipakai untuk mencegahnya muncul terlalu awal. `umum` untuk kata yang juga punya arti sehari-hari, misalnya “huruf”. `dikenalkan` untuk istilah yang di pelajarannya baru dikenalkan sekilas, misalnya “tanwin” di 1.2. Contoh tanpa `label` tampil katanya saja.
 - **Jenis latihan:** daftarkan di `LATIHAN` di `alat/pelajaran/soal.mjs`, bersama layarnya di aplikasi. Kalau jenisnya bertanya tentang kata di ayat, daftarkan juga di `DITANYA`. Lihat [kerangka latihan](../../docs/kerangka-latihan.md).
 

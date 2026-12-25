@@ -15,7 +15,8 @@ class SoalBeruntun extends StatefulWidget {
     required this.kartu,
     required this.pilihan,
     required this.kunci,
-    required this.penjelasan,
+    required this.benar,
+    required this.keliru,
     required this.giliran,
   });
 
@@ -26,8 +27,11 @@ class SoalBeruntun extends StatefulWidget {
   /// Nomor pilihan yang benar, mulai dari 0.
   final int kunci;
 
-  /// Tampil setelah dijawab, baik benar maupun keliru.
-  final String penjelasan;
+  /// Penjelasan setelah dijawab benar.
+  final String benar;
+
+  /// Penjelasan setelah dijawab keliru atau belum yakin.
+  final String keliru;
   final Giliran giliran;
 
   @override
@@ -75,9 +79,7 @@ class _SoalBeruntunState extends State<SoalBeruntun> {
                   : _pilih == null
                   ? 'Tidak apa-apa'
                   : 'Belum tepat',
-              isi: _benar
-                  ? widget.penjelasan
-                  : '${widget.penjelasan} Soal ini muncul lagi di akhir.',
+              isi: _benar ? widget.benar : widget.keliru,
               tandai: tandai,
             )
           : const UmpanBalik(
