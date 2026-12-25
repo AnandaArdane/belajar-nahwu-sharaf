@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "tahap": 1,
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {"id": "kata-1", "arti": ["kitab", "ilm", "qalb", "qalam", "fitnah"], "kata": ["qalb", "kitab", "fitnah", "ilm", "qalam"], "ingat": {"kitab": "Ada di al-Baqarah ayat 2.", "ilm": "Ada di an-Naml ayat 15.", "qalb": "Ada di Qaf ayat 37.", "qalam": "Ada di al-Qalam ayat 1.", "fitnah": "Ada di al-Anfal ayat 28."}},
+        {"id": "kata-2", "arti": ["amwal", "awlad", "min", "man", "nas"], "kata": ["min", "amwal", "nas", "awlad", "man"], "ingat": {"amwal": "Ada di al-Anfal ayat 28.", "awlad": "Ada di al-Anfal ayat 28.", "min": "Ada di an-Nas ayat 6.", "man": "Ada di al-Qiyamah ayat 27.", "nas": "Ada di an-Nas ayat 6."}},
+        {"id": "kata-3", "arti": ["yaqulu", "wa", "bi", "li", "ism"], "kata": ["bi", "yaqulu", "ism", "wa", "li"], "ingat": {"yaqulu": "Ada di al-Qiyamah ayat 10.", "wa": "Ada di an-Nas ayat 6.", "bi": "Ada di al-Fatihah ayat 1.", "li": "Ada di al-Fatihah ayat 2.", "ism": "Ada di al-'Alaq ayat 1."}},
+        {"id": "kata-4", "arti": ["allah", "yawm", "wajada", "muhammad", "ard"], "kata": ["wajada", "allah", "ard", "yawm", "muhammad"], "ingat": {"allah": "Ada di al-Fatihah ayat 1.", "yawm": "Ada di al-Baqarah ayat 8.", "wajada": "Ada di adh-Dhuha ayat 7.", "muhammad": "Ada di al-Fath ayat 29.", "ard": "Ada di al-Baqarah ayat 30."}},
+        {"id": "kata-5", "arti": ["rahim", "rahman", "alhamd", "khalaqa", "qala"], "kata": ["alhamd", "rahim", "qala", "rahman", "khalaqa"], "ingat": {"rahim": "Ada di al-Fatihah ayat 1.", "rahman": "Ada di al-Fatihah ayat 1.", "alhamd": "Ada di al-Fatihah ayat 2.", "khalaqa": "Ada di ar-Rahman ayat 3.", "qala": "Ada di asy-Syu'ara' ayat 117."}},
+        {"id": "kata-6", "arti": ["yalamu", "insan", "rabbuka", "fi", "ila"], "kata": ["rabbuka", "yalamu", "ila", "insan", "fi"], "ingat": {"yalamu": "Ada di al-'Adiyat ayat 9.", "insan": "Ada di ar-Rahman ayat 3.", "rabbuka": "Ada di al-Baqarah ayat 30.", "fi": "Ada di al-Baqarah ayat 30.", "ila": "Ada di as-Saffat ayat 140."}},
+        {"id": "kata-7", "arti": ["la", "firawn", "jinnah", "rabbuna", "rabb"], "kata": ["jinnah", "la", "rabb", "firawn", "rabbuna"], "ingat": {"la": "Ada di al-Kafirun ayat 2.", "firawn": "Ada di al-Muzzammil ayat 15.", "jinnah": "Ada di an-Nas ayat 6.", "rabbuna": "Ada di asy-Syura ayat 15.", "rabb": "Ada di al-Fatihah ayat 2."}},
+        {"id": "kata-8", "arti": ["alamin", "inna", "rabbi", "alim", "kalb"], "kata": ["rabbi", "alamin", "kalb", "inna", "alim"], "ingat": {"alamin": "Ada di al-Fatihah ayat 2.", "inna": "Ada di Ali 'Imran ayat 51.", "rabbi": "Ada di Ali 'Imran ayat 51.", "alim": "Ada di al-Hasyr ayat 22.", "kalb": "Ada di al-Kahf ayat 18."}}
+      ]
+    }
+  ]
+}

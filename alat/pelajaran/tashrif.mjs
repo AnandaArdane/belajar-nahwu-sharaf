@@ -12,7 +12,9 @@ export function pecahBentuk(teks, akar) {
   const akhir = awal + dicari.length;
   const harakat = huruf[akhir - 1].slice(1);
   const sisa = huruf.slice(akhir).join('');
-  return { awalan: huruf.slice(0, awal).join(''), akhiran: sisa ? `ـ${harakat}${sisa}` : `ــ${harakat}ــ` };
+  // Harakatnya diberi tempat sendiri, supaya tidak bertumpuk dengan harakat ن dan ت.
+  const jarak = harakat && /^[نت]/.test(sisa) ? 'ـ' : '';
+  return { awalan: huruf.slice(0, awal).join(''), akhiran: sisa ? `ـ${harakat}${jarak}${sisa}` : `ــ${harakat}ــ` };
 }
 
 /** Nilai kolom `bentuk` sebagai objek. */

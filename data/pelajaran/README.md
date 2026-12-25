@@ -107,12 +107,13 @@ Jenis latihan di penutup sama dengan di pelajaran. Menambah penutup cukup dengan
 | `buru` | `syarat`, dan soal berisi `ayat`, `petunjuk`, `umpan` untuk setiap kata, dan `jawab` berupa lokasi. `arti` boleh diisi `{ "ayat": "1:6", "teks": … }`, sama dengan terjemahannya tanpa nomor catatan kaki |
 | `pasang-arti` | Urutan 5 id kosakata di kolom `arti` dan `kata`, serta `ingat` untuk kelimanya |
 | `arti-ayat` | `benar`, `ayat`, dan soal berisi `nyala` (lokasi kata yang menyala) dan 4 pilihan arti. Kunci berupa gabungan kata perlu `kutipan` dari arti ayatnya |
+| `tashrif` | `petunjuk`, dan soal berisi `akar`, `syarat` pelakunya, 4 `pilihan` kata dari ayat, `jawab`, dan `alasan` yang boleh memuat `{awalan}`, `{akhiran}`, dan `{pelaku}`. Pelakunya ditulis aplikasi di belakang `judul` |
 
 Ulangan harian memakai soal dari pelajaran dan kosakata. “Tandai” menyimpan id pelajaran dan id soal. Keduanya tidak punya berkas sendiri.
 
 ### Menambah yang baru
 
-- **Syarat:** tambahkan di `syarat.json`, misalnya `"jins=pr"`. Nilainya mengikuti kolom `bentuk` di [`data/olahan`](../olahan/README.md). `berarti` dipakai kalau semua kata yang memenuhinya harus berjenis itu, dan menentukan warnanya di latihan `buru`.
+- **Syarat:** tambahkan di `syarat.json`, misalnya `"jins=pr"`. Nilainya mengikuti kolom `bentuk` di [`data/olahan`](../olahan/README.md). `berarti` dipakai kalau semua kata yang memenuhinya harus berjenis itu, dan menentukan warnanya di latihan `buru`. `bentuk` menggabungkan beberapa nilai untuk pelaku fi'il, misalnya `mudhari=kami`.
 - **Istilah:** tambahkan di `istilah.json`. Tanpa `arti` dan `contoh`, istilahnya hanya dipakai untuk mencegahnya muncul terlalu awal. `umum` untuk kata yang juga punya arti sehari-hari, misalnya “huruf”. `dikenalkan` untuk istilah yang di pelajarannya baru dikenalkan sekilas, misalnya “tanwin” di 1.2. Contoh tanpa `label` tampil katanya saja.
 - **Jenis latihan:** daftarkan di `LATIHAN` di `alat/pelajaran/soal.mjs`, bersama layarnya di aplikasi. Kalau jenisnya bertanya tentang kata di ayat, daftarkan juga di `DITANYA`. Lihat [kerangka latihan](../../docs/kerangka-latihan.md).
 

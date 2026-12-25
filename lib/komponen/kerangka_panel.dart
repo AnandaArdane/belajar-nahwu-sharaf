@@ -146,6 +146,7 @@ class PanelHasil extends StatelessWidget {
     required this.judul,
     this.pembuka,
     required this.isi,
+    this.gayaArab,
     this.benar = true,
     this.tambahan,
     this.tandai,
@@ -159,6 +160,9 @@ class PanelHasil extends StatelessWidget {
   /// Lihat [Kalimat.pembuka].
   final String? pembuka;
   final String isi;
+
+  /// Lihat [Kalimat.gayaArab].
+  final TextStyle? gayaArab;
 
   /// Panelnya kuning kalau benar, dan pudar kalau keliru.
   final bool benar;
@@ -231,6 +235,7 @@ class PanelHasil extends StatelessWidget {
               Kalimat(
                 [(teks: isi, istilah: null)],
                 pembuka: pembuka,
+                gayaArab: gayaArab,
                 gaya: Huruf.keterangan,
               ),
               if (tambahan case final teks?)

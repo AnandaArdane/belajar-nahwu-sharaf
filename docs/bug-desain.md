@@ -13,4 +13,6 @@ Perbedaan yang disengaja antara aplikasi dan desain.
 | Main dan Jalur, menu bawah | Latihan dan Kosakata membuka layar yang belum dibuat | Menu hanya menampilkan halaman yang sudah ada. Gambar acuannya tetap dicocokkan dengan keempatnya |
 | Main dan Selesai | Kata yang menyala berurutan dari awal surah, padahal pelajarannya tidak berurutan seperti itu | Kata menyala menurut pelajaran yang lulus, lihat `docs/beranda.md` |
 | Jalur | Sesi yang sudah selesai tidak bisa dibuka lagi | Bisa diketuk untuk mengulang. Tampilannya sama |
+| P11Pasang, "Saya belum yakin" setelah memilih arti | Yang dibuka kata pertama yang belum terpasang, bukan pasangan arti yang dipilih | Yang dibuka pasangan arti yang dipilih |
 | Penutup dan PenutupLulus | ٱلْحَمْدُ dan ٱلرَّحْمَـٰنِ tidak ditanyakan dan ditulis "dipelajari nanti", padahal keduanya diajarkan di 1.4. Arti لِلَّهِ ditulis "milik Allah" | Keduanya ikut ditanyakan, jadi semua kata kuning dan kalimatnya menyesuaikan. Artinya "bagi Allah", sesuai terjemahan. Papannya tetap dicocokkan dengan isi aslinya |
+| Tashrif, sesudah dijawab keliru | Penjelasannya tetap "Bentuk ini ada di al-Fatihah ayat 5", padahal bentuk yang tampil adalah pilihan yang keliru, dan jawabannya tidak disebut | Penjelasannya menyebut jawabannya dulu, lalu letak ayatnya |

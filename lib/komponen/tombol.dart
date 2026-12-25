@@ -35,6 +35,7 @@ class Tombol extends StatelessWidget {
     required this.ketuk,
     this.gaya = GayaTombol.utama,
     this.panah = false,
+    this.redup = _redup,
   });
 
   final String teks;
@@ -42,11 +43,14 @@ class Tombol extends StatelessWidget {
   final GayaTombol gaya;
   final bool panah;
 
+  /// Kepekatannya selama tidak bisa ditekan.
+  final double redup;
+
   @override
   Widget build(BuildContext context) {
     final tulisan = Text(teks, textAlign: TextAlign.center);
     return Opacity(
-      opacity: ketuk == null ? _redup : 1,
+      opacity: ketuk == null ? redup : 1,
       child: TextButton(
         onPressed: ketuk,
         style: _gayaDasar(gaya).copyWith(
