@@ -175,6 +175,11 @@ class _KalimatState extends State<Kalimat> {
 }
 
 final _kataArab = RegExp(r'[\u0600-\u06FF]+');
+final _tandaBaca = RegExp(r'^[.,:;?!]');
+
+/// Tanpa penanda kiri-ke-kanan ini, "tidak ada ال. ٱلْحَمْدُ diawali" tampil
+/// dengan kedua kata Arabnya bertukar tempat.
+const _kiriKeKanan = '\u200E';
 
 /// Kata Arab di tengah kalimat memakai huruf yang harakatnya terbaca.
 List<TextSpan> _denganArab(String teks) {
@@ -192,7 +197,10 @@ List<TextSpan> _denganArab(String teks) {
       return '';
     },
     onNonMatch: (s) {
-      if (s.isNotEmpty) hasil.add(TextSpan(text: s));
+      if (s.isNotEmpty) {
+        final penanda = hasil.isNotEmpty && _tandaBaca.hasMatch(s);
+        hasil.add(TextSpan(text: penanda ? '$_kiriKeKanan$s' : s));
+      }
       return '';
     },
   );

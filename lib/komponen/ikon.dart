@@ -12,6 +12,9 @@ enum GambarIkon {
     [Offset(6, 6), Offset(18, 18)],
     [Offset(18, 6), Offset(6, 18)],
   ]),
+  centang([
+    [Offset(5, 13), Offset(10, 18), Offset(20, 7)],
+  ]),
   bendera([
     [
       Offset(6, 21),

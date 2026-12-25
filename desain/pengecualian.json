@@ -1,5 +1,9 @@
 {
   "BAl2": [{ "x": 220, "y": 164, "lebar": 54, "tinggi": 46, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }],
+  "CekAlLulus": [{ "x": 246, "y": 380, "lebar": 78, "tinggi": 48, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }],
+  "CekAlSalah": [{ "x": 246, "y": 380, "lebar": 78, "tinggi": 48, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }],
+  "CekFiil": [{ "x": 66, "y": 234, "lebar": 78, "tinggi": 64, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }],
+  "CekFiilSalah": [{ "x": 246, "y": 362, "lebar": 78, "tinggi": 64, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }],
   "FiilJelas3": [
     { "x": 240, "y": 256, "lebar": 54, "tinggi": 84, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
     { "x": 64, "y": 436, "lebar": 254, "tinggi": 26, "alasan": "Tanwin dhammah tampak seperti dhammah di desain, dan lebar katanya menggeser sisa baris" }

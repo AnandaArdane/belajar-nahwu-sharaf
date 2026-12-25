@@ -32,5 +32,64 @@
         ]
       }
     }
-  ]
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang huruf?",
+    "benar": "{kunci} berarti “dari”, jadi huruf.",
+    "salah": "{pilihan} adalah isim.",
+    "lulus": "Kamu mengenali huruf dua kali berturut-turut. Sekarang pilah ketiga jenis kata.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "2:62:8", "teks": "مَنْ", "alasan": "مَنْ berarti “siapa”, jadi isim."},
+          {"lokasi": "2:11:7", "teks": "ٱلْأَرْضِ"},
+          {"lokasi": "2:10:1", "teks": "فِى"},
+          {"lokasi": "2:29:3", "teks": "خَلَقَ", "alasan": "خَلَقَ menceritakan perbuatan, jadi fi'il."}
+        ],
+        "jawab": 2
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "2:62:8", "teks": "مَنْ", "alasan": "مَنْ berarti “siapa”, jadi isim."},
+          {"lokasi": "2:74:30", "teks": "مِنْ"},
+          {"lokasi": "1:2:3", "teks": "رَبِّ"},
+          {"lokasi": "2:30:2", "teks": "قَالَ", "alasan": "قَالَ menceritakan perbuatan, jadi fi'il."}
+        ],
+        "jawab": 1
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "2:77:5", "teks": "يَعْلَمُ", "alasan": "يَعْلَمُ menceritakan perbuatan, jadi fi'il."},
+          {"lokasi": "2:14:9", "teks": "إِلَىٰ"},
+          {"lokasi": "2:127:6", "teks": "ٱلْبَيْتِ"},
+          {"lokasi": "3:73:14", "teks": "أَحَدٌ"}
+        ],
+        "jawab": 1
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "1:4:2", "teks": "يَوْمِ"},
+          {"lokasi": "2:29:3", "teks": "خَلَقَ", "alasan": "خَلَقَ menceritakan perbuatan, jadi fi'il."},
+          {"lokasi": "2:62:8", "teks": "مَنْ", "alasan": "مَنْ berarti “siapa”, jadi isim."},
+          {"lokasi": "2:6:8", "teks": "لَمْ"}
+        ],
+        "jawab": 3
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "2:30:2", "teks": "قَالَ", "alasan": "قَالَ menceritakan perbuatan, jadi fi'il."},
+          {"lokasi": "2:10:1", "teks": "فِى"},
+          {"lokasi": "2:127:6", "teks": "ٱلْبَيْتِ"},
+          {"lokasi": "2:62:8", "teks": "مَنْ", "alasan": "مَنْ berarti “siapa”, jadi isim."}
+        ],
+        "jawab": 1
+      }
+    ]
+  }
 }
