@@ -9,14 +9,17 @@
 | `lib/latihan/antrean.dart` | Urutan soal, tanpa tampilan |
 | `lib/latihan/soal_beruntun.dart` | Soal dengan satu kartu dan pilihan arti. Bisa dipakai juga oleh ulangan harian |
 | `lib/latihan/arti_ayat.dart` | Jenis `arti-ayat`, contoh jenis yang lengkap |
+| `lib/latihan/buru.dart` | Jenis `buru`: mencari kata di dalam ayatnya |
 | `lib/komponen/kerangka_soal.dart` | Judul, isi, penjelasan, dan tombol. Bergulir sendiri ke penjelasannya di layar kecil |
 | `lib/komponen/umpan_balik.dart` | Penjelasan jawaban |
+| `lib/komponen/kerangka_panel.dart` | Susunan lain: soal di tengah, dan panel petunjuk atau hasil yang selalu terlihat di bawah |
 | `lib/komponen/kepala_latihan.dart` | Tombol keluar dan garis kemajuan |
 | `lib/data/isian.dart` | Mengisi `{kunci}` dan isian lain di kalimat dari data |
 
 ## Perilaku
 
 - Soal yang keliru atau dijawab "Saya belum yakin" pindah ke akhir antrean, tanpa jawaban lamanya. Latihan baru habis setelah semua soalnya dijawab benar.
+- `giliran.ulang` memulai soal yang sama dari awal, untuk tombol "Coba soal ini lagi". Hasil terakhir yang dipakai, tetapi soalnya tetap tercatat pernah keliru.
 - Kalau hanya ada satu latihan, garis kemajuan dihitung per soal dan hanya bertambah saat jawabannya benar. Kalau ada beberapa latihan, garisnya dihitung per latihan, seperti "Latihan 1 dari 2" di desain.
 - `selesai` menerima id soal yang pernah keliru, untuk disimpan (A6) dan dijadwalkan ulang (C13).
 - Tombol "Tandai" hanya tampil kalau `tandai` diisi. Lembarnya dibuat di B9.
@@ -27,7 +30,13 @@
 2. Di tampilannya, panggil `giliran.jawab(benar: ...)` sekali begitu hasilnya diketahui, lalu `giliran.lanjut()` dari tombol di bawah.
 3. Daftarkan di `lib/latihan/daftar.dart`. Pemeriksa datanya didaftarkan di `LATIHAN` di `alat/pelajaran/soal.mjs`.
 
-Jenis yang belum terdaftar ditolak saat berkasnya dibaca. Pelajaran 2.3 memuat `ketuk-tanda` (A3) dan `buru` (C1), jadi latihannya baru bisa dibuka setelah keduanya terdaftar.
+Jenis yang belum terdaftar ditolak saat berkasnya dibaca. Pelajaran 2.3 memuat `ketuk-tanda` (A3), jadi latihannya baru bisa dibuka setelah jenis itu terdaftar.
+
+## Berburu di ayat
+
+- Soal selesai setelah semua kata di `jawab` ditemukan. Mengetuk kata lain tidak menghentikan soal, tetapi soalnya terhitung keliru dan diulang.
+- Warna, bentuk, dan font katanya mengikuti `berarti` dari `syarat` di `data/materi/syarat.json`. Yang sudah ada desainnya baru isim dan fi'il, jadi `buru` dengan syarat huruf ditolak oleh pemeriksa dan aplikasi.
+- `arti` di soal boleh dikosongkan. Kalau diisi, teksnya harus sama dengan `data/arti/arti-ayat.json` tanpa nomor catatan kakinya.
 
 ## Mencobanya di ponsel
 
@@ -35,4 +44,4 @@ Jenis yang belum terdaftar ditolak saat berkasnya dibaca. Pelajaran 2.3 memuat `
 flutter run -t test/uji_latihan.dart --dart-define=berkas=$(base64 -w0 alat/pelajaran/uji/tahap-1.json)
 ```
 
-`test/latihan_test.dart` membandingkan papan Penutup dan PenutupSalah. Isinya disalin dari desain ke `test/data/latihan/penutup-desain.json`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.
+`test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, LatBuru, JLatBuru, Buru, dan JawabBuru. Isinya disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.

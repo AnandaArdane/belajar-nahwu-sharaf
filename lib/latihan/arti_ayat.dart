@@ -1,5 +1,6 @@
 import 'package:flutter/widgets.dart';
 
+import '../data/ayat.dart';
 import '../data/isian.dart';
 import '../data/pelajaran.dart';
 import '../gaya/huruf.dart';
@@ -14,7 +15,7 @@ class LatihanArtiAyat extends Latihan {
   const LatihanArtiAyat._(this.judul, this._soal);
 
   factory LatihanArtiAyat.baca(Json json, Materi materi) {
-    final ayat = [for (final Json a in json['ayat']) _Ayat.baca(a, materi)];
+    final ayat = [for (final Json a in json['ayat']) Ayat.baca(a, materi)];
     return LatihanArtiAyat._(json['judul'], [
       for (final Json s in json['soal'])
         _Soal.baca(s, ayat: ayat, benar: json['benar'], materi: materi),
@@ -41,29 +42,6 @@ class LatihanArtiAyat extends Latihan {
   }
 }
 
-class _Ayat {
-  const _Ayat(this.awalan, this.awal, this.kata, this.letak);
-
-  factory _Ayat.baca(Json json, Materi materi) {
-    // "1:2", atau "2:30:1-5" kalau hanya sebagian ayatnya.
-    final [surah, ayat, ...sisa] = (json['lokasi'] as String).split(':');
-    return _Ayat(
-      '$surah:$ayat:',
-      sisa.isEmpty ? 1 : int.parse(sisa.first.split('-').first),
-      [...json['kata']],
-      '${materi.surah(surah)} ayat $ayat',
-    );
-  }
-
-  /// Bagian depan lokasi semua katanya, misalnya "1:2:".
-  final String awalan;
-
-  /// Nomor kata pertama di [kata].
-  final int awal;
-  final List<String> kata;
-  final String letak;
-}
-
 class _Soal {
   const _Soal({
     required this.id,
@@ -76,7 +54,7 @@ class _Soal {
 
   factory _Soal.baca(
     Json json, {
-    required List<_Ayat> ayat,
+    required List<Ayat> ayat,
     required String benar,
     required Materi materi,
   }) {
@@ -115,7 +93,7 @@ class _Soal {
   }
 
   final String id;
-  final _Ayat ayat;
+  final Ayat ayat;
   final ({int dari, int sampai}) nyala;
   final List<String> pilihan;
   final int kunci;
@@ -125,7 +103,7 @@ class _Soal {
 class _KartuAyat extends StatelessWidget {
   const _KartuAyat(this.ayat, {required this.nyala});
 
-  final _Ayat ayat;
+  final Ayat ayat;
   final ({int dari, int sampai}) nyala;
 
   @override
@@ -149,7 +127,10 @@ class _KartuAyat extends StatelessWidget {
                 _kata(kata, menyala: i >= nyala.dari && i <= nyala.sampai),
             ],
           ),
-          Text(ayat.letak, style: Huruf.kecil.copyWith(color: jenis.redup)),
+          Text(
+            letakAyat([ayat]),
+            style: Huruf.kecil.copyWith(color: jenis.redup),
+          ),
         ],
       ),
     );

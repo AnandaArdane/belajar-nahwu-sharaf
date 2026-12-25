@@ -52,10 +52,23 @@ class _LayarLatihanState extends State<LayarLatihan> {
     if (_benar == null) setState(() => _benar = benar);
   }
 
+  void _catatKeliru() {
+    if (_benar == false) _keliru.add(_latihan.idSoal[_antrean.sekarang]);
+  }
+
+  void _ulang() {
+    if (_selesai) return;
+    _catatKeliru();
+    setState(() {
+      _giliran++;
+      _benar = null;
+    });
+  }
+
   void _lanjut() {
     final benar = _benar;
     if (benar == null || _selesai) return;
-    if (!benar) _keliru.add(_latihan.idSoal[_antrean.sekarang]);
+    _catatKeliru();
     if (benar && _antrean.terakhir && _ke == widget.latihan.length - 1) {
       // Soal terakhir tetap tampil sampai layar berikutnya dibuka.
       _selesai = true;
@@ -79,7 +92,9 @@ class _LayarLatihanState extends State<LayarLatihan> {
     final soal = _antrean.sekarang;
     final tandai = widget.tandai;
     return Scaffold(
+      // Jarak bawahnya diurus tampilan soal, supaya panelnya sampai ke tepi layar.
       body: SafeArea(
+        bottom: false,
         child: Column(
           children: [
             // Satu latihan dihitung per soal, beberapa latihan per latihan.
@@ -103,6 +118,7 @@ class _LayarLatihanState extends State<LayarLatihan> {
                         : null,
                     jawab: _jawab,
                     lanjut: _lanjut,
+                    ulang: _ulang,
                     tandai: tandai == null
                         ? null
                         : () => tandai(_latihan.idSoal[soal]),

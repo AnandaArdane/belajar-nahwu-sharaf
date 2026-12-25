@@ -172,11 +172,17 @@ function ketukTanda(c, b, di) {
   };
 }
 
+// Jenis kata yang sudah punya warna dan bentuk kartu di desain Buru.
+const JENIS_BURU = ['isim', 'fiil'];
+
 function buru(c, b, di) {
   c.bidang(b, di, ['jenis', 'judul', 'syarat', 'soal']);
   const syarat = syaratLatihan(c, b, di);
+  const jenis = new Set(syarat.map((x) => c.r.syarat.syarat[x].berarti));
+  if (jenis.size > 1) c.catat(di, 'semua syaratnya harus berarti jenis kata yang sama');
+  for (const j of jenis) if (!JENIS_BURU.includes(j)) c.catat(di, `berburu ${j ?? 'tanpa jenis kata'} belum ada desainnya`);
   return (s, d) => {
-    if (!c.bidang(s, d, ['id', 'ayat', 'petunjuk', 'jawab', 'umpan', 'alasan'])) return;
+    if (!c.bidang(s, d, ['id', 'ayat', 'petunjuk', 'jawab', 'umpan', 'alasan'], ['arti'])) return;
     c.teks(s.petunjuk, `${d}.petunjuk`, { maks: BATAS.umpan });
     c.teks(s.alasan, `${d}.alasan`, { maks: BATAS.umpan });
     const ayat = c.ayat(s.ayat, `${d}.ayat`);
@@ -187,6 +193,13 @@ function buru(c, b, di) {
     }
     for (const lokasi of ayat.keys()) c.teks(s.umpan[lokasi], `${d}.umpan.${lokasi}`, { maks: BATAS.umpan });
     for (const lokasi of Object.keys(s.umpan)) if (!ayat.has(lokasi)) c.catat(d, `umpan ${lokasi} tidak ada di ayatnya`);
+    if (s.arti !== undefined && c.bidang(s.arti, `${d}.arti`, ['ayat', 'teks'])) {
+      const { ayat: nomor, teks } = s.arti;
+      if (![...ayat.keys()].some((l) => l.startsWith(`${nomor}:`))) c.catat(d, `arti ${nomor} bukan arti ayat di soal ini`);
+      // Nomor catatan kaki seperti [8] tidak ikut ditampilkan.
+      else if (teks !== c.r.arti[nomor]?.arti.replace(/\[\d+\]/g, '')) c.catat(d, `arti ${nomor} tidak sama dengan terjemahannya`);
+      else if (teks.length > BATAS.isi) c.catat(d, `arti ${nomor} ${teks.length} huruf, batasnya ${BATAS.isi}`);
+    }
   };
 }
 

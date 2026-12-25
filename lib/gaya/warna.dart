@@ -22,6 +22,7 @@ abstract final class Warna {
 
   static const isim = Color(0xFF2F5FE3);
   static const isimPanel = Color(0xFF2249B8);
+  static const isimTanda = Color(0xFF1D4ED8);
   static const fiil = Color(0xFFFF9A4D);
   static const fiilPanel = Color(0xFFFFE6D3);
   static const fiilTanda = Color(0xFFB8400A);

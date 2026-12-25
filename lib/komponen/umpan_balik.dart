@@ -44,16 +44,19 @@ class UmpanBalik extends StatelessWidget {
         ),
         if (tandai case final ketuk?)
           // Lebih tinggi dari judulnya supaya mudah diketuk.
-          Positioned(top: 10, right: 0, child: _TombolTandai(ketuk: ketuk)),
+          Positioned(top: 10, right: 0, child: TombolTandai(ketuk: ketuk)),
       ],
     );
   }
 }
 
-class _TombolTandai extends StatelessWidget {
-  const _TombolTandai({required this.ketuk});
+class TombolTandai extends StatelessWidget {
+  const TombolTandai({super.key, required this.ketuk, this.jarakKanan = 22});
 
   final VoidCallback ketuk;
+
+  /// Bagian yang bisa diketuk di kanan tulisannya.
+  final double jarakKanan;
 
   @override
   Widget build(BuildContext context) {
@@ -64,9 +67,9 @@ class _TombolTandai extends StatelessWidget {
         child: GestureDetector(
           behavior: HitTestBehavior.opaque,
           onTap: ketuk,
-          child: const Padding(
-            padding: EdgeInsets.fromLTRB(12, 0, 22, 0),
-            child: SizedBox(
+          child: Padding(
+            padding: EdgeInsets.fromLTRB(12, 0, jarakKanan, 0),
+            child: const SizedBox(
               height: 45,
               child: Row(
                 mainAxisSize: MainAxisSize.min,

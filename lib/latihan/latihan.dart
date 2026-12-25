@@ -27,6 +27,7 @@ class Giliran {
     required this.teksAkhir,
     required this.jawab,
     required this.lanjut,
+    required this.ulang,
     this.tandai,
   });
 
@@ -43,6 +44,10 @@ class Giliran {
 
   /// Membuka soal berikutnya, setelah [jawab].
   final VoidCallback lanjut;
+
+  /// Mengerjakan soal ini lagi dari awal. Hasil yang dipakai adalah yang
+  /// terakhir, tetapi soal yang pernah keliru tetap dicatat.
+  final VoidCallback ulang;
 
   /// Kosong selama soal belum bisa ditandai.
   final VoidCallback? tandai;

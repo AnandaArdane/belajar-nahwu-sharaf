@@ -35,6 +35,7 @@ class Pemuat {
     return Materi(
       surah: await _baca('data/materi/surah.json'),
       kosakata: await Future.wait(kosakata.map(_baca)),
+      syarat: await _baca('data/materi/syarat.json'),
     );
   }
 
