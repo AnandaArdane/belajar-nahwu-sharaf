@@ -29,6 +29,12 @@ class LatihanTashrif extends Latihan {
   @override
   List<String> get idSoal => [for (final s in _soal) s.id];
 
+  /// Bentuk yang benar.
+  @override
+  String kataSoal(int soal) => switch (_soal[soal]) {
+    _Soal(:final pilihan, :final kunci) => pilihan[kunci].teks,
+  };
+
   @override
   bool get kepalaUngu => true;
 
