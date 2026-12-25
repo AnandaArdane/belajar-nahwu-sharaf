@@ -77,7 +77,7 @@ class KartuVisual extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       spacing: 8,
       children: [
-        Center(child: _Kata(kata, jenis: jenis, ukuran: 56)),
+        Center(child: KataKartu(kata, jenis: jenis, ukuran: 56)),
         for (final (i, b) in baris.indexed)
           PanelKartu(
             jenis: jenis,
@@ -122,7 +122,7 @@ class _KataBesar extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       spacing: 8,
       children: [
-        _Kata(kata, jenis: jenis, ukuran: ukuran),
+        KataKartu(kata, jenis: jenis, ukuran: ukuran),
         if (arti != null)
           Text(
             arti,
@@ -171,7 +171,12 @@ class _Baris extends StatelessWidget {
               kiri: label == null
                   ? Text('${kata.surah} ${kata.ayat}')
                   : Text(label, style: gayaLabel),
-              kanan: _Kata(kata, jenis: jenis, ukuran: ukuran, huruf: huruf),
+              kanan: KataKartu(
+                kata,
+                jenis: jenis,
+                ukuran: ukuran,
+                huruf: huruf,
+              ),
             ),
           ),
       ],
@@ -202,10 +207,12 @@ class _DuaSisi extends StatelessWidget {
   }
 }
 
-/// Mengecil kalau lebih lebar dari tempatnya, supaya tidak terpotong.
-class _Kata extends StatelessWidget {
-  const _Kata(
+/// Kata di atas kartu, dengan bagian yang ditandai berwarna. Mengecil kalau
+/// lebih lebar dari tempatnya, supaya tidak terpotong.
+class KataKartu extends StatelessWidget {
+  const KataKartu(
     this.kata, {
+    super.key,
     required this.jenis,
     required this.ukuran,
     this.huruf,

@@ -9,7 +9,7 @@
 | `lib/komponen/kerangka_soal.dart`, `lib/komponen/umpan_balik.dart` | Susunan layar dan penjelasan jawaban, dipakai bersama latihan |
 
 - **Lulus** setelah `syaratLulus` (2) jawaban benar berturut-turut. Jawaban keliru dan "Saya belum yakin" mengembalikan hitungan ke nol. Setelah soal terakhir, soalnya kembali ke awal sampai lulus. Tidak ada tombol lewati.
-- **Yang membuka layar** mengisi `bagian`, `bacaLagi`, `lanjut`, dan tulisan tombolnya (`namaLanjut`), karena bagian berikutnya bisa pelajaran lain, ringkasan, atau latihan.
+- **Yang membuka layar**, yaitu [`LayarSesi`](sesi.md), mengisi `bagian`, `bacaLagi`, `lanjut`, dan tulisan tombolnya (`namaLanjut`), karena bagian berikutnya bisa pelajaran lain, ringkasan, atau latihan.
 - **Kemajuan.** `lulus` dipanggil begitu lulus, untuk [disimpan](kemajuan.md).
 - **"Tandai"** hanya tampil kalau `tandai` diisi. Lembarnya dibuat di task B9.
 - **Jenis baru.** Daftarkan pembacanya di `_jenis`, lalu tampilannya di `LayarCekPaham`. Pemeriksanya didaftarkan di `CEK` di `alat/pelajaran/soal.mjs`.
@@ -17,8 +17,4 @@
 
 `test/cek_paham_test.dart` membandingkan 12 papan desain, menguji alurnya, dan membuka semua soal di layar 320 × 568 dengan huruf sampai dua kali lipat. Cek paham fi'il dan huruf memakai contoh di `test/data/pelajaran/` karena pelajarannya belum ada. Penjelasan di kedua contoh itu hanya dicocokkan dengan soal yang tergambar di desain.
 
-Untuk mencobanya di ponsel, dari penjelasan sampai pelajaran berikutnya terbuka:
-
-```sh
-flutter run -t test/uji_cek_paham.dart
-```
+Untuk mencobanya di ponsel, jalankan aplikasinya dengan `flutter run`.

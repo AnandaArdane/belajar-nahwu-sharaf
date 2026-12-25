@@ -3,34 +3,21 @@ import 'package:material_ui/material_ui.dart';
 import '../data/ketuk_tanda.dart';
 import '../gaya/huruf.dart';
 import '../gaya/warna.dart';
+import '../latihan/latihan.dart';
 import 'kartu.dart';
 import 'kerangka_soal.dart';
 import 'teks_arab.dart';
 import 'tombol.dart';
 import 'umpan_balik.dart';
 
-/// Satu soal `ketuk-tanda`, dari judul sampai tombol di bawah layar. Urutan
-/// soal dan kemajuannya diatur oleh yang memasangnya, dengan `key` per soal.
+/// Satu soal `ketuk-tanda`, dari judul sampai tombol di bawah layar. Setelah
+/// sempat salah mengetuk atau salah memilih "Tidak ada tanda", soalnya keliru.
 class KetukTanda extends StatefulWidget {
-  const KetukTanda(
-    this.latihan,
-    this.soal, {
-    super.key,
-    required this.terakhir,
-    required this.selesai,
-    this.tandai,
-  });
+  const KetukTanda(this.latihan, this.soal, {super.key, required this.giliran});
 
   final LatihanKetukTanda latihan;
   final SoalKetukTanda soal;
-
-  /// Tinggal soal ini di antrean. Kalau keliru, soalnya masih akan diulang.
-  final bool terakhir;
-
-  /// Dipanggil saat pengguna melanjutkan setelah menjawab benar. Isinya
-  /// `true` kalau sempat salah mengetuk atau salah memilih "Tidak ada tanda".
-  final void Function(bool pernahKeliru) selesai;
-  final VoidCallback? tandai;
+  final Giliran giliran;
 
   @override
   State<KetukTanda> createState() => _KetukTandaState();
@@ -49,25 +36,30 @@ class _KetukTandaState extends State<KetukTanda> {
   bool get _beres =>
       _tanda.isEmpty ? _tidakAda : _tanda.keys.every(_diketuk.contains);
 
-  void _ketuk(int i) => setState(() {
+  void _ketuk(int i) => _jawab(() {
     _diketuk.add(i);
     _terakhirDiketuk = i;
     _tidakAda = false;
     _keliru |= !_tanda.containsKey(i);
   });
 
-  void _pilihTidakAda() => setState(() {
+  void _pilihTidakAda() => _jawab(() {
     _tidakAda = true;
     _keliru |= _tanda.isNotEmpty;
   });
 
+  void _jawab(VoidCallback ubah) {
+    setState(ubah);
+    if (_beres) widget.giliran.jawab(benar: !_keliru);
+  }
+
   UmpanBalik get _umpan {
-    final KetukTanda(:latihan, :soal, :tandai) = widget;
+    final KetukTanda(:latihan, :soal, :giliran) = widget;
     if (_beres) {
       return UmpanBalik.berIstilah(
         judul: _tanda.isEmpty ? 'Benar, tidak ada' : 'Benar',
         kalimat: soal.alasan,
-        tandai: tandai,
+        tandai: giliran.tandai,
       );
     }
     if (_tidakAda) {
@@ -85,7 +77,10 @@ class _KetukTandaState extends State<KetukTanda> {
 
   @override
   Widget build(BuildContext context) {
-    final KetukTanda(:latihan, :soal, :terakhir, :selesai) = widget;
+    final KetukTanda(:latihan, :soal, :giliran) = widget;
+    // Kalau keliru, soalnya masih akan diulang.
+    final habis = giliran.terakhir && !_keliru;
+    final akhir = giliran.teksAkhir;
     return KerangkaSoal(
       judul: latihan.judul,
       isi: _KartuPotongan(
@@ -94,16 +89,15 @@ class _KetukTandaState extends State<KetukTanda> {
         ketuk: _beres ? null : _ketuk,
       ),
       umpan: _umpan,
-      tombol: _beres
+      tombol: !_beres
           ? Tombol(
-              terakhir && !_keliru ? 'Lanjut' : 'Kata berikutnya',
-              ketuk: () => selesai(_keliru),
-            )
-          : Tombol(
               'Tidak ada tanda',
               gaya: GayaTombol.garis,
               ketuk: _pilihTidakAda,
-            ),
+            )
+          : habis && akhir != null
+          ? Tombol(akhir, gaya: GayaTombol.maju, ketuk: giliran.lanjut)
+          : Tombol(habis ? 'Lanjut' : 'Kata berikutnya', ketuk: giliran.lanjut),
     );
   }
 }

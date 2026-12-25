@@ -35,11 +35,12 @@ Yang tetap perlu dibaca manusia: kebenaran penjelasan kaidah, `rujukan`, dan art
 | Bidang | Isi |
 | --- | --- |
 | `id`, `judul` | Sama dengan kurikulum. Tahap dan urutannya juga dibaca dari sana |
+| `sebutan` | Boleh tidak ada. Nama pendek di tombol yang membuka pelajaran ini, misalnya “tanwin” di “Lanjut ke tanwin” |
 | `warna` | `netral`, `isim`, `fiil`, atau `huruf` |
 | `langkah` | Tiga penjelasan, masing-masing `judul`, `isi`, dan `visual` |
 | `cek` | Cek paham, minimal 5 soal |
 | `ringkasan` | Boleh tidak ada. `judul`, `baris`, `isi`, lalu `selain` dan `nanti` kalau perlu |
-| `latihan` | Daftar latihan, boleh kosong |
+| `latihan` | Daftar latihan. Kalau kosong, pelajaran ini satu sesi dengan pelajaran berikutnya, seperti 2.2 dan 2.3 |
 
 `id` pelajaran dan `id` soal tidak diganti setelah dirilis, karena kemajuan dan soal yang ditandai disimpan dengan id itu.
 

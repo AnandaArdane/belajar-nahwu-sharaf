@@ -8,12 +8,12 @@
 | `lib/data/pelajaran.dart` | `Pelajaran`, `Langkah`, `Visual`, `KataArab`. Bidang yang belum dipakai layar mana pun belum dibaca |
 | `lib/komponen/kepala_pelajaran.dart` | Baris atas: keluar, kemajuan, dan pintasan. Di desain, cek paham dan ringkasan memakai baris yang sama |
 | `lib/komponen/kartu_visual.dart` | Kartu untuk keempat jenis visual dan keempat warna |
-| `lib/komponen/kalimat.dart` | Kalimat dengan istilah bergaris titik. Belum bisa diketuk, itu task A2 |
+| `lib/komponen/kalimat.dart` | Kalimat dengan istilah bergaris titik yang membuka ringkasannya |
 
 - **Visual baru.** Daftarkan pembacanya di `_visual`, lalu tampilannya di `KartuVisual`. Kalau tampilannya belum ada, kodenya tidak bisa dibangun. Pemeriksanya didaftarkan di `VISUAL` di `alat/pelajaran/periksa.mjs`.
 - **Ukuran kata** mengikuti isi: baris yang memuat frasa lebih kecil daripada baris satu kata. Kalau tetap tidak muat, katanya mengecil atau turun ke bawah label.
 - **Font di kartu.** Kalau contoh pertama bertanwin, semua baris memakai Baloo Bhaijaan 2 seperti di desain. Selain itu dipilih `TeksArab`.
-- **`bagian`** diisi oleh yang membuka layar, karena satu sesi bisa berisi lebih dari satu pelajaran. Di desain, 2.2 dan 2.3 menjadi satu sesi lima bagian.
+- **`bagian`** diisi [`LayarSesi`](sesi.md), karena satu sesi bisa berisi lebih dari satu pelajaran. Di desain, 2.2 dan 2.3 menjadi satu sesi lima bagian.
 
 `test/penjelasan_test.dart` membandingkan 15 papan desain, dan membuka semua pelajaran di `data/` di layar 320 × 568 dengan huruf sampai dua kali lipat. Kartu fi'il dan huruf memakai contoh di `test/data/pelajaran/` karena pelajarannya belum ada.
 

@@ -1,6 +1,6 @@
 # Latihan ketuk bagian kata
 
-`KetukTanda` di `lib/komponen/ketuk_tanda.dart` menampilkan satu soal `ketuk-tanda` dari berkas pelajaran. Bentuk datanya ada di `data/pelajaran/README.md`, dan pembacanya `LatihanKetukTanda` di `lib/data/ketuk_tanda.dart`. Urutan soal, kemajuan, dan pengulangan bukan urusannya: ia hanya memanggil `selesai`.
+`KetukTanda` di `lib/komponen/ketuk_tanda.dart` menampilkan satu soal `ketuk-tanda` dari berkas pelajaran. Bentuk datanya ada di `data/pelajaran/README.md`, dan pembacanya `LatihanKetukTanda` di `lib/data/ketuk_tanda.dart`. Urutan soal, kemajuan, dan pengulangan diurus [kerangka latihan](kerangka-latihan.md) lewat `Giliran`.
 
 - **Potongan kata.** `bagian` ditulis tanpa garis sambung, persis seperti di ayat. `bagianTerpisah` di `teks_arab.dart` menambahkannya di layar kalau hurufnya memang bersambung, jadi بَيْ dari ٱلْبَيْتِ tampil sebagai ـبَيْـ.
 - **Nama tanda** di bawah potongan yang benar diambil dari `nama` di `data/materi/syarat.json`.

@@ -10,7 +10,7 @@ await kemajuan.catatLatihan('2.2', keliru);
 ```
 
 - **Lulus** dicatat dari `LayarCekPaham.lulus`, yang dipanggil begitu dua jawaban benar tercapai. Jadi kemajuannya aman walaupun aplikasi ditutup sebelum tombol lanjut diketuk. Mengulang pelajaran tidak mengganti waktu lulusnya.
-- **Latihan** dicatat dari `selesai` di `LayarLatihan` (A5). Yang disimpan hasil terakhir: waktunya dan id soal yang pernah keliru, untuk jadwal ulang (C13).
+- **Latihan** dicatat dari `selesai` di `LayarLatihan`, dengan id pelajaran terakhir di [sesinya](sesi.md). Yang disimpan hasil terakhir: waktunya dan id soal yang pernah keliru, untuk jadwal ulang (C13).
 - **Tidak disimpan:** langkah penjelasan yang sedang dibaca, dan cek paham atau latihan yang belum selesai. Bagian itu dimulai dari awal lagi.
 - `Kemajuan` adalah `ChangeNotifier`, jadi layar bisa ikut berubah saat ada hasil baru.
 
@@ -36,8 +36,4 @@ Satu teks JSON di `shared_preferences`, dengan kunci `kemajuan`:
 
 ## Mencobanya di ponsel
 
-```sh
-flutter run -t test/uji_cek_paham.dart
-```
-
-Luluskan cek paham 2.2, tutup aplikasinya, lalu buka lagi. Yang terbuka penjelasan 2.3.
+Jalankan aplikasinya dengan `flutter run`, luluskan cek paham 2.2, tutup aplikasinya, lalu buka lagi. "Lanjutkan sesi" membuka penjelasan 2.3.

@@ -1,22 +1,32 @@
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'data/kemajuan.dart';
+import 'data/pemuat.dart';
+import 'data/sesi.dart';
 import 'gaya/tema.dart';
+import 'layar/beranda.dart';
 
-void main() {
-  runApp(const BelajarApp());
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  runApp(BelajarApp(await Pemuat(rootBundle).sesi(), await Kemajuan.buka()));
 }
 
 class BelajarApp extends StatelessWidget {
-  const BelajarApp({super.key});
+  const BelajarApp(this.sesi, this.kemajuan, {super.key});
 
   static const nama = 'Belajar Nahwu Sharaf';
+
+  final List<Sesi> sesi;
+  final Kemajuan kemajuan;
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       title: nama,
+      debugShowCheckedModeBanner: false,
       theme: temaAplikasi,
-      home: const Scaffold(body: Center(child: Text(nama))),
+      home: LayarBeranda(sesi, kemajuan: kemajuan),
     );
   }
 }

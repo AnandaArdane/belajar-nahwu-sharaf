@@ -17,7 +17,12 @@ abstract class Latihan {
   Widget tampilkan(int soal, Giliran giliran);
 }
 
-typedef BacaLatihan = Latihan Function(Json json, Materi materi);
+/// [pelajaran] adalah id pelajaran yang sedang dibuka, untuk ringkasan istilah.
+typedef BacaLatihan = Latihan Function(
+  Json json,
+  Materi materi,
+  String pelajaran,
+);
 
 /// Hubungan satu soal dengan latihannya selama soal itu tampil. Soal yang
 /// diulang mendapat giliran baru dan mulai dari awal lagi.

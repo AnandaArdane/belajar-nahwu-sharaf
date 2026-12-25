@@ -179,15 +179,13 @@ class Istilah {
   });
 
   factory Istilah.baca(Json json, Materi materi, {required String pelajaran}) {
-    final (tahap, nomor) = _urutan(json['pelajaran']);
-    final (tahapIni, nomorIni) = _urutan(pelajaran);
-    final selisih = tahap == tahapIni ? nomor - nomorIni : tahap - tahapIni;
+    final String diajarkan = json['pelajaran'];
     return Istilah(
       nama: json['nama'],
       arti: json['arti'],
       contoh: _bacaBaris(json['contoh'], materi),
-      tahap: tahap,
-      waktu: switch (selisih) {
+      tahap: _urutan(diajarkan).$1,
+      waktu: switch (bandingkanPelajaran(diajarkan, pelajaran)) {
         > 0 => WaktuIstilah.nanti,
         0 => WaktuIstilah.sekarang,
         _ when json['dikenalkan'] == true => WaktuIstilah.dikenalkan,
@@ -209,6 +207,13 @@ class Istilah {
 (int, int) _urutan(String pelajaran) {
   final [tahap, nomor] = pelajaran.split('.');
   return (int.parse(tahap), int.parse(nomor));
+}
+
+/// Urutan dua id pelajaran di kurikulum, untuk `sort`.
+int bandingkanPelajaran(String a, String b) {
+  final (tahapA, nomorA) = _urutan(a);
+  final (tahapB, nomorB) = _urutan(b);
+  return tahapA == tahapB ? nomorA - nomorB : tahapA - tahapB;
 }
 
 /// Sepotong kalimat. [istilah] terisi kalau potongan ini bisa diketuk.
@@ -250,14 +255,64 @@ class Langkah {
   final Visual visual;
 }
 
+/// Kata dan keterangannya di layar ringkasan.
+typedef BarisRingkasan = ({KataArab kata, String teks});
+
+/// Bidang `ringkasan` di berkas pelajaran, untuk layar sebelum latihan.
+class Ringkasan {
+  const Ringkasan({
+    required this.judul,
+    required this.baris,
+    required this.isi,
+    this.selain,
+    this.nanti = const [],
+  });
+
+  factory Ringkasan.baca(
+    Json json,
+    Materi materi, {
+    required String pelajaran,
+  }) {
+    BarisRingkasan baris(Json b) =>
+        (kata: KataArab.baca(b['kata'], materi), teks: b['teks']);
+    List<PotonganKalimat> kalimat(String teks) =>
+        bacaKalimat(teks, materi, pelajaran: pelajaran);
+    return Ringkasan(
+      judul: json['judul'],
+      baris: [for (final b in json['baris']) baris(b)],
+      isi: kalimat(json['isi']),
+      selain: switch (json['selain']) {
+        final Json b => baris(b),
+        _ => null,
+      },
+      nanti: switch (json['nanti']) {
+        final String teks => kalimat(teks),
+        _ => const [],
+      },
+    );
+  }
+
+  final String judul;
+  final List<BarisRingkasan> baris;
+  final List<PotonganKalimat> isi;
+
+  /// Contoh yang tidak mengikuti [baris].
+  final BarisRingkasan? selain;
+
+  /// Yang baru diajarkan nanti. Kosong kalau tidak ada.
+  final List<PotonganKalimat> nanti;
+}
+
 /// Satu berkas di `data/pelajaran/`. Bentuknya dijelaskan di README folder itu.
 class Pelajaran {
   const Pelajaran({
     required this.id,
     required this.judul,
+    this.sebutan,
     required this.warna,
     required this.langkah,
     required this.cek,
+    this.ringkasan,
   });
 
   factory Pelajaran.baca(Json json, Materi materi) {
@@ -265,6 +320,7 @@ class Pelajaran {
     return Pelajaran(
       id: json['id'],
       judul: json['judul'],
+      sebutan: json['sebutan'],
       warna: JenisKartu.values.byName(json['warna']),
       langkah: [
         for (final l in json['langkah'])
@@ -275,12 +331,20 @@ class Pelajaran {
           ),
       ],
       cek: CekPaham.baca(json['cek'], materi),
+      ringkasan: switch (json['ringkasan']) {
+        final Json r => Ringkasan.baca(r, materi, pelajaran: json['id']),
+        _ => null,
+      },
     );
   }
 
   final String id;
   final String judul;
+
+  /// Nama pendek di tombol yang membuka pelajaran ini, misalnya "tanwin".
+  final String? sebutan;
   final JenisKartu warna;
   final List<Langkah> langkah;
   final CekPaham cek;
+  final Ringkasan? ringkasan;
 }

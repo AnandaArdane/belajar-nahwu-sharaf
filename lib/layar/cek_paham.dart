@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../data/cek_paham.dart';
 import '../data/pelajaran.dart';
 import '../gaya/warna.dart';
+import '../komponen/dua_kolom.dart';
 import '../komponen/ikon.dart';
 import '../komponen/kartu.dart';
 import '../komponen/kepala_pelajaran.dart';
@@ -116,7 +117,7 @@ class _LayarCekPahamState extends State<LayarCekPaham> {
                       _KartuTanya(kata, jenis: widget.pelajaran.warna),
                       const SizedBox(height: 14),
                     ],
-                    _DuaKolom([
+                    DuaKolom([
                       for (var i = 0; i < soal.pilihan.length; i++)
                         _pilihan(soal, i),
                     ]),
@@ -334,35 +335,6 @@ class _KartuTanya extends StatelessWidget {
           ],
         ),
       ),
-    );
-  }
-}
-
-/// Pilihan dalam dua kolom. Yang sebaris selalu sama tinggi.
-class _DuaKolom extends StatelessWidget {
-  const _DuaKolom(this.isi);
-
-  final List<Widget> isi;
-
-  @override
-  Widget build(BuildContext context) {
-    return Column(
-      spacing: 10,
-      children: [
-        for (var i = 0; i < isi.length; i += 2)
-          IntrinsicHeight(
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              spacing: 10,
-              children: [
-                Expanded(child: isi[i]),
-                Expanded(
-                  child: i + 1 < isi.length ? isi[i + 1] : const SizedBox(),
-                ),
-              ],
-            ),
-          ),
-      ],
     );
   }
 }

@@ -2,10 +2,11 @@ import 'package:belajar_nahwu_sharaf/data/ketuk_tanda.dart';
 import 'package:belajar_nahwu_sharaf/gaya/warna.dart';
 import 'package:belajar_nahwu_sharaf/komponen/ketuk_tanda.dart';
 import 'package:belajar_nahwu_sharaf/komponen/tombol.dart';
+import 'package:belajar_nahwu_sharaf/latihan/latihan.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// Memasang soal `ketuk-tanda` satu per satu, dengan baris atas seperti di
-/// desain. Baris atas dan urutan soal yang sebenarnya dikerjakan di task A5.
+/// desain. Kerangka yang sebenarnya `LayarLatihan`.
 class ContohKetukTanda extends StatefulWidget {
   const ContohKetukTanda(
     this.latihan, {
@@ -28,6 +29,7 @@ class ContohKetukTanda extends StatefulWidget {
 
 class _ContohKetukTandaState extends State<ContohKetukTanda> {
   late int _ke = widget.mulai;
+  bool _benar = false;
 
   @override
   Widget build(BuildContext context) {
@@ -66,12 +68,17 @@ class _ContohKetukTandaState extends State<ContohKetukTanda> {
                 widget.latihan,
                 soal,
                 key: ValueKey(soal.id),
-                terakhir: _ke == semua.length - 1,
-                tandai: () {},
-                selesai: (pernahKeliru) {
-                  widget.lapor?.call(soal.id, pernahKeliru);
-                  setState(() => _ke = (_ke + 1) % semua.length);
-                },
+                giliran: Giliran(
+                  terakhir: _ke == semua.length - 1,
+                  teksAkhir: null,
+                  jawab: ({required benar}) => _benar = benar,
+                  lanjut: () {
+                    widget.lapor?.call(soal.id, !_benar);
+                    setState(() => _ke = (_ke + 1) % semua.length);
+                  },
+                  ulang: () {},
+                  tandai: () {},
+                ),
               ),
             ),
           ],
