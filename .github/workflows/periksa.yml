@@ -38,6 +38,9 @@ jobs:
         run: |
           npm ci --no-audit --no-fund
           npm test
+      - name: Tes arti ayat
+        working-directory: alat/arti
+        run: npm test
       # Berjalan sendiri begitu ada gambar layar di test/golden.
       - name: Bandingkan layar dengan desain
         if: hashFiles('test/golden/*.png') != ''

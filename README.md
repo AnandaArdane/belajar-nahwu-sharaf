@@ -27,7 +27,7 @@ flutter run
 
 Sebelum membuka PR, jalankan `dart format .`, `flutter analyze`, dan `flutter test`.
 
-Setiap PR menjalankan pemeriksaan yang sama di GitHub (`.github/workflows/periksa.yml`), ditambah tes alat pembanding desain dan perbandingan layar di `test/golden/` dengan desain. Versi Flutter-nya ditulis di berkas itu.
+Setiap PR menjalankan pemeriksaan yang sama di GitHub (`.github/workflows/periksa.yml`), ditambah tes arti ayat, tes alat pembanding desain, dan perbandingan layar di `test/golden/` dengan desain. Versi Flutter-nya ditulis di berkas itu.
 
 Penjelasan kaidah dan arti kata di kurikulum belum diperiksa ahli.
 
