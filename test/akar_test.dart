@@ -15,6 +15,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'muat_huruf.dart';
+import 'tanda_uji.dart';
 
 // Isi papan Akar di desain, dengan ejaan tanpa tatweel.
 const _desain = 'test/data/latihan/akar-desain.json';
@@ -25,6 +26,8 @@ const _contoh = 'alat/pelajaran/uji/akar.json';
 Json _berkas(String nama) => jsonDecode(File(nama).readAsStringSync());
 
 void main() {
+  setUp(siapkanTanda);
+
   setUpAll(muatHuruf);
 
   final pemuat = Pemuat(rootBundle);
@@ -55,7 +58,7 @@ void main() {
           key: UniqueKey(),
           keluar: () {},
           selesai: selesai ?? (_) {},
-          tandai: (_) {},
+          tandai: penandaUji,
           teksAkhir: 'Lihat hasilnya',
         ),
       ),
@@ -204,6 +207,9 @@ class _Lain extends Latihan {
 
   @override
   List<String> get idSoal => const ['lain'];
+
+  @override
+  String kataSoal(int soal) => '';
 
   @override
   Widget tampilkan(int soal, Giliran giliran) => TextButton(

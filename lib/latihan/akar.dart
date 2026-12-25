@@ -31,6 +31,9 @@ class LatihanAkar extends Latihan {
   List<String> get idSoal => [for (final s in _soal) s.id];
 
   @override
+  String kataSoal(int soal) => _soal[soal].kata;
+
+  @override
   bool get kepalaUngu => true;
 
   @override
