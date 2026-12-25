@@ -40,6 +40,11 @@ class Materi {
   String syarat(String id) =>
       _syarat[id]?['nama'] ?? (throw FormatException('Syarat $id tidak ada'));
 
+  /// Sebutan yang lebih umum untuk jenis kata, misalnya "kata benda".
+  String padanan(String id) =>
+      _syarat[id]?['padanan'] ??
+      (throw FormatException('Padanan $id tidak ada'));
+
   Json kosakata(String id) =>
       _kosakata[id] ?? (throw FormatException('Kosakata $id tidak ada'));
 

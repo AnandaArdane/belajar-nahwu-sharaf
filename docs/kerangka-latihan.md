@@ -10,10 +10,12 @@
 | `lib/latihan/soal_beruntun.dart` | Soal dengan satu kartu dan pilihan arti. Bisa dipakai juga oleh ulangan harian |
 | `lib/latihan/arti_ayat.dart` | Jenis `arti-ayat`, contoh jenis yang lengkap |
 | `lib/latihan/buru.dart` | Jenis `buru`: mencari kata di dalam ayatnya |
+| `lib/latihan/pilah.dart` | Jenis `pilah`: memilih isim, fi'il, atau huruf untuk kata yang menyala |
 | `lib/latihan/ketuk_tanda.dart` | Jenis `ketuk-tanda`. Tampilannya di [`KetukTanda`](latihan-ketuk.md) |
 | `lib/komponen/kerangka_soal.dart` | Judul, isi, penjelasan, dan tombol. Bergulir sendiri ke penjelasannya di layar kecil |
 | `lib/komponen/umpan_balik.dart` | Penjelasan jawaban |
 | `lib/komponen/kerangka_panel.dart` | Susunan lain: soal di tengah, dan panel petunjuk atau hasil yang selalu terlihat di bawah |
+| `lib/komponen/kerangka_ungu.dart` | Susunan ketiga: judul dan soal di atas latar ungu, pilihan di tengah, dan panel di bawah |
 | `lib/komponen/kepala_latihan.dart` | Tombol keluar dan garis kemajuan |
 | `lib/data/isian.dart` | Mengisi `{kunci}` dan isian lain di kalimat dari data |
 
@@ -39,10 +41,17 @@ Jenis yang belum terdaftar ditolak saat berkasnya dibaca.
 - Warna, bentuk, dan font katanya mengikuti `berarti` dari `syarat` di `data/materi/syarat.json`. Untuk huruf, pemeriksa menolak ayat yang memuat huruf menempel, misalnya بِٱلْقَلَمِ, karena satu ubin jadi punya dua jawaban.
 - `arti` di soal boleh dikosongkan. Kalau diisi, teksnya harus sama dengan `data/arti/arti-ayat.json` tanpa nomor catatan kakinya.
 
+## Pilah kata
+
+- Tampilannya `KerangkaUngu`. Latihan lain yang bagian atasnya ungu memakai kerangka itu juga dan mengisi `kepalaUngu`, supaya baris kemajuannya ikut ungu.
+- Kuncinya dicocokkan dengan `data/olahan/potongan.tsv`. Yang menyala harus tepat di batas potongannya dan hanya berisi satu jenis kata, jadi وَإِيَّاكَ dan أَنْعَمْتَ dipotong dulu. ال mengikuti isimnya dan tidak ditanyakan sendiri.
+- Nama jenis dan padanannya diambil dari `data/materi/syarat.json`.
+- `alat/pelajaran/uji/pilah-fatihah.json` berisi sembilan soal dari al-Fatihah, tiga untuk setiap jenis, seperti di prototipe. Isi pelajarannya sendiri ditulis di C12.
+
 ## Mencobanya di ponsel
 
 ```sh
 flutter run -t test/uji_latihan.dart --dart-define=berkas=$(base64 -w0 alat/pelajaran/uji/tahap-1.json)
 ```
 
-`test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, dan semua papan berburu di ayat. Isinya disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.
+`test/pilah_test.dart` membandingkan papan Pilah, JawabBenar, dan JawabKeliru. `test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, dan semua papan berburu di ayat. Isinya disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.
