@@ -96,6 +96,9 @@ enum KeadaanPilihan {
   /// Sedang dipilih, misalnya kata pertama di latihan pasangkan arti.
   dipilih(Warna.latar, Warna.ungu),
   benar(Warna.kuning, Warna.ungu),
+
+  /// Sudah dipasangkan. Tanpa garis tepi, karena bisa memenuhi layar.
+  cocok(Warna.kuning),
   keliru(Warna.pudar);
 
   const KeadaanPilihan(this.latar, [this.tepi = Colors.transparent]);
@@ -114,6 +117,7 @@ class KartuPilihan extends StatelessWidget {
     required this.ketuk,
     this.keadaan = KeadaanPilihan.biasa,
     this.label,
+    this.labelRapat = false,
     this.tinggi = 84,
     this.jarak = 10,
   });
@@ -127,6 +131,10 @@ class KartuPilihan extends StatelessWidget {
   /// Tulisan kecil di bawah isi, misalnya "Benar". Teks kosong tetap memakan
   /// tempat, supaya isinya tidak bergeser saat labelnya muncul.
   final String? label;
+
+  /// Untuk label di bawah kata Arab, yang barisnya sudah tinggi. Labelnya
+  /// selalu satu baris dan mengecil kalau tidak muat.
+  final bool labelRapat;
 
   /// Tinggi paling kecil.
   final double tinggi;
@@ -170,12 +178,15 @@ class KartuPilihan extends StatelessWidget {
                   ),
                   if (label != null)
                     ConstrainedBox(
-                      constraints: const BoxConstraints(minHeight: 20),
-                      child: Text(
-                        label,
-                        textAlign: TextAlign.center,
-                        style: Huruf.label.copyWith(color: Warna.tinta),
+                      constraints: BoxConstraints(
+                        minHeight: labelRapat ? 0 : 20,
                       ),
+                      child: labelRapat
+                          ? FittedBox(
+                              fit: BoxFit.scaleDown,
+                              child: _tulisanLabel(label, tinggi: 1.2),
+                            )
+                          : _tulisanLabel(label),
                     ),
                 ],
               ),
@@ -186,6 +197,12 @@ class KartuPilihan extends StatelessWidget {
     );
   }
 }
+
+Widget _tulisanLabel(String label, {double? tinggi}) => Text(
+  label,
+  textAlign: TextAlign.center,
+  style: Huruf.label.copyWith(color: Warna.tinta, height: tinggi),
+);
 
 class _Kotak extends StatelessWidget {
   const _Kotak({
