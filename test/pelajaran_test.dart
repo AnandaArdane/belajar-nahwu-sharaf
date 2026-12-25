@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:belajar_nahwu_sharaf/data/kemajuan.dart';
 import 'package:belajar_nahwu_sharaf/data/pelajaran.dart';
 import 'package:belajar_nahwu_sharaf/data/pemuat.dart';
+import 'package:belajar_nahwu_sharaf/data/tanda.dart';
 import 'package:belajar_nahwu_sharaf/gaya/tema.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kartu.dart';
 import 'package:belajar_nahwu_sharaf/komponen/tombol.dart';
@@ -86,6 +87,7 @@ void main() {
               sesi,
               surah: isi.surah,
               kemajuan: kemajuan,
+              tanda: await DaftarTanda.buka(),
               keluar: () {},
               selesai: () => selesai = true,
             ),
