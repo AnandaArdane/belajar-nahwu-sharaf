@@ -142,7 +142,7 @@ void main() {
 
   test('letak setiap pelajaran mengikuti jalur dan kurikulum', () {
     final [al, tanwin] = isi.jalur.sesi
-        .firstWhere((s) => s.pelajaran.first.id == '2.2')
+        .firstWhere((s) => s.pelajaran.any((p) => p.id == '2.2'))
         .posisi;
     expect((al.tahap, al.namaTahap), (2, 'Mengenal isim'));
     expect((al.ke, al.setahap.length), (2, 12));

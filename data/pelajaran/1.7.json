@@ -1,0 +1,176 @@
+{
+  "format": 1,
+  "id": "1.7",
+  "judul": "Kalimat tanpa “adalah”",
+  "tujuan": "Mengartikan kalimat pendek yang tidak memakai kata “adalah”.",
+  "inti": "Baca yang dibicarakan dulu, lalu beritanya.",
+  "warna": "netral",
+  "langkah": [
+    {
+      "judul": "Kalimat tanpa “adalah”",
+      "isi": "Bahasa Arab bisa menyusun kalimat dari dua bagian saja. ٱللَّهُ رَبُّنَا berarti “Allah adalah Tuhan kami”.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "42:15:19-20", "teks": "ٱللَّهُ رَبُّنَا", "bagian": ["ٱللَّهُ", " رَبُّنَا"], "tandai": [1]}}
+    },
+    {
+      "judul": "Yang dibicarakan, lalu beritanya",
+      "isi": "Tidak ada kata Arab untuk “adalah” di antara keduanya. Hafalkan رَبُّنَا utuh dulu, artinya Tuhan kami.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "yang dibicarakan: Allah", "kata": {"lokasi": "42:15:19", "teks": "ٱللَّهُ"}},
+          {"label": "beritanya: Tuhan kami", "kata": {"lokasi": "42:15:20", "teks": "رَبُّنَا"}}
+        ]
+      }
+    },
+    {
+      "judul": "Yang dibicarakan bisa lebih panjang",
+      "isi": "Bersama-sama, ketiganya berarti “hartamu dan anak-anakmu adalah cobaan”. Akhiran “-mu” dibahas di Tahap 2.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "hartamu", "kata": {"lokasi": "8:28:3", "teks": "أَمْوَٰلُكُمْ"}},
+          {"label": "dan anak-anakmu", "kata": {"lokasi": "8:28:4", "teks": "وَأَوْلَـٰدُكُمْ"}},
+          {"label": "beritanya: cobaan", "kata": {"lokasi": "8:28:5", "teks": "فِتْنَةٌ"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-arti",
+    "tanya": "Apa arti kata ini?",
+    "benar": "{kata} berarti {kunci}.",
+    "salah": "{pilihan} adalah {katanya}.",
+    "lulus": "Kamu mengenali artinya dua kali berturut-turut. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "kata": "rabbuna",
+        "pilihan": ["rabbuka", "rabbuna", "allah", "rahim"],
+        "jawab": 1,
+        "alasan": "Ingat ٱللَّهُ رَبُّنَا, Allah adalah Tuhan kami."
+      },
+      {
+        "id": "cek-2",
+        "kata": "amwal",
+        "pilihan": ["awlad", "fitnah", "amwal", "ilm"],
+        "jawab": 2,
+        "alasan": "Di ayatnya, kata ini disebut sebelum anak-anak."
+      },
+      {
+        "id": "cek-3",
+        "kata": "awlad",
+        "pilihan": ["awlad", "amwal", "insan", "fitnah"],
+        "jawab": 0,
+        "alasan": "Di ayatnya, kata ini disebut setelah harta."
+      },
+      {"id": "cek-4", "kata": "fitnah", "pilihan": ["amwal", "alhamd", "awlad", "fitnah"], "jawab": 3, "alasan": "Di ayatnya, kata ini beritanya."},
+      {
+        "id": "cek-5",
+        "kata": "rabbuna",
+        "pilihan": ["allah", {"teks": "adalah Tuhan", "alasan": "Tidak ada kata yang berarti “adalah” di sini."}, "rabbuna", "rabbuka"],
+        "jawab": 2,
+        "alasan": "Kata ini dihafal utuh dulu."
+      },
+      {"id": "cek-6", "kata": "amwal", "pilihan": ["fitnah", "amwal", "kitab", "awlad"], "jawab": 1, "alasan": "Yang disebut setelahnya anak-anak."}
+    ]
+  },
+  "ringkasan": {
+    "judul": "Dua bagian, sudah kalimat",
+    "baris": [
+      {"kata": {"kosakata": "allah"}, "teks": "Yang dibicarakan, disebut dulu"},
+      {"kata": {"kosakata": "rabbuna"}, "teks": "Beritanya, berarti Tuhan kami"},
+      {"kata": {"kosakata": "amwal"}, "teks": "Berarti harta"},
+      {"kata": {"kosakata": "awlad"}, "teks": "Berarti anak-anak"}
+    ],
+    "isi": "Jangan mencari kata Arab untuk “adalah”. Baca yang dibicarakan, lalu beritanya, dan tambahkan “adalah” saat mengartikan.",
+    "selain": {"kata": {"kosakata": "rabbuka"}, "teks": "Mirip, tetapi berarti Tuhanmu."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["fitnah", "rabbuka", "amwal", "rabbuna", "awlad"],
+          "kata": ["rabbuna", "awlad", "fitnah", "rabbuka", "amwal"],
+          "ingat": {
+            "rabbuna": "Ingat “Allah adalah Tuhan kami”.",
+            "awlad": "Di ayatnya disebut setelah harta.",
+            "fitnah": "Bunyinya dekat dengan kata fitnah, tetapi artinya lain.",
+            "rabbuka": "Akhirannya berbeda dari Tuhan kami.",
+            "amwal": "Di ayatnya disebut sebelum anak-anak."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "42:15:19-20", "kata": ["ٱللَّهُ", "رَبُّنَا"]},
+        {"lokasi": "8:28:3-5", "kata": ["أَمْوَٰلُكُمْ", "وَأَوْلَـٰدُكُمْ", "فِتْنَةٌ"]},
+        {"lokasi": "46:13:4-5", "kata": ["رَبُّنَا", "ٱللَّهُ"]},
+        {"lokasi": "36:16:2-3", "kata": ["رَبُّنَا", "يَعْلَمُ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "42:15:19-20",
+          "pilihan": [
+            {"teks": "Allah dan Tuhan kami", "dari": ["allah", "wa", "rabbuna"]},
+            {"teks": "Allah adalah Tuhanmu", "dari": ["allah", "rabbuka"]},
+            {"teks": "Allah adalah Tuhan kami", "dari": ["allah", "rabbuna"], "kutipan": "Allah-lah Tuhan kami"},
+            {"teks": "bagi Allah, Tuhan kami", "dari": ["li", "allah", "rabbuna"]}
+          ],
+          "jawab": 2,
+          "alasan": "Yang dibicarakan Allah, dan beritanya Tuhan kami."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "8:28:3-4",
+          "pilihan": [
+            {"teks": "hartamu dan anak-anakmu", "dari": ["amwal", "wa", "awlad"], "kutipan": "hartamu dan anak-anakmu"},
+            {"teks": "hartamu dan hatimu", "dari": ["amwal", "wa", "qalb"]},
+            {"teks": "ilmumu dan anak-anakmu", "dari": ["ilm", "wa", "awlad"]},
+            {"teks": "hartamu dari anak-anakmu", "dari": ["amwal", "min", "awlad"]}
+          ],
+          "jawab": 0,
+          "alasan": "Keduanya yang dibicarakan. Beritanya ada di kata sesudahnya."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "8:28:5",
+          "pilihan": ["amwal", "ilm", "alhamd", "fitnah"],
+          "jawab": 3,
+          "alasan": "Ini beritanya: harta dan anak-anak adalah cobaan."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "46:13:4-5",
+          "pilihan": [
+            {"teks": "nama Tuhan kami", "dari": ["ism", "rabbuna"]},
+            {"teks": "Tuhan kami adalah Allah", "dari": ["rabbuna", "allah"], "kutipan": "Tuhan kami ialah Allah"},
+            {"teks": "Tuhanmu adalah Allah", "dari": ["rabbuka", "allah"]},
+            {"teks": "Tuhan kami dan Allah", "dari": ["rabbuna", "wa", "allah"]}
+          ],
+          "jawab": 1,
+          "alasan": "Sekarang yang dibicarakan Tuhan kami, dan beritanya Allah."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "36:16:2-3",
+          "pilihan": [
+            {"teks": "Tuhanmu mengetahui", "dari": ["rabbuka", "yalamu"]},
+            {"teks": "Tuhan kami berkata", "dari": ["rabbuna", "yaqulu"]},
+            {"teks": "Tuhan kami mengetahui", "dari": ["rabbuna", "yalamu"], "kutipan": "Tuhan kami mengetahui"},
+            {"teks": "Tuhan kami menciptakan", "dari": ["rabbuna", "khalaqa"]}
+          ],
+          "jawab": 2,
+          "alasan": "Beritanya bisa juga kata perbuatan."
+        }
+      ]
+    }
+  ]
+}
