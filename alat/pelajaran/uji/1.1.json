@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "id": "1.1",
+  "judul": "Kata Arab yang sudah kamu kenal",
+  "warna": "netral",
+  "langkah": [
+    {
+      "judul": "Kata yang sudah kamu kenal",
+      "isi": "Banyak kata al-Quran sudah hidup di bahasa Indonesia. Bunyi dan artinya langsung terasa akrab.",
+      "visual": {"jenis": "kata", "kata": {"kosakata": "kitab"}}
+    },
+    {
+      "judul": "Tiga lagi yang akrab",
+      "isi": "Kata ilmu, kalbu, dan kalam di bahasa Indonesia berasal dari kata-kata ini.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "ilmu", "kata": {"kosakata": "ilm"}},
+          {"label": "hati, kalbu", "kata": {"kosakata": "qalb"}},
+          {"label": "pena, kalam", "kata": {"kosakata": "qalam"}}
+        ]
+      }
+    },
+    {
+      "judul": "Artinya kadang bergeser",
+      "isi": "فِتْنَة mirip kata fitnah. Di al-Quran artinya umumnya ujian atau cobaan, bukan tuduhan palsu.",
+      "visual": {
+        "jenis": "geser",
+        "kata": {"kosakata": "fitnah"},
+        "baris": [{"label": "Di bahasa Indonesia", "teks": "tuduhan palsu"}, {"label": "Di al-Quran", "teks": "ujian, cobaan"}]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-arti",
+    "tanya": "Apa arti kata ini?",
+    "benar": "{kata} berarti {kunci}.",
+    "salah": "{pilihan} adalah {katanya}.",
+    "lulus": "Kamu mengenali artinya dua kali berturut-turut. Sekarang latih kelima katanya.",
+    "soal": [
+      {"id": "cek-1", "kata": "kitab", "pilihan": ["qalam", "kitab", "qalb", "ilm"], "jawab": 1, "alasan": "Bunyinya sama dengan kata kitab."},
+      {"id": "cek-2", "kata": "qalb", "pilihan": ["ilm", "fitnah", "qalb", "qalam"], "jawab": 2, "alasan": "Ingat kata kalbu."},
+      {
+        "id": "cek-3",
+        "kata": "fitnah",
+        "pilihan": ["fitnah", {"teks": "tuduhan palsu", "alasan": "Itu arti fitnah di bahasa Indonesia."}, "ilm", "kitab"],
+        "jawab": 0,
+        "alasan": "Artinya sudah bergeser dari kata fitnah."
+      },
+      {"id": "cek-4", "kata": "qalam", "pilihan": ["qalb", "kitab", "fitnah", "qalam"], "jawab": 3, "alasan": "Ingat kata kalam, alat untuk menulis."},
+      {"id": "cek-5", "kata": "ilm", "pilihan": ["fitnah", "ilm", "qalam", "qalb"], "jawab": 1, "alasan": "Bunyinya dekat dengan kata ilmu."}
+    ]
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["qalb", "kitab", "fitnah", "ilm", "qalam"],
+          "kata": ["kitab", "ilm", "qalb", "qalam", "fitnah"],
+          "ingat": {
+            "qalb": "Ingat kata kalbu.",
+            "kitab": "Bunyinya sama dengan kata kitab.",
+            "fitnah": "Artinya sudah bergeser dari kata fitnah.",
+            "ilm": "Bunyinya dekat dengan kata ilmu.",
+            "qalam": "Ingat kata kalam, alat untuk menulis."
+          }
+        }
+      ]
+    }
+  ]
+}

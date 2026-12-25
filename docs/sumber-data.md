@@ -16,3 +16,5 @@ Tabel kata yang disusun dari teks Tanzil dan data morfologi ada di [`data/olahan
 Arti ayat yang siap dipakai aplikasi ada di [`data/arti`](../data/arti/README.md).
 
 Arti kata yang diajarkan, beserta rujukannya ke arti ayat, ada di [`data/kosakata`](../data/kosakata/README.md).
+
+Isi pelajaran yang disusun dari semua data itu, beserta format dan pemeriksanya, ada di [`data/pelajaran`](../data/pelajaran/README.md).
