@@ -33,7 +33,7 @@ class KartuVisual extends StatelessWidget {
       tinggi: _tinggi,
       child: Column(
         children: [
-          _Muncul(
+          Muncul(
             key: ValueKey(langkah),
             child: Container(
               // Isinya di tengah, di atas ruang untuk titik.
@@ -281,9 +281,9 @@ class _Titik extends StatelessWidget {
   }
 }
 
-/// Isi kartu membesar sebentar saat langkahnya berganti, seperti di desain.
-class _Muncul extends StatelessWidget {
-  const _Muncul({super.key, required this.child});
+/// Isinya membesar sebentar saat baru tampil, seperti di desain.
+class Muncul extends StatelessWidget {
+  const Muncul({super.key, required this.child});
 
   final Widget child;
 

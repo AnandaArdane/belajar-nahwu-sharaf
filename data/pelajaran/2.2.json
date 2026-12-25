@@ -2,6 +2,8 @@
   "format": 1,
   "id": "2.2",
   "judul": "Tanda pertama: ال",
+  "tujuan": "Menemukan isim hanya dari awal katanya.",
+  "inti": "Kata yang diawali ال tambahan pasti isim.",
   "warna": "isim",
   "langkah": [
     {

@@ -116,6 +116,8 @@ class KataArab {
 sealed class Visual {
   const Visual();
 
+  KataArab get kataPertama;
+
   factory Visual.baca(Json json, Materi materi) {
     final baca =
         _visual[json['jenis']] ??
@@ -145,6 +147,9 @@ class VisualKata extends Visual {
   const VisualKata(this.kata);
 
   final KataArab kata;
+
+  @override
+  KataArab get kataPertama => kata;
 }
 
 /// Beberapa contoh dengan tanda yang sama.
@@ -152,6 +157,9 @@ class VisualDaftar extends Visual {
   const VisualDaftar(this.baris);
 
   final List<BarisKata> baris;
+
+  @override
+  KataArab get kataPertama => baris.first.kata;
 }
 
 /// Contoh, lalu yang mirip tetapi bukan contoh.
@@ -159,6 +167,9 @@ class VisualBanding extends Visual {
   const VisualBanding(this.baris);
 
   final List<BarisKata> baris;
+
+  @override
+  KataArab get kataPertama => baris.first.kata;
 }
 
 /// Kata yang artinya bergeser. Baris terakhir adalah arti yang benar.
@@ -167,6 +178,9 @@ class VisualGeser extends Visual {
 
   final KataArab kata;
   final List<({String label, String teks})> baris;
+
+  @override
+  KataArab get kataPertama => kata;
 }
 
 /// Kapan sebuah istilah diajarkan, dilihat dari pelajaran yang sedang dibuka.
@@ -313,6 +327,8 @@ class Pelajaran {
     required this.id,
     required this.judul,
     this.sebutan,
+    required this.tujuan,
+    required this.inti,
     required this.warna,
     required this.langkah,
     required this.cek,
@@ -325,6 +341,8 @@ class Pelajaran {
       id: json['id'],
       judul: json['judul'],
       sebutan: json['sebutan'],
+      tujuan: json['tujuan'],
+      inti: json['inti'],
       warna: JenisKartu.values.byName(json['warna']),
       langkah: [
         for (final l in json['langkah'])
@@ -347,8 +365,17 @@ class Pelajaran {
 
   /// Nama pendek di tombol yang membuka pelajaran ini, misalnya "tanwin".
   final String? sebutan;
+
+  /// Yang bisa dilakukan setelah pelajaran ini, di halaman awalnya.
+  final String tujuan;
+
+  /// Ringkasan satu kalimat, di halaman awal pelajaran berikutnya.
+  final String inti;
   final JenisKartu warna;
   final List<Langkah> langkah;
   final CekPaham cek;
   final Ringkasan? ringkasan;
+
+  /// Kata pertama di penjelasannya, untuk halaman awal.
+  KataArab get kata => langkah.first.visual.kataPertama;
 }

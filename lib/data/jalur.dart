@@ -2,6 +2,7 @@ import '../gaya/warna.dart';
 import '../latihan/latihan.dart';
 import 'kemajuan.dart';
 import 'pelajaran.dart';
+import 'posisi.dart';
 import 'sesi.dart';
 
 enum KeadaanSesi {
@@ -60,17 +61,27 @@ class Jalur {
       ];
 
   /// Sesi yang [pelajaran]-nya belum lengkap tetap tampil di jalur, tetapi
-  /// belum bisa dibuka.
+  /// belum bisa dibuka. [judul] adalah judul semua pelajaran di kurikulum.
   factory Jalur.baca(
     Json json,
-    Map<String, (Pelajaran, List<Latihan>)> pelajaran, [
+    Map<String, (Pelajaran, List<Latihan>)> pelajaran, {
+    required Map<String, String> judul,
     Map<int, Penutup> penutup = const {},
-  ]) {
+  }) {
+    final posisi = _bacaPosisi(
+      periksaFormat(json, 'jalur')['tahap'],
+      judul: judul,
+      inti: (id) => pelajaran[id]?.$1.inti,
+    );
     Sesi? sesi(List<String> id) {
       final isi = [for (final i in id) ?pelajaran[i]];
       return isi.length < id.length
           ? null
-          : Sesi([for (final (p, _) in isi) p], isi.last.$2);
+          : Sesi(
+              [for (final (p, _) in isi) p],
+              isi.last.$2,
+              posisi: [for (final i in id) posisi[i]!],
+            );
     }
 
     TahapJalur tahap(Json t) {
@@ -99,9 +110,43 @@ class Jalur {
       );
     }
 
-    return Jalur([
-      for (final Json t in periksaFormat(json, 'jalur')['tahap']) tahap(t),
-    ]);
+    return Jalur([for (final Json t in json['tahap']) tahap(t)]);
+  }
+
+  static Map<String, Posisi> _bacaPosisi(
+    List tahap, {
+    required Map<String, String> judul,
+    required String? Function(String id) inti,
+  }) {
+    String judulDari(String id) =>
+        judul[id] ??
+        (throw FormatException('Pelajaran $id tidak ada di kurikulum'));
+
+    final setahap = [
+      for (final t in tahap)
+        [for (final s in t['sesi']) ...(s['pelajaran'] as List).cast<String>()],
+    ];
+    final semua = [for (final t in setahap) ...t];
+    var ke = 0;
+    return {
+      for (final (i, t) in tahap.indexed)
+        for (final id in setahap[i])
+          id: Posisi(
+            id: id,
+            tahap: t['nomor'],
+            namaTahap: t['nama'],
+            setahap: setahap[i],
+            sebelum: switch (ke == 0 ? null : semua[ke - 1]) {
+              final lalu? => (
+                id: lalu,
+                judul: judulDari(lalu),
+                inti: inti(lalu),
+              ),
+              null => null,
+            },
+            sesudah: ++ke < semua.length ? judulDari(semua[ke]) : null,
+          ),
+    };
   }
 
   final List<TahapJalur> tahap;

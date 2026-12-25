@@ -40,6 +40,8 @@ Yang tetap perlu dibaca manusia: kebenaran penjelasan kaidah, `rujukan`, dan art
 | --- | --- |
 | `id`, `judul` | Sama dengan kurikulum. Tahap dan urutannya juga dibaca dari sana |
 | `sebutan` | Boleh tidak ada. Nama pendek di tombol yang membuka pelajaran ini, misalnya “tanwin” di “Lanjut ke tanwin” |
+| `tujuan` | Satu kalimat, yang bisa dilakukan setelah pelajaran ini. Tampil di halaman awalnya |
+| `inti` | Satu kalimat, ringkasannya. Tampil di halaman awal pelajaran berikutnya |
 | `warna` | `netral`, `isim`, `fiil`, atau `huruf` |
 | `langkah` | Tiga penjelasan, masing-masing `judul`, `isi`, dan `visual` |
 | `cek` | Cek paham, minimal 5 soal |
