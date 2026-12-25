@@ -1,8 +1,8 @@
-import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../gaya/warna.dart';
 import '../komponen/kepala_latihan.dart';
+import '../komponen/kepala_ungu.dart';
 import '../latihan/antrean.dart';
 import '../latihan/latihan.dart';
 
@@ -89,53 +89,54 @@ class _LayarLatihanState extends State<LayarLatihan> {
   }
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => AnnotatedRegion(
+    value: _latihan.kepalaUngu ? gayaBarUngu : gayaBarTerang,
+    child: _layar(),
+  );
+
+  Widget _layar() {
     final banyak = widget.latihan.length > 1;
     final soal = _antrean.sekarang;
     final tandai = widget.tandai;
     final ungu = _latihan.kepalaUngu;
-    return AnnotatedRegion(
-      // Ikon jam dan baterai tetap terbaca di atas ungu.
-      value: ungu ? SystemUiOverlayStyle.light : SystemUiOverlayStyle.dark,
-      child: Scaffold(
-        backgroundColor: ungu ? Warna.ungu : null,
-        // Jarak bawahnya diurus tampilan soal, supaya panelnya sampai ke tepi layar.
-        body: SafeArea(
-          bottom: false,
-          child: Column(
-            children: [
-              // Satu latihan dihitung per soal, beberapa latihan per latihan.
-              KepalaLatihan(
-                nama: banyak ? 'Latihan' : 'Soal selesai:',
-                maju: banyak
-                    ? _ke + 1
-                    : _antrean.selesai + (_benar == true ? 1 : 0),
-                dari: banyak ? widget.latihan.length : _antrean.jumlah,
-                keluar: widget.keluar,
-                ungu: ungu,
-              ),
-              Expanded(
-                child: KeyedSubtree(
-                  key: ValueKey(_giliran),
-                  child: _latihan.tampilkan(
-                    soal,
-                    Giliran(
-                      terakhir: _antrean.terakhir,
-                      teksAkhir: _ke == widget.latihan.length - 1
-                          ? widget.teksAkhir
-                          : null,
-                      jawab: _jawab,
-                      lanjut: _lanjut,
-                      ulang: _ulang,
-                      tandai: tandai == null
-                          ? null
-                          : () => tandai(_latihan.idSoal[soal]),
-                    ),
+    return Scaffold(
+      backgroundColor: ungu ? Warna.ungu : null,
+      // Jarak bawahnya diurus tampilan soal, supaya panelnya sampai ke tepi layar.
+      body: SafeArea(
+        bottom: false,
+        child: Column(
+          children: [
+            // Satu latihan dihitung per soal, beberapa latihan per latihan.
+            KepalaLatihan(
+              nama: banyak ? 'Latihan' : 'Soal selesai:',
+              maju: banyak
+                  ? _ke + 1
+                  : _antrean.selesai + (_benar == true ? 1 : 0),
+              dari: banyak ? widget.latihan.length : _antrean.jumlah,
+              keluar: widget.keluar,
+              ungu: ungu,
+            ),
+            Expanded(
+              child: KeyedSubtree(
+                key: ValueKey(_giliran),
+                child: _latihan.tampilkan(
+                  soal,
+                  Giliran(
+                    terakhir: _antrean.terakhir,
+                    teksAkhir: _ke == widget.latihan.length - 1
+                        ? widget.teksAkhir
+                        : null,
+                    jawab: _jawab,
+                    lanjut: _lanjut,
+                    ulang: _ulang,
+                    tandai: tandai == null
+                        ? null
+                        : () => tandai(_latihan.idSoal[soal]),
                   ),
                 ),
               ),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );
