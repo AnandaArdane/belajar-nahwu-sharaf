@@ -55,34 +55,42 @@ void main() {
       for (final ke in [1, 2]) '1.$ke': pasang(ke),
       for (final id in ['2.2', '2.3']) id: baca('data/pelajaran/$id.json'),
     };
-    final jalur = Jalur([
-      TahapJalur(
-        nomor: 1,
-        nama: '',
-        isi: '',
-        jenis: null,
-        sesi: [
-          for (final id in [
-            ['1.1'],
-            ['1.2'],
-            ['2.2', '2.3'],
-          ])
-            SesiJalur(
-              '',
-              Sesi([
-                for (final i in id)
-                  Pelajaran(
-                    id: i,
-                    judul: i,
-                    warna: contoh.warna,
-                    langkah: contoh.langkah,
-                    cek: contoh.cek,
-                  ),
-              ], bacaLatihan(berkas[id.last]!, materi)),
-            ),
+    final jalur = Jalur.baca(
+      {
+        'format': 1,
+        'tahap': [
+          {
+            'nomor': 1,
+            'nama': '',
+            'isi': '',
+            'sesi': [
+              for (final id in [
+                ['1.1'],
+                ['1.2'],
+                ['2.2', '2.3'],
+              ])
+                {'judul': '', 'pelajaran': id},
+            ],
+          },
         ],
-      ),
-    ]);
+      },
+      {
+        for (final MapEntry(key: id, value: isi) in berkas.entries)
+          id: (
+            Pelajaran(
+              id: id,
+              judul: id,
+              tujuan: '',
+              inti: '',
+              warna: contoh.warna,
+              langkah: contoh.langkah,
+              cek: contoh.cek,
+            ),
+            bacaLatihan(isi, materi),
+          ),
+      },
+      judul: {for (final id in berkas.keys) id: id},
+    );
     sesi = jalur.sesi;
     pilihan = bacaPilihanLatihan(
       baca('data/materi/latihan.json'),

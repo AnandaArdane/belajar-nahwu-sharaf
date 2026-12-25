@@ -34,7 +34,7 @@ Kalau yang berbeda adalah bug desain, catat di `docs/bug-desain.md`, lalu kecual
 
 ## Memperbarui acuan
 
-Dilakukan saat desain bertambah atau berubah. Papan baru otomatis menjadi acuan, kecuali di halaman yang disebut di `BUKAN_ACUAN` dalam `desain.mjs`.
+Dilakukan saat desain bertambah atau berubah. Papan baru otomatis menjadi acuan, kecuali di halaman yang disebut di `BUKAN_ACUAN` dan papan di `PAPAN_BUKAN_ACUAN` dalam `desain.mjs`.
 
 1. Lihat daftar berkas desain dengan `list_files`. Tulis `canvas.json` dan berkas yang baru atau berubah ke sebuah berkas teks, satu baris per berkas: path dan minimal 12 karakter pertama sha256-nya.
 2. Unduh berkas itu dengan `read_file` memakai `paths`. Nama berkas hasil unduhannya bebas.
