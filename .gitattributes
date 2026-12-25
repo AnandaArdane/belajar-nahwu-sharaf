@@ -1,0 +1,2 @@
+# Berkas sumber harus tersimpan persis seperti aslinya, tanpa konversi akhir baris.
+data/sumber/** -text
