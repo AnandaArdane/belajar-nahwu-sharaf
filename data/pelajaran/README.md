@@ -63,7 +63,6 @@ Yang tetap perlu dibaca manusia: kebenaran penjelasan kaidah, `rujukan`, dan art
 - `lokasi` adalah `surah:ayat:kata`, atau `surah:ayat:kata-kata` untuk frasa. `teks` disalin dari `data/olahan/kata.tsv`, bukan diketik, karena urutan harakatnya harus sama.
 - `kosakata` adalah id di [`data/kosakata`](../kosakata/README.md). Tulisan, arti, dan letaknya diambil dari sana.
 - `bagian` memotong tulisannya, dan `tandai` menyebut nomor bagian yang diwarnai, mulai dari 0.
-- Jangan menulis dua kata Arab yang hanya dipisah koma di dalam kalimat, karena urutannya tampak terbalik di layar.
 - `ayat` di latihan ditulis per kata: `{ "lokasi": "1:2", "kata": [...] }`. Tanda waqaf ikut di kata sebelumnya, dipisah spasi.
 
 ### Kalimat

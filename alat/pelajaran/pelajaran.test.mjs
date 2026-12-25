@@ -294,6 +294,12 @@ test('pilihan latihan dicocokkan dengan latihan di pelajaran', () => {
   assert.match(ubah((_, x) => { x.push({ jenis: 'tashrif' }); }), /Mesin tashrif: sudah dipakai di 2\.3/);
 });
 
+test('kunci kata perbuatan di 1.5 cocok dengan jenis katanya di data', () => {
+  for (const s of pelajaran['1.5.json'].cek.soal) {
+    s.pilihan.forEach((p, i) => assert.equal(r.kata.get(p.lokasi).jenis, i === s.jawab ? 'fiil' : 'isim', `${s.id} ${p.teks}`));
+  }
+});
+
 test('mesin tashrif', () => {
   const babak = bacaJson('test/data/latihan/tashrif-desain.json').latihan[0];
   const periksa = (ubah, sampai = '3.7') => {

@@ -1,0 +1,126 @@
+{
+  "format": 1,
+  "id": "1.4",
+  "judul": "Kata yang menamai",
+  "tujuan": "Mengartikan lima kata yang menamai, termasuk sifat.",
+  "inti": "Orang, benda, tempat, dan sifat punya kata yang menamainya.",
+  "warna": "netral",
+  "langkah": [
+    {
+      "judul": "Kata yang menamai",
+      "isi": "Sebagian kata menamai orang, benda, atau tempat. أَرْض berarti bumi, tempat kita tinggal.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "orang: Muhammad", "kata": {"kosakata": "muhammad"}},
+          {"label": "benda: pena", "kata": {"kosakata": "qalam"}},
+          {"label": "tempat: bumi", "kata": {"kosakata": "ard"}}
+        ]
+      }
+    },
+    {
+      "judul": "Sifat juga termasuk",
+      "isi": "Di bahasa Arab, kata sifat diperlakukan seperti nama. Dua sifat Allah ini kamu baca di basmalah.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "Maha Pemurah", "kata": {"lokasi": "1:1:3", "teks": "ٱلرَّحْمَـٰنِ"}},
+          {"label": "Maha Penyayang", "kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ"}}
+        ]
+      }
+    },
+    {
+      "judul": "Yang tak terlihat juga dinamai",
+      "isi": "Puji tidak bisa dilihat, tetapi tetap punya nama. ٱلْحَمْد berarti segala puji.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ"}}
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-arti",
+    "tanya": "Apa arti kata ini?",
+    "benar": "{kata} berarti {kunci}.",
+    "salah": "{pilihan} adalah {katanya}.",
+    "lulus": "Kamu mengenali artinya dua kali berturut-turut. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {"id": "cek-1", "kata": "ard", "pilihan": ["alhamd", "ard", "yawm", "qalam"], "jawab": 1, "alasan": "Kata ini menamai tempat."},
+      {
+        "id": "cek-2",
+        "kata": "rahim",
+        "pilihan": ["rahman", "alhamd", "rahim", "ard"],
+        "jawab": 2,
+        "alasan": "Kata ini menamai sifat, dan ada di akhir basmalah."
+      },
+      {"id": "cek-3", "kata": "alhamd", "pilihan": ["alhamd", "rahim", "ism", "rahman"], "jawab": 0, "alasan": "Kata ini membuka al-Fatihah ayat 2."},
+      {
+        "id": "cek-4",
+        "kata": "rahman",
+        "pilihan": ["ard", "rahim", "kitab", "rahman"],
+        "jawab": 3,
+        "alasan": "Kata ini menamai sifat, dan di basmalah disebut lebih dulu."
+      },
+      {"id": "cek-5", "kata": "qalam", "pilihan": ["ard", "qalam", "alhamd", "yawm"], "jawab": 1, "alasan": "Kata ini menamai benda."}
+    ]
+  },
+  "ringkasan": {
+    "judul": "Orang, benda, tempat, dan sifat",
+    "baris": [
+      {"kata": {"kosakata": "ard"}, "teks": "Nama tempat, berarti bumi"},
+      {"kata": {"kosakata": "rahman"}, "teks": "Nama sifat, berarti Maha Pemurah"},
+      {"kata": {"kosakata": "rahim"}, "teks": "Nama sifat, berarti Maha Penyayang"},
+      {"kata": {"kosakata": "alhamd"}, "teks": "Berarti segala puji"}
+    ],
+    "isi": "Semua kata ini menamai sesuatu. Yang dinamai bisa orang, benda, tempat, atau sifat.",
+    "selain": {"kata": {"kosakata": "yaqulu"}, "teks": "Berarti berkata. Ini perbuatan, bukan nama."},
+    "nanti": "Kata yang menamai disebut {isim|isim}. Tanda-tandanya kamu pelajari di Tahap 2."
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["rahim", "ard", "alhamd", "muhammad", "rahman"],
+          "kata": ["muhammad", "rahman", "ard", "rahim", "alhamd"],
+          "ingat": {
+            "muhammad": "Kata ini menamai orang.",
+            "rahman": "Di basmalah, kata ini disebut lebih dulu.",
+            "ard": "Kata ini menamai tempat.",
+            "rahim": "Kata ini ada di akhir basmalah.",
+            "alhamd": "Kata ini membuka al-Fatihah ayat 2."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "1:1", "kata": ["بِسْمِ", "ٱللَّهِ", "ٱلرَّحْمَـٰنِ", "ٱلرَّحِيمِ"]},
+        {"lokasi": "1:2", "kata": ["ٱلْحَمْدُ", "لِلَّهِ", "رَبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "84:3", "kata": ["وَإِذَا", "ٱلْأَرْضُ", "مُدَّتْ"]},
+        {"lokasi": "3:144:1-4", "kata": ["وَمَا", "مُحَمَّدٌ", "إِلَّا", "رَسُولٌ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "1:1:3",
+          "pilihan": ["rahim", "rahman", "alhamd", "ism"],
+          "jawab": 1,
+          "alasan": "Kata ini menamai sifat, dan disebut lebih dulu."
+        },
+        {"id": "ayat-2", "nyala": "1:1:4", "pilihan": ["ard", "rahman", "yawm", "rahim"], "jawab": 3, "alasan": "Kata ini juga menamai sifat."},
+        {
+          "id": "ayat-3",
+          "nyala": "1:2:1",
+          "pilihan": ["alhamd", "rahman", "ism", "rahim"],
+          "jawab": 0,
+          "alasan": "Terjemahan ayat ini juga dimulai dengan segala puji."
+        },
+        {"id": "ayat-4", "nyala": "84:3:2", "pilihan": ["yawm", "alhamd", "ard", "kitab"], "jawab": 2, "alasan": "Kata ini menamai tempat."},
+        {"id": "ayat-5", "nyala": "3:144:2", "pilihan": ["nas", "muhammad", "ard", "rahman"], "jawab": 1, "alasan": "Kata ini menamai orang."}
+      ]
+    }
+  ]
+}
