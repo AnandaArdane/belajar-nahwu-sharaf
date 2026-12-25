@@ -303,7 +303,13 @@ void main() {
       await kemajuan.catatLulus('2.2');
       // Kata yang berawalan ال dan artinya belum diajarkan: ٱلدِّينِ sampai ٱلضَّآلِّينَ.
       expect(surah.menyala(kemajuan), {12, 18, 19, 25, 28});
-      expect(surah.dari(isi.jalur.sesi.first), {12, 18, 19, 25, 28});
+      expect(surah.dari(hanyaSesi(isi, '2.2').jalur.sesi.single), {
+        12,
+        18,
+        19,
+        25,
+        28,
+      });
     });
 
     test('surah berikutnya muncul setelah semuanya menyala', () async {

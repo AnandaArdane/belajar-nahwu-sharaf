@@ -22,6 +22,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences_platform_interface/in_memory_shared_preferences_async.dart';
 import 'package:shared_preferences_platform_interface/shared_preferences_async_platform_interface.dart';
 
+import 'materi_uji.dart';
 import 'muat_huruf.dart';
 
 void main() {
@@ -36,8 +37,9 @@ void main() {
   // Hari Rabu, supaya gambar pekan ininya tetap.
   DateTime jam() => DateTime(2026, 12, 23, 9);
 
+  /// Hanya sesi 2.2 dan 2.3, yang digambar lengkap di desain.
   Future<Isi> baca(WidgetTester tester) async =>
-      (await tester.runAsync(pemuat.isi))!;
+      hanyaSesi((await tester.runAsync(pemuat.isi))!, '2.2');
 
   /// Membuka aplikasi seperti baru dijalankan: kemajuannya dibaca lagi dari
   /// simpanan.
@@ -287,7 +289,7 @@ void main() {
 
   // Teks yang tidak muat akan melempar galat dan menggagalkan tes.
   testWidgets('beranda dan ringkasan muat di layar kecil', (tester) async {
-    final isi = await baca(tester);
+    final isi = (await tester.runAsync(pemuat.isi))!;
     final kemajuan = await Kemajuan.buka();
     for (final p in isi.jalur.sesi.expand((s) => s.pelajaran)) {
       await kemajuan.catatLulus(p.id);

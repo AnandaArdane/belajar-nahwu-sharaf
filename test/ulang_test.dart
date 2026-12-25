@@ -33,7 +33,9 @@ void main() {
 
   setUpAll(() async {
     await muatHuruf();
-    isi = await Pemuat(rootBundle).isi();
+    // Hanya sesi 2.2 dan 2.3, supaya tesnya tidak berubah saat pelajaran lain
+    // ditambah.
+    isi = hanyaSesi(await Pemuat(rootBundle).isi(), '2.2');
   });
   setUp(() async {
     SharedPreferencesAsyncPlatform.instance =
@@ -384,7 +386,7 @@ void main() {
     ]);
     expect(tanwin.nama, 'Tanda tanwin');
     expect(tanwin.kata, [sesi.latihan.first.kataSoal(1)]);
-    expect((kata.nama, kata.kata.length), ('7 kata', 7));
+    expect((kata.nama, kata.kata.length), ('5 kata', 5));
     await pasang(tester, tema(layar()));
     await expectLater(
       find.byType(MaterialApp),
