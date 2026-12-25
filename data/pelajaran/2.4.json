@@ -1,0 +1,207 @@
+{
+  "format": 1,
+  "id": "2.4",
+  "judul": "Sesuatu dan yang itu",
+  "tujuan": "Membedakan isim yang belum dan yang sudah tertentu.",
+  "inti": "Nakirah belum tertentu, sedangkan ma'rifah sudah tertentu.",
+  "warna": "isim",
+  "langkah": [
+    {
+      "judul": "Sesuatu dan yang itu",
+      "isi": "{nakirah|Nakirah} belum tertentu: seorang rasul. {marifah|Ma'rifah} sudah tertentu: rasul itu. Keduanya ada di dua ayat yang berurutan.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "seorang rasul", "kata": {"lokasi": "73:15:11", "teks": "رَسُولًا", "bagian": ["رَسُو", "لًا"], "tandai": [1]}},
+          {"label": "rasul itu", "kata": {"lokasi": "73:16:3", "teks": "ٱلرَّسُولَ", "bagian": ["ٱل", "رَّسُولَ"], "tandai": [0]}}
+        ]
+      }
+    },
+    {
+      "judul": "Disebut lagi, jadi tertentu",
+      "isi": "Pelita ini baru disebut, jadi {nakirah|nakirah}. Kata berikutnya menyebut pelita yang sama, jadi {marifah|ma'rifah} dan diawali ال.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "pelita", "kata": {"lokasi": "24:35:9", "teks": "مِصْبَاحٌ", "bagian": ["مِصْبَا", "حٌ"], "tandai": [1]}},
+          {"label": "pelita itu", "kata": {"lokasi": "24:35:10", "teks": "ٱلْمِصْبَاحُ", "bagian": ["ٱلْ", "مِصْبَاحُ"], "tandai": [0]}}
+        ]
+      }
+    },
+    {
+      "judul": "Nama diri sudah tertentu",
+      "isi": "Nama orang, suku, dan tempat selalu {marifah|ma'rifah}, walaupun bertanwin. Orang sudah tahu siapa atau apa yang dimaksud.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "nama orang: Muhammad", "kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ", "bagian": ["مُّحَمَّ", "دٌ"], "tandai": [1]}},
+          {"label": "nama suku: Quraisy", "kata": {"lokasi": "106:1:2", "teks": "قُرَيْشٍ", "bagian": ["قُرَيْ", "شٍ"], "tandai": [1]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang nakirah?",
+    "rujukan": "Kolom bentuk di data/olahan/kata.tsv: kuncinya tertentu=nakirah. Pengecohnya berawalan ال atau nama diri (kelas PN) di potongan.tsv",
+    "benar": "{kunci} belum tertentu, jadi nakirah.",
+    "salah": "{pilihan} diawali ال, jadi ma'rifah.",
+    "lulus": "Kamu membedakan nakirah dan ma'rifah dua kali berturut-turut. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "73:16:3", "teks": "ٱلرَّسُولَ"},
+          {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ", "alasan": "مُّحَمَّدٌ nama orang, jadi ma'rifah walaupun bertanwin."},
+          {"lokasi": "73:15:11", "teks": "رَسُولًا"},
+          {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ"}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya seorang rasul."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "24:35:9", "teks": "مِصْبَاحٌ"},
+          {"lokasi": "24:35:10", "teks": "ٱلْمِصْبَاحُ"},
+          {"lokasi": "73:16:2", "teks": "فِرْعَوْنُ", "alasan": "فِرْعَوْنُ nama orang, jadi ma'rifah."},
+          {"lokasi": "106:1:2", "teks": "قُرَيْشٍ", "alasan": "قُرَيْشٍ nama suku, jadi ma'rifah walaupun bertanwin."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya sebuah pelita."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ", "alasan": "مُّحَمَّدٌ nama orang, jadi ma'rifah walaupun bertanwin."},
+          {"lokasi": "2:2:2", "teks": "ٱلْكِتَـٰبُ"},
+          {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"},
+          {"lokasi": "68:37:3", "teks": "كِتَـٰبٌ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya sebuah kitab."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "106:1:2", "teks": "قُرَيْشٍ", "alasan": "قُرَيْشٍ nama suku, jadi ma'rifah walaupun bertanwin."},
+          {"lokasi": "50:37:8", "teks": "قَلْبٌ"},
+          {"lokasi": "2:30:8", "teks": "ٱلْأَرْضِ"},
+          {"lokasi": "73:16:3", "teks": "ٱلرَّسُولَ"}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya hati, belum disebut hati yang mana."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "67:26:3", "teks": "ٱلْعِلْمُ"},
+          {"lokasi": "73:16:2", "teks": "فِرْعَوْنُ", "alasan": "فِرْعَوْنُ nama orang, jadi ma'rifah."},
+          {"lokasi": "24:15:10", "teks": "عِلْمٌ"},
+          {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ", "alasan": "مُّحَمَّدٌ nama orang, jadi ma'rifah walaupun bertanwin."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya ilmu, belum disebut ilmu yang mana."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Nakirah dan ma'rifah",
+    "baris": [
+      {"kata": {"lokasi": "73:15:11", "teks": "رَسُولًا", "bagian": ["رَسُو", "لًا"], "tandai": [1]}, "teks": "Nakirah, berarti seorang rasul"},
+      {"kata": {"lokasi": "73:16:3", "teks": "ٱلرَّسُولَ", "bagian": ["ٱل", "رَّسُولَ"], "tandai": [0]}, "teks": "Ma'rifah, berarti rasul itu"},
+      {"kata": {"lokasi": "106:1:2", "teks": "قُرَيْشٍ"}, "teks": "Ma'rifah, karena nama suku"}
+    ],
+    "isi": "Isim yang diawali ال sudah tertentu. Isim yang bertanwin umumnya belum tertentu, kecuali nama diri.",
+    "selain": {"kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ"}, "teks": "Bertanwin, tetapi nama orang, jadi ma'rifah."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["quraysh", "kitab", "rasul", "misbah", "muhammad"],
+          "kata": ["rasul", "muhammad", "misbah", "quraysh", "kitab"],
+          "ingat": {
+            "rasul": "Sama dengan kata rasul di bahasa Indonesia.",
+            "muhammad": "Nama orang, jadi selalu ma'rifah.",
+            "misbah": "Di an-Nur ayat 35, kata ini disebut dua kali.",
+            "quraysh": "Nama suku, jadi selalu ma'rifah.",
+            "kitab": "Bunyinya dekat dengan kata kitab."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "73:15:8-11", "kata": ["أَرْسَلْنَآ", "إِلَىٰ", "فِرْعَوْنَ", "رَسُولًا"]},
+        {"lokasi": "73:16:1-3", "kata": ["فَعَصَىٰ", "فِرْعَوْنُ", "ٱلرَّسُولَ"]},
+        {"lokasi": "68:37", "kata": ["أَمْ", "لَكُمْ", "كِتَـٰبٌ", "فِيهِ", "تَدْرُسُونَ"]},
+        {"lokasi": "78:6", "kata": ["أَلَمْ", "نَجْعَلِ", "ٱلْأَرْضَ", "مِهَـٰدًا"]},
+        {"lokasi": "47:2:5-8", "kata": ["وَءَامَنُوا۟", "بِمَا", "نُزِّلَ", "عَلَىٰ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "73:15:11",
+          "pilihan": [
+            {"teks": "rasul itu", "dari": ["rasul"]},
+            {"teks": "seorang rasul", "dari": ["rasul"], "kutipan": "seorang rasul"},
+            {"teks": "rasul kami", "dari": ["rasul", "rabbuna"]},
+            "firawn"
+          ],
+          "jawab": 1,
+          "alasan": "Bertanwin dan bukan nama diri, jadi nakirah."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "73:16:3",
+          "pilihan": [
+            {"teks": "rasul itu", "dari": ["rasul"], "kutipan": "rasul itu"},
+            {"teks": "seorang rasul", "dari": ["rasul"]},
+            "firawn",
+            "quraysh"
+          ],
+          "jawab": 0,
+          "alasan": "Diawali ال, jadi ma'rifah. Rasul ini sudah disebut di ayat sebelumnya."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "68:37:3",
+          "pilihan": [
+            {"teks": "kitab itu", "dari": ["kitab"]},
+            {"teks": "pelita itu", "dari": ["misbah"]},
+            {"teks": "sebuah pelita", "dari": ["misbah"]},
+            {"teks": "sebuah kitab", "dari": ["kitab"], "kutipan": "sebuah kitab"}
+          ],
+          "jawab": 3,
+          "alasan": "Bertanwin dan bukan nama diri, jadi nakirah."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "78:6:3",
+          "pilihan": [
+            {"teks": "kitab itu", "dari": ["kitab"]},
+            {"teks": "sebuah bumi", "dari": ["ard"]},
+            {"teks": "bumi itu", "dari": ["ard"], "kutipan": "bumi itu"},
+            {"teks": "sebuah kitab", "dari": ["kitab"]}
+          ],
+          "jawab": 2,
+          "alasan": "Diawali ال, jadi ma'rifah."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "47:2:8",
+          "pilihan": ["quraysh", "muhammad", {"teks": "seorang Muhammad", "dari": ["muhammad"]}, {"teks": "seorang rasul", "dari": ["rasul"]}],
+          "jawab": 1,
+          "alasan": "Bertanwin, tetapi nama orang, jadi tetap ma'rifah."
+        }
+      ]
+    }
+  ]
+}

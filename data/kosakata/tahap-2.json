@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "tahap": 2,
+  "kata": [
+    {"id": "misbah", "ar": "مِصْبَاح", "pelajaran": "2.1", "arti": [
+      {"arti": "pelita", "lokasi": "24:35:9", "kutipan": "ada pelita besar"}
+    ]},
+    {"id": "rasul", "ar": "رَسُول", "pelajaran": "2.4", "arti": [
+      {"arti": "rasul", "lokasi": "73:15:11", "kutipan": "seorang rasul kepada Firʻawn"},
+      {"arti": "utusan", "lokasi": "7:104:5", "kutipan": "seorang utusan"}
+    ]},
+    {"id": "quraysh", "ar": "قُرَيْش", "pelajaran": "2.4", "arti": [
+      {"arti": "Quraisy", "lokasi": "106:1:2", "kutipan": "orang-orang Quraisy"}
+    ]}
+  ]
+}

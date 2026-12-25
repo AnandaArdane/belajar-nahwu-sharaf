@@ -22,6 +22,24 @@
         {"kata": {"lokasi": "106:4:4", "teks": "جُوعٍ"}, "label": "akhir -in"}
       ]
     },
+    "nakirah": {
+      "nama": "Nakirah",
+      "pelajaran": "2.4",
+      "arti": "Isim yang belum tertentu, misalnya seorang rasul atau sebuah kitab.",
+      "contoh": [
+        {"kata": {"lokasi": "73:15:11", "teks": "رَسُولًا"}, "label": "seorang rasul"},
+        {"kata": {"lokasi": "68:37:3", "teks": "كِتَـٰبٌ"}, "label": "sebuah kitab"}
+      ]
+    },
+    "marifah": {
+      "nama": "Ma'rifah",
+      "pelajaran": "2.4",
+      "arti": "Isim yang sudah tertentu, misalnya rasul itu. Nama diri juga termasuk.",
+      "contoh": [
+        {"kata": {"lokasi": "73:16:3", "teks": "ٱلرَّسُولَ"}, "label": "rasul itu"},
+        {"kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ"}, "label": "nama orang"}
+      ]
+    },
     "fathah": {
       "nama": "Fathah",
       "pelajaran": "1.2",
