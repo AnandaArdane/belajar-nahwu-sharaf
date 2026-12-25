@@ -1,0 +1,45 @@
+name: Periksa
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: periksa-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  periksa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
+        with:
+          flutter-version: 3.50.4
+          cache: true
+
+      - run: flutter pub get --enforce-lockfile
+      - name: Susunan kode
+        run: dart format --output=none --set-exit-if-changed .
+      - name: Analisis
+        run: flutter analyze --no-pub
+      - name: Tes aplikasi
+        run: flutter test --no-pub
+
+      - name: Tes alat pembanding desain
+        working-directory: alat/acuan
+        run: |
+          npm ci --no-audit --no-fund
+          npm test
+      # Berjalan sendiri begitu ada gambar layar di test/golden.
+      - name: Bandingkan layar dengan desain
+        if: hashFiles('test/golden/*.png') != ''
+        working-directory: alat/acuan
+        run: npm run bandingkan
