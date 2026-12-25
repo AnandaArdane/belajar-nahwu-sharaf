@@ -93,6 +93,7 @@ void main() {
     '{"format":1,"pelajaran":{"2.2":true}}',
     '{"format":1,"pelajaran":{"2.2":{"lulus":"kemarin"}}}',
     '{"format":1,"pelajaran":{"2.2":{"latihan":{"keliru":[1]}}}}',
+    '{"format":1,"pelajaran":{},"ulang":{"kata:kitab":{"tingkat":0}}}',
   ]) {
     test('simpanan yang tidak terbaca disisihkan: $rusak', () async {
       await SharedPreferencesAsync().setString('kemajuan', rusak);

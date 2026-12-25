@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'jadwal_ulang.dart';
 import 'pelajaran.dart' show Json;
 
 /// Versi format kemajuan yang tersimpan di ponsel.
@@ -32,7 +33,10 @@ class KemajuanPelajaran {
 /// Setiap perubahan langsung ditulis. Penerima `Future`-nya boleh menunggu
 /// sampai benar-benar tersimpan.
 class Kemajuan extends ChangeNotifier {
-  Kemajuan._(this._simpanan, this._jam, this._pelajaran, this._hari);
+  Kemajuan._(this._simpanan, this._jam, [Json isi = const {}])
+    : _pelajaran = _peta(isi['pelajaran']),
+      _hari = _bacaHari(isi),
+      _ulang = _peta(isi['ulang']);
 
   static const _kunci = 'kemajuan';
 
@@ -48,6 +52,9 @@ class Kemajuan extends ChangeNotifier {
   /// Tanggal belajar menurut jam ponsel, misalnya "2026-12-25".
   final Set<String> _hari;
 
+  /// Jadwal ulang menurut id bahannya, juga disimpan apa adanya.
+  final Map<String, Json> _ulang;
+
   /// [jam] hanya diganti di tes.
   static Future<Kemajuan> buka([
     SharedPreferencesAsync? simpanan,
@@ -55,30 +62,40 @@ class Kemajuan extends ChangeNotifier {
   ]) async {
     simpanan ??= SharedPreferencesAsync();
     final teks = await simpanan.getString(_kunci);
-    if (teks == null) return Kemajuan._(simpanan, jam, {}, {});
+    if (teks == null) return Kemajuan._(simpanan, jam);
     try {
-      final (pelajaran, hari) = _baca(teks);
-      return Kemajuan._(simpanan, jam, pelajaran, hari);
+      return Kemajuan._(simpanan, jam, _baca(teks));
     } on Object catch (galat) {
       debugPrint('Kemajuan tidak terbaca: $galat');
       await simpanan.setString(_kunciRusak, teks);
-      return Kemajuan._(simpanan, jam, {}, {});
+      return Kemajuan._(simpanan, jam);
     }
   }
 
-  static (Map<String, Json>, Set<String>) _baca(String teks) {
+  static Json _baca(String teks) {
     final Json json = jsonDecode(teks);
     if (json['format'] != formatKemajuan) {
       throw FormatException('format ${json['format']} tidak dikenal');
     }
-    final pelajaran = (json['pelajaran'] as Json).cast<String, Json>();
-    for (final p in pelajaran.values.map(KemajuanPelajaran._)) {
-      // Dibaca sekarang, supaya isi yang rusak ketahuan di sini.
-      (p.lulus, p.latihan, p.keliru);
+    // Dibaca sekarang, supaya isi yang rusak ketahuan di sini.
+    for (final p in (json['pelajaran'] as Json).values) {
+      final k = KemajuanPelajaran._(p);
+      (k.lulus, k.latihan, k.keliru);
     }
-    // Simpanan dari versi 0.2.0 belum punya bidang ini.
-    return (pelajaran, {...?json['hari']});
+    _bacaHari(json);
+    _peta(json['ulang']).values.forEach(_bacaUlangan);
+    return json;
   }
+
+  static Map<String, Json> _peta(Json? json) => {
+    ...?json?.cast<String, Json>(),
+  };
+
+  /// Simpanan dari versi 0.2.0 belum punya bidang ini.
+  static Set<String> _bacaHari(Json json) => {...?json['hari']};
+
+  static Ulangan _bacaUlangan(Json json) =>
+      Ulangan(json['tingkat'], DateTime.parse('${json['tempo']}T00:00:00Z'));
 
   KemajuanPelajaran pelajaran(String id) =>
       KemajuanPelajaran._(_pelajaran[id] ?? const {});
@@ -86,7 +103,7 @@ class Kemajuan extends ChangeNotifier {
   bool sudahLulus(String id) => pelajaran(id).lulus != null;
 
   /// Ada cek paham yang lulus atau latihan yang selesai di tanggal [hari].
-  bool belajarPada(DateTime hari) => _hari.contains(_tanggal(hari));
+  bool belajarPada(DateTime hari) => _hari.contains(_teks(tanggal(hari)));
 
   /// Mencatat lulus cek paham. Mengulang pelajaran tidak mengganti waktunya.
   Future<void> catatLulus(String id) async {
@@ -94,14 +111,61 @@ class Kemajuan extends ChangeNotifier {
     await _catat(id, {'lulus': _sekarang()});
   }
 
-  /// Mencatat latihan yang selesai, dengan id soal yang pernah [keliru].
-  Future<void> catatLatihan(String id, Set<String> keliru) => _catat(id, {
-    'latihan': {'waktu': _sekarang(), 'keliru': keliru.toList()},
-  });
+  /// Mencatat latihan yang selesai, dengan id soal yang pernah [keliru]. Soal
+  /// yang keliru masuk ulangan besok.
+  Future<void> catatLatihan(String id, Set<String> keliru) {
+    for (final soal in keliru) {
+      _jadwalkan(idUlangSoal(id, soal), Ulangan.besok(_hariIni));
+    }
+    return _catat(id, {
+      'latihan': {'waktu': _sekarang(), 'keliru': keliru.toList()},
+    });
+  }
+
+  /// Jadwal ulang hari ini.
+  ///
+  /// [kosakata] memasangkan id kosakata dengan pelajaran yang mengajarkannya.
+  /// Katanya masuk jadwal sehari setelah pelajaran itu lulus, juga kalau
+  /// katanya baru ditambahkan ke data sesudahnya.
+  JadwalUlang jadwalUlang(Map<String, String> kosakata) =>
+      JadwalUlang(_hariIni, {
+        for (final MapEntry(key: kata, value: id) in kosakata.entries)
+          if (pelajaran(id).lulus case final lulus?)
+            idUlangKata(kata): Ulangan.besok(tanggal(lulus)),
+        // Yang sudah pernah dijawab memakai jadwalnya sendiri.
+        for (final MapEntry(:key, :value) in _ulang.entries)
+          key: _bacaUlangan(value),
+      });
+
+  /// Mencatat jawaban untuk [id] di [jadwal] dari [jadwalUlang]. Dipanggil
+  /// setiap soal dijawab, jadi ulangan yang berhenti di tengah tetap tercatat.
+  Future<void> catatUlang(
+    JadwalUlang jadwal,
+    String id, {
+    required bool benar,
+  }) {
+    // Dibaca dari simpanan dulu, karena [jadwal] tidak ikut berubah.
+    final lama = switch (_ulang[id]) {
+      final json? => _bacaUlangan(json),
+      null => jadwal.bahan[id]!,
+    };
+    _jadwalkan(id, lama.jawab(benar: benar, hari: _hariIni));
+    return _simpan();
+  }
+
+  void _jadwalkan(String id, Ulangan ulangan) => _ulang[id] = {
+    ...?_ulang[id],
+    'tingkat': ulangan.tingkat,
+    'tempo': _teks(ulangan.tempo),
+  };
 
   Future<void> _catat(String id, Json baru) {
     _pelajaran[id] = {...?_pelajaran[id], ...baru};
-    _hari.add(_tanggal(_jam()));
+    _hari.add(_teks(_hariIni));
+    return _simpan();
+  }
+
+  Future<void> _simpan() {
     notifyListeners();
     return _simpanan.setString(
       _kunci,
@@ -109,12 +173,15 @@ class Kemajuan extends ChangeNotifier {
         'format': formatKemajuan,
         'pelajaran': _pelajaran,
         'hari': _hari.toList(),
+        if (_ulang.isNotEmpty) 'ulang': _ulang,
       }),
     );
   }
 
-  String _sekarang() => _jam().toUtc().toIso8601String();
+  /// "2026-12-25" dari hasil [tanggal].
+  static String _teks(DateTime hari) => hari.toIso8601String().substring(0, 10);
 
-  static String _tanggal(DateTime waktu) =>
-      waktu.toLocal().toIso8601String().substring(0, 10);
+  DateTime get _hariIni => tanggal(_jam());
+
+  String _sekarang() => _jam().toUtc().toIso8601String();
 }

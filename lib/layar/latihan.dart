@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../data/jadwal_ulang.dart';
 import '../gaya/warna.dart';
 import '../komponen/kepala_latihan.dart';
 import '../komponen/kepala_ungu.dart';
@@ -153,7 +154,7 @@ class _LayarLatihanState extends State<LayarLatihan> {
                     lanjut: _lanjut,
                     ulang: _ulang,
                     maju: (jumlah) => setState(() => _maju = jumlah),
-                    catatKata: (kata) => _keliru.add('kata:$kata'),
+                    catatKata: (kata) => _keliru.add(idUlangKata(kata)),
                     tandai: tandai == null
                         ? null
                         : () => tandai(_latihan.idSoal[soal]),
