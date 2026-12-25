@@ -1,0 +1,10 @@
+{
+  "name": "menyala",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "susun": "node susun.mjs",
+    "periksa": "node periksa.mjs",
+    "test": "node --test"
+  }
+}

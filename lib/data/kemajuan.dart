@@ -35,6 +35,7 @@ class KemajuanPelajaran {
 class Kemajuan extends ChangeNotifier {
   Kemajuan._(this._simpanan, this._jam, [Json isi = const {}])
     : _pelajaran = _peta(isi['pelajaran']),
+      _hari = _bacaHari(isi),
       _ulang = _peta(isi['ulang']);
 
   static const _kunci = 'kemajuan';
@@ -47,6 +48,9 @@ class Kemajuan extends ChangeNotifier {
 
   /// Disimpan apa adanya, termasuk pelajaran yang berkasnya sedang tidak ada.
   final Map<String, Json> _pelajaran;
+
+  /// Tanggal belajar menurut jam ponsel, misalnya "2026-12-25".
+  final Set<String> _hari;
 
   /// Jadwal ulang menurut id bahannya, juga disimpan apa adanya.
   final Map<String, Json> _ulang;
@@ -78,6 +82,7 @@ class Kemajuan extends ChangeNotifier {
       final k = KemajuanPelajaran._(p);
       (k.lulus, k.latihan, k.keliru);
     }
+    _bacaHari(json);
     _peta(json['ulang']).values.forEach(_bacaUlangan);
     return json;
   }
@@ -86,6 +91,9 @@ class Kemajuan extends ChangeNotifier {
     ...?json?.cast<String, Json>(),
   };
 
+  /// Simpanan dari versi 0.2.0 belum punya bidang ini.
+  static Set<String> _bacaHari(Json json) => {...?json['hari']};
+
   static Ulangan _bacaUlangan(Json json) =>
       Ulangan(json['tingkat'], DateTime.parse('${json['tempo']}T00:00:00Z'));
 
@@ -93,6 +101,9 @@ class Kemajuan extends ChangeNotifier {
       KemajuanPelajaran._(_pelajaran[id] ?? const {});
 
   bool sudahLulus(String id) => pelajaran(id).lulus != null;
+
+  /// Ada cek paham yang lulus atau latihan yang selesai di tanggal [hari].
+  bool belajarPada(DateTime hari) => _hari.contains(_teks(tanggal(hari)));
 
   /// Mencatat lulus cek paham. Mengulang pelajaran tidak mengganti waktunya.
   Future<void> catatLulus(String id) async {
@@ -145,11 +156,12 @@ class Kemajuan extends ChangeNotifier {
   void _jadwalkan(String id, Ulangan ulangan) => _ulang[id] = {
     ...?_ulang[id],
     'tingkat': ulangan.tingkat,
-    'tempo': ulangan.tempo.toIso8601String().substring(0, 10),
+    'tempo': _teks(ulangan.tempo),
   };
 
   Future<void> _catat(String id, Json baru) {
     _pelajaran[id] = {...?_pelajaran[id], ...baru};
+    _hari.add(_teks(_hariIni));
     return _simpan();
   }
 
@@ -160,10 +172,14 @@ class Kemajuan extends ChangeNotifier {
       jsonEncode({
         'format': formatKemajuan,
         'pelajaran': _pelajaran,
+        'hari': _hari.toList(),
         if (_ulang.isNotEmpty) 'ulang': _ulang,
       }),
     );
   }
+
+  /// "2026-12-25" dari hasil [tanggal].
+  static String _teks(DateTime hari) => hari.toIso8601String().substring(0, 10);
 
   DateTime get _hariIni => tanggal(_jam());
 
