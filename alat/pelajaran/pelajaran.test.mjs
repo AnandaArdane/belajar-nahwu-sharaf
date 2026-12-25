@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { periksaKurikulum, periksaMateri, periksaPelajaran, periksaPenutup, periksaSemua } from './periksa.mjs';
+import { periksaJalur, periksaKurikulum, periksaMateri, periksaPelajaran, periksaPenutup, periksaSemua } from './periksa.mjs';
 import { Konteks } from './konteks.mjs';
 import { LATIHAN, periksaBabak } from './soal.mjs';
 import { bacaFolder, bacaJson, bacaRujukan, penuhi } from './rujukan.mjs';
@@ -91,6 +91,34 @@ test('kunci jawaban dicocokkan dengan data', () => {
   ditolak('penutup', (p) => { p.latihan[0].soal[1].jawab = 0; }, /tidak ada di \S+$/);
   ditolak('penutup', (p) => { p.latihan[0].soal[0].pilihan[1].kutipan = 'dengan nama Allah'; }, /kutipan .* tidak ada di arti 1:1/);
   ditolak('penutup', (p) => { p.latihan[0].soal[3].nyala = '1:4:1'; }, /nyala 1:4:1 tidak ada/);
+});
+
+test('hasil penutup dicocokkan dengan ayat, terjemahan, dan latihannya', () => {
+  const ayat = (p) => p.hasil.ayat;
+  ditolak('penutup', (p) => { ayat(p)[0].tandai = [0, 1, 2, 3]; }, /hasil\.ayat\[0\]: tandai menurut latihannya: 0, 1, 3/);
+  ditolak('penutup', (p) => { p.latihan[0].soal.pop(); p.latihan[0].soal.splice(1, 1); }, /hasil\.ayat\[2\]: tandai menurut latihannya: tidak ada/);
+  ditolak('penutup', (p) => { ayat(p)[1].arti = r.arti['1:2'].arti; }, /arti 1:2 tidak sama dengan terjemahannya/);
+  ditolak('penutup', (p) => { ayat(p)[0].kata.pop(); }, /katanya tidak sama dengan 1:1/);
+  ditolak('penutup', (p) => { ayat(p)[0].lokasi = '1:1:1-4'; }, /harus satu ayat utuh/);
+  ditolak('penutup', (p) => { p.judul = 'a'.repeat(32); }, /batasnya 31/);
+  // Penutup tahap lain dengan jenis latihan lain cukup berkasnya.
+  const buru = salin(berkas['2.3'].latihan[1]);
+  const { ayat: sumber, jawab } = buru.soal[0];
+  const p = {
+    format: 1,
+    tahap: 2,
+    judul: 'al-\'Ashr ayat 1 dan 2',
+    latihan: [buru],
+    hasil: {
+      isi: 'Bagian kuning isim yang kamu temukan.',
+      ayat: sumber.map((a) => ({
+        ...a,
+        tandai: a.kata.flatMap((_, n) => (jawab.includes(`${a.lokasi}:${n + 1}`) ? [n] : [])),
+        arti: r.arti[a.lokasi].arti.replace(/\[\d+\]/g, ''),
+      })),
+    },
+  };
+  assert.deepEqual(periksaPenutup(p, r), []);
 });
 
 test('berburu di ayat', () => {
@@ -185,4 +213,21 @@ test('syarat dibaca dari tabel kata', () => {
   assert.equal(uji('waktu=amr', '7:117:5'), true);
   assert.equal(uji('waktu=amr', '1:1:1'), false);
   assert.equal(uji('jumlah=satu', '106:3:4'), null); // sumber tidak menyebut jumlahnya
+});
+
+test('jalur belajar dicocokkan dengan kurikulum dan berkas pelajaran', () => {
+  const ubah = (f) => {
+    const j = salin(r.jalur);
+    const p = salin(pelajaran);
+    f(j.tahap, p);
+    return periksaJalur(j, p, r).join('\n');
+  };
+  assert.equal(ubah(() => {}), '');
+  assert.match(ubah((t) => { t[0].sesi.pop(); }), /pelajarannya harus 1\.1/);
+  assert.match(ubah((t) => { t[1].sesi.reverse(); }), /pelajarannya harus 2\.1/);
+  assert.match(ubah((t) => { t.splice(1, 1); }), /nomornya harus 2/);
+  assert.match(ubah((t) => { t[1].nama = 'Mengenal huruf'; }), /berbeda dari kurikulum/);
+  assert.match(ubah((t) => { t.length = 1; }), /pelajaran 2\.2 tidak ada di jalur/);
+  assert.match(ubah((_, p) => { p['2.3.json'].latihan = []; }), /2\.3 menutup sesi/);
+  assert.match(ubah((_, p) => { p['2.2.json'].latihan = p['2.3.json'].latihan; }), /latihan 2\.2 tidak akan tampil/);
 });

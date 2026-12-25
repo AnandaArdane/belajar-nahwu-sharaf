@@ -1,0 +1,96 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../data/kemajuan.dart';
+import '../data/pemuat.dart';
+import '../data/sesi.dart';
+import '../komponen/menu_utama.dart';
+import 'beranda.dart';
+import 'jalur.dart';
+import 'sesi.dart';
+
+/// Halaman dengan menu di bawahnya.
+class LayarUtama extends StatefulWidget {
+  const LayarUtama(
+    this.isi, {
+    super.key,
+    required this.kemajuan,
+    required this.jam,
+  });
+
+  final Isi isi;
+  final Kemajuan kemajuan;
+  final DateTime Function() jam;
+
+  @override
+  State<LayarUtama> createState() => _LayarUtamaState();
+}
+
+class _LayarUtamaState extends State<LayarUtama> {
+  // Tanggalnya bisa sudah berganti saat aplikasi dibuka lagi.
+  late final _pantau = AppLifecycleListener(onResume: () => setState(() {}));
+  HalamanUtama _halaman = HalamanUtama.beranda;
+
+  @override
+  void initState() {
+    super.initState();
+    _pantau;
+  }
+
+  @override
+  void dispose() {
+    _pantau.dispose();
+    super.dispose();
+  }
+
+  void _pilih(HalamanUtama halaman) => setState(() => _halaman = halaman);
+
+  void _buka(Sesi sesi) => Navigator.push(
+    context,
+    MaterialPageRoute<void>(
+      builder: (context) => LayarSesi(
+        sesi,
+        surah: widget.isi.surah,
+        tahapLanjut: switch (sesi) {
+          Penutup(:final tahap) => widget.isi.jalur.sesudah(tahap),
+          _ => null,
+        },
+        kemajuan: widget.kemajuan,
+        keluar: () => Navigator.pop(context),
+        selesai: () {
+          // Tahap berikutnya dibuka dari jalur.
+          _pilih(sesi is Penutup ? HalamanUtama.jalur : HalamanUtama.beranda);
+          Navigator.pop(context);
+        },
+      ),
+    ),
+  );
+
+  @override
+  Widget build(BuildContext context) {
+    final LayarUtama(:isi, :kemajuan, :jam) = widget;
+    // Halaman baru didaftarkan di sini. Yang belum ada tidak tampil di menu.
+    final halaman = <HalamanUtama, Widget Function()>{
+      HalamanUtama.beranda: () =>
+          LayarBeranda(isi, kemajuan: kemajuan, hariIni: jam(), buka: _buka),
+      HalamanUtama.jalur: () =>
+          LayarJalur(isi.jalur, kemajuan: kemajuan, buka: _buka),
+    };
+    return PopScope(
+      canPop: _halaman == HalamanUtama.beranda,
+      onPopInvokedWithResult: (keluar, _) {
+        if (!keluar) _pilih(HalamanUtama.beranda);
+      },
+      child: Scaffold(
+        body: ListenableBuilder(
+          listenable: kemajuan,
+          builder: (context, _) => halaman[_halaman]!(),
+        ),
+        bottomNavigationBar: MenuUtama(
+          halaman: halaman.keys,
+          dipilih: _halaman,
+          pilih: _pilih,
+        ),
+      ),
+    );
+  }
+}

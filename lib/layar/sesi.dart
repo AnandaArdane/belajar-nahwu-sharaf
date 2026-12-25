@@ -1,28 +1,43 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../data/kemajuan.dart';
+import '../data/menyala.dart';
 import '../data/pelajaran.dart';
 import '../data/sesi.dart';
 import 'cek_paham.dart';
 import 'latihan.dart';
 import 'penjelasan.dart';
 import 'ringkasan.dart';
+import 'selesai.dart';
+import 'tahap_selesai.dart';
 
 /// Menjalankan satu sesi: penjelasan dan cek paham setiap pelajarannya, lalu
-/// ringkasan, lalu latihan.
+/// ringkasan, latihan, dan hasilnya. Penutup tahap langsung ke latihannya.
 class LayarSesi extends StatefulWidget {
   const LayarSesi(
     this.sesi, {
     super.key,
+    required this.surah,
+    this.tahapLanjut,
     required this.kemajuan,
     required this.keluar,
+    required this.selesai,
   });
 
   final Sesi sesi;
+
+  /// Surah di Beranda, untuk kata yang dinyalakan sesi ini.
+  final List<SurahMenyala> surah;
+
+  /// Nomor tahap setelah [Penutup]. Kosong kalau tidak ada.
+  final int? tahapLanjut;
   final Kemajuan kemajuan;
 
-  /// Dipanggil dari tombol silang, dan setelah bagian terakhir selesai.
+  /// Dipanggil dari tombol silang, sebelum sesinya selesai.
   final VoidCallback keluar;
+
+  /// Dipanggil setelah bagian terakhir selesai.
+  final VoidCallback selesai;
 
   @override
   State<LayarSesi> createState() => _LayarSesiState();
@@ -54,13 +69,21 @@ class _Latihan extends _Bagian {
   const _Latihan();
 }
 
+class _Selesai extends _Bagian {
+  const _Selesai();
+}
+
 class _LayarSesiState extends State<LayarSesi> {
   late final List<_Bagian> _bagian = [
     for (final p in widget.sesi.pelajaran) ...[_Penjelasan(p), _Cek(p)],
     if (widget.sesi.ringkasan case final isi?) _Ringkasan(isi),
     if (widget.sesi.latihan.isNotEmpty) const _Latihan(),
+    const _Selesai(),
   ];
   late int _ke = _mulai();
+
+  /// Sesi yang diulang tidak menyalakan kata baru.
+  late final bool _pertama = !widget.sesi.sudahSelesai(widget.kemajuan);
 
   /// Bagian pertama yang belum selesai. Sesi yang sudah selesai diulang dari
   /// awal.
@@ -71,14 +94,13 @@ class _LayarSesiState extends State<LayarSesi> {
       (b) => switch (b) {
         _Penjelasan(:final pelajaran) => !kemajuan.sudahLulus(pelajaran.id),
         _Cek() => false,
-        _Ringkasan() || _Latihan() => true,
+        _Ringkasan() || _Latihan() || _Selesai() => true,
       },
     );
     return ke < 0 ? 0 : ke;
   }
 
-  void _buka(int ke) =>
-      ke < _bagian.length ? setState(() => _ke = ke) : widget.keluar();
+  void _buka(int ke) => setState(() => _ke = ke);
 
   void _lanjut() => _buka(_ke + 1);
 
@@ -90,16 +112,24 @@ class _LayarSesiState extends State<LayarSesi> {
     },
     _Ringkasan() => 'Lihat ringkasan',
     _Latihan() => 'Mulai latihan',
-    _Cek() || null => 'Selesai',
+    _Selesai() => 'Selesai',
+    _Cek() || null => 'Lanjut',
   };
+
+  @override
+  void initState() {
+    super.initState();
+    // Dibaca sekarang, sebelum sesinya tercatat selesai.
+    _pertama;
+  }
 
   @override
   Widget build(BuildContext context) {
     final LayarSesi(:sesi, :kemajuan, :keluar) = widget;
     final letak = (
       ke: _ke + 1,
-      // Latihan punya hitungannya sendiri.
-      dari: _bagian.where((b) => b is! _Latihan).length,
+      // Latihan punya hitungannya sendiri, dan hasil bukan bagian belajar.
+      dari: _bagian.where((b) => b is! _Latihan && b is! _Selesai).length,
     );
     return KeyedSubtree(
       key: ValueKey(_ke),
@@ -131,10 +161,23 @@ class _LayarSesiState extends State<LayarSesi> {
         _Latihan() => LayarLatihan(
           sesi.latihan,
           keluar: keluar,
+          teksAkhir: sesi is Penutup ? 'Lihat hasilnya' : null,
           selesai: (keliru) {
             kemajuan.catatLatihan(sesi.idLatihan, keliru);
             _lanjut();
           },
+        ),
+        _Selesai() when sesi is Penutup => LayarTahapSelesai(
+          sesi,
+          lanjut: widget.tahapLanjut,
+          selesai: widget.selesai,
+        ),
+        _Selesai() => LayarSelesai.dari(
+          widget.surah,
+          sesi: sesi,
+          kemajuan: kemajuan,
+          pertama: _pertama,
+          selesai: widget.selesai,
         ),
       },
     );

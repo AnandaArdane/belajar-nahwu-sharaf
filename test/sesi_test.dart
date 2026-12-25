@@ -1,14 +1,16 @@
+import 'package:belajar_nahwu_sharaf/data/jalur.dart';
 import 'package:belajar_nahwu_sharaf/data/kemajuan.dart';
 import 'package:belajar_nahwu_sharaf/data/pelajaran.dart';
 import 'package:belajar_nahwu_sharaf/data/pemuat.dart';
-import 'package:belajar_nahwu_sharaf/data/sesi.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kartu.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kepala_latihan.dart';
 import 'package:belajar_nahwu_sharaf/komponen/teks_arab.dart';
 import 'package:belajar_nahwu_sharaf/komponen/tooltip_istilah.dart';
-import 'package:belajar_nahwu_sharaf/latihan/latihan.dart';
 import 'package:belajar_nahwu_sharaf/layar/beranda.dart';
+import 'package:belajar_nahwu_sharaf/layar/jalur.dart';
 import 'package:belajar_nahwu_sharaf/layar/ringkasan.dart';
+import 'package:belajar_nahwu_sharaf/layar/selesai.dart';
+import 'package:belajar_nahwu_sharaf/layar/sesi.dart';
 import 'package:belajar_nahwu_sharaf/main.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -27,14 +29,17 @@ void main() {
 
   final pemuat = Pemuat(rootBundle);
 
-  Future<List<Sesi>> baca(WidgetTester tester) async =>
-      (await tester.runAsync(pemuat.sesi))!;
+  // Hari Rabu, supaya gambar pekan ininya tetap.
+  DateTime jam() => DateTime(2026, 12, 23, 9);
+
+  Future<Isi> baca(WidgetTester tester) async =>
+      (await tester.runAsync(pemuat.isi))!;
 
   /// Membuka aplikasi seperti baru dijalankan: kemajuannya dibaca lagi dari
   /// simpanan.
   Future<Kemajuan> bukaAplikasi(
     WidgetTester tester,
-    List<Sesi> sesi, {
+    Isi isi, {
     Size ukuran = const Size(390, 844),
     double skala = 1,
   }) async {
@@ -43,8 +48,10 @@ void main() {
     tester.platformDispatcher.textScaleFactorTestValue = skala;
     addTearDown(tester.view.reset);
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
-    final kemajuan = await Kemajuan.buka();
-    await tester.pumpWidget(BelajarApp(sesi, kemajuan, key: UniqueKey()));
+    final kemajuan = await Kemajuan.buka(null, jam);
+    await tester.pumpWidget(
+      BelajarApp(isi, kemajuan, jam: jam, key: UniqueKey()),
+    );
     await tester.pumpAndSettle();
     return kemajuan;
   }
@@ -79,9 +86,9 @@ void main() {
   );
 
   testWidgets('pelajaran 2.2 dan 2.3 dari awal sampai selesai', (tester) async {
-    final sesi = await baca(tester);
-    final kemajuan = await bukaAplikasi(tester, sesi);
-    final [al, tanwin] = sesi.first.pelajaran;
+    final isi = await baca(tester);
+    final kemajuan = await bukaAplikasi(tester, isi);
+    final [al, tanwin] = isi.jalur.sesi.first.pelajaran;
     expect((al.id, tanwin.id), ('2.2', '2.3'));
 
     await tombol(tester, 'Mulai sesi');
@@ -129,26 +136,70 @@ void main() {
     expect(kemajuan.pelajaran('2.3').latihan, isNull);
     await tombol(tester, 'Lanjut');
 
+    // Lima kata di al-Fatihah berawalan ال dan artinya belum diajarkan.
+    expect(find.byType(LayarSelesai), findsOneWidget);
+    expect(find.textContaining('5 kata baru'), findsOneWidget);
+    expect(find.text('5 dari 29 kata di al-Fatihah'), findsOneWidget);
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('gambar/selesai.png'),
+    );
+    await tombol(tester, 'Selesai');
+
     expect(find.byType(LayarBeranda), findsOneWidget);
     expect(kemajuan.pelajaran('2.3').latihan, isNotNull);
     expect(kemajuan.pelajaran('2.3').keliru, {'ketuk-1'});
     // Selesainya masih tercatat setelah aplikasi dibuka lagi.
-    await bukaAplikasi(tester, sesi);
+    await bukaAplikasi(tester, isi);
     expect(find.text('Selesai'), findsOneWidget);
     await tombol(tester, 'Ulangi sesi');
     expect(find.text(al.langkah.first.judul), findsOneWidget);
   });
 
+  testWidgets('sesi yang diulang tidak menyalakan kata baru', (tester) async {
+    final isi = await baca(tester);
+    final kemajuan = await bukaAplikasi(tester, isi);
+    final sesi = isi.jalur.sesi.first;
+    for (final p in sesi.pelajaran) {
+      await kemajuan.catatLulus(p.id);
+    }
+    final layar = LayarSelesai.dari(
+      isi.surah,
+      sesi: sesi,
+      kemajuan: kemajuan,
+      pertama: false,
+      selesai: () {},
+    );
+    expect(layar.baru, isEmpty);
+    expect(layar.menyala, hasLength(5));
+    await tester.pumpWidget(MaterialApp(home: layar));
+    expect(find.textContaining('Sesi hari ini'), findsOneWidget);
+  });
+
+  testWidgets('dibuka dari jalur, lalu kembali ke jalur', (tester) async {
+    final isi = await baca(tester);
+    await bukaAplikasi(tester, isi);
+    await ketuk(tester, find.text('Jalur'));
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('gambar/jalur.png'),
+    );
+    await ketuk(tester, find.text('Tanda isim: ال dan tanwin'));
+    expect(find.byType(LayarSesi), findsOneWidget);
+    await ketuk(tester, find.bySemanticsLabel('Keluar dari pelajaran'));
+    expect(find.byType(LayarJalur), findsOneWidget);
+  });
+
   testWidgets('dilanjutkan dari bagian yang belum selesai', (tester) async {
-    final sesi = await baca(tester);
-    final [al, tanwin] = sesi.first.pelajaran;
-    await bukaAplikasi(tester, sesi);
+    final isi = await baca(tester);
+    final [al, tanwin] = isi.jalur.sesi.first.pelajaran;
+    await bukaAplikasi(tester, isi);
     await tombol(tester, 'Mulai sesi');
     await tombol(tester, 'Langsung cek');
     await luluskan(tester, al);
 
     // Ditutup sebelum tombol lanjut diketuk.
-    await bukaAplikasi(tester, sesi);
+    await bukaAplikasi(tester, isi);
     await tombol(tester, 'Lanjutkan sesi');
     expect(find.text(tanwin.langkah.first.judul), findsOneWidget);
     await tombol(tester, 'Langsung cek');
@@ -157,7 +208,7 @@ void main() {
     await tombol(tester, 'Langsung cek');
     await luluskan(tester, tanwin);
 
-    await bukaAplikasi(tester, sesi);
+    await bukaAplikasi(tester, isi);
     await tombol(tester, 'Lanjutkan sesi');
     expect(find.byType(LayarRingkasan), findsOneWidget);
     await tombol(tester, 'Baca lagi');
@@ -200,16 +251,28 @@ void main() {
 
   // Teks yang tidak muat akan melempar galat dan menggagalkan tes.
   testWidgets('beranda dan ringkasan muat di layar kecil', (tester) async {
-    final semua = await baca(tester);
+    final isi = await baca(tester);
     final kemajuan = await Kemajuan.buka();
-    for (final p in semua.expand((s) => s.pelajaran)) {
+    for (final p in isi.jalur.sesi.expand((s) => s.pelajaran)) {
       await kemajuan.catatLulus(p.id);
     }
-    for (final sesi in semua) {
+    for (final sesi in isi.jalur.sesi) {
       for (final skala in [1.0, 1.5, 2.0]) {
         await bukaAplikasi(
           tester,
-          [sesi],
+          (
+            jalur: Jalur([
+              for (final t in isi.jalur.tahap)
+                TahapJalur(
+                  nomor: t.nomor,
+                  nama: t.nama,
+                  isi: t.isi,
+                  jenis: t.jenis,
+                  sesi: [...t.sesi.where((s) => s.sesi == sesi)],
+                ),
+            ]),
+            surah: isi.surah,
+          ),
           ukuran: const Size(320, 568),
           skala: skala,
         );
@@ -221,24 +284,6 @@ void main() {
     }
   });
 
-  test(
-    'pelajaran tanpa latihan digabung dengan pelajaran sesudahnya',
-    () async {
-      final contoh = await pemuat.pelajaran('2.2');
-      const latihan = [_LatihanKosong()];
-      final sesi = susunSesi([
-        (contoh, const []),
-        (contoh, latihan),
-        (contoh, latihan),
-        (contoh, const []),
-      ]);
-      expect(
-        [for (final s in sesi) (s.pelajaran.length, s.latihan.length)],
-        [(2, 1), (1, 1), (1, 0)],
-      );
-    },
-  );
-
   test('id pelajaran diurutkan menurut kurikulum', () {
     expect(['2.1', '1.10', '1.2', '1.1']..sort(bandingkanPelajaran), [
       '1.1',
@@ -247,14 +292,4 @@ void main() {
       '2.1',
     ]);
   });
-}
-
-class _LatihanKosong extends Latihan {
-  const _LatihanKosong();
-
-  @override
-  List<String> get idSoal => const [];
-
-  @override
-  Widget tampilkan(int soal, Giliran giliran) => const SizedBox();
 }

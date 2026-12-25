@@ -47,6 +47,23 @@ void main() {
     expect(await isi('kemajuan'), teks);
   });
 
+  test('hari belajar dicatat menurut tanggal di ponsel', () async {
+    var jam = DateTime(2026, 12, 25, 23, 50);
+    final awal = await Kemajuan.buka(null, () => jam);
+    await awal.catatLulus('2.2');
+    jam = DateTime(2026, 12, 27, 0, 10);
+    await awal.catatLatihan('2.3', {});
+
+    final lagi = await Kemajuan.buka();
+    expect(
+      [
+        for (var h = 24; h <= 27; h++)
+          lagi.belajarPada(DateTime(2026, 12, h, 12)),
+      ],
+      [false, true, false, true],
+    );
+  });
+
   test('latihan yang diulang menyimpan hasil terakhir', () async {
     final kemajuan = await Kemajuan.buka();
     await kemajuan.catatLatihan('2.2', {'ketuk-1'});
