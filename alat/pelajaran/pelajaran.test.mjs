@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { periksaKurikulum, periksaMateri, periksaPelajaran, periksaPenutup, periksaSemua } from './periksa.mjs';
+import { Konteks } from './konteks.mjs';
+import { LATIHAN, periksaBabak } from './soal.mjs';
 import { bacaFolder, bacaJson, bacaRujukan, penuhi } from './rujukan.mjs';
 
 const r = bacaRujukan();
@@ -93,7 +95,14 @@ test('kunci jawaban dicocokkan dengan data', () => {
 
 test('berburu di ayat', () => {
   ditolak('2.3', (p) => { p.latihan[1].syarat = ['al', 'jenis=huruf']; }, /jenis kata yang sama/, { ...r, syarat: semuaSyarat });
-  ditolak('2.3', (p) => { p.latihan[1].syarat = ['jenis=huruf']; }, /berburu huruf belum ada desainnya/, { ...r, syarat: semuaSyarat });
+  ditolak('2.3', (p) => { p.latihan[1].syarat = ['jenis=huruf']; }, /وَٱلْعَصْرِ \(103:1:1\) memuat huruf yang menempel/, { ...r, syarat: semuaSyarat });
+  const tanpaJenis = salin(semuaSyarat);
+  delete tanpaJenis.syarat.al.berarti;
+  ditolak('2.3', (p) => { p.latihan[1].syarat = ['al']; }, /belum punya `berarti`/, { ...r, syarat: tanpaJenis });
+  // Papan BuruHuruf di desain bisa ditulis dengan format ini, mulai pelajaran 4.3.
+  const huruf = new Konteks(r, '4.3');
+  periksaBabak(huruf, bacaJson('test/data/latihan/buru-huruf-desain.json').latihan[0], 'buru', LATIHAN);
+  assert.deepEqual(huruf.masalah, []);
   const arti = (nilai) => (p) => { p.latihan[1].soal[0].arti = nilai; };
   ditolak('2.3', arti({ ayat: '1:6', teks: 'Tunjukilah kami jalan yang lurus,' }), /bukan arti ayat di soal ini/);
   ditolak('2.3', arti({ ayat: '103:1', teks: 'Demi waktu' }), /tidak sama dengan terjemahannya/);

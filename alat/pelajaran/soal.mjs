@@ -173,21 +173,24 @@ function ketukTanda(c, b, di) {
   };
 }
 
-// Jenis kata yang sudah punya warna dan bentuk kartu di desain Buru.
-const JENIS_BURU = ['isim', 'fiil'];
-
 function buru(c, b, di) {
   c.bidang(b, di, ['jenis', 'judul', 'syarat', 'soal']);
   const syarat = syaratLatihan(c, b, di);
   const jenis = new Set(syarat.map((x) => c.r.syarat.syarat[x].berarti));
   if (jenis.size > 1) c.catat(di, 'semua syaratnya harus berarti jenis kata yang sama');
-  for (const j of jenis) if (!JENIS_BURU.includes(j)) c.catat(di, `berburu ${j ?? 'tanpa jenis kata'} belum ada desainnya`);
+  if (jenis.has(undefined)) c.catat(di, 'syaratnya belum punya `berarti` di syarat.json');
   return (s, d) => {
     if (!c.bidang(s, d, ['id', 'ayat', 'petunjuk', 'jawab', 'umpan', 'alasan'], ['arti'])) return;
     c.teks(s.petunjuk, `${d}.petunjuk`, { maks: BATAS.umpan });
     c.teks(s.alasan, `${d}.alasan`, { maks: BATAS.umpan });
     const ayat = c.ayat(s.ayat, `${d}.ayat`);
     if (!ayat.size || !c.daftar(s.jawab, `${d}.jawab`)) return;
+    // Satu ubin tidak boleh berisi huruf dan kata lain sekaligus.
+    if (jenis.has('huruf')) {
+      for (const k of ayat.values()) {
+        if (k.jenis !== 'huruf' && c.r.diawaliHuruf.has(k.lokasi)) c.catat(d, `${k.teks} (${k.lokasi}) memuat huruf yang menempel, pakai ayat lain`);
+      }
+    }
     const sasaran = [...ayat.values()].filter((k) => syarat.map((x) => c.uji(x, k, d)).includes(true));
     if (JSON.stringify(sasaran.map((k) => k.lokasi)) !== JSON.stringify(s.jawab)) {
       c.catat(d, `jawabannya menurut data: ${sasaran.map((k) => k.lokasi).join(', ') || 'tidak ada'}`);

@@ -44,6 +44,12 @@ export function bacaRujukan() {
   return {
     kata: petaKata,
     kelas,
+    // Kata yang diawali huruf seperti بِـ atau وَ. ال tidak dihitung.
+    diawaliHuruf: new Set(
+      potongan
+        .filter((p) => p.peran === 'awalan' && p.jenis === 'huruf' && p.kelas !== 'DET')
+        .map((p) => p.lokasi.split(':').slice(0, 3).join(':')),
+    ),
     kosakata,
     kurikulum,
     urutan: new Map(kurikulum.pelajaran.map((p, i) => [p.id, i])),

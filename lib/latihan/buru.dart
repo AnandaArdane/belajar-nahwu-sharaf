@@ -33,13 +33,18 @@ class LatihanBuru extends Latihan {
       _SoalBuru(judul: judul, gaya: _gaya, soal: _soal[soal], giliran: giliran);
 }
 
-/// Tampilan kata menurut jenis yang diburu. Jenis lain menunggu desainnya.
+const _lengkungBiasa = 18.0;
+const _bentukBiasa = RoundedRectangleBorder(
+  borderRadius: BorderRadius.all(Radius.circular(_lengkungBiasa)),
+);
+
+/// Tampilan kata menurut jenis yang diburu.
 const _gayaBuru = {
   JenisKartu.isim: _GayaBuru(
     kena: Warna.isim,
     tulisanKena: Warna.latar,
     titik: Warna.isimTanda,
-    lengkung: 18,
+    bentuk: _bentukBiasa,
     // Harakat rangkap lebih jelas di Baloo, dan tanwin termasuk yang diburu.
     huruf: HurufArab.balooBhaijaan,
     ukuran: 32,
@@ -49,10 +54,27 @@ const _gayaBuru = {
     kena: Warna.fiil,
     tulisanKena: Warna.tinta,
     titik: Warna.fiilTanda,
-    lengkung: 44,
+    bentuk: RoundedRectangleBorder(
+      borderRadius: BorderRadius.all(Radius.circular(44)),
+    ),
     huruf: HurufArab.readexPro,
     ukuran: 29,
     tebal: FontWeight.w500,
+  ),
+  JenisKartu.huruf: _GayaBuru(
+    kena: Warna.huruf,
+    tulisanKena: Warna.tinta,
+    titik: Warna.hurufTanda,
+    // Segi enam, dengan ujung di kiri dan kanan.
+    bentuk: BeveledRectangleBorder(
+      borderRadius: BorderRadius.all(Radius.elliptical(24, 44)),
+    ),
+    huruf: HurufArab.readexPro,
+    ukuran: 29,
+    tebal: FontWeight.w500,
+    // Supaya kata pendek muat di segi enam. Berlaku untuk semua kata, jadi
+    // lebarnya tidak membocorkan jawaban.
+    lebarTerkecil: 96,
   ),
 };
 
@@ -61,10 +83,11 @@ class _GayaBuru {
     required this.kena,
     required this.tulisanKena,
     required this.titik,
-    required this.lengkung,
+    required this.bentuk,
     required this.huruf,
     required this.ukuran,
     required this.tebal,
+    this.lebarTerkecil = 0,
   });
 
   /// Latar kata yang benar, dan isi titik yang sudah ditemukan.
@@ -74,11 +97,12 @@ class _GayaBuru {
   /// Garis titik hitungan di samping judul.
   final Color titik;
 
-  /// Sudut kata yang benar.
-  final double lengkung;
+  /// Bentuk kata yang benar.
+  final OutlinedBorder bentuk;
   final HurufArab huruf;
   final double ukuran;
   final FontWeight tebal;
+  final double lebarTerkecil;
 }
 
 class _Soal {
@@ -272,25 +296,28 @@ class _Kata extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final (latar, tulisan, lengkung) = switch (hasil) {
-      null => (Warna.lembut, Warna.tinta, 18.0),
-      true => (gaya.kena, gaya.tulisanKena, gaya.lengkung),
-      false => (Warna.latar, Warna.tinta, 18.0),
+    final (latar, tulisan, bentuk) = switch (hasil) {
+      null => (Warna.lembut, Warna.tinta, _bentukBiasa),
+      true => (gaya.kena, gaya.tulisanKena, gaya.bentuk),
+      false => (Warna.latar, Warna.tinta, _bentukBiasa),
     };
     return Semantics(
       button: true,
       enabled: ketuk != null,
       selected: hasil != null,
       child: CustomPaint(
-        foregroundPainter: hasil == false ? _GarisPutus(lengkung) : null,
+        foregroundPainter: hasil == false ? const _GarisPutus() : null,
         child: Material(
           color: latar,
-          borderRadius: BorderRadius.circular(lengkung),
+          shape: bentuk,
           clipBehavior: Clip.antiAlias,
           child: InkWell(
             onTap: ketuk,
             child: ConstrainedBox(
-              constraints: const BoxConstraints(minHeight: 88),
+              constraints: BoxConstraints(
+                minWidth: gaya.lebarTerkecil,
+                minHeight: 88,
+              ),
               child: Padding(
                 padding: const EdgeInsets.fromLTRB(17, 3, 17, 5),
                 child: Center(
@@ -320,11 +347,9 @@ class _Kata extends StatelessWidget {
 
 /// Sama dengan `border: 3px dashed` di desain, untuk kata yang keliru.
 class _GarisPutus extends CustomPainter {
-  const _GarisPutus(this.lengkung);
+  const _GarisPutus();
 
   static const _tebal = 3.0;
-
-  final double lengkung;
 
   @override
   void paint(Canvas canvas, Size size) {
@@ -332,24 +357,31 @@ class _GarisPutus extends CustomPainter {
       ..color = Warna.garisPudar
       ..style = PaintingStyle.stroke
       ..strokeWidth = _tebal;
+    final kotak = (Offset.zero & size).deflate(_tebal / 2);
+    const jari = Radius.circular(_lengkungBiasa - _tebal / 2);
+    // Dimulai dari ujung kiri sisi atas dan searah jarum jam, seperti peramban.
     final tepi = Path()
-      ..addRRect(
-        RRect.fromRectAndRadius(
-          (Offset.zero & size).deflate(_tebal / 2),
-          Radius.circular(lengkung - _tebal / 2),
-        ),
-      );
+      ..moveTo(kotak.left + jari.x, kotak.top)
+      ..lineTo(kotak.right - jari.x, kotak.top)
+      ..arcToPoint(Offset(kotak.right, kotak.top + jari.y), radius: jari)
+      ..lineTo(kotak.right, kotak.bottom - jari.y)
+      ..arcToPoint(Offset(kotak.right - jari.x, kotak.bottom), radius: jari)
+      ..lineTo(kotak.left + jari.x, kotak.bottom)
+      ..arcToPoint(Offset(kotak.left, kotak.bottom - jari.y), radius: jari)
+      ..lineTo(kotak.left, kotak.top + jari.y)
+      ..arcToPoint(Offset(kotak.left + jari.x, kotak.top), radius: jari)
+      ..close();
     for (final garis in tepi.computeMetrics()) {
-      // Panjang garis dan jaraknya dibulatkan supaya ujungnya bertemu.
-      final jumlah = (garis.length / (_tebal * 3)).round();
-      final langkah = garis.length / jumlah;
-      for (var i = 0; i < jumlah; i++) {
-        final awal = i * langkah;
-        canvas.drawPath(garis.extractPath(awal, awal + langkah * 2 / 3), kuas);
+      // Panjang garisnya tetap. Jaraknya disesuaikan supaya ujungnya bertemu.
+      const panjang = _tebal * 2;
+      final langkah =
+          garis.length / (garis.length / (panjang + _tebal)).round();
+      for (var awal = 0.0; awal < garis.length - 1; awal += langkah) {
+        canvas.drawPath(garis.extractPath(awal, awal + panjang), kuas);
       }
     }
   }
 
   @override
-  bool shouldRepaint(_GarisPutus lama) => lengkung != lama.lengkung;
+  bool shouldRepaint(_GarisPutus lama) => false;
 }

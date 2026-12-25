@@ -36,7 +36,7 @@ Jenis yang belum terdaftar ditolak saat berkasnya dibaca.
 ## Berburu di ayat
 
 - Soal selesai setelah semua kata di `jawab` ditemukan. Mengetuk kata lain tidak menghentikan soal, tetapi soalnya terhitung keliru dan diulang.
-- Warna, bentuk, dan font katanya mengikuti `berarti` dari `syarat` di `data/materi/syarat.json`. Yang sudah ada desainnya baru isim dan fi'il, jadi `buru` dengan syarat huruf ditolak oleh pemeriksa dan aplikasi.
+- Warna, bentuk, dan font katanya mengikuti `berarti` dari `syarat` di `data/materi/syarat.json`. Untuk huruf, pemeriksa menolak ayat yang memuat huruf menempel, misalnya بِٱلْقَلَمِ, karena satu ubin jadi punya dua jawaban.
 - `arti` di soal boleh dikosongkan. Kalau diisi, teksnya harus sama dengan `data/arti/arti-ayat.json` tanpa nomor catatan kakinya.
 
 ## Mencobanya di ponsel
@@ -45,4 +45,4 @@ Jenis yang belum terdaftar ditolak saat berkasnya dibaca.
 flutter run -t test/uji_latihan.dart --dart-define=berkas=$(base64 -w0 alat/pelajaran/uji/tahap-1.json)
 ```
 
-`test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, LatBuru, JLatBuru, Buru, dan JawabBuru. Isinya disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.
+`test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, dan semua papan berburu di ayat. Isinya disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.

@@ -921,6 +921,33 @@
    "title": "Kalau keliru",
    "is_interactive": true,
    "page": "kartu"
+  },
+  "BuruHuruf.dc.html": {
+   "x": 3290,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Tahap 4. Berburu huruf",
+   "is_interactive": true,
+   "page": "nanti"
+  },
+  "JawabBuruHuruf.dc.html": {
+   "x": 3290,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Sesudah dijawab",
+   "is_interactive": true,
+   "page": "nanti"
+  },
+  "BuruHurufKeliru.dc.html": {
+   "x": 3760,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Berburu huruf, salah ketuk",
+   "is_interactive": true,
+   "page": "nanti"
   }
  },
  "order": [
@@ -1023,7 +1050,10 @@
   "HurufJelas2.dc.html",
   "HurufJelas3.dc.html",
   "CekHuruf.dc.html",
-  "CekHurufSalah.dc.html"
+  "CekHurufSalah.dc.html",
+  "BuruHuruf.dc.html",
+  "JawabBuruHuruf.dc.html",
+  "BuruHurufKeliru.dc.html"
  ],
  "notes": {
   "t1": {
@@ -1107,7 +1137,7 @@
    "y": -260,
    "text": "Terbuka setelah materinya diajarkan",
    "kind": "title1",
-   "maxW": 2740,
+   "maxW": 4150,
    "page": "nanti"
   },
   "n2": {
@@ -1115,7 +1145,7 @@
    "y": 940,
    "text": "Sesudah dijawab",
    "kind": "title1",
-   "maxW": 2740,
+   "maxW": 4150,
    "page": "nanti"
   },
   "l1": {

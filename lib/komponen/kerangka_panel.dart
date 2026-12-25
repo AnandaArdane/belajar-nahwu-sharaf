@@ -119,7 +119,9 @@ class PanelPetunjuk extends StatelessWidget {
       ),
       child: Container(
         constraints: const BoxConstraints(minHeight: 74),
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+        // Tinggi baris Flutter dibulatkan, jadi teks satu baris jatuh tepat di
+        // setengah piksel dan turun 1 px dari desain kalau atas-bawahnya sama.
+        padding: const EdgeInsets.fromLTRB(16, 13.75, 16, 14.25),
         alignment: Alignment.center,
         decoration: BoxDecoration(
           color: Warna.lembut,
