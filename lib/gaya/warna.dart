@@ -77,4 +77,10 @@ enum JenisKartu {
   /// Bagian kata yang menjadi tanda. Di kartu fi'il dan huruf hanya terbaca di
   /// atas [panel], tidak langsung di atas [latar].
   final Color tanda;
+
+  /// Kartu berwarna terang dengan tulisan gelap.
+  bool get terang => tulisan == Warna.tinta;
+
+  /// Tulisan pendukung di atas [latar] atau [panel].
+  Color get redup => terang ? tulisan : Warna.terangRedup;
 }

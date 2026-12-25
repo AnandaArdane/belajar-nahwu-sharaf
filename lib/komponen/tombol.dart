@@ -102,6 +102,29 @@ class TombolIkon extends StatelessWidget {
   }
 }
 
+/// Tombol silang tanpa garis tepi, untuk keluar atau menutup.
+class TombolSilang extends StatelessWidget {
+  const TombolSilang({super.key, required this.nama, required this.ketuk});
+
+  final String nama;
+  final VoidCallback ketuk;
+
+  @override
+  Widget build(BuildContext context) {
+    return TextButton(
+      onPressed: ketuk,
+      style: _gayaDasar(GayaTombol.garis).copyWith(
+        backgroundColor: const WidgetStatePropertyAll(Colors.transparent),
+        side: const WidgetStatePropertyAll(BorderSide.none),
+        fixedSize: const WidgetStatePropertyAll(Size.square(48)),
+        minimumSize: const WidgetStatePropertyAll(Size.square(48)),
+        padding: const WidgetStatePropertyAll(EdgeInsets.zero),
+      ),
+      child: Semantics(label: nama, child: const Ikon(GambarIkon.silang)),
+    );
+  }
+}
+
 /// Tulisan bergaris bawah yang bisa diketuk, misalnya "Baca lagi" di atas layar.
 class TombolTeks extends StatelessWidget {
   const TombolTeks(this.teks, {super.key, required this.ketuk});

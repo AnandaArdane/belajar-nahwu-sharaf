@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "id": "uji-huruf",
+  "judul": "Huruf, kata kecil penghubung",
+  "warna": "huruf",
+  "langkah": [
+    {
+      "judul": "Huruf, kata kecil penghubung",
+      "isi": "{huruf|Huruf} di sini berarti kata tugas, bukan huruf hijaiyah. Contohnya فِى, artinya “di”.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "2:30:7-8", "teks": "فِى ٱلْأَرْضِ", "bagian": ["فِى", " ٱلْأَرْضِ"], "tandai": [0]}}
+    },
+    {
+      "judul": "Artinya butuh kata lain",
+      "isi": "{huruf|Huruf} baru lengkap artinya bersama kata sesudahnya. Ia tidak punya tanda {isim|isim} atau tanda {fiil|fi'il}.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "dari jin", "kata": {"lokasi": "114:6:1-2", "teks": "مِنَ ٱلْجِنَّةِ", "bagian": ["مِنَ", " ٱلْجِنَّةِ"], "tandai": [0]}},
+          {"label": "kepada Fir'aun", "kata": {"lokasi": "79:17:2-3", "teks": "إِلَىٰ فِرْعَوْنَ", "bagian": ["إِلَىٰ", " فِرْعَوْنَ"], "tandai": [0]}},
+          {"label": "tidak beranak", "kata": {"lokasi": "112:3:1-2", "teks": "لَمْ يَلِدْ", "bagian": ["لَمْ", " يَلِدْ"], "tandai": [0]}}
+        ]
+      }
+    },
+    {
+      "judul": "Pendek belum tentu huruf",
+      "isi": "مِنْ berarti “dari” dan termasuk {huruf|huruf}. مَنْ berarti “siapa” dan termasuk {isim|isim}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "Huruf", "kata": {"lokasi": "2:74:30", "teks": "مِنْ", "bagian": ["مِنْ"], "tandai": [0]}},
+          {"label": "Isim", "kata": {"lokasi": "2:62:8", "teks": "مَنْ"}}
+        ]
+      }
+    }
+  ]
+}

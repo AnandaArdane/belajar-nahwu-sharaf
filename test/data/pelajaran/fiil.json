@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "id": "uji-fiil",
+  "judul": "Tanda fi'il",
+  "warna": "fiil",
+  "langkah": [
+    {
+      "judul": "Tanda pertama: سَـ",
+      "isi": "Kata yang diawali سَـ dengan arti “akan” pasti {fiil|fi'il}. Lihat huruf yang berwarna.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "111:3:1", "teks": "سَيَصْلَىٰ", "bagian": ["سَ", "يَصْلَىٰ"], "tandai": [0]}}
+    },
+    {
+      "judul": "Tiga tanda lainnya",
+      "isi": "Kata setelah قَدْ dan سَوْفَ adalah {fiil|fi'il}. Kata yang berakhiran ta' sukun juga {fiil|fi'il}.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"kata": {"lokasi": "91:9:1-2", "teks": "قَدْ أَفْلَحَ", "bagian": ["قَدْ", " أَفْلَحَ"], "tandai": [0]}},
+          {"kata": {"lokasi": "102:3:2-3", "teks": "سَوْفَ تَعْلَمُونَ", "bagian": ["سَوْفَ", " تَعْلَمُونَ"], "tandai": [0]}},
+          {"kata": {"lokasi": "111:1:1", "teks": "تَبَّتْ", "bagian": ["تَبَّ", "تْ"], "tandai": [1]}}
+        ]
+      }
+    },
+    {
+      "judul": "Awas yang mirip",
+      "isi": "Pada سَلَـٰمٌ, huruf sin adalah huruf asli katanya, bukan سَـ yang berarti “akan”.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "Fi'il", "kata": {"lokasi": "111:3:1", "teks": "سَيَصْلَىٰ", "bagian": ["سَ", "يَصْلَىٰ"], "tandai": [0]}},
+          {"label": "Bukan fi'il", "kata": {"lokasi": "6:54:7", "teks": "سَلَـٰمٌ"}}
+        ]
+      }
+    }
+  ]
+}

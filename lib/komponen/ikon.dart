@@ -7,6 +7,10 @@ enum GambarIkon {
   ]),
   panahKiri([
     [Offset(15, 5), Offset(8, 12), Offset(15, 19)],
+  ]),
+  silang([
+    [Offset(6, 6), Offset(18, 18)],
+    [Offset(18, 6), Offset(6, 18)],
   ]);
 
   const GambarIkon(this.garis);
