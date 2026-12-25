@@ -18,3 +18,10 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  fonts:
+    - family: Readex Pro
+      fonts:
+        - asset: aset/font/ReadexPro.ttf
+    - family: Baloo Bhaijaan 2
+      fonts:
+        - asset: aset/font/BalooBhaijaan2.ttf
