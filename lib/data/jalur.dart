@@ -126,8 +126,8 @@ class Jalur {
     return tahap.firstWhere((t) => t.sesi.any((s) => s.sesi == sekarang));
   }
 
-  /// Sesi terbuka setelah semua cek paham dan penutup sebelumnya lulus. Sesi yang berkasnya
-  /// belum ada tidak menghalangi sesi sesudahnya.
+  /// Sesi terbuka setelah semua cek paham dan penutup sebelumnya lulus. Sesi
+  /// yang berkasnya belum ada tidak menghalangi sesi sesudahnya.
   KeadaanSesi keadaan(SesiJalur baris, Kemajuan kemajuan) {
     final sesi = baris.sesi;
     if (sesi == null) return KeadaanSesi.belumAda;
