@@ -23,7 +23,7 @@ npm run periksa
 npm test
 ```
 
-Pelajaran Tahap 1 juga dimainkan dari awal sampai selesai oleh `flutter test test/pelajaran_test.dart`, di layar biasa dan layar kecil.
+Pelajaran Tahap 1 dan 2 yang menjadi satu sesi sendiri juga dimainkan dari awal sampai selesai oleh `flutter test test/pelajaran_test.dart`, di layar biasa dan layar kecil.
 
 Berkas ditolak kalau:
 

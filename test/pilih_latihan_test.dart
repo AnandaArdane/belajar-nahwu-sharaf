@@ -268,7 +268,8 @@ void main() {
   testWidgets('dari menu sampai latihannya selesai', (tester) async {
     DateTime jam() => DateTime(2026, 12, 23, 9);
     final kemajuan = await Kemajuan.buka(null, jam);
-    await luluskan(kemajuan, isi.jalur.sesi);
+    // Hanya sesi ini yang lulus, supaya latihannya pasti dari 2.3.
+    await luluskan(kemajuan, isi.jalur.sesi.where((s) => s.idLatihan == '2.3'));
     await tampilkan(
       tester,
       BelajarApp(isi, kemajuan, await DaftarTanda.buka(), jam: jam),

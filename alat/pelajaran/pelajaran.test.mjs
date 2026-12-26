@@ -78,7 +78,7 @@ test('soal hanya memakai materi yang sudah diajarkan', () => {
   ditolak('2.2', (p) => { p.cek.syarat = 'tanwin'; }, /syarat tanwin baru diajarkan di 2\.3/);
   ditolak('2.3', (p) => { p.latihan[1].syarat.push('jenis=fiil'); }, /syarat jenis=fiil baru diajarkan di 3\.1/);
   // Istilah, dengan ejaan apostrof mana pun
-  ditolak('2.2', (p) => { p.cek.tanya = 'Mana yang nakirah?'; }, /“nakirah” baru diajarkan di 2\.4/);
+  ditolak('2.2', (p) => { p.cek.tanya = 'Mana yang nakirah?'; }, /“Nakirah” baru diajarkan di 2\.4/);
   ditolak('2.3', (p) => { p.latihan[0].soal[0].alasan = 'Ini fi’il.'; }, /baru diajarkan di 3\.1/);
   ditolak('2.3', (p) => { p.latihan[0].soal[0].alasan = "Ini fa'il."; }, /baru diajarkan di 6\.4/);
   // Kosakata: soal, pengecoh, gabungan kata, dan pasangan
@@ -342,6 +342,16 @@ test('kunci kata perbuatan di 1.5 cocok dengan jenis katanya di data', () => {
 test('kunci satu keluarga kata di 1.10 cocok dengan akarnya di data', () => {
   for (const s of pelajaran['1.10.json'].cek.soal) {
     s.pilihan.forEach((p, i) => assert.equal(r.kata.get(p.lokasi).akar === 'ع ل م', i === s.jawab, `${s.id} ${p.teks}`));
+  }
+});
+
+test('kunci nakirah di 2.4 cocok dengan data, dan pengecohnya pasti tertentu', () => {
+  for (const s of pelajaran['2.4.json'].cek.soal) {
+    s.pilihan.forEach((p, i) => {
+      const nakirah = r.kata.get(p.lokasi).bentuk.split(';').includes('tertentu=nakirah');
+      const tertentu = ['DET', 'PN'].some((k) => r.kelas.get(p.lokasi).includes(k));
+      assert.deepEqual([nakirah, tertentu], i === s.jawab ? [true, false] : [false, true], `${s.id} ${p.teks}`);
+    });
   }
 });
 

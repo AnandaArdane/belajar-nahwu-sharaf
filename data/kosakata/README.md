@@ -42,6 +42,10 @@ Arti yang diganti atau dirujuk ke ayat lain, karena terjemahan ayat contohnya be
 | وَجَدَ | mendapati, dari 93:7 | Di 28:23 diterjemahkan "menjumpai" |
 | إِلَىٰ | ke, dari 37:140 | Di 73:15 diterjemahkan "kepada" |
 
+## Kata Tahap 2
+
+`tahap-2.json` berisi kata yang artinya dijelaskan di pelajaran Tahap 2 dan belum ada di Tahap 1: مِصْبَاح di 2.1, serta رَسُول dan قُرَيْش di 2.4.
+
 ## Memeriksa
 
 ```

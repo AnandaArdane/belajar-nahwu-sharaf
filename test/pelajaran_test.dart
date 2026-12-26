@@ -19,8 +19,9 @@ import 'package:shared_preferences_platform_interface/shared_preferences_async_p
 import 'materi_uji.dart';
 import 'muat_huruf.dart';
 
-/// Memainkan setiap sesi Tahap 1 dari halaman awal sampai selesai, langsung
-/// dari berkasnya. Berkas baru ikut dimainkan tanpa mengubah tes ini.
+/// Memainkan setiap sesi berisi satu pelajaran di Tahap 1 dan 2, dari halaman
+/// awal sampai selesai, langsung dari berkasnya. Berkas baru ikut dimainkan
+/// tanpa mengubah tes ini. Sesi 2.2 dan 2.3 dimainkan di `sesi_test.dart`.
 void main() {
   setUpAll(muatHuruf);
   setUp(
@@ -29,9 +30,15 @@ void main() {
   );
 
   final materi = materiUji();
+  final sendiri = {
+    for (final Json t in bacaJson('data/materi/jalur.json')['tahap'])
+      for (final Json s in t['sesi'])
+        if (t['nomor'] <= 2 && s['pelajaran'].length == 1) s['pelajaran'][0],
+  };
   final semua = [
     for (final b in Directory('data/pelajaran').listSync())
-      if (RegExp(r'/1\.\d+\.json$').hasMatch(b.path)) bacaJson(b.path),
+      if (b.path.endsWith('.json'))
+        if (bacaJson(b.path) case final p when sendiri.contains(p['id'])) p,
   ]..sort((a, b) => bandingkanPelajaran(a['id'], b['id']));
 
   Future<void> ketuk(WidgetTester tester, Finder apa) async {
@@ -62,6 +69,25 @@ void main() {
       }
     },
     'arti-ayat': jawab,
+    'buru': (tester, soal) async {
+      for (final String lokasi in soal['jawab']) {
+        final [surah, ayat, kata] = lokasi.split(':');
+        final Json isi = (soal['ayat'] as List).firstWhere(
+          (a) => a['lokasi'] == '$surah:$ayat',
+        );
+        final teks = find.text(isi['kata'][int.parse(kata) - 1]);
+        // Dengan huruf besar di layar kecil, ayatnya di bawah judul dan baru
+        // dibuat setelah digulir.
+        if (teks.evaluate().isEmpty) {
+          await tester.drag(
+            find.byType(CustomScrollView).last,
+            const Offset(0, -200),
+          );
+          await tester.pumpAndSettle();
+        }
+        await ketuk(tester, teks.first);
+      }
+    },
   };
 
   for (final (ukuran, skala) in [

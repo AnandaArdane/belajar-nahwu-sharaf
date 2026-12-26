@@ -1,0 +1,190 @@
+{
+  "format": 1,
+  "id": "2.1",
+  "judul": "Isim, kata yang menamai",
+  "tujuan": "Membedakan isim dari kata perbuatan dan penghubung.",
+  "inti": "Isim menamai orang, benda, tempat, atau sifat.",
+  "warna": "isim",
+  "langkah": [
+    {
+      "judul": "Isim, kata yang menamai",
+      "isi": "Kata yang menamai orang, benda, tempat, atau sifat disebut {isim|isim}. Kamu sudah mengenal banyak isim sejak Tahap 1.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "orang: manusia", "kata": {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"}},
+          {"label": "benda: pelita", "kata": {"lokasi": "24:35:9", "teks": "مِصْبَاحٌ"}},
+          {"label": "tempat: bumi", "kata": {"lokasi": "2:30:8", "teks": "ٱلْأَرْضِ"}}
+        ]
+      }
+    },
+    {
+      "judul": "Lebih luas dari kata benda",
+      "isi": "Kata sifat juga {isim|isim}, begitu pula nama waktu. Jadi isim tidak selalu bisa dilihat atau dipegang.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "nama sifat", "kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ"}},
+          {"label": "nama waktu", "kata": {"lokasi": "1:4:2", "teks": "يَوْمِ"}}
+        ]
+      }
+    },
+    {
+      "judul": "Tidak menunjukkan kapan",
+      "isi": "خَلَقَ berarti menciptakan, dan bentuknya menunjukkan sudah terjadi. Bentuk {isim|isim} tidak menunjukkan sudah, sedang, atau akan.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "Isim", "kata": {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"}},
+          {"label": "Bukan isim", "kata": {"lokasi": "55:3:1", "teks": "خَلَقَ"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang isim?",
+    "syarat": "jenis=isim",
+    "benar": "{kunci} adalah isim.",
+    "salah": "{pilihan} tidak menamai sesuatu.",
+    "lulus": "Kamu mengenali isim dua kali berturut-turut. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "55:3:1", "teks": "خَلَقَ", "alasan": "خَلَقَ berarti menciptakan. Itu perbuatan."},
+          {"lokasi": "2:30:8", "teks": "ٱلْأَرْضِ"},
+          {"lokasi": "96:2:3", "teks": "مِنْ", "alasan": "مِنْ berarti dari. Itu penghubung."},
+          {"lokasi": "100:9:2", "teks": "يَعْلَمُ", "alasan": "يَعْلَمُ berarti mengetahui. Itu perbuatan."}
+        ],
+        "jawab": 1,
+        "alasan": "Kata ini menamai tempat, yaitu bumi."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "73:15:9", "teks": "إِلَىٰ", "alasan": "إِلَىٰ berarti ke. Itu penghubung."},
+          {"lokasi": "75:10:1", "teks": "يَقُولُ", "alasan": "يَقُولُ berarti berkata. Itu perbuatan."},
+          {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ"},
+          {"lokasi": "2:30:7", "teks": "فِى", "alasan": "فِى berarti di. Itu penghubung."}
+        ],
+        "jawab": 2,
+        "alasan": "Kata ini menamai sifat, yaitu Maha Penyayang."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "1:4:2", "teks": "يَوْمِ"},
+          {"lokasi": "26:117:1", "teks": "قَالَ", "alasan": "قَالَ berarti berkata. Itu perbuatan."},
+          {"lokasi": "2:30:7", "teks": "فِى", "alasan": "فِى berarti di. Itu penghubung."},
+          {"lokasi": "55:3:1", "teks": "خَلَقَ", "alasan": "خَلَقَ berarti menciptakan. Itu perbuatan."}
+        ],
+        "jawab": 0,
+        "alasan": "Kata ini menamai waktu, yaitu hari."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "100:9:2", "teks": "يَعْلَمُ", "alasan": "يَعْلَمُ berarti mengetahui. Itu perbuatan."},
+          {"lokasi": "96:2:3", "teks": "مِنْ", "alasan": "مِنْ berarti dari. Itu penghubung."},
+          {"lokasi": "26:117:1", "teks": "قَالَ", "alasan": "قَالَ berarti berkata. Itu perbuatan."},
+          {"lokasi": "24:35:9", "teks": "مِصْبَاحٌ"}
+        ],
+        "jawab": 3,
+        "alasan": "Kata ini menamai benda, yaitu pelita."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "73:15:9", "teks": "إِلَىٰ", "alasan": "إِلَىٰ berarti ke. Itu penghubung."},
+          {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ"},
+          {"lokasi": "75:10:1", "teks": "يَقُولُ", "alasan": "يَقُولُ berarti berkata. Itu perbuatan."},
+          {"lokasi": "96:2:3", "teks": "مِنْ", "alasan": "مِنْ berarti dari. Itu penghubung."}
+        ],
+        "jawab": 1,
+        "alasan": "Kata ini menamai orang, yaitu Muhammad."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Yang termasuk isim",
+    "baris": [
+      {"kata": {"kosakata": "insan"}, "teks": "Menamai orang, berarti manusia"},
+      {"kata": {"kosakata": "misbah"}, "teks": "Menamai benda, berarti pelita"},
+      {"kata": {"kosakata": "rahim"}, "teks": "Menamai sifat, berarti Maha Penyayang"},
+      {"kata": {"kosakata": "yawm"}, "teks": "Menamai waktu, berarti hari"}
+    ],
+    "isi": "Tanyakan: apakah kata ini menamai sesuatu? Kalau ya, kata itu {isim|isim}, baik terlihat maupun tidak.",
+    "selain": {"kata": {"kosakata": "khalaqa"}, "teks": "Berarti menciptakan. Ini perbuatan, bukan isim."},
+    "nanti": "Berikutnya, kamu mengenali {isim|isim} dari tandanya, walaupun artinya belum kamu tahu."
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan isim dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["ard", "misbah", "yawm", "insan", "rahim"],
+          "kata": ["misbah", "rahim", "insan", "ard", "yawm"],
+          "ingat": {
+            "misbah": "Kata ini menamai benda yang memberi terang.",
+            "rahim": "Kata ini menamai sifat, di akhir basmalah.",
+            "insan": "Bunyinya dekat dengan kata insan.",
+            "ard": "Kata ini menamai tempat kita tinggal.",
+            "yawm": "Kata ini menamai waktu."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru semua isim",
+      "syarat": ["jenis=isim"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "96:2", "kata": ["خَلَقَ", "ٱلْإِنسَـٰنَ", "مِنْ", "عَلَقٍ"]}],
+          "petunjuk": "Ketuk kata yang menamai sesuatu. Ada dua.",
+          "jawab": ["96:2:2", "96:2:4"],
+          "umpan": {
+            "96:2:1": "Kata ini berarti menciptakan. Itu perbuatan.",
+            "96:2:2": "Benar, kata ini berarti manusia. Cari lagi.",
+            "96:2:3": "Kata ini berarti dari. Itu penghubung.",
+            "96:2:4": "Benar, kata ini menamai segumpal darah. Cari lagi."
+          },
+          "alasan": "Isimnya manusia dan segumpal darah. Yang lain perbuatan dan penghubung.",
+          "arti": {"ayat": "96:2", "teks": "Dia telah menciptakan manusia dari segumpal darah."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "114:1", "kata": ["قُلْ", "أَعُوذُ", "بِرَبِّ", "ٱلنَّاسِ"]}],
+          "petunjuk": "Ketuk kata yang menamai sesuatu. Ada dua.",
+          "jawab": ["114:1:3", "114:1:4"],
+          "umpan": {
+            "114:1:1": "Kata ini berarti katakanlah. Itu perbuatan.",
+            "114:1:2": "Kata ini berarti aku berlindung. Itu perbuatan.",
+            "114:1:3": "Benar. بِ hanya menempel di depan, sesudahnya ada kata Tuhan. Cari lagi.",
+            "114:1:4": "Benar, kata ini berarti manusia. Cari lagi."
+          },
+          "alasan": "Isimnya Tuhan dan manusia. Dua kata pertama menceritakan perbuatan.",
+          "arti": {"ayat": "114:1", "teks": "Katakanlah, \"Aku berlindung kepada Tuhan (yang memelihara dan menguasai) manusia."}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "70:19", "kata": ["إِنَّ", "ٱلْإِنسَـٰنَ", "خُلِقَ", "هَلُوعًا"]}],
+          "petunjuk": "Ketuk kata yang menamai orang atau sifat. Ada dua.",
+          "jawab": ["70:19:2", "70:19:4"],
+          "umpan": {
+            "70:19:1": "Kata ini berarti sesungguhnya. Itu bukan nama.",
+            "70:19:2": "Benar, kata ini berarti manusia. Cari lagi.",
+            "70:19:3": "Kata ini berarti diciptakan. Itu perbuatan.",
+            "70:19:4": "Benar, kata ini menamai sifat suka berkeluh kesah. Cari lagi."
+          },
+          "alasan": "Yang satu menamai orang, yang satu menamai sifat. Keduanya isim.",
+          "arti": {"ayat": "70:19", "teks": "Sesungguhnya manusia diciptakan bersifat keluh kesah lagi kikir."}
+        }
+      ]
+    }
+  ]
+}
