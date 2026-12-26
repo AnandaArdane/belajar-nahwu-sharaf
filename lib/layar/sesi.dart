@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../data/jadwal_ulang.dart';
+import '../data/jalur.dart';
 import '../data/kemajuan.dart';
 import '../data/menyala.dart';
 import '../data/pelajaran.dart';
@@ -23,17 +25,22 @@ class LayarSesi extends StatefulWidget {
   const LayarSesi(
     this.sesi, {
     super.key,
+    required this.jalur,
     required this.surah,
     required this.ulang,
     this.ayat,
-    this.tahapLanjut,
     required this.kemajuan,
     required this.tanda,
     required this.keluar,
     required this.selesai,
+    required this.latihan,
+    required this.mulaiUlang,
   });
 
   final Sesi sesi;
+
+  /// Untuk sesi dan tahap sesudahnya.
+  final Jalur jalur;
 
   /// Surah di Beranda, untuk kata yang dinyalakan sesi ini.
   final List<SurahMenyala> surah;
@@ -44,8 +51,6 @@ class LayarSesi extends StatefulWidget {
   /// Dibaca setelah latihan. Kosong kalau tidak ada.
   final AyatMenyala? ayat;
 
-  /// Nomor tahap setelah [Penutup]. Kosong kalau tidak ada.
-  final int? tahapLanjut;
   final Kemajuan kemajuan;
   final DaftarTanda tanda;
 
@@ -54,6 +59,10 @@ class LayarSesi extends StatefulWidget {
 
   /// Dipanggil setelah bagian terakhir selesai.
   final VoidCallback selesai;
+
+  /// Menutup sesinya, lalu membuka putaran latihan atau ulangan.
+  final VoidCallback latihan;
+  final VoidCallback mulaiUlang;
 
   @override
   State<LayarSesi> createState() => _LayarSesiState();
@@ -213,6 +222,8 @@ class _LayarSesiState extends State<LayarSesi> {
           ),
           keluar: keluar,
           teksAkhir: sesi is Penutup ? 'Lihat hasilnya' : null,
+          dijawab: (id, {required benar}) =>
+              kemajuan.catatMuncul(idUlangSoal(sesi.idLatihan, id)),
           selesai: (keliru) {
             kemajuan.catatLatihan(sesi.idLatihan, keliru);
             _lanjut();
@@ -226,7 +237,7 @@ class _LayarSesiState extends State<LayarSesi> {
         ),
         _Selesai() when sesi is Penutup => LayarTahapSelesai(
           sesi,
-          lanjut: widget.tahapLanjut,
+          lanjut: widget.jalur.sesudah(sesi.tahap),
           selesai: widget.selesai,
         ),
         _Selesai() => LayarSelesai.dari(
@@ -235,7 +246,10 @@ class _LayarSesiState extends State<LayarSesi> {
           sesi: sesi,
           kemajuan: kemajuan,
           pertama: _pertama,
+          besok: widget.jalur.besok(kemajuan) != null,
           selesai: widget.selesai,
+          latihan: widget.latihan,
+          mulaiUlang: widget.mulaiUlang,
         ),
       },
     );

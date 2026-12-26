@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "periksa": "node periksa.mjs",
+    "susun": "node susun.mjs",
     "test": "node --test"
   }
 }

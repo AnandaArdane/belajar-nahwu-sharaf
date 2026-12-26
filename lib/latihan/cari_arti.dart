@@ -36,7 +36,7 @@ class LatihanCariArti extends Latihan {
 
   @override
   Widget tampilkan(int soal, Giliran giliran) =>
-      _SoalCari(_soal[soal], giliran: giliran);
+      SoalCari._(_soal[soal], giliran: giliran);
 }
 
 class _Soal {
@@ -161,23 +161,27 @@ class _Kata {
       diajarkan.every(sudah) ? artinya ?? belum : belum;
 }
 
-class _SoalCari extends StatefulWidget {
-  const _SoalCari(this.soal, {required this.giliran});
+/// Satu soal yang sedang tampil.
+class SoalCari extends StatefulWidget {
+  const SoalCari._(this._soal, {required this.giliran});
 
-  final _Soal soal;
+  final _Soal _soal;
   final Giliran giliran;
 
+  /// Nomor [UbinKata] yang dicari, mulai dari 0.
+  int get kunci => _soal.kunci;
+
   @override
-  State<_SoalCari> createState() => _SoalCariState();
+  State<SoalCari> createState() => _KeadaanCari();
 }
 
-class _SoalCariState extends State<_SoalCari> {
+class _KeadaanCari extends State<SoalCari> {
   bool _dijawab = false;
 
   /// Tetap kosong kalau pengguna belum yakin.
   int? _pilih;
 
-  bool get _benar => _pilih == widget.soal.kunci;
+  bool get _benar => _pilih == widget._soal.kunci;
 
   void _jawab(int? pilih) {
     setState(() {
@@ -188,15 +192,19 @@ class _SoalCariState extends State<_SoalCari> {
   }
 
   bool _sudah(String pelajaran) =>
-      widget.giliran.diajarkan?.contains(pelajaran) ??
-      bandingkanPelajaran(pelajaran, widget.soal.pelajaran) <= 0;
+      widget.giliran.diajarkan?.call(pelajaran) ??
+      bandingkanPelajaran(pelajaran, widget._soal.pelajaran) <= 0;
 
   UmpanBalik _umpan() {
-    final _SoalCari(:soal, :giliran) = widget;
+    final SoalCari(_soal: soal, :giliran) = widget;
     if (!_dijawab) {
-      return const UmpanBalik(
-        judul: 'Cari di ayat ini',
-        isi: 'Kalau ragu, jangan menebak. Ketuk tombol di bawah.',
+      return UmpanBalik(
+        judul: giliran.putaran && giliran.diulang
+            ? 'Coba sekali lagi'
+            : 'Cari di ayat ini',
+        isi: giliran.petunjuk(
+          'Kalau ragu, jangan menebak. Ketuk tombol di bawah.',
+        ),
       );
     }
     return UmpanBalik(
@@ -218,7 +226,7 @@ class _SoalCariState extends State<_SoalCari> {
 
   @override
   Widget build(BuildContext context) {
-    final soal = widget.soal;
+    final soal = widget._soal;
     final Giliran(:terakhir, :teksAkhir, :lanjut) = widget.giliran;
     return KerangkaSoal(
       judul: soal.judul,
@@ -238,7 +246,7 @@ class _SoalCariState extends State<_SoalCari> {
 
   Widget _kartu() {
     const jenis = JenisKartu.netral;
-    final soal = widget.soal;
+    final soal = widget._soal;
     return KartuKata(
       jenis: jenis,
       tinggi: 206,
@@ -258,7 +266,7 @@ class _SoalCariState extends State<_SoalCari> {
               runSpacing: 8,
               children: [
                 for (final (i, kata) in soal.kata.indexed)
-                  _UbinKata(
+                  UbinKata(
                     kata.teks,
                     keadaan: !_dijawab
                         ? null
@@ -279,8 +287,14 @@ class _SoalCariState extends State<_SoalCari> {
   }
 }
 
-class _UbinKata extends StatelessWidget {
-  const _UbinKata(this.teks, {required this.keadaan, required this.ketuk});
+/// Satu kata di ayat yang bisa diketuk.
+class UbinKata extends StatelessWidget {
+  const UbinKata(
+    this.teks, {
+    super.key,
+    required this.keadaan,
+    required this.ketuk,
+  });
 
   final String teks;
 

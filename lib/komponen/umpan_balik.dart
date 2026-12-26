@@ -42,7 +42,7 @@ class UmpanBalik extends StatelessWidget {
     return Stack(
       children: [
         Padding(
-          padding: const EdgeInsets.fromLTRB(22, 18, 22, 0),
+          padding: const EdgeInsets.only(top: 18),
           child: Semantics(
             container: true,
             liveRegion: true,
@@ -50,18 +50,24 @@ class UmpanBalik extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 Padding(
-                  padding: EdgeInsets.only(right: tandai == null ? 0 : 106),
+                  padding: EdgeInsets.only(
+                    left: 22,
+                    right: tandai == null ? 22 : 128,
+                  ),
                   child: Text(judul, style: Huruf.judulKecil),
                 ),
                 const SizedBox(height: 4),
-                Kalimat(
-                  kalimat ?? [(teks: isi, istilah: null)],
-                  gaya: Huruf.isi,
-                  jarakTooltip: 6,
+                Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 22),
+                  child: Kalimat(
+                    kalimat ?? [(teks: isi, istilah: null)],
+                    gaya: Huruf.isi,
+                    jarakTooltip: 6,
+                  ),
                 ),
                 if (tambahan case final kotak?)
                   Padding(
-                    padding: const EdgeInsets.only(top: 14),
+                    padding: const EdgeInsets.fromLTRB(20, 14, 20, 0),
                     child: kotak,
                   ),
               ],

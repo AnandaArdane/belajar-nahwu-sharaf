@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "id": "1.5",
+  "latihan": [
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [{"id": "arab-1", "arti": "hati", "pilihan": ["ilm", "qalam", "qalb", "kitab"], "jawab": 2}]
+    },
+    {
+      "jenis": "cari-arti",
+      "judul": "Ketuk kata yang berarti “{arti}”",
+      "benar": "{kata} berarti {arti}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "belum": "{pilihan} belum dipelajari.",
+      "soal": [
+        {
+          "id": "cari-1",
+          "ayat": {"lokasi": "20:4", "kata": ["تَنزِيلًا", "مِّمَّنْ", "خَلَقَ", "ٱلْأَرْضَ", "وَٱلسَّمَٰوَٰتِ", "ٱلْعُلَى"]},
+          "cari": "20:4:4",
+          "kosakata": "ard",
+          "arti": "bumi",
+          "terjemahan": "yaitu diturunkan dari Allah yang menciptakan bumi dan langit yang tinggi.",
+          "kenal": {"20:4:3": {"dari": ["khalaqa"], "teks": "menciptakan"}}
+        }
+      ]
+    }
+  ]
+}

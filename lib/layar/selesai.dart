@@ -20,7 +20,10 @@ class LayarSelesai extends StatelessWidget {
     required this.menyala,
     required this.baru,
     this.ulang = const [],
+    this.besok = false,
+    this.adaUlangan = false,
     required this.selesai,
+    required this.lanjut,
   });
 
   factory LayarSelesai.dari(
@@ -29,8 +32,13 @@ class LayarSelesai extends StatelessWidget {
     required Sesi sesi,
     required Kemajuan kemajuan,
     required bool pertama,
+    required bool besok,
     required VoidCallback selesai,
+    required VoidCallback latihan,
+    required VoidCallback mulaiUlang,
   }) {
+    final jadwal = ulang.jadwal(kemajuan);
+    final adaUlangan = jadwal.jatuhTempo.isNotEmpty;
     final tampil = pertama
         ? surah.untuk(sesi, kemajuan)
         : surah.sekarang(kemajuan);
@@ -39,10 +47,11 @@ class LayarSelesai extends StatelessWidget {
       kata: tampil.kata,
       menyala: tampil.menyala(kemajuan),
       baru: pertama ? tampil.dari(sesi) : const {},
-      ulang: ulang.menurutNama(
-        ulang.jadwal(kemajuan).berikutnya[1] ?? const [],
-      ),
+      ulang: ulang.menurutNama(jadwal.berikutnya[1] ?? const []),
+      besok: pertama && besok,
+      adaUlangan: adaUlangan,
       selesai: selesai,
+      lanjut: adaUlangan ? mulaiUlang : latihan,
     );
   }
 
@@ -56,7 +65,16 @@ class LayarSelesai extends StatelessWidget {
 
   /// Yang diulang besok. Kosong kalau tidak ada.
   final List<BarisUlang> ulang;
+
+  /// Sesi berikutnya terbuka besok.
+  final bool besok;
+
+  /// Masih ada ulangan yang jatuh tempo hari ini.
+  final bool adaUlangan;
   final VoidCallback selesai;
+
+  /// Membuka ulangan kalau [adaUlangan], atau putaran latihan.
+  final VoidCallback lanjut;
 
   @override
   Widget build(BuildContext context) {
@@ -120,8 +138,27 @@ class LayarSelesai extends StatelessWidget {
                           tinggi: 54,
                           terbanyak: 5,
                         ),
+                      if (besok) ...[
+                        const SizedBox(height: 14),
+                        Text(
+                          'Besok ada pelajaran baru. Hari ini kuatkan dulu '
+                          'yang tadi.',
+                          style: Huruf.isi.copyWith(color: Warna.latar),
+                        ),
+                      ],
                       const SizedBox(height: 14),
-                      Tombol('Selesai', gaya: GayaTombol.maju, ketuk: selesai),
+                      DuaTombol(
+                        Tombol(
+                          'Selesai',
+                          gaya: GayaTombol.garisTerang,
+                          ketuk: selesai,
+                        ),
+                        Tombol(
+                          adaUlangan ? 'Mulai ulangan' : 'Latihan lagi',
+                          gaya: GayaTombol.maju,
+                          ketuk: lanjut,
+                        ),
+                      ),
                     ],
                   ),
                 ),

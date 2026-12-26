@@ -73,7 +73,8 @@ class _SoalBeruntunState extends State<SoalBeruntun> {
 
   @override
   Widget build(BuildContext context) {
-    final Giliran(:terakhir, :teksAkhir, :lanjut, :tandai) = widget.giliran;
+    final Giliran(:terakhir, :teksAkhir, :lanjut, :tandai, :putaran, :diulang) =
+        widget.giliran;
     return KerangkaSoal(
       judul: widget.judul,
       isi: Column(
@@ -100,8 +101,14 @@ class _SoalBeruntunState extends State<SoalBeruntun> {
               tandai: tandai,
             )
           : UmpanBalik(
-              judul: widget.arab ? 'Pilih satu kata' : 'Pilih satu arti',
-              isi: 'Kalau ragu, jangan menebak. Ketuk tombol di bawah.',
+              judul: putaran && diulang
+                  ? 'Coba sekali lagi'
+                  : widget.arab
+                  ? 'Pilih satu kata'
+                  : 'Pilih satu arti',
+              isi: widget.giliran.petunjuk(
+                'Kalau ragu, jangan menebak. Ketuk tombol di bawah.',
+              ),
             ),
       tombol: !_dijawab
           ? Tombol(

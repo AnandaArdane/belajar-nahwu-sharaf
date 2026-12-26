@@ -38,6 +38,18 @@ class Sesi {
   bool sudahLulus(Kemajuan kemajuan) =>
       pelajaran.every((p) => kemajuan.sudahLulus(p.id));
 
+  /// Ada cek pahamnya yang sudah lulus.
+  bool sudahMulai(Kemajuan kemajuan) =>
+      pelajaran.any((p) => kemajuan.sudahLulus(p.id));
+
+  /// Saat semua materinya selesai dipelajari untuk pertama kali. Kosong kalau
+  /// belum.
+  DateTime? dipelajari(Kemajuan kemajuan) => sudahLulus(kemajuan)
+      ? pelajaran
+            .map((p) => kemajuan.pelajaran(p.id).lulus!)
+            .reduce((a, b) => a.isAfter(b) ? a : b)
+      : null;
+
   bool sudahSelesai(Kemajuan kemajuan) =>
       sudahLulus(kemajuan) &&
       (latihan.isEmpty || kemajuan.pelajaran(idLatihan).latihan != null);
@@ -87,6 +99,12 @@ class Penutup extends Sesi {
 
   @override
   String get idLatihan => 'tahap-$tahap';
+
+  @override
+  DateTime? dipelajari(Kemajuan kemajuan) {
+    final hasil = kemajuan.pelajaran(idLatihan);
+    return hasil.latihanPertama ?? hasil.latihan;
+  }
 
   /// Tidak ada cek pahamnya, jadi lulus berarti semua soalnya sudah benar.
   @override

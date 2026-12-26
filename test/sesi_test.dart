@@ -183,8 +183,10 @@ void main() {
     expect(kemajuan.pelajaran('2.3').keliru, {'ketuk-1'});
     // Selesainya masih tercatat setelah aplikasi dibuka lagi.
     await bukaAplikasi(tester, isi);
-    expect(find.text('Selesai'), findsOneWidget);
-    await tombol(tester, 'Ulangi sesi');
+    expect(find.text('Sesi hari ini selesai'), findsOneWidget);
+    expect(find.text('Latihan lagi'), findsOneWidget);
+    await ketuk(tester, find.text('Jalur'));
+    await ketuk(tester, find.text('Tanda isim: ال dan tanwin'));
     expect(find.byType(LayarPembuka), findsOneWidget);
     expect(find.text(al.tujuan), findsOneWidget);
   });
@@ -202,12 +204,16 @@ void main() {
       sesi: sesi,
       kemajuan: kemajuan,
       pertama: false,
+      besok: true,
       selesai: () {},
+      latihan: () {},
+      mulaiUlang: () {},
     );
     expect(layar.baru, isEmpty);
     expect(layar.menyala, hasLength(5));
     await tester.pumpWidget(MaterialApp(home: layar));
     expect(find.textContaining('Sesi hari ini'), findsOneWidget);
+    expect(find.textContaining('Besok ada pelajaran baru'), findsNothing);
   });
 
   testWidgets('dibuka dari jalur, lalu kembali ke jalur', (tester) async {
@@ -324,6 +330,7 @@ void main() {
             latihan: isi.latihan,
             sumber: isi.sumber,
             ulang: isi.ulang,
+            putaran: isi.putaran,
           ),
           ukuran: const Size(320, 568),
           skala: skala,

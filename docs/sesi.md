@@ -17,7 +17,8 @@ Satu sesi adalah satu pelajaran atau lebih yang dikerjakan sekali jalan, lalu di
 - **Pengelompokan dari data.** `jalur.json` menyebut pelajaran setiap sesi, misalnya 2.2 dan 2.3 menjadi satu sesi lima bagian seperti di desain. Latihannya ditulis di pelajaran terakhir. Sesi bisa dibuka setelah semua berkas pelajarannya ada.
 - **Tombol setelah lulus** bertuliskan "Lanjut ke tanwin" kalau pelajaran sesudahnya punya `sebutan`. Selain itu "Lanjut", "Lihat ringkasan", atau "Mulai latihan".
 - **Melanjutkan.** Sesi dibuka di bagian pertama yang belum selesai menurut [kemajuan](kemajuan.md). Latihan yang ditinggal di tengah jalan dimulai lagi dari ringkasan.
-- **Penutup tahap** (`Penutup` di `lib/data/sesi.dart`) adalah sesi tanpa pelajaran: langsung latihan, lalu `LayarTahapSelesai`. Tombolnya membuka jalur belajar, tempat tahap berikutnya sudah terbuka. Tesnya di `test/penutup_test.dart`.
+- **Penutup tahap** (`Penutup` di `lib/data/sesi.dart`) adalah sesi tanpa pelajaran: langsung latihan, lalu `LayarTahapSelesai`. Tombolnya membuka jalur belajar, tempat tahap berikutnya ditulis "Terbuka besok". Tesnya di `test/penutup_test.dart`.
+- **Setelah hasilnya** ada dua tombol: "Selesai" ke Beranda, dan "Latihan lagi" ke [putaran latihan](putaran-latihan.md), atau "Mulai ulangan" kalau ada yang jatuh tempo.
 - **Keluar.** Tombol silang dan tombol kembali Android menuju halaman yang membuka sesinya. Setelah selesai, tujuannya selalu Beranda.
 
 ## Halaman awal pelajaran
@@ -34,4 +35,4 @@ Sesi yang diulang tidak menyalakan kata baru, jadi judul hasilnya "Sesi hari ini
 
 `test/sesi_test.dart` memainkan 2.2 dan 2.3 dari Beranda sampai selesai, dan mencocokkan setiap layar yang belum dijawab dengan papan desainnya.
 
-`test/tahap_1_test.dart` memainkan seluruh Tahap 1 seperti penguji: dari aplikasi yang baru dipasang, satu sesi dan ulangannya setiap hari, sampai penutupnya.
+`test/tahap_1_test.dart` memainkan seluruh Tahap 1 seperti penguji: dari aplikasi yang baru dipasang, satu sesi, ulangannya, dan satu putaran latihan setiap hari, sampai penutupnya.

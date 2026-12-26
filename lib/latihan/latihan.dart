@@ -55,6 +55,8 @@ class Giliran {
     required this.catatKata,
     this.diajarkan,
     this.tandai,
+    this.putaran = false,
+    this.diulang = false,
   });
 
   /// Tinggal soal ini di antrean, jadi latihan selesai kalau dijawab benar.
@@ -82,10 +84,23 @@ class Giliran {
   /// soalnya.
   final ValueChanged<String> catatKata;
 
-  /// Id pelajaran yang sudah lulus. Kosong kalau tidak diketahui, misalnya di
-  /// sesi belajar, yang materinya sudah pasti dari urutan pelajarannya.
-  final Set<String>? diajarkan;
+  /// Apakah pelajaran dengan id ini sudah lulus. Kosong kalau tidak diketahui.
+  final bool Function(String pelajaran)? diajarkan;
 
   /// Untuk tombol "Tandai". Kosong kalau tidak ada tempat menyimpannya.
   final SoalDitandai? tandai;
+
+  /// Bagian dari putaran latihan, yang soalnya campuran dari banyak pelajaran.
+  final bool putaran;
+
+  /// Muncul lagi karena tadi keliru.
+  final bool diulang;
+
+  /// [teks] sebelum soalnya dijawab.
+  String petunjuk(String teks) =>
+      putaran && diulang ? 'Tadi soal ini belum tepat. $teks' : teks;
+
+  /// Ditambahkan sesudah penjelasan soal yang keliru. Hanya diisi di putaran
+  /// latihan.
+  String get kalimatUlang => putaran ? ' Soal ini muncul lagi di akhir.' : '';
 }

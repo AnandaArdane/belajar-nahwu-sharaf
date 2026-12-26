@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 
 import '../latihan/daftar.dart';
 import '../latihan/latihan.dart';
+import '../latihan/putaran.dart';
 import '../latihan/ulang.dart';
 import 'jalur.dart';
 import 'menyala.dart';
@@ -19,6 +20,7 @@ typedef Isi = ({
   List<PilihanLatihan> latihan,
   List<SumberData> sumber,
   BahanUlang ulang,
+  BahanPutaran putaran,
 });
 
 /// Membaca berkas `data/` yang ikut di dalam aplikasi. Berkas baru di folder
@@ -27,6 +29,7 @@ class Pemuat {
   Pemuat(this._bundel);
 
   static const _pelajaran = 'data/pelajaran/';
+  static const _bank = 'data/bank/';
   static const _penutup = 'data/penutup/';
   static const _kosakata = 'data/kosakata/';
 
@@ -39,10 +42,12 @@ class Pemuat {
   late final Future<Materi> materi = _bacaMateri();
 
   /// Id semua pelajaran yang sudah punya berkas, menurut urutan kurikulum.
-  Future<List<String>> daftarPelajaran() async => [
+  Future<List<String>> daftarPelajaran() => _daftar(_pelajaran);
+
+  Future<List<String>> _daftar(String folder) async => [
     for (final b in await _berkas)
-      if (b.startsWith(_pelajaran))
-        b.substring(_pelajaran.length, b.length - '.json'.length),
+      if (b.startsWith(folder))
+        b.substring(folder.length, b.length - '.json'.length),
   ]..sort(bandingkanPelajaran);
 
   /// Semua yang diperlukan aplikasi.
@@ -58,6 +63,7 @@ class Pemuat {
       judul: judul,
       penutup: await penutup(),
     );
+    final bank = await this.bank();
     return (
       jalur: jalur,
       surah: bacaMenyala(
@@ -83,7 +89,8 @@ class Pemuat {
         },
       ),
       sumber: bacaSumber(await _baca('data/materi/sumber.json')),
-      ulang: BahanUlang(materi, jalur.sesi),
+      ulang: BahanUlang(materi, jalur.sesi, bank),
+      putaran: BahanPutaran(jalur.sesi, bank),
     );
   }
 
@@ -93,6 +100,13 @@ class Pemuat {
   /// Bidang `latihan` di berkas pelajaran.
   Future<List<Latihan>> latihan(String id) async =>
       bacaLatihan(await _baca('$_pelajaran$id.json'), await materi);
+
+  /// Soal tambahan untuk putaran latihan, menurut id pelajaran yang membuatnya
+  /// boleh ditanyakan.
+  Future<Map<String, List<Latihan>>> bank() async => {
+    for (final id in await _daftar(_bank))
+      id: bacaLatihan(await _baca('$_bank$id.json'), await materi),
+  };
 
   /// Semua penutup yang sudah punya berkas, menurut nomor tahapnya.
   Future<Map<int, Penutup>> penutup() async {

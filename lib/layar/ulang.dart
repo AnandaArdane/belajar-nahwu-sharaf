@@ -3,10 +3,8 @@ import 'package:material_ui/material_ui.dart';
 import '../data/jadwal_ulang.dart';
 import '../data/kemajuan.dart';
 import '../data/tanda.dart';
-import '../gaya/huruf.dart';
-import '../gaya/warna.dart';
 import '../komponen/daftar_ulang.dart';
-import '../komponen/kepala_ungu.dart';
+import '../komponen/halaman_hasil.dart';
 import '../komponen/tombol.dart';
 import '../latihan/ulang.dart';
 import 'latihan.dart';
@@ -20,6 +18,7 @@ class LayarUlang extends StatefulWidget {
     required this.tanda,
     required this.keluar,
     required this.belajar,
+    required this.latihan,
   });
 
   final BahanUlang bahan;
@@ -29,8 +28,12 @@ class LayarUlang extends StatefulWidget {
   /// Kembali ke Beranda, juga sebelum ulangannya selesai.
   final VoidCallback keluar;
 
-  /// Membuka jalur belajar, kalau tidak ada yang diulang.
-  final VoidCallback belajar;
+  /// Membuka jalur belajar, kalau tidak ada yang diulang. Kosong kalau hari ini
+  /// tidak ada sesi baru yang bisa dibuka.
+  final VoidCallback? belajar;
+
+  /// Memulai putaran latihan, kalau [belajar] kosong.
+  final VoidCallback latihan;
 
   @override
   State<LayarUlang> createState() => _LayarUlangState();
@@ -52,12 +55,14 @@ class _LayarUlangState extends State<LayarUlang> {
 
   @override
   Widget build(BuildContext context) {
-    final LayarUlang(:bahan, :kemajuan, :tanda, :keluar, :belajar) = widget;
+    final LayarUlang(:bahan, :kemajuan, :tanda, :keluar, :belajar, :latihan) =
+        widget;
     if (_soal.isEmpty) {
       return LayarUlangKosong(
         // Yang masih lama tidak perlu ditulis semua.
         berikutnya: [...bahan.menurutHari(_jadwal.berikutnya).take(3)],
         belajar: belajar,
+        latihan: latihan,
       );
     }
     if (_keliru case final keliru?) {
@@ -78,6 +83,7 @@ class _LayarUlangState extends State<LayarUlang> {
     return LayarLatihan(
       [LatihanUlang(_soal, jeda: (id) => kemajuan.jedaKalauBenar(_jadwal, id))],
       tandai: Penanda(tanda, const AsalSoal('ulang', 'Ulangan harian')),
+      diajarkan: (pelajaran) => kemajuan.pelajaran(pelajaran).lulus != null,
       teksAkhir: 'Lihat hasilnya',
       keluar: keluar,
       dijawab: (id, {required benar}) =>
@@ -106,15 +112,14 @@ class LayarUlangSelesai extends StatelessWidget {
   final VoidCallback selesai;
 
   @override
-  Widget build(BuildContext context) => _Halaman(
+  Widget build(BuildContext context) => HalamanHasil(
     judul: '$ingat dari $jumlah',
     kuning: 'masih kamu ingat',
     isi:
         'Yang keliru datang lagi besok. Yang benar datang lagi setelah jeda '
         'yang lebih lama.',
     daftar: DaftarUlang('Muncul lagi', berikutnya),
-    tombol: 'Lanjut',
-    ketuk: selesai,
+    tombol: [Tombol('Lanjut', gaya: GayaTombol.maju, ketuk: selesai)],
   );
 }
 
@@ -124,94 +129,31 @@ class LayarUlangKosong extends StatelessWidget {
     super.key,
     required this.berikutnya,
     required this.belajar,
+    required this.latihan,
   });
 
   final List<BarisUlang> berikutnya;
-  final VoidCallback belajar;
+
+  /// Kosong kalau hari ini tidak ada sesi baru yang bisa dibuka.
+  final VoidCallback? belajar;
+
+  /// Tombolnya kalau [belajar] kosong.
+  final VoidCallback latihan;
 
   @override
-  Widget build(BuildContext context) => _Halaman(
+  Widget build(BuildContext context) => HalamanHasil(
     judul: 'Tidak ada ulangan',
     kuning: 'hari ini',
-    isi:
-        'Semua kata masih dalam masa jedanya. Kamu bisa langsung belajar hal '
-        'baru.',
+    isi: belajar == null
+        ? 'Semua kata masih dalam masa jedanya. Hari ini kamu boleh latihan '
+              'sebanyak yang kamu mau.'
+        : 'Semua kata masih dalam masa jedanya. Kamu bisa langsung belajar hal '
+              'baru.',
     daftar: DaftarUlang('Berikutnya', berikutnya),
-    tombol: 'Lanjut belajar',
-    ketuk: belajar,
+    tombol: [
+      belajar == null
+          ? Tombol('Latihan lagi', gaya: GayaTombol.maju, ketuk: latihan)
+          : Tombol('Lanjut belajar', gaya: GayaTombol.maju, ketuk: belajar),
+    ],
   );
-}
-
-class _Halaman extends StatelessWidget {
-  const _Halaman({
-    required this.judul,
-    required this.kuning,
-    required this.isi,
-    required this.daftar,
-    required this.tombol,
-    required this.ketuk,
-  });
-
-  final String judul;
-
-  /// Baris kedua judulnya.
-  final String kuning;
-  final String isi;
-  final Widget daftar;
-  final String tombol;
-  final VoidCallback ketuk;
-
-  @override
-  Widget build(BuildContext context) {
-    return AnnotatedRegion(
-      value: gayaBarUngu,
-      child: Scaffold(
-        backgroundColor: Warna.ungu,
-        body: SafeArea(
-          child: CustomScrollView(
-            slivers: [
-              SliverFillRemaining(
-                hasScrollBody: false,
-                child: Padding(
-                  padding: const EdgeInsets.fromLTRB(20, 45, 20, 20),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      Semantics(
-                        header: true,
-                        child: Text.rich(
-                          TextSpan(
-                            text: '$judul\n',
-                            children: [
-                              TextSpan(
-                                text: kuning,
-                                style: const TextStyle(color: Warna.kuning),
-                              ),
-                            ],
-                          ),
-                          style: Huruf.judulLayar.copyWith(
-                            fontSize: 34,
-                            height: 1.1,
-                            color: Warna.latar,
-                          ),
-                        ),
-                      ),
-                      const SizedBox(height: 14),
-                      Text(isi, style: Huruf.isi.copyWith(color: Warna.latar)),
-                      // Di desain 20. Flutter membulatkan tinggi baris di atasnya.
-                      const SizedBox(height: 19),
-                      daftar,
-                      const SizedBox(height: 14),
-                      const Spacer(),
-                      Tombol(tombol, gaya: GayaTombol.maju, ketuk: ketuk),
-                    ],
-                  ),
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
 }

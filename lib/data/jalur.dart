@@ -11,8 +11,12 @@ enum KeadaanSesi {
   /// Yang dibuka tombol di Beranda.
   sekarang,
 
-  /// Sudah boleh dibuka, tetapi bukan [sekarang].
+  /// Sudah dimulai, tetapi bukan [sekarang]. Hanya ada kalau kemajuannya dari
+  /// versi yang belum membatasi satu sesi baru sehari.
   terbuka,
+
+  /// Sesi berikutnya, setelah hari ini ada materi baru.
+  besok,
   terkunci,
 
   /// Berkas pelajarannya belum lengkap.
@@ -161,6 +165,24 @@ class Jalur {
     orElse: () => sesi.last,
   );
 
+  /// Sesi baru yang terbuka besok, karena hari ini sudah ada materi baru. Kosong
+  /// kalau sesinya sudah boleh dibuka, atau tidak ada lagi yang tersedia.
+  SesiJalur? besok(Kemajuan kemajuan) {
+    final sekarang = this.sekarang(kemajuan);
+    return sekarang == sesi.first ||
+            sekarang.sudahSelesai(kemajuan) ||
+            sekarang.sudahMulai(kemajuan) ||
+            !kemajuan.adaMateriBaru
+        ? null
+        : tahap.expand((t) => t.sesi).firstWhere((s) => s.sesi == sekarang);
+  }
+
+  /// Sesi yang terakhir selesai sebelum [sekarang]. Kosong kalau belum ada.
+  Sesi? sebelumSekarang(Kemajuan kemajuan) {
+    final letak = sesi.indexOf(sekarang(kemajuan));
+    return letak == 0 ? null : sesi[letak - 1];
+  }
+
   /// Tahap pelajaran [id], juga kalau berkasnya belum ada.
   TahapJalur tahapDari(String id) {
     final nomor = int.parse(id.split('.').first);
@@ -177,16 +199,17 @@ class Jalur {
     return tahap.firstWhere((t) => t.sesi.any((s) => s.sesi == sekarang));
   }
 
-  /// Sesi terbuka setelah semua cek paham dan penutup sebelumnya lulus. Sesi
-  /// yang berkasnya belum ada tidak menghalangi sesi sesudahnya.
+  /// Sesi terbuka setelah semua sesi sebelumnya selesai, paling banyak satu sesi
+  /// baru sehari. Sesi yang berkasnya belum ada tidak menghalangi sesi
+  /// sesudahnya.
   KeadaanSesi keadaan(SesiJalur baris, Kemajuan kemajuan) {
     final sesi = baris.sesi;
     if (sesi == null) return KeadaanSesi.belumAda;
     if (sesi.sudahSelesai(kemajuan)) return KeadaanSesi.selesai;
-    if (sesi == sekarang(kemajuan)) return KeadaanSesi.sekarang;
-    return this.sesi
-            .takeWhile((s) => s != sesi)
-            .every((s) => s.sudahLulus(kemajuan))
+    if (sesi == sekarang(kemajuan)) {
+      return besok(kemajuan) == null ? KeadaanSesi.sekarang : KeadaanSesi.besok;
+    }
+    return sesi.sudahMulai(kemajuan)
         ? KeadaanSesi.terbuka
         : KeadaanSesi.terkunci;
   }

@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { mirip, tolakCari } from '../pelajaran/balik.mjs';
 import { bacaFolder, bacaRujukan } from '../pelajaran/rujukan.mjs';
-import { bisaDicari, hitung, periksaBank } from './periksa.mjs';
+import { hitung, periksaBank } from './periksa.mjs';
+import { susun } from './susun.mjs';
 
 const r = bacaRujukan();
 const pelajaran = bacaFolder('data/pelajaran/');
@@ -76,14 +78,40 @@ test('soal hanya memakai kosakata yang sudah diajarkan', () => {
   ditolak((b) => { const { s, pengecoh } = soal(b, '1.2'); s.pilihan[pengecoh] = 'ard'; }, /baru diajarkan di 1\.4/);
 });
 
-test('soal bisa dibalik hanya kalau katanya satu-satunya jawaban', () => {
-  const cari = (nyala) => {
-    const l = Object.values(bank).flatMap((b) => b.latihan).find((x) => x.soal.some((s) => s.nyala === nyala));
-    return bisaDicari(l.soal.find((s) => s.nyala === nyala), l, r);
-  };
-  assert.equal(cari('112:1:3'), true);
-  // Dua kata, dan kata berawalan.
-  assert.equal(cari('96:2:1-2'), false);
-  assert.equal(cari('91:6:1'), false);
-  assert.equal(cari('114:5:5'), true);
+const soalBank = (b, jenis) => Object.values(b).flatMap((x) => x.latihan).filter((l) => l.jenis === jenis).flatMap((l) => l.soal);
+const pertama = (b, jenis) => soalBank(b, jenis)[0];
+
+test('soal dari arti ke kata Arab sama dengan hasil penyusunnya', () => {
+  for (const [nama, b] of Object.entries(bank)) {
+    const tersimpan = b.latihan.filter((l) => ['pilih-arab', 'cari-arti'].includes(l.jenis));
+    assert.deepEqual(tersimpan, susun(b, r), `${nama} berbeda, jalankan npm run susun`);
+  }
+});
+
+test('memilih kata Arab: hanya satu jawabannya', () => {
+  const ubah = (f) => (b) => f(pertama(b, 'pilih-arab'));
+  ditolak(ubah((s) => { s.arti = 'bukan artinya'; }), /pilih-arab|bukan artinya|arti/);
+  ditolak(ubah((s) => { s.pilihan[(s.jawab + 1) % 4] = s.pilihan[s.jawab]; }), /pilihan/);
+  ditolak(ubah((s) => { s.pilihan[(s.jawab + 1) % 4] = 'ard'; }), /baru diajarkan di 1\.4/);
+  // لِـ dan إِلَىٰ bisa saling menggantikan.
+  assert.ok(mirip(r.kosakata.get('li'), r.kosakata.get('ila')));
+  assert.ok(!mirip(r.kosakata.get('ard'), r.kosakata.get('qalb')));
+});
+
+test('mencari kata di ayat: data yang diubah ditolak', () => {
+  const ubah = (f) => (b) => f(pertama(b, 'cari-arti'), soalBank(b, 'cari-arti'));
+  ditolak(ubah((s) => { s.terjemahan += ' tambahan'; }), /terjemahan/);
+  ditolak(ubah((s) => { s.ayat.kata.pop(); }), /kata/);
+  ditolak(ubah((s) => { s.kenal = { [s.cari]: { dari: [s.kosakata], teks: s.arti } }; }), /kenal/);
+  ditolak(ubah((s, semua) => { Object.assign(semua[1], structuredClone(s), { id: 'bank-cari-lagi' }); }), /sudah dicari di/);
+});
+
+test('kata dicari hanya kalau menjadi satu-satunya jawaban', () => {
+  const tolak = (ayat, nomor, kosakata, arti) => tolakCari({ ayat, cari: `${ayat}:${nomor}`, kosakata, arti }, r);
+  for (const s of soalBank(bank, 'cari-arti')) assert.equal(tolakCari({ ...s, ayat: s.ayat.lokasi }, r), null, s.id);
+  assert.match(tolak('91:6', 1, 'ard', 'bumi'), /berdiri sendiri/);
+  assert.match(tolak('20:4', 4, 'ard', 'tanah'), /bukan arti/);
+  assert.match(tolak('2:255', 1, 'allah', 'Allah'), /batasnya 10/);
+  // قَالَ dan أَقُولُ di ayat yang sama.
+  assert.ok(tolak('38:84', 1, 'qala', 'berfirman'));
 });

@@ -178,7 +178,7 @@ class _SoalAkarState extends State<_SoalAkar> {
       ),
       panel: !_dijawab
           ? PetunjukPolos(
-              petunjuk,
+              giliran.petunjuk(petunjuk),
               tombol: TombolTeks(
                 'Hapus huruf terakhir',
                 gaya: Huruf.isi.copyWith(

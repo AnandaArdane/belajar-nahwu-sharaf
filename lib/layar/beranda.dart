@@ -7,11 +7,13 @@ import '../data/pemuat.dart';
 import '../data/sesi.dart';
 import '../gaya/huruf.dart';
 import '../gaya/warna.dart';
+import '../komponen/ikon.dart';
 import '../komponen/kepala_ungu.dart';
 import '../komponen/pekan_ini.dart';
 import '../komponen/teks_menyala.dart';
 import '../komponen/tombol.dart';
 import '../latihan/ulang.dart';
+import 'putaran.dart';
 
 /// Kata yang sudah menyala, sesi berikutnya, dan hari belajar pekan ini.
 class LayarBeranda extends StatelessWidget {
@@ -22,6 +24,7 @@ class LayarBeranda extends StatelessWidget {
     required this.hariIni,
     required this.buka,
     required this.bukaUlang,
+    required this.latihan,
     required this.bukaAyat,
   });
 
@@ -30,6 +33,9 @@ class LayarBeranda extends StatelessWidget {
   final DateTime hariIni;
   final ValueChanged<Sesi> buka;
   final VoidCallback bukaUlang;
+
+  /// Memulai putaran latihan.
+  final VoidCallback latihan;
   final ValueChanged<AyatMenyala> bukaAyat;
 
   @override
@@ -51,24 +57,37 @@ class LayarBeranda extends StatelessWidget {
 
   SesiHariIni _sesi() {
     final jalur = isi.jalur;
-    final ulang = isi.ulang;
-    final jadwal = ulang.jadwal(kemajuan);
+    final jadwal = isi.ulang.jadwal(kemajuan);
     final tempo = jadwal.jatuhTempo;
-    final berikutnya = jalur.sekarang(kemajuan);
+    final sekarang = jalur.sekarang(kemajuan);
+    final besok = jalur.besok(kemajuan);
     // Ulangan adalah bagian sesi sesudah latihan. Jadi sesi yang selesai hari
-    // ini tetap tampil sampai ulangannya selesai juga.
-    final sesi = tempo.isEmpty
-        ? berikutnya
-        : jalur.sesi.lastWhere(_selesaiHariIni, orElse: () => berikutnya);
+    // ini tetap tampil sampai ulangannya selesai juga, walaupun sesi berikutnya
+    // sudah boleh dibuka.
+    final sesi = switch (jalur.sebelumSekarang(kemajuan)) {
+      final lalu? when besok != null => lalu,
+      final lalu? when tempo.isNotEmpty && _selesaiHariIni(lalu) => lalu,
+      _ => sekarang,
+    };
     final selesai = sesi.sudahSelesai(kemajuan);
     final mengulang = selesai && tempo.isNotEmpty;
-    final mulai = sesi.pelajaran.any((p) => kemajuan.sudahLulus(p.id));
+    final putaran = kemajuan.putaranHariIni;
+    final cukup = selesai && !mengulang && putaran >= putaranCukup;
     final ayat = isi.surah.ayatUntuk(sesi, kemajuan, jalur.sesi.indexOf(sesi));
     return SesiHariIni(
-      keterangan: mengulang
-          ? 'sekitar ${BahanUlang.menit(tempo.length)} menit'
+      judul: mengulang
+          ? 'Tinggal ulangan'
+          : cukup
+          ? 'Cukup untuk hari ini'
           : selesai
-          ? 'Selesai'
+          ? 'Sesi hari ini selesai'
+          : 'Sesi hari ini',
+      keterangan: mengulang
+          ? isi.ulang.jumlah(tempo)
+          : cukup
+          ? '$putaran putaran'
+          : selesai
+          ? null
           : 'sekitar ${sesi.menit} menit',
       bagian: [
         if (sesi is Penutup)
@@ -89,10 +108,12 @@ class LayarBeranda extends StatelessWidget {
         if (jadwal.bahan.isNotEmpty)
           BagianSesi(
             'Ulang',
-            tempo.isEmpty
-                ? kapanUlang(jadwal.berikutnya.keys.first)
-                : ulang.jumlah(tempo),
-            menyala: mengulang,
+            tempo.isNotEmpty
+                ? isi.ulang.jumlah(tempo)
+                : selesai && kemajuan.ulanganHariIni
+                ? 'Selesai'
+                : kapanUlang(jadwal.berikutnya.keys.first),
+            menyala: selesai && tempo.isEmpty,
             ketuk: bukaUlang,
           ),
         if (ayat != null)
@@ -106,18 +127,23 @@ class LayarBeranda extends StatelessWidget {
       tombol: mengulang
           ? 'Mulai ulangan'
           : selesai
-          ? 'Ulangi sesi'
-          : mulai
+          ? 'Latihan lagi'
+          : sesi.sudahMulai(kemajuan)
           ? 'Lanjutkan sesi'
           : 'Mulai sesi',
-      ketuk: mengulang ? bukaUlang : () => buka(sesi),
+      gaya: cukup ? GayaTombol.garis : GayaTombol.utama,
+      ketuk: mengulang
+          ? bukaUlang
+          : selesai
+          ? latihan
+          : () => buka(sesi),
+      besok: besok?.judul,
     );
   }
 
   bool _selesaiHariIni(Sesi sesi) =>
-      switch (kemajuan.pelajaran(sesi.idLatihan).latihan) {
-        final waktu? =>
-          sesi.sudahSelesai(kemajuan) && tanggal(waktu) == tanggal(hariIni),
+      switch (kemajuan.pelajaran(sesi.idLatihan).latihanPertama) {
+        final waktu? => tanggal(waktu) == tanggal(hariIni),
         null => false,
       };
 }
@@ -210,21 +236,30 @@ class BagianSesi {
   final VoidCallback? ketuk;
 }
 
-/// Isi sesi berikutnya dan tombol untuk memulainya.
+/// Isi sesi hari ini dan tombol untuk langkah berikutnya.
 class SesiHariIni extends StatelessWidget {
   const SesiHariIni({
     super.key,
+    this.judul = 'Sesi hari ini',
     this.keterangan,
     required this.bagian,
     required this.tombol,
+    this.gaya = GayaTombol.utama,
     required this.ketuk,
+    this.besok,
   });
+
+  final String judul;
 
   /// Tulisan kecil di kanan judul.
   final String? keterangan;
   final List<BagianSesi> bagian;
   final String tombol;
+  final GayaTombol gaya;
   final VoidCallback ketuk;
+
+  /// Judul sesi yang terbuka besok. Kosong kalau tidak ada.
+  final String? besok;
 
   @override
   Widget build(BuildContext context) {
@@ -241,7 +276,7 @@ class SesiHariIni extends StatelessWidget {
               child: Semantics(
                 header: true,
                 child: Text(
-                  'Sesi hari ini',
+                  judul,
                   style: Huruf.judulBagian.copyWith(height: 1.45),
                 ),
               ),
@@ -261,8 +296,49 @@ class SesiHariIni extends StatelessWidget {
           children: [for (final b in bagian) Expanded(child: _Bagian(b))],
         ),
         const SizedBox(height: 16),
-        Tombol(tombol, panah: true, ketuk: ketuk),
+        Tombol(tombol, gaya: gaya, panah: true, ketuk: ketuk),
+        if (besok case final judul?) ...[
+          const SizedBox(height: 10),
+          _Besok(judul),
+        ],
       ],
+    );
+  }
+}
+
+/// Sesi yang terbuka besok. Hanya pemberitahuan, jadi tidak bisa diketuk.
+class _Besok extends StatelessWidget {
+  const _Besok(this.judul);
+
+  final String judul;
+
+  @override
+  Widget build(BuildContext context) {
+    return MergeSemantics(
+      child: Container(
+        constraints: const BoxConstraints(minHeight: 50),
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
+        decoration: const BoxDecoration(
+          color: Warna.lembut,
+          borderRadius: BorderRadius.all(Radius.circular(16)),
+        ),
+        child: Row(
+          spacing: 10,
+          children: [
+            const Ikon(GambarIkon.gembok, ukuran: 18, warna: Warna.tintaRedup),
+            Expanded(
+              child: Text(
+                judul,
+                style: Huruf.keterangan.copyWith(fontWeight: FontWeight.w600),
+              ),
+            ),
+            Text(
+              'Terbuka besok',
+              style: Huruf.kecil.copyWith(color: Warna.tintaRedup),
+            ),
+          ],
+        ),
+      ),
     );
   }
 }

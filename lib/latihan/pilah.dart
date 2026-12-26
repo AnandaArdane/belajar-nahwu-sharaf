@@ -48,8 +48,10 @@ class LatihanPilah extends Latihan {
     judul: judul,
     pilihan: _pilihan,
     soal: _soal[soal],
-    petunjuk:
-        'Ketuk bentuk yang sesuai. Soal ${soal + 1} dari ${_soal.length}.',
+    // Di putaran, nomornya di latihan asalnya tidak berarti apa-apa.
+    petunjuk: giliran.putaran
+        ? 'Ketuk bentuk yang sesuai.'
+        : 'Ketuk bentuk yang sesuai. Soal ${soal + 1} dari ${_soal.length}.',
     giliran: giliran,
   );
 }
@@ -163,12 +165,14 @@ class _SoalPilahState extends State<_SoalPilah> {
         ),
       ),
       panel: _dipilih == null
-          ? PetunjukPolos(petunjuk)
+          ? PetunjukPolos(giliran.petunjuk(petunjuk))
           : PanelHasil(
               judul: _benar ? 'Benar' : 'Belum tepat',
               pembuka:
                   '${pilihan.firstWhere((p) => p.jenis == soal.jawab).nama}.',
-              isi: soal.alasan,
+              isi: _benar
+                  ? soal.alasan
+                  : '${soal.alasan}${giliran.kalimatUlang}',
               benar: _benar,
               tandai: giliran.tandai,
               ulang: giliran.ulang,

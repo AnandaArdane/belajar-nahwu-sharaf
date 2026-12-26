@@ -8,6 +8,7 @@
 | AI | Tidak ada AI di dalam aplikasi |
 | Pemeriksaan isi | Belum ada ustadz, jadi hanya memakai data yang sumbernya jelas |
 | Alur belajar | Penjelasan dulu, lalu cek paham, lalu latihan. Pembahasan baru terbuka setelah yang sekarang dipahami |
+| Sesi baru | Satu sesi baru setiap hari, termasuk penutup tahap. Sesudahnya ulangan dan putaran latihan 10 soal, sebanyak yang dimau. Sesi lama selalu boleh diulang |
 | Istilah | Istilah di penjelasan bisa diketuk untuk melihat ringkasan dan contohnya |
 | Layar tanda isim | "Ketuk bagian katanya" |
 | Font | Readex Pro. Kata yang bertanwin dhammah memakai Baloo Bhaijaan 2 di desain |
