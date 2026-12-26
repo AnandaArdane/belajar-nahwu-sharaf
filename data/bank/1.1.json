@@ -1,0 +1,147 @@
+{
+  "format": 1,
+  "id": "1.1",
+  "latihan": [
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "11:6:13-16", "kata": ["كُلٌّ", "فِى", "كِتَـٰبٍ", "مُّبِينٍ"]},
+        {"lokasi": "17:58:14-18", "kata": ["كَانَ", "ذَٰلِكَ", "فِى", "ٱلْكِتَـٰبِ", "مَسْطُورًا"]},
+        {"lokasi": "20:114:14-17", "kata": ["وَقُل", "رَّبِّ", "زِدْنِى", "عِلْمًا"]},
+        {"lokasi": "28:2", "kata": ["تِلْكَ", "ءَايَـٰتُ", "ٱلْكِتَـٰبِ", "ٱلْمُبِينِ"]},
+        {"lokasi": "37:117", "kata": ["وَءَاتَيْنَـٰهُمَا", "ٱلْكِتَـٰبَ", "ٱلْمُسْتَبِينَ"]},
+        {"lokasi": "39:49:16-22", "kata": ["بَلْ", "هِىَ", "فِتْنَةٌ", "وَلَـٰكِنَّ", "أَكْثَرَهُمْ", "لَا", "يَعْلَمُونَ"]},
+        {"lokasi": "40:2", "kata": ["تَنزِيلُ", "ٱلْكِتَـٰبِ", "مِنَ", "ٱللَّهِ", "ٱلْعَزِيزِ", "ٱلْعَلِيمِ"]},
+        {"lokasi": "40:35:16-23", "kata": ["كَذَٰلِكَ", "يَطْبَعُ", "ٱللَّهُ", "عَلَىٰ", "كُلِّ", "قَلْبِ", "مُتَكَبِّرٍ", "جَبَّارٍ"]},
+        {"lokasi": "46:2", "kata": ["تَنزِيلُ", "ٱلْكِتَـٰبِ", "مِنَ", "ٱللَّهِ", "ٱلْعَزِيزِ", "ٱلْحَكِيمِ"]},
+        {"lokasi": "56:78", "kata": ["فِى", "كِتَـٰبٍ", "مَّكْنُونٍ"]},
+        {"lokasi": "78:29", "kata": ["وَكُلَّ", "شَىْءٍ", "أَحْصَيْنَـٰهُ", "كِتَـٰبًا"]},
+        {"lokasi": "83:7", "kata": ["كَلَّآ", "إِنَّ", "كِتَـٰبَ", "ٱلْفُجَّارِ", "لَفِى", "سِجِّينٍ"]},
+        {"lokasi": "83:9", "kata": ["كِتَـٰبٌ", "مَّرْقُومٌ"]},
+        {"lokasi": "83:18", "kata": ["كَلَّآ", "إِنَّ", "كِتَـٰبَ", "ٱلْأَبْرَارِ", "لَفِى", "عِلِّيِّينَ"]}
+      ],
+      "soal": [
+        {
+          "id": "bank-11-6-15",
+          "nyala": "11:6:15",
+          "pilihan": ["qalb", {"teks": "kitab", "dari": ["kitab"], "kutipan": "Semuanya tertulis dalam Kitab yang nyata"}, "ilm", "fitnah"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Semuanya tertulis dalam Kitab yang nyata”."
+        },
+        {
+          "id": "bank-17-58-17",
+          "nyala": "17:58:17",
+          "pilihan": ["ilm", "fitnah", {"teks": "kitab", "dari": ["kitab"], "kutipan": "telah tertulis di dalam kitab"}, "qalb"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “telah tertulis di dalam kitab”."
+        },
+        {
+          "id": "bank-20-114-17",
+          "nyala": "20:114:17",
+          "pilihan": ["qalb", "qalam", "fitnah", {"teks": "ilmu", "dari": ["ilm"], "kutipan": "tambahkanlah kepadaku ilmu pengetahuan"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “tambahkanlah kepadaku ilmu pengetahuan”."
+        },
+        {
+          "id": "bank-28-2-3",
+          "nyala": "28:2:3",
+          "pilihan": [{"teks": "kitab", "dari": ["kitab"], "kutipan": "Ini adalah ayat-ayat Kitab (Al-Qur`ān) yang nyata"}, "ilm", "qalam", "fitnah"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Ini adalah ayat-ayat Kitab (Al-Qur`ān) yang nyata”."
+        },
+        {
+          "id": "bank-37-117-2",
+          "nyala": "37:117:2",
+          "pilihan": [
+            "ilm",
+            "fitnah",
+            {"teks": "kitab", "dari": ["kitab"], "kutipan": "Kami berikan kepada keduanya kitab yang sangat jelas"},
+            "qalam"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Kami berikan kepada keduanya kitab yang sangat jelas”."
+        },
+        {
+          "id": "bank-39-49-18",
+          "nyala": "39:49:18",
+          "pilihan": ["qalam", {"teks": "ujian", "dari": ["fitnah"], "kutipan": "Sebenarnya itu adalah ujian"}, "kitab", "qalb"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sebenarnya itu adalah ujian”."
+        },
+        {
+          "id": "bank-40-2-2",
+          "nyala": "40:2:2",
+          "pilihan": ["qalb", {"teks": "kitab", "dari": ["kitab"], "kutipan": "Diturunkan Kitab ini (Al-Qur`ān) dari Allah Yang"}, "qalam", "fitnah"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Diturunkan Kitab ini (Al-Qur`ān) dari Allah Yang”."
+        },
+        {
+          "id": "bank-40-35-21",
+          "nyala": "40:35:21",
+          "pilihan": [
+            {"teks": "hati", "dari": ["qalb"], "kutipan": "Demikianlah Allah mengunci mati hati orang yang sombong dan sewenang-wenang"},
+            "kitab",
+            "fitnah",
+            "qalam"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Demikianlah Allah mengunci mati hati orang yang sombong dan sewenang-wenang”."
+        },
+        {
+          "id": "bank-46-2-2",
+          "nyala": "46:2:2",
+          "pilihan": ["qalb", "qalam", "fitnah", {"teks": "kitab", "dari": ["kitab"], "kutipan": "Diturunkan kitab ini dari Allah Yang Maha"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Diturunkan kitab ini dari Allah Yang Maha”."
+        },
+        {
+          "id": "bank-56-78-2",
+          "nyala": "56:78:2",
+          "pilihan": ["ilm", "qalb", "fitnah", {"teks": "kitab", "dari": ["kitab"], "kutipan": "pada kitab yang terpelihara"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “pada kitab yang terpelihara”."
+        },
+        {
+          "id": "bank-78-29-4",
+          "nyala": "78:29:4",
+          "pilihan": ["qalb", "ilm", "qalam", {"teks": "kitab", "dari": ["kitab"], "kutipan": "Kami catat dalam suatu kitab"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Kami catat dalam suatu kitab”."
+        },
+        {
+          "id": "bank-83-7-3",
+          "nyala": "83:7:3",
+          "pilihan": [
+            {"teks": "kitab", "dari": ["kitab"], "kutipan": "karena sesungguhnya kitab orang yang durhaka tersimpan dalam"},
+            "ilm",
+            "qalb",
+            "fitnah"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “karena sesungguhnya kitab orang yang durhaka tersimpan dalam”."
+        },
+        {
+          "id": "bank-83-9-1",
+          "nyala": "83:9:1",
+          "pilihan": [{"teks": "kitab", "dari": ["kitab"], "kutipan": "kitab yang bertulis"}, "fitnah", "ilm", "qalam"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “kitab yang bertulis”."
+        },
+        {
+          "id": "bank-83-18-3",
+          "nyala": "83:18:3",
+          "pilihan": [
+            {"teks": "kitab", "dari": ["kitab"], "kutipan": "sesungguhnya kitab orang-orang berbakti itu (tersimpan) dalam"},
+            "fitnah",
+            "ilm",
+            "qalam"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “sesungguhnya kitab orang-orang berbakti itu (tersimpan) dalam”."
+        }
+      ]
+    }
+  ]
+}

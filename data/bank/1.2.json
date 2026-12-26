@@ -1,0 +1,773 @@
+{
+  "format": 1,
+  "id": "1.2",
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "bank-pasang-1-2-1",
+          "arti": ["kitab", "yaqulu", "man", "min", "ilm"],
+          "kata": ["min", "man", "kitab", "ilm", "yaqulu"],
+          "ingat": {
+            "min": "Kasrah, dibaca min.",
+            "man": "Fathah, dibaca man.",
+            "kitab": "Bunyinya sama dengan kata kitab.",
+            "ilm": "Bunyinya dekat dengan kata ilmu.",
+            "yaqulu": "Berakhir dengan dhammah."
+          }
+        },
+        {
+          "id": "bank-pasang-1-2-2",
+          "arti": ["qalb", "qalam", "fitnah", "nas", "min"],
+          "kata": ["min", "fitnah", "nas", "qalam", "qalb"],
+          "ingat": {
+            "min": "Kasrah, dibaca min.",
+            "fitnah": "Artinya sudah bergeser dari kata fitnah.",
+            "nas": "Kata ini ada di nama surah terakhir, an-Nas.",
+            "qalam": "Ingat kata kalam, alat untuk menulis.",
+            "qalb": "Ingat kata kalbu."
+          }
+        },
+        {
+          "id": "bank-pasang-1-2-3",
+          "arti": ["fitnah", "yaqulu", "man", "min", "qalam"],
+          "kata": ["yaqulu", "fitnah", "min", "qalam", "man"],
+          "ingat": {
+            "yaqulu": "Berakhir dengan dhammah.",
+            "fitnah": "Artinya sudah bergeser dari kata fitnah.",
+            "min": "Kasrah, dibaca min.",
+            "qalam": "Ingat kata kalam, alat untuk menulis.",
+            "man": "Fathah, dibaca man."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "5:49:29-33", "kata": ["وَإِنَّ", "كَثِيرًا", "مِّنَ", "ٱلنَّاسِ", "لَفَـٰسِقُونَ"]},
+        {"lokasi": "10:92:8-14", "kata": ["وَإِنَّ", "كَثِيرًا", "مِّنَ", "ٱلنَّاسِ", "عَنْ", "ءَايَـٰتِنَا", "لَغَـٰفِلُونَ"]},
+        {"lokasi": "12:103", "kata": ["وَمَآ", "أَكْثَرُ", "ٱلنَّاسِ", "وَلَوْ", "حَرَصْتَ", "بِمُؤْمِنِينَ"]},
+        {"lokasi": "20:47:17-21", "kata": ["وَٱلسَّلَـٰمُ", "عَلَىٰ", "مَنِ", "ٱتَّبَعَ", "ٱلْهُدَىٰٓ"]},
+        {"lokasi": "20:61:12-15", "kata": ["وَقَدْ", "خَابَ", "مَنِ", "ٱفْتَرَىٰ"]},
+        {"lokasi": "20:64:6-10", "kata": ["وَقَدْ", "أَفْلَحَ", "ٱلْيَوْمَ", "مَنِ", "ٱسْتَعْلَىٰ"]},
+        {"lokasi": "20:76:9-12", "kata": ["وَذَٰلِكَ", "جَزَآءُ", "مَن", "تَزَكَّىٰ"]},
+        {"lokasi": "24:38:9-14", "kata": ["وَٱللَّهُ", "يَرْزُقُ", "مَن", "يَشَآءُ", "بِغَيْرِ", "حِسَابٍ"]},
+        {"lokasi": "24:46:5-11", "kata": ["وَٱللَّهُ", "يَهْدِى", "مَن", "يَشَآءُ", "إِلَىٰ", "صِرَٰطٍ", "مُّسْتَقِيمٍ"]},
+        {"lokasi": "26:89", "kata": ["إِلَّا", "مَنْ", "أَتَى", "ٱللَّهَ", "بِقَلْبٍ", "سَلِيمٍ"]},
+        {"lokasi": "26:221", "kata": ["هَلْ", "أُنَبِّئُكُمْ", "عَلَىٰ", "مَن", "تَنَزَّلُ", "ٱلشَّيَـٰطِينُ"]},
+        {"lokasi": "30:8:16-22", "kata": ["وَإِنَّ", "كَثِيرًا", "مِّنَ", "ٱلنَّاسِ", "بِلِقَآئِ", "رَبِّهِمْ", "لَكَـٰفِرُونَ"]},
+        {"lokasi": "33:4:23-28", "kata": ["وَٱللَّهُ", "يَقُولُ", "ٱلْحَقَّ", "وَهُوَ", "يَهْدِى", "ٱلسَّبِيلَ"]},
+        {"lokasi": "36:78:6-11", "kata": ["قَالَ", "مَن", "يُحْىِ", "ٱلْعِظَـٰمَ", "وَهِىَ", "رَمِيمٌ"]},
+        {"lokasi": "37:52", "kata": ["يَقُولُ", "أَءِنَّكَ", "لَمِنَ", "ٱلْمُصَدِّقِينَ"]},
+        {"lokasi": "37:163", "kata": ["إِلَّا", "مَنْ", "هُوَ", "صَالِ", "ٱلْجَحِيمِ"]},
+        {"lokasi": "40:13:10-14", "kata": ["وَمَا", "يَتَذَكَّرُ", "إِلَّا", "مَن", "يُنِيبُ"]},
+        {"lokasi": "40:28:32-39", "kata": ["إِنَّ", "ٱللَّهَ", "لَا", "يَهْدِى", "مَنْ", "هُوَ", "مُسْرِفٌ", "كَذَّابٌ"]},
+        {"lokasi": "40:34:24-30", "kata": ["كَذَٰلِكَ", "يُضِلُّ", "ٱللَّهُ", "مَنْ", "هُوَ", "مُسْرِفٌ", "مُّرْتَابٌ"]},
+        {"lokasi": "50:33", "kata": ["مَّنْ", "خَشِىَ", "ٱلرَّحْمَـٰنَ", "بِٱلْغَيْبِ", "وَجَآءَ", "بِقَلْبٍ", "مُّنِيبٍ"]},
+        {"lokasi": "50:41", "kata": ["وَٱسْتَمِعْ", "يَوْمَ", "يُنَادِ", "ٱلْمُنَادِ", "مِن", "مَّكَانٍ", "قَرِيبٍ"]},
+        {"lokasi": "50:45:9-13", "kata": ["فَذَكِّرْ", "بِٱلْقُرْءَانِ", "مَن", "يَخَافُ", "وَعِيدِ"]},
+        {"lokasi": "51:9", "kata": ["يُؤْفَكُ", "عَنْهُ", "مَنْ", "أُفِكَ"]},
+        {"lokasi": "51:33", "kata": ["لِنُرْسِلَ", "عَلَيْهِمْ", "حِجَارَةً", "مِّن", "طِينٍ"]},
+        {"lokasi": "51:36", "kata": ["فَمَا", "وَجَدْنَا", "فِيهَا", "غَيْرَ", "بَيْتٍ", "مِّنَ", "ٱلْمُسْلِمِينَ"]},
+        {"lokasi": "53:46", "kata": ["مِن", "نُّطْفَةٍ", "إِذَا", "تُمْنَىٰ"]},
+        {"lokasi": "54:8:4-8", "kata": ["يَقُولُ", "ٱلْكَـٰفِرُونَ", "هَـٰذَا", "يَوْمٌ", "عَسِرٌ"]},
+        {"lokasi": "54:20", "kata": ["تَنزِعُ", "ٱلنَّاسَ", "كَأَنَّهُمْ", "أَعْجَازُ", "نَخْلٍ", "مُّنقَعِرٍ"]},
+        {"lokasi": "54:26", "kata": ["سَيَعْلَمُونَ", "غَدًا", "مَّنِ", "ٱلْكَذَّابُ", "ٱلْأَشِرُ"]},
+        {"lokasi": "54:35:4-7", "kata": ["كَذَٰلِكَ", "نَجْزِى", "مَن", "شَكَرَ"]},
+        {"lokasi": "55:14", "kata": ["خَلَقَ", "ٱلْإِنسَـٰنَ", "مِن", "صَلْصَـٰلٍ", "كَٱلْفَخَّارِ"]},
+        {"lokasi": "56:13", "kata": ["ثُلَّةٌ", "مِّنَ", "ٱلْأَوَّلِينَ"]},
+        {"lokasi": "56:14", "kata": ["وَقَلِيلٌ", "مِّنَ", "ٱلْـَٔاخِرِينَ"]},
+        {"lokasi": "56:18", "kata": ["بِأَكْوَابٍ", "وَأَبَارِيقَ", "وَكَأْسٍ", "مِّن", "مَّعِينٍ"]},
+        {"lokasi": "56:40", "kata": ["وَثُلَّةٌ", "مِّنَ", "ٱلْـَٔاخِرِينَ"]},
+        {"lokasi": "56:91", "kata": ["فَسَلَـٰمٌ", "لَّكَ", "مِنْ", "أَصْحَـٰبِ", "ٱلْيَمِينِ"]},
+        {"lokasi": "67:29:8-13", "kata": ["فَسَتَعْلَمُونَ", "مَنْ", "هُوَ", "فِى", "ضَلَـٰلٍ", "مُّبِينٍ"]},
+        {"lokasi": "68:19", "kata": ["فَطَافَ", "عَلَيْهَا", "طَآئِفٌ", "مِّن", "رَّبِّكَ", "وَهُمْ", "نَآئِمُونَ"]},
+        {"lokasi": "69:36", "kata": ["وَلَا", "طَعَامٌ", "إِلَّا", "مِنْ", "غِسْلِينٍ"]},
+        {"lokasi": "69:43", "kata": ["تَنزِيلٌ", "مِّن", "رَّبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "70:3", "kata": ["مِّنَ", "ٱللَّهِ", "ذِى", "ٱلْمَعَارِجِ"]},
+        {"lokasi": "77:20", "kata": ["أَلَمْ", "نَخْلُقكُّم", "مِّن", "مَّآءٍ", "مَّهِينٍ"]},
+        {"lokasi": "78:14", "kata": ["وَأَنزَلْنَا", "مِنَ", "ٱلْمُعْصِرَٰتِ", "مَآءً", "ثَجَّاجًا"]},
+        {"lokasi": "78:36", "kata": ["جَزَآءً", "مِّن", "رَّبِّكَ", "عَطَآءً", "حِسَابًا"]},
+        {"lokasi": "79:37", "kata": ["فَأَمَّا", "مَن", "طَغَىٰ"]},
+        {"lokasi": "80:5", "kata": ["أَمَّا", "مَنِ", "ٱسْتَغْنَىٰ"]},
+        {"lokasi": "80:8", "kata": ["وَأَمَّا", "مَن", "جَآءَكَ", "يَسْعَىٰ"]},
+        {"lokasi": "80:34", "kata": ["يَوْمَ", "يَفِرُّ", "ٱلْمَرْءُ", "مِنْ", "أَخِيهِ"]},
+        {"lokasi": "83:6", "kata": ["يَوْمَ", "يَقُومُ", "ٱلنَّاسُ", "لِرَبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "83:25", "kata": ["يُسْقَوْنَ", "مِن", "رَّحِيقٍ", "مَّخْتُومٍ"]},
+        {"lokasi": "86:6", "kata": ["خُلِقَ", "مِن", "مَّآءٍ", "دَافِقٍ"]},
+        {"lokasi": "87:10", "kata": ["سَيَذَّكَّرُ", "مَن", "يَخْشَىٰ"]},
+        {"lokasi": "87:14", "kata": ["قَدْ", "أَفْلَحَ", "مَن", "تَزَكَّىٰ"]},
+        {"lokasi": "88:5", "kata": ["تُسْقَىٰ", "مِنْ", "عَيْنٍ", "ءَانِيَةٍ"]},
+        {"lokasi": "88:6", "kata": ["لَّيْسَ", "لَهُمْ", "طَعَامٌ", "إِلَّا", "مِن", "ضَرِيعٍ"]},
+        {"lokasi": "88:23", "kata": ["إِلَّا", "مَن", "تَوَلَّىٰ", "وَكَفَرَ"]},
+        {"lokasi": "89:24", "kata": ["يَقُولُ", "يَـٰلَيْتَنِى", "قَدَّمْتُ", "لِحَيَاتِى"]},
+        {"lokasi": "90:6", "kata": ["يَقُولُ", "أَهْلَكْتُ", "مَالًا", "لُّبَدًا"]},
+        {"lokasi": "91:9", "kata": ["قَدْ", "أَفْلَحَ", "مَن", "زَكَّىٰهَا"]},
+        {"lokasi": "91:10", "kata": ["وَقَدْ", "خَابَ", "مَن", "دَسَّىٰهَا"]},
+        {"lokasi": "92:5", "kata": ["فَأَمَّا", "مَنْ", "أَعْطَىٰ", "وَٱتَّقَىٰ"]},
+        {"lokasi": "93:4", "kata": ["وَلَلْـَٔاخِرَةُ", "خَيْرٌ", "لَّكَ", "مِنَ", "ٱلْأُولَىٰ"]},
+        {"lokasi": "96:2", "kata": ["خَلَقَ", "ٱلْإِنسَـٰنَ", "مِنْ", "عَلَقٍ"]},
+        {"lokasi": "97:3", "kata": ["لَيْلَةُ", "ٱلْقَدْرِ", "خَيْرٌ", "مِّنْ", "أَلْفِ", "شَهْرٍ"]},
+        {"lokasi": "101:4", "kata": ["يَوْمَ", "يَكُونُ", "ٱلنَّاسُ", "كَٱلْفَرَاشِ", "ٱلْمَبْثُوثِ"]},
+        {"lokasi": "105:4", "kata": ["تَرْمِيهِم", "بِحِجَارَةٍ", "مِّن", "سِجِّيلٍ"]},
+        {"lokasi": "113:2", "kata": ["مِن", "شَرِّ", "مَا", "خَلَقَ"]},
+        {"lokasi": "114:1", "kata": ["قُلْ", "أَعُوذُ", "بِرَبِّ", "ٱلنَّاسِ"]},
+        {"lokasi": "114:2", "kata": ["مَلِكِ", "ٱلنَّاسِ"]},
+        {"lokasi": "114:3", "kata": ["إِلَـٰهِ", "ٱلنَّاسِ"]},
+        {"lokasi": "114:4", "kata": ["مِن", "شَرِّ", "ٱلْوَسْوَاسِ", "ٱلْخَنَّاسِ"]},
+        {"lokasi": "114:5", "kata": ["ٱلَّذِى", "يُوَسْوِسُ", "فِى", "صُدُورِ", "ٱلنَّاسِ"]}
+      ],
+      "soal": [
+        {
+          "id": "bank-5-49-32",
+          "nyala": "5:49:32",
+          "pilihan": [
+            {"teks": "manusia", "dari": ["nas"], "kutipan": "Dan sesungguhnya kebanyakan manusia adalah orang-orang yang fasik"},
+            "qalb",
+            "kitab",
+            "fitnah"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Dan sesungguhnya kebanyakan manusia adalah orang-orang yang fasik”."
+        },
+        {
+          "id": "bank-10-92-11",
+          "nyala": "10:92:11",
+          "pilihan": [
+            "qalb",
+            "kitab",
+            "qalam",
+            {"teks": "manusia", "dari": ["nas"], "kutipan": "dan sesungguhnya kebanyakan dari manusia lengah dari tanda-tanda kekuasaan Kami"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “dan sesungguhnya kebanyakan dari manusia lengah dari tanda-tanda kekuasaan Kami”."
+        },
+        {
+          "id": "bank-12-103-3",
+          "nyala": "12:103:3",
+          "pilihan": ["kitab", {"teks": "manusia", "dari": ["nas"], "kutipan": "Dan sebagian besar manusia tidak akan beriman"}, "qalb", "qalam"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Dan sebagian besar manusia tidak akan beriman”."
+        },
+        {
+          "id": "bank-20-47-19",
+          "nyala": "20:47:19",
+          "pilihan": [
+            "min",
+            "kitab",
+            {"teks": "orang yang", "dari": ["man"], "kutipan": "keselamatan itu dilimpahkan kepada orang yang mengikuti petunjuk"},
+            "fitnah"
+          ],
+          "jawab": 2,
+          "alasan": "Ini kata مَنْ. Sukunnya berganti kasrah karena kata sesudahnya. Di terjemahannya: “keselamatan itu dilimpahkan kepada orang yang mengikuti petunjuk”."
+        },
+        {
+          "id": "bank-20-61-14",
+          "nyala": "20:61:14",
+          "pilihan": [
+            "min",
+            {"teks": "orang yang", "dari": ["man"], "kutipan": "Dan sesungguhnya telah merugi orang yang mengada-adakan kedustaan"},
+            "qalam",
+            "ilm"
+          ],
+          "jawab": 1,
+          "alasan": "Ini kata مَنْ. Sukunnya berganti kasrah karena kata sesudahnya. Di terjemahannya: “Dan sesungguhnya telah merugi orang yang mengada-adakan kedustaan”."
+        },
+        {
+          "id": "bank-20-64-9",
+          "nyala": "20:64:9",
+          "pilihan": [
+            {"teks": "orang yang", "dari": ["man"], "kutipan": "Dan sesungguhnya beruntunglah orang yang menang pada hari ini"},
+            "min",
+            "kitab",
+            "fitnah"
+          ],
+          "jawab": 0,
+          "alasan": "Ini kata مَنْ. Sukunnya berganti kasrah karena kata sesudahnya. Di terjemahannya: “Dan sesungguhnya beruntunglah orang yang menang pada hari ini”."
+        },
+        {
+          "id": "bank-20-76-11",
+          "nyala": "20:76:11",
+          "pilihan": ["min", "kitab", {"teks": "orang yang", "dari": ["man"], "kutipan": "itu adalah balasan bagi orang yang bersih"}, "qalb"],
+          "jawab": 2,
+          "alasan": "Ini kata مَنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “itu adalah balasan bagi orang yang bersih”."
+        },
+        {
+          "id": "bank-24-38-11",
+          "nyala": "24:38:11",
+          "pilihan": [
+            {"teks": "siapa", "dari": ["man"], "kutipan": "Allah memberi rezeki kepada siapa yang dikehendaki-Nya tanpa batas"},
+            "min",
+            "kitab",
+            "yaqulu"
+          ],
+          "jawab": 0,
+          "alasan": "Ini kata مَنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “Allah memberi rezeki kepada siapa yang dikehendaki-Nya tanpa batas”."
+        },
+        {
+          "id": "bank-24-46-7",
+          "nyala": "24:46:7",
+          "pilihan": [
+            "min",
+            "yaqulu",
+            {"teks": "siapa", "dari": ["man"], "kutipan": "Dan Allah memimpin siapa yang dikehendaki-Nya kepada jalan yang"},
+            "kitab"
+          ],
+          "jawab": 2,
+          "alasan": "Ini kata مَنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “Dan Allah memimpin siapa yang dikehendaki-Nya kepada jalan yang”."
+        },
+        {
+          "id": "bank-26-89-2",
+          "nyala": "26:89:2",
+          "pilihan": [
+            "min",
+            "ilm",
+            {"teks": "orang yang", "dari": ["man"], "kutipan": "kecuali orang-orang yang menghadap Allah dengan hati yang"},
+            "fitnah"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “kecuali orang-orang yang menghadap Allah dengan hati yang”."
+        },
+        {
+          "id": "bank-26-221-4",
+          "nyala": "26:221:4",
+          "pilihan": ["min", "fitnah", {"teks": "siapa", "dari": ["man"], "kutipan": "kepada siapa setan-setan itu turun"}, "qalam"],
+          "jawab": 2,
+          "alasan": "Ini kata مَنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “kepada siapa setan-setan itu turun”."
+        },
+        {
+          "id": "bank-30-8-19",
+          "nyala": "30:8:19",
+          "pilihan": [
+            {"teks": "manusia", "dari": ["nas"], "kutipan": "kebanyakan di antara manusia benar-benar ingkar akan pertemuan dengan"},
+            "qalam",
+            "fitnah",
+            "qalb"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “kebanyakan di antara manusia benar-benar ingkar akan pertemuan dengan”."
+        },
+        {
+          "id": "bank-33-4-24",
+          "nyala": "33:4:24",
+          "pilihan": [
+            "qalb",
+            "fitnah",
+            "qalam",
+            {"teks": "mengatakan", "dari": ["yaqulu"], "kutipan": "Dan Allah mengatakan yang sebenarnya dan Dia menunjukkan"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Dan Allah mengatakan yang sebenarnya dan Dia menunjukkan”."
+        },
+        {
+          "id": "bank-36-78-7",
+          "nyala": "36:78:7",
+          "pilihan": ["min", "ilm", {"teks": "siapa", "dari": ["man"], "kutipan": "Siapakah yang dapat menghidupkan tulang belulang"}, "qalam"],
+          "jawab": 2,
+          "alasan": "Ini kata مَنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “Siapakah yang dapat menghidupkan tulang belulang”."
+        },
+        {
+          "id": "bank-37-52-1",
+          "nyala": "37:52:1",
+          "pilihan": ["qalb", {"teks": "berkata", "dari": ["yaqulu"], "kutipan": "yang berkata"}, "fitnah", "min"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “yang berkata”."
+        },
+        {
+          "id": "bank-37-163-2",
+          "nyala": "37:163:2",
+          "pilihan": [
+            "min",
+            {"teks": "orang yang", "dari": ["man"], "kutipan": "kecuali orang-orang yang akan masuk neraka yang menyala"},
+            "yaqulu",
+            "qalb"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “kecuali orang-orang yang akan masuk neraka yang menyala”."
+        },
+        {
+          "id": "bank-40-13-13",
+          "nyala": "40:13:13",
+          "pilihan": ["min", {"teks": "orang yang", "dari": ["man"], "kutipan": "kecuali orang-orang yang kembali"}, "kitab", "qalb"],
+          "jawab": 1,
+          "alasan": "Ini kata مَنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “kecuali orang-orang yang kembali”."
+        },
+        {
+          "id": "bank-40-28-36",
+          "nyala": "40:28:36",
+          "pilihan": [
+            "min",
+            "kitab",
+            {"teks": "orang yang", "dari": ["man"], "kutipan": "Allah tidak menunjuki orang-orang yang melampaui batas lagi pendusta"},
+            "ilm"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Allah tidak menunjuki orang-orang yang melampaui batas lagi pendusta”."
+        },
+        {
+          "id": "bank-40-34-27",
+          "nyala": "40:34:27",
+          "pilihan": [
+            "min",
+            "kitab",
+            "ilm",
+            {"teks": "orang yang", "dari": ["man"], "kutipan": "Allah menyesatkan orang-orang yang melampaui batas dan ragu-ragu"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Allah menyesatkan orang-orang yang melampaui batas dan ragu-ragu”."
+        },
+        {
+          "id": "bank-50-33-1",
+          "nyala": "50:33:1",
+          "pilihan": ["min", {"teks": "orang yang", "dari": ["man"], "kutipan": "orang yang takut kepada Tuhan Yang Maha"}, "fitnah", "ilm"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “orang yang takut kepada Tuhan Yang Maha”."
+        },
+        {
+          "id": "bank-50-41-5",
+          "nyala": "50:41:5",
+          "pilihan": [
+            {"teks": "dari", "dari": ["min"], "kutipan": "hari penyeru (malaikat) menyeru dari tempat yang dekat"},
+            "man",
+            "yaqulu",
+            "fitnah"
+          ],
+          "jawab": 0,
+          "alasan": "Ini kata مِنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “hari penyeru (malaikat) menyeru dari tempat yang dekat”."
+        },
+        {
+          "id": "bank-50-45-11",
+          "nyala": "50:45:11",
+          "pilihan": [
+            "min",
+            "kitab",
+            "fitnah",
+            {"teks": "orang yang", "dari": ["man"], "kutipan": "beri peringatanlah dengan Al-Qur`ān orang yang takut dengan ancaman-Ku"}
+          ],
+          "jawab": 3,
+          "alasan": "Ini kata مَنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “beri peringatanlah dengan Al-Qur`ān orang yang takut dengan ancaman-Ku”."
+        },
+        {
+          "id": "bank-51-9-3",
+          "nyala": "51:9:3",
+          "pilihan": [
+            "min",
+            {"teks": "orang yang", "dari": ["man"], "kutipan": "darinya (rasul dan Al-Qur`ān) orang yang dipalingkan"},
+            "qalam",
+            "kitab"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “darinya (rasul dan Al-Qur`ān) orang yang dipalingkan”."
+        },
+        {
+          "id": "bank-51-33-4",
+          "nyala": "51:33:4",
+          "pilihan": ["man", "qalb", "qalam", {"teks": "dari", "dari": ["min"], "kutipan": "timpakan kepada mereka batu-batu dari tanah"}],
+          "jawab": 3,
+          "alasan": "Ini kata مِنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “timpakan kepada mereka batu-batu dari tanah”."
+        },
+        {
+          "id": "bank-51-36-6",
+          "nyala": "51:36:6",
+          "pilihan": ["man", "qalam", {"teks": "dari", "dari": ["min"], "kutipan": "kecuali sebuah rumah dari orang yang berserah diri"}, "kitab"],
+          "jawab": 2,
+          "alasan": "Ini kata مِنْ. Sukunnya berganti fathah karena kata sesudahnya. Di terjemahannya: “kecuali sebuah rumah dari orang yang berserah diri”."
+        },
+        {
+          "id": "bank-53-46-1",
+          "nyala": "53:46:1",
+          "pilihan": ["man", "kitab", {"teks": "dari", "dari": ["min"], "kutipan": "dari air mani"}, "ilm"],
+          "jawab": 2,
+          "alasan": "Ini kata مِنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “dari air mani”."
+        },
+        {
+          "id": "bank-54-8-4",
+          "nyala": "54:8:4",
+          "pilihan": [{"teks": "berkata", "dari": ["yaqulu"], "kutipan": "Orang-orang kafir berkata"}, "nas", "qalam", "qalb"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Orang-orang kafir berkata”."
+        },
+        {
+          "id": "bank-54-20-2",
+          "nyala": "54:20:2",
+          "pilihan": [
+            {"teks": "manusia", "dari": ["nas"], "kutipan": "yang menggelimpangkan manusia seakan-akan mereka pokok kurma yang"},
+            "qalam",
+            "kitab",
+            "fitnah"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “yang menggelimpangkan manusia seakan-akan mereka pokok kurma yang”."
+        },
+        {
+          "id": "bank-54-26-3",
+          "nyala": "54:26:3",
+          "pilihan": [
+            "min",
+            {"teks": "siapa", "dari": ["man"], "kutipan": "Kelak mereka akan mengetahui siapakah yang sebenarnya amat pendusta lagi"},
+            "qalam",
+            "yaqulu"
+          ],
+          "jawab": 1,
+          "alasan": "Ini kata مَنْ. Sukunnya berganti kasrah karena kata sesudahnya. Di terjemahannya: “Kelak mereka akan mengetahui siapakah yang sebenarnya amat pendusta lagi”."
+        },
+        {
+          "id": "bank-54-35-6",
+          "nyala": "54:35:6",
+          "pilihan": ["min", "ilm", {"teks": "orang yang", "dari": ["man"], "kutipan": "memberi balasan kepada orang-orang yang bersyukur"}, "kitab"],
+          "jawab": 2,
+          "alasan": "Ini kata مَنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “memberi balasan kepada orang-orang yang bersyukur”."
+        },
+        {
+          "id": "bank-55-14-3",
+          "nyala": "55:14:3",
+          "pilihan": [
+            "man",
+            {"teks": "dari", "dari": ["min"], "kutipan": "Dia menciptakan manusia dari tanah kering seperti tembikar"},
+            "fitnah",
+            "kitab"
+          ],
+          "jawab": 1,
+          "alasan": "Ini kata مِنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “Dia menciptakan manusia dari tanah kering seperti tembikar”."
+        },
+        {
+          "id": "bank-56-13-2",
+          "nyala": "56:13:2",
+          "pilihan": [{"teks": "dari", "dari": ["min"], "kutipan": "Segolongan besar dari orang-orang yang terdahulu"}, "man", "kitab", "ilm"],
+          "jawab": 0,
+          "alasan": "Ini kata مِنْ. Sukunnya berganti fathah karena kata sesudahnya. Di terjemahannya: “Segolongan besar dari orang-orang yang terdahulu”."
+        },
+        {
+          "id": "bank-56-14-2",
+          "nyala": "56:14:2",
+          "pilihan": ["man", {"teks": "dari", "dari": ["min"], "kutipan": "dan segolongan kecil dari orang-orang yang kemudian"}, "qalam", "nas"],
+          "jawab": 1,
+          "alasan": "Ini kata مِنْ. Sukunnya berganti fathah karena kata sesudahnya. Di terjemahannya: “dan segolongan kecil dari orang-orang yang kemudian”."
+        },
+        {
+          "id": "bank-56-18-4",
+          "nyala": "56:18:4",
+          "pilihan": ["man", "yaqulu", "kitab", {"teks": "dari", "dari": ["min"], "kutipan": "berisi minuman yang diambil dari air yang mengalir"}],
+          "jawab": 3,
+          "alasan": "Ini kata مِنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “berisi minuman yang diambil dari air yang mengalir”."
+        },
+        {
+          "id": "bank-56-40-2",
+          "nyala": "56:40:2",
+          "pilihan": [{"teks": "dari", "dari": ["min"], "kutipan": "dan segolongan besar pula dari orang yang kemudian"}, "man", "nas", "yaqulu"],
+          "jawab": 0,
+          "alasan": "Ini kata مِنْ. Sukunnya berganti fathah karena kata sesudahnya. Di terjemahannya: “dan segolongan besar pula dari orang yang kemudian”."
+        },
+        {
+          "id": "bank-56-91-3",
+          "nyala": "56:91:3",
+          "pilihan": ["man", {"teks": "dari", "dari": ["min"], "kutipan": "keselamatanlah bagimu karena kamu dari golongan kanan"}, "kitab", "qalam"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “keselamatanlah bagimu karena kamu dari golongan kanan”."
+        },
+        {
+          "id": "bank-67-29-9",
+          "nyala": "67:29:9",
+          "pilihan": [
+            {"teks": "siapa", "dari": ["man"], "kutipan": "Kelak kamu akan mengetahui siapakah yang berada dalam kesesatan yang"},
+            "min",
+            "qalam",
+            "qalb"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Kelak kamu akan mengetahui siapakah yang berada dalam kesesatan yang”."
+        },
+        {
+          "id": "bank-68-19-4",
+          "nyala": "68:19:4",
+          "pilihan": [
+            "man",
+            "fitnah",
+            "nas",
+            {"teks": "dari", "dari": ["min"], "kutipan": "diliputi malapetaka (yang datang) dari Tuhan-mu ketika mereka sedang tidur"}
+          ],
+          "jawab": 3,
+          "alasan": "Ini kata مِنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “diliputi malapetaka (yang datang) dari Tuhan-mu ketika mereka sedang tidur”."
+        },
+        {
+          "id": "bank-69-36-4",
+          "nyala": "69:36:4",
+          "pilihan": ["man", {"teks": "dari", "dari": ["min"], "kutipan": "sedikit pun (baginya) kecuali dari darah dan nanah"}, "qalb", "yaqulu"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “sedikit pun (baginya) kecuali dari darah dan nanah”."
+        },
+        {
+          "id": "bank-69-43-2",
+          "nyala": "69:43:2",
+          "pilihan": ["man", "kitab", "fitnah", {"teks": "dari", "dari": ["min"], "kutipan": "adalah wahyu yang diturunkan dari Tuhan semesta alam"}],
+          "jawab": 3,
+          "alasan": "Ini kata مِنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “adalah wahyu yang diturunkan dari Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-70-3-1",
+          "nyala": "70:3:1",
+          "pilihan": [{"teks": "dari", "dari": ["min"], "kutipan": "dari Allah"}, "man", "ilm", "yaqulu"],
+          "jawab": 0,
+          "alasan": "Ini kata مِنْ. Sukunnya berganti fathah karena kata sesudahnya. Di terjemahannya: “dari Allah”."
+        },
+        {
+          "id": "bank-77-20-3",
+          "nyala": "77:20:3",
+          "pilihan": ["man", "yaqulu", {"teks": "dari", "dari": ["min"], "kutipan": "Bukankah Kami menciptakan kamu dari air yang hina"}, "kitab"],
+          "jawab": 2,
+          "alasan": "Ini kata مِنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “Bukankah Kami menciptakan kamu dari air yang hina”."
+        },
+        {
+          "id": "bank-78-14-2",
+          "nyala": "78:14:2",
+          "pilihan": ["man", {"teks": "dari", "dari": ["min"], "kutipan": "dan Kami turunkan dari awan air yang banyak tercurah"}, "kitab", "yaqulu"],
+          "jawab": 1,
+          "alasan": "Ini kata مِنْ. Sukunnya berganti fathah karena kata sesudahnya. Di terjemahannya: “dan Kami turunkan dari awan air yang banyak tercurah”."
+        },
+        {
+          "id": "bank-78-36-2",
+          "nyala": "78:36:2",
+          "pilihan": [
+            "man",
+            {"teks": "dari", "dari": ["min"], "kutipan": "Sebagai balasan dari Tuhan-mu dan pemberian yang cukup"},
+            "fitnah",
+            "kitab"
+          ],
+          "jawab": 1,
+          "alasan": "Ini kata مِنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “Sebagai balasan dari Tuhan-mu dan pemberian yang cukup”."
+        },
+        {
+          "id": "bank-79-37-2",
+          "nyala": "79:37:2",
+          "pilihan": ["min", "kitab", "qalb", {"teks": "orang yang", "dari": ["man"], "kutipan": "Adapun orang yang melampaui batas"}],
+          "jawab": 3,
+          "alasan": "Ini kata مَنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “Adapun orang yang melampaui batas”."
+        },
+        {
+          "id": "bank-80-5-2",
+          "nyala": "80:5:2",
+          "pilihan": [{"teks": "orang yang", "dari": ["man"], "kutipan": "Adapun orang yang merasa dirinya serba cukup"}, "min", "ilm", "yaqulu"],
+          "jawab": 0,
+          "alasan": "Ini kata مَنْ. Sukunnya berganti kasrah karena kata sesudahnya. Di terjemahannya: “Adapun orang yang merasa dirinya serba cukup”."
+        },
+        {
+          "id": "bank-80-8-2",
+          "nyala": "80:8:2",
+          "pilihan": [
+            "min",
+            "yaqulu",
+            "qalam",
+            {"teks": "orang yang", "dari": ["man"], "kutipan": "Dan adapun orang yang datang kepadamu dengan bersegera"}
+          ],
+          "jawab": 3,
+          "alasan": "Ini kata مَنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “Dan adapun orang yang datang kepadamu dengan bersegera”."
+        },
+        {
+          "id": "bank-80-34-4",
+          "nyala": "80:34:4",
+          "pilihan": [{"teks": "dari", "dari": ["min"], "kutipan": "hari ketika manusia lari dari saudaranya"}, "man", "ilm", "nas"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “hari ketika manusia lari dari saudaranya”."
+        },
+        {
+          "id": "bank-83-6-3",
+          "nyala": "83:6:3",
+          "pilihan": [
+            "fitnah",
+            "kitab",
+            "qalam",
+            {"teks": "manusia", "dari": ["nas"], "kutipan": "hari (ketika) manusia berdiri menghadap Tuhan semesta alam"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “hari (ketika) manusia berdiri menghadap Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-83-25-2",
+          "nyala": "83:25:2",
+          "pilihan": ["man", "qalb", "nas", {"teks": "dari", "dari": ["min"], "kutipan": "Mereka diberi minum dari khamar murni yang dilak"}],
+          "jawab": 3,
+          "alasan": "Ini kata مِنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “Mereka diberi minum dari khamar murni yang dilak”."
+        },
+        {
+          "id": "bank-86-6-2",
+          "nyala": "86:6:2",
+          "pilihan": ["man", "kitab", "fitnah", {"teks": "dari", "dari": ["min"], "kutipan": "Dia diciptakan dari air yang terpancar"}],
+          "jawab": 3,
+          "alasan": "Ini kata مِنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “Dia diciptakan dari air yang terpancar”."
+        },
+        {
+          "id": "bank-87-10-2",
+          "nyala": "87:10:2",
+          "pilihan": ["min", "kitab", "qalam", {"teks": "orang yang", "dari": ["man"], "kutipan": "orang yang takut (kepada Allah) akan mendapat"}],
+          "jawab": 3,
+          "alasan": "Ini kata مَنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “orang yang takut (kepada Allah) akan mendapat”."
+        },
+        {
+          "id": "bank-87-14-3",
+          "nyala": "87:14:3",
+          "pilihan": [
+            {"teks": "orang yang", "dari": ["man"], "kutipan": "Sesungguhnya beruntunglah orang yang membersihkan diri"},
+            "min",
+            "ilm",
+            "qalam"
+          ],
+          "jawab": 0,
+          "alasan": "Ini kata مَنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “Sesungguhnya beruntunglah orang yang membersihkan diri”."
+        },
+        {
+          "id": "bank-88-5-2",
+          "nyala": "88:5:2",
+          "pilihan": [{"teks": "dari", "dari": ["min"], "kutipan": "diberi minum (dengan air) dari sumber yang sangat panas"}, "man", "ilm", "kitab"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “diberi minum (dengan air) dari sumber yang sangat panas”."
+        },
+        {
+          "id": "bank-88-6-5",
+          "nyala": "88:6:5",
+          "pilihan": [
+            {"teks": "dari", "dari": ["min"], "kutipan": "tiada memperoleh makanan selain dari pohon yang berduri"},
+            "man",
+            "yaqulu",
+            "qalb"
+          ],
+          "jawab": 0,
+          "alasan": "Ini kata مِنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “tiada memperoleh makanan selain dari pohon yang berduri”."
+        },
+        {
+          "id": "bank-88-23-2",
+          "nyala": "88:23:2",
+          "pilihan": ["min", "qalam", {"teks": "orang yang", "dari": ["man"], "kutipan": "tetapi orang yang berpaling dan kafir"}, "ilm"],
+          "jawab": 2,
+          "alasan": "Ini kata مَنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “tetapi orang yang berpaling dan kafir”."
+        },
+        {
+          "id": "bank-89-24-1",
+          "nyala": "89:24:1",
+          "pilihan": ["qalb", "qalam", "min", {"teks": "mengatakan", "dari": ["yaqulu"], "kutipan": "Dia mengatakan"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Dia mengatakan”."
+        },
+        {
+          "id": "bank-90-6-1",
+          "nyala": "90:6:1",
+          "pilihan": ["qalb", {"teks": "mengatakan", "dari": ["yaqulu"], "kutipan": "Dia mengatakan"}, "ilm", "min"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Dia mengatakan”."
+        },
+        {
+          "id": "bank-91-9-3",
+          "nyala": "91:9:3",
+          "pilihan": [
+            "min",
+            {"teks": "orang yang", "dari": ["man"], "kutipan": "sesungguhnya beruntunglah orang yang menyucikan jiwa itu"},
+            "ilm",
+            "kitab"
+          ],
+          "jawab": 1,
+          "alasan": "Ini kata مَنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “sesungguhnya beruntunglah orang yang menyucikan jiwa itu”."
+        },
+        {
+          "id": "bank-91-10-3",
+          "nyala": "91:10:3",
+          "pilihan": ["min", {"teks": "orang yang", "dari": ["man"], "kutipan": "dan sesungguhnya merugilah orang yang mengotorinya"}, "qalam", "ilm"],
+          "jawab": 1,
+          "alasan": "Ini kata مَنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “dan sesungguhnya merugilah orang yang mengotorinya”."
+        },
+        {
+          "id": "bank-92-5-2",
+          "nyala": "92:5:2",
+          "pilihan": ["min", "kitab", "qalam", {"teks": "orang yang", "dari": ["man"], "kutipan": "Adapun orang yang memberikan"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Adapun orang yang memberikan”."
+        },
+        {
+          "id": "bank-93-4-4",
+          "nyala": "93:4:4",
+          "pilihan": ["man", {"teks": "dari", "dari": ["min"], "kutipan": "itu lebih baik bagimu dari permulaan"}, "kitab", "fitnah"],
+          "jawab": 1,
+          "alasan": "Ini kata مِنْ. Sukunnya berganti fathah karena kata sesudahnya. Di terjemahannya: “itu lebih baik bagimu dari permulaan”."
+        },
+        {
+          "id": "bank-96-2-3",
+          "nyala": "96:2:3",
+          "pilihan": ["man", {"teks": "dari", "dari": ["min"], "kutipan": "Dia telah menciptakan manusia dari segumpal darah"}, "qalam", "ilm"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Dia telah menciptakan manusia dari segumpal darah”."
+        },
+        {
+          "id": "bank-97-3-4",
+          "nyala": "97:3:4",
+          "pilihan": [{"teks": "dari", "dari": ["min"], "kutipan": "kemuliaan itu lebih baik dari seribu bulan"}, "man", "kitab", "qalam"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “kemuliaan itu lebih baik dari seribu bulan”."
+        },
+        {
+          "id": "bank-101-4-3",
+          "nyala": "101:4:3",
+          "pilihan": [
+            "qalb",
+            "ilm",
+            {"teks": "manusia", "dari": ["nas"], "kutipan": "Pada hari itu manusia adalah seperti kupu-kupu yang bertebaran"},
+            "fitnah"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Pada hari itu manusia adalah seperti kupu-kupu yang bertebaran”."
+        },
+        {
+          "id": "bank-105-4-3",
+          "nyala": "105:4:3",
+          "pilihan": ["man", "qalb", {"teks": "dari", "dari": ["min"], "kutipan": "mereka dengan batu (berasal) dari tanah yang terbakar"}, "qalam"],
+          "jawab": 2,
+          "alasan": "Ini kata مِنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “mereka dengan batu (berasal) dari tanah yang terbakar”."
+        },
+        {
+          "id": "bank-113-2-1",
+          "nyala": "113:2:1",
+          "pilihan": ["man", {"teks": "dari", "dari": ["min"], "kutipan": "dari kejahatan makhluk-Nya"}, "nas", "kitab"],
+          "jawab": 1,
+          "alasan": "Ini kata مِنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “dari kejahatan makhluk-Nya”."
+        },
+        {
+          "id": "bank-114-1-4",
+          "nyala": "114:1:4",
+          "pilihan": ["kitab", "qalb", {"teks": "manusia", "dari": ["nas"], "kutipan": "manusia"}, "fitnah"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “manusia”."
+        },
+        {
+          "id": "bank-114-2-2",
+          "nyala": "114:2:2",
+          "pilihan": ["kitab", {"teks": "manusia", "dari": ["nas"], "kutipan": "Raja manusia"}, "qalam", "ilm"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Raja manusia”."
+        },
+        {
+          "id": "bank-114-3-2",
+          "nyala": "114:3:2",
+          "pilihan": ["ilm", "fitnah", {"teks": "manusia", "dari": ["nas"], "kutipan": "Sembahan manusia"}, "qalam"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Sembahan manusia”."
+        },
+        {
+          "id": "bank-114-4-1",
+          "nyala": "114:4:1",
+          "pilihan": ["man", "fitnah", {"teks": "dari", "dari": ["min"], "kutipan": "Dari kejahatan (bisikan) setan yang biasa"}, "qalb"],
+          "jawab": 2,
+          "alasan": "Ini kata مِنْ. Sukunnya tidak tertulis di sini. Di terjemahannya: “Dari kejahatan (bisikan) setan yang biasa”."
+        },
+        {
+          "id": "bank-114-5-5",
+          "nyala": "114:5:5",
+          "pilihan": ["fitnah", {"teks": "manusia", "dari": ["nas"], "kutipan": "ke dalam dada manusia"}, "qalb", "qalam"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “ke dalam dada manusia”."
+        }
+      ]
+    }
+  ]
+}

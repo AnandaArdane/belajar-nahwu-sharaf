@@ -1,0 +1,477 @@
+{
+  "format": 1,
+  "id": "1.8",
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "bank-pasang-1-8-1",
+          "arti": ["rabb", "ism", "wajada", "qala", "alamin"],
+          "kata": ["ism", "alamin", "qala", "rabb", "wajada"],
+          "ingat": {
+            "ism": "Ingat “dengan nama Allah”.",
+            "alamin": "Kata ini menutup al-Fatihah ayat 2.",
+            "qala": "Kadang diterjemahkan berfirman.",
+            "rabb": "Tanpa akhiran, artinya Tuhan saja.",
+            "wajada": "Wawunya bagian dari katanya sendiri."
+          }
+        },
+        {
+          "id": "bank-pasang-1-8-2",
+          "arti": ["rabb", "alamin", "kitab", "ism", "ila"],
+          "kata": ["kitab", "rabb", "ila", "alamin", "ism"],
+          "ingat": {
+            "kitab": "Bunyinya sama dengan kata kitab.",
+            "rabb": "Tanpa akhiran, artinya Tuhan saja.",
+            "ila": "Bisa juga berarti kepada.",
+            "alamin": "Kata ini menutup al-Fatihah ayat 2.",
+            "ism": "Ingat “dengan nama Allah”."
+          }
+        },
+        {
+          "id": "bank-pasang-1-8-3",
+          "arti": ["rahman", "alamin", "man", "rabb", "awlad"],
+          "kata": ["awlad", "rabb", "rahman", "alamin", "man"],
+          "ingat": {
+            "awlad": "Di ayatnya disebut setelah harta.",
+            "rabb": "Tanpa akhiran, artinya Tuhan saja.",
+            "rahman": "Di basmalah, kata ini disebut lebih dulu.",
+            "alamin": "Kata ini menutup al-Fatihah ayat 2.",
+            "man": "Fathah, dibaca man."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "1:2", "kata": ["ٱلْحَمْدُ", "لِلَّهِ", "رَبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "2:131:6-9", "kata": ["قَالَ", "أَسْلَمْتُ", "لِرَبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "3:97:19-25", "kata": ["وَمَن", "كَفَرَ", "فَإِنَّ", "ٱللَّهَ", "غَنِىٌّ", "عَنِ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "5:28:12-16", "kata": ["إِنِّىٓ", "أَخَافُ", "ٱللَّهَ", "رَبَّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "6:45:6-9", "kata": ["وَٱلْحَمْدُ", "لِلَّهِ", "رَبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "6:71:36-39", "kata": ["وَأُمِرْنَا", "لِنُسْلِمَ", "لِرَبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "7:54:29-32", "kata": ["تَبَارَكَ", "ٱللَّهُ", "رَبُّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "21:107", "kata": ["وَمَآ", "أَرْسَلْنَـٰكَ", "إِلَّا", "رَحْمَةً", "لِّلْعَـٰلَمِينَ"]},
+        {"lokasi": "26:23", "kata": ["قَالَ", "فِرْعَوْنُ", "وَمَا", "رَبُّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "26:26", "kata": ["قَالَ", "رَبُّكُمْ", "وَرَبُّ", "ءَابَآئِكُمُ", "ٱلْأَوَّلِينَ"]},
+        {"lokasi": "26:48", "kata": ["رَبِّ", "مُوسَىٰ", "وَهَـٰرُونَ"]},
+        {"lokasi": "26:77", "kata": ["فَإِنَّهُمْ", "عَدُوٌّ", "لِّىٓ", "إِلَّا", "رَبَّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "26:98", "kata": ["إِذْ", "نُسَوِّيكُم", "بِرَبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "26:109:6-11", "kata": ["إِنْ", "أَجْرِىَ", "إِلَّا", "عَلَىٰ", "رَبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "29:6:6-10", "kata": ["إِنَّ", "ٱللَّهَ", "لَغَنِىٌّ", "عَنِ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "32:2", "kata": ["تَنزِيلُ", "ٱلْكِتَـٰبِ", "لَا", "رَيْبَ", "فِيهِ", "مِن", "رَّبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "36:58", "kata": ["سَلَـٰمٌ", "قَوْلًا", "مِّن", "رَّبٍّ", "رَّحِيمٍ"]},
+        {"lokasi": "37:87", "kata": ["فَمَا", "ظَنُّكُم", "بِرَبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "37:126", "kata": ["ٱللَّهَ", "رَبَّكُمْ", "وَرَبَّ", "ءَابَآئِكُمُ", "ٱلْأَوَّلِينَ"]},
+        {"lokasi": "37:182", "kata": ["وَٱلْحَمْدُ", "لِلَّهِ", "رَبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "40:64:18-21", "kata": ["فَتَبَارَكَ", "ٱللَّهُ", "رَبُّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "41:9:12-14", "kata": ["ذَٰلِكَ", "رَبُّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "44:8:7-10", "kata": ["رَبُّكُمْ", "وَرَبُّ", "ءَابَآئِكُمُ", "ٱلْأَوَّلِينَ"]},
+        {"lokasi": "69:43", "kata": ["تَنزِيلٌ", "مِّن", "رَّبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "81:27", "kata": ["إِنْ", "هُوَ", "إِلَّا", "ذِكْرٌ", "لِّلْعَـٰلَمِينَ"]},
+        {"lokasi": "83:6", "kata": ["يَوْمَ", "يَقُومُ", "ٱلنَّاسُ", "لِرَبِّ", "ٱلْعَـٰلَمِينَ"]}
+      ],
+      "soal": [
+        {
+          "id": "bank-1-2-4",
+          "nyala": "1:2:4",
+          "pilihan": ["muhammad", "rabb", {"teks": "semesta alam", "dari": ["alamin"], "kutipan": "semesta alam"}, "nas"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “semesta alam”."
+        },
+        {
+          "id": "bank-2-131-9",
+          "nyala": "2:131:9",
+          "pilihan": [
+            "muhammad",
+            {"teks": "semesta alam", "dari": ["alamin"], "kutipan": "tunduk patuh kepada Tuhan semesta alam"},
+            "rabb",
+            "rabbuna"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “tunduk patuh kepada Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-3-97-25",
+          "nyala": "3:97:25",
+          "pilihan": ["qalb", "nas", "alhamd", {"teks": "semesta alam", "dari": ["alamin"], "kutipan": "dari semesta alam"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “dari semesta alam”."
+        },
+        {
+          "id": "bank-5-28-15",
+          "nyala": "5:28:15",
+          "pilihan": [{"teks": "Tuhan", "dari": ["rabb"], "kutipan": "Tuhan seru sekalian alam"}, "rabbuka", "rabbuna", "fitnah"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Tuhan seru sekalian alam”."
+        },
+        {
+          "id": "bank-6-45-9",
+          "nyala": "6:45:9",
+          "pilihan": ["rabbuka", "kitab", "rabb", {"teks": "semesta alam", "dari": ["alamin"], "kutipan": "Tuhan semesta alam"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-6-71-39",
+          "nyala": "6:71:39",
+          "pilihan": [
+            "fitnah",
+            {"teks": "semesta alam", "dari": ["alamin"], "kutipan": "menyerahkan diri kepada Tuhan semesta alam"},
+            "yawm",
+            "muhammad"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “menyerahkan diri kepada Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-7-54-32",
+          "nyala": "7:54:32",
+          "pilihan": [{"teks": "semesta alam", "dari": ["alamin"], "kutipan": "Tuhan semesta alam"}, "ilm", "ism", "yawm"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-21-107-5",
+          "nyala": "21:107:5",
+          "pilihan": [
+            {"teks": "dari semesta alam", "dari": ["min", "alamin"]},
+            {"teks": "bagi semesta alam", "dari": ["li", "alamin"], "kutipan": "melainkan untuk (menjadi) rahmat bagi semesta alam"},
+            {"teks": "bagi manusia", "dari": ["li", "nas"]},
+            {"teks": "di semesta alam", "dari": ["fi", "alamin"]}
+          ],
+          "jawab": 1,
+          "alasan": "لِـ yang menempel berarti bagi. Di terjemahannya: “melainkan untuk (menjadi) rahmat bagi semesta alam”."
+        },
+        {
+          "id": "bank-26-23-4",
+          "nyala": "26:23:4",
+          "pilihan": [{"teks": "Tuhan", "dari": ["rabb"], "kutipan": "Siapa Tuhan semesta alam itu"}, "qalb", "firawn", "ism"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Siapa Tuhan semesta alam itu”."
+        },
+        {
+          "id": "bank-26-23-4-5",
+          "nyala": "26:23:4-5",
+          "pilihan": [
+            {"teks": "Tuhan kami semesta alam", "dari": ["rabbuna", "alamin"]},
+            {"teks": "Tuhan bumi", "dari": ["rabb", "ard"]},
+            {"teks": "Tuhan semesta alam", "dari": ["rabb", "alamin"], "kutipan": "Siapa Tuhan semesta alam itu"},
+            {"teks": "Tuhanmu semesta alam", "dari": ["rabbuka", "alamin"]}
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Siapa Tuhan semesta alam itu”."
+        },
+        {
+          "id": "bank-26-23-5",
+          "nyala": "26:23:5",
+          "pilihan": ["yawm", "nas", "kitab", {"teks": "semesta alam", "dari": ["alamin"], "kutipan": "Siapa Tuhan semesta alam itu"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Siapa Tuhan semesta alam itu”."
+        },
+        {
+          "id": "bank-26-26-3",
+          "nyala": "26:26:3",
+          "pilihan": [
+            {"teks": "dari Tuhan", "dari": ["min", "rabb"]},
+            {"teks": "dan Tuhanmu", "dari": ["wa", "rabbuka"]},
+            {"teks": "dan Tuhan", "dari": ["wa", "rabb"], "kutipan": "Tuhan kamu dan Tuhan nenek-nenek moyang kamu yang dahulu"},
+            {"teks": "dengan Tuhan", "dari": ["bi", "rabb"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Tuhan kamu dan Tuhan nenek-nenek moyang kamu yang dahulu”."
+        },
+        {
+          "id": "bank-26-48-1",
+          "nyala": "26:48:1",
+          "pilihan": [{"teks": "Tuhan", "dari": ["rabb"], "kutipan": "Tuhan Musa dan Hārūn"}, "rabbuka", "alhamd", "ilm"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Tuhan Musa dan Hārūn”."
+        },
+        {
+          "id": "bank-26-77-5",
+          "nyala": "26:77:5",
+          "pilihan": ["rabbuka", "alhamd", {"teks": "Tuhan", "dari": ["rabb"], "kutipan": "kecuali Tuhan Semesta Alam"}, "kitab"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “kecuali Tuhan Semesta Alam”."
+        },
+        {
+          "id": "bank-26-77-5-6",
+          "nyala": "26:77:5-6",
+          "pilihan": [
+            {"teks": "nama semesta alam", "dari": ["ism", "alamin"]},
+            {"teks": "Tuhan semesta alam", "dari": ["rabb", "alamin"], "kutipan": "kecuali Tuhan Semesta Alam"},
+            {"teks": "Tuhan manusia", "dari": ["rabb", "nas"]},
+            {"teks": "Tuhanmu semesta alam", "dari": ["rabbuka", "alamin"]}
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “kecuali Tuhan Semesta Alam”."
+        },
+        {
+          "id": "bank-26-77-6",
+          "nyala": "26:77:6",
+          "pilihan": ["rabb", "firawn", "rahim", {"teks": "semesta alam", "dari": ["alamin"], "kutipan": "kecuali Tuhan Semesta Alam"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “kecuali Tuhan Semesta Alam”."
+        },
+        {
+          "id": "bank-26-98-3",
+          "nyala": "26:98:3",
+          "pilihan": [
+            {"teks": "dan Tuhan", "dari": ["wa", "rabb"]},
+            {"teks": "dengan Tuhan kami", "dari": ["bi", "rabbuna"]},
+            {"teks": "bagi Tuhan", "dari": ["li", "rabb"]},
+            {"teks": "dengan Tuhan", "dari": ["bi", "rabb"], "kutipan": "karena kita mempersamakan kamu dengan Tuhan semesta alam"}
+          ],
+          "jawab": 3,
+          "alasan": "بِـ yang menempel berarti dengan. Di terjemahannya: “karena kita mempersamakan kamu dengan Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-26-98-3-4",
+          "nyala": "26:98:3-4",
+          "pilihan": [
+            {"teks": "kepada Tuhan semesta alam", "dari": ["ila", "rabb", "alamin"]},
+            {"teks": "dengan nama semesta alam", "dari": ["bi", "ism", "alamin"]},
+            {"teks": "dengan Tuhan semesta alam", "dari": ["bi", "rabb", "alamin"], "kutipan": "kita mempersamakan kamu dengan Tuhan semesta alam"},
+            {"teks": "dengan Tuhan bumi", "dari": ["bi", "rabb", "ard"]}
+          ],
+          "jawab": 2,
+          "alasan": "بِـ yang menempel berarti dengan. Di terjemahannya: “kita mempersamakan kamu dengan Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-26-98-4",
+          "nyala": "26:98:4",
+          "pilihan": [
+            "rabb",
+            "fitnah",
+            {"teks": "semesta alam", "dari": ["alamin"], "kutipan": "mempersamakan kamu dengan Tuhan semesta alam"},
+            "rahim"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “mempersamakan kamu dengan Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-26-109-10",
+          "nyala": "26:109:10",
+          "pilihan": ["rabbuka", "firawn", {"teks": "Tuhan", "dari": ["rabb"], "kutipan": "tidak lain hanyalah dari Tuhan semesta alam"}, "rahim"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “tidak lain hanyalah dari Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-26-109-11",
+          "nyala": "26:109:11",
+          "pilihan": ["ard", {"teks": "semesta alam", "dari": ["alamin"], "kutipan": "lain hanyalah dari Tuhan semesta alam"}, "rabbuna", "jinnah"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “lain hanyalah dari Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-29-6-10",
+          "nyala": "29:6:10",
+          "pilihan": ["ism", "ilm", "rabbuna", {"teks": "semesta alam", "dari": ["alamin"], "kutipan": "dari semesta alam"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “dari semesta alam”."
+        },
+        {
+          "id": "bank-32-2-6-7",
+          "nyala": "32:2:6-7",
+          "pilihan": [
+            {"teks": "dari Tuhan", "dari": ["min", "rabb"], "kutipan": "keraguan padanya (adalah) dari Tuhan semesta alam"},
+            {"teks": "kepada Tuhan", "dari": ["ila", "rabb"]},
+            {"teks": "dari Tuhanmu", "dari": ["min", "rabbuka"]},
+            {"teks": "dan Tuhan", "dari": ["wa", "rabb"]}
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “keraguan padanya (adalah) dari Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-32-2-7",
+          "nyala": "32:2:7",
+          "pilihan": ["insan", "rabbuka", "ard", {"teks": "Tuhan", "dari": ["rabb"], "kutipan": "keraguan padanya (adalah) dari Tuhan semesta alam"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “keraguan padanya (adalah) dari Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-32-2-7-8",
+          "nyala": "32:2:7-8",
+          "pilihan": [
+            {"teks": "nama semesta alam", "dari": ["ism", "alamin"]},
+            {"teks": "Tuhan bumi", "dari": ["rabb", "ard"]},
+            {"teks": "Tuhan semesta alam", "dari": ["rabb", "alamin"], "kutipan": "padanya (adalah) dari Tuhan semesta alam"},
+            {"teks": "Tuhanmu semesta alam", "dari": ["rabbuka", "alamin"]}
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “padanya (adalah) dari Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-32-2-8",
+          "nyala": "32:2:8",
+          "pilihan": [
+            "fitnah",
+            "rabbuka",
+            {"teks": "semesta alam", "dari": ["alamin"], "kutipan": "padanya (adalah) dari Tuhan semesta alam"},
+            "qalam"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “padanya (adalah) dari Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-36-58-3-4",
+          "nyala": "36:58:3-4",
+          "pilihan": [
+            {"teks": "bagi Tuhan", "dari": ["li", "rabb"]},
+            {"teks": "dari Tuhan", "dari": ["min", "rabb"], "kutipan": "sebagai ucapan selamat dari Tuhan Yang Maha Penyayang"},
+            {"teks": "dari Allah", "dari": ["min", "allah"]},
+            {"teks": "dan Tuhan", "dari": ["wa", "rabb"]}
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “sebagai ucapan selamat dari Tuhan Yang Maha Penyayang”."
+        },
+        {
+          "id": "bank-36-58-4",
+          "nyala": "36:58:4",
+          "pilihan": ["jinnah", {"teks": "Tuhan", "dari": ["rabb"], "kutipan": "sebagai ucapan selamat dari Tuhan Yang Maha Penyayang"}, "ism", "ilm"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “sebagai ucapan selamat dari Tuhan Yang Maha Penyayang”."
+        },
+        {
+          "id": "bank-37-87-4",
+          "nyala": "37:87:4",
+          "pilihan": [{"teks": "semesta alam", "dari": ["alamin"], "kutipan": "apakah anggapanmu terhadap Tuhan semesta alam"}, "qalb", "ilm", "ism"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “apakah anggapanmu terhadap Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-37-126-3",
+          "nyala": "37:126:3",
+          "pilihan": [
+            {"teks": "bagi Tuhan", "dari": ["li", "rabb"]},
+            {"teks": "dan Tuhan", "dari": ["wa", "rabb"], "kutipan": "Allah Tuhanmu dan Tuhan bapak-bapakmu yang terdahulu"},
+            {"teks": "dan Allah", "dari": ["wa", "allah"]},
+            {"teks": "kepada Tuhan", "dari": ["ila", "rabb"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Allah Tuhanmu dan Tuhan bapak-bapakmu yang terdahulu”."
+        },
+        {
+          "id": "bank-37-182-3",
+          "nyala": "37:182:3",
+          "pilihan": ["rabbuka", "fitnah", "ard", {"teks": "Tuhan", "dari": ["rabb"], "kutipan": "segala puji bagi Allah Tuhan seru sekalian alam"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “segala puji bagi Allah Tuhan seru sekalian alam”."
+        },
+        {
+          "id": "bank-40-64-21",
+          "nyala": "40:64:21",
+          "pilihan": ["ard", "yawm", {"teks": "semesta alam", "dari": ["alamin"], "kutipan": "Tuhan semesta alam"}, "rabbuna"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-41-9-13",
+          "nyala": "41:9:13",
+          "pilihan": ["rabbuka", "rahman", "ard", {"teks": "Tuhan", "dari": ["rabb"], "kutipan": "demikian itu adalah Tuhan semesta alam"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “demikian itu adalah Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-41-9-13-14",
+          "nyala": "41:9:13-14",
+          "pilihan": [
+            {"teks": "Tuhanmu semesta alam", "dari": ["rabbuka", "alamin"]},
+            {"teks": "Tuhan bumi", "dari": ["rabb", "ard"]},
+            {"teks": "Tuhan kami semesta alam", "dari": ["rabbuna", "alamin"]},
+            {"teks": "Tuhan semesta alam", "dari": ["rabb", "alamin"], "kutipan": "demikian itu adalah Tuhan semesta alam"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “demikian itu adalah Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-41-9-14",
+          "nyala": "41:9:14",
+          "pilihan": ["kitab", "alhamd", {"teks": "semesta alam", "dari": ["alamin"], "kutipan": "demikian itu adalah Tuhan semesta alam"}, "rabbuka"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “demikian itu adalah Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-44-8-8",
+          "nyala": "44:8:8",
+          "pilihan": [
+            {"teks": "dari Tuhan", "dari": ["min", "rabb"]},
+            {"teks": "dan Tuhan", "dari": ["wa", "rabb"], "kutipan": "Tuhan-mu dan Tuhan bapak-bapakmu yang terdahulu"},
+            {"teks": "dan Tuhanmu", "dari": ["wa", "rabbuka"]},
+            {"teks": "dengan Tuhan", "dari": ["bi", "rabb"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Tuhan-mu dan Tuhan bapak-bapakmu yang terdahulu”."
+        },
+        {
+          "id": "bank-69-43-2-3",
+          "nyala": "69:43:2-3",
+          "pilihan": [
+            {"teks": "bagi Tuhan", "dari": ["li", "rabb"]},
+            {"teks": "dari Allah", "dari": ["min", "allah"]},
+            {"teks": "dan Tuhan", "dari": ["wa", "rabb"]},
+            {"teks": "dari Tuhan", "dari": ["min", "rabb"], "kutipan": "wahyu yang diturunkan dari Tuhan semesta alam"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “wahyu yang diturunkan dari Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-69-43-3",
+          "nyala": "69:43:3",
+          "pilihan": [{"teks": "Tuhan", "dari": ["rabb"], "kutipan": "wahyu yang diturunkan dari Tuhan semesta alam"}, "rabbuka", "insan", "alamin"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “wahyu yang diturunkan dari Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-69-43-3-4",
+          "nyala": "69:43:3-4",
+          "pilihan": [
+            {"teks": "Tuhan kami semesta alam", "dari": ["rabbuna", "alamin"]},
+            {"teks": "Tuhan semesta alam", "dari": ["rabb", "alamin"], "kutipan": "yang diturunkan dari Tuhan semesta alam"},
+            {"teks": "Tuhan bumi", "dari": ["rabb", "ard"]},
+            {"teks": "Tuhanmu semesta alam", "dari": ["rabbuka", "alamin"]}
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “yang diturunkan dari Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-69-43-4",
+          "nyala": "69:43:4",
+          "pilihan": [
+            "rabbuna",
+            {"teks": "semesta alam", "dari": ["alamin"], "kutipan": "yang diturunkan dari Tuhan semesta alam"},
+            "rabbuka",
+            "qalam"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “yang diturunkan dari Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-81-27-5",
+          "nyala": "81:27:5",
+          "pilihan": [
+            {"teks": "dari semesta alam", "dari": ["min", "alamin"]},
+            {"teks": "bagi manusia", "dari": ["li", "nas"]},
+            {"teks": "bagi semesta alam", "dari": ["li", "alamin"], "kutipan": "tiada lain hanyalah peringatan bagi semesta alam"},
+            {"teks": "di semesta alam", "dari": ["fi", "alamin"]}
+          ],
+          "jawab": 2,
+          "alasan": "لِـ yang menempel berarti bagi. Di terjemahannya: “tiada lain hanyalah peringatan bagi semesta alam”."
+        },
+        {
+          "id": "bank-83-6-5",
+          "nyala": "83:6:5",
+          "pilihan": ["yawm", {"teks": "semesta alam", "dari": ["alamin"], "kutipan": "manusia berdiri menghadap Tuhan semesta alam"}, "ard", "rabb"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “manusia berdiri menghadap Tuhan semesta alam”."
+        }
+      ]
+    }
+  ]
+}
