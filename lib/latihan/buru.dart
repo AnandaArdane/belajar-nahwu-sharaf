@@ -238,7 +238,7 @@ class _SoalBuruState extends State<_SoalBuru> {
       ),
       panel: !beres
           ? PanelPetunjuk(switch (_terakhirDiketuk) {
-              null => soal.petunjuk,
+              null => giliran.petunjuk(soal.petunjuk),
               final i => soal.kata[i].umpan,
             })
           : PanelHasil(

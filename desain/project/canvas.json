@@ -18,6 +18,14 @@
    "name": "Halaman awal pelajaran"
   },
   {
+   "id": "harian",
+   "name": "Sesudah sesi hari ini"
+  },
+  {
+   "id": "kosa",
+   "name": "Soal kosakata baru"
+  },
+  {
    "id": "tiga",
    "name": "Latihan, libur, dan ayat"
   },
@@ -1149,6 +1157,177 @@
    "title": "C. IBM Plex Sans Arabic",
    "is_interactive": true,
    "page": "bacaan"
+  },
+  "BerandaUlang.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Tinggal ulangan",
+   "is_interactive": true,
+   "page": "harian"
+  },
+  "BerandaSelesai.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Semua selesai",
+   "is_interactive": true,
+   "page": "harian"
+  },
+  "BerandaCukup.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Sesudah tiga putaran",
+   "is_interactive": true,
+   "page": "harian"
+  },
+  "JalurBesok.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Sesi berikutnya terbuka besok",
+   "is_interactive": true,
+   "page": "harian"
+  },
+  "JalurBesokKetuk.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Kalau sesi besok diketuk",
+   "is_interactive": true,
+   "page": "harian"
+  },
+  "PutaranArti.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Soal 1: arti kata",
+   "is_interactive": true,
+   "page": "harian"
+  },
+  "PutaranArtiSalah.dc.html": {
+   "x": 470,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Kalau keliru",
+   "is_interactive": true,
+   "page": "harian"
+  },
+  "PutaranKetuk.dc.html": {
+   "x": 940,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Soal 4: ketuk tandanya",
+   "is_interactive": true,
+   "page": "harian"
+  },
+  "PutaranBuru.dc.html": {
+   "x": 1410,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Soal 7: berburu di ayat",
+   "is_interactive": true,
+   "page": "harian"
+  },
+  "PutaranAkhir.dc.html": {
+   "x": 1880,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Yang keliru muncul lagi di akhir",
+   "is_interactive": true,
+   "page": "harian"
+  },
+  "PutaranHasil.dc.html": {
+   "x": 0,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "Ada yang keliru",
+   "is_interactive": true,
+   "page": "harian"
+  },
+  "PutaranSemua.dc.html": {
+   "x": 470,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "Semua langsung benar",
+   "is_interactive": true,
+   "page": "harian"
+  },
+  "PutaranCukup.dc.html": {
+   "x": 940,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "Putaran ketiga",
+   "is_interactive": true,
+   "page": "harian"
+  },
+  "PilihArab.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Pilih kata Arab",
+   "is_interactive": true,
+   "page": "kosa"
+  },
+  "PilihArabBenar.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Benar",
+   "is_interactive": true,
+   "page": "kosa"
+  },
+  "PilihArabSalah.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Kalau keliru",
+   "is_interactive": true,
+   "page": "kosa"
+  },
+  "CariArti.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Cari kata di ayat",
+   "is_interactive": true,
+   "page": "kosa"
+  },
+  "CariArtiBenar.dc.html": {
+   "x": 470,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Benar",
+   "is_interactive": true,
+   "page": "kosa"
+  },
+  "CariArtiSalah.dc.html": {
+   "x": 940,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Kalau keliru",
+   "is_interactive": true,
+   "page": "kosa"
   }
  },
  "order": [
@@ -1275,7 +1454,26 @@
   "TandaKini.dc.html",
   "TandaA.dc.html",
   "TandaB.dc.html",
-  "TandaC.dc.html"
+  "TandaC.dc.html",
+  "BerandaUlang.dc.html",
+  "BerandaSelesai.dc.html",
+  "BerandaCukup.dc.html",
+  "JalurBesok.dc.html",
+  "JalurBesokKetuk.dc.html",
+  "PutaranArti.dc.html",
+  "PutaranArtiSalah.dc.html",
+  "PutaranKetuk.dc.html",
+  "PutaranBuru.dc.html",
+  "PutaranAkhir.dc.html",
+  "PutaranHasil.dc.html",
+  "PutaranSemua.dc.html",
+  "PutaranCukup.dc.html",
+  "PilihArab.dc.html",
+  "PilihArabBenar.dc.html",
+  "PilihArabSalah.dc.html",
+  "CariArti.dc.html",
+  "CariArtiBenar.dc.html",
+  "CariArtiSalah.dc.html"
  ],
  "notes": {
   "t1": {
@@ -1489,6 +1687,46 @@
    "kind": "title1",
    "maxW": 1800,
    "page": "bacaan"
+  },
+  "harian0": {
+   "x": 0,
+   "y": -260,
+   "text": "Beranda dan jalur sesudah sesi hari ini selesai",
+   "kind": "title1",
+   "maxW": 2270,
+   "page": "harian"
+  },
+  "harian1": {
+   "x": 0,
+   "y": 940,
+   "text": "Satu putaran, 10 soal campuran",
+   "kind": "title1",
+   "maxW": 2270,
+   "page": "harian"
+  },
+  "harian2": {
+   "x": 0,
+   "y": 2140,
+   "text": "Hasil putaran",
+   "kind": "title1",
+   "maxW": 1330,
+   "page": "harian"
+  },
+  "kosa0": {
+   "x": 0,
+   "y": -260,
+   "text": "Memilih kata Arab dari artinya",
+   "kind": "title1",
+   "maxW": 1330,
+   "page": "kosa"
+  },
+  "kosa1": {
+   "x": 0,
+   "y": 940,
+   "text": "Mencari kata di ayat dari artinya",
+   "kind": "title1",
+   "maxW": 1330,
+   "page": "kosa"
   }
  },
  "designSystems": []

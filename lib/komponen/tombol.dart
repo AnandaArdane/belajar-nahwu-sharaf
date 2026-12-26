@@ -12,7 +12,14 @@ enum GayaTombol {
   maju(Warna.kuning, Warna.ungu),
 
   /// Pilihan kedua di samping tombol lain.
-  garis(Warna.latar, Warna.ungu, BorderSide(color: Warna.ungu, width: 2));
+  garis(Warna.latar, Warna.ungu, BorderSide(color: Warna.ungu, width: 2)),
+
+  /// Pilihan kedua di atas latar ungu.
+  garisTerang(
+    Colors.transparent,
+    Warna.latar,
+    BorderSide(color: Warna.garisPudar, width: 2),
+  );
 
   const GayaTombol(this.latar, this.tulisan, [this.tepi = BorderSide.none]);
 
@@ -71,6 +78,36 @@ class Tombol extends StatelessWidget {
                   const Ikon(GambarIkon.panahKanan, ukuran: 20),
                 ],
               ),
+      ),
+    );
+  }
+}
+
+/// Dua tombol berdampingan. Yang [pertama] bergaris tepi.
+class DuaTombol extends StatelessWidget {
+  const DuaTombol(
+    this.pertama,
+    this.kedua, {
+    super.key,
+    this.lebar = const (172, 168),
+  });
+
+  final Tombol pertama;
+  final Tombol kedua;
+
+  /// Perbandingan lebarnya. Garis tepi di desain menambah lebar yang pertama.
+  final (int, int) lebar;
+
+  @override
+  Widget build(BuildContext context) {
+    return IntrinsicHeight(
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        spacing: 10,
+        children: [
+          Expanded(flex: lebar.$1, child: pertama),
+          Expanded(flex: lebar.$2, child: kedua),
+        ],
       ),
     );
   }

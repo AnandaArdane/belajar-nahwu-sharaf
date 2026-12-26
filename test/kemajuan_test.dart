@@ -125,4 +125,51 @@ void main() {
       expect((await Kemajuan.buka()).sudahLulus('2.2'), isTrue);
     });
   }
+
+  test('putaran dan ulangan dihitung per hari', () async {
+    var jam = DateTime(2026, 12, 23, 9);
+    Future<Kemajuan> buka() => Kemajuan.buka(null, () => jam);
+    final awal = await buka();
+    expect((awal.putaranHariIni, awal.ulanganHariIni), (0, false));
+    await awal.catatPutaranSelesai();
+    await awal.catatUlanganSelesai();
+    await awal.catatPutaranSelesai();
+    final lagi = await buka();
+    expect((lagi.putaranHariIni, lagi.ulanganHariIni), (2, true));
+    expect(lagi.belajarPada(jam), isTrue);
+    jam = DateTime(2026, 12, 24);
+    expect((lagi.putaranHariIni, lagi.ulanganHariIni), (0, false));
+  });
+
+  test('soal di putaran dicatat tanpa menunda ulangannya', () async {
+    var jam = DateTime(2026, 12, 23, 9);
+    final kemajuan = await Kemajuan.buka(null, () => jam);
+    await kemajuan.catatJawabanPutaran('soal:1.1/a', benar: true);
+    expect(kemajuan.pernahKeliru('soal:1.1/a'), isFalse);
+    await kemajuan.catatJawabanPutaran('soal:1.1/a', benar: false);
+    final tempo = kemajuan.jadwalUlang({}).bahan['soal:1.1/a']!.tempo;
+    jam = jam.add(const Duration(days: 1));
+    await kemajuan.catatJawabanPutaran('soal:1.1/a', benar: true);
+    final lagi = await Kemajuan.buka(null, () => jam);
+    expect(lagi.jadwalUlang({}).bahan['soal:1.1/a']!.tempo, tempo);
+    expect(
+      lagi.terakhirMuncul('soal:1.1/a'),
+      jam.millisecondsSinceEpoch ~/ 1000,
+    );
+  });
+
+  test('materi baru hanya dari yang pertama kali', () async {
+    var jam = DateTime(2026, 12, 23, 9);
+    final kemajuan = await Kemajuan.buka(null, () => jam);
+    expect(kemajuan.adaMateriBaru, isFalse);
+    await kemajuan.catatLatihan('tahap-1', {});
+    expect(kemajuan.adaMateriBaru, isTrue);
+    jam = jam.add(const Duration(days: 1));
+    await kemajuan.catatLatihan('tahap-1', {});
+    expect(kemajuan.adaMateriBaru, isFalse);
+    await kemajuan.catatLatihan('1.1', {});
+    expect(kemajuan.adaMateriBaru, isFalse);
+    await kemajuan.catatLulus('1.2');
+    expect(kemajuan.adaMateriBaru, isTrue);
+  });
 }

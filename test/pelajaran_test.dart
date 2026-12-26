@@ -117,12 +117,15 @@ void main() {
             theme: temaAplikasi,
             home: LayarSesi(
               sesi,
+              jalur: isi.jalur,
               surah: isi.surah,
               ulang: isi.ulang,
               kemajuan: kemajuan,
               tanda: await DaftarTanda.buka(),
               keluar: () {},
               selesai: () => selesai = true,
+              latihan: () {},
+              mulaiUlang: () {},
             ),
           ),
         );

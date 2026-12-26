@@ -146,7 +146,11 @@ void main() {
       berikutnya: berikutnya,
       selesai: () {},
     );
-    Widget kosong() => LayarUlangKosong(berikutnya: berikutnya, belajar: () {});
+    Widget kosong() => LayarUlangKosong(
+      berikutnya: berikutnya,
+      belajar: () {},
+      latihan: () {},
+    );
 
     testWidgets('soal, benar, dan keliru', (tester) async {
       await pasang(tester, tema(soal()));
@@ -315,7 +319,8 @@ void main() {
     besok();
     await bukaAplikasi(tester, kemajuan);
     // Empat kata dan satu soal.
-    await ketuk(tester, find.text('5 soal'));
+    expect(find.text('5 soal'), findsWidgets);
+    await ketuk(tester, find.text('Mulai ulangan'));
     for (var i = 0; i < 4; i++) {
       await jawab(tester, benar: true);
     }
@@ -368,7 +373,10 @@ void main() {
       sesi: sesi,
       kemajuan: kemajuan,
       pertama: true,
+      besok: false,
       selesai: () {},
+      latihan: () {},
+      mulaiUlang: () {},
     );
     for (final p in sesi.pelajaran) {
       await kemajuan.catatLulus(p.id);
