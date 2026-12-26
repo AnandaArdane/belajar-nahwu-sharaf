@@ -204,6 +204,9 @@ class _SoalPasangState extends State<_SoalPasang> {
       tombol: _habis
           ? Tombol(
               giliran.terakhir ? giliran.teksAkhir ?? 'Lanjut' : 'Lanjut',
+              gaya: giliran.terakhir && giliran.putaran
+                  ? GayaTombol.maju
+                  : GayaTombol.utama,
               ketuk: giliran.lanjut,
             )
           : Tombol(
@@ -220,7 +223,10 @@ class _SoalPasangState extends State<_SoalPasang> {
       return (
         'Semua terpasang',
         ulang.isEmpty
-            ? 'Tidak ada yang keliru. Kelima kata ini muncul lagi besok.'
+            // Di putaran, jadwal ulangnya tidak berubah.
+            ? widget.giliran.putaran
+                  ? 'Tidak ada yang keliru.'
+                  : 'Tidak ada yang keliru. Kelima kata ini muncul lagi besok.'
             : 'Yang masih perlu diulang: $ulang. Muncul lagi besok.',
       );
     }

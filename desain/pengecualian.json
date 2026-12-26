@@ -54,5 +54,23 @@
   "JawabAkar": [
     { "x": 243, "y": 500, "lebar": 11, "tinggi": 72, "alasan": "Sebagian ubin م di gambar desain berselisih 1 tingkat warna dari 255 dengan ubin lain yang gayanya sama, karena pembulatan peramban" },
     { "x": 243, "y": 500, "lebar": 72, "tinggi": 10, "alasan": "Sebagian ubin م di gambar desain berselisih 1 tingkat warna dari 255 dengan ubin lain yang gayanya sama, karena pembulatan peramban" }
+  ],
+  "BerandaUlang": [
+    { "x": 186, "y": 102, "lebar": 24, "tinggi": 16, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
+    { "x": 20, "y": 142, "lebar": 350, "tinggi": 44, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
+    { "x": 330, "y": 194, "lebar": 28, "tinggi": 18, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }
+  ],
+  "BerandaSelesai": [
+    { "x": 186, "y": 102, "lebar": 24, "tinggi": 16, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
+    { "x": 20, "y": 142, "lebar": 350, "tinggi": 44, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
+    { "x": 330, "y": 194, "lebar": 28, "tinggi": 18, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }
+  ],
+  "BerandaCukup": [
+    { "x": 186, "y": 102, "lebar": 24, "tinggi": 16, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
+    { "x": 20, "y": 142, "lebar": 350, "tinggi": 44, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
+    { "x": 330, "y": 194, "lebar": 28, "tinggi": 18, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }
+  ],
+  "JalurBesokKetuk": [
+    { "x": 0, "y": 0, "lebar": 390, "tinggi": 627, "alasan": "Jalur di bawah tirai berselisih 1 tingkat warna dari 255 karena mesin gambarnya berbeda. Isinya sudah dibandingkan di JalurBesok" }
   ]
 }

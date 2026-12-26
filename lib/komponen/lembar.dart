@@ -29,21 +29,34 @@ class IsiLembar extends StatelessWidget {
     super.key,
     required this.judul,
     required this.keterangan,
+    this.gayaKeterangan,
+    this.teksBatal = 'Batal',
+    this.lebarTombol = const (172, 168),
     required this.teksSimpan,
     required this.simpan,
-    required this.child,
+    this.child,
   });
 
   final String judul;
   final String keterangan;
+
+  /// Kalau kosong, tulisan kecil yang redup.
+  final TextStyle? gayaKeterangan;
+  final String teksBatal;
+
+  /// Lihat [DuaTombol.lebar].
+  final (int, int) lebarTombol;
   final String teksSimpan;
 
-  /// Lembarnya ditutup sesudahnya. Kosong selama belum ada yang dipilih.
+  /// Dipanggil setelah lembarnya ditutup. Kosong selama belum ada yang dipilih.
   final VoidCallback? simpan;
-  final Widget child;
+
+  /// Pilihannya. Kosong kalau tidak ada yang dipilih.
+  final Widget? child;
 
   @override
   Widget build(BuildContext context) {
+    final child = this.child;
     final simpan = this.simpan;
     return Column(
       mainAxisSize: MainAxisSize.min,
@@ -62,10 +75,16 @@ class IsiLembar extends StatelessWidget {
                 const SizedBox(height: 4),
                 Text(
                   keterangan,
-                  style: Huruf.keterangan.copyWith(color: Warna.tintaRedup),
+                  style:
+                      gayaKeterangan ??
+                      Huruf.keterangan.copyWith(color: Warna.tintaRedup),
                 ),
-                const SizedBox(height: 14),
-                child,
+                if (child != null) ...[
+                  const SizedBox(height: 14),
+                  child,
+                ] else
+                  // Flutter membulatkan tinggi baris di atasnya ke bawah.
+                  const SizedBox(height: 1),
               ],
             ),
           ),
@@ -74,31 +93,22 @@ class IsiLembar extends StatelessWidget {
           top: false,
           child: Padding(
             padding: const EdgeInsets.fromLTRB(20, 16, 20, 20),
-            child: Row(
-              spacing: 10,
-              children: [
-                // Garis tepi di desain menambah lebar tombol pertama.
-                Expanded(
-                  flex: 172,
-                  child: Tombol(
-                    'Batal',
-                    gaya: GayaTombol.garis,
-                    ketuk: () => Navigator.pop(context),
-                  ),
-                ),
-                Expanded(
-                  flex: 168,
-                  child: Tombol(
-                    teksSimpan,
-                    ketuk: simpan == null
-                        ? null
-                        : () {
-                            simpan();
-                            Navigator.pop(context);
-                          },
-                  ),
-                ),
-              ],
+            child: DuaTombol(
+              Tombol(
+                teksBatal,
+                gaya: GayaTombol.garis,
+                ketuk: () => Navigator.pop(context),
+              ),
+              Tombol(
+                teksSimpan,
+                ketuk: simpan == null
+                    ? null
+                    : () {
+                        Navigator.pop(context);
+                        simpan();
+                      },
+              ),
+              lebar: lebarTombol,
             ),
           ),
         ),

@@ -16,6 +16,8 @@ class LayarLatihan extends StatefulWidget {
     required this.keluar,
     required this.selesai,
     this.dijawab,
+    this.kataKeliru,
+    this.putaran = false,
     this.teksAkhir,
     this.tandai,
   }) : assert(latihan.length > 0);
@@ -30,6 +32,13 @@ class LayarLatihan extends StatefulWidget {
   /// Dipanggil setiap kali sebuah soal dijawab, dengan id-nya. Soal yang diulang
   /// dilaporkan lagi.
   final void Function(String id, {required bool benar})? dijawab;
+
+  /// Dipanggil setiap kali ada kata yang keliru di dalam satu soal, dengan id
+  /// seperti "kata:kitab".
+  final ValueChanged<String>? kataKeliru;
+
+  /// Lihat [Giliran.putaran].
+  final bool putaran;
 
   /// Lihat [Giliran.teksAkhir].
   final String? teksAkhir;
@@ -67,13 +76,19 @@ class _LayarLatihanState extends State<LayarLatihan> {
     setState(() => _benar = benar);
   }
 
-  void _catatKata() {
+  void _catatSoal() {
     if (_benar == false) _keliru.add(_latihan.idSoal[_antrean.sekarang]);
+  }
+
+  void _catatKata(String kata) {
+    final id = idUlangKata(kata);
+    _keliru.add(id);
+    widget.kataKeliru?.call(id);
   }
 
   void _ulang() {
     if (_selesai) return;
-    _catatKata();
+    _catatSoal();
     setState(() {
       _mulaiGiliran();
     });
@@ -88,7 +103,7 @@ class _LayarLatihanState extends State<LayarLatihan> {
   void _lanjut() {
     final benar = _benar;
     if (benar == null || _selesai) return;
-    _catatKata();
+    _catatSoal();
     if (benar && _antrean.terakhir && _ke == widget.latihan.length - 1) {
       // Soal terakhir tetap tampil sampai layar berikutnya dibuka.
       _selesai = true;
@@ -163,7 +178,9 @@ class _LayarLatihanState extends State<LayarLatihan> {
                     lanjut: _lanjut,
                     ulang: _ulang,
                     maju: (jumlah) => setState(() => _maju = jumlah),
-                    catatKata: (kata) => _keliru.add(idUlangKata(kata)),
+                    catatKata: _catatKata,
+                    putaran: widget.putaran,
+                    diulang: _antrean.keliru.contains(soal),
                     tandai: widget.tandai?.soal(
                       _latihan.idSoal[soal],
                       _latihan.kataSoal(soal),

@@ -9,6 +9,7 @@
 | `lib/latihan/antrean.dart` | Urutan soal, tanpa tampilan |
 | `lib/latihan/soal_beruntun.dart` | Soal dengan satu kartu dan pilihan arti. Dipakai juga oleh ulangan harian |
 | `lib/latihan/ulang.dart` | Soal [ulangan harian](jadwal-ulang.md#layar-ulang) |
+| `lib/latihan/putaran.dart` | Soal [putaran latihan](putaran-latihan.md) |
 | `lib/latihan/arti_ayat.dart` | Jenis `arti-ayat`, contoh jenis yang lengkap |
 | `lib/latihan/buru.dart` | Jenis `buru`: mencari kata di dalam ayatnya |
 | `lib/latihan/pasang_arti.dart` | Jenis `pasang-arti`: memasangkan lima kata dengan artinya |
@@ -30,6 +31,7 @@
 - Kalau hanya ada satu latihan, garis kemajuan dihitung per soal dan hanya bertambah saat jawabannya benar. Kalau ada beberapa latihan, garisnya dihitung per latihan, seperti "Latihan 1 dari 2" di desain. Kalau satu-satunya latihan hanya punya satu soal, `Latihan.hitungan` boleh membaginya lagi, misalnya lima kata di pasangkan arti.
 - `dijawab` dipanggil setiap kali soal dijawab. Ulangan harian memakainya supaya hasilnya tersimpan walaupun ditinggal di tengah jalan.
 - `selesai` menerima id soal yang pernah keliru, dan kata yang keliru sebagai `kata:kitab`, untuk disimpan (A6) dan dijadwalkan ulang (C13).
+- `putaran` di `LayarLatihan` untuk [putaran latihan](putaran-latihan.md). Jenis latihan memakai `giliran.petunjuk(teks)` untuk petunjuknya dan menambahkan `giliran.kalimatUlang` ke penjelasan yang keliru, supaya soal yang muncul lagi diberi tahu.
 - Tombol "Tandai" hanya tampil kalau `tandai` diisi dengan `Penanda`, lihat [tanda.md](tanda.md).
 
 ## Menambah jenis latihan

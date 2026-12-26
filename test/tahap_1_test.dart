@@ -10,6 +10,7 @@ import 'package:belajar_nahwu_sharaf/layar/ayat.dart';
 import 'package:belajar_nahwu_sharaf/layar/beranda.dart';
 import 'package:belajar_nahwu_sharaf/layar/cek_paham.dart';
 import 'package:belajar_nahwu_sharaf/layar/jalur.dart';
+import 'package:belajar_nahwu_sharaf/layar/latihan.dart';
 import 'package:belajar_nahwu_sharaf/layar/pembuka.dart';
 import 'package:belajar_nahwu_sharaf/layar/penjelasan.dart';
 import 'package:belajar_nahwu_sharaf/layar/ringkasan.dart';
@@ -159,6 +160,24 @@ void main() {
         }
       }
 
+      /// Satu putaran latihan dari materi yang sudah dipelajari.
+      Future<void> putaran() async {
+        while (find.byType(LayarLatihan).evaluate().isNotEmpty) {
+          if (find.byType(SoalBeruntun).evaluate().isNotEmpty) {
+            final soal = tester.widget<SoalBeruntun>(find.byType(SoalBeruntun));
+            await ketuk(find.byType(KartuPilihan).at(soal.kunci));
+          } else {
+            while (find.text('Semua terpasang').evaluate().isEmpty) {
+              await tombol('Saya belum yakin');
+            }
+          }
+          await ketuk(find.byType(Tombol).last);
+        }
+        expect(kemajuan.putaranHariIni, 1);
+        await tombol('Cukup untuk hari ini');
+        expect(find.byType(LayarBeranda), findsOneWidget);
+      }
+
       for (final sesi in tahap.sesi.map((s) => s.sesi!)) {
         await buka();
         expect(find.byType(LayarBeranda), findsOneWidget);
@@ -173,6 +192,12 @@ void main() {
         expect(find.byType(LayarBeranda), findsOneWidget);
         await ulangiSemua();
         expect(find.text('Mulai ulangan'), findsNothing);
+        // Hari ini tinggal latihan. Sesi berikutnya terbuka besok.
+        expect(find.text('Sesi hari ini selesai'), findsOneWidget);
+        expect(find.text('Terbuka besok'), findsOneWidget);
+        expect(find.text('Mulai sesi'), findsNothing);
+        await tombol('Latihan lagi');
+        await putaran();
         hari = hari.add(const Duration(days: 1));
       }
 
@@ -181,8 +206,11 @@ void main() {
       expect(find.byType(LayarJalur), findsOneWidget);
       final lanjut = isi.jalur.sekarang(kemajuan);
       expect(isi.jalur.tahap[1].sesi.map((s) => s.sesi), contains(lanjut));
+      expect(find.text('Terbuka besok'), findsOneWidget);
       await buka();
       await ulangiSemua();
+      hari = hari.add(const Duration(days: 1));
+      await buka();
       await tombol('Mulai sesi');
       expect(find.text(lanjut.pelajaran.first.tujuan), findsOneWidget);
     });
