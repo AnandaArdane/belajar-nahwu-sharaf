@@ -1,7 +1,7 @@
 name: belajar_nahwu_sharaf
 description: "Belajar nahwu dan sharaf dari ayat al-Quran, dalam bahasa Indonesia."
 publish_to: 'none'
-version: 0.2.0+1
+version: 0.3.0+1
 
 environment:
   sdk: ^3.14.4
