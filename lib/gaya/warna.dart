@@ -17,6 +17,9 @@ abstract final class Warna {
   static const pudar = Color(0xFFE2D3E7);
   static const garisPudar = Color(0xFFBFA3C9);
 
+  /// Garis putus kata keliru di atas ungu.
+  static const garisKeliru = Color(0xFF8A6A94);
+
   /// Tulisan kecil di atas ungu.
   static const terangRedup = Color(0xFFE9DCEE);
 

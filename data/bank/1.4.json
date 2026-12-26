@@ -597,6 +597,63 @@
           "alasan": "Di terjemahannya: “dan bumi telah mengeluarkan beban-beban berat”."
         }
       ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-min-1-4","arti":"dari","pilihan":["ism","rahman","ilm","min"],"jawab":3},
+        {"id":"bank-arab-man-1-4","arti":"siapa","pilihan":["man","qalam","nas","yawm"],"jawab":0},
+        {"id":"bank-arab-nas-1-4","arti":"manusia","pilihan":["fitnah","nas","rahman","kitab"],"jawab":1},
+        {"id":"bank-arab-yaqulu-1-4","arti":"berkata","pilihan":["ilm","wa","yaqulu","allah"],"jawab":2},
+        {"id":"bank-arab-muhammad-1-4","arti":"Muhammad","pilihan":["alhamd","rahim","muhammad","rahman"],"jawab":2},
+        {"id":"bank-arab-ard-1-4","arti":"bumi","pilihan":["nas","rahim","ard","rahman"],"jawab":2},
+        {"id":"bank-arab-rahim-1-4","arti":"Maha Penyayang","pilihan":["rahim","rahman","yawm","muhammad"],"jawab":0},
+        {"id":"bank-arab-rahman-1-4","arti":"Maha Pemurah","pilihan":["rahim","man","muhammad","rahman"],"jawab":3},
+        {"id":"bank-arab-alhamd-1-4","arti":"segala puji","pilihan":["muhammad","ilm","alhamd","qalam"],"jawab":2}
+      ]
+    },
+    {
+      "jenis": "cari-arti",
+      "judul": "Ketuk kata yang berarti “{arti}”",
+      "benar": "{kata} berarti {arti}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "belum": "{pilihan} belum dipelajari.",
+      "soal": [
+        {"id":"bank-cari-1-3-1","ayat":{"lokasi":"1:3","kata":["ٱلرَّحْمَـٰنِ","ٱلرَّحِيمِ"]},"cari":"1:3:1","kosakata":"rahman","arti":"Maha Pemurah","terjemahan":"Maha Pemurah lagi Maha Penyayang.","kenal":{"1:3:2":{"dari":["rahim"],"teks":"Maha Penyayang"}}},
+        {"id":"bank-cari-1-3-2","ayat":{"lokasi":"1:3","kata":["ٱلرَّحْمَـٰنِ","ٱلرَّحِيمِ"]},"cari":"1:3:2","kosakata":"rahim","arti":"Maha Penyayang","terjemahan":"Maha Pemurah lagi Maha Penyayang.","kenal":{"1:3:1":{"dari":["rahman"],"teks":"Maha Pemurah"}}},
+        {"id":"bank-cari-15-49-6","ayat":{"lokasi":"15:49","kata":["نَبِّئْ","عِبَادِىٓ","أَنِّىٓ","أَنَا","ٱلْغَفُورُ","ٱلرَّحِيمُ"]},"cari":"15:49:6","kosakata":"rahim","arti":"Maha Penyayang","terjemahan":"Kabarkanlah kepada hamba-hamba-Ku bahwa sesungguhnya Aku-lah Yang Maha Pengampun lagi Maha Penyayang,","kenal":{}},
+        {"id":"bank-cari-19-78-6","ayat":{"lokasi":"19:78","kata":["أَطَّلَعَ","ٱلْغَيْبَ","أَمِ","ٱتَّخَذَ","عِندَ","ٱلرَّحْمَـٰنِ","عَهْدًا"]},"cari":"19:78:6","kosakata":"rahman","arti":"Maha Pemurah","terjemahan":"Adakah ia melihat yang gaib atau ia telah membuat perjanjian di sisi Tuhan Yang Maha Pemurah?,","kenal":{}},
+        {"id":"bank-cari-19-85-5","ayat":{"lokasi":"19:85","kata":["يَوْمَ","نَحْشُرُ","ٱلْمُتَّقِينَ","إِلَى","ٱلرَّحْمَـٰنِ","وَفْدًا"]},"cari":"19:85:5","kosakata":"rahman","arti":"Maha Pemurah","terjemahan":"(Ingatlah) hari (ketika) Kami mengumpulkan orang-orang yang takwa kepada Tuhan Yang Maha Pemurah sebagai perutusan yang terhormat,","kenal":{"19:85:1":{"dari":["yawm"],"teks":"hari"},"19:85:4":{"dari":["ila"],"teks":"kepada"}}},
+        {"id":"bank-cari-20-4-4","ayat":{"lokasi":"20:4","kata":["تَنزِيلًا","مِّمَّنْ","خَلَقَ","ٱلْأَرْضَ","وَٱلسَّمَـٰوَٰتِ","ٱلْعُلَى"]},"cari":"20:4:4","kosakata":"ard","arti":"bumi","terjemahan":"yaitu diturunkan dari Allah yang menciptakan bumi dan langit yang tinggi.","kenal":{"20:4:3":{"dari":["khalaqa"],"teks":"menciptakan"}}},
+        {"id":"bank-cari-20-5-1","ayat":{"lokasi":"20:5","kata":["ٱلرَّحْمَـٰنُ","عَلَى","ٱلْعَرْشِ","ٱسْتَوَىٰ"]},"cari":"20:5:1","kosakata":"rahman","arti":"Maha Pemurah","terjemahan":"(Yaitu) Tuhan Yang Maha Pemurah, Yang bersemayam di atas arasy.","kenal":{}},
+        {"id":"bank-cari-23-79-5","ayat":{"lokasi":"23:79","kata":["وَهُوَ","ٱلَّذِى","ذَرَأَكُمْ","فِى","ٱلْأَرْضِ","وَإِلَيْهِ","تُحْشَرُونَ"]},"cari":"23:79:5","kosakata":"ard","arti":"bumi","terjemahan":"Dan Dia-lah yang menciptakan serta mengembangbiakkan kamu di bumi ini dan kepada-Nya-lah kamu akan dihimpunkan.","kenal":{"23:79:4":{"dari":["fi"],"teks":"di"}}},
+        {"id":"bank-cari-23-84-3","ayat":{"lokasi":"23:84","kata":["قُل","لِّمَنِ","ٱلْأَرْضُ","وَمَن","فِيهَآ","إِن","كُنتُمْ","تَعْلَمُونَ"]},"cari":"23:84:3","kosakata":"ard","arti":"bumi","terjemahan":"Katakanlah, \"Kepunyaan siapakah bumi ini dan semua yang ada padanya, jika kamu mengetahui?\"","kenal":{"23:84:4":{"dari":["wa","man"],"teks":"dan siapa"}}},
+        {"id":"bank-cari-23-112-5","ayat":{"lokasi":"23:112","kata":["قَـٰلَ","كَمْ","لَبِثْتُمْ","فِى","ٱلْأَرْضِ","عَدَدَ","سِنِينَ"]},"cari":"23:112:5","kosakata":"ard","arti":"bumi","terjemahan":"Allah bertanya, \"Berapa tahunkah lamanya kamu tinggal di bumi?\"","kenal":{"23:112:4":{"dari":["fi"],"teks":"di"}}},
+        {"id":"bank-cari-26-9-5","ayat":{"lokasi":"26:9","kata":["وَإِنَّ","رَبَّكَ","لَهُوَ","ٱلْعَزِيزُ","ٱلرَّحِيمُ"]},"cari":"26:9:5","kosakata":"rahim","arti":"Maha Penyayang","terjemahan":"Dan sesungguhnya, Tuhan-mu benar-benar Dia-lah Yang Maha Perkasa lagi Maha Penyayang.","kenal":{"26:9:1":{"dari":["wa","inna"],"teks":"dan sesungguhnya"}}},
+        {"id":"bank-cari-26-152-4","ayat":{"lokasi":"26:152","kata":["ٱلَّذِينَ","يُفْسِدُونَ","فِى","ٱلْأَرْضِ","وَلَا","يُصْلِحُونَ"]},"cari":"26:152:4","kosakata":"ard","arti":"bumi","terjemahan":"yang membuat kerusakan di muka bumi dan tidak mengadakan perbaikan\".","kenal":{"26:152:3":{"dari":["fi"],"teks":"di"},"26:152:5":{"dari":["wa","la"],"teks":"dan tidak"}}},
+        {"id":"bank-cari-32-6-6","ayat":{"lokasi":"32:6","kata":["ذَٰلِكَ","عَـٰلِمُ","ٱلْغَيْبِ","وَٱلشَّهَـٰدَةِ","ٱلْعَزِيزُ","ٱلرَّحِيمُ"]},"cari":"32:6:6","kosakata":"rahim","arti":"Maha Penyayang","terjemahan":"Yang demikian itu ialah Tuhan Yang mengetahui yang gaib dan yang nyata, Yang Maha Perkasa lagi Maha Penyayang,","kenal":{"32:6:2":{"dari":["alim"],"teks":"yang mengetahui"}}},
+        {"id":"bank-cari-36-5-3","ayat":{"lokasi":"36:5","kata":["تَنزِيلَ","ٱلْعَزِيزِ","ٱلرَّحِيمِ"]},"cari":"36:5:3","kosakata":"rahim","arti":"Maha Penyayang","terjemahan":"(sebagai wahyu) yang diturunkan oleh Yang Maha Perkasa lagi Maha Penyayang.","kenal":{}},
+        {"id":"bank-cari-36-58-5","ayat":{"lokasi":"36:58","kata":["سَلَـٰمٌ","قَوْلًا","مِّن","رَّبٍّ","رَّحِيمٍ"]},"cari":"36:58:5","kosakata":"rahim","arti":"Maha Penyayang","terjemahan":"(Kepada mereka dikatakan), \"Salām\", sebagai ucapan selamat dari Tuhan Yang Maha Penyayang.","kenal":{"36:58:3":{"dari":["min"],"teks":"dari"},"36:58:4":{"dari":["rabb"],"teks":"Tuhan"}}},
+        {"id":"bank-cari-41-2-3","ayat":{"lokasi":"41:2","kata":["تَنزِيلٌ","مِّنَ","ٱلرَّحْمَـٰنِ","ٱلرَّحِيمِ"]},"cari":"41:2:3","kosakata":"rahman","arti":"Maha Pemurah","terjemahan":"Diturunkan dari Tuhan Yang Maha Pemurah lagi Maha Penyayang.","kenal":{"41:2:2":{"dari":["min"],"teks":"dari"},"41:2:4":{"dari":["rahim"],"teks":"Maha Penyayang"}}},
+        {"id":"bank-cari-41-2-4","ayat":{"lokasi":"41:2","kata":["تَنزِيلٌ","مِّنَ","ٱلرَّحْمَـٰنِ","ٱلرَّحِيمِ"]},"cari":"41:2:4","kosakata":"rahim","arti":"Maha Penyayang","terjemahan":"Diturunkan dari Tuhan Yang Maha Pemurah lagi Maha Penyayang.","kenal":{"41:2:2":{"dari":["min"],"teks":"dari"},"41:2:3":{"dari":["rahman"],"teks":"Maha Pemurah"}}},
+        {"id":"bank-cari-41-32-4","ayat":{"lokasi":"41:32","kata":["نُزُلًا","مِّنْ","غَفُورٍ","رَّحِيمٍ"]},"cari":"41:32:4","kosakata":"rahim","arti":"Maha Penyayang","terjemahan":"Sebagai hidangan (bagimu) dari Tuhan Yang Maha Pengampun lagi Maha Penyayang.","kenal":{"41:32:2":{"dari":["min"],"teks":"dari"}}},
+        {"id":"bank-cari-50-33-3","ayat":{"lokasi":"50:33","kata":["مَّنْ","خَشِىَ","ٱلرَّحْمَـٰنَ","بِٱلْغَيْبِ","وَجَآءَ","بِقَلْبٍ","مُّنِيبٍ"]},"cari":"50:33:3","kosakata":"rahman","arti":"Maha Pemurah","terjemahan":"(Yaitu) orang yang takut kepada Tuhan Yang Maha Pemurah, sedang Dia tidak kelihatan (olehnya) dan dia datang dengan hati yang bertobat,","kenal":{"50:33:1":{"dari":["man"],"teks":"orang yang"},"50:33:6":{"dari":["bi","qalb"],"teks":"dengan hati"}}},
+        {"id":"bank-cari-51-20-2","ayat":{"lokasi":"51:20","kata":["وَفِى","ٱلْأَرْضِ","ءَايَـٰتٌ","لِّلْمُوقِنِينَ"]},"cari":"51:20:2","kosakata":"ard","arti":"bumi","terjemahan":"Dan di bumi itu terdapat tanda-tanda (kekuasaan Allah) bagi orang-orang yang yakin,","kenal":{"51:20:1":{"dari":["wa","fi"],"teks":"dan di"}}},
+        {"id":"bank-cari-55-1-1","ayat":{"lokasi":"55:1","kata":["ٱلرَّحْمَـٰنُ"]},"cari":"55:1:1","kosakata":"rahman","arti":"Maha Pemurah","terjemahan":"(Tuhan) Yang Maha Pemurah,","kenal":{}},
+        {"id":"bank-cari-56-4-3","ayat":{"lokasi":"56:4","kata":["إِذَا","رُجَّتِ","ٱلْأَرْضُ","رَجًّا"]},"cari":"56:4:3","kosakata":"ard","arti":"bumi","terjemahan":"apabila bumi digoncangkan sedahsyat-dahsyatnya,","kenal":{}},
+        {"id":"bank-cari-69-14-2","ayat":{"lokasi":"69:14","kata":["وَحُمِلَتِ","ٱلْأَرْضُ","وَٱلْجِبَالُ","فَدُكَّتَا","دَكَّةً","وَٰحِدَةً"]},"cari":"69:14:2","kosakata":"ard","arti":"bumi","terjemahan":"dan diangkatlah bumi dan gunung-gunung, lalu dibenturkan keduanya sekali bentur.","kenal":{}},
+        {"id":"bank-cari-70-14-3","ayat":{"lokasi":"70:14","kata":["وَمَن","فِى","ٱلْأَرْضِ","جَمِيعًا","ثُمَّ","يُنجِيهِ"]},"cari":"70:14:3","kosakata":"ard","arti":"bumi","terjemahan":"Dan orang-orang di atas bumi seluruhnya, kemudian (mengharapkan) tebusan itu dapat menyelamatkannya.","kenal":{"70:14:1":{"dari":["wa","man"],"teks":"dan siapa"},"70:14:2":{"dari":["fi"],"teks":"di"}}},
+        {"id":"bank-cari-71-19-4","ayat":{"lokasi":"71:19","kata":["وَٱللَّهُ","جَعَلَ","لَكُمُ","ٱلْأَرْضَ","بِسَاطًا"]},"cari":"71:19:4","kosakata":"ard","arti":"bumi","terjemahan":"Dan Allah menjadikan bumi untukmu sebagai hamparan,","kenal":{"71:19:1":{"dari":["wa","allah"],"teks":"dan Allah"}}},
+        {"id":"bank-cari-77-25-3","ayat":{"lokasi":"77:25","kata":["أَلَمْ","نَجْعَلِ","ٱلْأَرْضَ","كِفَاتًا"]},"cari":"77:25:3","kosakata":"ard","arti":"bumi","terjemahan":"Bukankah Kami menjadikan bumi (tempat) berkumpul,","kenal":{}},
+        {"id":"bank-cari-80-26-3","ayat":{"lokasi":"80:26","kata":["ثُمَّ","شَقَقْنَا","ٱلْأَرْضَ","شَقًّا"]},"cari":"80:26:3","kosakata":"ard","arti":"bumi","terjemahan":"kemudian Kami belah bumi dengan sebaik-baiknya,","kenal":{}},
+        {"id":"bank-cari-88-20-2","ayat":{"lokasi":"88:20","kata":["وَإِلَى","ٱلْأَرْضِ","كَيْفَ","سُطِحَتْ"]},"cari":"88:20:2","kosakata":"ard","arti":"bumi","terjemahan":"Dan bumi, bagaimana ia dihamparkan?","kenal":{"88:20:1":{"dari":["wa","ila"],"teks":"dan ke"}}},
+        {"id":"bank-cari-89-21-4","ayat":{"lokasi":"89:21","kata":["كَلَّآ","إِذَا","دُكَّتِ","ٱلْأَرْضُ","دَكًّا","دَكًّا"]},"cari":"89:21:4","kosakata":"ard","arti":"bumi","terjemahan":"Jangan (berbuat demikian). Apabila bumi digoncangkan berturut-turut,","kenal":{}},
+        {"id":"bank-cari-99-1-3","ayat":{"lokasi":"99:1","kata":["إِذَا","زُلْزِلَتِ","ٱلْأَرْضُ","زِلْزَالَهَا"]},"cari":"99:1:3","kosakata":"ard","arti":"bumi","terjemahan":"Apabila bumi diguncangkan dengan guncangan (yang dahsyat),","kenal":{}},
+        {"id":"bank-cari-99-2-2","ayat":{"lokasi":"99:2","kata":["وَأَخْرَجَتِ","ٱلْأَرْضُ","أَثْقَالَهَا"]},"cari":"99:2:2","kosakata":"ard","arti":"bumi","terjemahan":"dan bumi telah mengeluarkan beban-beban berat (yang dikandung)nya,","kenal":{}}
+      ]
     }
   ]
 }

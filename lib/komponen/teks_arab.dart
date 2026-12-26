@@ -11,6 +11,10 @@ enum HurufArab {
   /// Di Readex Pro, tanwin dhammah tampak seperti dhammah biasa.
   static HurufArab untuk(String teks) =>
       teks.contains('\u064C') ? balooBhaijaan : readexPro;
+
+  /// Semua tanwin memakai Baloo, untuk layar yang desainnya begitu.
+  static HurufArab bertanwin(String teks) =>
+      teks.contains(RegExp('[\u064B-\u064D]')) ? balooBhaijaan : readexPro;
 }
 
 /// Sepotong teks Arab. Tanpa [warna], warnanya mengikuti teks di sekitarnya.

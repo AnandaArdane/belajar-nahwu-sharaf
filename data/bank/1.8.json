@@ -472,6 +472,48 @@
           "alasan": "Di terjemahannya: “manusia berdiri menghadap Tuhan semesta alam”."
         }
       ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-muhammad-1-8","arti":"Muhammad","pilihan":["awlad","man","muhammad","ism"],"jawab":2},
+        {"id":"bank-arab-ard-1-8","arti":"bumi","pilihan":["awlad","rahim","ard","rahman"],"jawab":2},
+        {"id":"bank-arab-rahim-1-8","arti":"Maha Penyayang","pilihan":["rahim","ilm","qalam","amwal"],"jawab":0},
+        {"id":"bank-arab-rahman-1-8","arti":"Maha Pemurah","pilihan":["alamin","ilm","qalam","rahman"],"jawab":3},
+        {"id":"bank-arab-alhamd-1-8","arti":"segala puji","pilihan":["rahman","yalamu","alhamd","alamin"],"jawab":2},
+        {"id":"bank-arab-fi-1-8","arti":"di","pilihan":["la","fitnah","fi","firawn"],"jawab":2},
+        {"id":"bank-arab-ila-1-8","arti":"ke","pilihan":["bi","ila","qala","amwal"],"jawab":1},
+        {"id":"bank-arab-la-1-8","arti":"tidak","pilihan":["bi","la","fi","qala"],"jawab":1},
+        {"id":"bank-arab-firawn-1-8","arti":"Fir’aun","pilihan":["alamin","ilm","amwal","firawn"],"jawab":3},
+        {"id":"bank-arab-jinnah-1-8","arti":"jin","pilihan":["wajada","jinnah","rahman","insan"],"jawab":1},
+        {"id":"bank-arab-rabb-1-8","arti":"Tuhan","pilihan":["rabbuka","kitab","rabb","qalb"],"jawab":2},
+        {"id":"bank-arab-alamin-1-8","arti":"semesta alam","pilihan":["yalamu","alamin","ilm","qalam"],"jawab":1}
+      ]
+    },
+    {
+      "jenis": "cari-arti",
+      "judul": "Ketuk kata yang berarti “{arti}”",
+      "benar": "{kata} berarti {arti}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "belum": "{pilihan} belum dipelajari.",
+      "soal": [
+        {"id":"bank-cari-1-2-4","ayat":{"lokasi":"1:2","kata":["ٱلْحَمْدُ","لِلَّهِ","رَبِّ","ٱلْعَـٰلَمِينَ"]},"cari":"1:2:4","kosakata":"alamin","arti":"semesta alam","terjemahan":"Segala puji bagi Allah, Tuhan semesta alam.","kenal":{"1:2:1":{"dari":["alhamd"],"teks":"segala puji"},"1:2:3":{"dari":["rabb"],"teks":"Tuhan"}}},
+        {"id":"bank-cari-26-23-4","ayat":{"lokasi":"26:23","kata":["قَالَ","فِرْعَوْنُ","وَمَا","رَبُّ","ٱلْعَـٰلَمِينَ"]},"cari":"26:23:4","kosakata":"rabb","arti":"Tuhan","terjemahan":"Firʻawn bertanya, \"Siapa Tuhan semesta alam itu?\"","kenal":{"26:23:1":{"dari":["qala"],"teks":"berkata"},"26:23:2":{"dari":["firawn"],"teks":"Fir’aun"},"26:23:5":{"dari":["alamin"],"teks":"semesta alam"}}},
+        {"id":"bank-cari-26-23-5","ayat":{"lokasi":"26:23","kata":["قَالَ","فِرْعَوْنُ","وَمَا","رَبُّ","ٱلْعَـٰلَمِينَ"]},"cari":"26:23:5","kosakata":"alamin","arti":"semesta alam","terjemahan":"Firʻawn bertanya, \"Siapa Tuhan semesta alam itu?\"","kenal":{"26:23:1":{"dari":["qala"],"teks":"berkata"},"26:23:2":{"dari":["firawn"],"teks":"Fir’aun"},"26:23:4":{"dari":["rabb"],"teks":"Tuhan"}}},
+        {"id":"bank-cari-26-48-1","ayat":{"lokasi":"26:48","kata":["رَبِّ","مُوسَىٰ","وَهَـٰرُونَ"]},"cari":"26:48:1","kosakata":"rabb","arti":"Tuhan","terjemahan":"(yaitu) Tuhan Musa dan Hārūn\".","kenal":{}},
+        {"id":"bank-cari-26-77-5","ayat":{"lokasi":"26:77","kata":["فَإِنَّهُمْ","عَدُوٌّ","لِّىٓ","إِلَّا","رَبَّ","ٱلْعَـٰلَمِينَ"]},"cari":"26:77:5","kosakata":"rabb","arti":"Tuhan","terjemahan":"karena sesungguhnya apa yang kamu sembah itu adalah musuhku, kecuali Tuhan Semesta Alam,","kenal":{"26:77:6":{"dari":["alamin"],"teks":"semesta alam"}}},
+        {"id":"bank-cari-26-77-6","ayat":{"lokasi":"26:77","kata":["فَإِنَّهُمْ","عَدُوٌّ","لِّىٓ","إِلَّا","رَبَّ","ٱلْعَـٰلَمِينَ"]},"cari":"26:77:6","kosakata":"alamin","arti":"semesta alam","terjemahan":"karena sesungguhnya apa yang kamu sembah itu adalah musuhku, kecuali Tuhan Semesta Alam,","kenal":{"26:77:5":{"dari":["rabb"],"teks":"Tuhan"}}},
+        {"id":"bank-cari-26-98-4","ayat":{"lokasi":"26:98","kata":["إِذْ","نُسَوِّيكُم","بِرَبِّ","ٱلْعَـٰلَمِينَ"]},"cari":"26:98:4","kosakata":"alamin","arti":"semesta alam","terjemahan":"karena kita mempersamakan kamu dengan Tuhan semesta alam\".","kenal":{"26:98:3":{"dari":["bi","rabb"],"teks":"dengan Tuhan"}}},
+        {"id":"bank-cari-32-2-7","ayat":{"lokasi":"32:2","kata":["تَنزِيلُ","ٱلْكِتَـٰبِ","لَا","رَيْبَ","فِيهِ","مِن","رَّبِّ","ٱلْعَـٰلَمِينَ"]},"cari":"32:2:7","kosakata":"rabb","arti":"Tuhan","terjemahan":"Turunnya Al-Qur`ān yang tidak ada keraguan padanya (adalah) dari Tuhan semesta alam.","kenal":{"32:2:2":{"dari":["kitab"],"teks":"kitab"},"32:2:3":{"dari":["la"],"teks":"tidak"},"32:2:6":{"dari":["min"],"teks":"dari"},"32:2:8":{"dari":["alamin"],"teks":"semesta alam"}}},
+        {"id":"bank-cari-32-2-8","ayat":{"lokasi":"32:2","kata":["تَنزِيلُ","ٱلْكِتَـٰبِ","لَا","رَيْبَ","فِيهِ","مِن","رَّبِّ","ٱلْعَـٰلَمِينَ"]},"cari":"32:2:8","kosakata":"alamin","arti":"semesta alam","terjemahan":"Turunnya Al-Qur`ān yang tidak ada keraguan padanya (adalah) dari Tuhan semesta alam.","kenal":{"32:2:2":{"dari":["kitab"],"teks":"kitab"},"32:2:3":{"dari":["la"],"teks":"tidak"},"32:2:6":{"dari":["min"],"teks":"dari"},"32:2:7":{"dari":["rabb"],"teks":"Tuhan"}}},
+        {"id":"bank-cari-36-58-4","ayat":{"lokasi":"36:58","kata":["سَلَـٰمٌ","قَوْلًا","مِّن","رَّبٍّ","رَّحِيمٍ"]},"cari":"36:58:4","kosakata":"rabb","arti":"Tuhan","terjemahan":"(Kepada mereka dikatakan), \"Salām\", sebagai ucapan selamat dari Tuhan Yang Maha Penyayang.","kenal":{"36:58:3":{"dari":["min"],"teks":"dari"},"36:58:5":{"dari":["rahim"],"teks":"Maha Penyayang"}}},
+        {"id":"bank-cari-37-182-3","ayat":{"lokasi":"37:182","kata":["وَٱلْحَمْدُ","لِلَّهِ","رَبِّ","ٱلْعَـٰلَمِينَ"]},"cari":"37:182:3","kosakata":"rabb","arti":"Tuhan","terjemahan":"Dan segala puji bagi Allah Tuhan seru sekalian alam.","kenal":{"37:182:1":{"dari":["wa","alhamd"],"teks":"dan segala puji"},"37:182:4":{"dari":["alamin"],"teks":"semesta alam"}}},
+        {"id":"bank-cari-69-43-3","ayat":{"lokasi":"69:43","kata":["تَنزِيلٌ","مِّن","رَّبِّ","ٱلْعَـٰلَمِينَ"]},"cari":"69:43:3","kosakata":"rabb","arti":"Tuhan","terjemahan":"Ia adalah wahyu yang diturunkan dari Tuhan semesta alam.","kenal":{"69:43:2":{"dari":["min"],"teks":"dari"},"69:43:4":{"dari":["alamin"],"teks":"semesta alam"}}},
+        {"id":"bank-cari-69-43-4","ayat":{"lokasi":"69:43","kata":["تَنزِيلٌ","مِّن","رَّبِّ","ٱلْعَـٰلَمِينَ"]},"cari":"69:43:4","kosakata":"alamin","arti":"semesta alam","terjemahan":"Ia adalah wahyu yang diturunkan dari Tuhan semesta alam.","kenal":{"69:43:2":{"dari":["min"],"teks":"dari"},"69:43:3":{"dari":["rabb"],"teks":"Tuhan"}}}
+      ]
     }
   ]
 }

@@ -2,12 +2,13 @@ import 'package:flutter/widgets.dart';
 
 import '../komponen/kartu.dart';
 import '../komponen/kerangka_soal.dart';
+import '../komponen/teks_arab.dart';
 import '../komponen/tombol.dart';
 import '../komponen/umpan_balik.dart';
 import 'latihan.dart';
 
-/// Soal dengan satu kartu dan beberapa pilihan arti. Dijawab sekali, lalu
-/// langsung dijelaskan.
+/// Soal dengan satu kartu dan beberapa pilihan, berupa arti atau kata Arab.
+/// Dijawab sekali, lalu langsung dijelaskan.
 class SoalBeruntun extends StatefulWidget {
   const SoalBeruntun({
     super.key,
@@ -18,6 +19,8 @@ class SoalBeruntun extends StatefulWidget {
     required this.benar,
     required this.keliru,
     required this.giliran,
+    this.salah,
+    this.arab = false,
   });
 
   final String judul;
@@ -34,6 +37,13 @@ class SoalBeruntun extends StatefulWidget {
   final String keliru;
   final Giliran giliran;
 
+  /// Kalimat sebelum [keliru] untuk setiap pilihan yang keliru, misalnya arti
+  /// kata yang dipilih.
+  final List<String>? salah;
+
+  /// Pilihannya kata Arab, bukan arti.
+  final bool arab;
+
   @override
   State<SoalBeruntun> createState() => _SoalBeruntunState();
 }
@@ -45,6 +55,13 @@ class _SoalBeruntunState extends State<SoalBeruntun> {
   int? _pilih;
 
   bool get _benar => _pilih == widget.kunci;
+
+  String get _penjelasan => _benar
+      ? widget.benar
+      : [
+          if (_pilih case final pilih?) ?widget.salah?[pilih],
+          widget.keliru,
+        ].join(' ');
 
   void _jawab(int? pilih) {
     setState(() {
@@ -66,7 +83,7 @@ class _SoalBeruntunState extends State<SoalBeruntun> {
           widget.kartu,
           Semantics(
             container: true,
-            label: 'Pilihan arti',
+            label: widget.arab ? 'Pilihan kata Arab' : 'Pilihan arti',
             explicitChildNodes: true,
             child: _pilihan(),
           ),
@@ -79,11 +96,11 @@ class _SoalBeruntunState extends State<SoalBeruntun> {
                   : _pilih == null
                   ? 'Tidak apa-apa'
                   : 'Belum tepat',
-              isi: _benar ? widget.benar : widget.keliru,
+              isi: _penjelasan,
               tandai: tandai,
             )
-          : const UmpanBalik(
-              judul: 'Pilih satu arti',
+          : UmpanBalik(
+              judul: widget.arab ? 'Pilih satu kata' : 'Pilih satu arti',
               isi: 'Kalau ragu, jangan menebak. Ketuk tombol di bawah.',
             ),
       tombol: !_dijawab
@@ -133,8 +150,18 @@ class _SoalBeruntunState extends State<SoalBeruntun> {
     return KartuPilihan(
       keadaan: keadaan,
       label: label,
+      tinggi: widget.arab ? 92 : 84,
       ketuk: _dijawab ? null : () => _jawab(i),
-      child: Text(widget.pilihan[i]),
+      child: widget.arab
+          ? FittedBox(
+              fit: BoxFit.scaleDown,
+              child: TeksArab(
+                [PotonganArab(widget.pilihan[i])],
+                ukuran: 34,
+                tinggi: 1.5,
+              ),
+            )
+          : Text(widget.pilihan[i]),
     );
   }
 }

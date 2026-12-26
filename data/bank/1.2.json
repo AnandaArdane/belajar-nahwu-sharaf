@@ -768,6 +768,75 @@
           "alasan": "Di terjemahannya: “ke dalam dada manusia”."
         }
       ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-min-1-2","arti":"dari","pilihan":["man","min","ilm","qalam"],"jawab":1},
+        {"id":"bank-arab-man-1-2","arti":"siapa","pilihan":["ilm","qalam","man","nas"],"jawab":2},
+        {"id":"bank-arab-man-1-2-2","arti":"orang yang","pilihan":["fitnah","kitab","qalb","man"],"jawab":3},
+        {"id":"bank-arab-nas-1-2","arti":"manusia","pilihan":["man","fitnah","kitab","nas"],"jawab":3},
+        {"id":"bank-arab-yaqulu-1-2","arti":"berkata","pilihan":["yaqulu","qalb","qalam","ilm"],"jawab":0},
+        {"id":"bank-arab-yaqulu-1-2-2","arti":"mengatakan","pilihan":["kitab","fitnah","yaqulu","man"],"jawab":2}
+      ]
+    },
+    {
+      "jenis": "cari-arti",
+      "judul": "Ketuk kata yang berarti “{arti}”",
+      "benar": "{kata} berarti {arti}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "belum": "{pilihan} belum dipelajari.",
+      "soal": [
+        {"id":"bank-cari-12-103-3","ayat":{"lokasi":"12:103","kata":["وَمَآ","أَكْثَرُ","ٱلنَّاسِ","وَلَوْ","حَرَصْتَ","بِمُؤْمِنِينَ"]},"cari":"12:103:3","kosakata":"nas","arti":"manusia","terjemahan":"Dan sebagian besar manusia tidak akan beriman, walaupun kamu sangat menginginkannya.","kenal":{}},
+        {"id":"bank-cari-26-221-4","ayat":{"lokasi":"26:221","kata":["هَلْ","أُنَبِّئُكُمْ","عَلَىٰ","مَن","تَنَزَّلُ","ٱلشَّيَـٰطِينُ"]},"cari":"26:221:4","kosakata":"man","arti":"siapa","terjemahan":"Apakah akan Aku beritakan kepadamu, kepada siapa setan-setan itu turun?","kenal":{}},
+        {"id":"bank-cari-37-52-1","ayat":{"lokasi":"37:52","kata":["يَقُولُ","أَءِنَّكَ","لَمِنَ","ٱلْمُصَدِّقِينَ"]},"cari":"37:52:1","kosakata":"yaqulu","arti":"berkata","terjemahan":"yang berkata, \"Apakah kamu sungguh-sungguh termasuk orang-orang yang membenarkan (hari berbangkit)?","kenal":{}},
+        {"id":"bank-cari-51-9-3","ayat":{"lokasi":"51:9","kata":["يُؤْفَكُ","عَنْهُ","مَنْ","أُفِكَ"]},"cari":"51:9:3","kosakata":"man","arti":"orang yang","terjemahan":"dipalingkan darinya (rasul dan Al-Qur`ān) orang yang dipalingkan.","kenal":{}},
+        {"id":"bank-cari-51-33-4","ayat":{"lokasi":"51:33","kata":["لِنُرْسِلَ","عَلَيْهِمْ","حِجَارَةً","مِّن","طِينٍ"]},"cari":"51:33:4","kosakata":"min","arti":"dari","terjemahan":"agar kami timpakan kepada mereka batu-batu dari tanah (yang keras),","kenal":{}},
+        {"id":"bank-cari-51-36-6","ayat":{"lokasi":"51:36","kata":["فَمَا","وَجَدْنَا","فِيهَا","غَيْرَ","بَيْتٍ","مِّنَ","ٱلْمُسْلِمِينَ"]},"cari":"51:36:6","kosakata":"min","arti":"dari","terjemahan":"Dan Kami tidak mendapati di negeri itu, kecuali sebuah rumah dari orang yang berserah diri.","kenal":{}},
+        {"id":"bank-cari-54-20-2","ayat":{"lokasi":"54:20","kata":["تَنزِعُ","ٱلنَّاسَ","كَأَنَّهُمْ","أَعْجَازُ","نَخْلٍ","مُّنقَعِرٍ"]},"cari":"54:20:2","kosakata":"nas","arti":"manusia","terjemahan":"yang menggelimpangkan manusia seakan-akan mereka pokok kurma yang tumbang.","kenal":{}},
+        {"id":"bank-cari-55-14-3","ayat":{"lokasi":"55:14","kata":["خَلَقَ","ٱلْإِنسَـٰنَ","مِن","صَلْصَـٰلٍ","كَٱلْفَخَّارِ"]},"cari":"55:14:3","kosakata":"min","arti":"dari","terjemahan":"Dia menciptakan manusia dari tanah kering seperti tembikar,","kenal":{"55:14:1":{"dari":["khalaqa"],"teks":"menciptakan"},"55:14:2":{"dari":["insan"],"teks":"manusia"}}},
+        {"id":"bank-cari-56-13-2","ayat":{"lokasi":"56:13","kata":["ثُلَّةٌ","مِّنَ","ٱلْأَوَّلِينَ"]},"cari":"56:13:2","kosakata":"min","arti":"dari","terjemahan":"Segolongan besar dari orang-orang yang terdahulu,","kenal":{}},
+        {"id":"bank-cari-56-14-2","ayat":{"lokasi":"56:14","kata":["وَقَلِيلٌ","مِّنَ","ٱلْـَٔاخِرِينَ"]},"cari":"56:14:2","kosakata":"min","arti":"dari","terjemahan":"dan segolongan kecil dari orang-orang yang kemudian.","kenal":{}},
+        {"id":"bank-cari-56-18-4","ayat":{"lokasi":"56:18","kata":["بِأَكْوَابٍ","وَأَبَارِيقَ","وَكَأْسٍ","مِّن","مَّعِينٍ"]},"cari":"56:18:4","kosakata":"min","arti":"dari","terjemahan":"dengan membawa gelas, cerek, dan seloki (piala) berisi minuman yang diambil dari air yang mengalir,","kenal":{}},
+        {"id":"bank-cari-56-40-2","ayat":{"lokasi":"56:40","kata":["وَثُلَّةٌ","مِّنَ","ٱلْـَٔاخِرِينَ"]},"cari":"56:40:2","kosakata":"min","arti":"dari","terjemahan":"dan segolongan besar pula dari orang yang kemudian.","kenal":{}},
+        {"id":"bank-cari-56-91-3","ayat":{"lokasi":"56:91","kata":["فَسَلَـٰمٌ","لَّكَ","مِنْ","أَصْحَـٰبِ","ٱلْيَمِينِ"]},"cari":"56:91:3","kosakata":"min","arti":"dari","terjemahan":"maka keselamatanlah bagimu karena kamu dari golongan kanan.","kenal":{}},
+        {"id":"bank-cari-68-19-4","ayat":{"lokasi":"68:19","kata":["فَطَافَ","عَلَيْهَا","طَآئِفٌ","مِّن","رَّبِّكَ","وَهُمْ","نَآئِمُونَ"]},"cari":"68:19:4","kosakata":"min","arti":"dari","terjemahan":"lalu kebun itu diliputi malapetaka (yang datang) dari Tuhan-mu ketika mereka sedang tidur,","kenal":{}},
+        {"id":"bank-cari-69-36-4","ayat":{"lokasi":"69:36","kata":["وَلَا","طَعَامٌ","إِلَّا","مِنْ","غِسْلِينٍ"]},"cari":"69:36:4","kosakata":"min","arti":"dari","terjemahan":"Dan tiada (pula) makanan sedikit pun (baginya) kecuali dari darah dan nanah.","kenal":{"69:36:1":{"dari":["wa","la"],"teks":"dan tidak"}}},
+        {"id":"bank-cari-69-43-2","ayat":{"lokasi":"69:43","kata":["تَنزِيلٌ","مِّن","رَّبِّ","ٱلْعَـٰلَمِينَ"]},"cari":"69:43:2","kosakata":"min","arti":"dari","terjemahan":"Ia adalah wahyu yang diturunkan dari Tuhan semesta alam.","kenal":{"69:43:3":{"dari":["rabb"],"teks":"Tuhan"},"69:43:4":{"dari":["alamin"],"teks":"semesta alam"}}},
+        {"id":"bank-cari-70-3-1","ayat":{"lokasi":"70:3","kata":["مِّنَ","ٱللَّهِ","ذِى","ٱلْمَعَارِجِ"]},"cari":"70:3:1","kosakata":"min","arti":"dari","terjemahan":"(yang datang) dari Allah, Yang mempunyai tempat-tempat naik.","kenal":{"70:3:2":{"dari":["allah"],"teks":"Allah"}}},
+        {"id":"bank-cari-77-20-3","ayat":{"lokasi":"77:20","kata":["أَلَمْ","نَخْلُقكُّم","مِّن","مَّآءٍ","مَّهِينٍ"]},"cari":"77:20:3","kosakata":"min","arti":"dari","terjemahan":"Bukankah Kami menciptakan kamu dari air yang hina?","kenal":{}},
+        {"id":"bank-cari-78-14-2","ayat":{"lokasi":"78:14","kata":["وَأَنزَلْنَا","مِنَ","ٱلْمُعْصِرَٰتِ","مَآءً","ثَجَّاجًا"]},"cari":"78:14:2","kosakata":"min","arti":"dari","terjemahan":"dan Kami turunkan dari awan air yang banyak tercurah,","kenal":{}},
+        {"id":"bank-cari-78-36-2","ayat":{"lokasi":"78:36","kata":["جَزَآءً","مِّن","رَّبِّكَ","عَطَآءً","حِسَابًا"]},"cari":"78:36:2","kosakata":"min","arti":"dari","terjemahan":"Sebagai balasan dari Tuhan-mu dan pemberian yang cukup banyak,","kenal":{}},
+        {"id":"bank-cari-79-37-2","ayat":{"lokasi":"79:37","kata":["فَأَمَّا","مَن","طَغَىٰ"]},"cari":"79:37:2","kosakata":"man","arti":"orang yang","terjemahan":"Adapun orang yang melampaui batas,","kenal":{}},
+        {"id":"bank-cari-80-5-2","ayat":{"lokasi":"80:5","kata":["أَمَّا","مَنِ","ٱسْتَغْنَىٰ"]},"cari":"80:5:2","kosakata":"man","arti":"orang yang","terjemahan":"Adapun orang yang merasa dirinya serba cukup,","kenal":{}},
+        {"id":"bank-cari-80-8-2","ayat":{"lokasi":"80:8","kata":["وَأَمَّا","مَن","جَآءَكَ","يَسْعَىٰ"]},"cari":"80:8:2","kosakata":"man","arti":"orang yang","terjemahan":"Dan adapun orang yang datang kepadamu dengan bersegera (untuk mendapatkan pengajaran),","kenal":{}},
+        {"id":"bank-cari-80-34-4","ayat":{"lokasi":"80:34","kata":["يَوْمَ","يَفِرُّ","ٱلْمَرْءُ","مِنْ","أَخِيهِ"]},"cari":"80:34:4","kosakata":"min","arti":"dari","terjemahan":"pada hari ketika manusia lari dari saudaranya,","kenal":{"80:34:1":{"dari":["yawm"],"teks":"hari"}}},
+        {"id":"bank-cari-83-25-2","ayat":{"lokasi":"83:25","kata":["يُسْقَوْنَ","مِن","رَّحِيقٍ","مَّخْتُومٍ"]},"cari":"83:25:2","kosakata":"min","arti":"dari","terjemahan":"Mereka diberi minum dari khamar murni yang dilak (tempatnya),","kenal":{}},
+        {"id":"bank-cari-86-6-2","ayat":{"lokasi":"86:6","kata":["خُلِقَ","مِن","مَّآءٍ","دَافِقٍ"]},"cari":"86:6:2","kosakata":"min","arti":"dari","terjemahan":"Dia diciptakan dari air yang terpancar,","kenal":{}},
+        {"id":"bank-cari-87-10-2","ayat":{"lokasi":"87:10","kata":["سَيَذَّكَّرُ","مَن","يَخْشَىٰ"]},"cari":"87:10:2","kosakata":"man","arti":"orang yang","terjemahan":"orang yang takut (kepada Allah) akan mendapat pelajaran,","kenal":{}},
+        {"id":"bank-cari-87-14-3","ayat":{"lokasi":"87:14","kata":["قَدْ","أَفْلَحَ","مَن","تَزَكَّىٰ"]},"cari":"87:14:3","kosakata":"man","arti":"orang yang","terjemahan":"Sesungguhnya beruntunglah orang yang membersihkan diri (dengan beriman),","kenal":{}},
+        {"id":"bank-cari-88-5-2","ayat":{"lokasi":"88:5","kata":["تُسْقَىٰ","مِنْ","عَيْنٍ","ءَانِيَةٍ"]},"cari":"88:5:2","kosakata":"min","arti":"dari","terjemahan":"diberi minum (dengan air) dari sumber yang sangat panas.","kenal":{}},
+        {"id":"bank-cari-88-6-5","ayat":{"lokasi":"88:6","kata":["لَّيْسَ","لَهُمْ","طَعَامٌ","إِلَّا","مِن","ضَرِيعٍ"]},"cari":"88:6:5","kosakata":"min","arti":"dari","terjemahan":"Mereka tiada memperoleh makanan selain dari pohon yang berduri,","kenal":{}},
+        {"id":"bank-cari-88-23-2","ayat":{"lokasi":"88:23","kata":["إِلَّا","مَن","تَوَلَّىٰ","وَكَفَرَ"]},"cari":"88:23:2","kosakata":"man","arti":"orang yang","terjemahan":"tetapi orang yang berpaling dan kafir,","kenal":{}},
+        {"id":"bank-cari-89-24-1","ayat":{"lokasi":"89:24","kata":["يَقُولُ","يَـٰلَيْتَنِى","قَدَّمْتُ","لِحَيَاتِى"]},"cari":"89:24:1","kosakata":"yaqulu","arti":"mengatakan","terjemahan":"Dia mengatakan, \"Alangkah baiknya kiranya aku dahulu mengerjakan (amal saleh) untuk hidupku ini.\"","kenal":{}},
+        {"id":"bank-cari-90-6-1","ayat":{"lokasi":"90:6","kata":["يَقُولُ","أَهْلَكْتُ","مَالًا","لُّبَدًا"]},"cari":"90:6:1","kosakata":"yaqulu","arti":"mengatakan","terjemahan":"Dia mengatakan, \"Aku telah menghabiskan harta yang banyak\".","kenal":{}},
+        {"id":"bank-cari-91-9-3","ayat":{"lokasi":"91:9","kata":["قَدْ","أَفْلَحَ","مَن","زَكَّىٰهَا"]},"cari":"91:9:3","kosakata":"man","arti":"orang yang","terjemahan":"sesungguhnya beruntunglah orang yang menyucikan jiwa itu,","kenal":{}},
+        {"id":"bank-cari-91-10-3","ayat":{"lokasi":"91:10","kata":["وَقَدْ","خَابَ","مَن","دَسَّىٰهَا"]},"cari":"91:10:3","kosakata":"man","arti":"orang yang","terjemahan":"dan sesungguhnya merugilah orang yang mengotorinya.","kenal":{}},
+        {"id":"bank-cari-92-5-2","ayat":{"lokasi":"92:5","kata":["فَأَمَّا","مَنْ","أَعْطَىٰ","وَٱتَّقَىٰ"]},"cari":"92:5:2","kosakata":"man","arti":"orang yang","terjemahan":"Adapun orang yang memberikan (hartanya di jalan Allah) dan bertakwa,","kenal":{}},
+        {"id":"bank-cari-93-4-4","ayat":{"lokasi":"93:4","kata":["وَلَلْـَٔاخِرَةُ","خَيْرٌ","لَّكَ","مِنَ","ٱلْأُولَىٰ"]},"cari":"93:4:4","kosakata":"min","arti":"dari","terjemahan":"dan sesungguhnya akhir itu lebih baik bagimu dari permulaan.","kenal":{}},
+        {"id":"bank-cari-96-2-3","ayat":{"lokasi":"96:2","kata":["خَلَقَ","ٱلْإِنسَـٰنَ","مِنْ","عَلَقٍ"]},"cari":"96:2:3","kosakata":"min","arti":"dari","terjemahan":"Dia telah menciptakan manusia dari segumpal darah.","kenal":{"96:2:1":{"dari":["khalaqa"],"teks":"menciptakan"},"96:2:2":{"dari":["insan"],"teks":"manusia"}}},
+        {"id":"bank-cari-97-3-4","ayat":{"lokasi":"97:3","kata":["لَيْلَةُ","ٱلْقَدْرِ","خَيْرٌ","مِّنْ","أَلْفِ","شَهْرٍ"]},"cari":"97:3:4","kosakata":"min","arti":"dari","terjemahan":"Malam kemuliaan itu lebih baik dari seribu bulan.","kenal":{}},
+        {"id":"bank-cari-101-4-3","ayat":{"lokasi":"101:4","kata":["يَوْمَ","يَكُونُ","ٱلنَّاسُ","كَٱلْفَرَاشِ","ٱلْمَبْثُوثِ"]},"cari":"101:4:3","kosakata":"nas","arti":"manusia","terjemahan":"Pada hari itu manusia adalah seperti kupu-kupu yang bertebaran,","kenal":{"101:4:1":{"dari":["yawm"],"teks":"hari"}}},
+        {"id":"bank-cari-105-4-3","ayat":{"lokasi":"105:4","kata":["تَرْمِيهِم","بِحِجَارَةٍ","مِّن","سِجِّيلٍ"]},"cari":"105:4:3","kosakata":"min","arti":"dari","terjemahan":"yang melempari mereka dengan batu (berasal) dari tanah yang terbakar,","kenal":{}},
+        {"id":"bank-cari-113-2-1","ayat":{"lokasi":"113:2","kata":["مِن","شَرِّ","مَا","خَلَقَ"]},"cari":"113:2:1","kosakata":"min","arti":"dari","terjemahan":"dari kejahatan makhluk-Nya,","kenal":{"113:2:4":{"dari":["khalaqa"],"teks":"menciptakan"}}},
+        {"id":"bank-cari-114-2-2","ayat":{"lokasi":"114:2","kata":["مَلِكِ","ٱلنَّاسِ"]},"cari":"114:2:2","kosakata":"nas","arti":"manusia","terjemahan":"Raja manusia.","kenal":{}},
+        {"id":"bank-cari-114-3-2","ayat":{"lokasi":"114:3","kata":["إِلَـٰهِ","ٱلنَّاسِ"]},"cari":"114:3:2","kosakata":"nas","arti":"manusia","terjemahan":"Sembahan manusia.","kenal":{}},
+        {"id":"bank-cari-114-4-1","ayat":{"lokasi":"114:4","kata":["مِن","شَرِّ","ٱلْوَسْوَاسِ","ٱلْخَنَّاسِ"]},"cari":"114:4:1","kosakata":"min","arti":"dari","terjemahan":"Dari kejahatan (bisikan) setan yang biasa bersembunyi,","kenal":{}},
+        {"id":"bank-cari-114-5-5","ayat":{"lokasi":"114:5","kata":["ٱلَّذِى","يُوَسْوِسُ","فِى","صُدُورِ","ٱلنَّاسِ"]},"cari":"114:5:5","kosakata":"nas","arti":"manusia","terjemahan":"yang membisikkan (kejahatan) ke dalam dada manusia,","kenal":{"114:5:3":{"dari":["fi"],"teks":"di"}}}
+      ]
     }
   ]
 }

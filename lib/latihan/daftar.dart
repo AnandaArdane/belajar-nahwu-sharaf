@@ -2,10 +2,12 @@ import '../data/pelajaran.dart';
 import 'akar.dart';
 import 'arti_ayat.dart';
 import 'buru.dart';
+import 'cari_arti.dart';
 import 'ketuk_tanda.dart';
 import 'latihan.dart';
 import 'pasang_arti.dart';
 import 'pilah.dart';
+import 'pilih_arab.dart';
 import 'tashrif.dart';
 
 /// Semua jenis latihan. Kuncinya sama dengan `LATIHAN` di
@@ -14,10 +16,12 @@ final _jenis = <String, BacaLatihan>{
   'akar': (json, materi, _) => LatihanAkar.baca(json, materi),
   'arti-ayat': (json, materi, _) => LatihanArtiAyat.baca(json, materi),
   'buru': (json, materi, _) => LatihanBuru.baca(json, materi),
+  'cari-arti': LatihanCariArti.baca,
   'ketuk-tanda': (json, materi, pelajaran) =>
       JenisKetukTanda.baca(json, materi, pelajaran: pelajaran),
   'pasang-arti': (json, materi, _) => LatihanPasangArti.baca(json, materi),
   'pilah': (json, materi, _) => LatihanPilah.baca(json, materi),
+  'pilih-arab': (json, materi, _) => LatihanPilihArab.baca(json, materi),
   'tashrif': (json, materi, _) => LatihanTashrif.baca(json, materi),
 };
 

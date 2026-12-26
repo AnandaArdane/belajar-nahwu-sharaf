@@ -14,6 +14,7 @@ class UmpanBalik extends StatelessWidget {
     super.key,
     required this.judul,
     required this.isi,
+    this.tambahan,
     this.tandai,
   }) : kalimat = null;
 
@@ -23,11 +24,15 @@ class UmpanBalik extends StatelessWidget {
     required this.judul,
     required List<PotonganKalimat> this.kalimat,
     this.tandai,
-  }) : isi = '';
+  }) : isi = '',
+       tambahan = null;
 
   final String judul;
   final String isi;
   final List<PotonganKalimat>? kalimat;
+
+  /// Kotak di bawah penjelasannya, misalnya arti ayatnya.
+  final Widget? tambahan;
 
   /// Menandai soal yang meragukan. Tombolnya hanya ada kalau ini diisi.
   final SoalDitandai? tandai;
@@ -54,6 +59,11 @@ class UmpanBalik extends StatelessWidget {
                   gaya: Huruf.isi,
                   jarakTooltip: 6,
                 ),
+                if (tambahan case final kotak?)
+                  Padding(
+                    padding: const EdgeInsets.only(top: 14),
+                    child: kotak,
+                  ),
               ],
             ),
           ),

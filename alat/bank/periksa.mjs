@@ -3,11 +3,11 @@
 import { fileURLToPath } from 'node:url';
 import { memuatArti } from '../kosakata/periksa.mjs';
 import { FORMAT, Konteks, panjang } from '../pelajaran/konteks.mjs';
-import { bacaFolder, bacaRujukan, kataDi, kerangka } from '../pelajaran/rujukan.mjs';
+import { bacaFolder, bacaRujukan } from '../pelajaran/rujukan.mjs';
 import { LATIHAN, periksaBabak } from '../pelajaran/soal.mjs';
 
 /** Jenis latihan yang boleh ada di bank. */
-const JENIS = ['arti-ayat', 'pasang-arti'];
+const JENIS = ['arti-ayat', 'pasang-arti', 'pilih-arab', 'cari-arti'];
 
 /** Potongan ayat terpanjang, tanpa harakat dan spasi. Sama dengan yang terpanjang di latihan pelajaran. */
 export const BATAS_AYAT = 36;
@@ -46,6 +46,23 @@ function periksaKunci(c, s, d) {
   });
 }
 
+/** Batas yang berlaku untuk setiap ayat di bank. */
+function periksaTampil(c, d, kata) {
+  const teks = kata.join('');
+  if (panjang(teks) > BATAS_AYAT) c.catat(d, `${panjang(teks)} huruf, batasnya ${BATAS_AYAT}`);
+  if (TANDA_TERTUNDA.test(teks)) c.catat(d, 'ada tanda yang belum didukung font');
+}
+
+/** Satu kata hanya dicari sekali di seluruh bank. */
+function periksaCari(c, l, di, dicari) {
+  l.soal.forEach((s, i) => {
+    const d = `${di}.soal[${i}]`;
+    periksaTampil(c, d, s.ayat.kata);
+    if (dicari.has(s.cari)) c.catat(d, `${s.cari} sudah dicari di ${dicari.get(s.cari)}`);
+    else dicari.set(s.cari, s.id);
+  });
+}
+
 function periksaArtiAyat(c, l, di, nyala) {
   const ada = new Set();
   l.ayat.forEach((a, i) => {
@@ -53,9 +70,7 @@ function periksaArtiAyat(c, l, di, nyala) {
     const letak = awalan(a.lokasi);
     if (ada.has(letak)) c.catat(d, `ayat ${letak} ada dua`);
     ada.add(letak);
-    const teks = a.kata.join('');
-    if (panjang(teks) > BATAS_AYAT) c.catat(d, `${panjang(teks)} huruf, batasnya ${BATAS_AYAT}`);
-    if (TANDA_TERTUNDA.test(teks)) c.catat(d, 'ada tanda yang belum didukung font');
+    periksaTampil(c, d, a.kata);
     if (!l.soal.some((s) => awalan(s.nyala) === letak)) c.catat(d, `ayat ${letak} tidak dipakai`);
   });
   l.soal.forEach((s, i) => {
@@ -78,6 +93,7 @@ function dariPelajaran(pelajaran) {
 /** Memeriksa semua berkas bank. Mengembalikan daftar masalah, kosong berarti lulus. */
 export function periksaBank(bank, pelajaran, r) {
   const { id: idDipakai, nyala } = dariPelajaran(pelajaran);
+  const dicari = new Map();
   return Object.entries(bank).flatMap(([nama, b]) => {
     const beri = (masalah) => masalah.map((m) => `data/bank/${nama} ${m}`);
     if (b?.format !== FORMAT) return beri([`format ${b?.format} tidak dikenal, seharusnya ${FORMAT}`]);
@@ -96,6 +112,7 @@ export function periksaBank(bank, pelajaran, r) {
             if (idDipakai.has(id)) c.catat(di, `id ${id} sudah dipakai di berkas lain`);
           }
           if (l.jenis === 'arti-ayat') periksaArtiAyat(c, l, di, nyala);
+          if (l.jenis === 'cari-arti') periksaCari(c, l, di, dicari);
         });
       }
     } catch (e) {
@@ -107,36 +124,18 @@ export function periksaBank(bank, pelajaran, r) {
   });
 }
 
-/**
- * Apakah soal arti di ayat juga jelas kalau dibalik: artinya disebut, lalu katanya dicari di ayat.
- * Yang lolos: satu kata tanpa awalan, di potongan paling banyak 10 kata, artinya hanya sekali di terjemahan
- * ayatnya, dan tidak ada kata lain di potongan itu yang memuat huruf kosakata dengan arti yang sama.
- */
-export function bisaDicari(soal, latihan, r) {
-  const { dari, teks } = soal.pilihan[soal.jawab];
-  const letak = awalan(soal.nyala);
-  const ayat = latihan.ayat.find((a) => awalan(a.lokasi) === letak);
-  if (soal.nyala.includes('-') || dari.length !== 1 || ayat.kata.length > 10) return false;
-  const kata = r.arti[letak].arti.replace(/\[\d+\]/g, '').toLowerCase().match(/[\p{L}\p{M}’‘ʻ-]+/gu).join(' ');
-  if (` ${kata} `.split(` ${teks.toLowerCase()} `).length !== 2) return false;
-  const arti = semuaArti(dari[0], r);
-  const seartinya = [...r.kosakata.values()].filter((k) => k.arti.some((a) => arti.includes(a.arti)));
-  const lain = kataDi(ayat.lokasi, r).filter((k) => k.lokasi !== soal.nyala);
-  return !lain.some((k) => seartinya.some((x) => kerangka(k.teks).includes(kerangka(x.ar))));
-}
-
-/** Jumlah soal setiap pelajaran: dari pelajarannya, dari bank, dan yang bisa dibalik. */
+/** Jumlah soal setiap pelajaran: dari pelajarannya, dari bank, dan yang arahnya dari arti ke kata Arab. */
 export function hitung(bank, pelajaran, r) {
+  const balik = ['pilih-arab', 'cari-arti'];
   return r.kurikulum.pelajaran
     .filter((p) => pelajaran[`${p.id}.json`] && p.tahap === 1)
     .map(({ id }) => {
       const jumlah = (b) => (b?.latihan ?? []).reduce((n, l) => n + l.soal.length, 0);
-      const ayat = (bank[`${id}.json`]?.latihan ?? []).filter((l) => l.jenis === 'arti-ayat');
       return {
         id,
         pelajaran: jumlah(pelajaran[`${id}.json`]),
         bank: jumlah(bank[`${id}.json`]),
-        dicari: ayat.reduce((n, l) => n + l.soal.filter((s) => bisaDicari(s, l, r)).length, 0),
+        balik: jumlah({ latihan: (bank[`${id}.json`]?.latihan ?? []).filter((l) => balik.includes(l.jenis)) }),
       };
     });
 }
@@ -154,7 +153,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   let total = 0;
   for (const h of hitung(bank, pelajaran, r)) {
     total += h.pelajaran + h.bank;
-    console.log(`${h.id}: ${h.pelajaran} di pelajaran, ${h.bank} di bank (${h.dicari} bisa dibalik), tersedia ${total}`);
+    console.log(`${h.id}: ${h.pelajaran} di pelajaran, ${h.bank} di bank (${h.balik} dari arti ke kata Arab), tersedia ${total}`);
   }
   console.log(`Lulus: ${Object.keys(bank).length} berkas bank soal.`);
 }
