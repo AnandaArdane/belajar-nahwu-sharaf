@@ -336,12 +336,22 @@ void main() {
         await kemajuan.catatLatihan(sesi.idLatihan, {});
         dipelajari.add(sesi.idLatihan);
         final soal = isi.putaran.susun(kemajuan);
-        expect(soal, isNotEmpty);
-        expect(soal.length, lessThanOrEqualTo(BahanPutaran.jumlah));
+        expect(soal, hasLength(BahanPutaran.jumlah));
+        for (var i = 2; i < soal.length; i++) {
+          expect(
+            {for (final s in soal.sublist(i - 2, i + 1)) s.jenis}.length,
+            greaterThan(1),
+          );
+        }
         expect(dipelajari, containsAll(asal(soal).keys));
         besok();
       }
       expect(isi.putaran.susun(kemajuan), hasLength(BahanPutaran.jumlah));
+      // Bank soalnya ikut terbaca.
+      expect(
+        isi.putaran.susun(kemajuan).any((s) => s.id.contains('/bank-')),
+        isTrue,
+      );
     });
   });
 

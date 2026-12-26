@@ -14,17 +14,30 @@
 
 ## Sesi yang terbuka
 
-- Sesi terbuka setelah semua cek paham sebelumnya lulus. Latihannya boleh belum selesai.
+- **Satu sesi baru setiap hari.** Sesi berikutnya terbuka setelah latihan sesi sebelumnya selesai, dan hari ini belum ada cek paham yang lulus. Jadi latihan kemarin yang baru selesai hari ini tidak menghalangi sesi baru.
+- Sesi yang memuat beberapa pelajaran dihitung satu, dan yang sudah dimulai boleh diselesaikan. Hari yang terlewat tidak menabung sesi, dan hari libur boleh dipakai untuk sesi baru.
+- Mengulang sesi lama selalu boleh dan tidak mengunci hari itu.
+- Harinya berganti tengah malam menurut jam ponsel. Mengubah tanggal ponsel tidak dicegah.
 - "Hari ini" adalah sesi pertama yang belum selesai, termasuk latihannya. Sesi yang sama dibuka tombol di Beranda.
 - Sesi yang berkas pelajarannya belum lengkap ditulis "Segera" dan tidak menghalangi sesi sesudahnya. Tulisan ini tidak ada di desain, dan hilang sendiri setelah berkasnya ditambah.
-- Penutup tahap adalah baris terakhir di tahapnya, dari `data/penutup/`. Baris ini tidak ada di papan Jalur, dan memakai tampilan baris sesi. Penutup terbuka setelah semua cek paham tahapnya lulus, dan tahap berikutnya terbuka setelah penutupnya selesai. Selama ada pelajaran di tahapnya yang belum tersedia, penutupnya “Segera” dan tidak menghalangi.
+- Penutup tahap adalah baris terakhir di tahapnya, dari `data/penutup/`. Baris ini tidak ada di papan Jalur, dan memakai tampilan baris sesi. Penutup mendapat harinya sendiri: terbuka sehari setelah sesi terakhir tahapnya, dan tahap berikutnya terbuka sehari setelah penutupnya selesai. Selama ada pelajaran di tahapnya yang belum tersedia, penutupnya “Segera” dan tidak menghalangi.
 - Tahap 8 sampai 11 belum masuk `jalur.json`, mengikuti isi versi pertama di `docs/keputusan.md`.
+
+## Setelah sesi hari ini selesai
+
+| Keadaan | Judul | Tombol |
+| --- | --- | --- |
+| Ada ulangan yang jatuh tempo | "Tinggal ulangan" | "Mulai ulangan" |
+| Tidak ada lagi | "Sesi hari ini selesai" | "Latihan lagi", membuka [putaran latihan](putaran-latihan.md) |
+| Sudah tiga putaran | "Cukup untuk hari ini" | "Latihan lagi", bergaris tepi |
+
+Sesi berikutnya ditulis di bawah tombol dengan "Terbuka besok". Di Jalur, mengetuknya menampilkan penjelasannya, `lib/komponen/lembar_besok.dart`.
 
 ## Bagian "Ulang"
 
 - Letaknya setelah Latihan, mengikuti desain. Isinya banyaknya yang jatuh tempo, atau kapan ulangan berikutnya. Bagian ini belum ada selama tidak ada yang dijadwalkan.
 - Mengetuk bagian Ulang membuka [ulangan harian](jadwal-ulang.md#layar-ulang) kapan saja.
-- Setelah latihan hari ini selesai, sesinya tetap tampil dan tombolnya menjadi "Mulai ulangan" sampai tidak ada yang jatuh tempo. Sesi berikutnya tetap bisa dibuka dari Jalur.
+- Setelah latihan hari ini selesai, sesinya tetap tampil dan tombolnya menjadi "Mulai ulangan" sampai tidak ada yang jatuh tempo. Lalu isinya "Selesai".
 
 ## Kata yang menyala
 

@@ -15,6 +15,7 @@ Status: uji coba. Tahap 1 sudah lengkap, dan Tahap 2 baru terisi sebagian.
 - `docs/sesi.md`: alur dari Beranda, penjelasan, cek paham, ringkasan, sampai latihan
 - `docs/kemajuan.md`: kemajuan belajar yang disimpan di ponsel
 - `docs/kerangka-latihan.md`: kerangka semua latihan dan cara menambah jenis baru
+- `docs/putaran-latihan.md`: putaran latihan sesudah sesi, dan cara soalnya dipilih
 - `CLAUDE.md`: aturan kerja untuk setiap sesi
 
 ## Menjalankan aplikasi
