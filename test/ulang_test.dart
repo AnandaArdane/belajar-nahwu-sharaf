@@ -188,8 +188,8 @@ void main() {
     test('pengecohnya sudah diajarkan dan tidak ikut benar', () async {
       final kemajuan = await buka();
       final materi = materiUji();
-      for (var n = 1; n <= 10; n++) {
-        await kemajuan.catatLulus('1.$n');
+      for (final id in materi.pelajaranKosakata.values.toSet()) {
+        await kemajuan.catatLulus(id);
       }
       final diajarkan = {
         for (final id in materi.pelajaranKosakata.keys)

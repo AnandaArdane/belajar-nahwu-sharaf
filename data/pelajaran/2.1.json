@@ -24,8 +24,8 @@
       "visual": {
         "jenis": "banding",
         "baris": [
-          {"label": "sifat: Maha Penyayang", "kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ"}},
-          {"label": "waktu: hari", "kata": {"lokasi": "1:4:2", "teks": "يَوْمِ"}}
+          {"label": "nama sifat", "kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ"}},
+          {"label": "nama waktu", "kata": {"lokasi": "1:4:2", "teks": "يَوْمِ"}}
         ]
       }
     },

@@ -34,8 +34,8 @@
       "visual": {
         "jenis": "banding",
         "baris": [
-          {"label": "nama orang: Muhammad", "kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ", "bagian": ["مُّحَمَّ", "دٌ"], "tandai": [1]}},
-          {"label": "nama suku: Quraisy", "kata": {"lokasi": "106:1:2", "teks": "قُرَيْشٍ", "bagian": ["قُرَيْ", "شٍ"], "tandai": [1]}}
+          {"label": "nama orang", "kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ", "bagian": ["مُّحَمَّ", "دٌ"], "tandai": [1]}},
+          {"label": "nama suku", "kata": {"lokasi": "106:1:2", "teks": "قُرَيْشٍ", "bagian": ["قُرَيْ", "شٍ"], "tandai": [1]}}
         ]
       }
     }
@@ -90,7 +90,7 @@
           {"lokasi": "73:16:3", "teks": "ٱلرَّسُولَ"}
         ],
         "jawab": 1,
-        "alasan": "Artinya hati, belum disebut hati yang mana."
+        "alasan": "Artinya hati, entah hati siapa."
       },
       {
         "id": "cek-5",
@@ -101,7 +101,7 @@
           {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ", "alasan": "مُّحَمَّدٌ nama orang, jadi ma'rifah walaupun bertanwin."}
         ],
         "jawab": 2,
-        "alasan": "Artinya ilmu, belum disebut ilmu yang mana."
+        "alasan": "Artinya ilmu, entah ilmu apa."
       }
     ]
   },
@@ -110,10 +110,10 @@
     "baris": [
       {"kata": {"lokasi": "73:15:11", "teks": "رَسُولًا", "bagian": ["رَسُو", "لًا"], "tandai": [1]}, "teks": "Nakirah, berarti seorang rasul"},
       {"kata": {"lokasi": "73:16:3", "teks": "ٱلرَّسُولَ", "bagian": ["ٱل", "رَّسُولَ"], "tandai": [0]}, "teks": "Ma'rifah, berarti rasul itu"},
+      {"kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ"}, "teks": "Ma'rifah, karena nama orang"},
       {"kata": {"lokasi": "106:1:2", "teks": "قُرَيْشٍ"}, "teks": "Ma'rifah, karena nama suku"}
     ],
-    "isi": "Isim yang diawali ال sudah tertentu. Isim yang bertanwin umumnya belum tertentu, kecuali nama diri.",
-    "selain": {"kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ"}, "teks": "Bertanwin, tetapi nama orang, jadi ma'rifah."}
+    "isi": "Isim yang diawali ال sudah tertentu. Isim yang bertanwin umumnya belum tertentu, kecuali nama diri."
   },
   "latihan": [
     {
@@ -143,7 +143,7 @@
         {"lokasi": "73:16:1-3", "kata": ["فَعَصَىٰ", "فِرْعَوْنُ", "ٱلرَّسُولَ"]},
         {"lokasi": "68:37", "kata": ["أَمْ", "لَكُمْ", "كِتَـٰبٌ", "فِيهِ", "تَدْرُسُونَ"]},
         {"lokasi": "78:6", "kata": ["أَلَمْ", "نَجْعَلِ", "ٱلْأَرْضَ", "مِهَـٰدًا"]},
-        {"lokasi": "47:2:5-8", "kata": ["وَءَامَنُوا۟", "بِمَا", "نُزِّلَ", "عَلَىٰ"]}
+        {"lokasi": "47:2:6-9", "kata": ["بِمَا", "نُزِّلَ", "عَلَىٰ", "مُحَمَّدٍ"]}
       ],
       "soal": [
         {
@@ -196,7 +196,7 @@
         },
         {
           "id": "ayat-5",
-          "nyala": "47:2:8",
+          "nyala": "47:2:9",
           "pilihan": ["quraysh", "muhammad", {"teks": "seorang Muhammad", "dari": ["muhammad"]}, {"teks": "seorang rasul", "dari": ["rasul"]}],
           "jawab": 1,
           "alasan": "Bertanwin, tetapi nama orang, jadi tetap ma'rifah."

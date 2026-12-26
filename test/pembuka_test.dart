@@ -27,7 +27,7 @@ void main() {
     for (var i = 1; i <= jumlah; i++) '$tahap.$i',
   ];
 
-  /// Papan 2.2, dengan pelajaran 2.1 yang berkasnya belum ada di `data/`.
+  /// Papan 2.2, tanpa bergantung pada isi 2.1 di `data/`.
   Posisi posisi22({
     String? inti = 'Isim menamai orang, benda, tempat, atau sifat.',
   }) => Posisi(
@@ -83,11 +83,14 @@ void main() {
   );
 
   group('sama dengan desain', () {
-    testWidgets('pelajaran 2.2', (tester) async {
+    testWidgets('pelajaran 2.2 dari isi aplikasi', (tester) async {
+      final sesi = isi.jalur.sesi.firstWhere(
+        (s) => s.pelajaran.any((p) => p.id == '2.2'),
+      );
       await pasang(
         tester,
-        baca('data/pelajaran/2.2.json'),
-        posisi22(),
+        sesi.pelajaran.first,
+        sesi.posisi.first,
         lulus: ['2.1'],
       );
       await cocok('BukaPosisi');
