@@ -127,23 +127,40 @@ void main() {
     await tester.pumpWidget(aplikasi);
   }
 
-  Widget layar(Kemajuan kemajuan, {ValueChanged<BahanLatihan>? buka}) =>
-      MaterialApp(
-        debugShowCheckedModeBanner: false,
-        theme: temaAplikasi,
-        home: Scaffold(
-          body: LayarPilihLatihan(
-            pilihan,
-            kemajuan: kemajuan,
-            buka: buka ?? (_) {},
-          ),
-          bottomNavigationBar: MenuUtama(
-            halaman: HalamanUtama.values,
-            dipilih: HalamanUtama.latihan,
-            pilih: (_) {},
-          ),
-        ),
-      );
+  /// Seolah-olah pilihan dengan [gaya] itu sudah punya latihan di pelajaran.
+  List<PilihanLatihan> terbuka(Set<GayaPilihan> gaya) => [
+    for (final p in pilihan)
+      p.bahan.isEmpty && gaya.contains(p.kartu!.gaya)
+          ? PilihanLatihan(
+              judul: p.judul,
+              isi: p.isi,
+              tahap: p.tahap,
+              kartu: p.kartu,
+              bahan: pilihan.first.bahan,
+            )
+          : p,
+  ];
+
+  Widget layar(
+    Kemajuan kemajuan, {
+    List<PilihanLatihan>? daftar,
+    ValueChanged<BahanLatihan>? buka,
+  }) => MaterialApp(
+    debugShowCheckedModeBanner: false,
+    theme: temaAplikasi,
+    home: Scaffold(
+      body: LayarPilihLatihan(
+        daftar ?? pilihan,
+        kemajuan: kemajuan,
+        buka: buka ?? (_) {},
+      ),
+      bottomNavigationBar: MenuUtama(
+        halaman: HalamanUtama.values,
+        dipilih: HalamanUtama.latihan,
+        pilih: (_) {},
+      ),
+    ),
+  );
 
   testWidgets('pilihan latihan sama dengan desain', (tester) async {
     final kemajuan = await Kemajuan.buka();
@@ -152,6 +169,41 @@ void main() {
     await expectLater(
       find.byType(MaterialApp),
       matchesGoldenFile('golden/Latihan.png'),
+    );
+  });
+
+  testWidgets('kotak yang ganjil menjadi kartu lebar, sama dengan desain', (
+    tester,
+  ) async {
+    final kemajuan = await Kemajuan.buka();
+    await luluskan(kemajuan, sesi);
+    await tampilkan(
+      tester,
+      layar(kemajuan, daftar: terbuka({GayaPilihan.fiil})),
+    );
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('golden/LatTahap3.png'),
+    );
+  });
+
+  testWidgets('semua pilihan terbuka sama dengan desain', (tester) async {
+    final kemajuan = await Kemajuan.buka();
+    await luluskan(kemajuan, sesi);
+    await tampilkan(
+      tester,
+      layar(kemajuan, daftar: terbuka({...GayaPilihan.values})),
+    );
+    expect(find.text('Terbuka setelah materinya dipelajari'), findsNothing);
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('golden/LatSemua.png'),
+    );
+    await tester.drag(find.byType(LayarPilihLatihan), const Offset(0, -2000));
+    await tester.pumpAndSettle();
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('golden/LatSemuaBawah.png'),
     );
   });
 
@@ -257,12 +309,19 @@ void main() {
   // Teks yang tidak muat akan melempar galat dan menggagalkan tes.
   testWidgets('muat di layar kecil dengan huruf besar', (tester) async {
     final kemajuan = await Kemajuan.buka();
-    for (final lulus in [0, 1, 3]) {
+    for (final (lulus, gaya) in [
+      (0, <GayaPilihan>{}),
+      (1, <GayaPilihan>{}),
+      (3, <GayaPilihan>{}),
+      // Setiap gaya bergantian menjadi kotak terakhir yang dilebarkan.
+      for (final g in GayaPilihan.values) (3, {g}),
+      (3, {...GayaPilihan.values}),
+    ]) {
       await luluskan(kemajuan, sesi.take(lulus));
       for (final skala in [1.0, 1.5, 2.0]) {
         await tampilkan(
           tester,
-          layar(kemajuan),
+          layar(kemajuan, daftar: terbuka(gaya)),
           ukuran: const Size(320, 568),
           skala: skala,
         );

@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:material_ui/material_ui.dart';
 
 import '../data/kemajuan.dart';
@@ -25,22 +27,26 @@ class LayarPilihLatihan extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final kotak = <Widget>[];
-    final lebar = <Widget>[];
+    final kotak = <_Terbuka>[];
+    final lebar = <_Terbuka>[];
     final terkunci = <PilihanLatihan>[];
     for (final p in pilihan) {
       if ((p.kartu, p.berikutnya(kemajuan)) case (
         (:final gaya, :final kata),
         final bahan?,
       )) {
-        void ketuk() => buka(bahan);
-        gaya == GayaPilihan.ungu
-            ? lebar.add(_KartuLebar(p, kata: kata, ketuk: ketuk))
-            : kotak.add(_KartuKotak(p, gaya: gaya, kata: kata, ketuk: ketuk));
+        (gaya.lebar ? lebar : kotak).add((
+          pilihan: p,
+          gaya: gaya,
+          kata: kata,
+          ketuk: () => buka(bahan),
+        ));
       } else {
         terkunci.add(p);
       }
     }
+    // Kotak yang tidak punya pasangan dilebarkan.
+    if (kotak.length.isOdd) lebar.insert(0, kotak.removeLast());
     // Yang terbuka lebih dulu di atas. Yang setahap tetap menurut datanya.
     final tahap = {for (final p in terkunci) p.tahap}.toList()..sort();
     return SafeArea(
@@ -65,12 +71,16 @@ class LayarPilihLatihan extends StatelessWidget {
                 padding: const EdgeInsets.fromLTRB(16, 0, 16, 14),
                 child: Column(
                   spacing: 10,
-                  children: [if (kotak.isNotEmpty) DuaKolom(kotak), ...lebar],
+                  children: [
+                    if (kotak.isNotEmpty)
+                      DuaKolom([for (final t in kotak) _KartuKotak(t)]),
+                    for (final t in lebar) _KartuLebar(t),
+                  ],
                 ),
               ),
             if (terkunci.isNotEmpty)
               Padding(
-                padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
+                padding: const EdgeInsets.fromLTRB(20, 0, 20, 14),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
@@ -95,6 +105,14 @@ class LayarPilihLatihan extends StatelessWidget {
     );
   }
 }
+
+/// Pilihan yang bisa dimulai, beserta isi kartunya.
+typedef _Terbuka = ({
+  PilihanLatihan pilihan,
+  GayaPilihan gaya,
+  List<KataArab> kata,
+  VoidCallback ketuk,
+});
 
 class _Kartu extends StatelessWidget {
   const _Kartu({
@@ -145,7 +163,8 @@ class _Tulisan extends StatelessWidget {
     return Column(
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.start,
-      spacing: 3,
+      // Di desain 3. Flutter membulatkan tinggi baris keterangannya ke atas.
+      spacing: 2,
       children: [
         Text(
           pilihan.judul,
@@ -165,128 +184,47 @@ class _Tulisan extends StatelessWidget {
 }
 
 class _KartuKotak extends StatelessWidget {
-  const _KartuKotak(
-    this.pilihan, {
-    required this.gaya,
-    required this.kata,
-    required this.ketuk,
-  });
+  const _KartuKotak(this.terbuka);
 
-  final PilihanLatihan pilihan;
-  final GayaPilihan gaya;
-  final KataArab kata;
-  final VoidCallback ketuk;
+  final _Terbuka terbuka;
 
   @override
   Widget build(BuildContext context) {
-    final kuning = gaya == GayaPilihan.kuning;
-    final tulisan = kuning ? Warna.tinta : Warna.latar;
+    final (:pilihan, :gaya, :kata, :ketuk) = terbuka;
     return _Kartu(
-      latar: kuning ? Warna.kuning : Warna.isim,
+      latar: gaya.latar,
       tinggi: 188,
       jarak: const EdgeInsets.all(14),
       ketuk: ketuk,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Expanded(
-            child: Center(
-              child: _Contoh(
-                child: kuning
-                    ? _KataDiburu(kata)
-                    : TeksArab(
-                        [
-                          for (final (i, teks) in kata.bagian.indexed)
-                            PotonganArab(
-                              teks,
-                              warna: kata.tandai.contains(i)
-                                  ? Warna.kuning
-                                  : null,
-                            ),
-                        ],
-                        ukuran: 38,
-                        tinggi: 1.75,
-                        warna: tulisan,
-                      ),
-              ),
-            ),
-          ),
-          _Tulisan(pilihan, warna: tulisan),
+          Expanded(child: Center(child: _Contoh(gaya, kata))),
+          _Tulisan(pilihan, warna: gaya.tulisan),
         ],
       ),
     );
   }
 }
 
-/// Kata di dalam ayat, yang diburu berlatar biru seperti di latihannya.
-class _KataDiburu extends StatelessWidget {
-  const _KataDiburu(this.kata);
-
-  final KataArab kata;
-
-  @override
-  Widget build(BuildContext context) {
-    TeksArab tulisan(String teks, Color warna) =>
-        TeksArab([PotonganArab(teks)], ukuran: 28, tinggi: 1.75, warna: warna);
-    return Row(
-      mainAxisSize: MainAxisSize.min,
-      textDirection: TextDirection.rtl,
-      children: [
-        for (final (i, teks) in kata.bagian.indexed)
-          kata.tandai.contains(i)
-              ? Stack(
-                  clipBehavior: Clip.none,
-                  children: [
-                    // Lebih besar dari di desain, supaya semua harakatnya
-                    // terbaca di atas biru.
-                    Positioned.fill(
-                      left: -6,
-                      right: -2,
-                      bottom: -5,
-                      child: DecoratedBox(
-                        decoration: BoxDecoration(
-                          color: Warna.isim,
-                          borderRadius: BorderRadius.circular(8),
-                        ),
-                      ),
-                    ),
-                    tulisan(teks, Warna.latar),
-                  ],
-                )
-              : tulisan(teks, Warna.tinta),
-      ],
-    );
-  }
-}
-
 class _KartuLebar extends StatelessWidget {
-  const _KartuLebar(this.pilihan, {required this.kata, required this.ketuk});
+  const _KartuLebar(this.terbuka);
 
-  final PilihanLatihan pilihan;
-  final KataArab kata;
-  final VoidCallback ketuk;
+  final _Terbuka terbuka;
 
   @override
   Widget build(BuildContext context) {
+    final (:pilihan, :gaya, :kata, :ketuk) = terbuka;
     return _Kartu(
-      latar: Warna.ungu,
+      latar: gaya.latar,
       tinggi: 76,
       jarak: const EdgeInsets.symmetric(horizontal: 18),
       ketuk: ketuk,
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
-          Flexible(child: _Tulisan(pilihan, warna: Warna.latar)),
-          Flexible(
-            child: _Contoh(
-              child: TeksArab(
-                [PotonganArab(kata.teks)],
-                ukuran: 32,
-                tinggi: 1.75,
-                warna: Warna.latar,
-              ),
-            ),
-          ),
+          Flexible(child: _Tulisan(pilihan, warna: gaya.tulisan)),
+          Flexible(child: _Contoh(gaya, kata)),
         ],
       ),
     );
@@ -295,13 +233,293 @@ class _KartuLebar extends StatelessWidget {
 
 /// Contoh hanya hiasan, jadi mengecil kalau tidak muat dan tidak dibacakan.
 class _Contoh extends StatelessWidget {
-  const _Contoh({required this.child});
+  const _Contoh(this.gaya, this.kata);
 
+  final GayaPilihan gaya;
+  final List<KataArab> kata;
+
+  @override
+  Widget build(BuildContext context) {
+    final warna = gaya.tulisan;
+    return ExcludeSemantics(
+      child: FittedBox(
+        fit: BoxFit.scaleDown,
+        child: switch (gaya) {
+          GayaPilihan.tanda => _kata(
+            kata.single,
+            ukuran: 38,
+            warna: warna,
+            tanda: Warna.kuning,
+          ),
+          GayaPilihan.isim => _KataDiburu(
+            kata.single,
+            ukuran: 28,
+            latar: const ShapeDecoration(
+              color: Warna.isim,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.all(Radius.circular(10)),
+              ),
+            ),
+            warna: Warna.latar,
+            tepi: 6,
+          ),
+          GayaPilihan.fiil => _KataDiburu(
+            kata.single,
+            ukuran: 25,
+            latar: const ShapeDecoration(
+              color: Warna.fiil,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.all(Radius.circular(24)),
+              ),
+            ),
+            warna: Warna.tinta,
+            tepi: 12,
+          ),
+          GayaPilihan.huruf => _KataDiburu(
+            kata.single,
+            ukuran: 28,
+            latar: const ShapeDecoration(
+              color: Warna.huruf,
+              shape: _SegiEnam(),
+            ),
+            warna: Warna.tinta,
+            tepi: 16,
+          ),
+          GayaPilihan.bentuk => _Ubin(
+            latar: Warna.fiilPanel,
+            lengkung: 18,
+            tepi: 16,
+            child: _kata(
+              kata.single,
+              ukuran: 34,
+              warna: warna,
+              tanda: Warna.fiilTanda,
+            ),
+          ),
+          GayaPilihan.jenis => const _TigaBentuk(),
+          GayaPilihan.pasangan => Row(
+            textDirection: TextDirection.rtl,
+            spacing: 6,
+            children: [
+              for (final k in kata)
+                _Ubin(
+                  latar: Warna.latar,
+                  lengkung: 14,
+                  tepi: 10,
+                  child: _kata(k, ukuran: 24, warna: warna),
+                ),
+            ],
+          ),
+          GayaPilihan.harakat => Row(
+            textDirection: TextDirection.rtl,
+            spacing: 10,
+            children: [
+              _kata(kata.single, ukuran: 36, warna: warna),
+              Container(
+                width: 42,
+                height: 42,
+                alignment: Alignment.center,
+                decoration: const BoxDecoration(
+                  color: Warna.kuning,
+                  shape: BoxShape.circle,
+                ),
+                child: TeksArab(
+                  [PotonganArab(_ditandai(kata.single).join())],
+                  ukuran: 24,
+                  tinggi: 1,
+                  warna: Warna.tinta,
+                ),
+              ),
+            ],
+          ),
+          GayaPilihan.akar => Row(
+            textDirection: TextDirection.rtl,
+            spacing: 6,
+            children: [
+              for (final bagian in _ditandai(kata.single))
+                Container(
+                  width: 38,
+                  height: 38,
+                  alignment: Alignment.center,
+                  padding: const EdgeInsets.only(bottom: 4),
+                  decoration: BoxDecoration(
+                    color: Warna.ungu,
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  child: TeksArab(
+                    [PotonganArab(tanpaHarakat(bagian))],
+                    ukuran: 20,
+                    tinggi: 1,
+                    warna: Warna.kuning,
+                  ),
+                ),
+            ],
+          ),
+          GayaPilihan.kata => _kata(kata.single, ukuran: 32, warna: warna),
+        },
+      ),
+    );
+  }
+
+  static Iterable<String> _ditandai(KataArab kata) =>
+      kata.tandai.map((i) => kata.bagian[i]);
+
+  static Widget _kata(
+    KataArab kata, {
+    required double ukuran,
+    required Color warna,
+    Color? tanda,
+  }) => TeksArab(
+    [
+      for (final (i, teks) in kata.bagian.indexed)
+        PotonganArab(teks, warna: kata.tandai.contains(i) ? tanda : null),
+    ],
+    ukuran: ukuran,
+    tinggi: 1.75,
+    warna: warna,
+  );
+}
+
+/// Kata di dalam ayat, yang diburu berlatar seperti di latihannya.
+class _KataDiburu extends StatelessWidget {
+  const _KataDiburu(
+    this.kata, {
+    required this.ukuran,
+    required this.latar,
+    required this.warna,
+    required this.tepi,
+  });
+
+  final KataArab kata;
+  final double ukuran;
+  final Decoration latar;
+
+  /// Tulisan di atas [latar].
+  final Color warna;
+
+  /// Jarak di kiri dan kanan tulisannya.
+  final double tepi;
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      textDirection: TextDirection.rtl,
+      crossAxisAlignment: CrossAxisAlignment.baseline,
+      textBaseline: TextBaseline.alphabetic,
+      children: [
+        for (final (i, teks) in kata.bagian.indexed)
+          if (kata.tandai.contains(i))
+            Container(
+              padding: EdgeInsets.fromLTRB(tepi, 0, tepi, 6),
+              decoration: latar,
+              child: TeksArab(
+                [PotonganArab(teks)],
+                ukuran: ukuran,
+                tinggi: 1.5,
+                warna: warna,
+              ),
+            )
+          else
+            TeksArab(
+              [PotonganArab(teks)],
+              ukuran: ukuran,
+              tinggi: 1.75,
+              warna: Warna.tinta,
+            ),
+      ],
+    );
+  }
+}
+
+/// Segi enam yang ujungnya 12 di kiri dan kanan, berapa pun tingginya.
+class _SegiEnam extends OutlinedBorder {
+  const _SegiEnam();
+
+  @override
+  Path getOuterPath(Rect rect, {TextDirection? textDirection}) =>
+      Path()..addPolygon([
+        Offset(rect.left + 12, rect.top),
+        Offset(rect.right - 12, rect.top),
+        rect.centerRight,
+        Offset(rect.right - 12, rect.bottom),
+        Offset(rect.left + 12, rect.bottom),
+        rect.centerLeft,
+      ], true);
+
+  @override
+  Path getInnerPath(Rect rect, {TextDirection? textDirection}) =>
+      getOuterPath(rect);
+
+  @override
+  void paint(Canvas canvas, Rect rect, {TextDirection? textDirection}) {}
+
+  @override
+  OutlinedBorder copyWith({BorderSide? side}) => this;
+
+  @override
+  ShapeBorder scale(double t) => this;
+}
+
+class _Ubin extends StatelessWidget {
+  const _Ubin({
+    required this.latar,
+    required this.lengkung,
+    required this.tepi,
+    required this.child,
+  });
+
+  final Color latar;
+  final double lengkung;
+  final double tepi;
   final Widget child;
 
   @override
-  Widget build(BuildContext context) => ExcludeSemantics(
-    child: FittedBox(fit: BoxFit.scaleDown, child: child),
+  Widget build(BuildContext context) => Container(
+    padding: EdgeInsets.symmetric(horizontal: tepi),
+    decoration: BoxDecoration(
+      color: latar,
+      borderRadius: BorderRadius.circular(lengkung),
+    ),
+    child: child,
+  );
+}
+
+/// Bentuk isim, fi'il, dan huruf seperti di latihan pilah kata.
+class _TigaBentuk extends StatelessWidget {
+  const _TigaBentuk();
+
+  @override
+  Widget build(BuildContext context) => Row(
+    spacing: 12,
+    children: [
+      Container(
+        width: 32,
+        height: 32,
+        decoration: BoxDecoration(
+          color: Warna.isim,
+          borderRadius: BorderRadius.circular(8),
+        ),
+      ),
+      Container(
+        width: 34,
+        height: 34,
+        decoration: const BoxDecoration(
+          color: Warna.fiil,
+          shape: BoxShape.circle,
+        ),
+      ),
+      Transform.rotate(
+        angle: pi / 4,
+        child: Container(
+          width: 28,
+          height: 28,
+          decoration: BoxDecoration(
+            color: Warna.huruf,
+            borderRadius: BorderRadius.circular(6),
+          ),
+        ),
+      ),
+    ],
   );
 }
 

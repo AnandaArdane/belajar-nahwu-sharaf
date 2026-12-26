@@ -10,7 +10,7 @@ export const LEBAR = 390;
 export const TINGGI = 844;
 
 // Halaman kanvas yang bukan acuan, lihat CLAUDE.md. Halaman baru otomatis ikut menjadi acuan.
-const BUKAN_ACUAN = ['huruf', 'tanda', 'lama'];
+const BUKAN_ACUAN = ['huruf', 'tanda', 'lama', 'bacaan'];
 // Pilihan halaman awal pelajaran yang tidak dipakai. Papannya sehalaman dengan BukaPosisi yang dipilih.
 const PAPAN_BUKAN_ACUAN = /^Buka(Sampul|Ayat)/;
 
