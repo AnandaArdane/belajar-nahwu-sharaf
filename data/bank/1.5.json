@@ -1,0 +1,984 @@
+{
+  "format": 1,
+  "id": "1.5",
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "bank-pasang-1-5-1",
+          "arti": ["yalamu", "qala", "insan", "khalaqa", "rabbuka"],
+          "kata": ["khalaqa", "insan", "rabbuka", "yalamu", "qala"],
+          "ingat": {
+            "khalaqa": "Ingat “Dia menciptakan manusia”.",
+            "insan": "Bunyinya dekat dengan kata insan.",
+            "rabbuka": "Kata ini menamai, bukan perbuatan.",
+            "yalamu": "Bunyinya dekat dengan عِلْم, ilmu.",
+            "qala": "Kadang diterjemahkan berfirman."
+          }
+        },
+        {
+          "id": "bank-pasang-1-5-2",
+          "arti": ["qala", "yalamu", "insan", "rabbuka", "khalaqa"],
+          "kata": ["yalamu", "insan", "qala", "khalaqa", "rabbuka"],
+          "ingat": {
+            "yalamu": "Bunyinya dekat dengan عِلْم, ilmu.",
+            "insan": "Bunyinya dekat dengan kata insan.",
+            "qala": "Kadang diterjemahkan berfirman.",
+            "khalaqa": "Ingat “Dia menciptakan manusia”.",
+            "rabbuka": "Kata ini menamai, bukan perbuatan."
+          }
+        },
+        {
+          "id": "bank-pasang-1-5-3",
+          "arti": ["bi", "li", "khalaqa", "ard", "yalamu"],
+          "kata": ["yalamu", "khalaqa", "bi", "li", "ard"],
+          "ingat": {
+            "yalamu": "Bunyinya dekat dengan عِلْم, ilmu.",
+            "khalaqa": "Ingat “Dia menciptakan manusia”.",
+            "bi": "Ingat بِسْمِ, dengan nama.",
+            "li": "Ingat لِلَّهِ, bagi Allah.",
+            "ard": "Kata ini menamai tempat."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "4:28:6-8", "kata": ["وَخُلِقَ", "ٱلْإِنسَـٰنُ", "ضَعِيفًا"]},
+        {"lokasi": "6:132:5-9", "kata": ["وَمَا", "رَبُّكَ", "بِغَـٰفِلٍ", "عَمَّا", "يَعْمَلُونَ"]},
+        {"lokasi": "12:5:11-15", "kata": ["إِنَّ", "ٱلشَّيْطَـٰنَ", "لِلْإِنسَـٰنِ", "عَدُوٌّ", "مُّبِينٌ"]},
+        {"lokasi": "14:34:12-15", "kata": ["إِنَّ", "ٱلْإِنسَـٰنَ", "لَظَلُومٌ", "كَفَّارٌ"]},
+        {"lokasi": "16:4", "kata": ["خَلَقَ", "ٱلْإِنسَـٰنَ", "مِن", "نُّطْفَةٍ", "فَإِذَا", "هُوَ", "خَصِيمٌ", "مُّبِينٌ"]},
+        {"lokasi": "16:19", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "مَا", "تُسِرُّونَ", "وَمَا", "تُعْلِنُونَ"]},
+        {"lokasi": "16:91:16-20", "kata": ["إِنَّ", "ٱللَّهَ", "يَعْلَمُ", "مَا", "تَفْعَلُونَ"]},
+        {"lokasi": "17:53:11-16", "kata": ["إِنَّ", "ٱلشَّيْطَـٰنَ", "كَانَ", "لِلْإِنسَـٰنِ", "عَدُوًّا", "مُّبِينًا"]},
+        {"lokasi": "17:67:16-18", "kata": ["وَكَانَ", "ٱلْإِنسَـٰنُ", "كَفُورًا"]},
+        {"lokasi": "17:100:12-14", "kata": ["وَكَانَ", "ٱلْإِنسَـٰنُ", "قَتُورًا"]},
+        {"lokasi": "18:49:24-27", "kata": ["وَلَا", "يَظْلِمُ", "رَبُّكَ", "أَحَدًا"]},
+        {"lokasi": "20:4", "kata": ["تَنزِيلًا", "مِّمَّنْ", "خَلَقَ", "ٱلْأَرْضَ", "وَٱلسَّمَـٰوَٰتِ", "ٱلْعُلَى"]},
+        {"lokasi": "20:19", "kata": ["قَالَ", "أَلْقِهَا", "يَـٰمُوسَىٰ"]},
+        {"lokasi": "20:25", "kata": ["قَالَ", "رَبِّ", "ٱشْرَحْ", "لِى", "صَدْرِى"]},
+        {"lokasi": "22:66:8-10", "kata": ["إِنَّ", "ٱلْإِنسَـٰنَ", "لَكَفُورٌ"]},
+        {"lokasi": "23:12", "kata": ["وَلَقَدْ", "خَلَقْنَا", "ٱلْإِنسَـٰنَ", "مِن", "سُلَـٰلَةٍ", "مِّن", "طِينٍ"]},
+        {"lokasi": "23:40", "kata": ["قَالَ", "عَمَّا", "قَلِيلٍ", "لَّيُصْبِحُنَّ", "نَـٰدِمِينَ"]},
+        {"lokasi": "24:29:12-17", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "مَا", "تُبْدُونَ", "وَمَا", "تَكْتُمُونَ"]},
+        {"lokasi": "25:20:18-20", "kata": ["وَكَانَ", "رَبُّكَ", "بَصِيرًا"]},
+        {"lokasi": "25:54:10-12", "kata": ["وَكَانَ", "رَبُّكَ", "قَدِيرًا"]},
+        {"lokasi": "26:12", "kata": ["قَالَ", "رَبِّ", "إِنِّىٓ", "أَخَافُ", "أَن", "يُكَذِّبُونِ"]},
+        {"lokasi": "26:26", "kata": ["قَالَ", "رَبُّكُمْ", "وَرَبُّ", "ءَابَآئِكُمُ", "ٱلْأَوَّلِينَ"]},
+        {"lokasi": "26:27", "kata": ["قَالَ", "إِنَّ", "رَسُولَكُمُ", "ٱلَّذِىٓ", "أُرْسِلَ", "إِلَيْكُمْ", "لَمَجْنُونٌ"]},
+        {"lokasi": "26:30", "kata": ["قَالَ", "أَوَلَوْ", "جِئْتُكَ", "بِشَىْءٍ", "مُّبِينٍ"]},
+        {"lokasi": "26:72", "kata": ["قَالَ", "هَلْ", "يَسْمَعُونَكُمْ", "إِذْ", "تَدْعُونَ"]},
+        {"lokasi": "26:75", "kata": ["قَالَ", "أَفَرَءَيْتُم", "مَّا", "كُنتُمْ", "تَعْبُدُونَ"]},
+        {"lokasi": "26:106", "kata": ["إِذْ", "قَالَ", "لَهُمْ", "أَخُوهُمْ", "نُوحٌ", "أَلَا", "تَتَّقُونَ"]},
+        {"lokasi": "26:124", "kata": ["إِذْ", "قَالَ", "لَهُمْ", "أَخُوهُمْ", "هُودٌ", "أَلَا", "تَتَّقُونَ"]},
+        {"lokasi": "26:142", "kata": ["إِذْ", "قَالَ", "لَهُمْ", "أَخُوهُمْ", "صَـٰلِحٌ", "أَلَا", "تَتَّقُونَ"]},
+        {"lokasi": "26:161", "kata": ["إِذْ", "قَالَ", "لَهُمْ", "أَخُوهُمْ", "لُوطٌ", "أَلَا", "تَتَّقُونَ"]},
+        {"lokasi": "26:168", "kata": ["قَالَ", "إِنِّى", "لِعَمَلِكُم", "مِّنَ", "ٱلْقَالِينَ"]},
+        {"lokasi": "26:177", "kata": ["إِذْ", "قَالَ", "لَهُمْ", "شُعَيْبٌ", "أَلَا", "تَتَّقُونَ"]},
+        {"lokasi": "26:188", "kata": ["قَالَ", "رَبِّىٓ", "أَعْلَمُ", "بِمَا", "تَعْمَلُونَ"]},
+        {"lokasi": "27:27", "kata": ["قَالَ", "سَنَنظُرُ", "أَصَدَقْتَ", "أَمْ", "كُنتَ", "مِنَ", "ٱلْكَـٰذِبِينَ"]},
+        {"lokasi": "27:93:7-11", "kata": ["وَمَا", "رَبُّكَ", "بِغَـٰفِلٍ", "عَمَّا", "تَعْمَلُونَ"]},
+        {"lokasi": "29:45:18-21", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "مَا", "تَصْنَعُونَ"]},
+        {"lokasi": "32:7:6-10", "kata": ["وَبَدَأَ", "خَلْقَ", "ٱلْإِنسَـٰنِ", "مِن", "طِينٍ"]},
+        {"lokasi": "34:21:17-21", "kata": ["وَرَبُّكَ", "عَلَىٰ", "كُلِّ", "شَىْءٍ", "حَفِيظٌ"]},
+        {"lokasi": "37:51", "kata": ["قَالَ", "قَآئِلٌ", "مِّنْهُمْ", "إِنِّى", "كَانَ", "لِى", "قَرِينٌ"]},
+        {"lokasi": "37:54", "kata": ["قَالَ", "هَلْ", "أَنتُم", "مُّطَّلِعُونَ"]},
+        {"lokasi": "37:56", "kata": ["قَالَ", "تَٱللَّهِ", "إِن", "كِدتَّ", "لَتُرْدِينِ"]},
+        {"lokasi": "37:95", "kata": ["قَالَ", "أَتَعْبُدُونَ", "مَا", "تَنْحِتُونَ"]},
+        {"lokasi": "38:77", "kata": ["قَالَ", "فَٱخْرُجْ", "مِنْهَا", "فَإِنَّكَ", "رَجِيمٌ"]},
+        {"lokasi": "38:79", "kata": ["قَالَ", "رَبِّ", "فَأَنظِرْنِىٓ", "إِلَىٰ", "يَوْمِ", "يُبْعَثُونَ"]},
+        {"lokasi": "38:80", "kata": ["قَالَ", "فَإِنَّكَ", "مِنَ", "ٱلْمُنظَرِينَ"]},
+        {"lokasi": "38:84", "kata": ["قَالَ", "فَٱلْحَقُّ", "وَٱلْحَقَّ", "أَقُولُ"]},
+        {"lokasi": "40:19", "kata": ["يَعْلَمُ", "خَآئِنَةَ", "ٱلْأَعْيُنِ", "وَمَا", "تُخْفِى", "ٱلصُّدُورُ"]},
+        {"lokasi": "41:46:8-11", "kata": ["وَمَا", "رَبُّكَ", "بِظَلَّـٰمٍ", "لِّلْعَبِيدِ"]},
+        {"lokasi": "43:15:6-9", "kata": ["إِنَّ", "ٱلْإِنسَـٰنَ", "لَكَفُورٌ", "مُّبِينٌ"]},
+        {"lokasi": "47:19:11-14", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "مُتَقَلَّبَكُمْ", "وَمَثْوَىٰكُمْ"]},
+        {"lokasi": "47:26:13-15", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "إِسْرَارَهُمْ"]},
+        {"lokasi": "47:30:10-12", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "أَعْمَـٰلَكُمْ"]},
+        {"lokasi": "55:3", "kata": ["خَلَقَ", "ٱلْإِنسَـٰنَ"]},
+        {"lokasi": "55:14", "kata": ["خَلَقَ", "ٱلْإِنسَـٰنَ", "مِن", "صَلْصَـٰلٍ", "كَٱلْفَخَّارِ"]},
+        {"lokasi": "67:14", "kata": ["أَلَا", "يَعْلَمُ", "مَنْ", "خَلَقَ", "وَهُوَ", "ٱللَّطِيفُ", "ٱلْخَبِيرُ"]},
+        {"lokasi": "68:28", "kata": ["قَالَ", "أَوْسَطُهُمْ", "أَلَمْ", "أَقُل", "لَّكُمْ", "لَوْلَا", "تُسَبِّحُونَ"]},
+        {"lokasi": "70:19", "kata": ["إِنَّ", "ٱلْإِنسَـٰنَ", "خُلِقَ", "هَلُوعًا"]},
+        {"lokasi": "71:2", "kata": ["قَالَ", "يَـٰقَوْمِ", "إِنِّى", "لَكُمْ", "نَذِيرٌ", "مُّبِينٌ"]},
+        {"lokasi": "71:5", "kata": ["قَالَ", "رَبِّ", "إِنِّى", "دَعَوْتُ", "قَوْمِى", "لَيْلًا", "وَنَهَارًا"]},
+        {"lokasi": "75:36", "kata": ["أَيَحْسَبُ", "ٱلْإِنسَـٰنُ", "أَن", "يُتْرَكَ", "سُدًى"]},
+        {"lokasi": "79:35", "kata": ["يَوْمَ", "يَتَذَكَّرُ", "ٱلْإِنسَـٰنُ", "مَا", "سَعَىٰ"]},
+        {"lokasi": "82:6", "kata": ["يَـٰٓأَيُّهَا", "ٱلْإِنسَـٰنُ", "مَا", "غَرَّكَ", "بِرَبِّكَ", "ٱلْكَرِيمِ"]},
+        {"lokasi": "86:5", "kata": ["فَلْيَنظُرِ", "ٱلْإِنسَـٰنُ", "مِمَّ", "خُلِقَ"]},
+        {"lokasi": "87:2", "kata": ["ٱلَّذِى", "خَلَقَ", "فَسَوَّىٰ"]},
+        {"lokasi": "89:6", "kata": ["أَلَمْ", "تَرَ", "كَيْفَ", "فَعَلَ", "رَبُّكَ", "بِعَادٍ"]},
+        {"lokasi": "89:13", "kata": ["فَصَبَّ", "عَلَيْهِمْ", "رَبُّكَ", "سَوْطَ", "عَذَابٍ"]},
+        {"lokasi": "89:22", "kata": ["وَجَآءَ", "رَبُّكَ", "وَٱلْمَلَكُ", "صَفًّا", "صَفًّا"]},
+        {"lokasi": "89:23:4-9", "kata": ["يَوْمَئِذٍ", "يَتَذَكَّرُ", "ٱلْإِنسَـٰنُ", "وَأَنَّىٰ", "لَهُ", "ٱلذِّكْرَىٰ"]},
+        {"lokasi": "90:4", "kata": ["لَقَدْ", "خَلَقْنَا", "ٱلْإِنسَـٰنَ", "فِى", "كَبَدٍ"]},
+        {"lokasi": "93:3", "kata": ["مَا", "وَدَّعَكَ", "رَبُّكَ", "وَمَا", "قَلَىٰ"]},
+        {"lokasi": "93:5", "kata": ["وَلَسَوْفَ", "يُعْطِيكَ", "رَبُّكَ", "فَتَرْضَىٰٓ"]},
+        {"lokasi": "95:4", "kata": ["لَقَدْ", "خَلَقْنَا", "ٱلْإِنسَـٰنَ", "فِىٓ", "أَحْسَنِ", "تَقْوِيمٍ"]},
+        {"lokasi": "96:1", "kata": ["ٱقْرَأْ", "بِٱسْمِ", "رَبِّكَ", "ٱلَّذِى", "خَلَقَ"]},
+        {"lokasi": "96:2", "kata": ["خَلَقَ", "ٱلْإِنسَـٰنَ", "مِنْ", "عَلَقٍ"]},
+        {"lokasi": "96:5", "kata": ["عَلَّمَ", "ٱلْإِنسَـٰنَ", "مَا", "لَمْ", "يَعْلَمْ"]},
+        {"lokasi": "96:6", "kata": ["كَلَّآ", "إِنَّ", "ٱلْإِنسَـٰنَ", "لَيَطْغَىٰٓ"]},
+        {"lokasi": "96:14", "kata": ["أَلَمْ", "يَعْلَم", "بِأَنَّ", "ٱللَّهَ", "يَرَىٰ"]},
+        {"lokasi": "99:3", "kata": ["وَقَالَ", "ٱلْإِنسَـٰنُ", "مَا", "لَهَا"]},
+        {"lokasi": "100:9", "kata": ["أَفَلَا", "يَعْلَمُ", "إِذَا", "بُعْثِرَ", "مَا", "فِى", "ٱلْقُبُورِ"]},
+        {"lokasi": "103:2", "kata": ["إِنَّ", "ٱلْإِنسَـٰنَ", "لَفِى", "خُسْرٍ"]},
+        {"lokasi": "105:1", "kata": ["أَلَمْ", "تَرَ", "كَيْفَ", "فَعَلَ", "رَبُّكَ", "بِأَصْحَـٰبِ", "ٱلْفِيلِ"]}
+      ],
+      "soal": [
+        {
+          "id": "bank-4-28-7",
+          "nyala": "4:28:7",
+          "pilihan": ["ism", "ilm", {"teks": "manusia", "dari": ["insan"], "kutipan": "dan manusia dijadikan bersifat lemah"}, "rahim"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “dan manusia dijadikan bersifat lemah”."
+        },
+        {
+          "id": "bank-6-132-6",
+          "nyala": "6:132:6",
+          "pilihan": ["ard", {"teks": "Tuhanmu", "dari": ["rabbuka"], "kutipan": "Dan Tuhan-mu tidak lengah dari apa yang"}, "rahim", "qalam"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Dan Tuhan-mu tidak lengah dari apa yang”."
+        },
+        {
+          "id": "bank-12-5-13",
+          "nyala": "12:5:13",
+          "pilihan": [
+            {"teks": "dari manusia", "dari": ["min", "insan"]},
+            {"teks": "bagi Allah", "dari": ["li", "allah"]},
+            {"teks": "dengan manusia", "dari": ["bi", "insan"]},
+            {"teks": "bagi manusia", "dari": ["li", "insan"], "kutipan": "adalah musuh yang nyata bagi manusia"}
+          ],
+          "jawab": 3,
+          "alasan": "لِـ yang menempel berarti bagi. Di terjemahannya: “adalah musuh yang nyata bagi manusia”."
+        },
+        {
+          "id": "bank-14-34-13",
+          "nyala": "14:34:13",
+          "pilihan": ["ism", {"teks": "manusia", "dari": ["insan"], "kutipan": "Sesungguhnya manusia itu sangat zalim dan sangat"}, "ilm", "qalb"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sesungguhnya manusia itu sangat zalim dan sangat”."
+        },
+        {
+          "id": "bank-16-4-1",
+          "nyala": "16:4:1",
+          "pilihan": [
+            "wajada",
+            {"teks": "menciptakan", "dari": ["khalaqa"], "kutipan": "Dia telah menciptakan manusia dari mani"},
+            "yaqulu",
+            "yalamu"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Dia telah menciptakan manusia dari mani”."
+        },
+        {
+          "id": "bank-16-4-1-2",
+          "nyala": "16:4:1-2",
+          "pilihan": [
+            {"teks": "mendapati manusia", "dari": ["wajada", "insan"]},
+            {"teks": "menciptakan pena", "dari": ["khalaqa", "qalam"]},
+            {"teks": "menciptakan manusia", "dari": ["khalaqa", "insan"], "kutipan": "Dia telah menciptakan manusia dari mani"},
+            {"teks": "mengetahui manusia", "dari": ["yalamu", "insan"]}
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Dia telah menciptakan manusia dari mani”."
+        },
+        {
+          "id": "bank-16-4-2",
+          "nyala": "16:4:2",
+          "pilihan": [{"teks": "manusia", "dari": ["insan"], "kutipan": "Dia telah menciptakan manusia dari mani"}, "fitnah", "rabbuka", "allah"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Dia telah menciptakan manusia dari mani”."
+        },
+        {
+          "id": "bank-16-19-2",
+          "nyala": "16:19:2",
+          "pilihan": [
+            "ilm",
+            "wajada",
+            {"teks": "mengetahui", "dari": ["yalamu"], "kutipan": "Dan Allah mengetahui apa yang kamu rahasiakan dan"},
+            "yaqulu"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Dan Allah mengetahui apa yang kamu rahasiakan dan”."
+        },
+        {
+          "id": "bank-16-91-18",
+          "nyala": "16:91:18",
+          "pilihan": [
+            "ilm",
+            {"teks": "mengetahui", "dari": ["yalamu"], "kutipan": "Sesungguhnya Allah mengetahui apa yang kamu perbuat"},
+            "yaqulu",
+            "khalaqa"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sesungguhnya Allah mengetahui apa yang kamu perbuat”."
+        },
+        {
+          "id": "bank-17-53-14",
+          "nyala": "17:53:14",
+          "pilihan": [
+            {"teks": "bagi manusia", "dari": ["li", "insan"], "kutipan": "adalah musuh yang nyata bagi manusia"},
+            {"teks": "dan manusia", "dari": ["wa", "insan"]},
+            {"teks": "bagi Allah", "dari": ["li", "allah"]},
+            {"teks": "dari manusia", "dari": ["min", "insan"]}
+          ],
+          "jawab": 0,
+          "alasan": "لِـ yang menempel berarti bagi. Di terjemahannya: “adalah musuh yang nyata bagi manusia”."
+        },
+        {
+          "id": "bank-17-67-17",
+          "nyala": "17:67:17",
+          "pilihan": [{"teks": "manusia", "dari": ["insan"], "kutipan": "Dan manusia adalah selalu tidak berterima kasih"}, "ilm", "qalam", "rahim"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Dan manusia adalah selalu tidak berterima kasih”."
+        },
+        {
+          "id": "bank-17-100-13",
+          "nyala": "17:100:13",
+          "pilihan": ["qalam", "ard", {"teks": "manusia", "dari": ["insan"], "kutipan": "Dan adalah manusia itu sangat kikir"}, "fitnah"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Dan adalah manusia itu sangat kikir”."
+        },
+        {
+          "id": "bank-18-49-26",
+          "nyala": "18:49:26",
+          "pilihan": ["kitab", {"teks": "Tuhanmu", "dari": ["rabbuka"], "kutipan": "Dan Tuhan-mu tidak menganiaya seorang jua pun"}, "ard", "yawm"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Dan Tuhan-mu tidak menganiaya seorang jua pun”."
+        },
+        {
+          "id": "bank-20-4-3",
+          "nyala": "20:4:3",
+          "pilihan": [
+            "yalamu",
+            "wajada",
+            {"teks": "menciptakan", "dari": ["khalaqa"], "kutipan": "diturunkan dari Allah yang menciptakan bumi dan langit yang tinggi"},
+            "qala"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “diturunkan dari Allah yang menciptakan bumi dan langit yang tinggi”."
+        },
+        {
+          "id": "bank-20-4-3-4",
+          "nyala": "20:4:3-4",
+          "pilihan": [
+            {"teks": "mendapati bumi", "dari": ["wajada", "ard"]},
+            {"teks": "menciptakan hati", "dari": ["khalaqa", "qalb"]},
+            {"teks": "berkata bumi", "dari": ["yaqulu", "ard"]},
+            {"teks": "menciptakan bumi", "dari": ["khalaqa", "ard"], "kutipan": "dari Allah yang menciptakan bumi dan langit yang tinggi"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “dari Allah yang menciptakan bumi dan langit yang tinggi”."
+        },
+        {
+          "id": "bank-20-19-1",
+          "nyala": "20:19:1",
+          "pilihan": [{"teks": "berfirman", "dari": ["qala"], "kutipan": "Allah berfirman"}, "wajada", "yalamu", "khalaqa"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Allah berfirman”."
+        },
+        {
+          "id": "bank-20-25-1",
+          "nyala": "20:25:1",
+          "pilihan": ["wajada", "yalamu", "khalaqa", {"teks": "berkata", "dari": ["qala"], "kutipan": "Berkata Musa"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Berkata Musa”."
+        },
+        {
+          "id": "bank-22-66-9",
+          "nyala": "22:66:9",
+          "pilihan": [
+            {"teks": "manusia", "dari": ["insan"], "kutipan": "sesungguhnya manusia itu benar-benar sangat mengingkari nikmat"},
+            "ard",
+            "allah",
+            "rahman"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “sesungguhnya manusia itu benar-benar sangat mengingkari nikmat”."
+        },
+        {
+          "id": "bank-23-12-3",
+          "nyala": "23:12:3",
+          "pilihan": [
+            {"teks": "manusia", "dari": ["insan"], "kutipan": "Kami telah menciptakan manusia dari suatu sari pati"},
+            "allah",
+            "rahman",
+            "kitab"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Kami telah menciptakan manusia dari suatu sari pati”."
+        },
+        {
+          "id": "bank-23-40-1",
+          "nyala": "23:40:1",
+          "pilihan": ["yalamu", {"teks": "berfirman", "dari": ["qala"], "kutipan": "Allah berfirman"}, "khalaqa", "wajada"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Allah berfirman”."
+        },
+        {
+          "id": "bank-24-29-13",
+          "nyala": "24:29:13",
+          "pilihan": [
+            {"teks": "mengetahui", "dari": ["yalamu"], "kutipan": "dan Allah mengetahui apa yang kamu nyatakan dan"},
+            "yaqulu",
+            "wajada",
+            "khalaqa"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “dan Allah mengetahui apa yang kamu nyatakan dan”."
+        },
+        {
+          "id": "bank-25-20-19",
+          "nyala": "25:20:19",
+          "pilihan": [{"teks": "Tuhanmu", "dari": ["rabbuka"], "kutipan": "Dan adalah Tuhan-mu maha Melihat"}, "ilm", "ism", "fitnah"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Dan adalah Tuhan-mu maha Melihat”."
+        },
+        {
+          "id": "bank-25-54-11",
+          "nyala": "25:54:11",
+          "pilihan": ["ism", {"teks": "Tuhanmu", "dari": ["rabbuka"], "kutipan": "dan adalah Tuhan-mu Maha Kuasa"}, "rahman", "qalb"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “dan adalah Tuhan-mu Maha Kuasa”."
+        },
+        {
+          "id": "bank-26-12-1",
+          "nyala": "26:12:1",
+          "pilihan": ["yalamu", "wajada", "khalaqa", {"teks": "berkata", "dari": ["qala"], "kutipan": "Berkata Musa"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Berkata Musa”."
+        },
+        {
+          "id": "bank-26-26-1",
+          "nyala": "26:26:1",
+          "pilihan": [{"teks": "berkata", "dari": ["qala"], "kutipan": "Musa berkata"}, "khalaqa", "wajada", "yalamu"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Musa berkata”."
+        },
+        {
+          "id": "bank-26-27-1",
+          "nyala": "26:27:1",
+          "pilihan": ["khalaqa", "yalamu", "wajada", {"teks": "berkata", "dari": ["qala"], "kutipan": "Firʻawn berkata"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Firʻawn berkata”."
+        },
+        {
+          "id": "bank-26-30-1",
+          "nyala": "26:30:1",
+          "pilihan": ["wajada", "khalaqa", "yalamu", {"teks": "berkata", "dari": ["qala"], "kutipan": "Musa berkata"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Musa berkata”."
+        },
+        {
+          "id": "bank-26-72-1",
+          "nyala": "26:72:1",
+          "pilihan": ["khalaqa", {"teks": "berkata", "dari": ["qala"], "kutipan": "Berkata Ibrāhīm"}, "wajada", "yalamu"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Berkata Ibrāhīm”."
+        },
+        {
+          "id": "bank-26-75-1",
+          "nyala": "26:75:1",
+          "pilihan": [{"teks": "berkata", "dari": ["qala"], "kutipan": "Ibrāhīm berkata"}, "khalaqa", "wajada", "yalamu"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Ibrāhīm berkata”."
+        },
+        {
+          "id": "bank-26-106-2",
+          "nyala": "26:106:2",
+          "pilihan": [
+            "wajada",
+            "khalaqa",
+            {"teks": "berkata", "dari": ["qala"], "kutipan": "Ketika saudara mereka (Nūḥ) berkata kepada mereka"},
+            "yalamu"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Ketika saudara mereka (Nūḥ) berkata kepada mereka”."
+        },
+        {
+          "id": "bank-26-124-2",
+          "nyala": "26:124:2",
+          "pilihan": [
+            "khalaqa",
+            "yalamu",
+            {"teks": "berkata", "dari": ["qala"], "kutipan": "Ketika saudara mereka Hūd berkata kepada mereka"},
+            "wajada"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Ketika saudara mereka Hūd berkata kepada mereka”."
+        },
+        {
+          "id": "bank-26-142-2",
+          "nyala": "26:142:2",
+          "pilihan": [
+            "khalaqa",
+            "yalamu",
+            {"teks": "berkata", "dari": ["qala"], "kutipan": "Ketika saudara mereka Ṣālīḥ berkata kepada mereka"},
+            "wajada"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Ketika saudara mereka Ṣālīḥ berkata kepada mereka”."
+        },
+        {
+          "id": "bank-26-161-2",
+          "nyala": "26:161:2",
+          "pilihan": [
+            "yalamu",
+            {"teks": "berkata", "dari": ["qala"], "kutipan": "ketika saudara mereka Lūṭ berkata kepada mereka"},
+            "wajada",
+            "khalaqa"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “ketika saudara mereka Lūṭ berkata kepada mereka”."
+        },
+        {
+          "id": "bank-26-168-1",
+          "nyala": "26:168:1",
+          "pilihan": ["khalaqa", "yalamu", "wajada", {"teks": "berkata", "dari": ["qala"], "kutipan": "Lūṭ berkata"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Lūṭ berkata”."
+        },
+        {
+          "id": "bank-26-177-2",
+          "nyala": "26:177:2",
+          "pilihan": ["khalaqa", "wajada", {"teks": "berkata", "dari": ["qala"], "kutipan": "ketika Syuʻayb berkata kepada mereka"}, "yalamu"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “ketika Syuʻayb berkata kepada mereka”."
+        },
+        {
+          "id": "bank-26-188-1",
+          "nyala": "26:188:1",
+          "pilihan": ["yalamu", {"teks": "berkata", "dari": ["qala"], "kutipan": "Syuʻayb berkata"}, "wajada", "khalaqa"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Syuʻayb berkata”."
+        },
+        {
+          "id": "bank-27-27-1",
+          "nyala": "27:27:1",
+          "pilihan": ["yalamu", "khalaqa", {"teks": "berkata", "dari": ["qala"], "kutipan": "Berkata Sulaymān"}, "wajada"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Berkata Sulaymān”."
+        },
+        {
+          "id": "bank-27-93-8",
+          "nyala": "27:93:8",
+          "pilihan": ["fitnah", "qalb", {"teks": "Tuhanmu", "dari": ["rabbuka"], "kutipan": "Dan Tuhan-mu tiada lalai dari apa yang"}, "rahman"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Dan Tuhan-mu tiada lalai dari apa yang”."
+        },
+        {
+          "id": "bank-29-45-19",
+          "nyala": "29:45:19",
+          "pilihan": [
+            "yaqulu",
+            "khalaqa",
+            "wajada",
+            {"teks": "mengetahui", "dari": ["yalamu"], "kutipan": "Dan Allah mengetahui apa yang kamu kerjakan"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Dan Allah mengetahui apa yang kamu kerjakan”."
+        },
+        {
+          "id": "bank-32-7-8",
+          "nyala": "32:7:8",
+          "pilihan": [
+            "muhammad",
+            {"teks": "manusia", "dari": ["insan"], "kutipan": "dan Yang memulai penciptaan manusia dari tanah"},
+            "kitab",
+            "yawm"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “dan Yang memulai penciptaan manusia dari tanah”."
+        },
+        {
+          "id": "bank-34-21-17",
+          "nyala": "34:21:17",
+          "pilihan": [
+            {"teks": "bagi Tuhanmu", "dari": ["li", "rabbuka"]},
+            {"teks": "dan Tuhanmu", "dari": ["wa", "rabbuka"], "kutipan": "Dan Tuhan-mu Maha Memelihara segala sesuatu"},
+            {"teks": "dan Allah", "dari": ["wa", "allah"]},
+            {"teks": "dengan Tuhanmu", "dari": ["bi", "rabbuka"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan Tuhan-mu Maha Memelihara segala sesuatu”."
+        },
+        {
+          "id": "bank-37-51-1",
+          "nyala": "37:51:1",
+          "pilihan": [{"teks": "berkata", "dari": ["qala"], "kutipan": "Berkatalah salah seorang di antara mereka"}, "yalamu", "khalaqa", "wajada"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Berkatalah salah seorang di antara mereka”."
+        },
+        {
+          "id": "bank-37-54-1",
+          "nyala": "37:54:1",
+          "pilihan": ["wajada", "yalamu", "khalaqa", {"teks": "berkata", "dari": ["qala"], "kutipan": "Berkata pulalah ia"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Berkata pulalah ia”."
+        },
+        {
+          "id": "bank-37-56-1",
+          "nyala": "37:56:1",
+          "pilihan": ["wajada", {"teks": "berkata", "dari": ["qala"], "kutipan": "Ia berkata"}, "yalamu", "khalaqa"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Ia berkata”."
+        },
+        {
+          "id": "bank-37-95-1",
+          "nyala": "37:95:1",
+          "pilihan": [{"teks": "berkata", "dari": ["qala"], "kutipan": "Ibrāhīm berkata"}, "wajada", "yalamu", "khalaqa"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Ibrāhīm berkata”."
+        },
+        {
+          "id": "bank-38-77-1",
+          "nyala": "38:77:1",
+          "pilihan": ["khalaqa", "yalamu", "wajada", {"teks": "berfirman", "dari": ["qala"], "kutipan": "Allah berfirman"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Allah berfirman”."
+        },
+        {
+          "id": "bank-38-79-1",
+          "nyala": "38:79:1",
+          "pilihan": ["yalamu", {"teks": "berkata", "dari": ["qala"], "kutipan": "Iblis berkata"}, "khalaqa", "wajada"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Iblis berkata”."
+        },
+        {
+          "id": "bank-38-80-1",
+          "nyala": "38:80:1",
+          "pilihan": ["khalaqa", {"teks": "berfirman", "dari": ["qala"], "kutipan": "Allah berfirman"}, "yalamu", "wajada"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Allah berfirman”."
+        },
+        {
+          "id": "bank-38-84-1",
+          "nyala": "38:84:1",
+          "pilihan": ["yalamu", {"teks": "berfirman", "dari": ["qala"], "kutipan": "Allah berfirman"}, "khalaqa", "wajada"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Allah berfirman”."
+        },
+        {
+          "id": "bank-40-19-1",
+          "nyala": "40:19:1",
+          "pilihan": [
+            "ilm",
+            "wajada",
+            {"teks": "mengetahui", "dari": ["yalamu"], "kutipan": "Dia mengetahui (pandangan) mata yang khianat"},
+            "yaqulu"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Dia mengetahui (pandangan) mata yang khianat”."
+        },
+        {
+          "id": "bank-41-46-9",
+          "nyala": "41:46:9",
+          "pilihan": [
+            "nas",
+            "ism",
+            "ilm",
+            {"teks": "Tuhanmu", "dari": ["rabbuka"], "kutipan": "sendiri dan sekali-kali tidaklah Tuhan-mu menganiaya hamba-hamba(Nya)"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “sendiri dan sekali-kali tidaklah Tuhan-mu menganiaya hamba-hamba(Nya)”."
+        },
+        {
+          "id": "bank-43-15-7",
+          "nyala": "43:15:7",
+          "pilihan": [
+            "alhamd",
+            "rahim",
+            "yawm",
+            {"teks": "manusia", "dari": ["insan"], "kutipan": "Sesungguhnya manusia itu benar-benar pengingkar yang nyata"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Sesungguhnya manusia itu benar-benar pengingkar yang nyata”."
+        },
+        {
+          "id": "bank-47-19-12",
+          "nyala": "47:19:12",
+          "pilihan": [
+            "yaqulu",
+            {"teks": "mengetahui", "dari": ["yalamu"], "kutipan": "Dan Allah mengetahui tempat kamu berusaha dan tempat"},
+            "wajada",
+            "khalaqa"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Dan Allah mengetahui tempat kamu berusaha dan tempat”."
+        },
+        {
+          "id": "bank-47-26-14",
+          "nyala": "47:26:14",
+          "pilihan": ["wajada", {"teks": "mengetahui", "dari": ["yalamu"], "kutipan": "sedang Allah mengetahui rahasia mereka"}, "yaqulu", "khalaqa"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “sedang Allah mengetahui rahasia mereka”."
+        },
+        {
+          "id": "bank-47-30-11",
+          "nyala": "47:30:11",
+          "pilihan": [
+            "qala",
+            "khalaqa",
+            "wajada",
+            {"teks": "mengetahui", "dari": ["yalamu"], "kutipan": "perkataan mereka dan Allah mengetahui perbuatan-perbuatan kamu"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “perkataan mereka dan Allah mengetahui perbuatan-perbuatan kamu”."
+        },
+        {
+          "id": "bank-55-3-1-2",
+          "nyala": "55:3:1-2",
+          "pilihan": [
+            {"teks": "berkata manusia", "dari": ["yaqulu", "insan"]},
+            {"teks": "menciptakan pena", "dari": ["khalaqa", "qalam"]},
+            {"teks": "menciptakan manusia", "dari": ["khalaqa", "insan"], "kutipan": "Dia menciptakan manusia"},
+            {"teks": "mengetahui manusia", "dari": ["yalamu", "insan"]}
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Dia menciptakan manusia”."
+        },
+        {
+          "id": "bank-55-14-1",
+          "nyala": "55:14:1",
+          "pilihan": [
+            "yalamu",
+            "yaqulu",
+            "wajada",
+            {"teks": "menciptakan", "dari": ["khalaqa"], "kutipan": "Dia menciptakan manusia dari tanah kering seperti"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Dia menciptakan manusia dari tanah kering seperti”."
+        },
+        {
+          "id": "bank-55-14-1-2",
+          "nyala": "55:14:1-2",
+          "pilihan": [
+            {"teks": "menciptakan manusia", "dari": ["khalaqa", "insan"], "kutipan": "Dia menciptakan manusia dari tanah kering seperti"},
+            {"teks": "mengetahui manusia", "dari": ["yalamu", "insan"]},
+            {"teks": "menciptakan bumi", "dari": ["khalaqa", "ard"]},
+            {"teks": "mendapati manusia", "dari": ["wajada", "insan"]}
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Dia menciptakan manusia dari tanah kering seperti”."
+        },
+        {
+          "id": "bank-55-14-2",
+          "nyala": "55:14:2",
+          "pilihan": [
+            "rahman",
+            "ard",
+            {"teks": "manusia", "dari": ["insan"], "kutipan": "Dia menciptakan manusia dari tanah kering seperti tembikar"},
+            "allah"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Dia menciptakan manusia dari tanah kering seperti tembikar”."
+        },
+        {
+          "id": "bank-67-14-4",
+          "nyala": "67:14:4",
+          "pilihan": [
+            "qala",
+            "yalamu",
+            "wajada",
+            {"teks": "menciptakan", "dari": ["khalaqa"], "kutipan": "Apakah Allah Yang menciptakan itu tidak mengetahui"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Apakah Allah Yang menciptakan itu tidak mengetahui”."
+        },
+        {
+          "id": "bank-68-28-1",
+          "nyala": "68:28:1",
+          "pilihan": [
+            {"teks": "berkata", "dari": ["qala"], "kutipan": "Berkatalah seorang yang paling baik pikirannya"},
+            "yalamu",
+            "wajada",
+            "khalaqa"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Berkatalah seorang yang paling baik pikirannya”."
+        },
+        {
+          "id": "bank-70-19-2",
+          "nyala": "70:19:2",
+          "pilihan": [
+            "fitnah",
+            "muhammad",
+            {"teks": "manusia", "dari": ["insan"], "kutipan": "Sesungguhnya manusia diciptakan bersifat keluh kesah lagi"},
+            "rahman"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Sesungguhnya manusia diciptakan bersifat keluh kesah lagi”."
+        },
+        {
+          "id": "bank-71-2-1",
+          "nyala": "71:2:1",
+          "pilihan": [{"teks": "berkata", "dari": ["qala"], "kutipan": "Nūḥ berkata"}, "khalaqa", "wajada", "yalamu"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Nūḥ berkata”."
+        },
+        {
+          "id": "bank-71-5-1",
+          "nyala": "71:5:1",
+          "pilihan": ["yalamu", {"teks": "berkata", "dari": ["qala"], "kutipan": "Nūḥ berkata"}, "wajada", "khalaqa"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Nūḥ berkata”."
+        },
+        {
+          "id": "bank-75-36-2",
+          "nyala": "75:36:2",
+          "pilihan": [{"teks": "manusia", "dari": ["insan"], "kutipan": "Apakah manusia mengira"}, "rahim", "rahman", "alhamd"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Apakah manusia mengira”."
+        },
+        {
+          "id": "bank-79-35-3",
+          "nyala": "79:35:3",
+          "pilihan": [
+            "muhammad",
+            "alhamd",
+            {"teks": "manusia", "dari": ["insan"], "kutipan": "Pada hari (ketika) manusia teringat akan apa yang telah"},
+            "ilm"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Pada hari (ketika) manusia teringat akan apa yang telah”."
+        },
+        {
+          "id": "bank-82-6-2",
+          "nyala": "82:6:2",
+          "pilihan": ["fitnah", "yawm", "ard", {"teks": "manusia", "dari": ["insan"], "kutipan": "Hai manusia"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Hai manusia”."
+        },
+        {
+          "id": "bank-86-5-2",
+          "nyala": "86:5:2",
+          "pilihan": [
+            "yawm",
+            "allah",
+            {"teks": "manusia", "dari": ["insan"], "kutipan": "Maka hendaklah manusia memperhatikan dari apakah dia diciptakan"},
+            "rabbuka"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Maka hendaklah manusia memperhatikan dari apakah dia diciptakan”."
+        },
+        {
+          "id": "bank-87-2-2",
+          "nyala": "87:2:2",
+          "pilihan": [{"teks": "menciptakan", "dari": ["khalaqa"], "kutipan": "yang menciptakan"}, "qala", "yalamu", "wajada"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “yang menciptakan”."
+        },
+        {
+          "id": "bank-89-6-5",
+          "nyala": "89:6:5",
+          "pilihan": [
+            "nas",
+            "rahman",
+            "qalb",
+            {"teks": "Tuhanmu", "dari": ["rabbuka"], "kutipan": "kamu tidak memperhatikan bagaimana Tuhan-mu berbuat terhadap kaum ʻĀd"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “kamu tidak memperhatikan bagaimana Tuhan-mu berbuat terhadap kaum ʻĀd”."
+        },
+        {
+          "id": "bank-89-13-3",
+          "nyala": "89:13:3",
+          "pilihan": [
+            "ard",
+            "rahim",
+            "yawm",
+            {"teks": "Tuhanmu", "dari": ["rabbuka"], "kutipan": "karena itu Tuhan-mu menimpakan kepada mereka cemeti azab"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “karena itu Tuhan-mu menimpakan kepada mereka cemeti azab”."
+        },
+        {
+          "id": "bank-89-22-2",
+          "nyala": "89:22:2",
+          "pilihan": [{"teks": "Tuhanmu", "dari": ["rabbuka"], "kutipan": "dan datanglah Tuhan-mu"}, "ard", "qalb", "kitab"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “dan datanglah Tuhan-mu”."
+        },
+        {
+          "id": "bank-89-23-6",
+          "nyala": "89:23:6",
+          "pilihan": ["rabbuka", "qalam", "qalb", {"teks": "manusia", "dari": ["insan"], "kutipan": "pada hari itu ingatlah manusia"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “pada hari itu ingatlah manusia”."
+        },
+        {
+          "id": "bank-90-4-3",
+          "nyala": "90:4:3",
+          "pilihan": [
+            "fitnah",
+            {"teks": "manusia", "dari": ["insan"], "kutipan": "Sesungguhnya Kami telah menciptakan manusia berada dalam susah payah"},
+            "ilm",
+            "ism"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sesungguhnya Kami telah menciptakan manusia berada dalam susah payah”."
+        },
+        {
+          "id": "bank-93-3-3",
+          "nyala": "93:3:3",
+          "pilihan": ["kitab", {"teks": "Tuhanmu", "dari": ["rabbuka"], "kutipan": "Tuhan-mu tiada meninggalkan kamu dan tiada"}, "muhammad", "qalam"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Tuhan-mu tiada meninggalkan kamu dan tiada”."
+        },
+        {
+          "id": "bank-93-5-3",
+          "nyala": "93:5:3",
+          "pilihan": [
+            "rahman",
+            "fitnah",
+            "ard",
+            {"teks": "Tuhanmu", "dari": ["rabbuka"], "kutipan": "Dan kelak Tuhan-mu pasti memberikan karunia-Nya kepadamu"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Dan kelak Tuhan-mu pasti memberikan karunia-Nya kepadamu”."
+        },
+        {
+          "id": "bank-95-4-3",
+          "nyala": "95:4:3",
+          "pilihan": [
+            "yawm",
+            "ilm",
+            {"teks": "manusia", "dari": ["insan"], "kutipan": "sesungguhnya Kami telah menciptakan manusia dalam bentuk yang sebaik-baiknya"},
+            "ism"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “sesungguhnya Kami telah menciptakan manusia dalam bentuk yang sebaik-baiknya”."
+        },
+        {
+          "id": "bank-96-1-5",
+          "nyala": "96:1:5",
+          "pilihan": ["yalamu", "yaqulu", {"teks": "menciptakan", "dari": ["khalaqa"], "kutipan": "nama Tuhan-mu Yang menciptakan"}, "wajada"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “nama Tuhan-mu Yang menciptakan”."
+        },
+        {
+          "id": "bank-96-2-1",
+          "nyala": "96:2:1",
+          "pilihan": [
+            "qala",
+            "yalamu",
+            "wajada",
+            {"teks": "menciptakan", "dari": ["khalaqa"], "kutipan": "Dia telah menciptakan manusia dari segumpal darah"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Dia telah menciptakan manusia dari segumpal darah”."
+        },
+        {
+          "id": "bank-96-2-1-2",
+          "nyala": "96:2:1-2",
+          "pilihan": [
+            {"teks": "menciptakan manusia", "dari": ["khalaqa", "insan"], "kutipan": "Dia telah menciptakan manusia dari segumpal darah"},
+            {"teks": "mendapati manusia", "dari": ["wajada", "insan"]},
+            {"teks": "menciptakan pena", "dari": ["khalaqa", "qalam"]},
+            {"teks": "berkata manusia", "dari": ["yaqulu", "insan"]}
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Dia telah menciptakan manusia dari segumpal darah”."
+        },
+        {
+          "id": "bank-96-2-2",
+          "nyala": "96:2:2",
+          "pilihan": [
+            "allah",
+            "qalb",
+            {"teks": "manusia", "dari": ["insan"], "kutipan": "Dia telah menciptakan manusia dari segumpal darah"},
+            "kitab"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Dia telah menciptakan manusia dari segumpal darah”."
+        },
+        {
+          "id": "bank-96-5-2",
+          "nyala": "96:5:2",
+          "pilihan": [
+            "ard",
+            "fitnah",
+            "qalam",
+            {"teks": "manusia", "dari": ["insan"], "kutipan": "Dia mengajarkan kepada manusia apa yang tidak diketahuinya"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Dia mengajarkan kepada manusia apa yang tidak diketahuinya”."
+        },
+        {
+          "id": "bank-96-6-3",
+          "nyala": "96:6:3",
+          "pilihan": [
+            "muhammad",
+            {"teks": "manusia", "dari": ["insan"], "kutipan": "Sesungguhnya manusia benar-benar melampaui batas"},
+            "rahman",
+            "fitnah"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sesungguhnya manusia benar-benar melampaui batas”."
+        },
+        {
+          "id": "bank-96-14-2",
+          "nyala": "96:14:2",
+          "pilihan": [
+            "ilm",
+            {"teks": "mengetahui", "dari": ["yalamu"], "kutipan": "Tidakkah dia mengetahui bahwa sesungguhnya Allah melihat segala"},
+            "wajada",
+            "khalaqa"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Tidakkah dia mengetahui bahwa sesungguhnya Allah melihat segala”."
+        },
+        {
+          "id": "bank-99-3-2",
+          "nyala": "99:3:2",
+          "pilihan": [{"teks": "manusia", "dari": ["insan"], "kutipan": "dan manusia bertanya"}, "ilm", "ism", "fitnah"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “dan manusia bertanya”."
+        },
+        {
+          "id": "bank-100-9-2",
+          "nyala": "100:9:2",
+          "pilihan": [
+            "ilm",
+            {"teks": "mengetahui", "dari": ["yalamu"], "kutipan": "Maka apakah dia tidak mengetahui apabila dibangkitkan apa yang ada"},
+            "qala",
+            "khalaqa"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Maka apakah dia tidak mengetahui apabila dibangkitkan apa yang ada”."
+        },
+        {
+          "id": "bank-103-2-2",
+          "nyala": "103:2:2",
+          "pilihan": [
+            "rabbuka",
+            {"teks": "manusia", "dari": ["insan"], "kutipan": "Sesungguhnya manusia itu benar-benar dalam kerugian"},
+            "allah",
+            "alhamd"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sesungguhnya manusia itu benar-benar dalam kerugian”."
+        },
+        {
+          "id": "bank-105-1-5",
+          "nyala": "105:1:5",
+          "pilihan": [
+            "qalb",
+            "alhamd",
+            "rahman",
+            {"teks": "Tuhanmu", "dari": ["rabbuka"], "kutipan": "kamu tidak memperhatikan bagaimana Tuhan-mu telah bertindak terhadap tentara bergajah"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “kamu tidak memperhatikan bagaimana Tuhan-mu telah bertindak terhadap tentara bergajah”."
+        }
+      ]
+    }
+  ]
+}

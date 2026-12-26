@@ -1,0 +1,187 @@
+{
+  "format": 1,
+  "id": "1.7",
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "bank-pasang-1-7-1",
+          "arti": ["rabbuna", "insan", "awlad", "la", "amwal"],
+          "kata": ["amwal", "rabbuna", "la", "awlad", "insan"],
+          "ingat": {
+            "amwal": "Di ayatnya disebut sebelum anak-anak.",
+            "rabbuna": "Ingat “Allah adalah Tuhan kami”.",
+            "la": "Ingat “tidak mau beriman”.",
+            "awlad": "Di ayatnya disebut setelah harta.",
+            "insan": "Bunyinya dekat dengan kata insan."
+          }
+        },
+        {
+          "id": "bank-pasang-1-7-2",
+          "arti": ["amwal", "awlad", "muhammad", "rabbuna", "rabbuka"],
+          "kata": ["awlad", "muhammad", "amwal", "rabbuka", "rabbuna"],
+          "ingat": {
+            "awlad": "Di ayatnya disebut setelah harta.",
+            "muhammad": "Kata ini menamai orang.",
+            "amwal": "Di ayatnya disebut sebelum anak-anak.",
+            "rabbuka": "Kata ini menamai, bukan perbuatan.",
+            "rabbuna": "Ingat “Allah adalah Tuhan kami”."
+          }
+        },
+        {
+          "id": "bank-pasang-1-7-3",
+          "arti": ["qalam", "fi", "wa", "amwal", "rabbuna"],
+          "kata": ["amwal", "rabbuna", "qalam", "wa", "fi"],
+          "ingat": {
+            "amwal": "Di ayatnya disebut sebelum anak-anak.",
+            "rabbuna": "Ingat “Allah adalah Tuhan kami”.",
+            "qalam": "Ingat kata kalam, alat untuk menulis.",
+            "wa": "Ingat وَٱلنَّاسِ, dan manusia.",
+            "fi": "Ingat فِى ٱلْأَرْضِ, di bumi."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "16:74:5-10", "kata": ["إِنَّ", "ٱللَّهَ", "يَعْلَمُ", "وَأَنتُمْ", "لَا", "تَعْلَمُونَ"]},
+        {"lokasi": "16:91:16-20", "kata": ["إِنَّ", "ٱللَّهَ", "يَعْلَمُ", "مَا", "تَفْعَلُونَ"]},
+        {"lokasi": "21:112:5-10", "kata": ["وَرَبُّنَا", "ٱلرَّحْمَـٰنُ", "ٱلْمُسْتَعَانُ", "عَلَىٰ", "مَا", "تَصِفُونَ"]},
+        {"lokasi": "24:19:16-20", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "وَأَنتُمْ", "لَا", "تَعْلَمُونَ"]},
+        {"lokasi": "24:29:12-17", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "مَا", "تُبْدُونَ", "وَمَا", "تَكْتُمُونَ"]},
+        {"lokasi": "28:69", "kata": ["وَرَبُّكَ", "يَعْلَمُ", "مَا", "تُكِنُّ", "صُدُورُهُمْ", "وَمَا", "يُعْلِنُونَ"]},
+        {"lokasi": "29:45:18-21", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "مَا", "تَصْنَعُونَ"]},
+        {"lokasi": "33:4:23-28", "kata": ["وَٱللَّهُ", "يَقُولُ", "ٱلْحَقَّ", "وَهُوَ", "يَهْدِى", "ٱلسَّبِيلَ"]},
+        {"lokasi": "47:19:11-14", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "مُتَقَلَّبَكُمْ", "وَمَثْوَىٰكُمْ"]},
+        {"lokasi": "47:30:10-12", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "أَعْمَـٰلَكُمْ"]}
+      ],
+      "soal": [
+        {
+          "id": "bank-16-74-6-7",
+          "nyala": "16:74:6-7",
+          "pilihan": [
+            {"teks": "manusia mengetahui", "dari": ["insan", "yalamu"]},
+            {"teks": "Allah menciptakan", "dari": ["allah", "khalaqa"]},
+            {"teks": "Allah berkata", "dari": ["allah", "yaqulu"]},
+            {"teks": "Allah mengetahui", "dari": ["allah", "yalamu"], "kutipan": "Sesungguhnya Allah mengetahui"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Sesungguhnya Allah mengetahui”."
+        },
+        {
+          "id": "bank-16-91-17-18",
+          "nyala": "16:91:17-18",
+          "pilihan": [
+            {"teks": "manusia mengetahui", "dari": ["insan", "yalamu"]},
+            {"teks": "Allah berkata", "dari": ["allah", "qala"]},
+            {"teks": "Allah mengetahui", "dari": ["allah", "yalamu"], "kutipan": "Sesungguhnya Allah mengetahui apa yang kamu perbuat"},
+            {"teks": "Tuhanmu mengetahui", "dari": ["rabbuka", "yalamu"]}
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Sesungguhnya Allah mengetahui apa yang kamu perbuat”."
+        },
+        {
+          "id": "bank-21-112-5",
+          "nyala": "21:112:5",
+          "pilihan": [
+            {"teks": "bagi Tuhan kami", "dari": ["li", "rabbuna"]},
+            {"teks": "dan Allah", "dari": ["wa", "allah"]},
+            {"teks": "dengan Tuhan kami", "dari": ["bi", "rabbuna"]},
+            {"teks": "dan Tuhan kami", "dari": ["wa", "rabbuna"], "kutipan": "Dan Tuhan kami ialah Tuhan Yang Maha Pemurah"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan Tuhan kami ialah Tuhan Yang Maha Pemurah”."
+        },
+        {
+          "id": "bank-24-19-16-17",
+          "nyala": "24:19:16-17",
+          "pilihan": [
+            {"teks": "kepada Allah mengetahui", "dari": ["ila", "allah", "yalamu"]},
+            {"teks": "dan Allah mengetahui", "dari": ["wa", "allah", "yalamu"], "kutipan": "Dan Allah mengetahui"},
+            {"teks": "dan manusia mengetahui", "dari": ["wa", "nas", "yalamu"]},
+            {"teks": "dan Allah menciptakan", "dari": ["wa", "allah", "khalaqa"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan Allah mengetahui”."
+        },
+        {
+          "id": "bank-24-29-12-13",
+          "nyala": "24:29:12-13",
+          "pilihan": [
+            {"teks": "dari Allah mengetahui", "dari": ["min", "allah", "yalamu"]},
+            {"teks": "dan Tuhanmu mengetahui", "dari": ["wa", "rabbuka", "yalamu"]},
+            {"teks": "dan Allah mengetahui", "dari": ["wa", "allah", "yalamu"], "kutipan": "dan Allah mengetahui apa yang kamu nyatakan"},
+            {"teks": "dan Allah mendapati", "dari": ["wa", "allah", "wajada"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan Allah mengetahui apa yang kamu nyatakan”."
+        },
+        {
+          "id": "bank-28-69-1-2",
+          "nyala": "28:69:1-2",
+          "pilihan": [
+            {"teks": "dan Tuhanmu mengetahui", "dari": ["wa", "rabbuka", "yalamu"], "kutipan": "Dan Tuhan-mu mengetahui apa yang disembunyikan"},
+            {"teks": "kepada Tuhanmu mengetahui", "dari": ["ila", "rabbuka", "yalamu"]},
+            {"teks": "dan Allah mengetahui", "dari": ["wa", "allah", "yalamu"]},
+            {"teks": "dan Tuhanmu berkata", "dari": ["wa", "rabbuka", "qala"]}
+          ],
+          "jawab": 0,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan Tuhan-mu mengetahui apa yang disembunyikan”."
+        },
+        {
+          "id": "bank-29-45-18-19",
+          "nyala": "29:45:18-19",
+          "pilihan": [
+            {"teks": "kepada Allah mengetahui", "dari": ["ila", "allah", "yalamu"]},
+            {"teks": "dan Allah mengetahui", "dari": ["wa", "allah", "yalamu"], "kutipan": "Dan Allah mengetahui apa yang kamu kerjakan"},
+            {"teks": "dan Muhammad mengetahui", "dari": ["wa", "muhammad", "yalamu"]},
+            {"teks": "dan Allah menciptakan", "dari": ["wa", "allah", "khalaqa"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan Allah mengetahui apa yang kamu kerjakan”."
+        },
+        {
+          "id": "bank-33-4-23-24",
+          "nyala": "33:4:23-24",
+          "pilihan": [
+            {"teks": "dari Allah berkata", "dari": ["min", "allah", "yaqulu"]},
+            {"teks": "dan manusia berkata", "dari": ["wa", "insan", "yaqulu"]},
+            {"teks": "dan Allah mendapati", "dari": ["wa", "allah", "wajada"]},
+            {"teks": "dan Allah mengatakan", "dari": ["wa", "allah", "yaqulu"], "kutipan": "Dan Allah mengatakan yang sebenarnya dan Dia"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan Allah mengatakan yang sebenarnya dan Dia”."
+        },
+        {
+          "id": "bank-47-19-11-12",
+          "nyala": "47:19:11-12",
+          "pilihan": [
+            {"teks": "dan Allah mengetahui", "dari": ["wa", "allah", "yalamu"], "kutipan": "Dan Allah mengetahui tempat kamu berusaha dan"},
+            {"teks": "kepada Allah mengetahui", "dari": ["ila", "allah", "yalamu"]},
+            {"teks": "dan Tuhan kami mengetahui", "dari": ["wa", "rabbuna", "yalamu"]},
+            {"teks": "dan Allah mendapati", "dari": ["wa", "allah", "wajada"]}
+          ],
+          "jawab": 0,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan Allah mengetahui tempat kamu berusaha dan”."
+        },
+        {
+          "id": "bank-47-30-10-11",
+          "nyala": "47:30:10-11",
+          "pilihan": [
+            {"teks": "dengan Allah mengetahui", "dari": ["bi", "allah", "yalamu"]},
+            {"teks": "dan Allah mengetahui", "dari": ["wa", "allah", "yalamu"], "kutipan": "kiasan-kiasan perkataan mereka dan Allah mengetahui perbuatan-perbuatan kamu"},
+            {"teks": "dan Muhammad mengetahui", "dari": ["wa", "muhammad", "yalamu"]},
+            {"teks": "dan Allah menciptakan", "dari": ["wa", "allah", "khalaqa"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “kiasan-kiasan perkataan mereka dan Allah mengetahui perbuatan-perbuatan kamu”."
+        }
+      ]
+    }
+  ]
+}

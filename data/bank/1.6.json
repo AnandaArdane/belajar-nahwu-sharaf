@@ -1,0 +1,1324 @@
+{
+  "format": 1,
+  "id": "1.6",
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "bank-pasang-1-6-1",
+          "arti": ["firawn", "jinnah", "ila", "fi", "la"],
+          "kata": ["ila", "fi", "jinnah", "la", "firawn"],
+          "ingat": {
+            "ila": "Bisa juga berarti kepada.",
+            "fi": "Ingat فِى ٱلْأَرْضِ, di bumi.",
+            "jinnah": "Bunyinya dekat dengan kata jin.",
+            "la": "Ingat “tidak mau beriman”.",
+            "firawn": "Kata ini menamai orang."
+          }
+        },
+        {
+          "id": "bank-pasang-1-6-2",
+          "arti": ["firawn", "fi", "la", "ila", "jinnah"],
+          "kata": ["fi", "la", "firawn", "jinnah", "ila"],
+          "ingat": {
+            "fi": "Ingat فِى ٱلْأَرْضِ, di bumi.",
+            "la": "Ingat “tidak mau beriman”.",
+            "firawn": "Kata ini menamai orang.",
+            "jinnah": "Bunyinya dekat dengan kata jin.",
+            "ila": "Bisa juga berarti kepada."
+          }
+        },
+        {
+          "id": "bank-pasang-1-6-3",
+          "arti": ["jinnah", "allah", "nas", "ilm", "firawn"],
+          "kata": ["firawn", "ilm", "jinnah", "nas", "allah"],
+          "ingat": {
+            "firawn": "Kata ini menamai orang.",
+            "ilm": "Bunyinya dekat dengan kata ilmu.",
+            "jinnah": "Bunyinya dekat dengan kata jin.",
+            "nas": "Kata ini ada di nama surah terakhir, an-Nas.",
+            "allah": "Kata ini ada di awal basmalah."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "2:12", "kata": ["أَلَآ", "إِنَّهُمْ", "هُمُ", "ٱلْمُفْسِدُونَ", "وَلَـٰكِن", "لَّا", "يَشْعُرُونَ"]},
+        {"lokasi": "3:2", "kata": ["ٱللَّهُ", "لَآ", "إِلَـٰهَ", "إِلَّا", "هُوَ", "ٱلْحَىُّ", "ٱلْقَيُّومُ"]},
+        {"lokasi": "5:15:17-23", "kata": ["قَدْ", "جَآءَكُم", "مِّنَ", "ٱللَّهِ", "نُورٌ", "وَكِتَـٰبٌ", "مُّبِينٌ"]},
+        {"lokasi": "7:24:6-12", "kata": ["وَلَكُمْ", "فِى", "ٱلْأَرْضِ", "مُسْتَقَرٌّ", "وَمَتَـٰعٌ", "إِلَىٰ", "حِينٍ"]},
+        {"lokasi": "7:202", "kata": ["وَإِخْوَٰنُهُمْ", "يَمُدُّونَهُمْ", "فِى", "ٱلْغَىِّ", "ثُمَّ", "لَا", "يُقْصِرُونَ"]},
+        {"lokasi": "9:74:39-46", "kata": ["وَمَا", "لَهُمْ", "فِى", "ٱلْأَرْضِ", "مِن", "وَلِىٍّ", "وَلَا", "نَصِيرٍ"]},
+        {"lokasi": "10:79", "kata": ["وَقَالَ", "فِرْعَوْنُ", "ٱئْتُونِى", "بِكُلِّ", "سَـٰحِرٍ", "عَلِيمٍ"]},
+        {"lokasi": "10:92:8-14", "kata": ["وَإِنَّ", "كَثِيرًا", "مِّنَ", "ٱلنَّاسِ", "عَنْ", "ءَايَـٰتِنَا", "لَغَـٰفِلُونَ"]},
+        {"lokasi": "11:22", "kata": ["لَا", "جَرَمَ", "أَنَّهُمْ", "فِى", "ٱلْـَٔاخِرَةِ", "هُمُ", "ٱلْأَخْسَرُونَ"]},
+        {"lokasi": "12:110:14-19", "kata": ["وَلَا", "يُرَدُّ", "بَأْسُنَا", "عَنِ", "ٱلْقَوْمِ", "ٱلْمُجْرِمِينَ"]},
+        {"lokasi": "13:34:9-14", "kata": ["وَمَا", "لَهُم", "مِّنَ", "ٱللَّهِ", "مِن", "وَاقٍ"]},
+        {"lokasi": "16:109", "kata": ["لَا", "جَرَمَ", "أَنَّهُمْ", "فِى", "ٱلْـَٔاخِرَةِ", "هُمُ", "ٱلْخَـٰسِرُونَ"]},
+        {"lokasi": "16:121:3-7", "kata": ["ٱجْتَبَىٰهُ", "وَهَدَىٰهُ", "إِلَىٰ", "صِرَٰطٍ", "مُّسْتَقِيمٍ"]},
+        {"lokasi": "17:77:8-11", "kata": ["وَلَا", "تَجِدُ", "لِسُنَّتِنَا", "تَحْوِيلًا"]},
+        {"lokasi": "18:108", "kata": ["خَـٰلِدِينَ", "فِيهَا", "لَا", "يَبْغُونَ", "عَنْهَا", "حِوَلًا"]},
+        {"lokasi": "19:85", "kata": ["يَوْمَ", "نَحْشُرُ", "ٱلْمُتَّقِينَ", "إِلَى", "ٱلرَّحْمَـٰنِ", "وَفْدًا"]},
+        {"lokasi": "19:86", "kata": ["وَنَسُوقُ", "ٱلْمُجْرِمِينَ", "إِلَىٰ", "جَهَنَّمَ", "وِرْدًا"]},
+        {"lokasi": "20:38", "kata": ["إِذْ", "أَوْحَيْنَآ", "إِلَىٰٓ", "أُمِّكَ", "مَا", "يُوحَىٰٓ"]},
+        {"lokasi": "20:69:12-16", "kata": ["وَلَا", "يُفْلِحُ", "ٱلسَّاحِرُ", "حَيْثُ", "أَتَىٰ"]},
+        {"lokasi": "20:118", "kata": ["إِنَّ", "لَكَ", "أَلَّا", "تَجُوعَ", "فِيهَا", "وَلَا", "تَعْرَىٰ"]},
+        {"lokasi": "21:23", "kata": ["لَا", "يُسْـَٔلُ", "عَمَّا", "يَفْعَلُ", "وَهُمْ", "يُسْـَٔلُونَ"]},
+        {"lokasi": "21:100", "kata": ["لَهُمْ", "فِيهَا", "زَفِيرٌ", "وَهُمْ", "فِيهَا", "لَا", "يَسْمَعُونَ"]},
+        {"lokasi": "23:59", "kata": ["وَٱلَّذِينَ", "هُم", "بِرَبِّهِمْ", "لَا", "يُشْرِكُونَ"]},
+        {"lokasi": "23:73", "kata": ["وَإِنَّكَ", "لَتَدْعُوهُمْ", "إِلَىٰ", "صِرَٰطٍ", "مُّسْتَقِيمٍ"]},
+        {"lokasi": "23:79", "kata": ["وَهُوَ", "ٱلَّذِى", "ذَرَأَكُمْ", "فِى", "ٱلْأَرْضِ", "وَإِلَيْهِ", "تُحْشَرُونَ"]},
+        {"lokasi": "23:94", "kata": ["رَبِّ", "فَلَا", "تَجْعَلْنِى", "فِى", "ٱلْقَوْمِ", "ٱلظَّـٰلِمِينَ"]},
+        {"lokasi": "23:112", "kata": ["قَـٰلَ", "كَمْ", "لَبِثْتُمْ", "فِى", "ٱلْأَرْضِ", "عَدَدَ", "سِنِينَ"]},
+        {"lokasi": "24:42:5-7", "kata": ["وَإِلَى", "ٱللَّهِ", "ٱلْمَصِيرُ"]},
+        {"lokasi": "24:46:5-11", "kata": ["وَٱللَّهُ", "يَهْدِى", "مَن", "يَشَآءُ", "إِلَىٰ", "صِرَٰطٍ", "مُّسْتَقِيمٍ"]},
+        {"lokasi": "26:23", "kata": ["قَالَ", "فِرْعَوْنُ", "وَمَا", "رَبُّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "26:50:4-7", "kata": ["إِنَّآ", "إِلَىٰ", "رَبِّنَا", "مُنقَلِبُونَ"]},
+        {"lokasi": "26:53", "kata": ["فَأَرْسَلَ", "فِرْعَوْنُ", "فِى", "ٱلْمَدَآئِنِ", "حَـٰشِرِينَ"]},
+        {"lokasi": "26:101", "kata": ["وَلَا", "صَدِيقٍ", "حَمِيمٍ"]},
+        {"lokasi": "26:152", "kata": ["ٱلَّذِينَ", "يُفْسِدُونَ", "فِى", "ٱلْأَرْضِ", "وَلَا", "يُصْلِحُونَ"]},
+        {"lokasi": "26:202", "kata": ["فَيَأْتِيَهُم", "بَغْتَةً", "وَهُمْ", "لَا", "يَشْعُرُونَ"]},
+        {"lokasi": "26:219", "kata": ["وَتَقَلُّبَكَ", "فِى", "ٱلسَّـٰجِدِينَ"]},
+        {"lokasi": "26:225", "kata": ["أَلَمْ", "تَرَ", "أَنَّهُمْ", "فِى", "كُلِّ", "وَادٍ", "يَهِيمُونَ"]},
+        {"lokasi": "26:226", "kata": ["وَأَنَّهُمْ", "يَقُولُونَ", "مَا", "لَا", "يَفْعَلُونَ"]},
+        {"lokasi": "31:24", "kata": ["نُمَتِّعُهُمْ", "قَلِيلًا", "ثُمَّ", "نَضْطَرُّهُمْ", "إِلَىٰ", "عَذَابٍ", "غَلِيظٍ"]},
+        {"lokasi": "32:2", "kata": ["تَنزِيلُ", "ٱلْكِتَـٰبِ", "لَا", "رَيْبَ", "فِيهِ", "مِن", "رَّبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "35:22:11-16", "kata": ["وَمَآ", "أَنتَ", "بِمُسْمِعٍ", "مَّن", "فِى", "ٱلْقُبُورِ"]},
+        {"lokasi": "36:44", "kata": ["إِلَّا", "رَحْمَةً", "مِّنَّا", "وَمَتَـٰعًا", "إِلَىٰ", "حِينٍ"]},
+        {"lokasi": "37:23", "kata": ["مِن", "دُونِ", "ٱللَّهِ", "فَٱهْدُوهُمْ", "إِلَىٰ", "صِرَٰطِ", "ٱلْجَحِيمِ"]},
+        {"lokasi": "37:25", "kata": ["مَا", "لَكُمْ", "لَا", "تَنَاصَرُونَ"]},
+        {"lokasi": "37:43", "kata": ["فِى", "جَنَّـٰتِ", "ٱلنَّعِيمِ"]},
+        {"lokasi": "37:55", "kata": ["فَٱطَّلَعَ", "فَرَءَاهُ", "فِى", "سَوَآءِ", "ٱلْجَحِيمِ"]},
+        {"lokasi": "37:78", "kata": ["وَتَرَكْنَا", "عَلَيْهِ", "فِى", "ٱلْـَٔاخِرِينَ"]},
+        {"lokasi": "37:79", "kata": ["سَلَـٰمٌ", "عَلَىٰ", "نُوحٍ", "فِى", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "37:91", "kata": ["فَرَاغَ", "إِلَىٰٓ", "ءَالِهَتِهِمْ", "فَقَالَ", "أَلَا", "تَأْكُلُونَ"]},
+        {"lokasi": "37:92", "kata": ["مَا", "لَكُمْ", "لَا", "تَنطِقُونَ"]},
+        {"lokasi": "37:99", "kata": ["وَقَالَ", "إِنِّى", "ذَاهِبٌ", "إِلَىٰ", "رَبِّى", "سَيَهْدِينِ"]},
+        {"lokasi": "37:119", "kata": ["وَتَرَكْنَا", "عَلَيْهِمَا", "فِى", "ٱلْـَٔاخِرِينَ"]},
+        {"lokasi": "38:81", "kata": ["إِلَىٰ", "يَوْمِ", "ٱلْوَقْتِ", "ٱلْمَعْلُومِ"]},
+        {"lokasi": "39:32:11-15", "kata": ["أَلَيْسَ", "فِى", "جَهَنَّمَ", "مَثْوًى", "لِّلْكَـٰفِرِينَ"]},
+        {"lokasi": "40:2", "kata": ["تَنزِيلُ", "ٱلْكِتَـٰبِ", "مِنَ", "ٱللَّهِ", "ٱلْعَزِيزِ", "ٱلْعَلِيمِ"]},
+        {"lokasi": "40:18:9-15", "kata": ["مَا", "لِلظَّـٰلِمِينَ", "مِنْ", "حَمِيمٍ", "وَلَا", "شَفِيعٍ", "يُطَاعُ"]},
+        {"lokasi": "40:28:32-39", "kata": ["إِنَّ", "ٱللَّهَ", "لَا", "يَهْدِى", "مَنْ", "هُوَ", "مُسْرِفٌ", "كَذَّابٌ"]},
+        {"lokasi": "40:45:6-10", "kata": ["وَحَاقَ", "بِـَٔالِ", "فِرْعَوْنَ", "سُوٓءُ", "ٱلْعَذَابِ"]},
+        {"lokasi": "40:71", "kata": ["إِذِ", "ٱلْأَغْلَـٰلُ", "فِىٓ", "أَعْنَـٰقِهِمْ", "وَٱلسَّلَـٰسِلُ", "يُسْحَبُونَ"]},
+        {"lokasi": "41:16:17-19", "kata": ["وَهُمْ", "لَا", "يُنصَرُونَ"]},
+        {"lokasi": "42:8:13-19", "kata": ["وَٱلظَّـٰلِمُونَ", "مَا", "لَهُم", "مِّن", "وَلِىٍّ", "وَلَا", "نَصِيرٍ"]},
+        {"lokasi": "42:31:6-14", "kata": ["وَمَا", "لَكُم", "مِّن", "دُونِ", "ٱللَّهِ", "مِن", "وَلِىٍّ", "وَلَا", "نَصِيرٍ"]},
+        {"lokasi": "42:52:23-27", "kata": ["وَإِنَّكَ", "لَتَهْدِىٓ", "إِلَىٰ", "صِرَٰطٍ", "مُّسْتَقِيمٍ"]},
+        {"lokasi": "42:53:11-15", "kata": ["أَلَآ", "إِلَى", "ٱللَّهِ", "تَصِيرُ", "ٱلْأُمُورُ"]},
+        {"lokasi": "43:14", "kata": ["وَإِنَّآ", "إِلَىٰ", "رَبِّنَا", "لَمُنقَلِبُونَ"]},
+        {"lokasi": "43:74", "kata": ["إِنَّ", "ٱلْمُجْرِمِينَ", "فِى", "عَذَابِ", "جَهَنَّمَ", "خَـٰلِدُونَ"]},
+        {"lokasi": "43:75", "kata": ["لَا", "يُفَتَّرُ", "عَنْهُمْ", "وَهُمْ", "فِيهِ", "مُبْلِسُونَ"]},
+        {"lokasi": "44:45", "kata": ["كَٱلْمُهْلِ", "يَغْلِى", "فِى", "ٱلْبُطُونِ"]},
+        {"lokasi": "44:47", "kata": ["خُذُوهُ", "فَٱعْتِلُوهُ", "إِلَىٰ", "سَوَآءِ", "ٱلْجَحِيمِ"]},
+        {"lokasi": "44:52", "kata": ["فِى", "جَنَّـٰتٍ", "وَعُيُونٍ"]},
+        {"lokasi": "45:15:8-11", "kata": ["ثُمَّ", "إِلَىٰ", "رَبِّكُمْ", "تُرْجَعُونَ"]},
+        {"lokasi": "46:2", "kata": ["تَنزِيلُ", "ٱلْكِتَـٰبِ", "مِنَ", "ٱللَّهِ", "ٱلْعَزِيزِ", "ٱلْحَكِيمِ"]},
+        {"lokasi": "51:20", "kata": ["وَفِى", "ٱلْأَرْضِ", "ءَايَـٰتٌ", "لِّلْمُوقِنِينَ"]},
+        {"lokasi": "51:22", "kata": ["وَفِى", "ٱلسَّمَآءِ", "رِزْقُكُمْ", "وَمَا", "تُوعَدُونَ"]},
+        {"lokasi": "52:13", "kata": ["يَوْمَ", "يُدَعُّونَ", "إِلَىٰ", "نَارِ", "جَهَنَّمَ", "دَعًّا"]},
+        {"lokasi": "52:15", "kata": ["أَفَسِحْرٌ", "هَـٰذَآ", "أَمْ", "أَنتُمْ", "لَا", "تُبْصِرُونَ"]},
+        {"lokasi": "52:33:4-6", "kata": ["بَل", "لَّا", "يُؤْمِنُونَ"]},
+        {"lokasi": "52:36:5-7", "kata": ["بَل", "لَّا", "يُوقِنُونَ"]},
+        {"lokasi": "53:42", "kata": ["وَأَنَّ", "إِلَىٰ", "رَبِّكَ", "ٱلْمُنتَهَىٰ"]},
+        {"lokasi": "53:60", "kata": ["وَتَضْحَكُونَ", "وَلَا", "تَبْكُونَ"]},
+        {"lokasi": "54:6:3-8", "kata": ["يَوْمَ", "يَدْعُ", "ٱلدَّاعِ", "إِلَىٰ", "شَىْءٍ", "نُّكُرٍ"]},
+        {"lokasi": "54:41", "kata": ["وَلَقَدْ", "جَآءَ", "ءَالَ", "فِرْعَوْنَ", "ٱلنُّذُرُ"]},
+        {"lokasi": "54:54", "kata": ["إِنَّ", "ٱلْمُتَّقِينَ", "فِى", "جَنَّـٰتٍ", "وَنَهَرٍ"]},
+        {"lokasi": "55:20", "kata": ["بَيْنَهُمَا", "بَرْزَخٌ", "لَّا", "يَبْغِيَانِ"]},
+        {"lokasi": "55:24", "kata": ["وَلَهُ", "ٱلْجَوَارِ", "ٱلْمُنشَـَٔاتُ", "فِى", "ٱلْبَحْرِ", "كَٱلْأَعْلَـٰمِ"]},
+        {"lokasi": "55:33:13-16", "kata": ["لَا", "تَنفُذُونَ", "إِلَّا", "بِسُلْطَـٰنٍ"]},
+        {"lokasi": "55:74", "kata": ["لَمْ", "يَطْمِثْهُنَّ", "إِنسٌ", "قَبْلَهُمْ", "وَلَا", "جَآنٌّ"]},
+        {"lokasi": "56:28", "kata": ["فِى", "سِدْرٍ", "مَّخْضُودٍ"]},
+        {"lokasi": "56:85", "kata": ["وَنَحْنُ", "أَقْرَبُ", "إِلَيْهِ", "مِنكُمْ", "وَلَـٰكِن", "لَّا", "تُبْصِرُونَ"]},
+        {"lokasi": "57:5:5-8", "kata": ["وَإِلَى", "ٱللَّهِ", "تُرْجَعُ", "ٱلْأُمُورُ"]},
+        {"lokasi": "68:44:6-10", "kata": ["سَنَسْتَدْرِجُهُم", "مِّنْ", "حَيْثُ", "لَا", "يَعْلَمُونَ"]},
+        {"lokasi": "69:39", "kata": ["وَمَا", "لَا", "تُبْصِرُونَ"]},
+        {"lokasi": "70:3", "kata": ["مِّنَ", "ٱللَّهِ", "ذِى", "ٱلْمَعَارِجِ"]},
+        {"lokasi": "70:10", "kata": ["وَلَا", "يَسْـَٔلُ", "حَمِيمٌ", "حَمِيمًا"]},
+        {"lokasi": "70:14", "kata": ["وَمَن", "فِى", "ٱلْأَرْضِ", "جَمِيعًا", "ثُمَّ", "يُنجِيهِ"]},
+        {"lokasi": "71:13", "kata": ["مَّا", "لَكُمْ", "لَا", "تَرْجُونَ", "لِلَّهِ", "وَقَارًا"]},
+        {"lokasi": "73:16", "kata": ["فَعَصَىٰ", "فِرْعَوْنُ", "ٱلرَّسُولَ", "فَأَخَذْنَـٰهُ", "أَخْذًا", "وَبِيلًا"]},
+        {"lokasi": "74:40", "kata": ["فِى", "جَنَّـٰتٍ", "يَتَسَآءَلُونَ"]},
+        {"lokasi": "75:12", "kata": ["إِلَىٰ", "رَبِّكَ", "يَوْمَئِذٍ", "ٱلْمُسْتَقَرُّ"]},
+        {"lokasi": "75:23", "kata": ["إِلَىٰ", "رَبِّهَا", "نَاظِرَةٌ"]},
+        {"lokasi": "75:30", "kata": ["إِلَىٰ", "رَبِّكَ", "يَوْمَئِذٍ", "ٱلْمَسَاقُ"]},
+        {"lokasi": "75:31", "kata": ["فَلَا", "صَدَّقَ", "وَلَا", "صَلَّىٰ"]},
+        {"lokasi": "77:35", "kata": ["هَـٰذَا", "يَوْمُ", "لَا", "يَنطِقُونَ"]},
+        {"lokasi": "77:36", "kata": ["وَلَا", "يُؤْذَنُ", "لَهُمْ", "فَيَعْتَذِرُونَ"]},
+        {"lokasi": "78:37:7-10", "kata": ["لَا", "يَمْلِكُونَ", "مِنْهُ", "خِطَابًا"]},
+        {"lokasi": "79:19", "kata": ["وَأَهْدِيَكَ", "إِلَىٰ", "رَبِّكَ", "فَتَخْشَىٰ"]},
+        {"lokasi": "79:44", "kata": ["إِلَىٰ", "رَبِّكَ", "مُنتَهَىٰهَآ"]},
+        {"lokasi": "80:13", "kata": ["فِى", "صُحُفٍ", "مُّكَرَّمَةٍ"]},
+        {"lokasi": "85:18", "kata": ["فِرْعَوْنَ", "وَثَمُودَ"]},
+        {"lokasi": "89:8", "kata": ["ٱلَّتِى", "لَمْ", "يُخْلَقْ", "مِثْلُهَا", "فِى", "ٱلْبِلَـٰدِ"]},
+        {"lokasi": "89:28", "kata": ["ٱرْجِعِىٓ", "إِلَىٰ", "رَبِّكِ", "رَاضِيَةً", "مَّرْضِيَّةً"]},
+        {"lokasi": "92:15", "kata": ["لَا", "يَصْلَىٰهَآ", "إِلَّا", "ٱلْأَشْقَى"]},
+        {"lokasi": "96:8", "kata": ["إِنَّ", "إِلَىٰ", "رَبِّكَ", "ٱلرُّجْعَىٰٓ"]},
+        {"lokasi": "100:9", "kata": ["أَفَلَا", "يَعْلَمُ", "إِذَا", "بُعْثِرَ", "مَا", "فِى", "ٱلْقُبُورِ"]},
+        {"lokasi": "100:10", "kata": ["وَحُصِّلَ", "مَا", "فِى", "ٱلصُّدُورِ"]},
+        {"lokasi": "107:3", "kata": ["وَلَا", "يَحُضُّ", "عَلَىٰ", "طَعَامِ", "ٱلْمِسْكِينِ"]},
+        {"lokasi": "109:2", "kata": ["لَآ", "أَعْبُدُ", "مَا", "تَعْبُدُونَ"]},
+        {"lokasi": "114:6", "kata": ["مِنَ", "ٱلْجِنَّةِ", "وَٱلنَّاسِ"]}
+      ],
+      "soal": [
+        {
+          "id": "bank-2-12-6",
+          "nyala": "2:12:6",
+          "pilihan": ["ila", "bi", {"teks": "tidak", "dari": ["la"], "kutipan": "tetapi mereka tidak sadar"}, "fi"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “tetapi mereka tidak sadar”."
+        },
+        {
+          "id": "bank-3-2-2",
+          "nyala": "3:2:2",
+          "pilihan": ["bi", "fi", {"teks": "tidak", "dari": ["la"], "kutipan": "tidak ada Tuhan"}, "li"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “tidak ada Tuhan”."
+        },
+        {
+          "id": "bank-5-15-19-20",
+          "nyala": "5:15:19-20",
+          "pilihan": [
+            {"teks": "kepada Allah", "dari": ["ila", "allah"]},
+            {"teks": "dari Allah", "dari": ["min", "allah"], "kutipan": "datang kepadamu cahaya dari Allah"},
+            {"teks": "dari manusia", "dari": ["min", "nas"]},
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]}
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “datang kepadamu cahaya dari Allah”."
+        },
+        {
+          "id": "bank-7-24-7-8",
+          "nyala": "7:24:7-8",
+          "pilihan": [
+            {"teks": "di bumi", "dari": ["fi", "ard"], "kutipan": "di muka bumi sampai waktu yang telah"},
+            {"teks": "dan bumi", "dari": ["wa", "ard"]},
+            {"teks": "di manusia", "dari": ["fi", "nas"]},
+            {"teks": "dari bumi", "dari": ["min", "ard"]}
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “di muka bumi sampai waktu yang telah”."
+        },
+        {
+          "id": "bank-7-202-6",
+          "nyala": "7:202:6",
+          "pilihan": [{"teks": "tidak", "dari": ["la"], "kutipan": "dalam menyesatkan dan mereka tidak henti-hentinya"}, "min", "man", "ila"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “dalam menyesatkan dan mereka tidak henti-hentinya”."
+        },
+        {
+          "id": "bank-9-74-41-42",
+          "nyala": "9:74:41-42",
+          "pilihan": [
+            {"teks": "ke bumi", "dari": ["ila", "ard"]},
+            {"teks": "di hari", "dari": ["fi", "yawm"]},
+            {"teks": "dan bumi", "dari": ["wa", "ard"]},
+            {"teks": "di bumi", "dari": ["fi", "ard"], "kutipan": "tidak (pula) penolong di muka bumi"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “tidak (pula) penolong di muka bumi”."
+        },
+        {
+          "id": "bank-9-74-45",
+          "nyala": "9:74:45",
+          "pilihan": [
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"], "kutipan": "sekali-kali tidak mempunyai pelindung dan tidak (pula) penolong di muka bumi"},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “sekali-kali tidak mempunyai pelindung dan tidak (pula) penolong di muka bumi”."
+        },
+        {
+          "id": "bank-10-79-2",
+          "nyala": "10:79:2",
+          "pilihan": ["ilm", "muhammad", {"teks": "Fir’aun", "dari": ["firawn"], "kutipan": "Firʻawn berkata"}, "ard"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Firʻawn berkata”."
+        },
+        {
+          "id": "bank-10-92-10-11",
+          "nyala": "10:92:10-11",
+          "pilihan": [
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "dari manusia", "dari": ["min", "nas"], "kutipan": "dan sesungguhnya kebanyakan dari manusia lengah dari tanda-tanda kekuasaan"},
+            {"teks": "dari jin", "dari": ["min", "jinnah"]},
+            {"teks": "bagi manusia", "dari": ["li", "nas"]}
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “dan sesungguhnya kebanyakan dari manusia lengah dari tanda-tanda kekuasaan”."
+        },
+        {
+          "id": "bank-11-22-4",
+          "nyala": "11:22:4",
+          "pilihan": ["ila", {"teks": "di", "dari": ["fi"], "kutipan": "Pasti mereka itu di akhirat menjadi orang-orang yang paling"}, "min", "la"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Pasti mereka itu di akhirat menjadi orang-orang yang paling”."
+        },
+        {
+          "id": "bank-12-110-14",
+          "nyala": "12:110:14",
+          "pilihan": [
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"], "kutipan": "Dan tidak dapat ditolak siksa Kami daripada"},
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan tidak dapat ditolak siksa Kami daripada”."
+        },
+        {
+          "id": "bank-13-34-11-12",
+          "nyala": "13:34:11-12",
+          "pilihan": [
+            {"teks": "bagi Allah", "dari": ["li", "allah"]},
+            {"teks": "dari Tuhanmu", "dari": ["min", "rabbuka"]},
+            {"teks": "dari Allah", "dari": ["min", "allah"], "kutipan": "seorang pelindung pun dari (azab) Allah"},
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]}
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “seorang pelindung pun dari (azab) Allah”."
+        },
+        {
+          "id": "bank-16-109-4",
+          "nyala": "16:109:4",
+          "pilihan": [
+            "ila",
+            "min",
+            {"teks": "di", "dari": ["fi"], "kutipan": "Pastilah bahwa mereka di akhirat nanti adalah orang-orang yang"},
+            "man"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Pastilah bahwa mereka di akhirat nanti adalah orang-orang yang”."
+        },
+        {
+          "id": "bank-16-121-5",
+          "nyala": "16:121:5",
+          "pilihan": ["man", "min", "wa", {"teks": "kepada", "dari": ["ila"], "kutipan": "telah memilihnya dan menunjukinya kepada jalan yang lurus"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “telah memilihnya dan menunjukinya kepada jalan yang lurus”."
+        },
+        {
+          "id": "bank-17-77-8",
+          "nyala": "17:77:8",
+          "pilihan": [
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"], "kutipan": "dan tidak akan kamu dapati perubahan bagi"},
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan dari", "dari": ["wa", "min"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan tidak akan kamu dapati perubahan bagi”."
+        },
+        {
+          "id": "bank-18-108-3",
+          "nyala": "18:108:3",
+          "pilihan": ["ila", "fi", {"teks": "tidak", "dari": ["la"], "kutipan": "mereka tidak ingin berpindah darinya"}, "wa"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “mereka tidak ingin berpindah darinya”."
+        },
+        {
+          "id": "bank-19-85-4",
+          "nyala": "19:85:4",
+          "pilihan": [
+            "fi",
+            "wa",
+            {"teks": "kepada", "dari": ["ila"], "kutipan": "mengumpulkan orang-orang yang takwa kepada Tuhan Yang Maha Pemurah sebagai"},
+            "man"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “mengumpulkan orang-orang yang takwa kepada Tuhan Yang Maha Pemurah sebagai”."
+        },
+        {
+          "id": "bank-19-86-3",
+          "nyala": "19:86:3",
+          "pilihan": [
+            "min",
+            "man",
+            {"teks": "ke", "dari": ["ila"], "kutipan": "menghalau orang-orang yang durhaka ke neraka Jahanam dalam keadaan dahaga"},
+            "fi"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “menghalau orang-orang yang durhaka ke neraka Jahanam dalam keadaan dahaga”."
+        },
+        {
+          "id": "bank-20-38-3",
+          "nyala": "20:38:3",
+          "pilihan": [
+            "la",
+            "fi",
+            "bi",
+            {"teks": "kepada", "dari": ["ila"], "kutipan": "yaitu ketika Kami mengilhamkan kepada ibumu suatu yang diilhamkan"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “yaitu ketika Kami mengilhamkan kepada ibumu suatu yang diilhamkan”."
+        },
+        {
+          "id": "bank-20-69-12",
+          "nyala": "20:69:12",
+          "pilihan": [
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"], "kutipan": "Dan tidak akan menang tukang sihir itu"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan tidak akan menang tukang sihir itu”."
+        },
+        {
+          "id": "bank-20-118-6",
+          "nyala": "20:118:6",
+          "pilihan": [
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"], "kutipan": "akan kelaparan di dalamnya dan tidak akan telanjang"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “akan kelaparan di dalamnya dan tidak akan telanjang”."
+        },
+        {
+          "id": "bank-21-23-1",
+          "nyala": "21:23:1",
+          "pilihan": [{"teks": "tidak", "dari": ["la"], "kutipan": "Dia tidak ditanya tentang apa yang diperbuat-Nya"}, "wa", "li", "fi"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Dia tidak ditanya tentang apa yang diperbuat-Nya”."
+        },
+        {
+          "id": "bank-21-100-6",
+          "nyala": "21:100:6",
+          "pilihan": ["ila", {"teks": "tidak", "dari": ["la"], "kutipan": "dan mereka di dalamnya tidak bisa mendengar"}, "min", "man"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “dan mereka di dalamnya tidak bisa mendengar”."
+        },
+        {
+          "id": "bank-23-59-4",
+          "nyala": "23:59:4",
+          "pilihan": [
+            {"teks": "tidak", "dari": ["la"], "kutipan": "Dan orang-orang yang tidak mempersekutukan dengan Tuhan mereka"},
+            "ila",
+            "bi",
+            "li"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Dan orang-orang yang tidak mempersekutukan dengan Tuhan mereka”."
+        },
+        {
+          "id": "bank-23-73-3",
+          "nyala": "23:73:3",
+          "pilihan": ["fi", {"teks": "kepada", "dari": ["ila"], "kutipan": "kamu benar-benar menyeru mereka kepada jalan yang lurus"}, "man", "wa"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “kamu benar-benar menyeru mereka kepada jalan yang lurus”."
+        },
+        {
+          "id": "bank-23-79-4",
+          "nyala": "23:79:4",
+          "pilihan": [
+            "wa",
+            "ila",
+            {"teks": "di", "dari": ["fi"], "kutipan": "menciptakan serta mengembangbiakkan kamu di bumi ini dan kepada-Nya-lah kamu"},
+            "min"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “menciptakan serta mengembangbiakkan kamu di bumi ini dan kepada-Nya-lah kamu”."
+        },
+        {
+          "id": "bank-23-94-4",
+          "nyala": "23:94:4",
+          "pilihan": ["wa", "la", "li", {"teks": "di", "dari": ["fi"], "kutipan": "Engkau jadikan aku berada di antara orang-orang yang zalim"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Engkau jadikan aku berada di antara orang-orang yang zalim”."
+        },
+        {
+          "id": "bank-23-112-4",
+          "nyala": "23:112:4",
+          "pilihan": ["ila", "man", {"teks": "di", "dari": ["fi"], "kutipan": "tahunkah lamanya kamu tinggal di bumi"}, "la"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “tahunkah lamanya kamu tinggal di bumi”."
+        },
+        {
+          "id": "bank-23-112-4-5",
+          "nyala": "23:112:4-5",
+          "pilihan": [
+            {"teks": "di bumi", "dari": ["fi", "ard"], "kutipan": "lamanya kamu tinggal di bumi"},
+            {"teks": "dan bumi", "dari": ["wa", "ard"]},
+            {"teks": "di nama", "dari": ["fi", "ism"]},
+            {"teks": "dari bumi", "dari": ["min", "ard"]}
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “lamanya kamu tinggal di bumi”."
+        },
+        {
+          "id": "bank-24-42-5",
+          "nyala": "24:42:5",
+          "pilihan": [
+            {"teks": "dan kepada", "dari": ["wa", "ila"], "kutipan": "kerajaan langit dan bumi dan kepada Allah-lah kembali"},
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"]},
+            {"teks": "dan di", "dari": ["wa", "fi"]}
+          ],
+          "jawab": 0,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “kerajaan langit dan bumi dan kepada Allah-lah kembali”."
+        },
+        {
+          "id": "bank-24-42-5-6",
+          "nyala": "24:42:5-6",
+          "pilihan": [
+            {"teks": "dan dari Allah", "dari": ["wa", "min", "allah"]},
+            {"teks": "dan kepada manusia", "dari": ["wa", "ila", "nas"]},
+            {"teks": "dan kepada Muhammad", "dari": ["wa", "ila", "muhammad"]},
+            {"teks": "dan kepada Allah", "dari": ["wa", "ila", "allah"], "kutipan": "langit dan bumi dan kepada Allah-lah kembali"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “langit dan bumi dan kepada Allah-lah kembali”."
+        },
+        {
+          "id": "bank-24-46-9",
+          "nyala": "24:46:9",
+          "pilihan": [
+            {"teks": "kepada", "dari": ["ila"], "kutipan": "memimpin siapa yang dikehendaki-Nya kepada jalan yang lurus"},
+            "min",
+            "wa",
+            "fi"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “memimpin siapa yang dikehendaki-Nya kepada jalan yang lurus”."
+        },
+        {
+          "id": "bank-26-23-2",
+          "nyala": "26:23:2",
+          "pilihan": ["ism", "ilm", {"teks": "Fir’aun", "dari": ["firawn"], "kutipan": "Firʻawn bertanya"}, "nas"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Firʻawn bertanya”."
+        },
+        {
+          "id": "bank-26-50-5",
+          "nyala": "26:50:5",
+          "pilihan": ["wa", {"teks": "kepada", "dari": ["ila"], "kutipan": "sesungguhnya kami akan kembali kepada Tuhan kami"}, "fi", "la"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “sesungguhnya kami akan kembali kepada Tuhan kami”."
+        },
+        {
+          "id": "bank-26-53-2",
+          "nyala": "26:53:2",
+          "pilihan": ["qalb", {"teks": "Fir’aun", "dari": ["firawn"], "kutipan": "Firʻawn mengirimkan orang yang mengumpulkan"}, "insan", "fitnah"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Firʻawn mengirimkan orang yang mengumpulkan”."
+        },
+        {
+          "id": "bank-26-101-1",
+          "nyala": "26:101:1",
+          "pilihan": [
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"], "kutipan": "dan tidak pula mempunyai teman yang akrab"},
+            {"teks": "dan di", "dari": ["wa", "fi"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan tidak pula mempunyai teman yang akrab”."
+        },
+        {
+          "id": "bank-26-152-3",
+          "nyala": "26:152:3",
+          "pilihan": [{"teks": "di", "dari": ["fi"], "kutipan": "yang membuat kerusakan di muka bumi dan tidak mengadakan"}, "ila", "la", "li"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “yang membuat kerusakan di muka bumi dan tidak mengadakan”."
+        },
+        {
+          "id": "bank-26-152-3-4",
+          "nyala": "26:152:3-4",
+          "pilihan": [
+            {"teks": "ke bumi", "dari": ["ila", "ard"]},
+            {"teks": "di bumi", "dari": ["fi", "ard"], "kutipan": "yang membuat kerusakan di muka bumi dan tidak mengadakan perbaikan"},
+            {"teks": "di manusia", "dari": ["fi", "nas"]},
+            {"teks": "dan bumi", "dari": ["wa", "ard"]}
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “yang membuat kerusakan di muka bumi dan tidak mengadakan perbaikan”."
+        },
+        {
+          "id": "bank-26-152-5",
+          "nyala": "26:152:5",
+          "pilihan": [
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"], "kutipan": "kerusakan di muka bumi dan tidak mengadakan perbaikan"},
+            {"teks": "dan di", "dari": ["wa", "fi"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “kerusakan di muka bumi dan tidak mengadakan perbaikan”."
+        },
+        {
+          "id": "bank-26-202-4",
+          "nyala": "26:202:4",
+          "pilihan": ["li", {"teks": "tidak", "dari": ["la"], "kutipan": "sedang mereka tidak menyadarinya"}, "wa", "fi"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “sedang mereka tidak menyadarinya”."
+        },
+        {
+          "id": "bank-26-219-2",
+          "nyala": "26:219:2",
+          "pilihan": ["li", "la", "wa", {"teks": "di", "dari": ["fi"], "kutipan": "perubahan gerak badanmu di antara orang-orang yang sujud"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “perubahan gerak badanmu di antara orang-orang yang sujud”."
+        },
+        {
+          "id": "bank-26-225-4",
+          "nyala": "26:225:4",
+          "pilihan": ["wa", "la", {"teks": "di", "dari": ["fi"], "kutipan": "melihat bahwasanya mereka mengembara di tiap-tiap lembah"}, "min"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “melihat bahwasanya mereka mengembara di tiap-tiap lembah”."
+        },
+        {
+          "id": "bank-26-226-4",
+          "nyala": "26:226:4",
+          "pilihan": ["wa", "fi", "ila", {"teks": "tidak", "dari": ["la"], "kutipan": "apa yang mereka sendiri tidak mengerjakan(nya)"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “apa yang mereka sendiri tidak mengerjakan(nya)”."
+        },
+        {
+          "id": "bank-31-24-5",
+          "nyala": "31:24:5",
+          "pilihan": ["fi", "wa", {"teks": "ke", "dari": ["ila"], "kutipan": "Kami paksa mereka (masuk) ke dalam siksa yang keras"}, "la"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Kami paksa mereka (masuk) ke dalam siksa yang keras”."
+        },
+        {
+          "id": "bank-32-2-3",
+          "nyala": "32:2:3",
+          "pilihan": [
+            "fi",
+            "ila",
+            "min",
+            {"teks": "tidak", "dari": ["la"], "kutipan": "Turunnya Al-Qur`ān yang tidak ada keraguan padanya (adalah) dari"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Turunnya Al-Qur`ān yang tidak ada keraguan padanya (adalah) dari”."
+        },
+        {
+          "id": "bank-35-22-15",
+          "nyala": "35:22:15",
+          "pilihan": ["ila", "la", "li", {"teks": "di", "dari": ["fi"], "kutipan": "sanggup menjadikan orang yang di dalam kubur dapat mendengar"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “sanggup menjadikan orang yang di dalam kubur dapat mendengar”."
+        },
+        {
+          "id": "bank-36-44-5",
+          "nyala": "36:44:5",
+          "pilihan": ["bi", "fi", "wa", {"teks": "kepada", "dari": ["ila"], "kutipan": "memberikan kesenangan hidup sampai kepada suatu ketika"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “memberikan kesenangan hidup sampai kepada suatu ketika”."
+        },
+        {
+          "id": "bank-37-23-5",
+          "nyala": "37:23:5",
+          "pilihan": ["wa", {"teks": "ke", "dari": ["ila"], "kutipan": "tunjukkanlah kepada mereka jalan ke neraka"}, "fi", "la"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “tunjukkanlah kepada mereka jalan ke neraka”."
+        },
+        {
+          "id": "bank-37-25-3",
+          "nyala": "37:25:3",
+          "pilihan": ["man", {"teks": "tidak", "dari": ["la"], "kutipan": "Mengapa kamu tidak tolong-menolong"}, "min", "bi"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Mengapa kamu tidak tolong-menolong”."
+        },
+        {
+          "id": "bank-37-43-1",
+          "nyala": "37:43:1",
+          "pilihan": ["ila", "wa", "li", {"teks": "di", "dari": ["fi"], "kutipan": "di dalam surga-surga yang penuh nikmat"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “di dalam surga-surga yang penuh nikmat”."
+        },
+        {
+          "id": "bank-37-55-3",
+          "nyala": "37:55:3",
+          "pilihan": ["wa", "la", {"teks": "di", "dari": ["fi"], "kutipan": "dia melihat temannya itu di tengah-tengah neraka menyala-nyala"}, "li"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “dia melihat temannya itu di tengah-tengah neraka menyala-nyala”."
+        },
+        {
+          "id": "bank-37-78-3",
+          "nyala": "37:78:3",
+          "pilihan": [
+            "wa",
+            "la",
+            "li",
+            {"teks": "di", "dari": ["fi"], "kutipan": "itu (pujian yang baik) di kalangan orang-orang yang datang kemudian"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “itu (pujian yang baik) di kalangan orang-orang yang datang kemudian”."
+        },
+        {
+          "id": "bank-37-79-4",
+          "nyala": "37:79:4",
+          "pilihan": ["man", {"teks": "di", "dari": ["fi"], "kutipan": "Kesejahteraan dilimpahkan atas Nūḥ di seluruh alam"}, "min", "ila"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Kesejahteraan dilimpahkan atas Nūḥ di seluruh alam”."
+        },
+        {
+          "id": "bank-37-91-2",
+          "nyala": "37:91:2",
+          "pilihan": ["la", {"teks": "kepada", "dari": ["ila"], "kutipan": "ia pergi dengan diam-diam kepada berhala-berhala mereka"}, "wa", "fi"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “ia pergi dengan diam-diam kepada berhala-berhala mereka”."
+        },
+        {
+          "id": "bank-37-92-3",
+          "nyala": "37:92:3",
+          "pilihan": ["min", "ila", "li", {"teks": "tidak", "dari": ["la"], "kutipan": "Mengapa kamu tidak menjawab"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Mengapa kamu tidak menjawab”."
+        },
+        {
+          "id": "bank-37-99-4",
+          "nyala": "37:99:4",
+          "pilihan": [
+            "wa",
+            "fi",
+            "bi",
+            {"teks": "kepada", "dari": ["ila"], "kutipan": "Sesungguhnya aku pergi menghadap kepada Tuhan-ku dan Dia akan memberi"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Sesungguhnya aku pergi menghadap kepada Tuhan-ku dan Dia akan memberi”."
+        },
+        {
+          "id": "bank-37-119-3",
+          "nyala": "37:119:3",
+          "pilihan": [
+            "wa",
+            "min",
+            "man",
+            {"teks": "di", "dari": ["fi"], "kutipan": "keduanya (pujian yang baik) di kalangan orang-orang yang datang kemudian"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “keduanya (pujian yang baik) di kalangan orang-orang yang datang kemudian”."
+        },
+        {
+          "id": "bank-38-81-1",
+          "nyala": "38:81:1",
+          "pilihan": ["min", "man", {"teks": "kepada", "dari": ["ila"], "kutipan": "sampai kepada hari yang telah ditentukan waktunya"}, "bi"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “sampai kepada hari yang telah ditentukan waktunya”."
+        },
+        {
+          "id": "bank-38-81-1-2",
+          "nyala": "38:81:1-2",
+          "pilihan": [
+            {"teks": "dan hari", "dari": ["wa", "yawm"]},
+            {"teks": "kepada hari", "dari": ["ila", "yawm"], "kutipan": "sampai kepada hari yang telah ditentukan waktunya"},
+            {"teks": "ke bumi", "dari": ["ila", "ard"]},
+            {"teks": "dari hari", "dari": ["min", "yawm"]}
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “sampai kepada hari yang telah ditentukan waktunya”."
+        },
+        {
+          "id": "bank-39-32-12",
+          "nyala": "39:32:12",
+          "pilihan": ["ila", {"teks": "di", "dari": ["fi"], "kutipan": "Bukankah di neraka Jahanam tersedia tempat tinggal"}, "wa", "li"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Bukankah di neraka Jahanam tersedia tempat tinggal”."
+        },
+        {
+          "id": "bank-40-2-3-4",
+          "nyala": "40:2:3-4",
+          "pilihan": [
+            {"teks": "dan Allah", "dari": ["wa", "allah"]},
+            {"teks": "dari manusia", "dari": ["min", "insan"]},
+            {"teks": "kepada Allah", "dari": ["ila", "allah"]},
+            {"teks": "dari Allah", "dari": ["min", "allah"], "kutipan": "Kitab ini (Al-Qur`ān) dari Allah Yang Maha Perkasa lagi"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Kitab ini (Al-Qur`ān) dari Allah Yang Maha Perkasa lagi”."
+        },
+        {
+          "id": "bank-40-18-13",
+          "nyala": "40:18:13",
+          "pilihan": [
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"], "kutipan": "teman setia seorang pun dan tidak (pula) mempunyai seorang pemberi syafaat"},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “teman setia seorang pun dan tidak (pula) mempunyai seorang pemberi syafaat”."
+        },
+        {
+          "id": "bank-40-28-34",
+          "nyala": "40:28:34",
+          "pilihan": [
+            {"teks": "tidak", "dari": ["la"], "kutipan": "Sesungguhnya Allah tidak menunjuki orang-orang yang melampaui batas"},
+            "min",
+            "man",
+            "ila"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Sesungguhnya Allah tidak menunjuki orang-orang yang melampaui batas”."
+        },
+        {
+          "id": "bank-40-45-8",
+          "nyala": "40:45:8",
+          "pilihan": [
+            {"teks": "Fir’aun", "dari": ["firawn"], "kutipan": "tipu daya mereka dan Firʻawn beserta kaumnya dikepung oleh azab"},
+            "yawm",
+            "rahman",
+            "qalam"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “tipu daya mereka dan Firʻawn beserta kaumnya dikepung oleh azab”."
+        },
+        {
+          "id": "bank-40-71-3",
+          "nyala": "40:71:3",
+          "pilihan": ["ila", "la", {"teks": "di", "dari": ["fi"], "kutipan": "belenggu dan rantai dipasang di leher mereka"}, "li"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “belenggu dan rantai dipasang di leher mereka”."
+        },
+        {
+          "id": "bank-41-16-18",
+          "nyala": "41:16:18",
+          "pilihan": ["ila", "fi", {"teks": "tidak", "dari": ["la"], "kutipan": "sedang mereka tidak diberi pertolongan"}, "wa"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “sedang mereka tidak diberi pertolongan”."
+        },
+        {
+          "id": "bank-42-8-18",
+          "nyala": "42:8:18",
+          "pilihan": [
+            {"teks": "dan tidak", "dari": ["wa", "la"], "kutipan": "bagi mereka seorang pelindungpun dan tidak pula seorang penolong"},
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan dari", "dari": ["wa", "min"]}
+          ],
+          "jawab": 0,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “bagi mereka seorang pelindungpun dan tidak pula seorang penolong”."
+        },
+        {
+          "id": "bank-42-31-13",
+          "nyala": "42:31:13",
+          "pilihan": [
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"], "kutipan": "tidak memperoleh seorang pelindung dan tidak pula penolong selain Allah"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “tidak memperoleh seorang pelindung dan tidak pula penolong selain Allah”."
+        },
+        {
+          "id": "bank-42-52-25",
+          "nyala": "42:52:25",
+          "pilihan": ["man", "min", "la", {"teks": "kepada", "dari": ["ila"], "kutipan": "kamu benar-benar memberi petunjuk kepada jalan yang lurus"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “kamu benar-benar memberi petunjuk kepada jalan yang lurus”."
+        },
+        {
+          "id": "bank-42-53-12",
+          "nyala": "42:53:12",
+          "pilihan": [{"teks": "kepada", "dari": ["ila"], "kutipan": "Ingatlah bahwa kepada Allah-lah kembali semua urusan"}, "min", "fi", "man"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Ingatlah bahwa kepada Allah-lah kembali semua urusan”."
+        },
+        {
+          "id": "bank-42-53-12-13",
+          "nyala": "42:53:12-13",
+          "pilihan": [
+            {"teks": "dan Allah", "dari": ["wa", "allah"]},
+            {"teks": "kepada Tuhanmu", "dari": ["ila", "rabbuka"]},
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]},
+            {"teks": "kepada Allah", "dari": ["ila", "allah"], "kutipan": "Ingatlah bahwa kepada Allah-lah kembali semua urusan"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Ingatlah bahwa kepada Allah-lah kembali semua urusan”."
+        },
+        {
+          "id": "bank-43-14-2",
+          "nyala": "43:14:2",
+          "pilihan": ["fi", "wa", "bi", {"teks": "kepada", "dari": ["ila"], "kutipan": "sesungguhnya kami akan kembali kepada Tuhan kami"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “sesungguhnya kami akan kembali kepada Tuhan kami”."
+        },
+        {
+          "id": "bank-43-74-3",
+          "nyala": "43:74:3",
+          "pilihan": ["wa", "li", {"teks": "di", "dari": ["fi"], "kutipan": "orang-orang yang berdosa kekal di dalam azab neraka Jahanam"}, "la"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “orang-orang yang berdosa kekal di dalam azab neraka Jahanam”."
+        },
+        {
+          "id": "bank-43-75-1",
+          "nyala": "43:75:1",
+          "pilihan": ["wa", "fi", "ila", {"teks": "tidak", "dari": ["la"], "kutipan": "Tidak diringankan azab itu dari mereka"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Tidak diringankan azab itu dari mereka”."
+        },
+        {
+          "id": "bank-44-45-3",
+          "nyala": "44:45:3",
+          "pilihan": ["min", {"teks": "di", "dari": ["fi"], "kutipan": "kotoran minyak yang mendidih di dalam perut"}, "ila", "wa"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “kotoran minyak yang mendidih di dalam perut”."
+        },
+        {
+          "id": "bank-44-47-3",
+          "nyala": "44:47:3",
+          "pilihan": ["la", "fi", "bi", {"teks": "ke", "dari": ["ila"], "kutipan": "kemudian seretlah dia ke tengah-tengah neraka"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “kemudian seretlah dia ke tengah-tengah neraka”."
+        },
+        {
+          "id": "bank-44-52-1",
+          "nyala": "44:52:1",
+          "pilihan": ["ila", "la", "li", {"teks": "di", "dari": ["fi"], "kutipan": "di dalam taman-taman dan mata-air-mata-air"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “di dalam taman-taman dan mata-air-mata-air”."
+        },
+        {
+          "id": "bank-45-15-9",
+          "nyala": "45:15:9",
+          "pilihan": ["min", "wa", "man", {"teks": "kepada", "dari": ["ila"], "kutipan": "kemudian kepada Tuhan-mulah kamu dikembalikan"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “kemudian kepada Tuhan-mulah kamu dikembalikan”."
+        },
+        {
+          "id": "bank-46-2-3-4",
+          "nyala": "46:2:3-4",
+          "pilihan": [
+            {"teks": "bagi Allah", "dari": ["li", "allah"]},
+            {"teks": "dari Allah", "dari": ["min", "allah"], "kutipan": "Diturunkan kitab ini dari Allah Yang Maha Perkasa lagi"},
+            {"teks": "dari Muhammad", "dari": ["min", "muhammad"]},
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]}
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Diturunkan kitab ini dari Allah Yang Maha Perkasa lagi”."
+        },
+        {
+          "id": "bank-51-20-1",
+          "nyala": "51:20:1",
+          "pilihan": [
+            {"teks": "dan di", "dari": ["wa", "fi"], "kutipan": "Dan di bumi itu terdapat tanda-tanda"},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"]},
+            {"teks": "dan dari", "dari": ["wa", "min"]}
+          ],
+          "jawab": 0,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan di bumi itu terdapat tanda-tanda”."
+        },
+        {
+          "id": "bank-51-20-1-2",
+          "nyala": "51:20:1-2",
+          "pilihan": [
+            {"teks": "dan dari bumi", "dari": ["wa", "min", "ard"]},
+            {"teks": "dan di ilmu", "dari": ["wa", "fi", "ilm"]},
+            {"teks": "dan ke bumi", "dari": ["wa", "ila", "ard"]},
+            {"teks": "dan di bumi", "dari": ["wa", "fi", "ard"], "kutipan": "Dan di bumi itu terdapat tanda-tanda (kekuasaan"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan di bumi itu terdapat tanda-tanda (kekuasaan”."
+        },
+        {
+          "id": "bank-51-22-1",
+          "nyala": "51:22:1",
+          "pilihan": [
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"]},
+            {"teks": "dan di", "dari": ["wa", "fi"], "kutipan": "Dan di langit terdapat (sebab-sebab) rezekimu"},
+            {"teks": "dan dari", "dari": ["wa", "min"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan di langit terdapat (sebab-sebab) rezekimu”."
+        },
+        {
+          "id": "bank-52-13-3",
+          "nyala": "52:13:3",
+          "pilihan": [
+            "fi",
+            "bi",
+            "min",
+            {"teks": "ke", "dari": ["ila"], "kutipan": "pada hari mereka didorong ke neraka Jahanam dengan sekuat-kuatnya"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “pada hari mereka didorong ke neraka Jahanam dengan sekuat-kuatnya”."
+        },
+        {
+          "id": "bank-52-15-5",
+          "nyala": "52:15:5",
+          "pilihan": ["bi", "ila", "man", {"teks": "tidak", "dari": ["la"], "kutipan": "Ataukah kamu tidak melihat"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Ataukah kamu tidak melihat”."
+        },
+        {
+          "id": "bank-52-33-5",
+          "nyala": "52:33:5",
+          "pilihan": ["man", "ila", "wa", {"teks": "tidak", "dari": ["la"], "kutipan": "Sebenarnya mereka tidak beriman"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Sebenarnya mereka tidak beriman”."
+        },
+        {
+          "id": "bank-52-36-6",
+          "nyala": "52:36:6",
+          "pilihan": ["man", {"teks": "tidak", "dari": ["la"], "kutipan": "Sebenarnya mereka tidak meyakini"}, "min", "li"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sebenarnya mereka tidak meyakini”."
+        },
+        {
+          "id": "bank-53-42-2",
+          "nyala": "53:42:2",
+          "pilihan": ["bi", "fi", "wa", {"teks": "kepada", "dari": ["ila"], "kutipan": "dan bahwasanya kepada Tuhan-mulah kesudahan"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “dan bahwasanya kepada Tuhan-mulah kesudahan”."
+        },
+        {
+          "id": "bank-53-60-2",
+          "nyala": "53:60:2",
+          "pilihan": [
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"], "kutipan": "Dan kamu mentertawakan dan tidak menangis"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan kamu mentertawakan dan tidak menangis”."
+        },
+        {
+          "id": "bank-54-6-6",
+          "nyala": "54:6:6",
+          "pilihan": [
+            {"teks": "kepada", "dari": ["ila"], "kutipan": "seorang penyeru (malaikat) menyeru kepada sesuatu yang tidak menyenangkan"},
+            "man",
+            "bi",
+            "fi"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “seorang penyeru (malaikat) menyeru kepada sesuatu yang tidak menyenangkan”."
+        },
+        {
+          "id": "bank-54-41-4",
+          "nyala": "54:41:4",
+          "pilihan": ["rahim", "qalb", "nas", {"teks": "Fir’aun", "dari": ["firawn"], "kutipan": "telah datang kepada kaum Firʻawn ancaman-ancaman"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “telah datang kepada kaum Firʻawn ancaman-ancaman”."
+        },
+        {
+          "id": "bank-54-54-3",
+          "nyala": "54:54:3",
+          "pilihan": [
+            {"teks": "di", "dari": ["fi"], "kutipan": "orang-orang yang bertakwa itu di dalam taman-taman dan sungai-sungai"},
+            "min",
+            "man",
+            "ila"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “orang-orang yang bertakwa itu di dalam taman-taman dan sungai-sungai”."
+        },
+        {
+          "id": "bank-55-20-3",
+          "nyala": "55:20:3",
+          "pilihan": ["min", "man", {"teks": "tidak", "dari": ["la"], "kutipan": "keduanya ada batas yang tidak dilampaui oleh masing-masing"}, "ila"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “keduanya ada batas yang tidak dilampaui oleh masing-masing”."
+        },
+        {
+          "id": "bank-55-24-4",
+          "nyala": "55:24:4",
+          "pilihan": [
+            "ila",
+            "wa",
+            "min",
+            {"teks": "di", "dari": ["fi"], "kutipan": "bahtera-bahtera yang tinggi layarnya di lautan laksana gunung-gunung"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “bahtera-bahtera yang tinggi layarnya di lautan laksana gunung-gunung”."
+        },
+        {
+          "id": "bank-55-33-13",
+          "nyala": "55:33:13",
+          "pilihan": ["fi", {"teks": "tidak", "dari": ["la"], "kutipan": "kamu tidak dapat menembusnya melainkan dengan kekuatan"}, "wa", "ila"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “kamu tidak dapat menembusnya melainkan dengan kekuatan”."
+        },
+        {
+          "id": "bank-55-74-5",
+          "nyala": "55:74:5",
+          "pilihan": [
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"], "kutipan": "dan tidak pula oleh jin"},
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan tidak pula oleh jin”."
+        },
+        {
+          "id": "bank-56-28-1",
+          "nyala": "56:28:1",
+          "pilihan": ["ila", "wa", "man", {"teks": "di", "dari": ["fi"], "kutipan": "Berada di antara pohon bidara yang tak"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Berada di antara pohon bidara yang tak”."
+        },
+        {
+          "id": "bank-56-85-6",
+          "nyala": "56:85:6",
+          "pilihan": ["fi", "wa", "li", {"teks": "tidak", "dari": ["la"], "kutipan": "Tetapi kamu tidak melihat"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Tetapi kamu tidak melihat”."
+        },
+        {
+          "id": "bank-57-5-5",
+          "nyala": "57:5:5",
+          "pilihan": [
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan kepada", "dari": ["wa", "ila"], "kutipan": "Dan kepada Allah-lah dikembalikan segala urusan"},
+            {"teks": "dan tidak", "dari": ["wa", "la"]},
+            {"teks": "dan di", "dari": ["wa", "fi"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan kepada Allah-lah dikembalikan segala urusan”."
+        },
+        {
+          "id": "bank-57-5-5-6",
+          "nyala": "57:5:5-6",
+          "pilihan": [
+            {"teks": "dan dari Allah", "dari": ["wa", "min", "allah"]},
+            {"teks": "dan kepada manusia", "dari": ["wa", "ila", "insan"]},
+            {"teks": "dan kepada Allah", "dari": ["wa", "ila", "allah"], "kutipan": "Dan kepada Allah-lah dikembalikan segala urusan"},
+            {"teks": "dan kepada Muhammad", "dari": ["wa", "ila", "muhammad"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan kepada Allah-lah dikembalikan segala urusan”."
+        },
+        {
+          "id": "bank-68-44-9",
+          "nyala": "68:44:9",
+          "pilihan": ["fi", "wa", {"teks": "tidak", "dari": ["la"], "kutipan": "dari arah yang tidak mereka ketahui"}, "ila"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “dari arah yang tidak mereka ketahui”."
+        },
+        {
+          "id": "bank-69-39-2",
+          "nyala": "69:39:2",
+          "pilihan": ["min", "man", {"teks": "tidak", "dari": ["la"], "kutipan": "Dan dengan apa yang tidak kamu lihat"}, "ila"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Dan dengan apa yang tidak kamu lihat”."
+        },
+        {
+          "id": "bank-70-3-1-2",
+          "nyala": "70:3:1-2",
+          "pilihan": [
+            {"teks": "bagi Allah", "dari": ["li", "allah"]},
+            {"teks": "dari manusia", "dari": ["min", "insan"]},
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]},
+            {"teks": "dari Allah", "dari": ["min", "allah"], "kutipan": "dari Allah"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “dari Allah”."
+        },
+        {
+          "id": "bank-70-10-1",
+          "nyala": "70:10:1",
+          "pilihan": [
+            {"teks": "dan tidak", "dari": ["wa", "la"], "kutipan": "Dan tidak ada seorang teman akrab pun"},
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan dari", "dari": ["wa", "min"]}
+          ],
+          "jawab": 0,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan tidak ada seorang teman akrab pun”."
+        },
+        {
+          "id": "bank-70-14-2",
+          "nyala": "70:14:2",
+          "pilihan": ["la", {"teks": "di", "dari": ["fi"], "kutipan": "Dan orang-orang di atas bumi seluruhnya"}, "li", "min"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Dan orang-orang di atas bumi seluruhnya”."
+        },
+        {
+          "id": "bank-71-13-3",
+          "nyala": "71:13:3",
+          "pilihan": ["ila", "bi", {"teks": "tidak", "dari": ["la"], "kutipan": "Mengapa kamu tidak percaya akan kebesaran Allah"}, "fi"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Mengapa kamu tidak percaya akan kebesaran Allah”."
+        },
+        {
+          "id": "bank-73-16-2",
+          "nyala": "73:16:2",
+          "pilihan": [{"teks": "Fir’aun", "dari": ["firawn"], "kutipan": "Maka Firʻawn mendurhakai rasul itu"}, "rabbuka", "kitab", "jinnah"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Maka Firʻawn mendurhakai rasul itu”."
+        },
+        {
+          "id": "bank-74-40-1",
+          "nyala": "74:40:1",
+          "pilihan": ["min", {"teks": "di", "dari": ["fi"], "kutipan": "berada di dalam surga"}, "li", "wa"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “berada di dalam surga”."
+        },
+        {
+          "id": "bank-75-12-1",
+          "nyala": "75:12:1",
+          "pilihan": ["min", "man", "bi", {"teks": "kepada", "dari": ["ila"], "kutipan": "Hanya kepada Tuhan-mu sajalah pada hari itu"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Hanya kepada Tuhan-mu sajalah pada hari itu”."
+        },
+        {
+          "id": "bank-75-23-1",
+          "nyala": "75:23:1",
+          "pilihan": ["bi", "la", "wa", {"teks": "kepada", "dari": ["ila"], "kutipan": "Kepada Tuhan-nyalah mereka melihat"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Kepada Tuhan-nyalah mereka melihat”."
+        },
+        {
+          "id": "bank-75-30-1",
+          "nyala": "75:30:1",
+          "pilihan": ["min", "man", "bi", {"teks": "kepada", "dari": ["ila"], "kutipan": "kepada Tuhan-mulah pada hari itu kamu"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “kepada Tuhan-mulah pada hari itu kamu”."
+        },
+        {
+          "id": "bank-75-31-3",
+          "nyala": "75:31:3",
+          "pilihan": [
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"], "kutipan": "membenarkan (rasul dan Al-Qur`ān) dan tidak mau mengerjakan salat"},
+            {"teks": "dan dari", "dari": ["wa", "min"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “membenarkan (rasul dan Al-Qur`ān) dan tidak mau mengerjakan salat”."
+        },
+        {
+          "id": "bank-77-35-3",
+          "nyala": "77:35:3",
+          "pilihan": [{"teks": "tidak", "dari": ["la"], "kutipan": "yang mereka tidak dapat berbicara"}, "bi", "li", "fi"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “yang mereka tidak dapat berbicara”."
+        },
+        {
+          "id": "bank-77-36-1",
+          "nyala": "77:36:1",
+          "pilihan": [
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"], "kutipan": "dan tidak diizinkan kepada mereka minta uzur"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan tidak diizinkan kepada mereka minta uzur”."
+        },
+        {
+          "id": "bank-78-37-7",
+          "nyala": "78:37:7",
+          "pilihan": ["ila", {"teks": "tidak", "dari": ["la"], "kutipan": "Mereka tidak dapat berbicara dengan Dia"}, "fi", "wa"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Mereka tidak dapat berbicara dengan Dia”."
+        },
+        {
+          "id": "bank-79-19-2",
+          "nyala": "79:19:2",
+          "pilihan": ["min", "man", "bi", {"teks": "ke", "dari": ["ila"], "kutipan": "Dan kamu akan kupimpin ke jalan Tuhan-mu agar supaya kamu"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Dan kamu akan kupimpin ke jalan Tuhan-mu agar supaya kamu”."
+        },
+        {
+          "id": "bank-79-44-1",
+          "nyala": "79:44:1",
+          "pilihan": [{"teks": "kepada", "dari": ["ila"], "kutipan": "Kepada Tuhan-mulah dikembalikan kesudahannya"}, "wa", "fi", "man"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Kepada Tuhan-mulah dikembalikan kesudahannya”."
+        },
+        {
+          "id": "bank-80-13-1",
+          "nyala": "80:13:1",
+          "pilihan": [{"teks": "di", "dari": ["fi"], "kutipan": "di dalam kitab-kitab yang dimuliakan"}, "wa", "ila", "man"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “di dalam kitab-kitab yang dimuliakan”."
+        },
+        {
+          "id": "bank-85-18-1",
+          "nyala": "85:18:1",
+          "pilihan": [{"teks": "Fir’aun", "dari": ["firawn"], "kutipan": "Firʻawn dan (kaum) Ṡamūd"}, "jinnah", "allah", "qalam"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Firʻawn dan (kaum) Ṡamūd”."
+        },
+        {
+          "id": "bank-89-8-5",
+          "nyala": "89:8:5",
+          "pilihan": ["man", {"teks": "di", "dari": ["fi"], "kutipan": "seperti itu di negeri-negeri lain"}, "la", "wa"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “seperti itu di negeri-negeri lain”."
+        },
+        {
+          "id": "bank-89-28-2",
+          "nyala": "89:28:2",
+          "pilihan": ["min", "man", {"teks": "kepada", "dari": ["ila"], "kutipan": "Kembalilah kepada Tuhan-mu dengan hati yang puas"}, "wa"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Kembalilah kepada Tuhan-mu dengan hati yang puas”."
+        },
+        {
+          "id": "bank-92-15-1",
+          "nyala": "92:15:1",
+          "pilihan": ["ila", "li", "bi", {"teks": "tidak", "dari": ["la"], "kutipan": "Tidak ada yang masuk ke dalamnya"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Tidak ada yang masuk ke dalamnya”."
+        },
+        {
+          "id": "bank-96-8-2",
+          "nyala": "96:8:2",
+          "pilihan": [{"teks": "kepada", "dari": ["ila"], "kutipan": "Sesungguhnya hanya kepada Tuhan-mulah kembali(mu)"}, "man", "min", "bi"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Sesungguhnya hanya kepada Tuhan-mulah kembali(mu)”."
+        },
+        {
+          "id": "bank-100-9-6",
+          "nyala": "100:9:6",
+          "pilihan": ["la", {"teks": "di", "dari": ["fi"], "kutipan": "dibangkitkan apa yang ada di dalam kubur"}, "li", "min"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “dibangkitkan apa yang ada di dalam kubur”."
+        },
+        {
+          "id": "bank-100-10-3",
+          "nyala": "100:10:3",
+          "pilihan": [{"teks": "di", "dari": ["fi"], "kutipan": "dilahirkan apa yang ada di dalam dada"}, "ila", "la", "li"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “dilahirkan apa yang ada di dalam dada”."
+        },
+        {
+          "id": "bank-107-3-1",
+          "nyala": "107:3:1",
+          "pilihan": [
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"], "kutipan": "dan tidak menganjurkan memberi makan orang miskin"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan tidak menganjurkan memberi makan orang miskin”."
+        },
+        {
+          "id": "bank-109-2-1",
+          "nyala": "109:2:1",
+          "pilihan": ["bi", "fi", {"teks": "tidak", "dari": ["la"], "kutipan": "Aku tidak akan menyembah apa yang kamu"}, "wa"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Aku tidak akan menyembah apa yang kamu”."
+        },
+        {
+          "id": "bank-114-6-2",
+          "nyala": "114:6:2",
+          "pilihan": ["rahim", {"teks": "jin", "dari": ["jinnah"], "kutipan": "dari (golongan) jin dan manusia"}, "insan", "qalam"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “dari (golongan) jin dan manusia”."
+        }
+      ]
+    }
+  ]
+}

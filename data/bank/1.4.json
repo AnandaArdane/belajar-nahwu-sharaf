@@ -1,0 +1,602 @@
+{
+  "format": 1,
+  "id": "1.4",
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "bank-pasang-1-4-1",
+          "arti": ["alhamd", "rahim", "ard", "muhammad", "rahman"],
+          "kata": ["muhammad", "ard", "rahim", "rahman", "alhamd"],
+          "ingat": {
+            "muhammad": "Kata ini menamai orang.",
+            "ard": "Kata ini menamai tempat.",
+            "rahim": "Kata ini ada di akhir basmalah.",
+            "rahman": "Di basmalah, kata ini disebut lebih dulu.",
+            "alhamd": "Kata ini membuka al-Fatihah ayat 2."
+          }
+        },
+        {
+          "id": "bank-pasang-1-4-2",
+          "arti": ["alhamd", "muhammad", "nas", "rahman", "li"],
+          "kata": ["muhammad", "li", "alhamd", "nas", "rahman"],
+          "ingat": {
+            "muhammad": "Kata ini menamai orang.",
+            "li": "Ingat لِلَّهِ, bagi Allah.",
+            "alhamd": "Kata ini membuka al-Fatihah ayat 2.",
+            "nas": "Kata ini ada di nama surah terakhir, an-Nas.",
+            "rahman": "Di basmalah, kata ini disebut lebih dulu."
+          }
+        },
+        {
+          "id": "bank-pasang-1-4-3",
+          "arti": ["ard", "fitnah", "rahim", "yaqulu", "alhamd"],
+          "kata": ["fitnah", "alhamd", "ard", "rahim", "yaqulu"],
+          "ingat": {
+            "fitnah": "Artinya sudah bergeser dari kata fitnah.",
+            "alhamd": "Kata ini membuka al-Fatihah ayat 2.",
+            "ard": "Kata ini menamai tempat.",
+            "rahim": "Kata ini ada di akhir basmalah.",
+            "yaqulu": "Berakhir dengan dhammah."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "1:3", "kata": ["ٱلرَّحْمَـٰنِ", "ٱلرَّحِيمِ"]},
+        {"lokasi": "2:163:4-9", "kata": ["لَّآ", "إِلَـٰهَ", "إِلَّا", "هُوَ", "ٱلرَّحْمَـٰنُ", "ٱلرَّحِيمُ"]},
+        {"lokasi": "4:16:10-14", "kata": ["إِنَّ", "ٱللَّهَ", "كَانَ", "تَوَّابًا", "رَّحِيمًا"]},
+        {"lokasi": "4:29:19-23", "kata": ["إِنَّ", "ٱللَّهَ", "كَانَ", "بِكُمْ", "رَحِيمًا"]},
+        {"lokasi": "7:24:6-12", "kata": ["وَلَكُمْ", "فِى", "ٱلْأَرْضِ", "مُسْتَقَرٌّ", "وَمَتَـٰعٌ", "إِلَىٰ", "حِينٍ"]},
+        {"lokasi": "9:74:39-46", "kata": ["وَمَا", "لَهُمْ", "فِى", "ٱلْأَرْضِ", "مِن", "وَلِىٍّ", "وَلَا", "نَصِيرٍ"]},
+        {"lokasi": "9:118:27-31", "kata": ["إِنَّ", "ٱللَّهَ", "هُوَ", "ٱلتَّوَّابُ", "ٱلرَّحِيمُ"]},
+        {"lokasi": "11:90:6-9", "kata": ["إِنَّ", "رَبِّى", "رَحِيمٌ", "وَدُودٌ"]},
+        {"lokasi": "15:49", "kata": ["نَبِّئْ", "عِبَادِىٓ", "أَنِّىٓ", "أَنَا", "ٱلْغَفُورُ", "ٱلرَّحِيمُ"]},
+        {"lokasi": "16:7:11-14", "kata": ["إِنَّ", "رَبَّكُمْ", "لَرَءُوفٌ", "رَّحِيمٌ"]},
+        {"lokasi": "19:78", "kata": ["أَطَّلَعَ", "ٱلْغَيْبَ", "أَمِ", "ٱتَّخَذَ", "عِندَ", "ٱلرَّحْمَـٰنِ", "عَهْدًا"]},
+        {"lokasi": "19:85", "kata": ["يَوْمَ", "نَحْشُرُ", "ٱلْمُتَّقِينَ", "إِلَى", "ٱلرَّحْمَـٰنِ", "وَفْدًا"]},
+        {"lokasi": "20:4", "kata": ["تَنزِيلًا", "مِّمَّنْ", "خَلَقَ", "ٱلْأَرْضَ", "وَٱلسَّمَـٰوَٰتِ", "ٱلْعُلَى"]},
+        {"lokasi": "20:5", "kata": ["ٱلرَّحْمَـٰنُ", "عَلَى", "ٱلْعَرْشِ", "ٱسْتَوَىٰ"]},
+        {"lokasi": "21:112:5-10", "kata": ["وَرَبُّنَا", "ٱلرَّحْمَـٰنُ", "ٱلْمُسْتَعَانُ", "عَلَىٰ", "مَا", "تَصِفُونَ"]},
+        {"lokasi": "22:65:23-27", "kata": ["إِنَّ", "ٱللَّهَ", "بِٱلنَّاسِ", "لَرَءُوفٌ", "رَّحِيمٌ"]},
+        {"lokasi": "23:79", "kata": ["وَهُوَ", "ٱلَّذِى", "ذَرَأَكُمْ", "فِى", "ٱلْأَرْضِ", "وَإِلَيْهِ", "تُحْشَرُونَ"]},
+        {"lokasi": "23:84", "kata": ["قُل", "لِّمَنِ", "ٱلْأَرْضُ", "وَمَن", "فِيهَآ", "إِن", "كُنتُمْ", "تَعْلَمُونَ"]},
+        {"lokasi": "23:112", "kata": ["قَـٰلَ", "كَمْ", "لَبِثْتُمْ", "فِى", "ٱلْأَرْضِ", "عَدَدَ", "سِنِينَ"]},
+        {"lokasi": "26:9", "kata": ["وَإِنَّ", "رَبَّكَ", "لَهُوَ", "ٱلْعَزِيزُ", "ٱلرَّحِيمُ"]},
+        {"lokasi": "26:152", "kata": ["ٱلَّذِينَ", "يُفْسِدُونَ", "فِى", "ٱلْأَرْضِ", "وَلَا", "يُصْلِحُونَ"]},
+        {"lokasi": "32:6", "kata": ["ذَٰلِكَ", "عَـٰلِمُ", "ٱلْغَيْبِ", "وَٱلشَّهَـٰدَةِ", "ٱلْعَزِيزُ", "ٱلرَّحِيمُ"]},
+        {"lokasi": "33:43:11-13", "kata": ["وَكَانَ", "بِٱلْمُؤْمِنِينَ", "رَحِيمًا"]},
+        {"lokasi": "34:2:16-18", "kata": ["وَهُوَ", "ٱلرَّحِيمُ", "ٱلْغَفُورُ"]},
+        {"lokasi": "36:5", "kata": ["تَنزِيلَ", "ٱلْعَزِيزِ", "ٱلرَّحِيمِ"]},
+        {"lokasi": "36:52:7-12", "kata": ["هَـٰذَا", "مَا", "وَعَدَ", "ٱلرَّحْمَـٰنُ", "وَصَدَقَ", "ٱلْمُرْسَلُونَ"]},
+        {"lokasi": "36:58", "kata": ["سَلَـٰمٌ", "قَوْلًا", "مِّن", "رَّبٍّ", "رَّحِيمٍ"]},
+        {"lokasi": "37:182", "kata": ["وَٱلْحَمْدُ", "لِلَّهِ", "رَبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "40:65:11-14", "kata": ["ٱلْحَمْدُ", "لِلَّهِ", "رَبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "41:2", "kata": ["تَنزِيلٌ", "مِّنَ", "ٱلرَّحْمَـٰنِ", "ٱلرَّحِيمِ"]},
+        {"lokasi": "41:32", "kata": ["نُزُلًا", "مِّنْ", "غَفُورٍ", "رَّحِيمٍ"]},
+        {"lokasi": "45:3", "kata": ["إِنَّ", "فِى", "ٱلسَّمَـٰوَٰتِ", "وَٱلْأَرْضِ", "لَـَٔايَـٰتٍ", "لِّلْمُؤْمِنِينَ"]},
+        {"lokasi": "49:12:28-31", "kata": ["إِنَّ", "ٱللَّهَ", "تَوَّابٌ", "رَّحِيمٌ"]},
+        {"lokasi": "50:33", "kata": ["مَّنْ", "خَشِىَ", "ٱلرَّحْمَـٰنَ", "بِٱلْغَيْبِ", "وَجَآءَ", "بِقَلْبٍ", "مُّنِيبٍ"]},
+        {"lokasi": "51:20", "kata": ["وَفِى", "ٱلْأَرْضِ", "ءَايَـٰتٌ", "لِّلْمُوقِنِينَ"]},
+        {"lokasi": "51:48", "kata": ["وَٱلْأَرْضَ", "فَرَشْنَـٰهَا", "فَنِعْمَ", "ٱلْمَـٰهِدُونَ"]},
+        {"lokasi": "55:1", "kata": ["ٱلرَّحْمَـٰنُ"]},
+        {"lokasi": "56:4", "kata": ["إِذَا", "رُجَّتِ", "ٱلْأَرْضُ", "رَجًّا"]},
+        {"lokasi": "57:9:13-17", "kata": ["وَإِنَّ", "ٱللَّهَ", "بِكُمْ", "لَرَءُوفٌ", "رَّحِيمٌ"]},
+        {"lokasi": "59:22:11-13", "kata": ["هُوَ", "ٱلرَّحْمَـٰنُ", "ٱلرَّحِيمُ"]},
+        {"lokasi": "66:1:12-14", "kata": ["وَٱللَّهُ", "غَفُورٌ", "رَّحِيمٌ"]},
+        {"lokasi": "69:14", "kata": ["وَحُمِلَتِ", "ٱلْأَرْضُ", "وَٱلْجِبَالُ", "فَدُكَّتَا", "دَكَّةً", "وَٰحِدَةً"]},
+        {"lokasi": "70:14", "kata": ["وَمَن", "فِى", "ٱلْأَرْضِ", "جَمِيعًا", "ثُمَّ", "يُنجِيهِ"]},
+        {"lokasi": "71:19", "kata": ["وَٱللَّهُ", "جَعَلَ", "لَكُمُ", "ٱلْأَرْضَ", "بِسَاطًا"]},
+        {"lokasi": "77:25", "kata": ["أَلَمْ", "نَجْعَلِ", "ٱلْأَرْضَ", "كِفَاتًا"]},
+        {"lokasi": "79:30", "kata": ["وَٱلْأَرْضَ", "بَعْدَ", "ذَٰلِكَ", "دَحَىٰهَآ"]},
+        {"lokasi": "80:26", "kata": ["ثُمَّ", "شَقَقْنَا", "ٱلْأَرْضَ", "شَقًّا"]},
+        {"lokasi": "86:12", "kata": ["وَٱلْأَرْضِ", "ذَاتِ", "ٱلصَّدْعِ"]},
+        {"lokasi": "88:20", "kata": ["وَإِلَى", "ٱلْأَرْضِ", "كَيْفَ", "سُطِحَتْ"]},
+        {"lokasi": "89:21", "kata": ["كَلَّآ", "إِذَا", "دُكَّتِ", "ٱلْأَرْضُ", "دَكًّا", "دَكًّا"]},
+        {"lokasi": "91:6", "kata": ["وَٱلْأَرْضِ", "وَمَا", "طَحَىٰهَا"]},
+        {"lokasi": "99:1", "kata": ["إِذَا", "زُلْزِلَتِ", "ٱلْأَرْضُ", "زِلْزَالَهَا"]},
+        {"lokasi": "99:2", "kata": ["وَأَخْرَجَتِ", "ٱلْأَرْضُ", "أَثْقَالَهَا"]}
+      ],
+      "soal": [
+        {
+          "id": "bank-1-3-1",
+          "nyala": "1:3:1",
+          "pilihan": ["rahim", "nas", {"teks": "Maha Pemurah", "dari": ["rahman"], "kutipan": "Maha Pemurah lagi Maha Penyayang"}, "muhammad"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Maha Pemurah lagi Maha Penyayang”."
+        },
+        {
+          "id": "bank-1-3-2",
+          "nyala": "1:3:2",
+          "pilihan": ["fitnah", "qalam", "ard", {"teks": "Maha Penyayang", "dari": ["rahim"], "kutipan": "Maha Pemurah lagi Maha Penyayang"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Maha Pemurah lagi Maha Penyayang”."
+        },
+        {
+          "id": "bank-2-163-8",
+          "nyala": "2:163:8",
+          "pilihan": ["alhamd", {"teks": "Maha Pemurah", "dari": ["rahman"], "kutipan": "Yang Maha Pemurah lagi Maha Penyayang"}, "ilm", "ism"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Yang Maha Pemurah lagi Maha Penyayang”."
+        },
+        {
+          "id": "bank-4-16-14",
+          "nyala": "4:16:14",
+          "pilihan": ["qalam", "yawm", "ard", {"teks": "Maha Penyayang", "dari": ["rahim"], "kutipan": "Maha Penerima Tobat lagi Maha Penyayang"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Maha Penerima Tobat lagi Maha Penyayang”."
+        },
+        {
+          "id": "bank-4-29-23",
+          "nyala": "4:29:23",
+          "pilihan": [
+            "ard",
+            "qalb",
+            "qalam",
+            {"teks": "Maha Penyayang", "dari": ["rahim"], "kutipan": "sesungguhnya Allah adalah Maha Penyayang kepadamu"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “sesungguhnya Allah adalah Maha Penyayang kepadamu”."
+        },
+        {
+          "id": "bank-7-24-8",
+          "nyala": "7:24:8",
+          "pilihan": [{"teks": "bumi", "dari": ["ard"], "kutipan": "di muka bumi sampai waktu yang telah ditentukan"}, "qalb", "nas", "rahim"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “di muka bumi sampai waktu yang telah ditentukan”."
+        },
+        {
+          "id": "bank-9-74-42",
+          "nyala": "9:74:42",
+          "pilihan": ["alhamd", "yawm", "kitab", {"teks": "bumi", "dari": ["ard"], "kutipan": "penolong di muka bumi"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “penolong di muka bumi”."
+        },
+        {
+          "id": "bank-9-118-31",
+          "nyala": "9:118:31",
+          "pilihan": ["rahman", "qalam", {"teks": "Maha Penyayang", "dari": ["rahim"], "kutipan": "Maha Penerima tobat lagi Maha Penyayang"}, "yawm"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Maha Penerima tobat lagi Maha Penyayang”."
+        },
+        {
+          "id": "bank-11-90-8",
+          "nyala": "11:90:8",
+          "pilihan": [
+            {"teks": "Maha Penyayang", "dari": ["rahim"], "kutipan": "Sesungguhnya Tuhan-ku Maha Penyayang lagi Maha Pengasih"},
+            "rahman",
+            "ard",
+            "muhammad"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Sesungguhnya Tuhan-ku Maha Penyayang lagi Maha Pengasih”."
+        },
+        {
+          "id": "bank-15-49-6",
+          "nyala": "15:49:6",
+          "pilihan": [{"teks": "Maha Penyayang", "dari": ["rahim"], "kutipan": "Yang Maha Pengampun lagi Maha Penyayang"}, "qalb", "kitab", "fitnah"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Yang Maha Pengampun lagi Maha Penyayang”."
+        },
+        {
+          "id": "bank-16-7-14",
+          "nyala": "16:7:14",
+          "pilihan": [
+            {"teks": "Maha Penyayang", "dari": ["rahim"], "kutipan": "benar-benar Maha Pengasih lagi Maha Penyayang"},
+            "rahman",
+            "allah",
+            "fitnah"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “benar-benar Maha Pengasih lagi Maha Penyayang”."
+        },
+        {
+          "id": "bank-19-78-6",
+          "nyala": "19:78:6",
+          "pilihan": [{"teks": "Maha Pemurah", "dari": ["rahman"], "kutipan": "di sisi Tuhan Yang Maha Pemurah"}, "ard", "allah", "rahim"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “di sisi Tuhan Yang Maha Pemurah”."
+        },
+        {
+          "id": "bank-19-85-5",
+          "nyala": "19:85:5",
+          "pilihan": [
+            "rahim",
+            {"teks": "Maha Pemurah", "dari": ["rahman"], "kutipan": "takwa kepada Tuhan Yang Maha Pemurah sebagai perutusan yang terhormat"},
+            "ism",
+            "ilm"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “takwa kepada Tuhan Yang Maha Pemurah sebagai perutusan yang terhormat”."
+        },
+        {
+          "id": "bank-20-4-4",
+          "nyala": "20:4:4",
+          "pilihan": ["rahim", "ilm", "ism", {"teks": "bumi", "dari": ["ard"], "kutipan": "dari Allah yang menciptakan bumi dan langit yang tinggi"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “dari Allah yang menciptakan bumi dan langit yang tinggi”."
+        },
+        {
+          "id": "bank-20-5-1",
+          "nyala": "20:5:1",
+          "pilihan": ["rahim", "ism", "qalam", {"teks": "Maha Pemurah", "dari": ["rahman"], "kutipan": "Tuhan Yang Maha Pemurah"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Tuhan Yang Maha Pemurah”."
+        },
+        {
+          "id": "bank-21-112-6",
+          "nyala": "21:112:6",
+          "pilihan": [
+            "rahim",
+            "nas",
+            {"teks": "Maha Pemurah", "dari": ["rahman"], "kutipan": "kami ialah Tuhan Yang Maha Pemurah lagi Yang dimohon pertolongan-Nya terhadap"},
+            "alhamd"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “kami ialah Tuhan Yang Maha Pemurah lagi Yang dimohon pertolongan-Nya terhadap”."
+        },
+        {
+          "id": "bank-22-65-27",
+          "nyala": "22:65:27",
+          "pilihan": [
+            "alhamd",
+            {"teks": "Maha Penyayang", "dari": ["rahim"], "kutipan": "benar-benar Maha Pengasih lagi Maha Penyayang kepada Manusia"},
+            "nas",
+            "ilm"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “benar-benar Maha Pengasih lagi Maha Penyayang kepada Manusia”."
+        },
+        {
+          "id": "bank-23-79-5",
+          "nyala": "23:79:5",
+          "pilihan": [
+            "ism",
+            {"teks": "bumi", "dari": ["ard"], "kutipan": "serta mengembangbiakkan kamu di bumi ini dan kepada-Nya-lah kamu akan"},
+            "alhamd",
+            "yawm"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “serta mengembangbiakkan kamu di bumi ini dan kepada-Nya-lah kamu akan”."
+        },
+        {
+          "id": "bank-23-84-3",
+          "nyala": "23:84:3",
+          "pilihan": ["yawm", "muhammad", "ilm", {"teks": "bumi", "dari": ["ard"], "kutipan": "Kepunyaan siapakah bumi ini dan semua yang ada"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Kepunyaan siapakah bumi ini dan semua yang ada”."
+        },
+        {
+          "id": "bank-23-112-5",
+          "nyala": "23:112:5",
+          "pilihan": ["kitab", {"teks": "bumi", "dari": ["ard"], "kutipan": "lamanya kamu tinggal di bumi"}, "rahman", "fitnah"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “lamanya kamu tinggal di bumi”."
+        },
+        {
+          "id": "bank-26-9-5",
+          "nyala": "26:9:5",
+          "pilihan": ["rahman", {"teks": "Maha Penyayang", "dari": ["rahim"], "kutipan": "Yang Maha Perkasa lagi Maha Penyayang"}, "nas", "qalb"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Yang Maha Perkasa lagi Maha Penyayang”."
+        },
+        {
+          "id": "bank-26-152-4",
+          "nyala": "26:152:4",
+          "pilihan": [
+            "rahman",
+            {"teks": "bumi", "dari": ["ard"], "kutipan": "membuat kerusakan di muka bumi dan tidak mengadakan perbaikan"},
+            "qalam",
+            "allah"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “membuat kerusakan di muka bumi dan tidak mengadakan perbaikan”."
+        },
+        {
+          "id": "bank-32-6-6",
+          "nyala": "32:6:6",
+          "pilihan": [{"teks": "Maha Penyayang", "dari": ["rahim"], "kutipan": "Yang Maha Perkasa lagi Maha Penyayang"}, "rahman", "yawm", "nas"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Yang Maha Perkasa lagi Maha Penyayang”."
+        },
+        {
+          "id": "bank-33-43-13",
+          "nyala": "33:43:13",
+          "pilihan": [
+            {"teks": "Maha Penyayang", "dari": ["rahim"], "kutipan": "Dan adalah Dia Maha Penyayang kepada orang-orang yang beriman"},
+            "fitnah",
+            "yawm",
+            "allah"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Dan adalah Dia Maha Penyayang kepada orang-orang yang beriman”."
+        },
+        {
+          "id": "bank-34-2-17",
+          "nyala": "34:2:17",
+          "pilihan": [
+            {"teks": "Maha Penyayang", "dari": ["rahim"], "kutipan": "Dan Dia-lah Yang Maha Penyayang lagi Maha Pengampun"},
+            "kitab",
+            "qalb",
+            "allah"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Dan Dia-lah Yang Maha Penyayang lagi Maha Pengampun”."
+        },
+        {
+          "id": "bank-36-5-3",
+          "nyala": "36:5:3",
+          "pilihan": ["qalam", "qalb", {"teks": "Maha Penyayang", "dari": ["rahim"], "kutipan": "Yang Maha Perkasa lagi Maha Penyayang"}, "ard"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Yang Maha Perkasa lagi Maha Penyayang”."
+        },
+        {
+          "id": "bank-36-52-10",
+          "nyala": "36:52:10",
+          "pilihan": [
+            {"teks": "Maha Pemurah", "dari": ["rahman"], "kutipan": "yang dijanjikan (Tuhan) Yang Maha Pemurah dan benarlah rasul-rasul-(Nya)"},
+            "qalb",
+            "muhammad",
+            "nas"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “yang dijanjikan (Tuhan) Yang Maha Pemurah dan benarlah rasul-rasul-(Nya)”."
+        },
+        {
+          "id": "bank-36-58-5",
+          "nyala": "36:58:5",
+          "pilihan": ["rahman", "qalam", {"teks": "Maha Penyayang", "dari": ["rahim"], "kutipan": "selamat dari Tuhan Yang Maha Penyayang"}, "allah"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “selamat dari Tuhan Yang Maha Penyayang”."
+        },
+        {
+          "id": "bank-37-182-1",
+          "nyala": "37:182:1",
+          "pilihan": [
+            {"teks": "dengan segala puji", "dari": ["bi", "alhamd"]},
+            {"teks": "dan segala puji", "dari": ["wa", "alhamd"], "kutipan": "Dan segala puji bagi Allah Tuhan seru sekalian"},
+            {"teks": "dan ilmu", "dari": ["wa", "ilm"]},
+            {"teks": "bagi segala puji", "dari": ["li", "alhamd"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan segala puji bagi Allah Tuhan seru sekalian”."
+        },
+        {
+          "id": "bank-40-65-11",
+          "nyala": "40:65:11",
+          "pilihan": [{"teks": "segala puji", "dari": ["alhamd"], "kutipan": "Segala puji bagi Allah Tuhan semesta alam"}, "muhammad", "rahim", "nas"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Segala puji bagi Allah Tuhan semesta alam”."
+        },
+        {
+          "id": "bank-41-2-3",
+          "nyala": "41:2:3",
+          "pilihan": [
+            "rahim",
+            {"teks": "Maha Pemurah", "dari": ["rahman"], "kutipan": "Diturunkan dari Tuhan Yang Maha Pemurah lagi Maha Penyayang"},
+            "yawm",
+            "ilm"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Diturunkan dari Tuhan Yang Maha Pemurah lagi Maha Penyayang”."
+        },
+        {
+          "id": "bank-41-2-4",
+          "nyala": "41:2:4",
+          "pilihan": [{"teks": "Maha Penyayang", "dari": ["rahim"], "kutipan": "Yang Maha Pemurah lagi Maha Penyayang"}, "nas", "ism", "ilm"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Yang Maha Pemurah lagi Maha Penyayang”."
+        },
+        {
+          "id": "bank-41-32-4",
+          "nyala": "41:32:4",
+          "pilihan": ["rahman", "kitab", "ard", {"teks": "Maha Penyayang", "dari": ["rahim"], "kutipan": "Yang Maha Pengampun lagi Maha Penyayang"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Yang Maha Pengampun lagi Maha Penyayang”."
+        },
+        {
+          "id": "bank-45-3-4",
+          "nyala": "45:3:4",
+          "pilihan": [
+            {"teks": "dari bumi", "dari": ["min", "ard"]},
+            {"teks": "dan hari", "dari": ["wa", "yawm"]},
+            {"teks": "dan kitab", "dari": ["wa", "kitab"]},
+            {"teks": "dan bumi", "dari": ["wa", "ard"], "kutipan": "Sesungguhnya pada langit dan bumi benar-benar terdapat tanda-tanda"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Sesungguhnya pada langit dan bumi benar-benar terdapat tanda-tanda”."
+        },
+        {
+          "id": "bank-49-12-31",
+          "nyala": "49:12:31",
+          "pilihan": ["ard", "muhammad", "yawm", {"teks": "Maha Penyayang", "dari": ["rahim"], "kutipan": "Maha Penerima Tobat lagi Maha Penyayang"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Maha Penerima Tobat lagi Maha Penyayang”."
+        },
+        {
+          "id": "bank-50-33-3",
+          "nyala": "50:33:3",
+          "pilihan": ["rahim", "qalam", "kitab", {"teks": "Maha Pemurah", "dari": ["rahman"], "kutipan": "takut kepada Tuhan Yang Maha Pemurah"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “takut kepada Tuhan Yang Maha Pemurah”."
+        },
+        {
+          "id": "bank-51-20-2",
+          "nyala": "51:20:2",
+          "pilihan": ["muhammad", {"teks": "bumi", "dari": ["ard"], "kutipan": "Dan di bumi itu terdapat tanda-tanda"}, "nas", "allah"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Dan di bumi itu terdapat tanda-tanda”."
+        },
+        {
+          "id": "bank-51-48-1",
+          "nyala": "51:48:1",
+          "pilihan": [
+            {"teks": "dari bumi", "dari": ["min", "ard"]},
+            {"teks": "dan hari", "dari": ["wa", "yawm"]},
+            {"teks": "dan bumi", "dari": ["wa", "ard"], "kutipan": "Dan bumi itu Kami hamparkan"},
+            {"teks": "dan kitab", "dari": ["wa", "kitab"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan bumi itu Kami hamparkan”."
+        },
+        {
+          "id": "bank-55-1-1",
+          "nyala": "55:1:1",
+          "pilihan": ["rahim", "qalam", "nas", {"teks": "Maha Pemurah", "dari": ["rahman"], "kutipan": "Yang Maha Pemurah"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Yang Maha Pemurah”."
+        },
+        {
+          "id": "bank-56-4-3",
+          "nyala": "56:4:3",
+          "pilihan": ["allah", "alhamd", "qalb", {"teks": "bumi", "dari": ["ard"], "kutipan": "apabila bumi digoncangkan sedahsyat-dahsyatnya"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “apabila bumi digoncangkan sedahsyat-dahsyatnya”."
+        },
+        {
+          "id": "bank-57-9-17",
+          "nyala": "57:9:17",
+          "pilihan": [
+            "rahman",
+            "yawm",
+            {"teks": "Maha Penyayang", "dari": ["rahim"], "kutipan": "benar-benar Maha Penyantun lagi Maha Penyayang terhadapmu"},
+            "allah"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “benar-benar Maha Penyantun lagi Maha Penyayang terhadapmu”."
+        },
+        {
+          "id": "bank-59-22-12",
+          "nyala": "59:22:12",
+          "pilihan": [
+            {"teks": "Maha Pemurah", "dari": ["rahman"], "kutipan": "Dia-lah Yang Maha Pemurah lagi Maha Penyayang"},
+            "rahim",
+            "yawm",
+            "nas"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Dia-lah Yang Maha Pemurah lagi Maha Penyayang”."
+        },
+        {
+          "id": "bank-59-22-13",
+          "nyala": "59:22:13",
+          "pilihan": ["allah", "qalam", "fitnah", {"teks": "Maha Penyayang", "dari": ["rahim"], "kutipan": "Yang Maha Pemurah lagi Maha Penyayang"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Yang Maha Pemurah lagi Maha Penyayang”."
+        },
+        {
+          "id": "bank-66-1-14",
+          "nyala": "66:1:14",
+          "pilihan": ["qalam", "yawm", "ism", {"teks": "Maha Penyayang", "dari": ["rahim"], "kutipan": "Allah Maha Pengampun lagi Maha Penyayang"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Allah Maha Pengampun lagi Maha Penyayang”."
+        },
+        {
+          "id": "bank-69-14-2",
+          "nyala": "69:14:2",
+          "pilihan": ["nas", "qalam", "allah", {"teks": "bumi", "dari": ["ard"], "kutipan": "dan diangkatlah bumi dan gunung-gunung"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “dan diangkatlah bumi dan gunung-gunung”."
+        },
+        {
+          "id": "bank-70-14-3",
+          "nyala": "70:14:3",
+          "pilihan": ["rahim", "rahman", {"teks": "bumi", "dari": ["ard"], "kutipan": "Dan orang-orang di atas bumi seluruhnya"}, "alhamd"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Dan orang-orang di atas bumi seluruhnya”."
+        },
+        {
+          "id": "bank-71-19-4",
+          "nyala": "71:19:4",
+          "pilihan": ["rahman", {"teks": "bumi", "dari": ["ard"], "kutipan": "Dan Allah menjadikan bumi untukmu sebagai hamparan"}, "qalam", "nas"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Dan Allah menjadikan bumi untukmu sebagai hamparan”."
+        },
+        {
+          "id": "bank-77-25-3",
+          "nyala": "77:25:3",
+          "pilihan": ["rahman", {"teks": "bumi", "dari": ["ard"], "kutipan": "Bukankah Kami menjadikan bumi (tempat) berkumpul"}, "kitab", "qalb"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Bukankah Kami menjadikan bumi (tempat) berkumpul”."
+        },
+        {
+          "id": "bank-79-30-1",
+          "nyala": "79:30:1",
+          "pilihan": [
+            {"teks": "dari bumi", "dari": ["min", "ard"]},
+            {"teks": "dan nama", "dari": ["wa", "ism"]},
+            {"teks": "dan ilmu", "dari": ["wa", "ilm"]},
+            {"teks": "dan bumi", "dari": ["wa", "ard"], "kutipan": "Dan bumi sesudah itu dihamparkan-Nya"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan bumi sesudah itu dihamparkan-Nya”."
+        },
+        {
+          "id": "bank-80-26-3",
+          "nyala": "80:26:3",
+          "pilihan": ["ism", "ilm", {"teks": "bumi", "dari": ["ard"], "kutipan": "kemudian Kami belah bumi dengan sebaik-baiknya"}, "yawm"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “kemudian Kami belah bumi dengan sebaik-baiknya”."
+        },
+        {
+          "id": "bank-86-12-1",
+          "nyala": "86:12:1",
+          "pilihan": [
+            {"teks": "dari bumi", "dari": ["min", "ard"]},
+            {"teks": "dan bumi", "dari": ["wa", "ard"], "kutipan": "dan bumi yang mempunyai tumbuh-tumbuhan"},
+            {"teks": "dan hari", "dari": ["wa", "yawm"]},
+            {"teks": "dan hati", "dari": ["wa", "qalb"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan bumi yang mempunyai tumbuh-tumbuhan”."
+        },
+        {
+          "id": "bank-88-20-2",
+          "nyala": "88:20:2",
+          "pilihan": ["allah", "rahim", "yawm", {"teks": "bumi", "dari": ["ard"], "kutipan": "Dan bumi"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Dan bumi”."
+        },
+        {
+          "id": "bank-89-21-4",
+          "nyala": "89:21:4",
+          "pilihan": ["yawm", "alhamd", "allah", {"teks": "bumi", "dari": ["ard"], "kutipan": "Apabila bumi digoncangkan berturut-turut"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Apabila bumi digoncangkan berturut-turut”."
+        },
+        {
+          "id": "bank-91-6-1",
+          "nyala": "91:6:1",
+          "pilihan": [
+            {"teks": "dari bumi", "dari": ["min", "ard"]},
+            {"teks": "dan hari", "dari": ["wa", "yawm"]},
+            {"teks": "dan bumi", "dari": ["wa", "ard"], "kutipan": "dan bumi serta penghamparannya"},
+            {"teks": "dan hati", "dari": ["wa", "qalb"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan bumi serta penghamparannya”."
+        },
+        {
+          "id": "bank-99-1-3",
+          "nyala": "99:1:3",
+          "pilihan": ["allah", {"teks": "bumi", "dari": ["ard"], "kutipan": "Apabila bumi diguncangkan dengan guncangan"}, "qalb", "qalam"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Apabila bumi diguncangkan dengan guncangan”."
+        },
+        {
+          "id": "bank-99-2-2",
+          "nyala": "99:2:2",
+          "pilihan": ["allah", "qalb", "kitab", {"teks": "bumi", "dari": ["ard"], "kutipan": "dan bumi telah mengeluarkan beban-beban berat"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “dan bumi telah mengeluarkan beban-beban berat”."
+        }
+      ]
+    }
+  ]
+}

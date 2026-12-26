@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "id": "1.10",
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "bank-pasang-1-10-1",
+          "arti": ["kalb", "qalam", "alim", "fitnah", "kitab"],
+          "kata": ["qalam", "fitnah", "kitab", "alim", "kalb"],
+          "ingat": {
+            "qalam": "Ingat kata kalam, alat untuk menulis.",
+            "fitnah": "Artinya sudah bergeser dari kata fitnah.",
+            "kitab": "Bunyinya sama dengan kata kitab.",
+            "alim": "Kata ini menamai yang punya ilmu.",
+            "kalb": "Diawali kaf, bukan qaf."
+          }
+        },
+        {
+          "id": "bank-pasang-1-10-2",
+          "arti": ["muhammad", "amwal", "kalb", "alim", "rabbuna"],
+          "kata": ["amwal", "kalb", "alim", "rabbuna", "muhammad"],
+          "ingat": {
+            "amwal": "Di ayatnya disebut sebelum anak-anak.",
+            "kalb": "Diawali kaf, bukan qaf.",
+            "alim": "Kata ini menamai yang punya ilmu.",
+            "rabbuna": "Ingat “Allah adalah Tuhan kami”.",
+            "muhammad": "Kata ini menamai orang."
+          }
+        },
+        {
+          "id": "bank-pasang-1-10-3",
+          "arti": ["alim", "alamin", "allah", "khalaqa", "kalb"],
+          "kata": ["khalaqa", "kalb", "alim", "alamin", "allah"],
+          "ingat": {
+            "khalaqa": "Ingat “Dia menciptakan manusia”.",
+            "kalb": "Diawali kaf, bukan qaf.",
+            "alim": "Kata ini menamai yang punya ilmu.",
+            "alamin": "Kata ini menutup al-Fatihah ayat 2.",
+            "allah": "Kata ini ada di awal basmalah."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "13:9", "kata": ["عَـٰلِمُ", "ٱلْغَيْبِ", "وَٱلشَّهَـٰدَةِ", "ٱلْكَبِيرُ", "ٱلْمُتَعَالِ"]},
+        {"lokasi": "23:92", "kata": ["عَـٰلِمِ", "ٱلْغَيْبِ", "وَٱلشَّهَـٰدَةِ", "فَتَعَـٰلَىٰ", "عَمَّا", "يُشْرِكُونَ"]},
+        {"lokasi": "32:6", "kata": ["ذَٰلِكَ", "عَـٰلِمُ", "ٱلْغَيْبِ", "وَٱلشَّهَـٰدَةِ", "ٱلْعَزِيزُ", "ٱلرَّحِيمُ"]}
+      ],
+      "soal": [
+        {
+          "id": "bank-13-9-1",
+          "nyala": "13:9:1",
+          "pilihan": ["amwal", {"teks": "yang mengetahui", "dari": ["alim"], "kutipan": "Yang mengetahui semua yang gaib dan yang"}, "kalb", "awlad"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Yang mengetahui semua yang gaib dan yang”."
+        },
+        {
+          "id": "bank-23-92-1",
+          "nyala": "23:92:1",
+          "pilihan": ["kalb", "amwal", {"teks": "yang mengetahui", "dari": ["alim"], "kutipan": "Yang mengetahui semua yang gaib"}, "awlad"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Yang mengetahui semua yang gaib”."
+        },
+        {
+          "id": "bank-32-6-2",
+          "nyala": "32:6:2",
+          "pilihan": [
+            {"teks": "yang mengetahui", "dari": ["alim"], "kutipan": "demikian itu ialah Tuhan Yang mengetahui yang gaib dan yang nyata"},
+            "awlad",
+            "amwal",
+            "kalb"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “demikian itu ialah Tuhan Yang mengetahui yang gaib dan yang nyata”."
+        }
+      ]
+    }
+  ]
+}
