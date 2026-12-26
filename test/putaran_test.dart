@@ -337,7 +337,10 @@ void main() {
         dipelajari.add(sesi.idLatihan);
         final soal = isi.putaran.susun(kemajuan);
         expect(soal, hasLength(BahanPutaran.jumlah));
-        for (var i = 2; i < soal.length; i++) {
+        // Di 1.1 baru ada satu soal yang jenisnya lain, jadi belum bisa
+        // diselingi.
+        final awal = sesi == isi.jalur.sesi.first;
+        for (var i = 2; !awal && i < soal.length; i++) {
           expect(
             {for (final s in soal.sublist(i - 2, i + 1)) s.jenis}.length,
             greaterThan(1),
