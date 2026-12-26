@@ -58,7 +58,11 @@ class _KetukTandaState extends State<KetukTanda> {
     if (_beres) {
       return UmpanBalik.berIstilah(
         judul: _tanda.isEmpty ? 'Benar, tidak ada' : 'Benar',
-        kalimat: soal.alasan,
+        kalimat: [
+          ...soal.alasan,
+          if (_keliru && giliran.putaran)
+            (teks: giliran.kalimatUlang, istilah: null),
+        ],
         tandai: giliran.tandai,
       );
     }
@@ -66,7 +70,10 @@ class _KetukTandaState extends State<KetukTanda> {
       return UmpanBalik(judul: 'Masih ada tandanya', isi: latihan.terlewat);
     }
     return switch (_terakhirDiketuk) {
-      null => UmpanBalik(judul: 'Di mana tandanya?', isi: latihan.petunjuk),
+      null => UmpanBalik(
+        judul: 'Di mana tandanya?',
+        isi: giliran.petunjuk(latihan.petunjuk),
+      ),
       final i when _tanda.containsKey(i) => const UmpanBalik(
         judul: 'Benar, masih ada lagi',
         isi: 'Cari satu tanda lagi di kata ini.',
@@ -97,7 +104,10 @@ class _KetukTandaState extends State<KetukTanda> {
             )
           : habis && akhir != null
           ? Tombol(akhir, gaya: GayaTombol.maju, ketuk: giliran.lanjut)
-          : Tombol(habis ? 'Lanjut' : 'Kata berikutnya', ketuk: giliran.lanjut),
+          : Tombol(
+              habis || giliran.putaran ? 'Lanjut' : 'Kata berikutnya',
+              ketuk: giliran.lanjut,
+            ),
     );
   }
 }

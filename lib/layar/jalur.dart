@@ -7,6 +7,7 @@ import '../gaya/huruf.dart';
 import '../gaya/warna.dart';
 import '../komponen/ikon.dart';
 import '../komponen/kotak_tanda.dart';
+import '../komponen/lembar_besok.dart';
 
 /// Semua tahap berurutan. Tahap yang sedang dikerjakan menampilkan sesinya.
 class LayarJalur extends StatelessWidget {
@@ -15,12 +16,16 @@ class LayarJalur extends StatelessWidget {
     super.key,
     required this.kemajuan,
     required this.buka,
+    required this.latihan,
     this.sumber,
   });
 
   final Jalur jalur;
   final Kemajuan kemajuan;
   final ValueChanged<Sesi> buka;
+
+  /// Memulai putaran latihan, dari penjelasan sesi yang terbuka besok.
+  final VoidCallback latihan;
 
   /// Membuka sumber data. Tombolnya tidak tampil kalau kosong.
   final VoidCallback? sumber;
@@ -46,6 +51,7 @@ class LayarJalur extends StatelessWidget {
               sekarang,
               keadaan: (s) => jalur.keadaan(s, kemajuan),
               buka: buka,
+              latihan: latihan,
             ),
             const SizedBox(height: 4),
             for (final t in jalur.tahap.skip(letak + 1))
@@ -86,7 +92,7 @@ class _Kepala extends StatelessWidget {
               ),
               const SizedBox(height: 4),
               Text(
-                'Bagian baru terbuka setelah kamu lulus cek paham.',
+                'Satu sesi baru setiap hari. Yang sudah selesai boleh diulang.',
                 style: Huruf.isi.copyWith(color: Warna.tintaRedup),
               ),
             ],
@@ -201,11 +207,17 @@ class _Tahap extends StatelessWidget {
 }
 
 class _TahapSekarang extends StatelessWidget {
-  const _TahapSekarang(this.tahap, {required this.keadaan, required this.buka});
+  const _TahapSekarang(
+    this.tahap, {
+    required this.keadaan,
+    required this.buka,
+    required this.latihan,
+  });
 
   final TahapJalur tahap;
   final KeadaanSesi Function(SesiJalur) keadaan;
   final ValueChanged<Sesi> buka;
+  final VoidCallback latihan;
 
   @override
   Widget build(BuildContext context) {
@@ -240,7 +252,8 @@ class _TahapSekarang extends StatelessWidget {
             ],
           ),
           const SizedBox(height: 8),
-          for (final s in tahap.sesi) _BarisSesi(s, keadaan(s), buka: buka),
+          for (final s in tahap.sesi)
+            _BarisSesi(s, keadaan(s), buka: buka, latihan: latihan),
         ],
       ),
     );
@@ -299,33 +312,41 @@ class _PelukisBentuk extends CustomPainter {
 }
 
 class _BarisSesi extends StatelessWidget {
-  const _BarisSesi(this.baris, this.keadaan, {required this.buka});
+  const _BarisSesi(
+    this.baris,
+    this.keadaan, {
+    required this.buka,
+    required this.latihan,
+  });
 
   final SesiJalur baris;
   final KeadaanSesi keadaan;
   final ValueChanged<Sesi> buka;
+  final VoidCallback latihan;
 
   @override
   Widget build(BuildContext context) {
-    final terbuka = switch (keadaan) {
+    final ketuk = switch (keadaan) {
       KeadaanSesi.selesai ||
       KeadaanSesi.sekarang ||
-      KeadaanSesi.terbuka => true,
-      KeadaanSesi.terkunci || KeadaanSesi.belumAda => false,
+      KeadaanSesi.terbuka => () => buka(baris.sesi!),
+      KeadaanSesi.besok => () => bukaLembarBesok(context, latihan: latihan),
+      KeadaanSesi.terkunci || KeadaanSesi.belumAda => null,
     };
     final keterangan = switch (keadaan) {
       KeadaanSesi.selesai => 'Selesai',
       KeadaanSesi.sekarang => 'Hari ini',
+      KeadaanSesi.besok => 'Terbuka besok',
       KeadaanSesi.belumAda => 'Segera',
       KeadaanSesi.terbuka || KeadaanSesi.terkunci => null,
     };
     return Semantics(
       container: true,
-      button: terbuka,
+      button: ketuk != null,
       value: keadaan == KeadaanSesi.terkunci ? 'Belum terbuka' : null,
       child: GestureDetector(
         behavior: HitTestBehavior.opaque,
-        onTap: terbuka ? () => buka(baris.sesi!) : null,
+        onTap: ketuk,
         child: ConstrainedBox(
           constraints: const BoxConstraints(minHeight: 50),
           child: Row(
@@ -343,6 +364,7 @@ class _BarisSesi extends StatelessWidget {
                     child: SizedBox.square(dimension: 12),
                   ),
                 ),
+                KeadaanSesi.besok ||
                 KeadaanSesi.terkunci ||
                 KeadaanSesi.belumAda => const KotakTanda(
                   tepi: BorderSide(color: Warna.garisPudar, width: 2),
@@ -361,7 +383,9 @@ class _BarisSesi extends StatelessWidget {
                     baris.judul,
                     style: Huruf.isi.copyWith(
                       color: Warna.latar,
-                      fontWeight: terbuka ? FontWeight.w600 : FontWeight.w400,
+                      fontWeight: ketuk == null
+                          ? FontWeight.w400
+                          : FontWeight.w600,
                     ),
                   ),
                 ),

@@ -77,22 +77,40 @@ class SoalLatihan extends SoalUlang {
 
   String get kata => latihan.kataSoal(nomor);
   String get nama => latihan.namaSoal(nomor);
+  Type get jenis => latihan.runtimeType;
+  bool get kepalaUngu => latihan.kepalaUnguSoal(nomor);
+
+  Widget tampilkan(Giliran giliran) => latihan.tampilkan(nomor, giliran);
+}
+
+/// Semua soal di [latihan] milik [pelajaran].
+Iterable<SoalLatihan> soalLatihan(
+  String pelajaran,
+  Iterable<Latihan> latihan,
+) sync* {
+  for (final l in latihan) {
+    for (final (nomor, soal) in l.idSoal.indexed) {
+      yield SoalLatihan(idUlangSoal(pelajaran, soal), l, nomor);
+    }
+  }
 }
 
 /// Semua kosakata dan soal latihan yang bisa diulang, dari berkas data.
 class BahanUlang {
-  BahanUlang(Materi materi, Iterable<Sesi> sesi)
-    : _pelajaran = materi.pelajaranKosakata,
-      _soal = {
-        for (final s in sesi)
-          for (final l in s.latihan)
-            for (final (nomor, soal) in l.idSoal.indexed)
-              idUlangSoal(s.idLatihan, soal): SoalLatihan(
-                idUlangSoal(s.idLatihan, soal),
-                l,
-                nomor,
-              ),
-      } {
+  /// [bank] adalah bank soal menurut id pelajarannya. Soalnya muncul di putaran
+  /// latihan, dan di sini setelah keliru.
+  BahanUlang(
+    Materi materi,
+    Iterable<Sesi> sesi, [
+    Map<String, List<Latihan>> bank = const {},
+  ]) : _pelajaran = materi.pelajaranKosakata,
+       _soal = {
+         for (final s in sesi)
+           for (final soal in soalLatihan(s.idLatihan, s.latihan))
+             soal.id: soal,
+         for (final MapEntry(:key, :value) in bank.entries)
+           for (final soal in soalLatihan(key, value)) soal.id: soal,
+       } {
     final ingat = {
       for (final s in sesi)
         for (final l in s.latihan.whereType<LatihanPasangArti>()) ...l.ingat,
@@ -209,15 +227,12 @@ class LatihanUlang extends Latihan {
   @override
   bool kepalaUnguSoal(int soal) => switch (this.soal[soal]) {
     SoalKata() => false,
-    SoalLatihan(:final latihan, :final nomor) => latihan.kepalaUnguSoal(nomor),
+    final SoalLatihan soal => soal.kepalaUngu,
   };
 
   @override
   Widget tampilkan(int soal, Giliran giliran) => switch (this.soal[soal]) {
-    SoalLatihan(:final latihan, :final nomor) => latihan.tampilkan(
-      nomor,
-      giliran,
-    ),
+    final SoalLatihan soal => soal.tampilkan(giliran),
     SoalKata(:final id, :final kata, :final pilihan, :final kunci) =>
       SoalBeruntun(
         judul: 'Masih ingat artinya?',

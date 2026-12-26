@@ -219,7 +219,7 @@ class _SoalTashrifState extends State<_SoalTashrif> {
       tinggiPanel: 226,
       panel: !_dijawab
           ? PetunjukPolos(
-              petunjuk,
+              giliran.petunjuk(petunjuk),
               tombol: Tombol(
                 'Periksa',
                 redup: 0.45,

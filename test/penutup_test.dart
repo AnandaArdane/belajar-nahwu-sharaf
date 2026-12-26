@@ -127,11 +127,15 @@ void main() {
     final tahap = j.tahap.first;
     final ujian = tahap.sesi.last;
     final sesudah = j.tahap[1].sesi.first;
-    final kemajuan = await Kemajuan.buka(null, () => DateTime(2026, 12, 23, 9));
+    var jam = DateTime(2026, 12, 22, 9);
+    final kemajuan = await Kemajuan.buka(null, () => jam);
     for (final s in tahap.sesi.take(tahap.sesi.length - 1)) {
       expect(j.keadaan(ujian, kemajuan), KeadaanSesi.terkunci);
       await kemajuan.catatLulus(s.sesi!.pelajaran.single.id);
     }
+    // Penutupnya punya hari sendiri.
+    expect(j.keadaan(ujian, kemajuan), KeadaanSesi.besok);
+    jam = DateTime(2026, 12, 23, 9);
     expect(j.keadaan(ujian, kemajuan), KeadaanSesi.sekarang);
     expect(j.keadaan(sesudah, kemajuan), KeadaanSesi.terkunci);
 
@@ -143,10 +147,11 @@ void main() {
           sumber: isi.sumber,
           ulang: isi.ulang,
           latihan: isi.latihan,
+          putaran: isi.putaran,
         ),
         kemajuan,
         await DaftarTanda.buka(),
-        jam: () => DateTime(2026, 12, 23, 9),
+        jam: () => jam,
       ),
     );
     expect(find.text('al-Fatihah ayat 1–3'), findsOneWidget);
@@ -212,14 +217,21 @@ void main() {
     await ketuk('Buka Tahap 2');
     expect(find.byType(LayarSesi), findsNothing);
     expect(find.byType(LayarBeranda), findsNothing);
-    expect(j.keadaan(sesudah, kemajuan), KeadaanSesi.sekarang);
+    expect(j.keadaan(sesudah, kemajuan), KeadaanSesi.besok);
     expect(find.text(sesudah.judul), findsOneWidget);
+    expect(find.text('Terbuka besok'), findsOneWidget);
+    jam = DateTime(2026, 12, 24, 9);
+    expect(j.keadaan(sesudah, kemajuan), KeadaanSesi.sekarang);
+    // Mengulang penutupnya tidak mengunci hari itu.
+    await kemajuan.catatLatihan('tahap-1', {});
+    expect(j.keadaan(sesudah, kemajuan), KeadaanSesi.sekarang);
   });
 
   test(
     'penutup Tahap 1 terbuka setelah semua pelajaran di berkasnya',
     () async {
-      final kemajuan = await Kemajuan.buka();
+      var jam = DateTime(2026, 12, 1);
+      final kemajuan = await Kemajuan.buka(null, () => jam);
       final [...pelajaran, ujian] = isi.jalur.tahap.first.sesi;
       expect(pelajaran, hasLength(10));
       for (final s in pelajaran) {
@@ -228,13 +240,15 @@ void main() {
         final id = s.sesi!.pelajaran.single.id;
         await kemajuan.catatLulus(id);
         await kemajuan.catatLatihan(id, const {});
+        jam = jam.add(const Duration(days: 1));
       }
       expect(isi.jalur.keadaan(ujian, kemajuan), KeadaanSesi.sekarang);
     },
   );
 
   test('belum terbuka selama pelajaran tahapnya belum lengkap', () async {
-    final kemajuan = await Kemajuan.buka();
+    var jam = DateTime(2026, 12, 1);
+    final kemajuan = await Kemajuan.buka(null, () => jam);
     final j = jalur(tanpa: {'1.7'});
     expect(j.keadaan(j.tahap.first.sesi.last, kemajuan), KeadaanSesi.belumAda);
     for (final s in j.tahap.first.sesi) {
@@ -242,6 +256,7 @@ void main() {
         await kemajuan.catatLulus(sesi.pelajaran.single.id);
       }
     }
+    jam = jam.add(const Duration(days: 1));
     // Tidak menghalangi tahap sesudahnya.
     expect(j.keadaan(j.tahap[1].sesi.first, kemajuan), KeadaanSesi.sekarang);
   });

@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../data/jadwal_ulang.dart';
 import '../data/kemajuan.dart';
 import '../data/menyala.dart';
 import '../data/pemuat.dart';
@@ -12,6 +13,7 @@ import 'beranda.dart';
 import 'jalur.dart';
 import 'latihan.dart';
 import 'pilih_latihan.dart';
+import 'putaran.dart';
 import 'sesi.dart';
 import 'sumber.dart';
 import 'ulang.dart';
@@ -62,18 +64,22 @@ class _LayarUtamaState extends State<LayarUtama> {
       kemajuan,
       isi.jalur.sesi.indexOf(sesi),
     );
+    // Dari hasil sesinya, layar berikutnya menggantikan layar sesi.
+    void lanjut(VoidCallback buka) {
+      _pilih(HalamanUtama.beranda);
+      Navigator.pop(context);
+      buka();
+    }
+
     Navigator.push(
       context,
       MaterialPageRoute<void>(
         builder: (context) => LayarSesi(
           sesi,
+          jalur: isi.jalur,
           surah: isi.surah,
           ulang: isi.ulang,
           ayat: ayat,
-          tahapLanjut: switch (sesi) {
-            Penutup(:final tahap) => isi.jalur.sesudah(tahap),
-            _ => null,
-          },
           kemajuan: kemajuan,
           tanda: widget.tanda,
           keluar: () => Navigator.pop(context),
@@ -82,10 +88,29 @@ class _LayarUtamaState extends State<LayarUtama> {
             _pilih(sesi is Penutup ? HalamanUtama.jalur : HalamanUtama.beranda);
             Navigator.pop(context);
           },
+          latihan: () => lanjut(_bukaPutaran),
+          mulaiUlang: () => lanjut(_bukaUlang),
         ),
       ),
     );
   }
+
+  void _bukaPutaran() => Navigator.push(
+    context,
+    MaterialPageRoute<void>(
+      builder: (context) => LayarPutaran(
+        widget.isi.putaran,
+        jalur: widget.isi.jalur,
+        ulang: widget.isi.ulang,
+        kemajuan: widget.kemajuan,
+        tanda: widget.tanda,
+        keluar: () {
+          _pilih(HalamanUtama.beranda);
+          Navigator.pop(context);
+        },
+      ),
+    ),
+  );
 
   void _bukaAyat(AyatMenyala ayat) => Navigator.push(
     context,
@@ -99,6 +124,13 @@ class _LayarUtamaState extends State<LayarUtama> {
     ),
   );
 
+  /// Masih ada sesi yang boleh dikerjakan hari ini.
+  bool get _adaSesiBaru {
+    final LayarUtama(:isi, :kemajuan) = widget;
+    return isi.jalur.besok(kemajuan) == null &&
+        !isi.jalur.sekarang(kemajuan).sudahSelesai(kemajuan);
+  }
+
   void _bukaUlang() => Navigator.push(
     context,
     MaterialPageRoute<void>(
@@ -107,9 +139,15 @@ class _LayarUtamaState extends State<LayarUtama> {
         kemajuan: widget.kemajuan,
         tanda: widget.tanda,
         keluar: () => Navigator.pop(context),
-        belajar: () {
-          _pilih(HalamanUtama.jalur);
+        belajar: _adaSesiBaru
+            ? () {
+                _pilih(HalamanUtama.jalur);
+                Navigator.pop(context);
+              }
+            : null,
+        latihan: () {
           Navigator.pop(context);
+          _bukaPutaran();
         },
       ),
     ),
@@ -123,6 +161,8 @@ class _LayarUtamaState extends State<LayarUtama> {
         tandai: Penanda(widget.tanda, AsalSoal.latihan(bahan.sesi.idLatihan)),
         keluar: () => Navigator.pop(context),
         teksAkhir: 'Selesai',
+        dijawab: (id, {required benar}) =>
+            widget.kemajuan.catatMuncul(idUlangSoal(bahan.sesi.idLatihan, id)),
         selesai: (keliru) {
           widget.kemajuan.catatLatihanBebas(
             bahan.sesi.idLatihan,
@@ -153,12 +193,14 @@ class _LayarUtamaState extends State<LayarUtama> {
         hariIni: jam(),
         buka: _buka,
         bukaUlang: _bukaUlang,
+        latihan: _bukaPutaran,
         bukaAyat: _bukaAyat,
       ),
       HalamanUtama.jalur: () => LayarJalur(
         isi.jalur,
         kemajuan: kemajuan,
         buka: _buka,
+        latihan: _bukaPutaran,
         sumber: _bukaSumber,
       ),
       HalamanUtama.latihan: () =>
