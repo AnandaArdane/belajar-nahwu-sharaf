@@ -1,6 +1,6 @@
 # Sesi belajar
 
-Satu sesi adalah satu pelajaran atau lebih yang dikerjakan sekali jalan, lalu ditutup latihannya. Urutannya halaman awal, penjelasan, dan cek paham setiap pelajaran, ringkasan kalau ada, latihan, lalu hasilnya.
+Satu sesi adalah satu pelajaran atau lebih yang dikerjakan sekali jalan, lalu ditutup latihannya. Urutannya halaman awal, penjelasan, dan cek paham setiap pelajaran, ringkasan kalau ada, latihan, [satu ayat](beranda.md#bagian-ayat), lalu hasilnya.
 
 | Berkas | Isi |
 | --- | --- |

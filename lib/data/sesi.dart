@@ -21,6 +21,8 @@ class Sesi {
 
   Ringkasan? get ringkasan => pelajaran.last.ringkasan;
 
+  bool memuat(String id) => pelajaran.any((p) => p.id == id);
+
   /// Hasil latihan disimpan dengan id ini.
   String get idLatihan => pelajaran.last.id;
 

@@ -6,7 +6,7 @@ import { bacaBerkas, susun, susunBerkas } from './susun.mjs';
 
 const r = bacaRujukan();
 const { potongan } = bacaTabel();
-const [{ kata }] = susun(r, potongan).surah;
+const [{ kata, arti }] = susun(r, potongan).surah;
 const pelajaran = (lokasi, daftar = kata) => {
   const k = daftar.find((x) => x.lokasi === lokasi);
   return `${k.pelajaran} ${k.dasar}`;
@@ -34,7 +34,24 @@ test('atau setelah tandanya diajarkan', () => {
 });
 
 test('kosakata baru menyalakan katanya lebih awal', () => {
-  const kosakata = new Map(r.kosakata).set('malik', { id: 'malik', ar: 'مَٰلِك', pelajaran: '2.1', arti: [] });
+  const kosakata = new Map(r.kosakata).set('malik', { id: 'malik', ar: 'مَٰلِك', pelajaran: '2.1', arti: [{ arti: 'yang menguasai', lokasi: '1:4:1' }] });
   const [baru] = susun({ ...r, kosakata }, potongan).surah;
   assert.equal(pelajaran('1:4:1', baru.kata), '2.1 arti');
+});
+
+test('keterangan kata menyebut arti atau jenisnya', () => {
+  const isi = (lokasi) => kata.find((k) => k.lokasi === lokasi).isi;
+  assert.equal(isi('1:7:8'), 'Artinya “dan tidak”.');
+  assert.equal(isi('1:2:2'), 'Artinya “bagi Allah”.');
+  assert.equal(isi('1:7:6'), 'Isim, karena diawali ال.');
+  assert.equal(isi('1:6:1'), "Fi'il, atau kata kerja.");
+  assert.equal(isi('1:4:1'), 'Isim.');
+  // Fi'il baru diajarkan di 3.1, jadi belum disebut di 2.9.
+  assert.equal(isi('1:5:2'), 'Ada di contoh pelajaran ini.');
+});
+
+test('arti setiap ayat ikut tanpa nomor catatan kaki', () => {
+  assert.deepEqual(Object.keys(arti), ['1', '2', '3', '4', '5', '6', '7']);
+  assert.equal(arti[2], 'Segala puji bagi Allah, Tuhan semesta alam.');
+  assert.ok(Object.values(arti).every((a) => !a.includes('[')));
 });

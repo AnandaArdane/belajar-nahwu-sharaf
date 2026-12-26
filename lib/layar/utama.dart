@@ -1,11 +1,13 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../data/kemajuan.dart';
+import '../data/menyala.dart';
 import '../data/pemuat.dart';
 import '../data/pilihan_latihan.dart';
 import '../data/sesi.dart';
 import '../data/tanda.dart';
 import '../komponen/menu_utama.dart';
+import 'ayat.dart';
 import 'beranda.dart';
 import 'jalur.dart';
 import 'latihan.dart';
@@ -52,25 +54,47 @@ class _LayarUtamaState extends State<LayarUtama> {
 
   void _pilih(HalamanUtama halaman) => setState(() => _halaman = halaman);
 
-  void _buka(Sesi sesi) => Navigator.push(
+  void _buka(Sesi sesi) {
+    final LayarUtama(:isi, :kemajuan) = widget;
+    // Ditentukan sebelum sesinya mulai, jadi tidak berganti di tengahnya.
+    final ayat = isi.surah.ayatUntuk(
+      sesi,
+      kemajuan,
+      isi.jalur.sesi.indexOf(sesi),
+    );
+    Navigator.push(
+      context,
+      MaterialPageRoute<void>(
+        builder: (context) => LayarSesi(
+          sesi,
+          surah: isi.surah,
+          ulang: isi.ulang,
+          ayat: ayat,
+          tahapLanjut: switch (sesi) {
+            Penutup(:final tahap) => isi.jalur.sesudah(tahap),
+            _ => null,
+          },
+          kemajuan: kemajuan,
+          tanda: widget.tanda,
+          keluar: () => Navigator.pop(context),
+          selesai: () {
+            // Tahap berikutnya dibuka dari jalur.
+            _pilih(sesi is Penutup ? HalamanUtama.jalur : HalamanUtama.beranda);
+            Navigator.pop(context);
+          },
+        ),
+      ),
+    );
+  }
+
+  void _bukaAyat(AyatMenyala ayat) => Navigator.push(
     context,
     MaterialPageRoute<void>(
-      builder: (context) => LayarSesi(
-        sesi,
-        surah: widget.isi.surah,
-        ulang: widget.isi.ulang,
-        tahapLanjut: switch (sesi) {
-          Penutup(:final tahap) => widget.isi.jalur.sesudah(tahap),
-          _ => null,
-        },
+      builder: (context) => LayarAyat(
+        ayat,
         kemajuan: widget.kemajuan,
-        tanda: widget.tanda,
         keluar: () => Navigator.pop(context),
-        selesai: () {
-          // Tahap berikutnya dibuka dari jalur.
-          _pilih(sesi is Penutup ? HalamanUtama.jalur : HalamanUtama.beranda);
-          Navigator.pop(context);
-        },
+        selesai: () => Navigator.pop(context),
       ),
     ),
   );
@@ -129,6 +153,7 @@ class _LayarUtamaState extends State<LayarUtama> {
         hariIni: jam(),
         buka: _buka,
         bukaUlang: _bukaUlang,
+        bukaAyat: _bukaAyat,
       ),
       HalamanUtama.jalur: () => LayarJalur(
         isi.jalur,

@@ -161,6 +161,12 @@ class Jalur {
     orElse: () => sesi.last,
   );
 
+  /// Tahap pelajaran [id], juga kalau berkasnya belum ada.
+  TahapJalur tahapDari(String id) {
+    final nomor = int.parse(id.split('.').first);
+    return tahap.firstWhere((t) => t.nomor == nomor);
+  }
+
   /// Nomor tahap sesudah [tahap]. Kosong kalau itu yang terakhir.
   int? sesudah(int tahap) =>
       this.tahap.skipWhile((t) => t.nomor != tahap).elementAtOrNull(1)?.nomor;

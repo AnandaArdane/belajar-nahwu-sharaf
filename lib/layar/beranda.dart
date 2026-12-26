@@ -22,6 +22,7 @@ class LayarBeranda extends StatelessWidget {
     required this.hariIni,
     required this.buka,
     required this.bukaUlang,
+    required this.bukaAyat,
   });
 
   final Isi isi;
@@ -29,6 +30,7 @@ class LayarBeranda extends StatelessWidget {
   final DateTime hariIni;
   final ValueChanged<Sesi> buka;
   final VoidCallback bukaUlang;
+  final ValueChanged<AyatMenyala> bukaAyat;
 
   @override
   Widget build(BuildContext context) {
@@ -38,7 +40,12 @@ class LayarBeranda extends StatelessWidget {
       kata: surah.kata,
       menyala: surah.menyala(kemajuan),
       sesi: _sesi(),
-      pekan: PekanIni(hariIni: hariIni, belajar: kemajuan.belajarPada),
+      pekan: PekanIni(
+        hariIni: hariIni,
+        belajar: kemajuan.belajarPada,
+        libur: kemajuan.liburPada,
+        gantiLibur: kemajuan.gantiLibur,
+      ),
     );
   }
 
@@ -56,13 +63,13 @@ class LayarBeranda extends StatelessWidget {
     final selesai = sesi.sudahSelesai(kemajuan);
     final mengulang = selesai && tempo.isNotEmpty;
     final mulai = sesi.pelajaran.any((p) => kemajuan.sudahLulus(p.id));
+    final ayat = isi.surah.ayatUntuk(sesi, kemajuan, jalur.sesi.indexOf(sesi));
     return SesiHariIni(
       keterangan: mengulang
           ? 'sekitar ${BahanUlang.menit(tempo.length)} menit'
           : selesai
           ? 'Selesai'
           : 'sekitar ${sesi.menit} menit',
-      // Ayat menyusul setelah layarnya ada.
       bagian: [
         if (sesi is Penutup)
           BagianSesi('Penutup', sesi.judul, menyala: true)
@@ -87,6 +94,13 @@ class LayarBeranda extends StatelessWidget {
                 : ulang.jumlah(tempo),
             menyala: mengulang,
             ketuk: bukaUlang,
+          ),
+        if (ayat != null)
+          BagianSesi(
+            'Ayat',
+            '${ayat.surah} ${ayat.nomor}',
+            menyala: selesai,
+            ketuk: () => bukaAyat(ayat),
           ),
       ],
       tombol: mengulang
