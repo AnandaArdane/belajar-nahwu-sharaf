@@ -49,18 +49,117 @@
       "judul": "Apa arti yang menyala?",
       "benar": "{kata} berarti {kunci}.",
       "ayat": [
+        {"lokasi": "2:233:1-5", "kata": ["وَٱلْوَٰلِدَٰتُ", "يُرْضِعْنَ", "أَوْلَـٰدَهُنَّ", "حَوْلَيْنِ", "كَامِلَيْنِ ۖ"]},
+        {"lokasi": "4:2:1-3", "kata": ["وَءَاتُوا۟", "ٱلْيَتَـٰمَىٰٓ", "أَمْوَٰلَهُمْ ۖ"]},
+        {"lokasi": "4:11:1-4", "kata": ["يُوصِيكُمُ", "ٱللَّهُ", "فِىٓ", "أَوْلَـٰدِكُمْ ۖ"]},
+        {"lokasi": "7:43:24-28", "kata": ["لَقَدْ", "جَآءَتْ", "رُسُلُ", "رَبِّنَا", "بِٱلْحَقِّ ۖ"]},
+        {"lokasi": "7:89:26-33", "kata": ["وَسِعَ", "رَبُّنَا", "كُلَّ", "شَىْءٍ", "عِلْمًا ۚ", "عَلَى", "ٱللَّهِ", "تَوَكَّلْنَا ۚ"]},
+        {"lokasi": "9:55:1-5", "kata": ["فَلَا", "تُعْجِبْكَ", "أَمْوَٰلُهُمْ", "وَلَآ", "أَوْلَـٰدُهُمْ ۚ"]},
+        {"lokasi": "9:85:1-4", "kata": ["وَلَا", "تُعْجِبْكَ", "أَمْوَٰلُهُمْ", "وَأَوْلَـٰدُهُمْ ۚ"]},
         {"lokasi": "16:74:5-10", "kata": ["إِنَّ", "ٱللَّهَ", "يَعْلَمُ", "وَأَنتُمْ", "لَا", "تَعْلَمُونَ"]},
         {"lokasi": "16:91:16-20", "kata": ["إِنَّ", "ٱللَّهَ", "يَعْلَمُ", "مَا", "تَفْعَلُونَ"]},
+        {"lokasi": "17:31:1-5", "kata": ["وَلَا", "تَقْتُلُوٓا۟", "أَوْلَـٰدَكُمْ", "خَشْيَةَ", "إِمْلَـٰقٍ ۖ"]},
+        {"lokasi": "20:50", "kata": ["قَالَ", "رَبُّنَا", "ٱلَّذِىٓ", "أَعْطَىٰ", "كُلَّ", "شَىْءٍ", "خَلْقَهُۥ", "ثُمَّ", "هَدَىٰ"]},
         {"lokasi": "21:112:5-10", "kata": ["وَرَبُّنَا", "ٱلرَّحْمَـٰنُ", "ٱلْمُسْتَعَانُ", "عَلَىٰ", "مَا", "تَصِفُونَ"]},
         {"lokasi": "24:19:16-20", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "وَأَنتُمْ", "لَا", "تَعْلَمُونَ"]},
         {"lokasi": "24:29:12-17", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "مَا", "تُبْدُونَ", "وَمَا", "تَكْتُمُونَ"]},
+        {"lokasi": "26:50", "kata": ["قَالُوا۟", "لَا", "ضَيْرَ ۖ", "إِنَّآ", "إِلَىٰ", "رَبِّنَا", "مُنقَلِبُونَ"]},
         {"lokasi": "28:69", "kata": ["وَرَبُّكَ", "يَعْلَمُ", "مَا", "تُكِنُّ", "صُدُورُهُمْ", "وَمَا", "يُعْلِنُونَ"]},
         {"lokasi": "29:45:18-21", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "مَا", "تَصْنَعُونَ"]},
         {"lokasi": "33:4:23-28", "kata": ["وَٱللَّهُ", "يَقُولُ", "ٱلْحَقَّ", "وَهُوَ", "يَهْدِى", "ٱلسَّبِيلَ"]},
         {"lokasi": "47:19:11-14", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "مُتَقَلَّبَكُمْ", "وَمَثْوَىٰكُمْ"]},
-        {"lokasi": "47:30:10-12", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "أَعْمَـٰلَكُمْ"]}
+        {"lokasi": "47:30:10-12", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "أَعْمَـٰلَكُمْ"]},
+        {"lokasi": "58:17:1-9", "kata": ["لَّن", "تُغْنِىَ", "عَنْهُمْ", "أَمْوَٰلُهُمْ", "وَلَآ", "أَوْلَـٰدُهُم", "مِّنَ", "ٱللَّهِ", "شَيْـًٔا ۚ"]},
+        {"lokasi": "60:3:1-5", "kata": ["لَن", "تَنفَعَكُمْ", "أَرْحَامُكُمْ", "وَلَآ", "أَوْلَـٰدُكُمْ ۚ"]},
+        {"lokasi": "64:15:1-4", "kata": ["إِنَّمَآ", "أَمْوَٰلُكُمْ", "وَأَوْلَـٰدُكُمْ", "فِتْنَةٌ ۚ"]},
+        {"lokasi": "68:29", "kata": ["قَالُوا۟", "سُبْحَـٰنَ", "رَبِّنَآ", "إِنَّا", "كُنَّا", "ظَـٰلِمِينَ"]},
+        {"lokasi": "72:3", "kata": ["وَأَنَّهُۥ", "تَعَـٰلَىٰ", "جَدُّ", "رَبِّنَا", "مَا", "ٱتَّخَذَ", "صَـٰحِبَةً", "وَلَا", "وَلَدًا"]}
       ],
       "soal": [
+        {
+          "id": "bank-2-233-3",
+          "nyala": "2:233:3",
+          "pilihan": [
+            {"teks": "anak-anaknya", "dari": ["awlad"], "kutipan": "Para ibu hendaklah menyusukan anak-anaknya"},
+            {"teks": "kitabnya", "dari": ["kitab"]},
+            {"teks": "ilmunya", "dari": ["ilm"]},
+            {"teks": "hatinya", "dari": ["qalb"]}
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Para ibu hendaklah menyusukan anak-anaknya”."
+        },
+        {
+          "id": "bank-4-2-3",
+          "nyala": "4:2:3",
+          "pilihan": [
+            {"teks": "ilmu mereka", "dari": ["ilm"]},
+            {"teks": "anak-anak mereka", "dari": ["awlad"]},
+            {"teks": "harta mereka", "dari": ["amwal"], "kutipan": "harta mereka"},
+            {"teks": "hati mereka", "dari": ["qalb"]}
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “harta mereka”."
+        },
+        {
+          "id": "bank-4-11-4",
+          "nyala": "4:11:4",
+          "pilihan": [
+            {"teks": "ilmumu", "dari": ["ilm"]},
+            {"teks": "hatimu", "dari": ["qalb"]},
+            {"teks": "anak-anakmu", "dari": ["awlad"], "kutipan": "anak-anakmu"},
+            {"teks": "kitabmu", "dari": ["kitab"]}
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “anak-anakmu”."
+        },
+        {
+          "id": "bank-7-43-27",
+          "nyala": "7:43:27",
+          "pilihan": [
+            {"teks": "harta kami", "dari": ["amwal"]},
+            "rabbuka",
+            {"teks": "Tuhan kami", "dari": ["rabbuna"], "kutipan": "telah datang rasul-rasul Tuhan kami"},
+            "muhammad"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “telah datang rasul-rasul Tuhan kami”."
+        },
+        {
+          "id": "bank-7-89-27",
+          "nyala": "7:89:27",
+          "pilihan": [
+            "insan",
+            {"teks": "Tuhan kami", "dari": ["rabbuna"], "kutipan": "Pengetahuan Tuhan kami meliputi segala sesuatu"},
+            {"teks": "anak-anak kami", "dari": ["awlad"]},
+            "rabbuka"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Pengetahuan Tuhan kami meliputi segala sesuatu”."
+        },
+        {
+          "id": "bank-9-55-3",
+          "nyala": "9:55:3",
+          "pilihan": [
+            {"teks": "ilmu mereka", "dari": ["ilm"]},
+            {"teks": "kitab mereka", "dari": ["kitab"]},
+            {"teks": "harta mereka", "dari": ["amwal"], "kutipan": "janganlah harta benda dan anak-anak mereka"},
+            {"teks": "hati mereka", "dari": ["qalb"]}
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “janganlah harta benda dan anak-anak mereka”."
+        },
+        {
+          "id": "bank-9-85-4",
+          "nyala": "9:85:4",
+          "pilihan": [
+            {"teks": "dari anak-anak mereka", "dari": ["min", "awlad"]},
+            {"teks": "dan harta mereka", "dari": ["wa", "amwal"]},
+            {"teks": "dan anak-anak mereka", "dari": ["wa", "awlad"], "kutipan": "harta benda dan anak-anak mereka"},
+            {"teks": "bagi anak-anak mereka", "dari": ["li", "awlad"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “harta benda dan anak-anak mereka”."
+        },
         {
           "id": "bank-16-74-6-7",
           "nyala": "16:74:6-7",
@@ -84,6 +183,30 @@
           ],
           "jawab": 2,
           "alasan": "Di terjemahannya: “Sesungguhnya Allah mengetahui apa yang kamu perbuat”."
+        },
+        {
+          "id": "bank-17-31-3",
+          "nyala": "17:31:3",
+          "pilihan": [
+            {"teks": "kitabmu", "dari": ["kitab"]},
+            {"teks": "anak-anakmu", "dari": ["awlad"], "kutipan": "janganlah kamu membunuh anak-anakmu"},
+            {"teks": "hatimu", "dari": ["qalb"]},
+            {"teks": "hartamu", "dari": ["amwal"]}
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “janganlah kamu membunuh anak-anakmu”."
+        },
+        {
+          "id": "bank-20-50-2",
+          "nyala": "20:50:2",
+          "pilihan": [
+            {"teks": "Tuhan kami", "dari": ["rabbuna"], "kutipan": "Tuhan kami ialah (Tuhan) yang telah memberikan"},
+            "muhammad",
+            {"teks": "harta kami", "dari": ["amwal"]},
+            "rabbuka"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Tuhan kami ialah (Tuhan) yang telah memberikan”."
         },
         {
           "id": "bank-21-112-5",
@@ -120,6 +243,18 @@
           ],
           "jawab": 2,
           "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan Allah mengetahui apa yang kamu nyatakan”."
+        },
+        {
+          "id": "bank-26-50-6",
+          "nyala": "26:50:6",
+          "pilihan": [
+            "rabbuka",
+            {"teks": "Tuhan kami", "dari": ["rabbuna"], "kutipan": "kami akan kembali kepada Tuhan kami"},
+            {"teks": "anak-anak kami", "dari": ["awlad"]},
+            "ard"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “kami akan kembali kepada Tuhan kami”."
         },
         {
           "id": "bank-28-69-1-2",
@@ -180,6 +315,78 @@
           ],
           "jawab": 1,
           "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “kiasan-kiasan perkataan mereka dan Allah mengetahui perbuatan-perbuatan kamu”."
+        },
+        {
+          "id": "bank-58-17-6",
+          "nyala": "58:17:6",
+          "pilihan": [
+            {"teks": "harta mereka", "dari": ["amwal"]},
+            {"teks": "hati mereka", "dari": ["qalb"]},
+            {"teks": "ilmu mereka", "dari": ["ilm"]},
+            {"teks": "anak-anak mereka", "dari": ["awlad"], "kutipan": "Harta benda dan anak-anak mereka tiada berguna"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Harta benda dan anak-anak mereka tiada berguna”."
+        },
+        {
+          "id": "bank-60-3-5",
+          "nyala": "60:3:5",
+          "pilihan": [
+            {"teks": "kitabmu", "dari": ["kitab"]},
+            {"teks": "ilmumu", "dari": ["ilm"]},
+            {"teks": "hartamu", "dari": ["amwal"]},
+            {"teks": "anak-anakmu", "dari": ["awlad"], "kutipan": "Karib kerabat dan anak-anakmu"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Karib kerabat dan anak-anakmu”."
+        },
+        {
+          "id": "bank-64-15-2",
+          "nyala": "64:15:2",
+          "pilihan": [
+            {"teks": "hartamu", "dari": ["amwal"], "kutipan": "hartamu dan anak-anakmu"},
+            {"teks": "kitabmu", "dari": ["kitab"]},
+            {"teks": "anak-anakmu", "dari": ["awlad"]},
+            {"teks": "ilmumu", "dari": ["ilm"]}
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “hartamu dan anak-anakmu”."
+        },
+        {
+          "id": "bank-64-15-3",
+          "nyala": "64:15:3",
+          "pilihan": [
+            {"teks": "kepada anak-anakmu", "dari": ["ila", "awlad"]},
+            {"teks": "dan hartamu", "dari": ["wa", "amwal"]},
+            {"teks": "dari anak-anakmu", "dari": ["min", "awlad"]},
+            {"teks": "dan anak-anakmu", "dari": ["wa", "awlad"], "kutipan": "hartamu dan anak-anakmu"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “hartamu dan anak-anakmu”."
+        },
+        {
+          "id": "bank-68-29-3",
+          "nyala": "68:29:3",
+          "pilihan": [
+            "muhammad",
+            {"teks": "harta kami", "dari": ["amwal"]},
+            {"teks": "Tuhan kami", "dari": ["rabbuna"], "kutipan": "Maha Suci Tuhan kami"},
+            "rabbuka"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Maha Suci Tuhan kami”."
+        },
+        {
+          "id": "bank-72-3-4",
+          "nyala": "72:3:4",
+          "pilihan": [
+            {"teks": "Tuhan kami", "dari": ["rabbuna"], "kutipan": "Maha Tinggi kebesaran Tuhan kami"},
+            "rabbuka",
+            {"teks": "anak-anak kami", "dari": ["awlad"]},
+            "insan"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Maha Tinggi kebesaran Tuhan kami”."
         }
       ]
     }

@@ -209,6 +209,8 @@ class _SoalBuruState extends State<_SoalBuru> {
   Widget build(BuildContext context) {
     final _SoalBuru(:judul, :gaya, :soal, :giliran) = widget;
     final beres = _beres;
+    final huruf =
+        HurufArab.untukFrasa(soal.kata.map((k) => k.teks)) ?? gaya.huruf;
     final akhir = giliran.teksAkhir;
     return KerangkaPanel(
       judul: judul,
@@ -227,6 +229,7 @@ class _SoalBuruState extends State<_SoalBuru> {
               _Kata(
                 kata.teks,
                 gaya: gaya,
+                huruf: huruf,
                 hasil: _diketuk.contains(i) ? kata.sasaran : null,
                 ketuk: beres ? null : () => _ketuk(i),
               ),
@@ -292,12 +295,14 @@ class _Kata extends StatelessWidget {
   const _Kata(
     this.teks, {
     required this.gaya,
+    required this.huruf,
     required this.hasil,
     required this.ketuk,
   });
 
   final String teks;
   final _GayaBuru gaya;
+  final HurufArab huruf;
 
   /// Kosong kalau belum diketuk.
   final bool? hasil;
@@ -343,7 +348,7 @@ class _Kata extends StatelessWidget {
                       tinggi: 1,
                       tebal: gaya.tebal,
                       warna: tulisan,
-                      huruf: gaya.huruf,
+                      huruf: huruf,
                     ),
                   ),
                 ),

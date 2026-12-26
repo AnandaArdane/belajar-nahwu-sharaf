@@ -10,6 +10,7 @@ Perbedaan yang disengaja antara aplikasi dan desain.
 | Cek paham, penjelasan yang keliru, misalnya "Di awal نَعْبُدُ tidak ada ال." disusul "ٱلْحَمْدُ diawali ال" | Dua kata Arab yang hanya dipisah titik bertukar tempat, jadi kalimatnya terbaca salah | `Kalimat` menjaga urutannya. Ini berlaku di semua layar yang memakainya |
 | CekFiil dan CekHuruf, pilihan ٱلْقَلَمِ | Bentuk ini tidak pernah berdiri sendiri di al-Quran, selalu didahului و atau ب | Contoh uji memakai ٱلْبَيْتِ. Soalnya tidak tergambar di papan, jadi tidak ada beda di gambar |
 | Buru dan JawabBuru | Nama surah ditulis Al-Fatihah, sedangkan papan lain memakai al-Fatihah | Memakai al-Fatihah dari `data/materi/surah.json` |
+| Sumber | Font untuk tanda baca al-Quran belum tercantum, karena dipilih setelah papannya dibuat | Ada baris untuk Noto Sans Arabic. Papannya tetap dicocokkan tanpa baris itu |
 | Main dan Jalur, menu bawah | Kosakata membuka layar yang belum dibuat | Menu hanya menampilkan halaman yang sudah ada. Gambar acuannya tetap dicocokkan dengan keempatnya |
 | Main dan Selesai | Kata yang menyala berurutan dari awal surah, padahal pelajarannya tidak berurutan seperti itu | Kata menyala menurut pelajaran yang lulus, lihat `docs/beranda.md` |
 | Jalur | Sesi yang sudah selesai tidak bisa dibuka lagi | Bisa diketuk untuk mengulang. Tampilannya sama |
