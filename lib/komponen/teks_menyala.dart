@@ -33,12 +33,14 @@ class TeksMenyala extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final huruf = HurufArab.untukFrasa(kata);
     TextSpan tulisan(String teks, double tinggi, Color warna) => susunTeksArab(
       [PotonganArab(teks)],
       ukuran: ukuran,
       tinggi: tinggi,
       tebal: tebal,
       warna: warna,
+      huruf: huruf,
     );
     return Text.rich(
       TextSpan(

@@ -6,6 +6,7 @@
     {"isi": "Kedudukan i'rab", "nama": "Quranic Treebank", "lisensi": "MIT", "tautan": "https://github.com/NoorBayan/Quranic", "berkas": ["data/sumber/quranic-treebank"]},
     {"isi": "Arti ayat", "nama": "QuranEnc, terjemah Kompleks King Fahd", "lisensi": "versi 1.0.1", "tautan": "https://quranenc.com", "berkas": ["data/sumber/quranenc"]},
     {"isi": "Huruf", "nama": "Readex Pro dan Baloo Bhaijaan 2", "lisensi": "OFL 1.1", "tautan": "https://fonts.google.com", "berkas": ["aset/font/ReadexPro.ttf", "aset/font/BalooBhaijaan2.ttf"]},
+    {"isi": "Huruf untuk tanda baca al-Quran", "nama": "Noto Sans Arabic", "lisensi": "OFL 1.1", "tautan": "https://fonts.google.com/noto/specimen/Noto+Sans+Arabic", "berkas": ["aset/font/NotoSansArabic.ttf"]},
     {"isi": "Kode aplikasi", "nama": "Terbuka untuk umum di GitHub", "lisensi": "GPL 3.0", "tautan": "https://github.com/AnandaArdane/belajar-nahwu-sharaf", "berkas": ["LICENSE"]}
   ]
 }

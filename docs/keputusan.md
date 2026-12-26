@@ -11,6 +11,7 @@
 | Istilah | Istilah di penjelasan bisa diketuk untuk melihat ringkasan dan contohnya |
 | Layar tanda isim | "Ketuk bagian katanya" |
 | Font | Readex Pro. Kata yang bertanwin dhammah memakai Baloo Bhaijaan 2 di desain |
+| Font tanda baca al-Quran | Noto Sans Arabic untuk seluruh frasa atau ayat yang memuat tanda U+06D6 sampai U+06ED, termasuk tanda waqaf |
 | Cek paham | Dua jawaban benar berturut-turut membuka bagian berikutnya. Ada "Saya belum yakin" dan "Baca lagi", tidak ada tombol lewati |
 | Tampilan | Pixel perfect terhadap desain, kecuali bug di desainnya |
 | Isi | Terpisah dari kode, supaya data mudah ditambah |
@@ -21,5 +22,4 @@
 ## Belum diputuskan
 
 - Isi versi pertama. Pegangan sementara: Tahap 1–7. Bisa dikurangi menjadi Tahap 1–4 setelah uji coba.
-- Font untuk ayat utuh yang memuat tanda waqaf. Usulan desain: Scheherazade New.
 - Siapa ahli yang memeriksa penjelasan kaidah sebelum rilis.
