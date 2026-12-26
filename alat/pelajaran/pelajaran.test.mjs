@@ -320,10 +320,17 @@ test('pilihan latihan dicocokkan dengan latihan di pelajaran', () => {
   assert.match(ubah((l) => { l[1].cari = 'huruf'; }), /buru di 2\.3 harus masuk satu pilihan/);
   assert.match(ubah((l) => { delete l[0].kartu; }), /harus punya kartu/);
   assert.match(ubah((l) => { l[0].tahap = 3; }), /tahapnya harus 2/);
-  assert.match(ubah((l) => { l[0].kartu.kata.teks = 'ٱلْبَيْتُ'; }), /tidak sama dengan 106:3:4/);
+  assert.match(ubah((l) => { l[0].kartu.kata[0].teks = 'ٱلْبَيْتُ'; }), /tidak sama dengan 106:3:4/);
   assert.match(ubah((l) => { l[0].kartu.gaya = 'hijau'; }), /hijau tidak dikenal/);
-  // Dipakai lebih dulu dari jenis yang belum punya kartu.
-  assert.match(ubah((_, x) => { x.push({ jenis: 'tashrif' }); }), /Mesin tashrif: sudah dipakai di 2\.3/);
+  assert.match(ubah((l) => { delete l[0].kartu.kata[0].tandai; }), /yang ditandai belum diisi/);
+  assert.match(ubah((l) => { l.find((p) => p.kartu.gaya === 'pasangan').kartu.kata.pop(); }), /harus berupa daftar berisi 2/);
+  assert.match(ubah((l) => { l.find((p) => p.jenis === 'akar').kartu.kata[0].tandai = [0, 1, 2]; }), /harus huruf akarnya, ع ل م/);
+  // Dipakai lebih dulu dari tahapnya.
+  assert.match(ubah((_, x) => { x.push({ jenis: 'tashrif' }); }), /Mesin tashrif: tahapnya harus 2/);
+  assert.match(
+    ubah((l, x) => { delete l.find((p) => p.jenis === 'tashrif').kartu; x.push({ jenis: 'tashrif' }); }),
+    /Mesin tashrif: sudah dipakai di 2\.3/,
+  );
 });
 
 test('kunci kata perbuatan di 1.5 cocok dengan jenis katanya di data', () => {

@@ -1,6 +1,7 @@
 // Memeriksa data/materi, data/pelajaran, data/penutup, dan contoh di kurikulum.
 // Formatnya dijelaskan di data/pelajaran/README.md.
 import { fileURLToPath } from 'node:url';
+import { hurufKata } from './akar.mjs';
 import { BATAS, FORMAT, Konteks } from './konteks.mjs';
 import { bacaFolder, bacaRujukan, kataDi, rapikanIstilah } from './rujukan.mjs';
 import { CEK, DITANYA, LATIHAN, periksaBabak } from './soal.mjs';
@@ -213,6 +214,36 @@ export function periksaJalur(j, pelajaran, r) {
 /** Jenis latihan pelajaran yang sengaja tidak ada di layar “Mau latihan apa?”, karena tidak ada di desainnya. */
 const TANPA_PILIHAN = ['arti-ayat'];
 
+/** Banyaknya kata di setiap gaya kartu, dan apakah bagiannya harus ditandai. Sama dengan `GayaPilihan`. */
+const GAYA = {
+  tanda: { kata: 1, tandai: true },
+  isim: { kata: 1, tandai: true },
+  fiil: { kata: 1, tandai: true },
+  huruf: { kata: 1, tandai: true },
+  bentuk: { kata: 1, tandai: true },
+  jenis: { kata: 0 },
+  pasangan: { kata: 2 },
+  harakat: { kata: 1, tandai: true },
+  akar: { kata: 1, tandai: true },
+  kata: { kata: 1 },
+};
+
+function periksaKartu(c, kartu, di) {
+  if (!c.bidang(kartu, di, ['gaya', 'kata'])) return;
+  if (!Object.hasOwn(GAYA, kartu.gaya)) return c.catat(`${di}.gaya`, `${kartu.gaya} tidak dikenal`);
+  const gaya = GAYA[kartu.gaya];
+  if (!c.daftar(kartu.kata, `${di}.kata`, gaya.kata, gaya.kata)) return;
+  kartu.kata.forEach((k, i) => {
+    const d = `${di}.kata[${i}]`;
+    const kata = c.kata(k, d, { maks: BATAS.arabDaftar });
+    if (gaya.tandai && !k?.tandai) c.catat(d, 'bagian yang ditandai belum diisi');
+    else if (kartu.gaya === 'akar' && kata) {
+      const huruf = k.tandai.map((n) => hurufKata(k.bagian?.[n] ?? '').join('')).join(' ');
+      if (kata.length !== 1 || huruf !== kata[0].akar) c.catat(d, `yang ditandai harus huruf akarnya, ${kata[0].akar}`);
+    }
+  });
+}
+
 /**
  * Pilihan di layar “Mau latihan apa?”. Setiap latihan di pelajaran harus masuk tepat satu pilihan yang sudah
  * punya kartu, dan tahapnya harus tahap pertama yang memuatnya.
@@ -230,10 +261,7 @@ export function periksaPilihan(l, pelajaran, r) {
       c.teks(p.isi, `${di}.isi`, { maks: BATAS.jalur });
       if (p.jenis !== undefined && (typeof p.jenis !== 'string' || !p.jenis)) c.catat(`${di}.jenis`, 'salah tulis');
       if (p.cari !== undefined && (p.jenis !== 'buru' || !WARNA.includes(p.cari))) c.catat(`${di}.cari`, `${p.cari} tidak dikenal`);
-      if (p.kartu === undefined) return;
-      if (!c.bidang(p.kartu, `${di}.kartu`, ['gaya', 'kata'])) return;
-      if (!['biru', 'kuning', 'ungu'].includes(p.kartu.gaya)) c.catat(`${di}.kartu.gaya`, `${p.kartu.gaya} tidak dikenal`);
-      c.kata(p.kartu.kata, `${di}.kartu.kata`, { maks: BATAS.arabDaftar });
+      if (p.kartu !== undefined) periksaKartu(c, p.kartu, `${di}.kartu`);
     });
     const pertama = new Map();
     for (const { id, tahap } of r.kurikulum.pelajaran) {

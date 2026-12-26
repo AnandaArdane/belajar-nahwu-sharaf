@@ -1,11 +1,47 @@
+import 'dart:ui';
+
+import '../gaya/warna.dart';
 import '../latihan/latihan.dart';
 import 'jalur.dart';
 import 'kemajuan.dart';
 import 'pelajaran.dart';
 import 'sesi.dart';
 
-/// Tampilan kartu latihan yang sudah terbuka.
-enum GayaPilihan { biru, kuning, ungu }
+/// Tampilan kartu latihan yang sudah terbuka. Gambarnya ada di
+/// `lib/layar/pilih_latihan.dart`.
+enum GayaPilihan {
+  /// Kata dengan bagian yang diwarnai.
+  tanda(Warna.isim, Warna.latar),
+
+  /// Yang diburu di dalam ayat, dengan warna dan bentuk jenis katanya.
+  isim(Warna.kuning, Warna.tinta),
+  fiil(Warna.fiilPanel, Warna.tinta),
+  huruf(Warna.hurufPanel, Warna.tinta),
+
+  /// Kata di panel terang dengan bagian yang diwarnai.
+  bentuk(Warna.fiil, Warna.tinta),
+
+  /// Bentuk ketiga jenis kata, tanpa kata.
+  jenis(Warna.ungu, Warna.latar),
+
+  /// Dua kata di ubinnya masing-masing.
+  pasangan(Warna.pudar, Warna.tinta),
+
+  /// Kata, lalu huruf akhirnya di dalam lingkaran.
+  harakat(Warna.ungu, Warna.latar),
+
+  /// Huruf akarnya di ubin, tanpa harakat.
+  akar(Warna.kuning, Warna.tinta, lebar: true),
+  kata(Warna.ungu, Warna.latar, lebar: true);
+
+  const GayaPilihan(this.latar, this.tulisan, {this.lebar = false});
+
+  final Color latar;
+  final Color tulisan;
+
+  /// Selalu selebar layar, di bawah semua kotak.
+  final bool lebar;
+}
 
 /// Satu latihan di [sesi], bahan untuk dikerjakan di luar sesinya.
 typedef BahanLatihan = ({Sesi sesi, Latihan latihan});
@@ -27,7 +63,7 @@ class PilihanLatihan {
   final int tahap;
 
   /// Kosong selama belum ada pelajaran yang memuat latihannya.
-  final ({GayaPilihan gaya, KataArab kata})? kartu;
+  final ({GayaPilihan gaya, List<KataArab> kata})? kartu;
 
   /// Semua latihan sejenis di jalur belajar, menurut urutannya.
   final List<BahanLatihan> bahan;
@@ -88,7 +124,7 @@ List<PilihanLatihan> bacaPilihanLatihan(
           ? null
           : (
               gaya: GayaPilihan.values.byName(kartu['gaya']),
-              kata: KataArab.baca(kartu['kata'], materi),
+              kata: [for (final k in kartu['kata']) KataArab.baca(k, materi)],
             ),
       bahan: bahan,
     );
