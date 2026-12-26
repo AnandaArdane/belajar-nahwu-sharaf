@@ -66,6 +66,11 @@ class TeksArab extends StatelessWidget {
 // Fathatain sampai sukun, alif kecil, dan tanda baca al-Quran yang menempel di huruf.
 const _harakat =
     r'\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06DC\u06DF-\u06E4\u06E7\u06E8\u06EA-\u06ED';
+final _semuaHarakat = RegExp('[$_harakat\u0640]');
+
+/// Hurufnya saja, tanpa harakat dan garis sambung.
+String tanpaHarakat(String teks) => teks.replaceAll(_semuaHarakat, '');
+
 final _diawaliHarakat = RegExp('^[$_harakat]');
 const _hurufHijaiyah = '\u0620-\u064A\u066E\u066F\u0671-\u06D3';
 

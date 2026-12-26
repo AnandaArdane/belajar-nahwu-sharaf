@@ -3,21 +3,43 @@
   "latihan": [
     {
       "jenis": "ketuk-tanda", "tahap": 2, "judul": "Ketuk tandanya", "isi": "Di mana ال atau tanwinnya?",
-      "kartu": { "gaya": "biru", "kata": { "lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "bagian": ["ٱلْ", "بَيْتِ"], "tandai": [0] } }
+      "kartu": { "gaya": "tanda", "kata": [{ "lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "bagian": ["ٱلْ", "بَيْتِ"], "tandai": [0] }] }
     },
     {
       "jenis": "buru", "cari": "isim", "tahap": 2, "judul": "Buru isim bertanda", "isi": "Ketuk semua di dalam ayat",
-      "kartu": { "gaya": "kuning", "kata": { "lokasi": "103:2:3-4", "teks": "لَفِى خُسْرٍ", "bagian": ["لَفِى ", "خُسْرٍ"], "tandai": [1] } }
+      "kartu": { "gaya": "isim", "kata": [{ "lokasi": "103:2:3-4", "teks": "لَفِى خُسْرٍ", "bagian": ["لَفِى ", "خُسْرٍ"], "tandai": [1] }] }
+    },
+    {
+      "jenis": "buru", "cari": "fiil", "tahap": 3, "judul": "Berburu fi'il", "isi": "Ketuk semua yang dicari",
+      "kartu": { "gaya": "fiil", "kata": [{ "lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ", "bagian": ["إِيَّاكَ ", "نَعْبُدُ"], "tandai": [1] }] }
+    },
+    {
+      "jenis": "tashrif", "tahap": 3, "judul": "Mesin tashrif", "isi": "Ganti pelaku, ganti bentuk",
+      "kartu": { "gaya": "bentuk", "kata": [{ "lokasi": "1:5:2", "teks": "نَعْبُدُ", "bagian": ["نَ", "عْبُدُ"], "tandai": [0] }] }
+    },
+    {
+      "jenis": "akar", "tahap": 4, "judul": "Detektif akar", "isi": "Temukan tiga huruf asal",
+      "kartu": { "gaya": "akar", "kata": [{ "lokasi": "2:13:19", "teks": "يَعْلَمُونَ", "bagian": ["يَ", "عْ", "لَ", "مُ", "ونَ"], "tandai": [1, 2, 3] }] }
+    },
+    {
+      "jenis": "pilah", "tahap": 4, "judul": "Pilah kata", "isi": "Isim, fi'il, atau huruf?",
+      "kartu": { "gaya": "jenis", "kata": [] }
+    },
+    {
+      "jenis": "buru", "cari": "huruf", "tahap": 4, "judul": "Berburu huruf", "isi": "Ketuk semua yang dicari",
+      "kartu": { "gaya": "huruf", "kata": [{ "lokasi": "40:72:4-5", "teks": "فِى ٱلنَّارِ", "bagian": ["فِى", " ٱلنَّارِ"], "tandai": [0] }] }
+    },
+    {
+      "tahap": 6, "judul": "Kembar beda", "isi": "Mirip, tapi maknanya lain",
+      "kartu": { "gaya": "pasangan", "kata": [{ "lokasi": "112:3:2", "teks": "يَلِدْ" }, { "lokasi": "112:3:4", "teks": "يُولَدْ" }] }
+    },
+    {
+      "tahap": 6, "judul": "Kenapa harakatnya?", "isi": "Cari alasan harakat akhir",
+      "kartu": { "gaya": "harakat", "kata": [{ "lokasi": "110:1:3", "teks": "نَصْرُ", "bagian": ["نَصْ", "رُ"], "tandai": [1] }] }
     },
     {
       "jenis": "pasang-arti", "tahap": 1, "judul": "Pasangkan arti", "isi": "Kata Arab dan artinya",
-      "kartu": { "gaya": "ungu", "kata": { "kosakata": "kitab" } }
-    },
-    { "jenis": "buru", "cari": "fiil", "tahap": 3, "judul": "Berburu fi'il", "isi": "Ketuk semua yang dicari" },
-    { "jenis": "tashrif", "tahap": 3, "judul": "Mesin tashrif", "isi": "Ganti pelaku, ganti bentuk" },
-    { "jenis": "akar", "tahap": 4, "judul": "Detektif akar", "isi": "Temukan tiga huruf asal" },
-    { "jenis": "pilah", "tahap": 4, "judul": "Pilah kata", "isi": "Isim, fi'il, atau huruf?" },
-    { "tahap": 6, "judul": "Kembar beda", "isi": "Mirip, tapi maknanya lain" },
-    { "tahap": 6, "judul": "Kenapa harakatnya?", "isi": "Cari alasan harakat akhir" }
+      "kartu": { "gaya": "kata", "kata": [{ "kosakata": "kitab" }] }
+    }
   ]
 }

@@ -18,6 +18,14 @@
    "name": "Halaman awal pelajaran"
   },
   {
+   "id": "tiga",
+   "name": "Latihan, libur, dan ayat"
+  },
+  {
+   "id": "bacaan",
+   "name": "Font tanda baca al-Quran"
+  },
+  {
    "id": "tahap1",
    "name": "Tahap 1 dan pendukung"
   },
@@ -1015,6 +1023,132 @@
    "title": "B. Posisi, pelajaran 2.3",
    "is_interactive": true,
    "page": "pembuka"
+  },
+  "LatTahap3.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Tahap 3 mulai terbuka",
+   "is_interactive": true,
+   "page": "tiga"
+  },
+  "LatSemua.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Semua terbuka",
+   "is_interactive": true,
+   "page": "tiga"
+  },
+  "LatSemuaBawah.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Semua terbuka, digulir",
+   "is_interactive": true,
+   "page": "tiga"
+  },
+  "LiburPilih.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Pilih hari libur",
+   "is_interactive": true,
+   "page": "tiga"
+  },
+  "LiburGanti.dc.html": {
+   "x": 470,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Sesudah memilih Ahad",
+   "is_interactive": true,
+   "page": "tiga"
+  },
+  "LiburTanpa.dc.html": {
+   "x": 940,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Tanpa hari libur",
+   "is_interactive": true,
+   "page": "tiga"
+  },
+  "Ayat.dc.html": {
+   "x": 0,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "Bagian Ayat",
+   "is_interactive": true,
+   "page": "tiga"
+  },
+  "AyatKata.dc.html": {
+   "x": 470,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "Kata yang sudah dipelajari",
+   "is_interactive": true,
+   "page": "tiga"
+  },
+  "AyatNanti.dc.html": {
+   "x": 940,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "Kata yang belum dipelajari",
+   "is_interactive": true,
+   "page": "tiga"
+  },
+  "AyatArti.dc.html": {
+   "x": 1410,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "Arti ayat",
+   "is_interactive": true,
+   "page": "tiga"
+  },
+  "TandaKini.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Sekarang",
+   "is_interactive": true,
+   "page": "bacaan"
+  },
+  "TandaA.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "A. Scheherazade New",
+   "is_interactive": true,
+   "page": "bacaan"
+  },
+  "TandaB.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "B. Noto Sans Arabic",
+   "is_interactive": true,
+   "page": "bacaan"
+  },
+  "TandaC.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "C. IBM Plex Sans Arabic",
+   "is_interactive": true,
+   "page": "bacaan"
   }
  },
  "order": [
@@ -1127,7 +1261,21 @@
   "BukaSampulAwal.dc.html",
   "BukaPosisiAwal.dc.html",
   "BukaAyatAwal.dc.html",
-  "BukaPosisi3.dc.html"
+  "BukaPosisi3.dc.html",
+  "LatTahap3.dc.html",
+  "LatSemua.dc.html",
+  "LatSemuaBawah.dc.html",
+  "LiburPilih.dc.html",
+  "LiburGanti.dc.html",
+  "LiburTanpa.dc.html",
+  "Ayat.dc.html",
+  "AyatKata.dc.html",
+  "AyatNanti.dc.html",
+  "AyatArti.dc.html",
+  "TandaKini.dc.html",
+  "TandaA.dc.html",
+  "TandaB.dc.html",
+  "TandaC.dc.html"
  ],
  "notes": {
   "t1": {
@@ -1309,6 +1457,38 @@
    "kind": "title1",
    "maxW": 1330,
    "page": "pembuka"
+  },
+  "tiga0": {
+   "x": 0,
+   "y": -260,
+   "text": "Pilihan latihan",
+   "kind": "title1",
+   "maxW": 1330,
+   "page": "tiga"
+  },
+  "tiga1": {
+   "x": 0,
+   "y": 940,
+   "text": "Mengganti hari libur dari Beranda",
+   "kind": "title1",
+   "maxW": 1330,
+   "page": "tiga"
+  },
+  "tiga2": {
+   "x": 0,
+   "y": 2140,
+   "text": "Bagian Ayat di akhir sesi",
+   "kind": "title1",
+   "maxW": 1800,
+   "page": "tiga"
+  },
+  "bacaan0": {
+   "x": 0,
+   "y": -260,
+   "text": "Kata bertanda baca al-Quran, misalnya bulatan kecil di ءَامَنُوا۟",
+   "kind": "title1",
+   "maxW": 1800,
+   "page": "bacaan"
   }
  },
  "designSystems": []
