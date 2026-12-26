@@ -6,7 +6,7 @@ Soal tambahan untuk latihan setelah pelajaran selesai. Satu pelajaran satu berka
 { "format": 1, "id": "1.3", "latihan": [] }
 ```
 
-Isi `latihan` sama bentuknya dengan `latihan` di [berkas pelajaran](../pelajaran/README.md), jadi layarnya tidak perlu dibuat dua kali. Jenis yang dipakai sekarang `arti-ayat` dan `pasang-arti`.
+Isi `latihan` sama bentuknya dengan `latihan` di [berkas pelajaran](../pelajaran/README.md), jadi layarnya tidak perlu dibuat dua kali. Jenis yang dipakai sekarang `arti-ayat`, `pasang-arti`, `pilih-arab`, dan `cari-arti`.
 
 ## Aturan tambahan
 
@@ -31,18 +31,20 @@ Yang tidak bisa diperiksa mesin: apakah kutipannya memang menerjemahkan kata yan
 
 ## Jumlah soal
 
-| Pelajaran | Di pelajaran | Di bank | Tersedia sampai di sini |
-| --- | --- | --- | --- |
-| 1.1 | 1 | 14 | 15 |
-| 1.2 | 5 | 75 | 95 |
-| 1.3 | 6 | 97 | 198 |
-| 1.4 | 6 | 59 | 263 |
-| 1.5 | 6 | 91 | 360 |
-| 1.6 | 6 | 130 | 496 |
-| 1.7 | 6 | 13 | 515 |
-| 1.8 | 6 | 45 | 566 |
-| 1.9 | 6 | 85 | 657 |
-| 1.10 | 6 | 6 | 669 |
+| Pelajaran | Di pelajaran | Di bank | Dari arti ke kata Arab | Tersedia sampai di sini |
+| --- | --- | --- | --- | --- |
+| 1.1 | 1 | 30 | 16 | 31 |
+| 1.2 | 5 | 127 | 52 | 163 |
+| 1.3 | 6 | 169 | 72 | 338 |
+| 1.4 | 6 | 99 | 40 | 443 |
+| 1.5 | 6 | 158 | 67 | 607 |
+| 1.6 | 6 | 210 | 80 | 823 |
+| 1.7 | 6 | 28 | 15 | 857 |
+| 1.8 | 6 | 70 | 25 | 933 |
+| 1.9 | 6 | 117 | 32 | 1056 |
+| 1.10 | 6 | 18 | 12 | 1080 |
+
+Kolom “Dari arti ke kata Arab” sudah termasuk di kolom “Di bank”.
 
 1.1, 1.7, dan 1.10 sedikit karena kata barunya jarang ada di potongan ayat yang pendek dan tanpa tanda yang tertunda. Soal 1.1 dan yang lain bisa ditambah setelah font mendukung tanda itu. Satu kata ditanyakan paling banyak 28 kali di seluruh bank, dan gabungan kata paling banyak 18 kali, supaya latihannya tidak dikuasai beberapa kata yang sering muncul.
 
@@ -55,6 +57,29 @@ Yang tidak bisa diperiksa mesin: apakah kutipannya memang menerjemahkan kata yan
 - Potongan yang salah dipahami kalau berdiri sendiri, misalnya ucapan orang musyrik.
 - Ayat yang hampir sama dengan soal lain di kata yang sama.
 
-## Soal yang dibalik
+## Soal dari arti ke kata Arab
 
-`bisaDicari` di `alat/bank/periksa.mjs` memilih soal yang juga jelas kalau dibalik: artinya disebut, lalu katanya dicari di ayat. Sekarang ada 380. Syaratnya satu kata tanpa awalan, potongannya paling banyak 10 kata, artinya hanya sekali di terjemahan ayatnya, dan tidak ada kata lain di sana yang seartinya menurut kosakata. Kata depan yang artinya mirip, misalnya عَلَىٰ dan إِلَىٰ, tetap perlu dibaca ulang sebelum dipakai.
+Dua jenis ini hanya ada di bank, jadi hanya muncul di putaran latihan dan di ulangan kalau pernah keliru.
+
+- `pilih-arab`: artinya disebut, lalu kata Arabnya dipilih dari empat kata. Setiap kosakata ditanyakan di pelajaran yang mengajarkannya, lalu dua dan empat pelajaran sesudahnya dengan pengecoh lain.
+- `cari-arti`: artinya disebut, lalu katanya diketuk di ayatnya. Asalnya soal `arti-ayat` di berkas yang sama.
+
+Soalnya disusun dari data, bukan ditulis tangan. Setelah kosakata atau soal `arti-ayat` berubah, jalankan:
+
+```
+cd alat/bank
+npm run susun
+npm run periksa
+```
+
+Hasilnya selalu di akhir `latihan`, dan soal lain di berkas itu tidak disentuh. `npm test` menolak berkas yang berbeda dengan hasil penyusunnya. Karena letak kata menjadi id-nya, soal yang sudah dirilis tidak berganti id saat disusun ulang.
+
+Pengecoh `pilih-arab` tidak boleh seartinya, termasuk pasangan yang bisa saling menggantikan seperti لِـ dan إِلَىٰ. Soal `cari-arti` hanya dibuat kalau katanya satu-satunya jawaban:
+
+- satu kata tanpa awalan, di ayat yang utuh dan paling banyak 10 kata;
+- terjemahannya paling panjang 160 huruf, dan artinya tertulis tepat sekali di sana;
+- tidak ada kata lain di ayat itu yang seartinya, seakar, atau berdekatan artinya, misalnya عَلَىٰ di dekat إِلَىٰ.
+
+`kenal` berisi kata lain di ayat itu yang ada di kosakata, dengan artinya di ayat itu. Kalau kata itu yang diketuk, artinya disebut hanya kalau pelajarannya sudah lulus. Selain itu penjelasannya memakai kalimat `belum`.
+
+Aturannya ada di `alat/pelajaran/balik.mjs` dan `alat/bank/susun.mjs`.

@@ -90,8 +90,8 @@ test('soal dari arti ke kata Arab sama dengan hasil penyusunnya', () => {
 
 test('memilih kata Arab: hanya satu jawabannya', () => {
   const ubah = (f) => (b) => f(pertama(b, 'pilih-arab'));
-  ditolak(ubah((s) => { s.arti = 'bukan artinya'; }), /pilih-arab|bukan artinya|arti/);
-  ditolak(ubah((s) => { s.pilihan[(s.jawab + 1) % 4] = s.pilihan[s.jawab]; }), /pilihan/);
+  ditolak(ubah((s) => { s.arti = 'bukan artinya'; }), /“bukan artinya” bukan arti/);
+  ditolak(ubah((s) => { s.pilihan[(s.jawab + 1) % 4] = s.pilihan[s.jawab]; }), /ada dua/);
   ditolak(ubah((s) => { s.pilihan[(s.jawab + 1) % 4] = 'ard'; }), /baru diajarkan di 1\.4/);
   // لِـ dan إِلَىٰ bisa saling menggantikan.
   assert.ok(mirip(r.kosakata.get('li'), r.kosakata.get('ila')));
@@ -100,9 +100,9 @@ test('memilih kata Arab: hanya satu jawabannya', () => {
 
 test('mencari kata di ayat: data yang diubah ditolak', () => {
   const ubah = (f) => (b) => f(pertama(b, 'cari-arti'), soalBank(b, 'cari-arti'));
-  ditolak(ubah((s) => { s.terjemahan += ' tambahan'; }), /terjemahan/);
-  ditolak(ubah((s) => { s.ayat.kata.pop(); }), /kata/);
-  ditolak(ubah((s) => { s.kenal = { [s.cari]: { dari: [s.kosakata], teks: s.arti } }; }), /kenal/);
+  ditolak(ubah((s) => { s.terjemahan += ' tambahan'; }), /terjemahan .* tidak sama dengan data/);
+  ditolak(ubah((s) => { s.ayat.kata.pop(); }), /katanya tidak sama/);
+  ditolak(ubah((s) => { s.kenal = { [s.cari]: { dari: [s.kosakata], teks: s.arti } }; }), /kenal menurut data/);
   ditolak(ubah((s, semua) => { Object.assign(semua[1], structuredClone(s), { id: 'bank-cari-lagi' }); }), /sudah dicari di/);
 });
 
