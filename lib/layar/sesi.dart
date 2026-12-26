@@ -7,6 +7,7 @@ import '../data/posisi.dart';
 import '../data/sesi.dart';
 import '../data/tanda.dart';
 import '../latihan/ulang.dart';
+import 'ayat.dart';
 import 'cek_paham.dart';
 import 'latihan.dart';
 import 'pembuka.dart';
@@ -16,7 +17,7 @@ import 'selesai.dart';
 import 'tahap_selesai.dart';
 
 /// Menjalankan satu sesi: halaman awal, penjelasan, dan cek paham setiap
-/// pelajarannya, lalu ringkasan, latihan, dan hasilnya. Penutup tahap langsung
+/// pelajarannya, lalu ringkasan, latihan, ayat, dan hasilnya. Penutup tahap langsung
 /// ke latihannya.
 class LayarSesi extends StatefulWidget {
   const LayarSesi(
@@ -24,6 +25,7 @@ class LayarSesi extends StatefulWidget {
     super.key,
     required this.surah,
     required this.ulang,
+    this.ayat,
     this.tahapLanjut,
     required this.kemajuan,
     required this.tanda,
@@ -38,6 +40,9 @@ class LayarSesi extends StatefulWidget {
 
   /// Untuk yang diulang besok.
   final BahanUlang ulang;
+
+  /// Dibaca setelah latihan. Kosong kalau tidak ada.
+  final AyatMenyala? ayat;
 
   /// Nomor tahap setelah [Penutup]. Kosong kalau tidak ada.
   final int? tahapLanjut;
@@ -87,6 +92,12 @@ class _Latihan extends _Bagian {
   const _Latihan();
 }
 
+class _Ayat extends _Bagian {
+  const _Ayat(this.isi);
+
+  final AyatMenyala isi;
+}
+
 class _Selesai extends _Bagian {
   const _Selesai();
 }
@@ -100,6 +111,7 @@ class _LayarSesiState extends State<LayarSesi> {
     ],
     if (widget.sesi.ringkasan case final isi?) _Ringkasan(isi),
     if (widget.sesi.latihan.isNotEmpty) const _Latihan(),
+    if (widget.ayat case final isi?) _Ayat(isi),
     const _Selesai(),
   ];
   late int _ke = _mulai();
@@ -116,7 +128,7 @@ class _LayarSesiState extends State<LayarSesi> {
       (b) => switch (b) {
         _Pembuka(:final pelajaran) => !kemajuan.sudahLulus(pelajaran.id),
         _Penjelasan() || _Cek() => false,
-        _Ringkasan() || _Latihan() || _Selesai() => true,
+        _Ringkasan() || _Latihan() || _Ayat() || _Selesai() => true,
       },
     );
     return ke < 0 ? 0 : ke;
@@ -135,7 +147,7 @@ class _LayarSesiState extends State<LayarSesi> {
     _Ringkasan() => 'Lihat ringkasan',
     _Latihan() => 'Mulai latihan',
     _Selesai() => 'Selesai',
-    _Penjelasan() || _Cek() || null => 'Lanjut',
+    _Penjelasan() || _Cek() || _Ayat() || null => 'Lanjut',
   };
 
   @override
@@ -205,6 +217,12 @@ class _LayarSesiState extends State<LayarSesi> {
             kemajuan.catatLatihan(sesi.idLatihan, keliru);
             _lanjut();
           },
+        ),
+        _Ayat(:final isi) => LayarAyat(
+          isi,
+          kemajuan: kemajuan,
+          keluar: keluar,
+          selesai: _lanjut,
         ),
         _Selesai() when sesi is Penutup => LayarTahapSelesai(
           sesi,

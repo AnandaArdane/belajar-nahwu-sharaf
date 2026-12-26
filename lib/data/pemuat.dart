@@ -48,18 +48,31 @@ class Pemuat {
   /// Semua yang diperlukan aplikasi.
   Future<Isi> isi() async {
     final materi = await this.materi;
+    final judul = await _judul();
     final jalur = Jalur.baca(
       await _baca('data/materi/jalur.json'),
       {
         for (final id in await daftarPelajaran())
           id: (await pelajaran(id), await latihan(id)),
       },
-      judul: await _judul(),
+      judul: judul,
       penutup: await penutup(),
     );
     return (
       jalur: jalur,
-      surah: bacaMenyala(await _baca('data/materi/menyala.json'), materi),
+      surah: bacaMenyala(
+        await _baca('data/materi/menyala.json'),
+        materi,
+        asal: (id) {
+          final tahap = jalur.tahapDari(id);
+          return (
+            id: id,
+            judul: judul[id]!,
+            tahap: tahap.nomor,
+            namaTahap: tahap.nama,
+          );
+        },
+      ),
       latihan: bacaPilihanLatihan(
         await _baca('data/materi/latihan.json'),
         materi,

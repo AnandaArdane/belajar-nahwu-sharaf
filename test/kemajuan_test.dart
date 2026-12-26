@@ -64,6 +64,27 @@ void main() {
     );
   });
 
+  test('hari libur yang baru tidak mengubah hari yang sudah lewat', () async {
+    var hari = DateTime(2026, 12, 26, 20); // Sabtu
+    final kemajuan = await Kemajuan.buka(null, () => hari);
+    final jumat = DateTime(2026, 12, 25);
+    expect(kemajuan.liburPada(hari), DateTime.friday);
+    await kemajuan.gantiLibur(DateTime.monday);
+    // Yang dipilih terakhir di hari yang sama yang berlaku.
+    await kemajuan.gantiLibur(DateTime.sunday);
+    expect(kemajuan.liburPada(jumat), DateTime.friday);
+    expect(kemajuan.liburPada(DateTime(2026, 12, 26)), DateTime.sunday);
+    expect(kemajuan.liburPada(DateTime(2026, 12, 27)), DateTime.sunday);
+
+    hari = DateTime(2026, 12, 29);
+    await kemajuan.gantiLibur(null);
+    final lagi = await Kemajuan.buka(null, () => hari);
+    expect(lagi.liburPada(jumat), DateTime.friday);
+    expect(lagi.liburPada(DateTime(2026, 12, 27)), DateTime.sunday);
+    expect(lagi.liburPada(hari), isNull);
+    expect(lagi.belajarPada(hari), isFalse);
+  });
+
   test('latihan yang diulang menyimpan hasil terakhir', () async {
     final kemajuan = await Kemajuan.buka();
     await kemajuan.catatLatihan('2.2', {'ketuk-1'});

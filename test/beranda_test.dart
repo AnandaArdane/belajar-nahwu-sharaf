@@ -115,7 +115,7 @@ void main() {
   // Isinya mengikuti papan desain. 23 Desember 2026 hari Rabu.
   final rabu = DateTime(2026, 12, 23);
 
-  Widget beranda() => denganMenu(
+  Widget beranda({int? libur = DateTime.friday}) => denganMenu(
     HalamanUtama.beranda,
     TampilanBeranda(
       surah: isi.surah.first.nama,
@@ -132,7 +132,12 @@ void main() {
         tombol: 'Mulai sesi',
         ketuk: () {},
       ),
-      pekan: PekanIni(hariIni: rabu, belajar: (hari) => hari.isBefore(rabu)),
+      pekan: PekanIni(
+        hariIni: rabu,
+        belajar: (hari) => hari.isBefore(rabu),
+        libur: (_) => libur,
+        gantiLibur: (_) {},
+      ),
     ),
   );
 
@@ -172,6 +177,70 @@ void main() {
   testWidgets('Beranda sama dengan desain', (tester) async {
     await tampilkan(tester, beranda());
     await cocok('Main');
+    await tester.tap(find.bySemanticsLabel('Ganti hari libur'));
+    await tester.pumpAndSettle();
+    await cocok('LiburPilih');
+  });
+
+  testWidgets('hari libur lain dan tanpa hari libur sama dengan desain', (
+    tester,
+  ) async {
+    await tampilkan(tester, beranda(libur: DateTime.sunday));
+    await cocok('LiburGanti');
+    await tampilkan(tester, beranda(libur: null));
+    await cocok('LiburTanpa');
+  });
+
+  testWidgets('hari libur diganti dari Beranda', (tester) async {
+    final kemajuan = await Kemajuan.buka(null, () => rabu);
+    await tampilkan(
+      tester,
+      LayarUtama(
+        isi,
+        kemajuan: kemajuan,
+        tanda: await DaftarTanda.buka(),
+        jam: () => rabu,
+      ),
+    );
+    Future<void> pilih(String hari, String tombol) async {
+      final ganti = find.bySemanticsLabel('Ganti hari libur');
+      await tester.ensureVisible(ganti);
+      await tester.tap(ganti);
+      await tester.pumpAndSettle();
+      await tester.tap(find.text(hari));
+      await tester.pump();
+      await tester.tap(find.text(tombol));
+      await tester.pumpAndSettle();
+    }
+
+    await pilih('Ahad', 'Batal');
+    expect(find.textContaining('Jumat hari liburmu'), findsOneWidget);
+    await pilih('Ahad', 'Simpan');
+    expect(find.textContaining('Ahad hari liburmu'), findsOneWidget);
+    expect(find.bySemanticsLabel('Ahd, libur'), findsOneWidget);
+    expect(find.bySemanticsLabel('Jum'), findsOneWidget);
+    await pilih('Tanpa', 'Simpan');
+    expect(find.text('Kamu tidak memakai hari libur.'), findsOneWidget);
+    expect((await Kemajuan.buka()).liburPada(rabu), isNull);
+  });
+
+  testWidgets('pilihan hari libur muat di layar kecil', (tester) async {
+    for (final skala in [1.0, 1.5, 2.0]) {
+      await tampilkan(
+        tester,
+        beranda(),
+        ukuran: const Size(320, 568),
+        skala: skala,
+      );
+      final ganti = find.bySemanticsLabel('Ganti hari libur');
+      await tester.ensureVisible(ganti);
+      await tester.tap(ganti);
+      await tester.pumpAndSettle();
+      await tester.ensureVisible(find.text('Tanpa'));
+      expect(tester.takeException(), isNull);
+      await tester.tap(find.text('Batal'));
+      await tester.pumpAndSettle();
+    }
   });
 
   testWidgets('Jalur sama dengan desain', (tester) async {
@@ -313,10 +382,25 @@ void main() {
     });
 
     test('surah berikutnya muncul setelah semuanya menyala', () async {
-      const dua = [
-        SurahMenyala(nama: 'a', kata: ['ا'], pelajaran: ['1.1']),
-        SurahMenyala(nama: 'b', kata: ['ب'], pelajaran: ['1.2']),
-      ];
+      SurahMenyala surah(String nama, String kata, String pelajaran) =>
+          SurahMenyala(
+            nama: nama,
+            ayat: [
+              AyatMenyala(
+                surah: nama,
+                nomor: 1,
+                kata: [
+                  KataMenyala(
+                    kata,
+                    isi: '',
+                    dari: (id: pelajaran, judul: '', tahap: 1, namaTahap: ''),
+                  ),
+                ],
+                arti: '',
+              ),
+            ],
+          );
+      final dua = [surah('a', 'ا', '1.1'), surah('b', 'ب', '1.2')];
       final kemajuan = await Kemajuan.buka();
       expect(dua.sekarang(kemajuan).nama, 'a');
       await kemajuan.catatLulus('1.1');
@@ -341,6 +425,8 @@ void main() {
         body: PekanIni(
           hariIni: DateTime(2027, 1, 2),
           belajar: kemajuan.belajarPada,
+          libur: kemajuan.liburPada,
+          gantiLibur: kemajuan.gantiLibur,
         ),
       ),
     );

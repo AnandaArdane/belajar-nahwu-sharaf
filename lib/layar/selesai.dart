@@ -31,12 +31,9 @@ class LayarSelesai extends StatelessWidget {
     required bool pertama,
     required VoidCallback selesai,
   }) {
-    // Surah yang baru habis menyala tetap ditampilkan di sini, walaupun Beranda
-    // sudah pindah ke surah berikutnya.
-    final tampil = surah.firstWhere(
-      (s) => pertama && s.dari(sesi).isNotEmpty,
-      orElse: () => surah.sekarang(kemajuan),
-    );
+    final tampil = pertama
+        ? surah.untuk(sesi, kemajuan)
+        : surah.sekarang(kemajuan);
     return LayarSelesai(
       surah: tampil.nama,
       kata: tampil.kata,
