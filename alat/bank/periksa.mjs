@@ -12,9 +12,6 @@ const JENIS = ['arti-ayat', 'pasang-arti', 'pilih-arab', 'cari-arti'];
 /** Potongan ayat terpanjang, tanpa harakat dan spasi. Sama dengan yang terpanjang di latihan pelajaran. */
 export const BATAS_AYAT = 36;
 
-/** Tanda yang belum boleh ditampilkan sampai fontnya diputuskan, lihat docs/teks-arab.md. */
-const TANDA_TERTUNDA = /[\u06D6-\u06ED]/u;
-
 const awalan = (lokasi) => lokasi.split(':').slice(0, 2).join(':');
 /** Bentuk jamak "orang-orang" dibaca sebagai "orang", supaya cocok dengan arti "orang yang". */
 const tunggal = (s) => s.replace(/(\p{L}+)-\1(?!\p{L})/giu, '$1');
@@ -35,7 +32,7 @@ function periksaKunci(c, s, d) {
   if (!s.alasan.includes(`“${kunci.kutipan}”`)) c.catat(d, 'alasan tidak memuat kutipan kuncinya');
   for (const id of kunci.dari) {
     const arti = c.r.kosakata.get(id)?.arti.map((a) => a.arti) ?? [];
-    if (!arti.some((a) => memuatArti(tunggal(kunci.kutipan), a))) c.catat(d, `arti ${id} tidak ada di kutipan “${kunci.kutipan}”`);
+    if (!arti.some((a) => memuatArti(kunci.kutipan, a) || memuatArti(tunggal(kunci.kutipan), a))) c.catat(d, `arti ${id} tidak ada di kutipan “${kunci.kutipan}”`);
     if (!arti.some((a) => memuatArti(kunci.teks, a))) c.catat(d, `arti ${id} tidak ada di kunci “${kunci.teks}”`);
   }
   const benar = semuaArti(kunci, c.r);
@@ -50,7 +47,6 @@ function periksaKunci(c, s, d) {
 function periksaTampil(c, d, kata) {
   const teks = kata.join('');
   if (panjang(teks) > BATAS_AYAT) c.catat(d, `${panjang(teks)} huruf, batasnya ${BATAS_AYAT}`);
-  if (TANDA_TERTUNDA.test(teks)) c.catat(d, 'ada tanda yang belum didukung font');
 }
 
 /** Satu kata hanya dicari sekali di seluruh bank. */

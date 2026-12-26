@@ -74,8 +74,7 @@ class _Soal {
       kata: [
         for (final (i, kata) in ayat.kata.indexed)
           _Kata.baca(
-            // Tanda waqaf ikut di kata sebelumnya, dipisah spasi.
-            kata.split(' ').first,
+            kata,
             kenal[ayat.lokasi(i)],
             latihan: latihan,
             materi: materi,
@@ -83,7 +82,7 @@ class _Soal {
       ],
       kunci: kunci,
       benar: isiKalimat(latihan['benar'], {
-        'kata': ayat.kata[kunci].split(' ').first,
+        'kata': _tanpaWaqaf(ayat.kata[kunci]),
         'arti': arti,
       }),
       terjemahan: _pecah(json['terjemahan'], arti),
@@ -119,6 +118,9 @@ class _Soal {
   return (teks.substring(0, letak.start), letak[0]!, teks.substring(letak.end));
 }
 
+/// Tanda waqaf ikut di kata sebelumnya, dipisah spasi.
+String _tanpaWaqaf(String kata) => kata.split(' ').first;
+
 /// Satu kata di ayat, dan penjelasannya kalau kata itu keliru diketuk.
 class _Kata {
   const _Kata(
@@ -135,11 +137,11 @@ class _Kata {
     required Materi materi,
   }) => _Kata(
     teks,
-    belum: isiKalimat(latihan['belum'], {'pilihan': teks}),
+    belum: isiKalimat(latihan['belum'], {'pilihan': _tanpaWaqaf(teks)}),
     artinya: kenal == null
         ? null
         : isiKalimat(latihan['salah'], {
-            'pilihan': teks,
+            'pilihan': _tanpaWaqaf(teks),
             'artinya': kenal['teks'],
           }),
     diajarkan: {
@@ -247,6 +249,7 @@ class _KeadaanCari extends State<SoalCari> {
   Widget _kartu() {
     const jenis = JenisKartu.netral;
     final soal = widget._soal;
+    final huruf = HurufArab.untukFrasa([for (final k in soal.kata) k.teks]);
     return KartuKata(
       jenis: jenis,
       tinggi: 206,
@@ -268,6 +271,7 @@ class _KeadaanCari extends State<SoalCari> {
                 for (final (i, kata) in soal.kata.indexed)
                   UbinKata(
                     kata.teks,
+                    huruf: huruf,
                     keadaan: !_dijawab
                         ? null
                         : i == soal.kunci
@@ -292,11 +296,15 @@ class UbinKata extends StatelessWidget {
   const UbinKata(
     this.teks, {
     super.key,
+    this.huruf,
     required this.keadaan,
     required this.ketuk,
   });
 
   final String teks;
+
+  /// Huruf untuk seluruh ayatnya. Kosong kalau dipilih per kata.
+  final HurufArab? huruf;
 
   /// Benar atau keliru. Kosong kalau tidak ditandai.
   final bool? keadaan;
@@ -349,7 +357,7 @@ class UbinKata extends StatelessWidget {
                       ukuran: 31,
                       tinggi: 1.6,
                       warna: tulisan,
-                      huruf: HurufArab.bertanwin(teks),
+                      huruf: huruf ?? HurufArab.bertanwin(teks),
                     ),
                   ),
                 ),

@@ -1,0 +1,11 @@
+{
+  "judul": "B. Noto Sans Arabic",
+  "keterangan": "Garis tebal dan rata, paling dekat dengan Readex Pro.",
+  "besar": "ءَامَنُوا۟",
+  "baris": [
+    { "sumber": "al-Ikhlas 4", "teks": "لَّهُۥ كُفُوًا" },
+    { "sumber": "al-Qari'ah 11", "teks": "نَارٌ حَامِيَةٌۢ" }
+  ],
+  "banding": ["خَلَقَ", "ٱعْبُدُوا۟"],
+  "ayat": { "sumber": "al-'Ashr ayat 3", "teks": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ" }
+}

@@ -3,6 +3,7 @@ import 'package:belajar_nahwu_sharaf/data/pemuat.dart';
 import 'package:belajar_nahwu_sharaf/data/tanda.dart';
 import 'package:belajar_nahwu_sharaf/gaya/tema.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kartu.dart';
+import 'package:belajar_nahwu_sharaf/komponen/teks_arab.dart';
 import 'package:belajar_nahwu_sharaf/komponen/tombol.dart';
 import 'package:belajar_nahwu_sharaf/layar/cek_paham.dart';
 import 'package:belajar_nahwu_sharaf/layar/sumber.dart';
@@ -119,8 +120,20 @@ void main() {
 
   testWidgets('Sumber data sama dengan desain', (tester) async {
     await isiPapan();
-    await tampilkan(tester, LayarSumber(isi.sumber, tanda: tandaUji));
+    // Papannya dibuat sebelum ada huruf untuk tanda baca al-Quran.
+    final papan = [
+      for (final s in isi.sumber)
+        if (s.nama != HurufArab.notoSansArabic.keluarga) s,
+    ];
+    expect(papan.length, isi.sumber.length - 1);
+    await tampilkan(tester, LayarSumber(papan, tanda: tandaUji));
     await cocok('Sumber');
+
+    await tampilkan(tester, LayarSumber(isi.sumber, tanda: tandaUji));
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('gambar/sumber.png'),
+    );
   });
 
   testWidgets('daftar tanda sama dengan desain', (tester) async {

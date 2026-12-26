@@ -49,17 +49,90 @@
       "judul": "Apa arti yang menyala?",
       "benar": "{kata} berarti {kunci}.",
       "ayat": [
+        {"lokasi": "2:260:9-16", "kata": ["قَالَ", "أَوَلَمْ", "تُؤْمِن ۖ", "قَالَ", "بَلَىٰ", "وَلَـٰكِن", "لِّيَطْمَئِنَّ", "قَلْبِى ۖ"]},
+        {"lokasi": "2:283:24-28", "kata": ["وَمَن", "يَكْتُمْهَا", "فَإِنَّهُۥٓ", "ءَاثِمٌ", "قَلْبُهُۥ ۗ"]},
+        {"lokasi": "4:166:1-8", "kata": ["لَّـٰكِنِ", "ٱللَّهُ", "يَشْهَدُ", "بِمَآ", "أَنزَلَ", "إِلَيْكَ ۖ", "أَنزَلَهُۥ", "بِعِلْمِهِۦ ۖ"]},
+        {"lokasi": "12:22:1-6", "kata": ["وَلَمَّا", "بَلَغَ", "أَشُدَّهُۥٓ", "ءَاتَيْنَـٰهُ", "حُكْمًا", "وَعِلْمًا ۚ"]},
         {"lokasi": "13:9", "kata": ["عَـٰلِمُ", "ٱلْغَيْبِ", "وَٱلشَّهَـٰدَةِ", "ٱلْكَبِيرُ", "ٱلْمُتَعَالِ"]},
+        {"lokasi": "18:22:11-14", "kata": ["وَيَقُولُونَ", "سَبْعَةٌ", "وَثَامِنُهُمْ", "كَلْبُهُمْ ۚ"]},
         {"lokasi": "23:92", "kata": ["عَـٰلِمِ", "ٱلْغَيْبِ", "وَٱلشَّهَـٰدَةِ", "فَتَعَـٰلَىٰ", "عَمَّا", "يُشْرِكُونَ"]},
-        {"lokasi": "32:6", "kata": ["ذَٰلِكَ", "عَـٰلِمُ", "ٱلْغَيْبِ", "وَٱلشَّهَـٰدَةِ", "ٱلْعَزِيزُ", "ٱلرَّحِيمُ"]}
+        {"lokasi": "32:6", "kata": ["ذَٰلِكَ", "عَـٰلِمُ", "ٱلْغَيْبِ", "وَٱلشَّهَـٰدَةِ", "ٱلْعَزِيزُ", "ٱلرَّحِيمُ"]},
+        {"lokasi": "34:3:7-12", "kata": ["قُلْ", "بَلَىٰ", "وَرَبِّى", "لَتَأْتِيَنَّكُمْ", "عَـٰلِمِ", "ٱلْغَيْبِ ۖ"]},
+        {"lokasi": "37:84", "kata": ["إِذْ", "جَآءَ", "رَبَّهُۥ", "بِقَلْبٍ", "سَلِيمٍ"]},
+        {"lokasi": "42:24:7-12", "kata": ["فَإِن", "يَشَإِ", "ٱللَّهُ", "يَخْتِمْ", "عَلَىٰ", "قَلْبِكَ ۗ"]},
+        {"lokasi": "45:29:1-5", "kata": ["هَـٰذَا", "كِتَـٰبُنَا", "يَنطِقُ", "عَلَيْكُم", "بِٱلْحَقِّ ۚ"]},
+        {"lokasi": "59:22:8-13", "kata": ["عَـٰلِمُ", "ٱلْغَيْبِ", "وَٱلشَّهَـٰدَةِ ۖ", "هُوَ", "ٱلرَّحْمَـٰنُ", "ٱلرَّحِيمُ"]},
+        {"lokasi": "64:11:8-16", "kata": ["وَمَن", "يُؤْمِنۢ", "بِٱللَّهِ", "يَهْدِ", "قَلْبَهُۥ ۚ", "وَٱللَّهُ", "بِكُلِّ", "شَىْءٍ", "عَلِيمٌ"]},
+        {"lokasi": "72:26", "kata": ["عَـٰلِمُ", "ٱلْغَيْبِ", "فَلَا", "يُظْهِرُ", "عَلَىٰ", "غَيْبِهِۦٓ", "أَحَدًا"]},
+        {"lokasi": "84:7", "kata": ["فَأَمَّا", "مَنْ", "أُوتِىَ", "كِتَـٰبَهُۥ", "بِيَمِينِهِۦ"]}
       ],
       "soal": [
+        {
+          "id": "bank-2-260-16",
+          "nyala": "2:260:16",
+          "pilihan": [
+            {"teks": "ilmuku", "dari": ["ilm"]},
+            {"teks": "kitabku", "dari": ["kitab"]},
+            {"teks": "hatiku", "dari": ["qalb"], "kutipan": "agar hatiku tetap mantap"},
+            {"teks": "hartaku", "dari": ["amwal"]}
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “agar hatiku tetap mantap”."
+        },
+        {
+          "id": "bank-2-283-28",
+          "nyala": "2:283:28",
+          "pilihan": [
+            {"teks": "hatinya", "dari": ["qalb"], "kutipan": "orang yang berdosa hatinya"},
+            {"teks": "hartanya", "dari": ["amwal"]},
+            {"teks": "ilmunya", "dari": ["ilm"]},
+            {"teks": "kitabnya", "dari": ["kitab"]}
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “orang yang berdosa hatinya”."
+        },
+        {
+          "id": "bank-4-166-8",
+          "nyala": "4:166:8",
+          "pilihan": [
+            {"teks": "dengan nama-Nya", "dari": ["bi", "ism"]},
+            {"teks": "dan ilmu-Nya", "dari": ["wa", "ilm"]},
+            {"teks": "dengan ilmu-Nya", "dari": ["bi", "ilm"], "kutipan": "Allah menurunkannya dengan ilmu-Nya"},
+            {"teks": "bagi ilmu-Nya", "dari": ["li", "ilm"]}
+          ],
+          "jawab": 2,
+          "alasan": "بِـ yang menempel berarti dengan. Di terjemahannya: “Allah menurunkannya dengan ilmu-Nya”."
+        },
+        {
+          "id": "bank-12-22-6",
+          "nyala": "12:22:6",
+          "pilihan": [
+            {"teks": "dan ilmu", "dari": ["wa", "ilm"], "kutipan": "hikmah dan ilmu"},
+            {"teks": "dan harta", "dari": ["wa", "amwal"]},
+            {"teks": "dengan ilmu", "dari": ["bi", "ilm"]},
+            {"teks": "dan kitab", "dari": ["wa", "kitab"]}
+          ],
+          "jawab": 0,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “hikmah dan ilmu”."
+        },
         {
           "id": "bank-13-9-1",
           "nyala": "13:9:1",
           "pilihan": ["amwal", {"teks": "yang mengetahui", "dari": ["alim"], "kutipan": "Yang mengetahui semua yang gaib dan yang"}, "kalb", "awlad"],
           "jawab": 1,
           "alasan": "Di terjemahannya: “Yang mengetahui semua yang gaib dan yang”."
+        },
+        {
+          "id": "bank-18-22-14",
+          "nyala": "18:22:14",
+          "pilihan": [
+            {"teks": "hartanya", "dari": ["amwal"]},
+            {"teks": "kitabnya", "dari": ["kitab"]},
+            {"teks": "anjingnya", "dari": ["kalb"], "kutipan": "yang ke delapan adalah anjingnya"},
+            {"teks": "penanya", "dari": ["qalam"]}
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “yang ke delapan adalah anjingnya”."
         },
         {
           "id": "bank-23-92-1",
@@ -79,6 +152,87 @@
           ],
           "jawab": 0,
           "alasan": "Di terjemahannya: “demikian itu ialah Tuhan Yang mengetahui yang gaib dan yang nyata”."
+        },
+        {
+          "id": "bank-34-3-11",
+          "nyala": "34:3:11",
+          "pilihan": ["kitab", "awlad", "amwal", {"teks": "yang mengetahui", "dari": ["alim"], "kutipan": "Yang Mengetahui yang gaib"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Yang Mengetahui yang gaib”."
+        },
+        {
+          "id": "bank-37-84-4",
+          "nyala": "37:84:4",
+          "pilihan": [
+            {"teks": "dengan hati", "dari": ["bi", "qalb"], "kutipan": "dengan hati yang suci"},
+            {"teks": "dengan kitab", "dari": ["bi", "kitab"]},
+            {"teks": "dengan ilmu", "dari": ["bi", "ilm"]},
+            {"teks": "dan hati", "dari": ["wa", "qalb"]}
+          ],
+          "jawab": 0,
+          "alasan": "بِـ yang menempel berarti dengan. Di terjemahannya: “dengan hati yang suci”."
+        },
+        {
+          "id": "bank-42-24-12",
+          "nyala": "42:24:12",
+          "pilihan": [
+            {"teks": "hatimu", "dari": ["qalb"], "kutipan": "niscaya Dia mengunci mati hatimu"},
+            {"teks": "penamu", "dari": ["qalam"]},
+            {"teks": "hartamu", "dari": ["amwal"]},
+            {"teks": "ilmumu", "dari": ["ilm"]}
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “niscaya Dia mengunci mati hatimu”."
+        },
+        {
+          "id": "bank-45-29-2",
+          "nyala": "45:29:2",
+          "pilihan": [
+            {"teks": "pena Kami", "dari": ["qalam"]},
+            {"teks": "kitab Kami", "dari": ["kitab"], "kutipan": "Inilah kitab (catatan) Kami"},
+            {"teks": "ilmu Kami", "dari": ["ilm"]},
+            {"teks": "nama Kami", "dari": ["ism"]}
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Inilah kitab (catatan) Kami”."
+        },
+        {
+          "id": "bank-59-22-8",
+          "nyala": "59:22:8",
+          "pilihan": [{"teks": "yang mengetahui", "dari": ["alim"], "kutipan": "Yang Mengetahui yang gaib dan yang nyata"}, "kalb", "alamin", "qalam"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Yang Mengetahui yang gaib dan yang nyata”."
+        },
+        {
+          "id": "bank-64-11-12",
+          "nyala": "64:11:12",
+          "pilihan": [
+            {"teks": "kitabnya", "dari": ["kitab"]},
+            {"teks": "hatinya", "dari": ["qalb"], "kutipan": "Dia akan memberi petunjuk kepada hatinya"},
+            {"teks": "namanya", "dari": ["ism"]},
+            {"teks": "ilmunya", "dari": ["ilm"]}
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Dia akan memberi petunjuk kepada hatinya”."
+        },
+        {
+          "id": "bank-72-26-1",
+          "nyala": "72:26:1",
+          "pilihan": ["alamin", {"teks": "yang mengetahui", "dari": ["alim"], "kutipan": "Yang Mengetahui yang gaib"}, "awlad", "amwal"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Yang Mengetahui yang gaib”."
+        },
+        {
+          "id": "bank-84-7-4",
+          "nyala": "84:7:4",
+          "pilihan": [
+            {"teks": "kitabnya", "dari": ["kitab"], "kutipan": "orang yang diberikan kitabnya dari sebelah kanannya"},
+            {"teks": "ilmunya", "dari": ["ilm"]},
+            {"teks": "hatinya", "dari": ["qalb"]},
+            {"teks": "hartanya", "dari": ["amwal"]}
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “orang yang diberikan kitabnya dari sebelah kanannya”."
         }
       ]
     },
@@ -108,7 +262,8 @@
       "soal": [
         {"id":"bank-cari-13-9-1","ayat":{"lokasi":"13:9","kata":["عَـٰلِمُ","ٱلْغَيْبِ","وَٱلشَّهَـٰدَةِ","ٱلْكَبِيرُ","ٱلْمُتَعَالِ"]},"cari":"13:9:1","kosakata":"alim","arti":"yang mengetahui","terjemahan":"Yang mengetahui semua yang gaib dan yang tampak; Yang Maha Besar lagi Maha Tinggi.","kenal":{}},
         {"id":"bank-cari-23-92-1","ayat":{"lokasi":"23:92","kata":["عَـٰلِمِ","ٱلْغَيْبِ","وَٱلشَّهَـٰدَةِ","فَتَعَـٰلَىٰ","عَمَّا","يُشْرِكُونَ"]},"cari":"23:92:1","kosakata":"alim","arti":"yang mengetahui","terjemahan":"Yang mengetahui semua yang gaib dan semua yang tampak, maka Maha Tinggilah Dia dari apa yang mereka persekutukan.","kenal":{}},
-        {"id":"bank-cari-32-6-2","ayat":{"lokasi":"32:6","kata":["ذَٰلِكَ","عَـٰلِمُ","ٱلْغَيْبِ","وَٱلشَّهَـٰدَةِ","ٱلْعَزِيزُ","ٱلرَّحِيمُ"]},"cari":"32:6:2","kosakata":"alim","arti":"yang mengetahui","terjemahan":"Yang demikian itu ialah Tuhan Yang mengetahui yang gaib dan yang nyata, Yang Maha Perkasa lagi Maha Penyayang,","kenal":{"32:6:6":{"dari":["rahim"],"teks":"Maha Penyayang"}}}
+        {"id":"bank-cari-32-6-2","ayat":{"lokasi":"32:6","kata":["ذَٰلِكَ","عَـٰلِمُ","ٱلْغَيْبِ","وَٱلشَّهَـٰدَةِ","ٱلْعَزِيزُ","ٱلرَّحِيمُ"]},"cari":"32:6:2","kosakata":"alim","arti":"yang mengetahui","terjemahan":"Yang demikian itu ialah Tuhan Yang mengetahui yang gaib dan yang nyata, Yang Maha Perkasa lagi Maha Penyayang,","kenal":{"32:6:6":{"dari":["rahim"],"teks":"Maha Penyayang"}}},
+        {"id":"bank-cari-72-26-1","ayat":{"lokasi":"72:26","kata":["عَـٰلِمُ","ٱلْغَيْبِ","فَلَا","يُظْهِرُ","عَلَىٰ","غَيْبِهِۦٓ","أَحَدًا"]},"cari":"72:26:1","kosakata":"alim","arti":"yang mengetahui","terjemahan":"(Dia adalah Tuhan) Yang Mengetahui yang gaib, maka Dia tidak memperlihatkan kepada seorang pun tentang yang gaib itu.","kenal":{}}
       ]
     }
   ]

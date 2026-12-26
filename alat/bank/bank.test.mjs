@@ -57,7 +57,12 @@ test('ayatnya sama dengan data, dipakai, dan bisa ditampilkan', () => {
   ditolak((b) => { ayat(b)[0].kata.pop(); }, /katanya tidak sama/);
   ditolak((b) => { ayat(b).push(structuredClone(ayat(b)[0])); }, /ada dua/);
   ditolak((b) => { ayat(b).push({ lokasi: '103:1', kata: [r.kata.get('103:1:1').teks] }); }, /ayat 103:1 tidak dipakai/);
-  ditolak((b) => { ayat(b)[0].kata[0] += ' \u06DA'; }, /belum didukung font/);
+  // Tanda waqaf harus ikut persis seperti di data.
+  ditolak((b) => { ayat(b)[0].kata[0] += ' \u06DA'; }, /katanya tidak sama/);
+  ditolak((b) => {
+    const a = Object.values(b).flatMap((x) => x.latihan).flatMap((l) => l.ayat ?? []).find((x) => x.kata.some((k) => k.includes(' ')));
+    a.kata = a.kata.map((k) => k.split(' ')[0]);
+  }, /katanya tidak sama/);
   ditolak((b) => { ayat(b)[0].kata.push(...ayat(b)[1].kata, ...ayat(b)[2].kata, ...ayat(b)[3].kata); }, /batasnya 36/);
 });
 

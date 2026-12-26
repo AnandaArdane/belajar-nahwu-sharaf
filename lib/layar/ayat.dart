@@ -138,6 +138,9 @@ class _LayarAyatState extends State<LayarAyat> {
     );
   }
 
+  /// Satu huruf untuk seluruh ayatnya kalau ada tanda bacaannya.
+  late final _huruf = HurufArab.untukFrasa(widget.ayat.kata.map((k) => k.teks));
+
   Widget _kata(Set<int> menyala) => Padding(
     padding: const EdgeInsets.symmetric(horizontal: 14),
     child: Wrap(
@@ -149,6 +152,7 @@ class _LayarAyatState extends State<LayarAyat> {
         for (final (i, k) in widget.ayat.kata.indexed)
           _Kata(
             k.teks,
+            huruf: _huruf,
             dikenal: menyala.contains(i),
             dipilih: i == _dipilih,
             ketuk: () => setState(() => _dipilih = i),
@@ -173,6 +177,7 @@ class _LayarAyatState extends State<LayarAyat> {
               ukuran: 34,
               tinggi: 1.7,
               warna: dikenal ? Warna.kuning : Warna.latar,
+              huruf: _huruf,
             ),
             Kalimat([
               (
@@ -220,12 +225,14 @@ class _LayarAyatState extends State<LayarAyat> {
 class _Kata extends StatelessWidget {
   const _Kata(
     this.teks, {
+    required this.huruf,
     required this.dikenal,
     required this.dipilih,
     required this.ketuk,
   });
 
   final String teks;
+  final HurufArab? huruf;
   final bool dikenal;
   final bool dipilih;
   final VoidCallback ketuk;
@@ -258,6 +265,7 @@ class _Kata extends StatelessWidget {
                 ukuran: 36,
                 tinggi: 1.6,
                 warna: warna,
+                huruf: huruf,
               ),
             ),
           ),

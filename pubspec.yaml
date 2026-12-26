@@ -35,3 +35,6 @@ flutter:
     - family: Baloo Bhaijaan 2
       fonts:
         - asset: aset/font/BalooBhaijaan2.ttf
+    - family: Noto Sans Arabic
+      fonts:
+        - asset: aset/font/NotoSansArabic.ttf

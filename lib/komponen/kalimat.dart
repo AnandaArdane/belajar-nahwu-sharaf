@@ -189,6 +189,9 @@ class _KalimatState extends State<Kalimat> {
 
 /// Huruf yang dipisah spasi tetap, misalnya ع ل م, dianggap satu kata.
 final _kataArab = RegExp(r'[\u0600-\u06FF]+(?:\u00A0[\u0600-\u06FF]+)*');
+
+/// Kata-kata Arab yang berurutan, misalnya ثَقُلَتْ مَوَٰزِينُهُۥ.
+final _frasaArab = RegExp(r'[\u0600-\u06FF]+(?:[ \u00A0][\u0600-\u06FF]+)*');
 final _tandaBaca = RegExp(r'^[.,:;?!]');
 
 /// Tanpa penanda kiri-ke-kanan ini, "tidak ada ال. ٱلْحَمْدُ diawali" tampil
@@ -198,15 +201,24 @@ const _kiriKeKanan = '\u200E';
 /// Kata Arab di tengah kalimat memakai huruf yang harakatnya terbaca.
 List<TextSpan> _denganArab(String teks, TextStyle? gaya) {
   final hasil = <TextSpan>[];
+  final frasaBertanda = [
+    for (final m in _frasaArab.allMatches(teks))
+      if (HurufArab.untukFrasa([m[0]!]) case final huruf?)
+        (awal: m.start, akhir: m.end, huruf: huruf),
+  ];
   teks.splitMapJoin(
     _kataArab,
     onMatch: (m) {
       final kata = m[0]!;
+      final frasa = frasaBertanda
+          .where((f) => f.awal <= m.start && m.end <= f.akhir)
+          .firstOrNull;
+      final huruf = frasa?.huruf ?? HurufArab.untuk(kata);
       hasil.add(
         TextSpan(
           text: kata,
           style: (gaya ?? const TextStyle()).copyWith(
-            fontFamily: HurufArab.untuk(kata).keluarga,
+            fontFamily: huruf.keluarga,
           ),
         ),
       );

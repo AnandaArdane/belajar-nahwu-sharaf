@@ -2,15 +2,25 @@ import 'package:flutter/widgets.dart';
 
 enum HurufArab {
   readexPro('Readex Pro'),
-  balooBhaijaan('Baloo Bhaijaan 2');
+  balooBhaijaan('Baloo Bhaijaan 2'),
+  notoSansArabic('Noto Sans Arabic');
 
   const HurufArab(this.keluarga);
 
   final String keluarga;
 
+  // Tanda waqaf dan tanda bacaan lain, misalnya bulatan kecil di ءَامَنُوا۟.
+  static final _tandaBacaan = RegExp('[\u06D6-\u06ED]');
+
   /// Di Readex Pro, tanwin dhammah tampak seperti dhammah biasa.
   static HurufArab untuk(String teks) =>
-      teks.contains('\u064C') ? balooBhaijaan : readexPro;
+      untukFrasa([teks]) ??
+      (teks.contains('\u064C') ? balooBhaijaan : readexPro);
+
+  /// Satu huruf untuk seluruh frasa atau ayat yang memuat tanda bacaan, karena
+  /// dua huruf lainnya tidak punya tanda itu. Kosong kalau tidak ada tandanya.
+  static HurufArab? untukFrasa(Iterable<String> kata) =>
+      kata.any(_tandaBacaan.hasMatch) ? notoSansArabic : null;
 
   /// Semua tanwin memakai Baloo, untuk layar yang desainnya begitu.
   static HurufArab bertanwin(String teks) =>
@@ -47,7 +57,8 @@ class TeksArab extends StatelessWidget {
   final FontWeight tebal;
   final Color? warna;
 
-  /// Kalau kosong, dipilih dari teksnya dengan [HurufArab.untuk].
+  /// Kalau kosong, dipilih dari teksnya dengan [HurufArab.untuk]. Teks yang
+  /// memuat tanda bacaan tetap memakai [HurufArab.notoSansArabic].
   final HurufArab? huruf;
 
   @override
@@ -98,7 +109,9 @@ TextSpan susunTeksArab(
     !potongan.any((p) => _diawaliHarakat.hasMatch(p.teks)),
     'Harakat terpisah dari hurufnya: ${potongan.map((p) => p.teks).join('|')}',
   );
-  final dipakai = huruf ?? HurufArab.untuk(potongan.map((p) => p.teks).join());
+  final teks = potongan.map((p) => p.teks).join();
+  final dipakai =
+      HurufArab.untukFrasa([teks]) ?? huruf ?? HurufArab.untuk(teks);
   return TextSpan(
     style: TextStyle(
       fontFamily: dipakai.keluarga,

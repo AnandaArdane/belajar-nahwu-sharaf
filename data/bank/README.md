@@ -15,7 +15,7 @@ Isi `latihan` sama bentuknya dengan `latihan` di [berkas pelajaran](../pelajaran
 - Kata yang sudah ditanyakan di pelajaran atau di berkas bank lain tidak ditanyakan lagi.
 - Kunci `arti-ayat` selalu ditulis `{ "teks": …, "dari": […], "kutipan": … }`. `kutipan` disalin dari terjemahan ayatnya dan juga tampil di `alasan`.
 - Satu ayat ditulis sekali di setiap latihan, paling panjang 36 huruf tanpa harakat dan spasi, dan setiap ayat dipakai.
-- Ayat yang memuat tanda U+06D6–U+06ED, termasuk tanda waqaf, belum dipakai sampai fontnya diputuskan. Lihat [Teks Arab](../../docs/teks-arab.md).
+- Tanda waqaf ikut di kata sebelumnya, dipisah spasi, sama persis dengan datanya. Potongan ayat sebaiknya berhenti di tanda waqaf atau di akhir ayat.
 
 ## Memeriksa
 
@@ -33,20 +33,20 @@ Yang tidak bisa diperiksa mesin: apakah kutipannya memang menerjemahkan kata yan
 
 | Pelajaran | Di pelajaran | Di bank | Dari arti ke kata Arab | Tersedia sampai di sini |
 | --- | --- | --- | --- | --- |
-| 1.1 | 1 | 30 | 16 | 31 |
-| 1.2 | 5 | 127 | 52 | 163 |
-| 1.3 | 6 | 169 | 72 | 338 |
-| 1.4 | 6 | 99 | 40 | 443 |
-| 1.5 | 6 | 158 | 67 | 607 |
-| 1.6 | 6 | 210 | 80 | 823 |
-| 1.7 | 6 | 28 | 15 | 857 |
-| 1.8 | 6 | 70 | 25 | 933 |
-| 1.9 | 6 | 117 | 32 | 1056 |
-| 1.10 | 6 | 18 | 12 | 1080 |
+| 1.1 | 1 | 59 | 21 | 60 |
+| 1.2 | 5 | 127 | 52 | 192 |
+| 1.3 | 6 | 169 | 72 | 367 |
+| 1.4 | 6 | 99 | 40 | 472 |
+| 1.5 | 6 | 158 | 67 | 636 |
+| 1.6 | 6 | 210 | 80 | 852 |
+| 1.7 | 6 | 45 | 16 | 903 |
+| 1.8 | 6 | 70 | 25 | 979 |
+| 1.9 | 6 | 117 | 32 | 1102 |
+| 1.10 | 6 | 32 | 13 | 1140 |
 
 Kolom “Dari arti ke kata Arab” sudah termasuk di kolom “Di bank”.
 
-1.1, 1.7, dan 1.10 sedikit karena kata barunya jarang ada di potongan ayat yang pendek dan tanpa tanda yang tertunda. Soal 1.1 dan yang lain bisa ditambah setelah font mendukung tanda itu. Satu kata ditanyakan paling banyak 28 kali di seluruh bank, dan gabungan kata paling banyak 18 kali, supaya latihannya tidak dikuasai beberapa kata yang sering muncul.
+1.7 dan 1.10 paling sedikit karena kata barunya jarang ada di potongan ayat yang pendek. Karena itu 1.10 juga menanyakan kata dari pelajaran sebelumnya yang berakhiran kata ganti, misalnya قَلْبُهُۥ. Pengecohnya memakai akhiran yang sama, jadi yang diuji tetap arti katanya. Satu kata ditanyakan paling banyak 28 kali di seluruh bank, dan gabungan kata paling banyak 18 kali, supaya latihannya tidak dikuasai beberapa kata yang sering muncul.
 
 ## Yang sengaja tidak dipakai
 
@@ -55,6 +55,7 @@ Kolom “Dari arti ke kata Arab” sudah termasuk di kolom “Di bank”.
 - رَبِّ yang berarti seruan “Ya Tuhanku”, karena tulisannya tampak seperti Tuhan saja.
 - رَبُّكِ untuk perempuan, karena yang diajarkan رَبُّكَ.
 - Potongan yang salah dipahami kalau berdiri sendiri, misalnya ucapan orang musyrik.
+- وَ yang tidak diterjemahkan “dan”, misalnya وَرَبِّنَا yang berarti “demi Tuhan kami”.
 - Ayat yang hampir sama dengan soal lain di kata yang sama.
 
 ## Soal dari arti ke kata Arab

@@ -7,16 +7,40 @@
       "judul": "Apa arti yang menyala?",
       "benar": "{kata} berarti {kunci}.",
       "ayat": [
+        {"lokasi": "2:2", "kata": ["ذَٰلِكَ", "ٱلْكِتَـٰبُ", "لَا", "رَيْبَ ۛ", "فِيهِ ۛ", "هُدًى", "لِّلْمُتَّقِينَ"]},
+        {"lokasi": "2:145:20-28", "kata": ["وَلَئِنِ", "ٱتَّبَعْتَ", "أَهْوَآءَهُم", "مِّنۢ", "بَعْدِ", "مَا", "جَآءَكَ", "مِنَ", "ٱلْعِلْمِ ۙ"]},
+        {"lokasi": "3:110:13-19", "kata": ["وَلَوْ", "ءَامَنَ", "أَهْلُ", "ٱلْكِتَـٰبِ", "لَكَانَ", "خَيْرًا", "لَّهُم ۚ"]},
+        {"lokasi": "8:75:10-17", "kata": ["وَأُو۟لُوا۟", "ٱلْأَرْحَامِ", "بَعْضُهُمْ", "أَوْلَىٰ", "بِبَعْضٍ", "فِى", "كِتَـٰبِ", "ٱللَّهِ ۗ"]},
+        {"lokasi": "11:1:2-10", "kata": ["كِتَـٰبٌ", "أُحْكِمَتْ", "ءَايَـٰتُهُۥ", "ثُمَّ", "فُصِّلَتْ", "مِن", "لَّدُنْ", "حَكِيمٍ", "خَبِيرٍ"]},
         {"lokasi": "11:6:13-16", "kata": ["كُلٌّ", "فِى", "كِتَـٰبٍ", "مُّبِينٍ"]},
+        {"lokasi": "11:110:1-6", "kata": ["وَلَقَدْ", "ءَاتَيْنَا", "مُوسَى", "ٱلْكِتَـٰبَ", "فَٱخْتُلِفَ", "فِيهِ ۚ"]},
+        {"lokasi": "17:13:7-13", "kata": ["وَنُخْرِجُ", "لَهُۥ", "يَوْمَ", "ٱلْقِيَـٰمَةِ", "كِتَـٰبًا", "يَلْقَىٰهُ", "مَنشُورًا"]},
         {"lokasi": "17:58:14-18", "kata": ["كَانَ", "ذَٰلِكَ", "فِى", "ٱلْكِتَـٰبِ", "مَسْطُورًا"]},
+        {"lokasi": "20:52", "kata": ["قَالَ", "عِلْمُهَا", "عِندَ", "رَبِّى", "فِى", "كِتَـٰبٍ ۖ", "لَّا", "يَضِلُّ", "رَبِّى", "وَلَا", "يَنسَى"]},
         {"lokasi": "20:114:14-17", "kata": ["وَقُل", "رَّبِّ", "زِدْنِى", "عِلْمًا"]},
+        {"lokasi": "21:10:1-6", "kata": ["لَقَدْ", "أَنزَلْنَآ", "إِلَيْكُمْ", "كِتَـٰبًا", "فِيهِ", "ذِكْرُكُمْ ۖ"]},
+        {"lokasi": "21:35:5-10", "kata": ["وَنَبْلُوكُم", "بِٱلشَّرِّ", "وَٱلْخَيْرِ", "فِتْنَةً ۖ", "وَإِلَيْنَا", "تُرْجَعُونَ"]},
+        {"lokasi": "21:111", "kata": ["وَإِنْ", "أَدْرِى", "لَعَلَّهُۥ", "فِتْنَةٌ", "لَّكُمْ", "وَمَتَـٰعٌ", "إِلَىٰ", "حِينٍ"]},
+        {"lokasi": "22:70:10-18", "kata": ["إِنَّ", "ذَٰلِكَ", "فِى", "كِتَـٰبٍ ۚ", "إِنَّ", "ذَٰلِكَ", "عَلَى", "ٱللَّهِ", "يَسِيرٌ"]},
+        {"lokasi": "23:62:6-12", "kata": ["وَلَدَيْنَا", "كِتَـٰبٌ", "يَنطِقُ", "بِٱلْحَقِّ ۚ", "وَهُمْ", "لَا", "يُظْلَمُونَ"]},
+        {"lokasi": "25:20:13-17", "kata": ["وَجَعَلْنَا", "بَعْضَكُمْ", "لِبَعْضٍ", "فِتْنَةً", "أَتَصْبِرُونَ ۗ"]},
+        {"lokasi": "27:15:1-5", "kata": ["وَلَقَدْ", "ءَاتَيْنَا", "دَاوُۥدَ", "وَسُلَيْمَـٰنَ", "عِلْمًا ۖ"]},
         {"lokasi": "28:2", "kata": ["تِلْكَ", "ءَايَـٰتُ", "ٱلْكِتَـٰبِ", "ٱلْمُبِينِ"]},
+        {"lokasi": "29:49:1-9", "kata": ["بَلْ", "هُوَ", "ءَايَـٰتٌۢ", "بَيِّنَـٰتٌ", "فِى", "صُدُورِ", "ٱلَّذِينَ", "أُوتُوا۟", "ٱلْعِلْمَ ۚ"]},
+        {"lokasi": "30:29:1-7", "kata": ["بَلِ", "ٱتَّبَعَ", "ٱلَّذِينَ", "ظَلَمُوٓا۟", "أَهْوَآءَهُم", "بِغَيْرِ", "عِلْمٍ ۖ"]},
         {"lokasi": "37:117", "kata": ["وَءَاتَيْنَـٰهُمَا", "ٱلْكِتَـٰبَ", "ٱلْمُسْتَبِينَ"]},
         {"lokasi": "39:49:16-22", "kata": ["بَلْ", "هِىَ", "فِتْنَةٌ", "وَلَـٰكِنَّ", "أَكْثَرَهُمْ", "لَا", "يَعْلَمُونَ"]},
         {"lokasi": "40:2", "kata": ["تَنزِيلُ", "ٱلْكِتَـٰبِ", "مِنَ", "ٱللَّهِ", "ٱلْعَزِيزِ", "ٱلْعَلِيمِ"]},
         {"lokasi": "40:35:16-23", "kata": ["كَذَٰلِكَ", "يَطْبَعُ", "ٱللَّهُ", "عَلَىٰ", "كُلِّ", "قَلْبِ", "مُتَكَبِّرٍ", "جَبَّارٍ"]},
+        {"lokasi": "41:3", "kata": ["كِتَـٰبٌ", "فُصِّلَتْ", "ءَايَـٰتُهُۥ", "قُرْءَانًا", "عَرَبِيًّا", "لِّقَوْمٍ", "يَعْلَمُونَ"]},
+        {"lokasi": "41:41:7-9", "kata": ["وَإِنَّهُۥ", "لَكِتَـٰبٌ", "عَزِيزٌ"]},
+        {"lokasi": "42:17:1-6", "kata": ["ٱللَّهُ", "ٱلَّذِىٓ", "أَنزَلَ", "ٱلْكِتَـٰبَ", "بِٱلْحَقِّ", "وَٱلْمِيزَانَ ۗ"]},
         {"lokasi": "46:2", "kata": ["تَنزِيلُ", "ٱلْكِتَـٰبِ", "مِنَ", "ٱللَّهِ", "ٱلْعَزِيزِ", "ٱلْحَكِيمِ"]},
+        {"lokasi": "46:12:1-6", "kata": ["وَمِن", "قَبْلِهِۦ", "كِتَـٰبُ", "مُوسَىٰٓ", "إِمَامًا", "وَرَحْمَةً ۚ"]},
+        {"lokasi": "50:4", "kata": ["قَدْ", "عَلِمْنَا", "مَا", "تَنقُصُ", "ٱلْأَرْضُ", "مِنْهُمْ ۖ", "وَعِندَنَا", "كِتَـٰبٌ", "حَفِيظٌۢ"]},
+        {"lokasi": "54:27", "kata": ["إِنَّا", "مُرْسِلُوا۟", "ٱلنَّاقَةِ", "فِتْنَةً", "لَّهُمْ", "فَٱرْتَقِبْهُمْ", "وَٱصْطَبِرْ"]},
         {"lokasi": "56:78", "kata": ["فِى", "كِتَـٰبٍ", "مَّكْنُونٍ"]},
+        {"lokasi": "64:15:1-4", "kata": ["إِنَّمَآ", "أَمْوَٰلُكُمْ", "وَأَوْلَـٰدُكُمْ", "فِتْنَةٌ ۚ"]},
         {"lokasi": "78:29", "kata": ["وَكُلَّ", "شَىْءٍ", "أَحْصَيْنَـٰهُ", "كِتَـٰبًا"]},
         {"lokasi": "83:7", "kata": ["كَلَّآ", "إِنَّ", "كِتَـٰبَ", "ٱلْفُجَّارِ", "لَفِى", "سِجِّينٍ"]},
         {"lokasi": "83:9", "kata": ["كِتَـٰبٌ", "مَّرْقُومٌ"]},
@@ -24,11 +48,60 @@
       ],
       "soal": [
         {
+          "id": "bank-2-2-2",
+          "nyala": "2:2:2",
+          "pilihan": [{"teks": "kitab", "dari": ["kitab"], "kutipan": "Kitab (Al-Qur`ān)"}, "qalb", "qalam", "fitnah"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Kitab (Al-Qur`ān)”."
+        },
+        {
+          "id": "bank-2-145-28",
+          "nyala": "2:145:28",
+          "pilihan": ["kitab", "qalam", {"teks": "ilmu", "dari": ["ilm"], "kutipan": "setelah datang ilmu kepadamu"}, "fitnah"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “setelah datang ilmu kepadamu”."
+        },
+        {
+          "id": "bank-3-110-16",
+          "nyala": "3:110:16",
+          "pilihan": ["qalam", "qalb", {"teks": "kitab", "dari": ["kitab"], "kutipan": "Sekiranya ahli kitab beriman"}, "fitnah"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Sekiranya ahli kitab beriman”."
+        },
+        {
+          "id": "bank-8-75-16",
+          "nyala": "8:75:16",
+          "pilihan": ["fitnah", "qalam", {"teks": "kitab", "dari": ["kitab"], "kutipan": "di dalam kitab Allah"}, "qalb"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “di dalam kitab Allah”."
+        },
+        {
+          "id": "bank-11-1-2",
+          "nyala": "11:1:2",
+          "pilihan": ["qalam", "ilm", "fitnah", {"teks": "kitab", "dari": ["kitab"], "kutipan": "suatu kitab yang ayat-ayatnya disusun dengan rapi"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “suatu kitab yang ayat-ayatnya disusun dengan rapi”."
+        },
+        {
           "id": "bank-11-6-15",
           "nyala": "11:6:15",
           "pilihan": ["qalb", {"teks": "kitab", "dari": ["kitab"], "kutipan": "Semuanya tertulis dalam Kitab yang nyata"}, "ilm", "fitnah"],
           "jawab": 1,
           "alasan": "Di terjemahannya: “Semuanya tertulis dalam Kitab yang nyata”."
+        },
+        {
+          "id": "bank-11-110-4",
+          "nyala": "11:110:4",
+          "pilihan": ["ilm", "fitnah", "qalam", {"teks": "kitab", "dari": ["kitab"], "kutipan": "Kami telah memberikan Kitab (Taurat) kepada Musa"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Kami telah memberikan Kitab (Taurat) kepada Musa”."
+        },
+        {
+          "id": "bank-17-13-11",
+          "nyala": "17:13:11",
+          "pilihan": ["fitnah", {"teks": "kitab", "dari": ["kitab"], "kutipan": "sebuah kitab yang dijumpainya terbuka"}, "ilm", "qalb"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “sebuah kitab yang dijumpainya terbuka”."
         },
         {
           "id": "bank-17-58-17",
@@ -38,6 +111,13 @@
           "alasan": "Di terjemahannya: “telah tertulis di dalam kitab”."
         },
         {
+          "id": "bank-20-52-6",
+          "nyala": "20:52:6",
+          "pilihan": ["qalb", {"teks": "kitab", "dari": ["kitab"], "kutipan": "di dalam sebuah kitab"}, "ilm", "fitnah"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “di dalam sebuah kitab”."
+        },
+        {
           "id": "bank-20-114-17",
           "nyala": "20:114:17",
           "pilihan": ["qalb", "qalam", "fitnah", {"teks": "ilmu", "dari": ["ilm"], "kutipan": "tambahkanlah kepadaku ilmu pengetahuan"}],
@@ -45,11 +125,79 @@
           "alasan": "Di terjemahannya: “tambahkanlah kepadaku ilmu pengetahuan”."
         },
         {
+          "id": "bank-21-10-4",
+          "nyala": "21:10:4",
+          "pilihan": [{"teks": "kitab", "dari": ["kitab"], "kutipan": "telah Kami turunkan kepada kamu sebuah kitab"}, "qalam", "fitnah", "ilm"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “telah Kami turunkan kepada kamu sebuah kitab”."
+        },
+        {
+          "id": "bank-21-35-8",
+          "nyala": "21:35:8",
+          "pilihan": [
+            {"teks": "cobaan", "dari": ["fitnah"], "kutipan": "Kami akan menguji kamu dengan keburukan dan kebaikan sebagai cobaan"},
+            "kitab",
+            "ilm",
+            "qalb"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Kami akan menguji kamu dengan keburukan dan kebaikan sebagai cobaan”."
+        },
+        {
+          "id": "bank-21-111-4",
+          "nyala": "21:111:4",
+          "pilihan": ["ilm", "qalb", {"teks": "cobaan", "dari": ["fitnah"], "kutipan": "cobaan bagi kamu dan kesenangan"}, "qalam"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “cobaan bagi kamu dan kesenangan”."
+        },
+        {
+          "id": "bank-22-70-13",
+          "nyala": "22:70:13",
+          "pilihan": ["qalb", "ilm", "fitnah", {"teks": "kitab", "dari": ["kitab"], "kutipan": "terdapat dalam sebuah kitab"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “terdapat dalam sebuah kitab”."
+        },
+        {
+          "id": "bank-23-62-7",
+          "nyala": "23:62:7",
+          "pilihan": ["ilm", {"teks": "kitab", "dari": ["kitab"], "kutipan": "suatu kitab yang membicarakan kebenaran"}, "qalb", "fitnah"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “suatu kitab yang membicarakan kebenaran”."
+        },
+        {
+          "id": "bank-25-20-16",
+          "nyala": "25:20:16",
+          "pilihan": ["qalam", "qalb", "ilm", {"teks": "cobaan", "dari": ["fitnah"], "kutipan": "sebagian kamu cobaan bagi sebagian yang lain"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “sebagian kamu cobaan bagi sebagian yang lain”."
+        },
+        {
+          "id": "bank-27-15-5",
+          "nyala": "27:15:5",
+          "pilihan": ["qalb", "fitnah", "qalam", {"teks": "ilmu", "dari": ["ilm"], "kutipan": "Kami telah memberi ilmu kepada Dāwūd dan Sulaymān"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Kami telah memberi ilmu kepada Dāwūd dan Sulaymān”."
+        },
+        {
           "id": "bank-28-2-3",
           "nyala": "28:2:3",
           "pilihan": [{"teks": "kitab", "dari": ["kitab"], "kutipan": "Ini adalah ayat-ayat Kitab (Al-Qur`ān) yang nyata"}, "ilm", "qalam", "fitnah"],
           "jawab": 0,
           "alasan": "Di terjemahannya: “Ini adalah ayat-ayat Kitab (Al-Qur`ān) yang nyata”."
+        },
+        {
+          "id": "bank-29-49-9",
+          "nyala": "29:49:9",
+          "pilihan": [{"teks": "ilmu", "dari": ["ilm"], "kutipan": "di dalam dada orang-orang yang diberi ilmu"}, "qalam", "kitab", "fitnah"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “di dalam dada orang-orang yang diberi ilmu”."
+        },
+        {
+          "id": "bank-30-29-7",
+          "nyala": "30:29:7",
+          "pilihan": ["qalb", "kitab", "fitnah", {"teks": "ilmu", "dari": ["ilm"], "kutipan": "mengikuti hawa nafsunya tanpa ilmu pengetahuan"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “mengikuti hawa nafsunya tanpa ilmu pengetahuan”."
         },
         {
           "id": "bank-37-117-2",
@@ -90,6 +238,27 @@
           "alasan": "Di terjemahannya: “Demikianlah Allah mengunci mati hati orang yang sombong dan sewenang-wenang”."
         },
         {
+          "id": "bank-41-3-1",
+          "nyala": "41:3:1",
+          "pilihan": ["qalam", "fitnah", "ilm", {"teks": "kitab", "dari": ["kitab"], "kutipan": "Kitab yang dijelaskan ayat-ayatnya"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Kitab yang dijelaskan ayat-ayatnya”."
+        },
+        {
+          "id": "bank-41-41-8",
+          "nyala": "41:41:8",
+          "pilihan": ["ilm", {"teks": "kitab", "dari": ["kitab"], "kutipan": "adalah kitab yang mulia"}, "fitnah", "qalb"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “adalah kitab yang mulia”."
+        },
+        {
+          "id": "bank-42-17-4",
+          "nyala": "42:17:4",
+          "pilihan": ["ilm", {"teks": "kitab", "dari": ["kitab"], "kutipan": "yang menurunkan kitab dengan (membawa) kebenaran"}, "qalam", "qalb"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “yang menurunkan kitab dengan (membawa) kebenaran”."
+        },
+        {
           "id": "bank-46-2-2",
           "nyala": "46:2:2",
           "pilihan": ["qalb", "qalam", "fitnah", {"teks": "kitab", "dari": ["kitab"], "kutipan": "Diturunkan kitab ini dari Allah Yang Maha"}],
@@ -97,11 +266,39 @@
           "alasan": "Di terjemahannya: “Diturunkan kitab ini dari Allah Yang Maha”."
         },
         {
+          "id": "bank-46-12-3",
+          "nyala": "46:12:3",
+          "pilihan": ["qalb", "ilm", {"teks": "kitab", "dari": ["kitab"], "kutipan": "telah ada kitab Musa sebagai petunjuk dan rahmat"}, "qalam"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “telah ada kitab Musa sebagai petunjuk dan rahmat”."
+        },
+        {
+          "id": "bank-50-4-8",
+          "nyala": "50:4:8",
+          "pilihan": [{"teks": "kitab", "dari": ["kitab"], "kutipan": "ada kitab yang memelihara"}, "fitnah", "qalam", "qalb"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “ada kitab yang memelihara”."
+        },
+        {
+          "id": "bank-54-27-4",
+          "nyala": "54:27:4",
+          "pilihan": ["qalam", {"teks": "cobaan", "dari": ["fitnah"], "kutipan": "unta betina sebagai cobaan bagi mereka"}, "qalb", "kitab"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “unta betina sebagai cobaan bagi mereka”."
+        },
+        {
           "id": "bank-56-78-2",
           "nyala": "56:78:2",
           "pilihan": ["ilm", "qalb", "fitnah", {"teks": "kitab", "dari": ["kitab"], "kutipan": "pada kitab yang terpelihara"}],
           "jawab": 3,
           "alasan": "Di terjemahannya: “pada kitab yang terpelihara”."
+        },
+        {
+          "id": "bank-64-15-4",
+          "nyala": "64:15:4",
+          "pilihan": [{"teks": "cobaan", "dari": ["fitnah"], "kutipan": "hartamu dan anak-anakmu hanyalah cobaan"}, "kitab", "ilm", "qalam"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “hartamu dan anak-anakmu hanyalah cobaan”."
         },
         {
           "id": "bank-78-29-4",
@@ -165,10 +362,15 @@
       "salah": "{pilihan} berarti {artinya}.",
       "belum": "{pilihan} belum dipelajari.",
       "soal": [
+        {"id":"bank-cari-2-2-2","ayat":{"lokasi":"2:2","kata":["ذَٰلِكَ","ٱلْكِتَـٰبُ","لَا","رَيْبَ ۛ","فِيهِ ۛ","هُدًى","لِّلْمُتَّقِينَ"]},"cari":"2:2:2","kosakata":"kitab","arti":"kitab","terjemahan":"Kitab (Al-Qur`ān) ini tidak ada keraguan padanya; petunjuk bagi mereka yang bertakwa,","kenal":{"2:2:3":{"dari":["la"],"teks":"tidak"}}},
+        {"id":"bank-cari-21-111-4","ayat":{"lokasi":"21:111","kata":["وَإِنْ","أَدْرِى","لَعَلَّهُۥ","فِتْنَةٌ","لَّكُمْ","وَمَتَـٰعٌ","إِلَىٰ","حِينٍ"]},"cari":"21:111:4","kosakata":"fitnah","arti":"cobaan","terjemahan":"Dan aku tiada mengetahui, boleh jadi hal itu cobaan bagi kamu dan kesenangan sampai kepada suatu waktu.","kenal":{"21:111:7":{"dari":["ila"],"teks":"kepada"}}},
         {"id":"bank-cari-28-2-3","ayat":{"lokasi":"28:2","kata":["تِلْكَ","ءَايَـٰتُ","ٱلْكِتَـٰبِ","ٱلْمُبِينِ"]},"cari":"28:2:3","kosakata":"kitab","arti":"kitab","terjemahan":"Ini adalah ayat-ayat Kitab (Al-Qur`ān) yang nyata (dari Allah).","kenal":{}},
         {"id":"bank-cari-37-117-2","ayat":{"lokasi":"37:117","kata":["وَءَاتَيْنَـٰهُمَا","ٱلْكِتَـٰبَ","ٱلْمُسْتَبِينَ"]},"cari":"37:117:2","kosakata":"kitab","arti":"kitab","terjemahan":"Dan Kami berikan kepada keduanya kitab yang sangat jelas.","kenal":{}},
         {"id":"bank-cari-40-2-2","ayat":{"lokasi":"40:2","kata":["تَنزِيلُ","ٱلْكِتَـٰبِ","مِنَ","ٱللَّهِ","ٱلْعَزِيزِ","ٱلْعَلِيمِ"]},"cari":"40:2:2","kosakata":"kitab","arti":"kitab","terjemahan":"Diturunkan Kitab ini (Al-Qur`ān) dari Allah Yang Maha Perkasa lagi Maha Mengetahui,","kenal":{"40:2:3":{"dari":["min"],"teks":"dari"},"40:2:4":{"dari":["allah"],"teks":"Allah"}}},
+        {"id":"bank-cari-41-3-1","ayat":{"lokasi":"41:3","kata":["كِتَـٰبٌ","فُصِّلَتْ","ءَايَـٰتُهُۥ","قُرْءَانًا","عَرَبِيًّا","لِّقَوْمٍ","يَعْلَمُونَ"]},"cari":"41:3:1","kosakata":"kitab","arti":"kitab","terjemahan":"Kitab yang dijelaskan ayat-ayatnya, yakni bacaan dalam bahasa Arab untuk kaum yang mengetahui,","kenal":{}},
         {"id":"bank-cari-46-2-2","ayat":{"lokasi":"46:2","kata":["تَنزِيلُ","ٱلْكِتَـٰبِ","مِنَ","ٱللَّهِ","ٱلْعَزِيزِ","ٱلْحَكِيمِ"]},"cari":"46:2:2","kosakata":"kitab","arti":"kitab","terjemahan":"Diturunkan kitab ini dari Allah Yang Maha Perkasa lagi Maha Bijaksana.","kenal":{"46:2:3":{"dari":["min"],"teks":"dari"},"46:2:4":{"dari":["allah"],"teks":"Allah"}}},
+        {"id":"bank-cari-50-4-8","ayat":{"lokasi":"50:4","kata":["قَدْ","عَلِمْنَا","مَا","تَنقُصُ","ٱلْأَرْضُ","مِنْهُمْ ۖ","وَعِندَنَا","كِتَـٰبٌ","حَفِيظٌۢ"]},"cari":"50:4:8","kosakata":"kitab","arti":"kitab","terjemahan":"Sesungguhnya Kami telah mengetahui apa yang dihancurkan oleh bumi dari (tubuh-tubuh) mereka, dan pada sisi Kami pun ada kitab yang memelihara (mencatat).","kenal":{"50:4:5":{"dari":["ard"],"teks":"bumi"}}},
+        {"id":"bank-cari-54-27-4","ayat":{"lokasi":"54:27","kata":["إِنَّا","مُرْسِلُوا۟","ٱلنَّاقَةِ","فِتْنَةً","لَّهُمْ","فَٱرْتَقِبْهُمْ","وَٱصْطَبِرْ"]},"cari":"54:27:4","kosakata":"fitnah","arti":"cobaan","terjemahan":"Sesungguhnya Kami akan mengirimkan unta betina sebagai cobaan bagi mereka, maka tunggulah (tindakan) mereka dan bersabarlah.","kenal":{}},
         {"id":"bank-cari-56-78-2","ayat":{"lokasi":"56:78","kata":["فِى","كِتَـٰبٍ","مَّكْنُونٍ"]},"cari":"56:78:2","kosakata":"kitab","arti":"kitab","terjemahan":"pada kitab yang terpelihara (Lawḥ Maḥfūẓ),","kenal":{"56:78:1":{"dari":["fi"],"teks":"di"}}},
         {"id":"bank-cari-78-29-4","ayat":{"lokasi":"78:29","kata":["وَكُلَّ","شَىْءٍ","أَحْصَيْنَـٰهُ","كِتَـٰبًا"]},"cari":"78:29:4","kosakata":"kitab","arti":"kitab","terjemahan":"Dan segala sesuatu telah Kami catat dalam suatu kitab.","kenal":{}},
         {"id":"bank-cari-83-7-3","ayat":{"lokasi":"83:7","kata":["كَلَّآ","إِنَّ","كِتَـٰبَ","ٱلْفُجَّارِ","لَفِى","سِجِّينٍ"]},"cari":"83:7:3","kosakata":"kitab","arti":"kitab","terjemahan":"Sekali-kali jangan curang, karena sesungguhnya kitab orang yang durhaka tersimpan dalam Sijjīn.","kenal":{"83:7:2":{"dari":["inna"],"teks":"sesungguhnya"}}},

@@ -122,6 +122,7 @@ class _KartuAyat extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     const jenis = JenisKartu.netral;
+    final huruf = HurufArab.untukFrasa(ayat.kata);
     return KartuKata(
       jenis: jenis,
       tinggi: 206,
@@ -137,7 +138,11 @@ class _KartuAyat extends StatelessWidget {
             runSpacing: 6,
             children: [
               for (final (i, kata) in ayat.kata.indexed)
-                _kata(kata, menyala: i >= nyala.dari && i <= nyala.sampai),
+                _kata(
+                  kata,
+                  menyala: i >= nyala.dari && i <= nyala.sampai,
+                  huruf: huruf,
+                ),
             ],
           ),
           Text(
@@ -149,7 +154,11 @@ class _KartuAyat extends StatelessWidget {
     );
   }
 
-  Widget _kata(String kata, {required bool menyala}) => Container(
+  Widget _kata(
+    String kata, {
+    required bool menyala,
+    required HurufArab? huruf,
+  }) => Container(
     padding: const EdgeInsets.fromLTRB(7, 0, 7, 4),
     decoration: BoxDecoration(
       color: menyala ? Warna.kuning : null,
@@ -160,6 +169,7 @@ class _KartuAyat extends StatelessWidget {
       ukuran: 31,
       tinggi: 1.75,
       warna: menyala ? Warna.ungu : Warna.latar,
+      huruf: huruf,
     ),
   );
 }
