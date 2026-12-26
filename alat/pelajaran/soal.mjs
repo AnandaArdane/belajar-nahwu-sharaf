@@ -1,6 +1,7 @@
 // Semua jenis cek paham dan latihan. Jenis baru didaftarkan di CEK atau LATIHAN,
 // dan pelajaran memakainya lewat bidang `jenis`.
 import { akar } from './akar.mjs';
+import { kenalDi, mirip, terjemahan, tolakCari } from './balik.mjs';
 import { kerangka, penuhi } from './rujukan.mjs';
 import { BATAS, panjang } from './konteks.mjs';
 import { bacaBentuk, pecahBentuk, tolakTashrif, tulisanPelaku } from './tashrif.mjs';
@@ -142,6 +143,53 @@ function pasangArti(c, b, di) {
       c.teks(s.ingat[id], `${d}.ingat.${id}`);
       muat(c, `${d}.ingat.${id}`, [`${k.ar} berarti ${k.arti[0].arti}.`, s.ingat[id]], BATAS.umpan);
     }
+  };
+}
+
+function pilihArab(c, b, di) {
+  c.bidang(b, di, ['jenis', 'judul', 'benar', 'salah', 'soal']);
+  c.teks(b.benar, `${di}.benar`, { isian: ['kata', 'arti', 'letak'] });
+  c.teks(b.salah, `${di}.salah`, { isian: ['pilihan', 'artinya'] });
+  return (s, d) => {
+    if (!c.bidang(s, d, ['id', 'arti', 'pilihan', 'jawab'])) return;
+    if (!c.daftar(s.pilihan, `${d}.pilihan`, 4, 4) || !c.nomor(s.jawab, s.pilihan, d)) return;
+    const pilihan = s.pilihan.map((id, i) => c.kosakata(id, `${d}.pilihan[${i}]`));
+    if (pilihan.includes(null)) return;
+    const kunci = pilihan[s.jawab];
+    const dipakai = kunci.arti.find((a) => a.arti === s.arti);
+    if (!dipakai) return c.catat(d, `“${s.arti}” bukan arti ${kunci.ar}`);
+    c.surah(dipakai.lokasi, d);
+    if (panjang(s.arti) > BATAS.pilihan) c.catat(d, `artinya ${panjang(s.arti)} huruf, batasnya ${BATAS.pilihan}`);
+    pilihan.forEach((p, i) => {
+      const dp = `${d}.pilihan[${i}]`;
+      if (/\s/.test(p.ar)) c.catat(dp, `${p.ar} lebih dari satu kata`);
+      if (i === s.jawab) return;
+      if (mirip(p, kunci)) c.catat(dp, `arti ${p.ar} sama atau mirip dengan ${kunci.ar}`);
+      if (s.pilihan.indexOf(s.pilihan[i]) !== i) c.catat(dp, `pilihan ${p.ar} ada dua`);
+    });
+  };
+}
+
+function cariArti(c, b, di) {
+  c.bidang(b, di, ['jenis', 'judul', 'benar', 'salah', 'belum', 'soal']);
+  c.teks(b.benar, `${di}.benar`, { isian: ['kata', 'arti'] });
+  c.teks(b.salah, `${di}.salah`, { isian: ['pilihan', 'artinya'] });
+  c.teks(b.belum, `${di}.belum`, { isian: ['pilihan'] });
+  return (s, d) => {
+    if (!c.bidang(s, d, ['id', 'ayat', 'cari', 'kosakata', 'arti', 'terjemahan', 'kenal'])) return;
+    const kata = c.ayat([s.ayat], `${d}.ayat`);
+    if (!kata.size || !c.kosakata(s.kosakata, d)) return;
+    const { lokasi: ayat } = s.ayat;
+    if (ayat.split(':').length !== 2) return c.catat(d, 'ayatnya harus utuh, karena terjemahannya juga utuh');
+    if (!kata.has(s.cari)) return c.catat(d, `cari ${s.cari} tidak ada di ayatnya`);
+    const soal = { ...s, ayat };
+    const tolak = tolakCari(soal, c.r);
+    if (tolak) return c.catat(d, tolak);
+    const judul = panjang(isi(b.judul, s));
+    if (judul > BATAS.judul) c.catat(d, `judul dengan artinya ${judul} huruf, batasnya ${BATAS.judul}`);
+    if (s.terjemahan !== terjemahan(ayat, c.r)) c.catat(d, `terjemahan ${ayat} tidak sama dengan data`);
+    const kenal = kenalDi(soal, c.r);
+    if (JSON.stringify(s.kenal) !== JSON.stringify(kenal)) c.catat(d, `kenal menurut data: ${JSON.stringify(kenal)}`);
   };
 }
 
@@ -300,13 +348,14 @@ function tashrif(c, b, di) {
 }
 
 export const CEK = { 'pilih-kata': pilihKata, 'pilih-arti': pilihArti };
-export const LATIHAN = { 'ketuk-tanda': ketukTanda, buru, pilah, 'pasang-arti': pasangArti, 'arti-ayat': artiAyat, tashrif, akar };
+export const LATIHAN = { 'ketuk-tanda': ketukTanda, buru, pilah, 'pasang-arti': pasangArti, 'arti-ayat': artiAyat, tashrif, akar, 'pilih-arab': pilihArab, 'cari-arti': cariArti };
 
 /** Lokasi kata yang ditanyakan, untuk hasil penutup. Jenis yang tidak menunjuk ayat tidak perlu didaftarkan. */
 export const DITANYA = {
   'ketuk-tanda': (s) => [s.kata.lokasi],
   buru: (s) => s.jawab,
   'arti-ayat': (s) => [s.nyala],
+  'cari-arti': (s) => [s.cari],
 };
 
 /** Memeriksa satu cek paham atau satu latihan, lalu semua soalnya. */
@@ -315,7 +364,7 @@ export function periksaBabak(c, b, di, jenis, minimal = 1) {
   if (jenis === CEK) {
     c.teks(b.tanya, `${di}.tanya`, { maks: BATAS.tanya });
     c.teks(b.lulus, `${di}.lulus`, { maks: BATAS.umpan });
-  } else c.teks(b.judul, `${di}.judul`, { maks: BATAS.judul });
+  } else c.teks(b.judul, `${di}.judul`, { maks: BATAS.judul, isian: b.jenis === 'cari-arti' ? ['arti'] : [] });
   const periksaSoal = jenis[b.jenis](c, b, di);
   if (!c.daftar(b.soal, `${di}.soal`, minimal)) return;
   b.soal.forEach((s, i) => {

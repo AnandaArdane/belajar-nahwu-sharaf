@@ -13,6 +13,8 @@
 | `lib/latihan/arti_ayat.dart` | Jenis `arti-ayat`, contoh jenis yang lengkap |
 | `lib/latihan/buru.dart` | Jenis `buru`: mencari kata di dalam ayatnya |
 | `lib/latihan/pasang_arti.dart` | Jenis `pasang-arti`: memasangkan lima kata dengan artinya |
+| `lib/latihan/pilih_arab.dart` | Jenis `pilih-arab`: memilih kata Arab dari artinya |
+| `lib/latihan/cari_arti.dart` | Jenis `cari-arti`: mengetuk kata di ayat dari artinya |
 | `lib/latihan/pilah.dart` | Jenis `pilah`: memilih isim, fi'il, atau huruf untuk kata yang menyala |
 | `lib/latihan/tashrif.dart` | Jenis `tashrif`: memilih bentuk fi'il untuk satu pelaku |
 | `lib/latihan/akar.dart` | Jenis `akar`: detektif akar, memilih tiga huruf akar satu kata |

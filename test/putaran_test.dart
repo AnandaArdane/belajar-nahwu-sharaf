@@ -9,6 +9,7 @@ import 'package:belajar_nahwu_sharaf/gaya/tema.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kartu.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kepala_latihan.dart';
 import 'package:belajar_nahwu_sharaf/komponen/tombol.dart';
+import 'package:belajar_nahwu_sharaf/latihan/cari_arti.dart';
 import 'package:belajar_nahwu_sharaf/latihan/daftar.dart';
 import 'package:belajar_nahwu_sharaf/latihan/latihan.dart';
 import 'package:belajar_nahwu_sharaf/latihan/pasang_arti.dart';
@@ -428,7 +429,7 @@ void main() {
       }
     }
 
-    /// Menjawab soal yang sedang tampil. Tahap 1 hanya punya dua jenis.
+    /// Menjawab soal yang sedang tampil. Jenisnya hanya yang ada di Tahap 1.
     Future<void> jawab(WidgetTester tester, {bool benar = true}) async {
       jam = jam.add(const Duration(seconds: 20));
       if (find.byType(SoalBeruntun).evaluate().isNotEmpty) {
@@ -439,6 +440,11 @@ void main() {
               .byType(KartuPilihan)
               .at((soal.kunci + (benar ? 0 : 1)) % soal.pilihan.length),
         );
+      } else if (find.byType(SoalCari).evaluate().isNotEmpty) {
+        final soal = tester.widget<SoalCari>(find.byType(SoalCari));
+        final ubin = find.byType(UbinKata);
+        final jumlah = ubin.evaluate().length;
+        await ketuk(tester, ubin.at((soal.kunci + (benar ? 0 : 1)) % jumlah));
       } else {
         while (find.text('Semua terpasang').evaluate().isEmpty) {
           await tombol(tester, 'Saya belum yakin');
@@ -545,6 +551,24 @@ void main() {
         kemajuan.pelajaran(isi.jalur.sesi.first.idLatihan).keliru,
         isEmpty,
       );
+    });
+
+    testWidgets('kata yang keliru dicari diulang besok', (tester) async {
+      await selesaikan(tester, 3);
+      kemajuan = await buka();
+      final cari = isi.putaran
+          .susun(kemajuan)
+          .firstWhere((s) => s.latihan is LatihanCariArti);
+      await kemajuan.catatJawabanPutaran(cari.id, benar: false);
+      besok();
+      await bukaAplikasi(tester);
+      await ketuk(tester, find.text('Ulang'));
+      var ketemu = false;
+      while (find.byType(LayarLatihan).evaluate().isNotEmpty) {
+        ketemu |= find.byType(SoalCari).evaluate().isNotEmpty;
+        await jawab(tester);
+      }
+      expect(ketemu, isTrue);
     });
 
     testWidgets('ditinggal di tengah jalan tidak dihitung', (tester) async {

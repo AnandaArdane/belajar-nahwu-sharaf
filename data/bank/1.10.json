@@ -235,6 +235,36 @@
           "alasan": "Di terjemahannya: “orang yang diberikan kitabnya dari sebelah kanannya”."
         }
       ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-fi-1-10","arti":"di","pilihan":["fitnah","fi","firawn","kitab"],"jawab":1},
+        {"id":"bank-arab-ila-1-10","arti":"ke","pilihan":["amwal","ila","awlad","ilm"],"jawab":1},
+        {"id":"bank-arab-la-1-10","arti":"tidak","pilihan":["qala","la","amwal","awlad"],"jawab":1},
+        {"id":"bank-arab-firawn-1-10","arti":"Fir’aun","pilihan":["awlad","man","nas","firawn"],"jawab":3},
+        {"id":"bank-arab-jinnah-1-10","arti":"jin","pilihan":["rabbuna","firawn","jinnah","alamin"],"jawab":2},
+        {"id":"bank-arab-rabb-1-10","arti":"Tuhan","pilihan":["qalb","ard","kalb","rabb"],"jawab":3},
+        {"id":"bank-arab-alamin-1-10","arti":"semesta alam","pilihan":["qalam","amwal","man","alamin"],"jawab":3},
+        {"id":"bank-arab-alim-1-10","arti":"yang mengetahui","pilihan":["ilm","qalam","alim","alamin"],"jawab":2},
+        {"id":"bank-arab-kalb-1-10","arti":"anjing","pilihan":["kitab","qalb","kalb","rabbuka"],"jawab":2}
+      ]
+    },
+    {
+      "jenis": "cari-arti",
+      "judul": "Ketuk kata yang berarti “{arti}”",
+      "benar": "{kata} berarti {arti}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "belum": "{pilihan} belum dipelajari.",
+      "soal": [
+        {"id":"bank-cari-13-9-1","ayat":{"lokasi":"13:9","kata":["عَـٰلِمُ","ٱلْغَيْبِ","وَٱلشَّهَـٰدَةِ","ٱلْكَبِيرُ","ٱلْمُتَعَالِ"]},"cari":"13:9:1","kosakata":"alim","arti":"yang mengetahui","terjemahan":"Yang mengetahui semua yang gaib dan yang tampak; Yang Maha Besar lagi Maha Tinggi.","kenal":{}},
+        {"id":"bank-cari-23-92-1","ayat":{"lokasi":"23:92","kata":["عَـٰلِمِ","ٱلْغَيْبِ","وَٱلشَّهَـٰدَةِ","فَتَعَـٰلَىٰ","عَمَّا","يُشْرِكُونَ"]},"cari":"23:92:1","kosakata":"alim","arti":"yang mengetahui","terjemahan":"Yang mengetahui semua yang gaib dan semua yang tampak, maka Maha Tinggilah Dia dari apa yang mereka persekutukan.","kenal":{}},
+        {"id":"bank-cari-32-6-2","ayat":{"lokasi":"32:6","kata":["ذَٰلِكَ","عَـٰلِمُ","ٱلْغَيْبِ","وَٱلشَّهَـٰدَةِ","ٱلْعَزِيزُ","ٱلرَّحِيمُ"]},"cari":"32:6:2","kosakata":"alim","arti":"yang mengetahui","terjemahan":"Yang demikian itu ialah Tuhan Yang mengetahui yang gaib dan yang nyata, Yang Maha Perkasa lagi Maha Penyayang,","kenal":{"32:6:6":{"dari":["rahim"],"teks":"Maha Penyayang"}}},
+        {"id":"bank-cari-72-26-1","ayat":{"lokasi":"72:26","kata":["عَـٰلِمُ","ٱلْغَيْبِ","فَلَا","يُظْهِرُ","عَلَىٰ","غَيْبِهِۦٓ","أَحَدًا"]},"cari":"72:26:1","kosakata":"alim","arti":"yang mengetahui","terjemahan":"(Dia adalah Tuhan) Yang Mengetahui yang gaib, maka Dia tidak memperlihatkan kepada seorang pun tentang yang gaib itu.","kenal":{}}
+      ]
     }
   ]
 }

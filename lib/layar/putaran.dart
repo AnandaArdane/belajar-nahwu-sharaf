@@ -92,6 +92,7 @@ class _LayarPutaranState extends State<LayarPutaran> {
         [_latihan],
         key: ObjectKey(_latihan),
         putaran: true,
+        diajarkan: (pelajaran) => kemajuan.pelajaran(pelajaran).lulus != null,
         tandai: Penanda(tanda, const AsalSoal('putaran', 'Putaran latihan')),
         teksAkhir: 'Lihat hasilnya',
         keluar: keluar,

@@ -5,6 +5,7 @@ import 'package:belajar_nahwu_sharaf/data/sesi.dart';
 import 'package:belajar_nahwu_sharaf/data/tanda.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kartu.dart';
 import 'package:belajar_nahwu_sharaf/komponen/tombol.dart';
+import 'package:belajar_nahwu_sharaf/latihan/cari_arti.dart';
 import 'package:belajar_nahwu_sharaf/latihan/soal_beruntun.dart';
 import 'package:belajar_nahwu_sharaf/layar/ayat.dart';
 import 'package:belajar_nahwu_sharaf/layar/beranda.dart';
@@ -166,6 +167,9 @@ void main() {
           if (find.byType(SoalBeruntun).evaluate().isNotEmpty) {
             final soal = tester.widget<SoalBeruntun>(find.byType(SoalBeruntun));
             await ketuk(find.byType(KartuPilihan).at(soal.kunci));
+          } else if (find.byType(SoalCari).evaluate().isNotEmpty) {
+            final soal = tester.widget<SoalCari>(find.byType(SoalCari));
+            await ketuk(find.byType(UbinKata).at(soal.kunci));
           } else {
             while (find.text('Semua terpasang').evaluate().isEmpty) {
               await tombol('Saya belum yakin');

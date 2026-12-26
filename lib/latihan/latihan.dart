@@ -53,6 +53,7 @@ class Giliran {
     required this.ulang,
     required this.maju,
     required this.catatKata,
+    this.diajarkan,
     this.tandai,
     this.putaran = false,
     this.diulang = false,
@@ -82,6 +83,9 @@ class Giliran {
   /// Mencatat id kosakata yang keliru di dalam soal ini, tanpa mengulang
   /// soalnya.
   final ValueChanged<String> catatKata;
+
+  /// Apakah pelajaran dengan id ini sudah lulus. Kosong kalau tidak diketahui.
+  final bool Function(String pelajaran)? diajarkan;
 
   /// Untuk tombol "Tandai". Kosong kalau tidak ada tempat menyimpannya.
   final SoalDitandai? tandai;

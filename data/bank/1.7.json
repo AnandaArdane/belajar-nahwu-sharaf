@@ -389,6 +389,39 @@
           "alasan": "Di terjemahannya: “Maha Tinggi kebesaran Tuhan kami”."
         }
       ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-amwal-1-7","arti":"harta","pilihan":["awlad","ilm","qalam","amwal"],"jawab":3},
+        {"id":"bank-arab-awlad-1-7","arti":"anak-anak","pilihan":["amwal","awlad","yaqulu","wajada"],"jawab":1},
+        {"id":"bank-arab-wa-1-7","arti":"dan","pilihan":["wa","kitab","ilm","qalb"],"jawab":0},
+        {"id":"bank-arab-bi-1-7","arti":"dengan","pilihan":["bi","rabbuka","rabbuna","ilm"],"jawab":0},
+        {"id":"bank-arab-li-1-7","arti":"bagi","pilihan":["qalam","allah","khalaqa","li"],"jawab":3},
+        {"id":"bank-arab-ism-1-7","arti":"nama","pilihan":["ism","muhammad","rahim","rahman"],"jawab":0},
+        {"id":"bank-arab-allah-1-7","arti":"Allah","pilihan":["awlad","yaqulu","alhamd","allah"],"jawab":3},
+        {"id":"bank-arab-yawm-1-7","arti":"hari","pilihan":["yawm","man","wa","ism"],"jawab":0},
+        {"id":"bank-arab-wajada-1-7","arti":"mendapati","pilihan":["muhammad","alhamd","firawn","wajada"],"jawab":3},
+        {"id":"bank-arab-khalaqa-1-7","arti":"menciptakan","pilihan":["yaqulu","ilm","khalaqa","allah"],"jawab":2},
+        {"id":"bank-arab-qala-1-7","arti":"berkata","pilihan":["amwal","awlad","ilm","qala"],"jawab":3},
+        {"id":"bank-arab-yalamu-1-7","arti":"mengetahui","pilihan":["yaqulu","yalamu","yawm","rahim"],"jawab":1},
+        {"id":"bank-arab-insan-1-7","arti":"manusia","pilihan":["awlad","man","insan","ism"],"jawab":2},
+        {"id":"bank-arab-rabbuka-1-7","arti":"Tuhanmu","pilihan":["ard","rabbuka","rahim","rahman"],"jawab":1},
+        {"id":"bank-arab-rabbuna-1-7","arti":"Tuhan kami","pilihan":["nas","ard","rabbuna","rahman"],"jawab":2}
+      ]
+    },
+    {
+      "jenis": "cari-arti",
+      "judul": "Ketuk kata yang berarti “{arti}”",
+      "benar": "{kata} berarti {arti}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "belum": "{pilihan} belum dipelajari.",
+      "soal": [
+        {"id":"bank-cari-20-50-2","ayat":{"lokasi":"20:50","kata":["قَالَ","رَبُّنَا","ٱلَّذِىٓ","أَعْطَىٰ","كُلَّ","شَىْءٍ","خَلْقَهُۥ","ثُمَّ","هَدَىٰ"]},"cari":"20:50:2","kosakata":"rabbuna","arti":"Tuhan kami","terjemahan":"Musa berkata, \"Tuhan kami ialah (Tuhan) yang telah memberikan kepada tiap-tiap sesuatu bentuk kejadiannya, kemudian memberinya petunjuk.\"","kenal":{"20:50:1":{"dari":["qala"],"teks":"berkata"}}}
+      ]
     }
   ]
 }

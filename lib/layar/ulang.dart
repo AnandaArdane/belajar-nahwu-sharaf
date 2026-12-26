@@ -83,6 +83,7 @@ class _LayarUlangState extends State<LayarUlang> {
     return LayarLatihan(
       [LatihanUlang(_soal, jeda: (id) => kemajuan.jedaKalauBenar(_jadwal, id))],
       tandai: Penanda(tanda, const AsalSoal('ulang', 'Ulangan harian')),
+      diajarkan: (pelajaran) => kemajuan.pelajaran(pelajaran).lulus != null,
       teksAkhir: 'Lihat hasilnya',
       keluar: keluar,
       dijawab: (id, {required benar}) =>

@@ -18,6 +18,7 @@ class LayarLatihan extends StatefulWidget {
     this.dijawab,
     this.kataKeliru,
     this.putaran = false,
+    this.diajarkan,
     this.teksAkhir,
     this.tandai,
   }) : assert(latihan.length > 0);
@@ -39,6 +40,9 @@ class LayarLatihan extends StatefulWidget {
 
   /// Lihat [Giliran.putaran].
   final bool putaran;
+
+  /// Lihat [Giliran.diajarkan].
+  final bool Function(String pelajaran)? diajarkan;
 
   /// Lihat [Giliran.teksAkhir].
   final String? teksAkhir;
@@ -180,6 +184,7 @@ class _LayarLatihanState extends State<LayarLatihan> {
                     maju: (jumlah) => setState(() => _maju = jumlah),
                     catatKata: _catatKata,
                     putaran: widget.putaran,
+                    diajarkan: widget.diajarkan,
                     diulang: _antrean.keliru.contains(soal),
                     tandai: widget.tandai?.soal(
                       _latihan.idSoal[soal],

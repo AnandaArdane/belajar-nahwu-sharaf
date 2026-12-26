@@ -339,6 +339,44 @@
           "alasan": "Di terjemahannya: “sesungguhnya kitab orang-orang berbakti itu (tersimpan) dalam”."
         }
       ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-kitab-1-1","arti":"kitab","pilihan":["qalb","fitnah","kitab","ilm"],"jawab":2},
+        {"id":"bank-arab-ilm-1-1","arti":"ilmu","pilihan":["qalam","qalb","kitab","ilm"],"jawab":3},
+        {"id":"bank-arab-qalb-1-1","arti":"hati","pilihan":["qalam","qalb","kitab","ilm"],"jawab":1},
+        {"id":"bank-arab-qalam-1-1","arti":"pena","pilihan":["ilm","qalb","kitab","qalam"],"jawab":3},
+        {"id":"bank-arab-qalam-1-1-2","arti":"kalam","pilihan":["qalb","kitab","qalam","fitnah"],"jawab":2},
+        {"id":"bank-arab-fitnah-1-1","arti":"cobaan","pilihan":["fitnah","kitab","ilm","qalb"],"jawab":0},
+        {"id":"bank-arab-fitnah-1-1-2","arti":"ujian","pilihan":["ilm","qalb","qalam","fitnah"],"jawab":3}
+      ]
+    },
+    {
+      "jenis": "cari-arti",
+      "judul": "Ketuk kata yang berarti “{arti}”",
+      "benar": "{kata} berarti {arti}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "belum": "{pilihan} belum dipelajari.",
+      "soal": [
+        {"id":"bank-cari-2-2-2","ayat":{"lokasi":"2:2","kata":["ذَٰلِكَ","ٱلْكِتَـٰبُ","لَا","رَيْبَ ۛ","فِيهِ ۛ","هُدًى","لِّلْمُتَّقِينَ"]},"cari":"2:2:2","kosakata":"kitab","arti":"kitab","terjemahan":"Kitab (Al-Qur`ān) ini tidak ada keraguan padanya; petunjuk bagi mereka yang bertakwa,","kenal":{"2:2:3":{"dari":["la"],"teks":"tidak"}}},
+        {"id":"bank-cari-21-111-4","ayat":{"lokasi":"21:111","kata":["وَإِنْ","أَدْرِى","لَعَلَّهُۥ","فِتْنَةٌ","لَّكُمْ","وَمَتَـٰعٌ","إِلَىٰ","حِينٍ"]},"cari":"21:111:4","kosakata":"fitnah","arti":"cobaan","terjemahan":"Dan aku tiada mengetahui, boleh jadi hal itu cobaan bagi kamu dan kesenangan sampai kepada suatu waktu.","kenal":{"21:111:7":{"dari":["ila"],"teks":"kepada"}}},
+        {"id":"bank-cari-28-2-3","ayat":{"lokasi":"28:2","kata":["تِلْكَ","ءَايَـٰتُ","ٱلْكِتَـٰبِ","ٱلْمُبِينِ"]},"cari":"28:2:3","kosakata":"kitab","arti":"kitab","terjemahan":"Ini adalah ayat-ayat Kitab (Al-Qur`ān) yang nyata (dari Allah).","kenal":{}},
+        {"id":"bank-cari-37-117-2","ayat":{"lokasi":"37:117","kata":["وَءَاتَيْنَـٰهُمَا","ٱلْكِتَـٰبَ","ٱلْمُسْتَبِينَ"]},"cari":"37:117:2","kosakata":"kitab","arti":"kitab","terjemahan":"Dan Kami berikan kepada keduanya kitab yang sangat jelas.","kenal":{}},
+        {"id":"bank-cari-40-2-2","ayat":{"lokasi":"40:2","kata":["تَنزِيلُ","ٱلْكِتَـٰبِ","مِنَ","ٱللَّهِ","ٱلْعَزِيزِ","ٱلْعَلِيمِ"]},"cari":"40:2:2","kosakata":"kitab","arti":"kitab","terjemahan":"Diturunkan Kitab ini (Al-Qur`ān) dari Allah Yang Maha Perkasa lagi Maha Mengetahui,","kenal":{"40:2:3":{"dari":["min"],"teks":"dari"},"40:2:4":{"dari":["allah"],"teks":"Allah"}}},
+        {"id":"bank-cari-41-3-1","ayat":{"lokasi":"41:3","kata":["كِتَـٰبٌ","فُصِّلَتْ","ءَايَـٰتُهُۥ","قُرْءَانًا","عَرَبِيًّا","لِّقَوْمٍ","يَعْلَمُونَ"]},"cari":"41:3:1","kosakata":"kitab","arti":"kitab","terjemahan":"Kitab yang dijelaskan ayat-ayatnya, yakni bacaan dalam bahasa Arab untuk kaum yang mengetahui,","kenal":{}},
+        {"id":"bank-cari-46-2-2","ayat":{"lokasi":"46:2","kata":["تَنزِيلُ","ٱلْكِتَـٰبِ","مِنَ","ٱللَّهِ","ٱلْعَزِيزِ","ٱلْحَكِيمِ"]},"cari":"46:2:2","kosakata":"kitab","arti":"kitab","terjemahan":"Diturunkan kitab ini dari Allah Yang Maha Perkasa lagi Maha Bijaksana.","kenal":{"46:2:3":{"dari":["min"],"teks":"dari"},"46:2:4":{"dari":["allah"],"teks":"Allah"}}},
+        {"id":"bank-cari-50-4-8","ayat":{"lokasi":"50:4","kata":["قَدْ","عَلِمْنَا","مَا","تَنقُصُ","ٱلْأَرْضُ","مِنْهُمْ ۖ","وَعِندَنَا","كِتَـٰبٌ","حَفِيظٌۢ"]},"cari":"50:4:8","kosakata":"kitab","arti":"kitab","terjemahan":"Sesungguhnya Kami telah mengetahui apa yang dihancurkan oleh bumi dari (tubuh-tubuh) mereka, dan pada sisi Kami pun ada kitab yang memelihara (mencatat).","kenal":{"50:4:5":{"dari":["ard"],"teks":"bumi"}}},
+        {"id":"bank-cari-54-27-4","ayat":{"lokasi":"54:27","kata":["إِنَّا","مُرْسِلُوا۟","ٱلنَّاقَةِ","فِتْنَةً","لَّهُمْ","فَٱرْتَقِبْهُمْ","وَٱصْطَبِرْ"]},"cari":"54:27:4","kosakata":"fitnah","arti":"cobaan","terjemahan":"Sesungguhnya Kami akan mengirimkan unta betina sebagai cobaan bagi mereka, maka tunggulah (tindakan) mereka dan bersabarlah.","kenal":{}},
+        {"id":"bank-cari-56-78-2","ayat":{"lokasi":"56:78","kata":["فِى","كِتَـٰبٍ","مَّكْنُونٍ"]},"cari":"56:78:2","kosakata":"kitab","arti":"kitab","terjemahan":"pada kitab yang terpelihara (Lawḥ Maḥfūẓ),","kenal":{"56:78:1":{"dari":["fi"],"teks":"di"}}},
+        {"id":"bank-cari-78-29-4","ayat":{"lokasi":"78:29","kata":["وَكُلَّ","شَىْءٍ","أَحْصَيْنَـٰهُ","كِتَـٰبًا"]},"cari":"78:29:4","kosakata":"kitab","arti":"kitab","terjemahan":"Dan segala sesuatu telah Kami catat dalam suatu kitab.","kenal":{}},
+        {"id":"bank-cari-83-7-3","ayat":{"lokasi":"83:7","kata":["كَلَّآ","إِنَّ","كِتَـٰبَ","ٱلْفُجَّارِ","لَفِى","سِجِّينٍ"]},"cari":"83:7:3","kosakata":"kitab","arti":"kitab","terjemahan":"Sekali-kali jangan curang, karena sesungguhnya kitab orang yang durhaka tersimpan dalam Sijjīn.","kenal":{"83:7:2":{"dari":["inna"],"teks":"sesungguhnya"}}},
+        {"id":"bank-cari-83-9-1","ayat":{"lokasi":"83:9","kata":["كِتَـٰبٌ","مَّرْقُومٌ"]},"cari":"83:9:1","kosakata":"kitab","arti":"kitab","terjemahan":"(Ialah) kitab yang bertulis.","kenal":{}},
+        {"id":"bank-cari-83-18-3","ayat":{"lokasi":"83:18","kata":["كَلَّآ","إِنَّ","كِتَـٰبَ","ٱلْأَبْرَارِ","لَفِى","عِلِّيِّينَ"]},"cari":"83:18:3","kosakata":"kitab","arti":"kitab","terjemahan":"Sekali-kali tidak, sesungguhnya kitab orang-orang berbakti itu (tersimpan) dalam ʻIlliyyīn.","kenal":{"83:18:2":{"dari":["inna"],"teks":"sesungguhnya"}}}
+      ]
     }
   ]
 }

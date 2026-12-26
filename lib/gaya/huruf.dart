@@ -11,6 +11,9 @@ abstract final class Huruf {
   /// Arti di bawah kata besar.
   static const TextStyle arti = _Gaya(22, 1.45, FontWeight.w700);
 
+  /// Arti yang ditanyakan di kartu besar.
+  static const TextStyle artiBesar = _Gaya(38, 1.25, FontWeight.w600);
+
   /// Judul di atas penjelasan jawaban.
   static const TextStyle judulKecil = _Gaya(20, 1.45, FontWeight.w700);
 

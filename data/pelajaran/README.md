@@ -113,6 +113,8 @@ Jenis latihan di penutup sama dengan di pelajaran. Menambah penutup cukup dengan
 | `pilah` | Soal berisi `kata`, `jawab` (`isim`, `fiil`, atau `huruf`), dan `alasan`. Kata yang memuat huruf atau kata ganti yang menempel dipotong dengan `bagian`, lalu `tandai` menunjuk satu bagian yang menyala. Baru bisa dipakai mulai 4.1 |
 | `pasang-arti` | Urutan 5 id kosakata di kolom `arti` dan `kata`, serta `ingat` untuk kelimanya |
 | `arti-ayat` | `benar`, `ayat`, dan soal berisi `nyala` (lokasi kata yang menyala) dan 4 pilihan arti. Kunci berupa gabungan kata perlu `kutipan` dari arti ayatnya |
+| `pilih-arab` | Hanya di [bank soal](../bank/README.md). `benar`, `salah`, dan soal berisi `arti` serta 4 id kosakata di `pilihan` |
+| `cari-arti` | Hanya di [bank soal](../bank/README.md). `benar`, `salah`, `belum`, dan soal berisi satu `ayat`, `cari` (lokasi kata yang dicari), `kosakata`, `arti`, `terjemahan`, dan `kenal`. `judul` boleh memuat `{arti}` |
 | `tashrif` | `petunjuk`, dan soal berisi `akar`, `syarat` pelakunya, 4 `pilihan` kata dari ayat, `jawab`, dan `alasan` yang boleh memuat `{awalan}`, `{akhiran}`, dan `{pelaku}`. Pelakunya ditulis aplikasi di belakang `judul` |
 | `akar` | `petunjuk`, `penjelasan` dengan isian `{akar}` dan `{seakar}`, dan soal berisi `kata`, `huruf` (ubinnya, mulai dari kanan), `akar`, dan `seakar` (banyaknya kata seakar). Kalau ketiganya tidak cocok, pemeriksa menyebut nilai yang benar, jadi tinggal disalin |
 

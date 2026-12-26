@@ -21,6 +21,10 @@ enum HurufArab {
   /// dua huruf lainnya tidak punya tanda itu. Kosong kalau tidak ada tandanya.
   static HurufArab? untukFrasa(Iterable<String> kata) =>
       kata.any(_tandaBacaan.hasMatch) ? notoSansArabic : null;
+
+  /// Semua tanwin memakai Baloo, untuk layar yang desainnya begitu.
+  static HurufArab bertanwin(String teks) =>
+      teks.contains(RegExp('[\u064B-\u064D]')) ? balooBhaijaan : readexPro;
 }
 
 /// Sepotong teks Arab. Tanpa [warna], warnanya mengikuti teks di sekitarnya.

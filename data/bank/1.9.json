@@ -966,6 +966,55 @@
           "alasan": "Di terjemahannya: “Sesungguhnya orang-orang yang membenci kamu”."
         }
       ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-amwal-1-9","arti":"harta","pilihan":["yaqulu","amwal","yawm","alhamd"],"jawab":1},
+        {"id":"bank-arab-awlad-1-9","arti":"anak-anak","pilihan":["alhamd","qala","ilm","awlad"],"jawab":3},
+        {"id":"bank-arab-khalaqa-1-9","arti":"menciptakan","pilihan":["khalaqa","amwal","awlad","alhamd"],"jawab":0},
+        {"id":"bank-arab-qala-1-9","arti":"berkata","pilihan":["nas","qala","allah","ard"],"jawab":1},
+        {"id":"bank-arab-yalamu-1-9","arti":"mengetahui","pilihan":["rahim","alhamd","qalb","yalamu"],"jawab":3},
+        {"id":"bank-arab-insan-1-9","arti":"manusia","pilihan":["insan","ard","rahman","qala"],"jawab":0},
+        {"id":"bank-arab-rabbuka-1-9","arti":"Tuhanmu","pilihan":["rahim","rahman","firawn","rabbuka"],"jawab":3},
+        {"id":"bank-arab-rabbuna-1-9","arti":"Tuhan kami","pilihan":["rabbuna","insan","rabbuka","rabbi"],"jawab":0},
+        {"id":"bank-arab-inna-1-9","arti":"sesungguhnya","pilihan":["inna","min","la","ila"],"jawab":0},
+        {"id":"bank-arab-rabbi-1-9","arti":"Tuhanku","pilihan":["rabbuka","rabb","rabbuna","rabbi"],"jawab":3}
+      ]
+    },
+    {
+      "jenis": "cari-arti",
+      "judul": "Ketuk kata yang berarti “{arti}”",
+      "benar": "{kata} berarti {arti}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "belum": "{pilihan} belum dipelajari.",
+      "soal": [
+        {"id":"bank-cari-36-27-4","ayat":{"lokasi":"36:27","kata":["بِمَا","غَفَرَ","لِى","رَبِّى","وَجَعَلَنِى","مِنَ","ٱلْمُكْرَمِينَ"]},"cari":"36:27:4","kosakata":"rabbi","arti":"Tuhanku","terjemahan":"Apa yang menyebabkan Tuhanku memberi ampun kepadaku dan menjadikan aku termasuk orang-orang yang dimuliakan\".","kenal":{"36:27:6":{"dari":["min"],"teks":"dari"}}},
+        {"id":"bank-cari-56-49-2","ayat":{"lokasi":"56:49","kata":["قُلْ","إِنَّ","ٱلْأَوَّلِينَ","وَٱلْـَٔاخِرِينَ"]},"cari":"56:49:2","kosakata":"inna","arti":"sesungguhnya","terjemahan":"Katakanlah, \"Sesungguhnya orang-orang yang terdahulu dan orang-orang yang kemudian,","kenal":{}},
+        {"id":"bank-cari-56-95-1","ayat":{"lokasi":"56:95","kata":["إِنَّ","هَـٰذَا","لَهُوَ","حَقُّ","ٱلْيَقِينِ"]},"cari":"56:95:1","kosakata":"inna","arti":"sesungguhnya","terjemahan":"Sesungguhnya (yang disebutkan ini) adalah suatu keyakinan yang benar.","kenal":{}},
+        {"id":"bank-cari-68-34-1","ayat":{"lokasi":"68:34","kata":["إِنَّ","لِلْمُتَّقِينَ","عِندَ","رَبِّهِمْ","جَنَّـٰتِ","ٱلنَّعِيمِ"]},"cari":"68:34:1","kosakata":"inna","arti":"sesungguhnya","terjemahan":"Sesungguhnya bagi orang-orang yang bertakwa (disediakan) surga-surga yang penuh kenikmatan di sisi Tuhan-nya.","kenal":{}},
+        {"id":"bank-cari-70-28-1","ayat":{"lokasi":"70:28","kata":["إِنَّ","عَذَابَ","رَبِّهِمْ","غَيْرُ","مَأْمُونٍ"]},"cari":"70:28:1","kosakata":"inna","arti":"sesungguhnya","terjemahan":"Karena sesungguhnya azab Tuhan mereka tidak dapat orang merasa aman (dari kedatangannya).","kenal":{}},
+        {"id":"bank-cari-73-6-1","ayat":{"lokasi":"73:6","kata":["إِنَّ","نَاشِئَةَ","ٱلَّيْلِ","هِىَ","أَشَدُّ","وَطْـًٔا","وَأَقْوَمُ","قِيلًا"]},"cari":"73:6:1","kosakata":"inna","arti":"sesungguhnya","terjemahan":"Sesungguhnya bangun di waktu malam adalah lebih tepat (untuk khusyuk) dan bacaan di waktu itu lebih berkesan.","kenal":{}},
+        {"id":"bank-cari-73-7-1","ayat":{"lokasi":"73:7","kata":["إِنَّ","لَكَ","فِى","ٱلنَّهَارِ","سَبْحًا","طَوِيلًا"]},"cari":"73:7:1","kosakata":"inna","arti":"sesungguhnya","terjemahan":"Sesungguhnya kamu pada siang hari mempunyai urusan yang panjang (banyak).","kenal":{"73:7:3":{"dari":["fi"],"teks":"di"}}},
+        {"id":"bank-cari-77-41-1","ayat":{"lokasi":"77:41","kata":["إِنَّ","ٱلْمُتَّقِينَ","فِى","ظِلَـٰلٍ","وَعُيُونٍ"]},"cari":"77:41:1","kosakata":"inna","arti":"sesungguhnya","terjemahan":"Sesungguhnya orang-orang yang bertakwa berada dalam naungan (yang teduh) dan (di sekitar) mata air-mata air.","kenal":{"77:41:3":{"dari":["fi"],"teks":"di"}}},
+        {"id":"bank-cari-78-31-1","ayat":{"lokasi":"78:31","kata":["إِنَّ","لِلْمُتَّقِينَ","مَفَازًا"]},"cari":"78:31:1","kosakata":"inna","arti":"sesungguhnya","terjemahan":"Sesungguhnya orang-orang yang bertakwa mendapat kemenangan,","kenal":{}},
+        {"id":"bank-cari-79-26-1","ayat":{"lokasi":"79:26","kata":["إِنَّ","فِى","ذَٰلِكَ","لَعِبْرَةً","لِّمَن","يَخْشَىٰٓ"]},"cari":"79:26:1","kosakata":"inna","arti":"sesungguhnya","terjemahan":"Sesungguhnya pada yang demikian itu terdapat pelajaran bagi orang yang takut (kepada Tuhan-nya).","kenal":{"79:26:2":{"dari":["fi"],"teks":"di"}}},
+        {"id":"bank-cari-83-7-2","ayat":{"lokasi":"83:7","kata":["كَلَّآ","إِنَّ","كِتَـٰبَ","ٱلْفُجَّارِ","لَفِى","سِجِّينٍ"]},"cari":"83:7:2","kosakata":"inna","arti":"sesungguhnya","terjemahan":"Sekali-kali jangan curang, karena sesungguhnya kitab orang yang durhaka tersimpan dalam Sijjīn.","kenal":{"83:7:3":{"dari":["kitab"],"teks":"kitab"}}},
+        {"id":"bank-cari-83-18-2","ayat":{"lokasi":"83:18","kata":["كَلَّآ","إِنَّ","كِتَـٰبَ","ٱلْأَبْرَارِ","لَفِى","عِلِّيِّينَ"]},"cari":"83:18:2","kosakata":"inna","arti":"sesungguhnya","terjemahan":"Sekali-kali tidak, sesungguhnya kitab orang-orang berbakti itu (tersimpan) dalam ʻIlliyyīn.","kenal":{"83:18:3":{"dari":["kitab"],"teks":"kitab"}}},
+        {"id":"bank-cari-83-22-1","ayat":{"lokasi":"83:22","kata":["إِنَّ","ٱلْأَبْرَارَ","لَفِى","نَعِيمٍ"]},"cari":"83:22:1","kosakata":"inna","arti":"sesungguhnya","terjemahan":"Sesungguhnya orang yang berbakti itu benar-benar berada dalam kenikmatan yang besar (surga),","kenal":{}},
+        {"id":"bank-cari-85-12-1","ayat":{"lokasi":"85:12","kata":["إِنَّ","بَطْشَ","رَبِّكَ","لَشَدِيدٌ"]},"cari":"85:12:1","kosakata":"inna","arti":"sesungguhnya","terjemahan":"Sesungguhnya azab Tuhan-mu benar-benar keras.","kenal":{}},
+        {"id":"bank-cari-87-18-1","ayat":{"lokasi":"87:18","kata":["إِنَّ","هَـٰذَا","لَفِى","ٱلصُّحُفِ","ٱلْأُولَىٰ"]},"cari":"87:18:1","kosakata":"inna","arti":"sesungguhnya","terjemahan":"Sesungguhnya ini benar-benar terdapat dalam kitab-kitab yang dahulu,","kenal":{}},
+        {"id":"bank-cari-88-25-1","ayat":{"lokasi":"88:25","kata":["إِنَّ","إِلَيْنَآ","إِيَابَهُمْ"]},"cari":"88:25:1","kosakata":"inna","arti":"sesungguhnya","terjemahan":"Sesungguhnya kepada Kami-lah kembali mereka,","kenal":{}},
+        {"id":"bank-cari-88-26-2","ayat":{"lokasi":"88:26","kata":["ثُمَّ","إِنَّ","عَلَيْنَا","حِسَابَهُم"]},"cari":"88:26:2","kosakata":"inna","arti":"sesungguhnya","terjemahan":"kemudian sesungguhnya kewajiban Kami-lah menghisab mereka.","kenal":{}},
+        {"id":"bank-cari-89-14-1","ayat":{"lokasi":"89:14","kata":["إِنَّ","رَبَّكَ","لَبِٱلْمِرْصَادِ"]},"cari":"89:14:1","kosakata":"inna","arti":"sesungguhnya","terjemahan":"sesungguhnya Tuhan-mu benar-benar mengawasi.","kenal":{}},
+        {"id":"bank-cari-92-4-1","ayat":{"lokasi":"92:4","kata":["إِنَّ","سَعْيَكُمْ","لَشَتَّىٰ"]},"cari":"92:4:1","kosakata":"inna","arti":"sesungguhnya","terjemahan":"sesungguhnya usaha kamu memang berbeda-beda.","kenal":{}},
+        {"id":"bank-cari-92-12-1","ayat":{"lokasi":"92:12","kata":["إِنَّ","عَلَيْنَا","لَلْهُدَىٰ"]},"cari":"92:12:1","kosakata":"inna","arti":"sesungguhnya","terjemahan":"Sesungguhnya kewajiban Kami-lah memberi petunjuk,","kenal":{}},
+        {"id":"bank-cari-94-6-1","ayat":{"lokasi":"94:6","kata":["إِنَّ","مَعَ","ٱلْعُسْرِ","يُسْرًا"]},"cari":"94:6:1","kosakata":"inna","arti":"sesungguhnya","terjemahan":"sesungguhnya sesudah kesulitan itu ada kemudahan.","kenal":{}},
+        {"id":"bank-cari-96-8-1","ayat":{"lokasi":"96:8","kata":["إِنَّ","إِلَىٰ","رَبِّكَ","ٱلرُّجْعَىٰٓ"]},"cari":"96:8:1","kosakata":"inna","arti":"sesungguhnya","terjemahan":"Sesungguhnya hanya kepada Tuhan-mulah kembali(mu).","kenal":{"96:8:2":{"dari":["ila"],"teks":"kepada"}}}
+      ]
     }
   ]
 }
