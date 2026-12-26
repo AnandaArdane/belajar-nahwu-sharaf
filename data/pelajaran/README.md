@@ -116,6 +116,8 @@ Jenis latihan di penutup sama dengan di pelajaran. Menambah penutup cukup dengan
 | `tashrif` | `petunjuk`, dan soal berisi `akar`, `syarat` pelakunya, 4 `pilihan` kata dari ayat, `jawab`, dan `alasan` yang boleh memuat `{awalan}`, `{akhiran}`, dan `{pelaku}`. Pelakunya ditulis aplikasi di belakang `judul` |
 | `akar` | `petunjuk`, `penjelasan` dengan isian `{akar}` dan `{seakar}`, dan soal berisi `kata`, `huruf` (ubinnya, mulai dari kanan), `akar`, dan `seakar` (banyaknya kata seakar). Kalau ketiganya tidak cocok, pemeriksa menyebut nilai yang benar, jadi tinggal disalin |
 
+Soal tambahan untuk latihan setelah pelajaran selesai ada di [bank soal](../bank/README.md), dengan bentuk yang sama.
+
 Ulangan harian memakai soal dari pelajaran dan kosakata. “Tandai” menyimpan id pelajaran dan id soal. Keduanya tidak punya berkas sendiri.
 
 ### Menambah yang baru

@@ -1,0 +1,1039 @@
+{
+  "format": 1,
+  "id": "1.3",
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "bank-pasang-1-3-1",
+          "arti": ["li", "wa", "bi", "yawm", "allah"],
+          "kata": ["yawm", "bi", "li", "allah", "wa"],
+          "ingat": {
+            "yawm": "Ada di al-Fatihah ayat 4.",
+            "bi": "Ingat بِسْمِ, dengan nama.",
+            "li": "Ingat لِلَّهِ, bagi Allah.",
+            "allah": "Kata ini ada di awal basmalah.",
+            "wa": "Ingat وَٱلنَّاسِ, dan manusia."
+          }
+        },
+        {
+          "id": "bank-pasang-1-3-2",
+          "arti": ["yawm", "wajada", "wa", "kitab", "ilm"],
+          "kata": ["wa", "yawm", "kitab", "ilm", "wajada"],
+          "ingat": {
+            "wa": "Ingat وَٱلنَّاسِ, dan manusia.",
+            "yawm": "Ada di al-Fatihah ayat 4.",
+            "kitab": "Bunyinya sama dengan kata kitab.",
+            "ilm": "Bunyinya dekat dengan kata ilmu.",
+            "wajada": "Wawunya bagian dari katanya sendiri."
+          }
+        },
+        {
+          "id": "bank-pasang-1-3-3",
+          "arti": ["bi", "qalb", "allah", "wajada", "yawm"],
+          "kata": ["wajada", "yawm", "bi", "qalb", "allah"],
+          "ingat": {
+            "wajada": "Wawunya bagian dari katanya sendiri.",
+            "yawm": "Ada di al-Fatihah ayat 4.",
+            "bi": "Ingat بِسْمِ, dengan nama.",
+            "qalb": "Ingat kata kalbu.",
+            "allah": "Kata ini ada di awal basmalah."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "11:12:23-27", "kata": ["وَٱللَّهُ", "عَلَىٰ", "كُلِّ", "شَىْءٍ", "وَكِيلٌ"]},
+        {"lokasi": "12:18:14-18", "kata": ["وَٱللَّهُ", "ٱلْمُسْتَعَانُ", "عَلَىٰ", "مَا", "تَصِفُونَ"]},
+        {"lokasi": "12:77:21-24", "kata": ["وَٱللَّهُ", "أَعْلَمُ", "بِمَا", "تَصِفُونَ"]},
+        {"lokasi": "13:42:14-18", "kata": ["وَسَيَعْلَمُ", "ٱلْكُفَّـٰرُ", "لِمَنْ", "عُقْبَى", "ٱلدَّارِ"]},
+        {"lokasi": "16:19", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "مَا", "تُسِرُّونَ", "وَمَا", "تُعْلِنُونَ"]},
+        {"lokasi": "20:3", "kata": ["إِلَّا", "تَذْكِرَةً", "لِّمَن", "يَخْشَىٰ"]},
+        {"lokasi": "20:73:12-14", "kata": ["وَٱللَّهُ", "خَيْرٌ", "وَأَبْقَىٰٓ"]},
+        {"lokasi": "22:68", "kata": ["وَإِن", "جَـٰدَلُوكَ", "فَقُلِ", "ٱللَّهُ", "أَعْلَمُ", "بِمَا", "تَعْمَلُونَ"]},
+        {"lokasi": "24:19:16-20", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "وَأَنتُمْ", "لَا", "تَعْلَمُونَ"]},
+        {"lokasi": "24:28:19-22", "kata": ["وَٱللَّهُ", "بِمَا", "تَعْمَلُونَ", "عَلِيمٌ"]},
+        {"lokasi": "24:29:12-17", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "مَا", "تُبْدُونَ", "وَمَا", "تَكْتُمُونَ"]},
+        {"lokasi": "24:46:5-11", "kata": ["وَٱللَّهُ", "يَهْدِى", "مَن", "يَشَآءُ", "إِلَىٰ", "صِرَٰطٍ", "مُّسْتَقِيمٍ"]},
+        {"lokasi": "24:60:21-23", "kata": ["وَٱللَّهُ", "سَمِيعٌ", "عَلِيمٌ"]},
+        {"lokasi": "25:11:4-8", "kata": ["وَأَعْتَدْنَا", "لِمَن", "كَذَّبَ", "بِٱلسَّاعَةِ", "سَعِيرًا"]},
+        {"lokasi": "26:89", "kata": ["إِلَّا", "مَنْ", "أَتَى", "ٱللَّهَ", "بِقَلْبٍ", "سَلِيمٍ"]},
+        {"lokasi": "26:93", "kata": ["مِن", "دُونِ", "ٱللَّهِ", "هَلْ", "يَنصُرُونَكُمْ", "أَوْ", "يَنتَصِرُونَ"]},
+        {"lokasi": "28:28:11-15", "kata": ["وَٱللَّهُ", "عَلَىٰ", "مَا", "نَقُولُ", "وَكِيلٌ"]},
+        {"lokasi": "28:35:11-15", "kata": ["بِـَٔايَـٰتِنَآ", "أَنتُمَا", "وَمَنِ", "ٱتَّبَعَكُمَا", "ٱلْغَـٰلِبُونَ"]},
+        {"lokasi": "30:17", "kata": ["فَسُبْحَـٰنَ", "ٱللَّهِ", "حِينَ", "تُمْسُونَ", "وَحِينَ", "تُصْبِحُونَ"]},
+        {"lokasi": "33:64", "kata": ["إِنَّ", "ٱللَّهَ", "لَعَنَ", "ٱلْكَـٰفِرِينَ", "وَأَعَدَّ", "لَهُمْ", "سَعِيرًا"]},
+        {"lokasi": "35:17", "kata": ["وَمَا", "ذَٰلِكَ", "عَلَى", "ٱللَّهِ", "بِعَزِيزٍ"]},
+        {"lokasi": "37:23", "kata": ["مِن", "دُونِ", "ٱللَّهِ", "فَٱهْدُوهُمْ", "إِلَىٰ", "صِرَٰطِ", "ٱلْجَحِيمِ"]},
+        {"lokasi": "37:40", "kata": ["إِلَّا", "عِبَادَ", "ٱللَّهِ", "ٱلْمُخْلَصِينَ"]},
+        {"lokasi": "37:86", "kata": ["أَئِفْكًا", "ءَالِهَةً", "دُونَ", "ٱللَّهِ", "تُرِيدُونَ"]},
+        {"lokasi": "37:126", "kata": ["ٱللَّهَ", "رَبَّكُمْ", "وَرَبَّ", "ءَابَآئِكُمُ", "ٱلْأَوَّلِينَ"]},
+        {"lokasi": "37:159", "kata": ["سُبْحَـٰنَ", "ٱللَّهِ", "عَمَّا", "يَصِفُونَ"]},
+        {"lokasi": "37:169", "kata": ["لَكُنَّا", "عِبَادَ", "ٱللَّهِ", "ٱلْمُخْلَصِينَ"]},
+        {"lokasi": "39:31", "kata": ["ثُمَّ", "إِنَّكُمْ", "يَوْمَ", "ٱلْقِيَـٰمَةِ", "عِندَ", "رَبِّكُمْ", "تَخْتَصِمُونَ"]},
+        {"lokasi": "39:66", "kata": ["بَلِ", "ٱللَّهَ", "فَٱعْبُدْ", "وَكُن", "مِّنَ", "ٱلشَّـٰكِرِينَ"]},
+        {"lokasi": "40:2", "kata": ["تَنزِيلُ", "ٱلْكِتَـٰبِ", "مِنَ", "ٱللَّهِ", "ٱلْعَزِيزِ", "ٱلْعَلِيمِ"]},
+        {"lokasi": "40:32", "kata": ["وَيَـٰقَوْمِ", "إِنِّىٓ", "أَخَافُ", "عَلَيْكُمْ", "يَوْمَ", "ٱلتَّنَادِ"]},
+        {"lokasi": "44:10", "kata": ["فَٱرْتَقِبْ", "يَوْمَ", "تَأْتِى", "ٱلسَّمَآءُ", "بِدُخَانٍ", "مُّبِينٍ"]},
+        {"lokasi": "44:16", "kata": ["يَوْمَ", "نَبْطِشُ", "ٱلْبَطْشَةَ", "ٱلْكُبْرَىٰٓ", "إِنَّا", "مُنتَقِمُونَ"]},
+        {"lokasi": "46:2", "kata": ["تَنزِيلُ", "ٱلْكِتَـٰبِ", "مِنَ", "ٱللَّهِ", "ٱلْعَزِيزِ", "ٱلْحَكِيمِ"]},
+        {"lokasi": "47:3:14-18", "kata": ["كَذَٰلِكَ", "يَضْرِبُ", "ٱللَّهُ", "لِلنَّاسِ", "أَمْثَـٰلَهُمْ"]},
+        {"lokasi": "47:30:10-12", "kata": ["وَٱللَّهُ", "يَعْلَمُ", "أَعْمَـٰلَكُمْ"]},
+        {"lokasi": "48:3", "kata": ["وَيَنصُرَكَ", "ٱللَّهُ", "نَصْرًا", "عَزِيزًا"]},
+        {"lokasi": "49:5:10-12", "kata": ["وَٱللَّهُ", "غَفُورٌ", "رَّحِيمٌ"]},
+        {"lokasi": "50:33", "kata": ["مَّنْ", "خَشِىَ", "ٱلرَّحْمَـٰنَ", "بِٱلْغَيْبِ", "وَجَآءَ", "بِقَلْبٍ", "مُّنِيبٍ"]},
+        {"lokasi": "50:41", "kata": ["وَٱسْتَمِعْ", "يَوْمَ", "يُنَادِ", "ٱلْمُنَادِ", "مِن", "مَّكَانٍ", "قَرِيبٍ"]},
+        {"lokasi": "51:12", "kata": ["يَسْـَٔلُونَ", "أَيَّانَ", "يَوْمُ", "ٱلدِّينِ"]},
+        {"lokasi": "51:58", "kata": ["إِنَّ", "ٱللَّهَ", "هُوَ", "ٱلرَّزَّاقُ", "ذُو", "ٱلْقُوَّةِ", "ٱلْمَتِينُ"]},
+        {"lokasi": "52:2", "kata": ["وَكِتَـٰبٍ", "مَّسْطُورٍ"]},
+        {"lokasi": "52:9", "kata": ["يَوْمَ", "تَمُورُ", "ٱلسَّمَآءُ", "مَوْرًا"]},
+        {"lokasi": "52:13", "kata": ["يَوْمَ", "يُدَعُّونَ", "إِلَىٰ", "نَارِ", "جَهَنَّمَ", "دَعًّا"]},
+        {"lokasi": "52:27", "kata": ["فَمَنَّ", "ٱللَّهُ", "عَلَيْنَا", "وَوَقَىٰنَا", "عَذَابَ", "ٱلسَّمُومِ"]},
+        {"lokasi": "53:58", "kata": ["لَيْسَ", "لَهَا", "مِن", "دُونِ", "ٱللَّهِ", "كَاشِفَةٌ"]},
+        {"lokasi": "55:78", "kata": ["تَبَـٰرَكَ", "ٱسْمُ", "رَبِّكَ", "ذِى", "ٱلْجَلَـٰلِ", "وَٱلْإِكْرَامِ"]},
+        {"lokasi": "56:50", "kata": ["لَمَجْمُوعُونَ", "إِلَىٰ", "مِيقَـٰتِ", "يَوْمٍ", "مَّعْلُومٍ"]},
+        {"lokasi": "56:56", "kata": ["هَـٰذَا", "نُزُلُهُمْ", "يَوْمَ", "ٱلدِّينِ"]},
+        {"lokasi": "57:23:10-15", "kata": ["وَٱللَّهُ", "لَا", "يُحِبُّ", "كُلَّ", "مُخْتَالٍ", "فَخُورٍ"]},
+        {"lokasi": "58:3:18-21", "kata": ["وَٱللَّهُ", "بِمَا", "تَعْمَلُونَ", "خَبِيرٌ"]},
+        {"lokasi": "64:2:8-11", "kata": ["وَٱللَّهُ", "بِمَا", "تَعْمَلُونَ", "بَصِيرٌ"]},
+        {"lokasi": "68:24", "kata": ["أَن", "لَّا", "يَدْخُلَنَّهَا", "ٱلْيَوْمَ", "عَلَيْكُم", "مِّسْكِينٌ"]},
+        {"lokasi": "69:35", "kata": ["فَلَيْسَ", "لَهُ", "ٱلْيَوْمَ", "هَـٰهُنَا", "حَمِيمٌ"]},
+        {"lokasi": "69:52", "kata": ["فَسَبِّحْ", "بِٱسْمِ", "رَبِّكَ", "ٱلْعَظِيمِ"]},
+        {"lokasi": "70:3", "kata": ["مِّنَ", "ٱللَّهِ", "ذِى", "ٱلْمَعَارِجِ"]},
+        {"lokasi": "70:8", "kata": ["يَوْمَ", "تَكُونُ", "ٱلسَّمَآءُ", "كَٱلْمُهْلِ"]},
+        {"lokasi": "71:19", "kata": ["وَٱللَّهُ", "جَعَلَ", "لَكُمُ", "ٱلْأَرْضَ", "بِسَاطًا"]},
+        {"lokasi": "73:8", "kata": ["وَٱذْكُرِ", "ٱسْمَ", "رَبِّكَ", "وَتَبَتَّلْ", "إِلَيْهِ", "تَبْتِيلًا"]},
+        {"lokasi": "74:9", "kata": ["فَذَٰلِكَ", "يَوْمَئِذٍ", "يَوْمٌ", "عَسِيرٌ"]},
+        {"lokasi": "74:37", "kata": ["لِمَن", "شَآءَ", "مِنكُمْ", "أَن", "يَتَقَدَّمَ", "أَوْ", "يَتَأَخَّرَ"]},
+        {"lokasi": "75:6", "kata": ["يَسْـَٔلُ", "أَيَّانَ", "يَوْمُ", "ٱلْقِيَـٰمَةِ"]},
+        {"lokasi": "76:25", "kata": ["وَٱذْكُرِ", "ٱسْمَ", "رَبِّكَ", "بُكْرَةً", "وَأَصِيلًا"]},
+        {"lokasi": "77:12", "kata": ["لِأَىِّ", "يَوْمٍ", "أُجِّلَتْ"]},
+        {"lokasi": "77:14", "kata": ["وَمَآ", "أَدْرَىٰكَ", "مَا", "يَوْمُ", "ٱلْفَصْلِ"]},
+        {"lokasi": "78:17", "kata": ["إِنَّ", "يَوْمَ", "ٱلْفَصْلِ", "كَانَ", "مِيقَـٰتًا"]},
+        {"lokasi": "78:18", "kata": ["يَوْمَ", "يُنفَخُ", "فِى", "ٱلصُّورِ", "فَتَأْتُونَ", "أَفْوَاجًا"]},
+        {"lokasi": "79:6", "kata": ["يَوْمَ", "تَرْجُفُ", "ٱلرَّاجِفَةُ"]},
+        {"lokasi": "79:25", "kata": ["فَأَخَذَهُ", "ٱللَّهُ", "نَكَالَ", "ٱلْـَٔاخِرَةِ", "وَٱلْأُولَىٰٓ"]},
+        {"lokasi": "79:26", "kata": ["إِنَّ", "فِى", "ذَٰلِكَ", "لَعِبْرَةً", "لِّمَن", "يَخْشَىٰٓ"]},
+        {"lokasi": "79:35", "kata": ["يَوْمَ", "يَتَذَكَّرُ", "ٱلْإِنسَـٰنُ", "مَا", "سَعَىٰ"]},
+        {"lokasi": "80:34", "kata": ["يَوْمَ", "يَفِرُّ", "ٱلْمَرْءُ", "مِنْ", "أَخِيهِ"]},
+        {"lokasi": "81:28", "kata": ["لِمَن", "شَآءَ", "مِنكُمْ", "أَن", "يَسْتَقِيمَ"]},
+        {"lokasi": "82:15", "kata": ["يَصْلَوْنَهَا", "يَوْمَ", "ٱلدِّينِ"]},
+        {"lokasi": "82:17", "kata": ["وَمَآ", "أَدْرَىٰكَ", "مَا", "يَوْمُ", "ٱلدِّينِ"]},
+        {"lokasi": "83:6", "kata": ["يَوْمَ", "يَقُومُ", "ٱلنَّاسُ", "لِرَبِّ", "ٱلْعَـٰلَمِينَ"]},
+        {"lokasi": "85:2", "kata": ["وَٱلْيَوْمِ", "ٱلْمَوْعُودِ"]},
+        {"lokasi": "85:9:6-10", "kata": ["وَٱللَّهُ", "عَلَىٰ", "كُلِّ", "شَىْءٍ", "شَهِيدٌ"]},
+        {"lokasi": "86:9", "kata": ["يَوْمَ", "تُبْلَى", "ٱلسَّرَآئِرُ"]},
+        {"lokasi": "87:1", "kata": ["سَبِّحِ", "ٱسْمَ", "رَبِّكَ", "ٱلْأَعْلَى"]},
+        {"lokasi": "88:24", "kata": ["فَيُعَذِّبُهُ", "ٱللَّهُ", "ٱلْعَذَابَ", "ٱلْأَكْبَرَ"]},
+        {"lokasi": "90:14", "kata": ["أَوْ", "إِطْعَـٰمٌ", "فِى", "يَوْمٍ", "ذِى", "مَسْغَبَةٍ"]},
+        {"lokasi": "95:8", "kata": ["أَلَيْسَ", "ٱللَّهُ", "بِأَحْكَمِ", "ٱلْحَـٰكِمِينَ"]},
+        {"lokasi": "96:1", "kata": ["ٱقْرَأْ", "بِٱسْمِ", "رَبِّكَ", "ٱلَّذِى", "خَلَقَ"]},
+        {"lokasi": "96:14", "kata": ["أَلَمْ", "يَعْلَم", "بِأَنَّ", "ٱللَّهَ", "يَرَىٰ"]},
+        {"lokasi": "101:4", "kata": ["يَوْمَ", "يَكُونُ", "ٱلنَّاسُ", "كَٱلْفَرَاشِ", "ٱلْمَبْثُوثِ"]},
+        {"lokasi": "104:6", "kata": ["نَارُ", "ٱللَّهِ", "ٱلْمُوقَدَةُ"]},
+        {"lokasi": "110:1", "kata": ["إِذَا", "جَآءَ", "نَصْرُ", "ٱللَّهِ", "وَٱلْفَتْحُ"]},
+        {"lokasi": "112:1", "kata": ["قُلْ", "هُوَ", "ٱللَّهُ", "أَحَدٌ"]},
+        {"lokasi": "112:2", "kata": ["ٱللَّهُ", "ٱلصَّمَدُ"]},
+        {"lokasi": "113:3", "kata": ["وَمِن", "شَرِّ", "غَاسِقٍ", "إِذَا", "وَقَبَ"]},
+        {"lokasi": "113:4", "kata": ["وَمِن", "شَرِّ", "ٱلنَّفَّـٰثَـٰتِ", "فِى", "ٱلْعُقَدِ"]},
+        {"lokasi": "113:5", "kata": ["وَمِن", "شَرِّ", "حَاسِدٍ", "إِذَا", "حَسَدَ"]}
+      ],
+      "soal": [
+        {
+          "id": "bank-11-12-23",
+          "nyala": "11:12:23",
+          "pilihan": [
+            {"teks": "dari Allah", "dari": ["min", "allah"]},
+            {"teks": "dan Allah", "dari": ["wa", "allah"], "kutipan": "hanyalah seorang pemberi peringatan dan Allah Pemelihara segala sesuatu"},
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “hanyalah seorang pemberi peringatan dan Allah Pemelihara segala sesuatu”."
+        },
+        {
+          "id": "bank-12-18-14",
+          "nyala": "12:18:14",
+          "pilihan": [
+            {"teks": "dan Allah", "dari": ["wa", "allah"], "kutipan": "Dan Allah sajalah yang dimohon pertolongan-Nya terhadap"},
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]},
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "bagi Allah", "dari": ["li", "allah"]}
+          ],
+          "jawab": 0,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan Allah sajalah yang dimohon pertolongan-Nya terhadap”."
+        },
+        {
+          "id": "bank-12-77-21",
+          "nyala": "12:77:21",
+          "pilihan": [
+            {"teks": "bagi Allah", "dari": ["li", "allah"]},
+            {"teks": "dan Allah", "dari": ["wa", "allah"], "kutipan": "lebih buruk kedudukanmu (sifat-sifatmu) dan Allah Maha Mengetahui apa yang kamu"},
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “lebih buruk kedudukanmu (sifat-sifatmu) dan Allah Maha Mengetahui apa yang kamu”."
+        },
+        {
+          "id": "bank-13-42-16",
+          "nyala": "13:42:16",
+          "pilihan": [
+            {"teks": "untuk siapa", "dari": ["li", "man"], "kutipan": "orang-orang kafir akan mengetahui untuk siapa tempat kesudahan (yang baik) itu"},
+            {"teks": "dan siapa", "dari": ["wa", "man"]},
+            {"teks": "dengan siapa", "dari": ["bi", "man"]},
+            {"teks": "dari siapa", "dari": ["min", "man"]}
+          ],
+          "jawab": 0,
+          "alasan": "لِـ yang menempel berarti untuk. Di terjemahannya: “orang-orang kafir akan mengetahui untuk siapa tempat kesudahan (yang baik) itu”."
+        },
+        {
+          "id": "bank-16-19-1",
+          "nyala": "16:19:1",
+          "pilihan": [
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]},
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "bagi Allah", "dari": ["li", "allah"]},
+            {"teks": "dan Allah", "dari": ["wa", "allah"], "kutipan": "Dan Allah mengetahui apa yang kamu rahasiakan"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan Allah mengetahui apa yang kamu rahasiakan”."
+        },
+        {
+          "id": "bank-20-3-3",
+          "nyala": "20:3:3",
+          "pilihan": [
+            {"teks": "dengan siapa", "dari": ["bi", "man"]},
+            {"teks": "dari siapa", "dari": ["min", "man"]},
+            {"teks": "dan siapa", "dari": ["wa", "man"]},
+            {"teks": "bagi orang yang", "dari": ["li", "man"], "kutipan": "tetapi sebagai peringatan bagi orang yang takut"}
+          ],
+          "jawab": 3,
+          "alasan": "لِـ yang menempel berarti bagi. Di terjemahannya: “tetapi sebagai peringatan bagi orang yang takut”."
+        },
+        {
+          "id": "bank-20-73-12",
+          "nyala": "20:73:12",
+          "pilihan": [
+            {"teks": "dari Allah", "dari": ["min", "allah"]},
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "dan Allah", "dari": ["wa", "allah"], "kutipan": "Dan Allah lebih baik (pahala-Nya) dan lebih"},
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan Allah lebih baik (pahala-Nya) dan lebih”."
+        },
+        {
+          "id": "bank-22-68-4",
+          "nyala": "22:68:4",
+          "pilihan": ["qalam", {"teks": "Allah", "dari": ["allah"], "kutipan": "Allah lebih mengetahui tentang apa yang"}, "fitnah", "yawm"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Allah lebih mengetahui tentang apa yang”."
+        },
+        {
+          "id": "bank-24-19-16",
+          "nyala": "24:19:16",
+          "pilihan": [
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]},
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "dan Allah", "dari": ["wa", "allah"], "kutipan": "Dan Allah mengetahui"},
+            {"teks": "bagi Allah", "dari": ["li", "allah"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan Allah mengetahui”."
+        },
+        {
+          "id": "bank-24-28-19",
+          "nyala": "24:28:19",
+          "pilihan": [
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]},
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "bagi Allah", "dari": ["li", "allah"]},
+            {"teks": "dan Allah", "dari": ["wa", "allah"], "kutipan": "Itu bersih bagimu dan Allah Maha Mengetahui apa yang kamu"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Itu bersih bagimu dan Allah Maha Mengetahui apa yang kamu”."
+        },
+        {
+          "id": "bank-24-29-12",
+          "nyala": "24:29:12",
+          "pilihan": [
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]},
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "dari Allah", "dari": ["min", "allah"]},
+            {"teks": "dan Allah", "dari": ["wa", "allah"], "kutipan": "dan Allah mengetahui apa yang kamu nyatakan"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan Allah mengetahui apa yang kamu nyatakan”."
+        },
+        {
+          "id": "bank-24-46-5",
+          "nyala": "24:46:5",
+          "pilihan": [
+            {"teks": "dan Allah", "dari": ["wa", "allah"], "kutipan": "Dan Allah memimpin siapa yang dikehendaki-Nya kepada"},
+            {"teks": "dari Allah", "dari": ["min", "allah"]},
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]}
+          ],
+          "jawab": 0,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan Allah memimpin siapa yang dikehendaki-Nya kepada”."
+        },
+        {
+          "id": "bank-24-60-21",
+          "nyala": "24:60:21",
+          "pilihan": [
+            {"teks": "dan Allah", "dari": ["wa", "allah"], "kutipan": "Dan Allah Maha Mendengar lagi Maha Bijaksana"},
+            {"teks": "dari Allah", "dari": ["min", "allah"]},
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]}
+          ],
+          "jawab": 0,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan Allah Maha Mendengar lagi Maha Bijaksana”."
+        },
+        {
+          "id": "bank-25-11-5",
+          "nyala": "25:11:5",
+          "pilihan": [
+            {"teks": "dari siapa", "dari": ["min", "man"]},
+            {"teks": "bagi siapa", "dari": ["li", "man"], "kutipan": "menyediakan neraka yang menyala-nyala bagi siapa yang mendustakan hari kiamat"},
+            {"teks": "dengan siapa", "dari": ["bi", "man"]},
+            {"teks": "dan siapa", "dari": ["wa", "man"]}
+          ],
+          "jawab": 1,
+          "alasan": "لِـ yang menempel berarti bagi. Di terjemahannya: “menyediakan neraka yang menyala-nyala bagi siapa yang mendustakan hari kiamat”."
+        },
+        {
+          "id": "bank-26-89-4",
+          "nyala": "26:89:4",
+          "pilihan": [
+            {"teks": "Allah", "dari": ["allah"], "kutipan": "kecuali orang-orang yang menghadap Allah dengan hati yang bersih"},
+            "qalb",
+            "kitab",
+            "nas"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “kecuali orang-orang yang menghadap Allah dengan hati yang bersih”."
+        },
+        {
+          "id": "bank-26-93-3",
+          "nyala": "26:93:3",
+          "pilihan": ["fitnah", "yawm", {"teks": "Allah", "dari": ["allah"], "kutipan": "selain dari Allah"}, "qalam"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “selain dari Allah”."
+        },
+        {
+          "id": "bank-28-28-11",
+          "nyala": "28:28:11",
+          "pilihan": [
+            {"teks": "bagi Allah", "dari": ["li", "allah"]},
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "dari Allah", "dari": ["min", "allah"]},
+            {"teks": "dan Allah", "dari": ["wa", "allah"], "kutipan": "Dan Allah adalah saksi atas apa yang"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan Allah adalah saksi atas apa yang”."
+        },
+        {
+          "id": "bank-28-35-13",
+          "nyala": "28:35:13",
+          "pilihan": [
+            {"teks": "dari siapa", "dari": ["min", "man"]},
+            {"teks": "bagi siapa", "dari": ["li", "man"]},
+            {"teks": "dengan siapa", "dari": ["bi", "man"]},
+            {"teks": "dan orang yang", "dari": ["wa", "man"], "kutipan": "kamu berdua dan orang yang mengikuti kamulah yang menang"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “kamu berdua dan orang yang mengikuti kamulah yang menang”."
+        },
+        {
+          "id": "bank-30-17-2",
+          "nyala": "30:17:2",
+          "pilihan": [
+            {"teks": "Allah", "dari": ["allah"], "kutipan": "Maka bertasbihlah kepada Allah pada waktu kamu berada pada"},
+            "fitnah",
+            "yawm",
+            "qalam"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Maka bertasbihlah kepada Allah pada waktu kamu berada pada”."
+        },
+        {
+          "id": "bank-33-64-2",
+          "nyala": "33:64:2",
+          "pilihan": [
+            "fitnah",
+            {"teks": "Allah", "dari": ["allah"], "kutipan": "Sesungguhnya Allah melaknati orang-orang kafir dan menyediakan"},
+            "nas",
+            "qalam"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sesungguhnya Allah melaknati orang-orang kafir dan menyediakan”."
+        },
+        {
+          "id": "bank-35-17-4",
+          "nyala": "35:17:4",
+          "pilihan": ["fitnah", "yawm", "qalam", {"teks": "Allah", "dari": ["allah"], "kutipan": "sekali-kali tidak sulit bagi Allah"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “sekali-kali tidak sulit bagi Allah”."
+        },
+        {
+          "id": "bank-37-23-3",
+          "nyala": "37:23:3",
+          "pilihan": ["yawm", "nas", "ism", {"teks": "Allah", "dari": ["allah"], "kutipan": "selain Allah"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “selain Allah”."
+        },
+        {
+          "id": "bank-37-40-3",
+          "nyala": "37:40:3",
+          "pilihan": [{"teks": "Allah", "dari": ["allah"], "kutipan": "tetapi hamba-hamba Allah yang dibersihkan"}, "yawm", "kitab", "ilm"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “tetapi hamba-hamba Allah yang dibersihkan”."
+        },
+        {
+          "id": "bank-37-86-4",
+          "nyala": "37:86:4",
+          "pilihan": [
+            "kitab",
+            "ilm",
+            "ism",
+            {"teks": "Allah", "dari": ["allah"], "kutipan": "kamu menghendaki sembahan-sembahan selain Allah dengan jalan berbohong"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “kamu menghendaki sembahan-sembahan selain Allah dengan jalan berbohong”."
+        },
+        {
+          "id": "bank-37-126-1",
+          "nyala": "37:126:1",
+          "pilihan": ["qalb", "qalam", "yawm", {"teks": "Allah", "dari": ["allah"], "kutipan": "Allah Tuhanmu dan Tuhan bapak-bapakmu yang"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Allah Tuhanmu dan Tuhan bapak-bapakmu yang”."
+        },
+        {
+          "id": "bank-37-159-2",
+          "nyala": "37:159:2",
+          "pilihan": [{"teks": "Allah", "dari": ["allah"], "kutipan": "Maha Suci Allah dari apa yang mereka sifatkan"}, "qalb", "qalam", "nas"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Maha Suci Allah dari apa yang mereka sifatkan”."
+        },
+        {
+          "id": "bank-37-169-3",
+          "nyala": "37:169:3",
+          "pilihan": [{"teks": "Allah", "dari": ["allah"], "kutipan": "kami akan jadi hamba Allah yang dibersihkan"}, "kitab", "yawm", "ilm"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “kami akan jadi hamba Allah yang dibersihkan”."
+        },
+        {
+          "id": "bank-39-31-3",
+          "nyala": "39:31:3",
+          "pilihan": [
+            "kitab",
+            "allah",
+            {"teks": "hari", "dari": ["yawm"], "kutipan": "sesungguhnya kamu pada hari kiamat akan berbantah-bantah di hadapan"},
+            "qalb"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “sesungguhnya kamu pada hari kiamat akan berbantah-bantah di hadapan”."
+        },
+        {
+          "id": "bank-39-66-2",
+          "nyala": "39:66:2",
+          "pilihan": ["kitab", {"teks": "Allah", "dari": ["allah"], "kutipan": "maka hendaklah Allah saja kamu sembah dan hendaklah"}, "qalb", "yawm"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “maka hendaklah Allah saja kamu sembah dan hendaklah”."
+        },
+        {
+          "id": "bank-40-2-4",
+          "nyala": "40:2:4",
+          "pilihan": [
+            "yawm",
+            "ism",
+            "kitab",
+            {"teks": "Allah", "dari": ["allah"], "kutipan": "Kitab ini (Al-Qur`ān) dari Allah Yang Maha Perkasa lagi Maha"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Kitab ini (Al-Qur`ān) dari Allah Yang Maha Perkasa lagi Maha”."
+        },
+        {
+          "id": "bank-40-32-5",
+          "nyala": "40:32:5",
+          "pilihan": [
+            "qalb",
+            {"teks": "hari", "dari": ["yawm"], "kutipan": "khawatir terhadapmu akan siksaan hari panggil-memanggil"},
+            "qalam",
+            "fitnah"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “khawatir terhadapmu akan siksaan hari panggil-memanggil”."
+        },
+        {
+          "id": "bank-44-10-2",
+          "nyala": "44:10:2",
+          "pilihan": [{"teks": "hari", "dari": ["yawm"], "kutipan": "Maka tunggulah hari ketika langit membawa kabut yang"}, "qalb", "nas", "allah"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Maka tunggulah hari ketika langit membawa kabut yang”."
+        },
+        {
+          "id": "bank-44-16-1",
+          "nyala": "44:16:1",
+          "pilihan": ["allah", "kitab", "fitnah", {"teks": "hari", "dari": ["yawm"], "kutipan": "hari (ketika) Kami menghantam mereka dengan"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “hari (ketika) Kami menghantam mereka dengan”."
+        },
+        {
+          "id": "bank-46-2-4",
+          "nyala": "46:2:4",
+          "pilihan": [
+            "ilm",
+            {"teks": "Allah", "dari": ["allah"], "kutipan": "Diturunkan kitab ini dari Allah Yang Maha Perkasa lagi Maha"},
+            "ism",
+            "nas"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Diturunkan kitab ini dari Allah Yang Maha Perkasa lagi Maha”."
+        },
+        {
+          "id": "bank-47-3-17",
+          "nyala": "47:3:17",
+          "pilihan": [
+            {"teks": "dengan manusia", "dari": ["bi", "nas"]},
+            {"teks": "bagi Allah", "dari": ["li", "allah"]},
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "untuk manusia", "dari": ["li", "nas"], "kutipan": "Demikianlah Allah membuat untuk manusia perbandingan-perbandingan bagi mereka"}
+          ],
+          "jawab": 3,
+          "alasan": "لِـ yang menempel berarti untuk. Di terjemahannya: “Demikianlah Allah membuat untuk manusia perbandingan-perbandingan bagi mereka”."
+        },
+        {
+          "id": "bank-47-30-10",
+          "nyala": "47:30:10",
+          "pilihan": [
+            {"teks": "dan Allah", "dari": ["wa", "allah"], "kutipan": "dari kiasan-kiasan perkataan mereka dan Allah mengetahui perbuatan-perbuatan kamu"},
+            {"teks": "bagi Allah", "dari": ["li", "allah"]},
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]}
+          ],
+          "jawab": 0,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dari kiasan-kiasan perkataan mereka dan Allah mengetahui perbuatan-perbuatan kamu”."
+        },
+        {
+          "id": "bank-48-3-2",
+          "nyala": "48:3:2",
+          "pilihan": [
+            "fitnah",
+            "kitab",
+            {"teks": "Allah", "dari": ["allah"], "kutipan": "dan supaya Allah menolongmu dengan pertolongan yang kuat"},
+            "yawm"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “dan supaya Allah menolongmu dengan pertolongan yang kuat”."
+        },
+        {
+          "id": "bank-49-5-10",
+          "nyala": "49:5:10",
+          "pilihan": [
+            {"teks": "dari Allah", "dari": ["min", "allah"]},
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "dan Allah", "dari": ["wa", "allah"], "kutipan": "dan Allah Maha Pengampun lagi Maha Penyayang"},
+            {"teks": "bagi Allah", "dari": ["li", "allah"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan Allah Maha Pengampun lagi Maha Penyayang”."
+        },
+        {
+          "id": "bank-50-33-6",
+          "nyala": "50:33:6",
+          "pilihan": [
+            {"teks": "dengan hati", "dari": ["bi", "qalb"], "kutipan": "dan dia datang dengan hati yang bertobat"},
+            {"teks": "bagi hati", "dari": ["li", "qalb"]},
+            {"teks": "dengan nama", "dari": ["bi", "ism"]},
+            {"teks": "dan hati", "dari": ["wa", "qalb"]}
+          ],
+          "jawab": 0,
+          "alasan": "بِـ yang menempel berarti dengan. Di terjemahannya: “dan dia datang dengan hati yang bertobat”."
+        },
+        {
+          "id": "bank-50-41-2",
+          "nyala": "50:41:2",
+          "pilihan": [
+            "nas",
+            {"teks": "hari", "dari": ["yawm"], "kutipan": "Dan dengarkanlah (seruan) pada hari penyeru (malaikat) menyeru dari tempat"},
+            "allah",
+            "ilm"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Dan dengarkanlah (seruan) pada hari penyeru (malaikat) menyeru dari tempat”."
+        },
+        {
+          "id": "bank-51-12-3",
+          "nyala": "51:12:3",
+          "pilihan": ["nas", "qalb", "ism", {"teks": "hari", "dari": ["yawm"], "kutipan": "Bilakah hari pembalasan itu"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Bilakah hari pembalasan itu”."
+        },
+        {
+          "id": "bank-51-58-2",
+          "nyala": "51:58:2",
+          "pilihan": ["qalam", "ism", {"teks": "Allah", "dari": ["allah"], "kutipan": "Sesungguhnya Allah Dia-lah Maha Pemberi rezeki Yang"}, "ilm"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Sesungguhnya Allah Dia-lah Maha Pemberi rezeki Yang”."
+        },
+        {
+          "id": "bank-52-2-1",
+          "nyala": "52:2:1",
+          "pilihan": [
+            {"teks": "dari kitab", "dari": ["min", "kitab"]},
+            {"teks": "dan hati", "dari": ["wa", "qalb"]},
+            {"teks": "dengan kitab", "dari": ["bi", "kitab"]},
+            {"teks": "dan kitab", "dari": ["wa", "kitab"], "kutipan": "dan kitab yang ditulis"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan kitab yang ditulis”."
+        },
+        {
+          "id": "bank-52-9-1",
+          "nyala": "52:9:1",
+          "pilihan": ["kitab", "nas", {"teks": "hari", "dari": ["yawm"], "kutipan": "pada hari ketika langit benar-benar berguncang"}, "qalam"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “pada hari ketika langit benar-benar berguncang”."
+        },
+        {
+          "id": "bank-52-13-1",
+          "nyala": "52:13:1",
+          "pilihan": ["ism", {"teks": "hari", "dari": ["yawm"], "kutipan": "pada hari mereka didorong ke neraka Jahanam"}, "qalb", "kitab"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “pada hari mereka didorong ke neraka Jahanam”."
+        },
+        {
+          "id": "bank-52-27-2",
+          "nyala": "52:27:2",
+          "pilihan": ["fitnah", "ilm", "ism", {"teks": "Allah", "dari": ["allah"], "kutipan": "Maka Allah memberikan karunia kepada kami dan"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Maka Allah memberikan karunia kepada kami dan”."
+        },
+        {
+          "id": "bank-53-58-5",
+          "nyala": "53:58:5",
+          "pilihan": ["qalb", {"teks": "Allah", "dari": ["allah"], "kutipan": "terjadinya hari itu selain Allah"}, "ism", "ilm"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “terjadinya hari itu selain Allah”."
+        },
+        {
+          "id": "bank-55-78-2",
+          "nyala": "55:78:2",
+          "pilihan": [
+            {"teks": "nama", "dari": ["ism"], "kutipan": "Maha Agung nama Tuhan-mu Yang Mempunyai kebesaran dan"},
+            "yawm",
+            "fitnah",
+            "allah"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Maha Agung nama Tuhan-mu Yang Mempunyai kebesaran dan”."
+        },
+        {
+          "id": "bank-56-50-4",
+          "nyala": "56:50:4",
+          "pilihan": ["nas", "qalb", "ism", {"teks": "hari", "dari": ["yawm"], "kutipan": "di waktu tertentu pada hari yang dikenal"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “di waktu tertentu pada hari yang dikenal”."
+        },
+        {
+          "id": "bank-56-56-3",
+          "nyala": "56:56:3",
+          "pilihan": [{"teks": "hari", "dari": ["yawm"], "kutipan": "hidangan untuk mereka pada hari Pembalasan"}, "qalb", "ilm", "fitnah"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “hidangan untuk mereka pada hari Pembalasan”."
+        },
+        {
+          "id": "bank-57-23-10",
+          "nyala": "57:23:10",
+          "pilihan": [
+            {"teks": "dari Allah", "dari": ["min", "allah"]},
+            {"teks": "dan Allah", "dari": ["wa", "allah"], "kutipan": "Dan Allah tidak menyukai setiap orang yang"},
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "bagi Allah", "dari": ["li", "allah"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan Allah tidak menyukai setiap orang yang”."
+        },
+        {
+          "id": "bank-58-3-18",
+          "nyala": "58:3:18",
+          "pilihan": [
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]},
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "dan Allah", "dari": ["wa", "allah"], "kutipan": "dan Allah Maha Mengetahui apa yang kamu"},
+            {"teks": "bagi Allah", "dari": ["li", "allah"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan Allah Maha Mengetahui apa yang kamu”."
+        },
+        {
+          "id": "bank-64-2-8",
+          "nyala": "64:2:8",
+          "pilihan": [
+            {"teks": "bagi Allah", "dari": ["li", "allah"]},
+            {"teks": "dan Allah", "dari": ["wa", "allah"], "kutipan": "Dan Allah Maha Melihat apa yang kamu"},
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan Allah Maha Melihat apa yang kamu”."
+        },
+        {
+          "id": "bank-68-24-4",
+          "nyala": "68:24:4",
+          "pilihan": ["allah", "fitnah", "qalam", {"teks": "hari", "dari": ["yawm"], "kutipan": "Pada hari ini janganlah ada seorang miskin"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Pada hari ini janganlah ada seorang miskin”."
+        },
+        {
+          "id": "bank-69-35-3",
+          "nyala": "69:35:3",
+          "pilihan": ["qalam", {"teks": "hari", "dari": ["yawm"], "kutipan": "teman pun baginya pada hari ini di sini"}, "allah", "kitab"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “teman pun baginya pada hari ini di sini”."
+        },
+        {
+          "id": "bank-69-52-2",
+          "nyala": "69:52:2",
+          "pilihan": [
+            {"teks": "bagi nama", "dari": ["li", "ism"]},
+            {"teks": "dengan nama", "dari": ["bi", "ism"], "kutipan": "Maka bertasbihlah dengan (menyebut) nama Tuhan-mu Yang Maha Besar"},
+            {"teks": "dengan manusia", "dari": ["bi", "nas"]},
+            {"teks": "dan nama", "dari": ["wa", "ism"]}
+          ],
+          "jawab": 1,
+          "alasan": "بِـ yang menempel berarti dengan. Di terjemahannya: “Maka bertasbihlah dengan (menyebut) nama Tuhan-mu Yang Maha Besar”."
+        },
+        {
+          "id": "bank-70-3-2",
+          "nyala": "70:3:2",
+          "pilihan": ["yawm", {"teks": "Allah", "dari": ["allah"], "kutipan": "dari Allah"}, "nas", "qalb"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “dari Allah”."
+        },
+        {
+          "id": "bank-70-8-1",
+          "nyala": "70:8:1",
+          "pilihan": ["qalb", {"teks": "hari", "dari": ["yawm"], "kutipan": "Pada hari ketika langit menjadi seperti luluhan"}, "qalam", "nas"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Pada hari ketika langit menjadi seperti luluhan”."
+        },
+        {
+          "id": "bank-71-19-1",
+          "nyala": "71:19:1",
+          "pilihan": [
+            {"teks": "bagi Allah", "dari": ["li", "allah"]},
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "dan Allah", "dari": ["wa", "allah"], "kutipan": "Dan Allah menjadikan bumi untukmu sebagai hamparan"},
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan Allah menjadikan bumi untukmu sebagai hamparan”."
+        },
+        {
+          "id": "bank-73-8-2",
+          "nyala": "73:8:2",
+          "pilihan": ["qalam", {"teks": "nama", "dari": ["ism"], "kutipan": "Sebutlah nama Tuhan-mu"}, "qalb", "ilm"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sebutlah nama Tuhan-mu”."
+        },
+        {
+          "id": "bank-74-9-3",
+          "nyala": "74:9:3",
+          "pilihan": [{"teks": "hari", "dari": ["yawm"], "kutipan": "itu adalah waktu (datangnya) hari yang sulit"}, "fitnah", "qalam", "qalb"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “itu adalah waktu (datangnya) hari yang sulit”."
+        },
+        {
+          "id": "bank-74-37-1",
+          "nyala": "74:37:1",
+          "pilihan": [
+            {"teks": "dengan siapa", "dari": ["bi", "man"]},
+            {"teks": "dan siapa", "dari": ["wa", "man"]},
+            {"teks": "dari siapa", "dari": ["min", "man"]},
+            {"teks": "bagi siapa", "dari": ["li", "man"], "kutipan": "bagi siapa di antaramu yang berkehendak akan"}
+          ],
+          "jawab": 3,
+          "alasan": "لِـ yang menempel berarti bagi. Di terjemahannya: “bagi siapa di antaramu yang berkehendak akan”."
+        },
+        {
+          "id": "bank-75-6-3",
+          "nyala": "75:6:3",
+          "pilihan": ["qalam", "allah", {"teks": "hari", "dari": ["yawm"], "kutipan": "Bilakah hari kiamat itu"}, "fitnah"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Bilakah hari kiamat itu”."
+        },
+        {
+          "id": "bank-76-25-2",
+          "nyala": "76:25:2",
+          "pilihan": ["yawm", "qalb", "qalam", {"teks": "nama", "dari": ["ism"], "kutipan": "Dan sebutlah nama Tuhan-mu pada (waktu) pagi dan"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Dan sebutlah nama Tuhan-mu pada (waktu) pagi dan”."
+        },
+        {
+          "id": "bank-77-12-2",
+          "nyala": "77:12:2",
+          "pilihan": [{"teks": "hari", "dari": ["yawm"], "kutipan": "Sampai hari apakah ditangguhkan"}, "kitab", "qalb", "nas"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Sampai hari apakah ditangguhkan”."
+        },
+        {
+          "id": "bank-77-14-4",
+          "nyala": "77:14:4",
+          "pilihan": [{"teks": "hari", "dari": ["yawm"], "kutipan": "Dan tahukah kamu apakah hari keputusan itu"}, "kitab", "allah", "ism"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Dan tahukah kamu apakah hari keputusan itu”."
+        },
+        {
+          "id": "bank-78-17-2",
+          "nyala": "78:17:2",
+          "pilihan": [{"teks": "hari", "dari": ["yawm"], "kutipan": "Sesungguhnya hari keputusan adalah suatu waktu yang"}, "fitnah", "qalb", "allah"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Sesungguhnya hari keputusan adalah suatu waktu yang”."
+        },
+        {
+          "id": "bank-78-18-1",
+          "nyala": "78:18:1",
+          "pilihan": [{"teks": "hari", "dari": ["yawm"], "kutipan": "yaitu hari (yang pada waktu itu) ditiup"}, "fitnah", "ism", "ilm"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “yaitu hari (yang pada waktu itu) ditiup”."
+        },
+        {
+          "id": "bank-79-6-1",
+          "nyala": "79:6:1",
+          "pilihan": [{"teks": "hari", "dari": ["yawm"], "kutipan": "pada hari ketika tiupan pertama mengguncangkan alam"}, "fitnah", "allah", "ilm"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “pada hari ketika tiupan pertama mengguncangkan alam”."
+        },
+        {
+          "id": "bank-79-25-2",
+          "nyala": "79:25:2",
+          "pilihan": [{"teks": "Allah", "dari": ["allah"], "kutipan": "Maka Allah mengazabnya dengan azab di akhirat"}, "qalam", "qalb", "ism"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Maka Allah mengazabnya dengan azab di akhirat”."
+        },
+        {
+          "id": "bank-79-26-5",
+          "nyala": "79:26:5",
+          "pilihan": [
+            {"teks": "bagi orang yang", "dari": ["li", "man"], "kutipan": "demikian itu terdapat pelajaran bagi orang yang takut"},
+            {"teks": "dari siapa", "dari": ["min", "man"]},
+            {"teks": "dengan siapa", "dari": ["bi", "man"]},
+            {"teks": "dan siapa", "dari": ["wa", "man"]}
+          ],
+          "jawab": 0,
+          "alasan": "لِـ yang menempel berarti bagi. Di terjemahannya: “demikian itu terdapat pelajaran bagi orang yang takut”."
+        },
+        {
+          "id": "bank-79-35-1",
+          "nyala": "79:35:1",
+          "pilihan": [{"teks": "hari", "dari": ["yawm"], "kutipan": "Pada hari (ketika) manusia teringat akan apa"}, "allah", "qalam", "nas"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Pada hari (ketika) manusia teringat akan apa”."
+        },
+        {
+          "id": "bank-80-34-1",
+          "nyala": "80:34:1",
+          "pilihan": ["nas", "fitnah", "allah", {"teks": "hari", "dari": ["yawm"], "kutipan": "pada hari ketika manusia lari dari saudaranya"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “pada hari ketika manusia lari dari saudaranya”."
+        },
+        {
+          "id": "bank-81-28-1",
+          "nyala": "81:28:1",
+          "pilihan": [
+            {"teks": "dan siapa", "dari": ["wa", "man"]},
+            {"teks": "dari siapa", "dari": ["min", "man"]},
+            {"teks": "dengan siapa", "dari": ["bi", "man"]},
+            {"teks": "bagi siapa", "dari": ["li", "man"], "kutipan": "bagi siapa di antara kamu yang mau"}
+          ],
+          "jawab": 3,
+          "alasan": "لِـ yang menempel berarti bagi. Di terjemahannya: “bagi siapa di antara kamu yang mau”."
+        },
+        {
+          "id": "bank-82-15-2",
+          "nyala": "82:15:2",
+          "pilihan": ["nas", {"teks": "hari", "dari": ["yawm"], "kutipan": "masuk ke dalamnya pada hari pembalasan"}, "ism", "ilm"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “masuk ke dalamnya pada hari pembalasan”."
+        },
+        {
+          "id": "bank-82-17-4",
+          "nyala": "82:17:4",
+          "pilihan": ["fitnah", {"teks": "hari", "dari": ["yawm"], "kutipan": "Tahukah kamu apakah hari pembalasan itu"}, "ilm", "ism"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Tahukah kamu apakah hari pembalasan itu”."
+        },
+        {
+          "id": "bank-83-6-1",
+          "nyala": "83:6:1",
+          "pilihan": ["kitab", {"teks": "hari", "dari": ["yawm"], "kutipan": "hari (ketika) manusia berdiri menghadap Tuhan"}, "qalam", "ism"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “hari (ketika) manusia berdiri menghadap Tuhan”."
+        },
+        {
+          "id": "bank-85-2-1",
+          "nyala": "85:2:1",
+          "pilihan": [
+            {"teks": "dari hari", "dari": ["min", "yawm"]},
+            {"teks": "dan ilmu", "dari": ["wa", "ilm"]},
+            {"teks": "dengan hari", "dari": ["bi", "yawm"]},
+            {"teks": "dan hari", "dari": ["wa", "yawm"], "kutipan": "dan hari yang dijanjikan"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan hari yang dijanjikan”."
+        },
+        {
+          "id": "bank-85-9-6",
+          "nyala": "85:9:6",
+          "pilihan": [
+            {"teks": "dari Allah", "dari": ["min", "allah"]},
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]},
+            {"teks": "dan Allah", "dari": ["wa", "allah"], "kutipan": "dan Allah Maha Menyaksikan segala sesuatu"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan Allah Maha Menyaksikan segala sesuatu”."
+        },
+        {
+          "id": "bank-86-9-1",
+          "nyala": "86:9:1",
+          "pilihan": ["qalam", "ism", "ilm", {"teks": "hari", "dari": ["yawm"], "kutipan": "Pada hari dinampakkan segala rahasia"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Pada hari dinampakkan segala rahasia”."
+        },
+        {
+          "id": "bank-87-1-2",
+          "nyala": "87:1:2",
+          "pilihan": ["allah", {"teks": "nama", "dari": ["ism"], "kutipan": "Sucikanlah nama Tuhan-mu Yang Maha Tingi"}, "qalam", "yawm"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sucikanlah nama Tuhan-mu Yang Maha Tingi”."
+        },
+        {
+          "id": "bank-88-24-2",
+          "nyala": "88:24:2",
+          "pilihan": ["ism", "ilm", "fitnah", {"teks": "Allah", "dari": ["allah"], "kutipan": "maka Allah akan mengazabnya dengan azab yang"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “maka Allah akan mengazabnya dengan azab yang”."
+        },
+        {
+          "id": "bank-90-14-4",
+          "nyala": "90:14:4",
+          "pilihan": ["fitnah", {"teks": "hari", "dari": ["yawm"], "kutipan": "atau memberi makan pada hari kelaparan"}, "ism", "ilm"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “atau memberi makan pada hari kelaparan”."
+        },
+        {
+          "id": "bank-95-8-2",
+          "nyala": "95:8:2",
+          "pilihan": ["nas", {"teks": "Allah", "dari": ["allah"], "kutipan": "Bukankah Allah Hakim yang seadil-adilnya"}, "qalam", "kitab"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Bukankah Allah Hakim yang seadil-adilnya”."
+        },
+        {
+          "id": "bank-96-1-2",
+          "nyala": "96:1:2",
+          "pilihan": [
+            {"teks": "dari nama", "dari": ["min", "ism"]},
+            {"teks": "dengan manusia", "dari": ["bi", "nas"]},
+            {"teks": "bagi nama", "dari": ["li", "ism"]},
+            {"teks": "dengan nama", "dari": ["bi", "ism"], "kutipan": "Bacalah dengan (menyebut) nama Tuhan-mu Yang menciptakan"}
+          ],
+          "jawab": 3,
+          "alasan": "بِـ yang menempel berarti dengan. Di terjemahannya: “Bacalah dengan (menyebut) nama Tuhan-mu Yang menciptakan”."
+        },
+        {
+          "id": "bank-96-14-4",
+          "nyala": "96:14:4",
+          "pilihan": [
+            "qalb",
+            "qalam",
+            "yawm",
+            {"teks": "Allah", "dari": ["allah"], "kutipan": "dia mengetahui bahwa sesungguhnya Allah melihat segala perbuatannya"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “dia mengetahui bahwa sesungguhnya Allah melihat segala perbuatannya”."
+        },
+        {
+          "id": "bank-101-4-1",
+          "nyala": "101:4:1",
+          "pilihan": [{"teks": "hari", "dari": ["yawm"], "kutipan": "Pada hari itu manusia adalah seperti kupu-kupu"}, "ilm", "ism", "kitab"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Pada hari itu manusia adalah seperti kupu-kupu”."
+        },
+        {
+          "id": "bank-104-6-2",
+          "nyala": "104:6:2",
+          "pilihan": [{"teks": "Allah", "dari": ["allah"], "kutipan": "api (yang disediakan) Allah yang dinyalakan"}, "ilm", "ism", "nas"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “api (yang disediakan) Allah yang dinyalakan”."
+        },
+        {
+          "id": "bank-110-1-4",
+          "nyala": "110:1:4",
+          "pilihan": ["yawm", "ilm", {"teks": "Allah", "dari": ["allah"], "kutipan": "Apabila telah datang pertolongan Allah dan kemenangan"}, "ism"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Apabila telah datang pertolongan Allah dan kemenangan”."
+        },
+        {
+          "id": "bank-112-1-3",
+          "nyala": "112:1:3",
+          "pilihan": ["qalb", {"teks": "Allah", "dari": ["allah"], "kutipan": "Dia-lah Allah"}, "fitnah", "kitab"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Dia-lah Allah”."
+        },
+        {
+          "id": "bank-112-2-1",
+          "nyala": "112:2:1",
+          "pilihan": ["ism", "ilm", {"teks": "Allah", "dari": ["allah"], "kutipan": "Allah adalah Tuhan yang bergantung kepada-Nya"}, "nas"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Allah adalah Tuhan yang bergantung kepada-Nya”."
+        },
+        {
+          "id": "bank-113-3-1",
+          "nyala": "113:3:1",
+          "pilihan": [
+            {"teks": "dan bagi", "dari": ["wa", "li"]},
+            {"teks": "dan dengan", "dari": ["wa", "bi"]},
+            {"teks": "dan dari", "dari": ["wa", "min"], "kutipan": "dan dari kejahatan malam apabila telah gelap"},
+            {"teks": "dan siapa", "dari": ["wa", "man"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan dari kejahatan malam apabila telah gelap”."
+        },
+        {
+          "id": "bank-113-4-1",
+          "nyala": "113:4:1",
+          "pilihan": [
+            {"teks": "dan dengan", "dari": ["wa", "bi"]},
+            {"teks": "dan bagi", "dari": ["wa", "li"]},
+            {"teks": "dan siapa", "dari": ["wa", "man"]},
+            {"teks": "dan dari", "dari": ["wa", "min"], "kutipan": "dan dari kejahatan wanita-wanita tukang sihir yang"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan dari kejahatan wanita-wanita tukang sihir yang”."
+        },
+        {
+          "id": "bank-113-5-1",
+          "nyala": "113:5:1",
+          "pilihan": [
+            {"teks": "dan dari", "dari": ["wa", "min"], "kutipan": "dan dari kejahatan orang yang dengki apabila"},
+            {"teks": "dan bagi", "dari": ["wa", "li"]},
+            {"teks": "dan dengan", "dari": ["wa", "bi"]},
+            {"teks": "dan siapa", "dari": ["wa", "man"]}
+          ],
+          "jawab": 0,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan dari kejahatan orang yang dengki apabila”."
+        }
+      ]
+    }
+  ]
+}

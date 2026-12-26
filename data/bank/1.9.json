@@ -1,0 +1,971 @@
+{
+  "format": 1,
+  "id": "1.9",
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "bank-pasang-1-9-1",
+          "arti": ["qalb", "rabbi", "inna", "ism", "rahim"],
+          "kata": ["rahim", "ism", "rabbi", "qalb", "inna"],
+          "ingat": {
+            "rahim": "Kata ini ada di akhir basmalah.",
+            "ism": "Ingat “dengan nama Allah”.",
+            "rabbi": "Akhirannya berarti -ku.",
+            "qalb": "Ingat kata kalbu.",
+            "inna": "Kata ini sering membuka kalimat."
+          }
+        },
+        {
+          "id": "bank-pasang-1-9-2",
+          "arti": ["wajada", "inna", "nas", "rabbi", "ard"],
+          "kata": ["ard", "wajada", "inna", "nas", "rabbi"],
+          "ingat": {
+            "ard": "Kata ini menamai tempat.",
+            "wajada": "Wawunya bagian dari katanya sendiri.",
+            "inna": "Kata ini sering membuka kalimat.",
+            "nas": "Kata ini ada di nama surah terakhir, an-Nas.",
+            "rabbi": "Akhirannya berarti -ku."
+          }
+        },
+        {
+          "id": "bank-pasang-1-9-3",
+          "arti": ["wa", "min", "rabbi", "inna", "alhamd"],
+          "kata": ["rabbi", "wa", "inna", "alhamd", "min"],
+          "ingat": {
+            "rabbi": "Akhirannya berarti -ku.",
+            "wa": "Ingat وَٱلنَّاسِ, dan manusia.",
+            "inna": "Kata ini sering membuka kalimat.",
+            "alhamd": "Kata ini membuka al-Fatihah ayat 2.",
+            "min": "Kasrah, dibaca min."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "10:15:32-39", "kata": ["إِنِّىٓ", "أَخَافُ", "إِنْ", "عَصَيْتُ", "رَبِّى", "عَذَابَ", "يَوْمٍ", "عَظِيمٍ"]},
+        {"lokasi": "11:41:8-11", "kata": ["إِنَّ", "رَبِّى", "لَغَفُورٌ", "رَّحِيمٌ"]},
+        {"lokasi": "11:61:24-27", "kata": ["إِنَّ", "رَبِّى", "قَرِيبٌ", "مُّجِيبٌ"]},
+        {"lokasi": "11:90:6-9", "kata": ["إِنَّ", "رَبِّى", "رَحِيمٌ", "وَدُودٌ"]},
+        {"lokasi": "11:92:11-15", "kata": ["إِنَّ", "رَبِّى", "بِمَا", "تَعْمَلُونَ", "مُحِيطٌ"]},
+        {"lokasi": "12:50:19-22", "kata": ["إِنَّ", "رَبِّى", "بِكَيْدِهِنَّ", "عَلِيمٌ"]},
+        {"lokasi": "14:39:10-13", "kata": ["إِنَّ", "رَبِّى", "لَسَمِيعُ", "ٱلدُّعَآءِ"]},
+        {"lokasi": "15:35", "kata": ["وَإِنَّ", "عَلَيْكَ", "ٱللَّعْنَةَ", "إِلَىٰ", "يَوْمِ", "ٱلدِّينِ"]},
+        {"lokasi": "15:43", "kata": ["وَإِنَّ", "جَهَنَّمَ", "لَمَوْعِدُهُمْ", "أَجْمَعِينَ"]},
+        {"lokasi": "17:93:19-26", "kata": ["قُلْ", "سُبْحَانَ", "رَبِّى", "هَلْ", "كُنتُ", "إِلَّا", "بَشَرًا", "رَّسُولًا"]},
+        {"lokasi": "22:39:6-10", "kata": ["وَإِنَّ", "ٱللَّهَ", "عَلَىٰ", "نَصْرِهِمْ", "لَقَدِيرٌ"]},
+        {"lokasi": "22:58:14-18", "kata": ["وَإِنَّ", "ٱللَّهَ", "لَهُوَ", "خَيْرُ", "ٱلرَّٰزِقِينَ"]},
+        {"lokasi": "22:59:4-7", "kata": ["وَإِنَّ", "ٱللَّهَ", "لَعَلِيمٌ", "حَلِيمٌ"]},
+        {"lokasi": "22:66:8-10", "kata": ["إِنَّ", "ٱلْإِنسَـٰنَ", "لَكَفُورٌ"]},
+        {"lokasi": "26:9", "kata": ["وَإِنَّ", "رَبَّكَ", "لَهُوَ", "ٱلْعَزِيزُ", "ٱلرَّحِيمُ"]},
+        {"lokasi": "26:62:3-6", "kata": ["إِنَّ", "مَعِىَ", "رَبِّى", "سَيَهْدِينِ"]},
+        {"lokasi": "26:188", "kata": ["قَالَ", "رَبِّىٓ", "أَعْلَمُ", "بِمَا", "تَعْمَلُونَ"]},
+        {"lokasi": "29:69:6-9", "kata": ["وَإِنَّ", "ٱللَّهَ", "لَمَعَ", "ٱلْمُحْسِنِينَ"]},
+        {"lokasi": "30:8:16-22", "kata": ["وَإِنَّ", "كَثِيرًا", "مِّنَ", "ٱلنَّاسِ", "بِلِقَآئِ", "رَبِّهِمْ", "لَكَـٰفِرُونَ"]},
+        {"lokasi": "33:64", "kata": ["إِنَّ", "ٱللَّهَ", "لَعَنَ", "ٱلْكَـٰفِرِينَ", "وَأَعَدَّ", "لَهُمْ", "سَعِيرًا"]},
+        {"lokasi": "34:48", "kata": ["قُلْ", "إِنَّ", "رَبِّى", "يَقْذِفُ", "بِٱلْحَقِّ", "عَلَّـٰمُ", "ٱلْغُيُوبِ"]},
+        {"lokasi": "36:27", "kata": ["بِمَا", "غَفَرَ", "لِى", "رَبِّى", "وَجَعَلَنِى", "مِنَ", "ٱلْمُكْرَمِينَ"]},
+        {"lokasi": "37:57", "kata": ["وَلَوْلَا", "نِعْمَةُ", "رَبِّى", "لَكُنتُ", "مِنَ", "ٱلْمُحْضَرِينَ"]},
+        {"lokasi": "37:99", "kata": ["وَقَالَ", "إِنِّى", "ذَاهِبٌ", "إِلَىٰ", "رَبِّى", "سَيَهْدِينِ"]},
+        {"lokasi": "37:123", "kata": ["وَإِنَّ", "إِلْيَاسَ", "لَمِنَ", "ٱلْمُرْسَلِينَ"]},
+        {"lokasi": "37:173", "kata": ["وَإِنَّ", "جُندَنَا", "لَهُمُ", "ٱلْغَـٰلِبُونَ"]},
+        {"lokasi": "38:49:3-6", "kata": ["وَإِنَّ", "لِلْمُتَّقِينَ", "لَحُسْنَ", "مَـَٔابٍ"]},
+        {"lokasi": "38:55:2-5", "kata": ["وَإِنَّ", "لِلطَّـٰغِينَ", "لَشَرَّ", "مَـَٔابٍ"]},
+        {"lokasi": "42:10:9-15", "kata": ["ذَٰلِكُمُ", "ٱللَّهُ", "رَبِّى", "عَلَيْهِ", "تَوَكَّلْتُ", "وَإِلَيْهِ", "أُنِيبُ"]},
+        {"lokasi": "42:21:18-22", "kata": ["وَإِنَّ", "ٱلظَّـٰلِمِينَ", "لَهُمْ", "عَذَابٌ", "أَلِيمٌ"]},
+        {"lokasi": "43:15:6-9", "kata": ["إِنَّ", "ٱلْإِنسَـٰنَ", "لَكَفُورٌ", "مُّبِينٌ"]},
+        {"lokasi": "44:40", "kata": ["إِنَّ", "يَوْمَ", "ٱلْفَصْلِ", "مِيقَـٰتُهُمْ", "أَجْمَعِينَ"]},
+        {"lokasi": "51:6", "kata": ["وَإِنَّ", "ٱلدِّينَ", "لَوَٰقِعٌ"]},
+        {"lokasi": "51:58", "kata": ["إِنَّ", "ٱللَّهَ", "هُوَ", "ٱلرَّزَّاقُ", "ذُو", "ٱلْقُوَّةِ", "ٱلْمَتِينُ"]},
+        {"lokasi": "56:49", "kata": ["قُلْ", "إِنَّ", "ٱلْأَوَّلِينَ", "وَٱلْـَٔاخِرِينَ"]},
+        {"lokasi": "56:95", "kata": ["إِنَّ", "هَـٰذَا", "لَهُوَ", "حَقُّ", "ٱلْيَقِينِ"]},
+        {"lokasi": "57:9:13-17", "kata": ["وَإِنَّ", "ٱللَّهَ", "بِكُمْ", "لَرَءُوفٌ", "رَّحِيمٌ"]},
+        {"lokasi": "58:2:20-23", "kata": ["وَإِنَّ", "ٱللَّهَ", "لَعَفُوٌّ", "غَفُورٌ"]},
+        {"lokasi": "60:8:18-21", "kata": ["إِنَّ", "ٱللَّهَ", "يُحِبُّ", "ٱلْمُقْسِطِينَ"]},
+        {"lokasi": "63:6:13-18", "kata": ["إِنَّ", "ٱللَّهَ", "لَا", "يَهْدِى", "ٱلْقَوْمَ", "ٱلْفَـٰسِقِينَ"]},
+        {"lokasi": "68:3", "kata": ["وَإِنَّ", "لَكَ", "لَأَجْرًا", "غَيْرَ", "مَمْنُونٍ"]},
+        {"lokasi": "68:34", "kata": ["إِنَّ", "لِلْمُتَّقِينَ", "عِندَ", "رَبِّهِمْ", "جَنَّـٰتِ", "ٱلنَّعِيمِ"]},
+        {"lokasi": "70:19", "kata": ["إِنَّ", "ٱلْإِنسَـٰنَ", "خُلِقَ", "هَلُوعًا"]},
+        {"lokasi": "70:28", "kata": ["إِنَّ", "عَذَابَ", "رَبِّهِمْ", "غَيْرُ", "مَأْمُونٍ"]},
+        {"lokasi": "73:6", "kata": ["إِنَّ", "نَاشِئَةَ", "ٱلَّيْلِ", "هِىَ", "أَشَدُّ", "وَطْـًٔا", "وَأَقْوَمُ", "قِيلًا"]},
+        {"lokasi": "73:7", "kata": ["إِنَّ", "لَكَ", "فِى", "ٱلنَّهَارِ", "سَبْحًا", "طَوِيلًا"]},
+        {"lokasi": "73:12", "kata": ["إِنَّ", "لَدَيْنَآ", "أَنكَالًا", "وَجَحِيمًا"]},
+        {"lokasi": "76:30:7-11", "kata": ["إِنَّ", "ٱللَّهَ", "كَانَ", "عَلِيمًا", "حَكِيمًا"]},
+        {"lokasi": "77:41", "kata": ["إِنَّ", "ٱلْمُتَّقِينَ", "فِى", "ظِلَـٰلٍ", "وَعُيُونٍ"]},
+        {"lokasi": "78:17", "kata": ["إِنَّ", "يَوْمَ", "ٱلْفَصْلِ", "كَانَ", "مِيقَـٰتًا"]},
+        {"lokasi": "78:21", "kata": ["إِنَّ", "جَهَنَّمَ", "كَانَتْ", "مِرْصَادًا"]},
+        {"lokasi": "78:31", "kata": ["إِنَّ", "لِلْمُتَّقِينَ", "مَفَازًا"]},
+        {"lokasi": "79:26", "kata": ["إِنَّ", "فِى", "ذَٰلِكَ", "لَعِبْرَةً", "لِّمَن", "يَخْشَىٰٓ"]},
+        {"lokasi": "82:14", "kata": ["وَإِنَّ", "ٱلْفُجَّارَ", "لَفِى", "جَحِيمٍ"]},
+        {"lokasi": "83:7", "kata": ["كَلَّآ", "إِنَّ", "كِتَـٰبَ", "ٱلْفُجَّارِ", "لَفِى", "سِجِّينٍ"]},
+        {"lokasi": "83:18", "kata": ["كَلَّآ", "إِنَّ", "كِتَـٰبَ", "ٱلْأَبْرَارِ", "لَفِى", "عِلِّيِّينَ"]},
+        {"lokasi": "83:22", "kata": ["إِنَّ", "ٱلْأَبْرَارَ", "لَفِى", "نَعِيمٍ"]},
+        {"lokasi": "85:12", "kata": ["إِنَّ", "بَطْشَ", "رَبِّكَ", "لَشَدِيدٌ"]},
+        {"lokasi": "87:18", "kata": ["إِنَّ", "هَـٰذَا", "لَفِى", "ٱلصُّحُفِ", "ٱلْأُولَىٰ"]},
+        {"lokasi": "88:25", "kata": ["إِنَّ", "إِلَيْنَآ", "إِيَابَهُمْ"]},
+        {"lokasi": "88:26", "kata": ["ثُمَّ", "إِنَّ", "عَلَيْنَا", "حِسَابَهُم"]},
+        {"lokasi": "89:14", "kata": ["إِنَّ", "رَبَّكَ", "لَبِٱلْمِرْصَادِ"]},
+        {"lokasi": "92:4", "kata": ["إِنَّ", "سَعْيَكُمْ", "لَشَتَّىٰ"]},
+        {"lokasi": "92:12", "kata": ["إِنَّ", "عَلَيْنَا", "لَلْهُدَىٰ"]},
+        {"lokasi": "92:13", "kata": ["وَإِنَّ", "لَنَا", "لَلْـَٔاخِرَةَ", "وَٱلْأُولَىٰ"]},
+        {"lokasi": "94:6", "kata": ["إِنَّ", "مَعَ", "ٱلْعُسْرِ", "يُسْرًا"]},
+        {"lokasi": "96:6", "kata": ["كَلَّآ", "إِنَّ", "ٱلْإِنسَـٰنَ", "لَيَطْغَىٰٓ"]},
+        {"lokasi": "96:8", "kata": ["إِنَّ", "إِلَىٰ", "رَبِّكَ", "ٱلرُّجْعَىٰٓ"]},
+        {"lokasi": "103:2", "kata": ["إِنَّ", "ٱلْإِنسَـٰنَ", "لَفِى", "خُسْرٍ"]},
+        {"lokasi": "108:3", "kata": ["إِنَّ", "شَانِئَكَ", "هُوَ", "ٱلْأَبْتَرُ"]}
+      ],
+      "soal": [
+        {
+          "id": "bank-10-15-36",
+          "nyala": "10:15:36",
+          "pilihan": [
+            "rabbuna",
+            "ard",
+            "qalb",
+            {"teks": "Tuhanku", "dari": ["rabbi"], "kutipan": "aku takut jika mendurhakai Tuhan-ku kepada siksa hari yang besar"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “aku takut jika mendurhakai Tuhan-ku kepada siksa hari yang besar”."
+        },
+        {
+          "id": "bank-11-41-9",
+          "nyala": "11:41:9",
+          "pilihan": [
+            "ard",
+            {"teks": "Tuhanku", "dari": ["rabbi"], "kutipan": "Sesungguhnya Tuhan-ku benar-benar Maha Pengampun lagi Maha"},
+            "rahman",
+            "rabb"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sesungguhnya Tuhan-ku benar-benar Maha Pengampun lagi Maha”."
+        },
+        {
+          "id": "bank-11-61-25",
+          "nyala": "11:61:25",
+          "pilihan": [
+            "rabbuna",
+            {"teks": "Tuhanku", "dari": ["rabbi"], "kutipan": "Sesungguhnya Tuhan-ku amat dekat (rahmat-Nya) lagi memperkenankan"},
+            "nas",
+            "muhammad"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sesungguhnya Tuhan-ku amat dekat (rahmat-Nya) lagi memperkenankan”."
+        },
+        {
+          "id": "bank-11-90-7",
+          "nyala": "11:90:7",
+          "pilihan": [
+            "rabbuna",
+            {"teks": "Tuhanku", "dari": ["rabbi"], "kutipan": "Sesungguhnya Tuhan-ku Maha Penyayang lagi Maha Pengasih"},
+            "fitnah",
+            "kitab"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sesungguhnya Tuhan-ku Maha Penyayang lagi Maha Pengasih”."
+        },
+        {
+          "id": "bank-11-92-12",
+          "nyala": "11:92:12",
+          "pilihan": [
+            "rabbuna",
+            {"teks": "Tuhanku", "dari": ["rabbi"], "kutipan": "Sesungguhnya (pengetahuan) Tuhan-ku meliputi apa yang kamu kerjakan"},
+            "ard",
+            "rahim"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sesungguhnya (pengetahuan) Tuhan-ku meliputi apa yang kamu kerjakan”."
+        },
+        {
+          "id": "bank-12-50-20",
+          "nyala": "12:50:20",
+          "pilihan": ["yawm", "firawn", "alamin", {"teks": "Tuhanku", "dari": ["rabbi"], "kutipan": "Sesungguhnya Tuhan-ku"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Sesungguhnya Tuhan-ku”."
+        },
+        {
+          "id": "bank-14-39-10-11",
+          "nyala": "14:39:10-11",
+          "pilihan": [
+            {"teks": "kepada Tuhanku", "dari": ["ila", "rabbi"]},
+            {"teks": "sesungguhnya Allah", "dari": ["inna", "allah"]},
+            {"teks": "sesungguhnya Tuhanku", "dari": ["inna", "rabbi"], "kutipan": "Sesungguhnya Tuhan-ku"},
+            {"teks": "dan Tuhanku", "dari": ["wa", "rabbi"]}
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Sesungguhnya Tuhan-ku”."
+        },
+        {
+          "id": "bank-14-39-11",
+          "nyala": "14:39:11",
+          "pilihan": ["rabbuna", "alamin", {"teks": "Tuhanku", "dari": ["rabbi"], "kutipan": "Sesungguhnya Tuhan-ku"}, "jinnah"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Sesungguhnya Tuhan-ku”."
+        },
+        {
+          "id": "bank-15-35-1",
+          "nyala": "15:35:1",
+          "pilihan": [
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"]},
+            {"teks": "dan sesungguhnya", "dari": ["wa", "inna"], "kutipan": "dan sesungguhnya kutukan itu tetap menimpamu sampai"},
+            {"teks": "dan dari", "dari": ["wa", "min"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan sesungguhnya kutukan itu tetap menimpamu sampai”."
+        },
+        {
+          "id": "bank-15-43-1",
+          "nyala": "15:43:1",
+          "pilihan": [
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"]},
+            {"teks": "dan sesungguhnya", "dari": ["wa", "inna"], "kutipan": "Dan sesungguhnya Jahanam itu benar-benar tempat yang"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan sesungguhnya Jahanam itu benar-benar tempat yang”."
+        },
+        {
+          "id": "bank-17-93-21",
+          "nyala": "17:93:21",
+          "pilihan": [{"teks": "Tuhanku", "dari": ["rabbi"], "kutipan": "Maha Suci Tuhan-ku"}, "rabbuna", "ard", "fitnah"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Maha Suci Tuhan-ku”."
+        },
+        {
+          "id": "bank-22-39-6",
+          "nyala": "22:39:6",
+          "pilihan": [
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan sesungguhnya", "dari": ["wa", "inna"], "kutipan": "Dan sesungguhnya Allah"},
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan sesungguhnya Allah”."
+        },
+        {
+          "id": "bank-22-39-6-7",
+          "nyala": "22:39:6-7",
+          "pilihan": [
+            {"teks": "dan dari Allah", "dari": ["wa", "min", "allah"]},
+            {"teks": "dan sesungguhnya Allah", "dari": ["wa", "inna", "allah"], "kutipan": "Dan sesungguhnya Allah"},
+            {"teks": "dan sesungguhnya manusia", "dari": ["wa", "inna", "nas"]},
+            {"teks": "dan kepada Allah", "dari": ["wa", "ila", "allah"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan sesungguhnya Allah”."
+        },
+        {
+          "id": "bank-22-58-14",
+          "nyala": "22:58:14",
+          "pilihan": [
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"]},
+            {"teks": "dan sesungguhnya", "dari": ["wa", "inna"], "kutipan": "Dan sesungguhnya Allah adalah sebaik-baik pemberi rezeki"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan sesungguhnya Allah adalah sebaik-baik pemberi rezeki”."
+        },
+        {
+          "id": "bank-22-58-14-15",
+          "nyala": "22:58:14-15",
+          "pilihan": [
+            {"teks": "dan sesungguhnya Allah", "dari": ["wa", "inna", "allah"], "kutipan": "Dan sesungguhnya Allah adalah sebaik-baik pemberi rezeki"},
+            {"teks": "dan kepada Allah", "dari": ["wa", "ila", "allah"]},
+            {"teks": "dan sesungguhnya Tuhanku", "dari": ["wa", "inna", "rabbi"]},
+            {"teks": "dan dari Allah", "dari": ["wa", "min", "allah"]}
+          ],
+          "jawab": 0,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan sesungguhnya Allah adalah sebaik-baik pemberi rezeki”."
+        },
+        {
+          "id": "bank-22-59-4",
+          "nyala": "22:59:4",
+          "pilihan": [
+            {"teks": "dan tidak", "dari": ["wa", "la"]},
+            {"teks": "dan sesungguhnya", "dari": ["wa", "inna"], "kutipan": "Dan sesungguhnya Allah Maha mengetahui lagi Maha"},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan di", "dari": ["wa", "fi"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan sesungguhnya Allah Maha mengetahui lagi Maha”."
+        },
+        {
+          "id": "bank-22-66-8-9",
+          "nyala": "22:66:8-9",
+          "pilihan": [
+            {"teks": "dari manusia", "dari": ["min", "insan"]},
+            {"teks": "sesungguhnya manusia", "dari": ["inna", "insan"], "kutipan": "sesungguhnya manusia itu benar-benar sangat mengingkari"},
+            {"teks": "sesungguhnya Fir’aun", "dari": ["inna", "firawn"]},
+            {"teks": "kepada manusia", "dari": ["ila", "insan"]}
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “sesungguhnya manusia itu benar-benar sangat mengingkari”."
+        },
+        {
+          "id": "bank-26-9-1",
+          "nyala": "26:9:1",
+          "pilihan": [
+            {"teks": "dan tidak", "dari": ["wa", "la"]},
+            {"teks": "dan sesungguhnya", "dari": ["wa", "inna"], "kutipan": "Dan sesungguhnya"},
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan sesungguhnya”."
+        },
+        {
+          "id": "bank-26-62-5",
+          "nyala": "26:62:5",
+          "pilihan": [{"teks": "Tuhanku", "dari": ["rabbi"], "kutipan": "sesungguhnya Tuhan-ku besertaku"}, "insan", "fitnah", "muhammad"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “sesungguhnya Tuhan-ku besertaku”."
+        },
+        {
+          "id": "bank-26-188-2",
+          "nyala": "26:188:2",
+          "pilihan": [{"teks": "Tuhanku", "dari": ["rabbi"], "kutipan": "Tuhan-ku lebih mengetahui apa yang kamu"}, "jinnah", "muhammad", "kitab"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Tuhan-ku lebih mengetahui apa yang kamu”."
+        },
+        {
+          "id": "bank-29-69-6",
+          "nyala": "29:69:6",
+          "pilihan": [
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan tidak", "dari": ["wa", "la"]},
+            {"teks": "dan sesungguhnya", "dari": ["wa", "inna"], "kutipan": "Dan sesungguhnya Allah benar-benar beserta orang-orang yang"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan sesungguhnya Allah benar-benar beserta orang-orang yang”."
+        },
+        {
+          "id": "bank-29-69-6-7",
+          "nyala": "29:69:6-7",
+          "pilihan": [
+            {"teks": "dan dari Allah", "dari": ["wa", "min", "allah"]},
+            {"teks": "dan sesungguhnya manusia", "dari": ["wa", "inna", "insan"]},
+            {"teks": "dan kepada Allah", "dari": ["wa", "ila", "allah"]},
+            {"teks": "dan sesungguhnya Allah", "dari": ["wa", "inna", "allah"], "kutipan": "Dan sesungguhnya Allah benar-benar beserta orang-orang yang"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan sesungguhnya Allah benar-benar beserta orang-orang yang”."
+        },
+        {
+          "id": "bank-30-8-16",
+          "nyala": "30:8:16",
+          "pilihan": [
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan sesungguhnya", "dari": ["wa", "inna"], "kutipan": "Dan sesungguhnya"},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan di", "dari": ["wa", "fi"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan sesungguhnya”."
+        },
+        {
+          "id": "bank-33-64-1-2",
+          "nyala": "33:64:1-2",
+          "pilihan": [
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]},
+            {"teks": "sesungguhnya Tuhanmu", "dari": ["inna", "rabbuka"]},
+            {"teks": "bagi Allah", "dari": ["li", "allah"]},
+            {"teks": "sesungguhnya Allah", "dari": ["inna", "allah"], "kutipan": "Sesungguhnya Allah melaknati orang-orang kafir dan"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Sesungguhnya Allah melaknati orang-orang kafir dan”."
+        },
+        {
+          "id": "bank-34-48-2-3",
+          "nyala": "34:48:2-3",
+          "pilihan": [
+            {"teks": "sesungguhnya Tuhanku", "dari": ["inna", "rabbi"], "kutipan": "Sesungguhnya Tuhan-ku mewahyukan kebenaran"},
+            {"teks": "bagi Tuhanku", "dari": ["li", "rabbi"]},
+            {"teks": "sesungguhnya Tuhanmu", "dari": ["inna", "rabbuka"]},
+            {"teks": "kepada Tuhanku", "dari": ["ila", "rabbi"]}
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Sesungguhnya Tuhan-ku mewahyukan kebenaran”."
+        },
+        {
+          "id": "bank-34-48-3",
+          "nyala": "34:48:3",
+          "pilihan": ["ard", "muhammad", "qalb", {"teks": "Tuhanku", "dari": ["rabbi"], "kutipan": "Sesungguhnya Tuhan-ku mewahyukan kebenaran"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Sesungguhnya Tuhan-ku mewahyukan kebenaran”."
+        },
+        {
+          "id": "bank-36-27-4",
+          "nyala": "36:27:4",
+          "pilihan": [
+            "ard",
+            "qalb",
+            "firawn",
+            {"teks": "Tuhanku", "dari": ["rabbi"], "kutipan": "Apa yang menyebabkan Tuhanku memberi ampun kepadaku dan menjadikan"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Apa yang menyebabkan Tuhanku memberi ampun kepadaku dan menjadikan”."
+        },
+        {
+          "id": "bank-37-57-3",
+          "nyala": "37:57:3",
+          "pilihan": [{"teks": "Tuhanku", "dari": ["rabbi"], "kutipan": "jikalau tidaklah karena nikmat Tuhan-ku"}, "rabbuna", "firawn", "ard"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “jikalau tidaklah karena nikmat Tuhan-ku”."
+        },
+        {
+          "id": "bank-37-99-5",
+          "nyala": "37:99:5",
+          "pilihan": [
+            {"teks": "Tuhanku", "dari": ["rabbi"], "kutipan": "aku pergi menghadap kepada Tuhan-ku dan Dia akan memberi petunjuk"},
+            "firawn",
+            "rahman",
+            "nas"
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “aku pergi menghadap kepada Tuhan-ku dan Dia akan memberi petunjuk”."
+        },
+        {
+          "id": "bank-37-123-1",
+          "nyala": "37:123:1",
+          "pilihan": [
+            {"teks": "dan sesungguhnya", "dari": ["wa", "inna"], "kutipan": "Dan sesungguhnya"},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan di", "dari": ["wa", "fi"]}
+          ],
+          "jawab": 0,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan sesungguhnya”."
+        },
+        {
+          "id": "bank-37-173-1",
+          "nyala": "37:173:1",
+          "pilihan": [
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan sesungguhnya", "dari": ["wa", "inna"], "kutipan": "Dan sesungguhnya tentara Kami"},
+            {"teks": "dan tidak", "dari": ["wa", "la"]},
+            {"teks": "dan di", "dari": ["wa", "fi"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan sesungguhnya tentara Kami”."
+        },
+        {
+          "id": "bank-38-49-3",
+          "nyala": "38:49:3",
+          "pilihan": [
+            {"teks": "dan sesungguhnya", "dari": ["wa", "inna"], "kutipan": "Dan sesungguhnya bagi orang-orang yang bertakwa benar-benar"},
+            {"teks": "dan tidak", "dari": ["wa", "la"]},
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan dari", "dari": ["wa", "min"]}
+          ],
+          "jawab": 0,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan sesungguhnya bagi orang-orang yang bertakwa benar-benar”."
+        },
+        {
+          "id": "bank-38-55-2",
+          "nyala": "38:55:2",
+          "pilihan": [
+            {"teks": "dan tidak", "dari": ["wa", "la"]},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan sesungguhnya", "dari": ["wa", "inna"], "kutipan": "Dan sesungguhnya bagi orang-orang yang durhaka benar-benar"},
+            {"teks": "dan dari", "dari": ["wa", "min"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan sesungguhnya bagi orang-orang yang durhaka benar-benar”."
+        },
+        {
+          "id": "bank-42-10-11",
+          "nyala": "42:10:11",
+          "pilihan": ["rabbuna", "nas", {"teks": "Tuhanku", "dari": ["rabbi"], "kutipan": "itulah Allah Tuhan-ku"}, "alamin"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “itulah Allah Tuhan-ku”."
+        },
+        {
+          "id": "bank-42-21-18",
+          "nyala": "42:21:18",
+          "pilihan": [
+            {"teks": "dan tidak", "dari": ["wa", "la"]},
+            {"teks": "dan sesungguhnya", "dari": ["wa", "inna"], "kutipan": "Dan sesungguhnya"},
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan dari", "dari": ["wa", "min"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan sesungguhnya”."
+        },
+        {
+          "id": "bank-43-15-6-7",
+          "nyala": "43:15:6-7",
+          "pilihan": [
+            {"teks": "sesungguhnya manusia", "dari": ["inna", "insan"], "kutipan": "Sesungguhnya manusia itu benar-benar pengingkar yang"},
+            {"teks": "dari manusia", "dari": ["min", "insan"]},
+            {"teks": "sesungguhnya jin", "dari": ["inna", "jinnah"]},
+            {"teks": "dan manusia", "dari": ["wa", "insan"]}
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Sesungguhnya manusia itu benar-benar pengingkar yang”."
+        },
+        {
+          "id": "bank-44-40-1-2",
+          "nyala": "44:40:1-2",
+          "pilihan": [
+            {"teks": "dari hari", "dari": ["min", "yawm"]},
+            {"teks": "sesungguhnya nama", "dari": ["inna", "ism"]},
+            {"teks": "dan hari", "dari": ["wa", "yawm"]},
+            {"teks": "sesungguhnya hari", "dari": ["inna", "yawm"], "kutipan": "Sesungguhnya hari keputusan (hari kiamat) itu"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Sesungguhnya hari keputusan (hari kiamat) itu”."
+        },
+        {
+          "id": "bank-51-6-1",
+          "nyala": "51:6:1",
+          "pilihan": [
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan dari", "dari": ["wa", "min"]},
+            {"teks": "dan sesungguhnya", "dari": ["wa", "inna"], "kutipan": "dan sesungguhnya (hari) pembalasan pasti terjadi"},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan sesungguhnya (hari) pembalasan pasti terjadi”."
+        },
+        {
+          "id": "bank-51-58-1-2",
+          "nyala": "51:58:1-2",
+          "pilihan": [
+            {"teks": "sesungguhnya Allah", "dari": ["inna", "allah"], "kutipan": "Sesungguhnya Allah Dia-lah Maha Pemberi rezeki"},
+            {"teks": "kepada Allah", "dari": ["ila", "allah"]},
+            {"teks": "sesungguhnya manusia", "dari": ["inna", "nas"]},
+            {"teks": "bagi Allah", "dari": ["li", "allah"]}
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Sesungguhnya Allah Dia-lah Maha Pemberi rezeki”."
+        },
+        {
+          "id": "bank-56-49-2",
+          "nyala": "56:49:2",
+          "pilihan": [
+            "la",
+            "fi",
+            "li",
+            {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Sesungguhnya orang-orang yang terdahulu dan orang-orang"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Sesungguhnya orang-orang yang terdahulu dan orang-orang”."
+        },
+        {
+          "id": "bank-56-95-1",
+          "nyala": "56:95:1",
+          "pilihan": ["bi", "fi", "wa", {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Sesungguhnya (yang disebutkan ini) adalah suatu"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Sesungguhnya (yang disebutkan ini) adalah suatu”."
+        },
+        {
+          "id": "bank-57-9-13",
+          "nyala": "57:9:13",
+          "pilihan": [
+            {"teks": "dan tidak", "dari": ["wa", "la"]},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan sesungguhnya", "dari": ["wa", "inna"], "kutipan": "Dan sesungguhnya Allah benar-benar Maha Penyantun lagi"},
+            {"teks": "dan dari", "dari": ["wa", "min"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan sesungguhnya Allah benar-benar Maha Penyantun lagi”."
+        },
+        {
+          "id": "bank-57-9-13-14",
+          "nyala": "57:9:13-14",
+          "pilihan": [
+            {"teks": "dan sesungguhnya Allah", "dari": ["wa", "inna", "allah"], "kutipan": "Dan sesungguhnya Allah benar-benar Maha Penyantun lagi"},
+            {"teks": "dan kepada Allah", "dari": ["wa", "ila", "allah"]},
+            {"teks": "dan sesungguhnya manusia", "dari": ["wa", "inna", "insan"]},
+            {"teks": "dan dari Allah", "dari": ["wa", "min", "allah"]}
+          ],
+          "jawab": 0,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan sesungguhnya Allah benar-benar Maha Penyantun lagi”."
+        },
+        {
+          "id": "bank-58-2-20-21",
+          "nyala": "58:2:20-21",
+          "pilihan": [
+            {"teks": "dan dari Allah", "dari": ["wa", "min", "allah"]},
+            {"teks": "dan sesungguhnya Tuhanku", "dari": ["wa", "inna", "rabbi"]},
+            {"teks": "dan sesungguhnya Allah", "dari": ["wa", "inna", "allah"], "kutipan": "Dan sesungguhnya Allah Maha Pemaaf lagi Maha"},
+            {"teks": "dan kepada Allah", "dari": ["wa", "ila", "allah"]}
+          ],
+          "jawab": 2,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan sesungguhnya Allah Maha Pemaaf lagi Maha”."
+        },
+        {
+          "id": "bank-60-8-18-19",
+          "nyala": "60:8:18-19",
+          "pilihan": [
+            {"teks": "kepada Allah", "dari": ["ila", "allah"]},
+            {"teks": "sesungguhnya Allah", "dari": ["inna", "allah"], "kutipan": "Sesungguhnya Allah menyukai orang-orang yang berlaku"},
+            {"teks": "sesungguhnya Muhammad", "dari": ["inna", "muhammad"]},
+            {"teks": "dan Allah", "dari": ["wa", "allah"]}
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sesungguhnya Allah menyukai orang-orang yang berlaku”."
+        },
+        {
+          "id": "bank-63-6-13-14",
+          "nyala": "63:6:13-14",
+          "pilihan": [
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]},
+            {"teks": "sesungguhnya Tuhanku", "dari": ["inna", "rabbi"]},
+            {"teks": "sesungguhnya Allah", "dari": ["inna", "allah"], "kutipan": "Sesungguhnya Allah tidak memberi petunjuk kepada"},
+            {"teks": "bagi Allah", "dari": ["li", "allah"]}
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Sesungguhnya Allah tidak memberi petunjuk kepada”."
+        },
+        {
+          "id": "bank-68-3-1",
+          "nyala": "68:3:1",
+          "pilihan": [
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan sesungguhnya", "dari": ["wa", "inna"], "kutipan": "Dan sesungguhnya bagi kamu benar-benar pahala yang"},
+            {"teks": "dan tidak", "dari": ["wa", "la"]},
+            {"teks": "dan dari", "dari": ["wa", "min"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “Dan sesungguhnya bagi kamu benar-benar pahala yang”."
+        },
+        {
+          "id": "bank-68-34-1",
+          "nyala": "68:34:1",
+          "pilihan": ["man", {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Sesungguhnya bagi orang-orang yang bertakwa"}, "min", "fi"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sesungguhnya bagi orang-orang yang bertakwa”."
+        },
+        {
+          "id": "bank-70-19-1",
+          "nyala": "70:19:1",
+          "pilihan": [
+            "ila",
+            "man",
+            "min",
+            {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Sesungguhnya manusia diciptakan bersifat keluh kesah"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Sesungguhnya manusia diciptakan bersifat keluh kesah”."
+        },
+        {
+          "id": "bank-70-19-1-2",
+          "nyala": "70:19:1-2",
+          "pilihan": [
+            {"teks": "sesungguhnya manusia", "dari": ["inna", "insan"], "kutipan": "Sesungguhnya manusia diciptakan bersifat keluh kesah"},
+            {"teks": "kepada manusia", "dari": ["ila", "insan"]},
+            {"teks": "sesungguhnya Allah", "dari": ["inna", "allah"]},
+            {"teks": "dengan manusia", "dari": ["bi", "insan"]}
+          ],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Sesungguhnya manusia diciptakan bersifat keluh kesah”."
+        },
+        {
+          "id": "bank-70-28-1",
+          "nyala": "70:28:1",
+          "pilihan": ["wa", "li", "la", {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Karena sesungguhnya azab Tuhan mereka tidak dapat"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Karena sesungguhnya azab Tuhan mereka tidak dapat”."
+        },
+        {
+          "id": "bank-73-6-1",
+          "nyala": "73:6:1",
+          "pilihan": ["ila", "man", {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Sesungguhnya bangun di waktu malam adalah"}, "min"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Sesungguhnya bangun di waktu malam adalah”."
+        },
+        {
+          "id": "bank-73-7-1",
+          "nyala": "73:7:1",
+          "pilihan": ["min", {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Sesungguhnya kamu pada siang hari mempunyai"}, "man", "ila"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sesungguhnya kamu pada siang hari mempunyai”."
+        },
+        {
+          "id": "bank-73-12-1",
+          "nyala": "73:12:1",
+          "pilihan": [
+            "ila",
+            {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Karena sesungguhnya pada sisi Kami ada belenggu-belenggu"},
+            "bi",
+            "li"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Karena sesungguhnya pada sisi Kami ada belenggu-belenggu”."
+        },
+        {
+          "id": "bank-76-30-7-8",
+          "nyala": "76:30:7-8",
+          "pilihan": [
+            {"teks": "bagi Allah", "dari": ["li", "allah"]},
+            {"teks": "sesungguhnya manusia", "dari": ["inna", "nas"]},
+            {"teks": "dengan Allah", "dari": ["bi", "allah"]},
+            {"teks": "sesungguhnya Allah", "dari": ["inna", "allah"], "kutipan": "Sesungguhnya Allah adalah Maha Mengetahui lagi"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Sesungguhnya Allah adalah Maha Mengetahui lagi”."
+        },
+        {
+          "id": "bank-77-41-1",
+          "nyala": "77:41:1",
+          "pilihan": [
+            "ila",
+            {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Sesungguhnya orang-orang yang bertakwa berada dalam"},
+            "min",
+            "man"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sesungguhnya orang-orang yang bertakwa berada dalam”."
+        },
+        {
+          "id": "bank-78-17-1",
+          "nyala": "78:17:1",
+          "pilihan": ["ila", {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Sesungguhnya hari keputusan adalah suatu waktu"}, "min", "wa"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sesungguhnya hari keputusan adalah suatu waktu”."
+        },
+        {
+          "id": "bank-78-17-1-2",
+          "nyala": "78:17:1-2",
+          "pilihan": [
+            {"teks": "kepada hari", "dari": ["ila", "yawm"]},
+            {"teks": "sesungguhnya manusia", "dari": ["inna", "nas"]},
+            {"teks": "sesungguhnya hari", "dari": ["inna", "yawm"], "kutipan": "Sesungguhnya hari keputusan adalah suatu waktu"},
+            {"teks": "dan hari", "dari": ["wa", "yawm"]}
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Sesungguhnya hari keputusan adalah suatu waktu”."
+        },
+        {
+          "id": "bank-78-21-1",
+          "nyala": "78:21:1",
+          "pilihan": [{"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Sesungguhnya neraka Jahanam itu (padanya) ada"}, "man", "min", "wa"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Sesungguhnya neraka Jahanam itu (padanya) ada”."
+        },
+        {
+          "id": "bank-78-31-1",
+          "nyala": "78:31:1",
+          "pilihan": [
+            "min",
+            {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Sesungguhnya orang-orang yang bertakwa mendapat kemenangan"},
+            "man",
+            "ila"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sesungguhnya orang-orang yang bertakwa mendapat kemenangan”."
+        },
+        {
+          "id": "bank-79-26-1",
+          "nyala": "79:26:1",
+          "pilihan": [{"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Sesungguhnya pada yang demikian itu terdapat"}, "ila", "la", "bi"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Sesungguhnya pada yang demikian itu terdapat”."
+        },
+        {
+          "id": "bank-82-14-1",
+          "nyala": "82:14:1",
+          "pilihan": [
+            {"teks": "dan tidak", "dari": ["wa", "la"]},
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]},
+            {"teks": "dan sesungguhnya", "dari": ["wa", "inna"], "kutipan": "dan sesungguhnya orang-orang yang durhaka benar-benar berada"}
+          ],
+          "jawab": 3,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan sesungguhnya orang-orang yang durhaka benar-benar berada”."
+        },
+        {
+          "id": "bank-83-7-2",
+          "nyala": "83:7:2",
+          "pilihan": [
+            "ila",
+            "man",
+            "fi",
+            {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "karena sesungguhnya kitab orang yang durhaka tersimpan"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “karena sesungguhnya kitab orang yang durhaka tersimpan”."
+        },
+        {
+          "id": "bank-83-7-2-3",
+          "nyala": "83:7:2-3",
+          "pilihan": [
+            {"teks": "dari kitab", "dari": ["min", "kitab"]},
+            {"teks": "sesungguhnya manusia", "dari": ["inna", "nas"]},
+            {"teks": "dengan kitab", "dari": ["bi", "kitab"]},
+            {"teks": "sesungguhnya kitab", "dari": ["inna", "kitab"], "kutipan": "karena sesungguhnya kitab orang yang durhaka tersimpan"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “karena sesungguhnya kitab orang yang durhaka tersimpan”."
+        },
+        {
+          "id": "bank-83-18-2",
+          "nyala": "83:18:2",
+          "pilihan": ["ila", "bi", "fi", {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "sesungguhnya kitab orang-orang berbakti itu"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “sesungguhnya kitab orang-orang berbakti itu”."
+        },
+        {
+          "id": "bank-83-18-2-3",
+          "nyala": "83:18:2-3",
+          "pilihan": [
+            {"teks": "dan kitab", "dari": ["wa", "kitab"]},
+            {"teks": "sesungguhnya bumi", "dari": ["inna", "ard"]},
+            {"teks": "dari kitab", "dari": ["min", "kitab"]},
+            {"teks": "sesungguhnya kitab", "dari": ["inna", "kitab"], "kutipan": "sesungguhnya kitab orang-orang berbakti itu"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “sesungguhnya kitab orang-orang berbakti itu”."
+        },
+        {
+          "id": "bank-83-22-1",
+          "nyala": "83:22:1",
+          "pilihan": ["la", "fi", "li", {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Sesungguhnya orang yang berbakti itu benar-benar"}],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Sesungguhnya orang yang berbakti itu benar-benar”."
+        },
+        {
+          "id": "bank-85-12-1",
+          "nyala": "85:12:1",
+          "pilihan": ["min", "man", {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Sesungguhnya azab Tuhan-mu benar-benar keras"}, "fi"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Sesungguhnya azab Tuhan-mu benar-benar keras”."
+        },
+        {
+          "id": "bank-87-18-1",
+          "nyala": "87:18:1",
+          "pilihan": [
+            "wa",
+            "fi",
+            {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Sesungguhnya ini benar-benar terdapat dalam kitab-kitab"},
+            "man"
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Sesungguhnya ini benar-benar terdapat dalam kitab-kitab”."
+        },
+        {
+          "id": "bank-88-25-1",
+          "nyala": "88:25:1",
+          "pilihan": ["la", {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Sesungguhnya kepada Kami-lah kembali mereka"}, "bi", "li"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sesungguhnya kepada Kami-lah kembali mereka”."
+        },
+        {
+          "id": "bank-88-26-2",
+          "nyala": "88:26:2",
+          "pilihan": [
+            "ila",
+            {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "kemudian sesungguhnya kewajiban Kami-lah menghisab mereka"},
+            "min",
+            "li"
+          ],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “kemudian sesungguhnya kewajiban Kami-lah menghisab mereka”."
+        },
+        {
+          "id": "bank-89-14-1",
+          "nyala": "89:14:1",
+          "pilihan": [{"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "sesungguhnya Tuhan-mu benar-benar mengawasi"}, "ila", "wa", "fi"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “sesungguhnya Tuhan-mu benar-benar mengawasi”."
+        },
+        {
+          "id": "bank-92-4-1",
+          "nyala": "92:4:1",
+          "pilihan": ["ila", {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "sesungguhnya usaha kamu memang berbeda-beda"}, "li", "la"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “sesungguhnya usaha kamu memang berbeda-beda”."
+        },
+        {
+          "id": "bank-92-12-1",
+          "nyala": "92:12:1",
+          "pilihan": ["min", "man", {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Sesungguhnya kewajiban Kami-lah memberi petunjuk"}, "la"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Sesungguhnya kewajiban Kami-lah memberi petunjuk”."
+        },
+        {
+          "id": "bank-92-13-1",
+          "nyala": "92:13:1",
+          "pilihan": [
+            {"teks": "dan di", "dari": ["wa", "fi"]},
+            {"teks": "dan sesungguhnya", "dari": ["wa", "inna"], "kutipan": "dan sesungguhnya kepunyaan Kami-lah akhirat dan dunia"},
+            {"teks": "dan tidak", "dari": ["wa", "la"]},
+            {"teks": "dan kepada", "dari": ["wa", "ila"]}
+          ],
+          "jawab": 1,
+          "alasan": "وَ yang menempel berarti dan. Di terjemahannya: “dan sesungguhnya kepunyaan Kami-lah akhirat dan dunia”."
+        },
+        {
+          "id": "bank-94-6-1",
+          "nyala": "94:6:1",
+          "pilihan": ["ila", {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "sesungguhnya sesudah kesulitan itu ada kemudahan"}, "bi", "li"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “sesungguhnya sesudah kesulitan itu ada kemudahan”."
+        },
+        {
+          "id": "bank-96-6-2",
+          "nyala": "96:6:2",
+          "pilihan": ["ila", "bi", {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Sesungguhnya manusia benar-benar melampaui batas"}, "fi"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Sesungguhnya manusia benar-benar melampaui batas”."
+        },
+        {
+          "id": "bank-96-6-2-3",
+          "nyala": "96:6:2-3",
+          "pilihan": [
+            {"teks": "dari manusia", "dari": ["min", "insan"]},
+            {"teks": "sesungguhnya jin", "dari": ["inna", "jinnah"]},
+            {"teks": "sesungguhnya manusia", "dari": ["inna", "insan"], "kutipan": "Sesungguhnya manusia benar-benar melampaui batas"},
+            {"teks": "dengan manusia", "dari": ["bi", "insan"]}
+          ],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Sesungguhnya manusia benar-benar melampaui batas”."
+        },
+        {
+          "id": "bank-96-8-1",
+          "nyala": "96:8:1",
+          "pilihan": ["ila", {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Sesungguhnya hanya kepada Tuhan-mulah kembali(mu)"}, "man", "fi"],
+          "jawab": 1,
+          "alasan": "Di terjemahannya: “Sesungguhnya hanya kepada Tuhan-mulah kembali(mu)”."
+        },
+        {
+          "id": "bank-103-2-1",
+          "nyala": "103:2:1",
+          "pilihan": [{"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Sesungguhnya manusia itu benar-benar dalam kerugian"}, "bi", "li", "fi"],
+          "jawab": 0,
+          "alasan": "Di terjemahannya: “Sesungguhnya manusia itu benar-benar dalam kerugian”."
+        },
+        {
+          "id": "bank-103-2-1-2",
+          "nyala": "103:2:1-2",
+          "pilihan": [
+            {"teks": "bagi manusia", "dari": ["li", "insan"]},
+            {"teks": "sesungguhnya Muhammad", "dari": ["inna", "muhammad"]},
+            {"teks": "dan manusia", "dari": ["wa", "insan"]},
+            {"teks": "sesungguhnya manusia", "dari": ["inna", "insan"], "kutipan": "Sesungguhnya manusia itu benar-benar dalam kerugian"}
+          ],
+          "jawab": 3,
+          "alasan": "Di terjemahannya: “Sesungguhnya manusia itu benar-benar dalam kerugian”."
+        },
+        {
+          "id": "bank-108-3-1",
+          "nyala": "108:3:1",
+          "pilihan": ["man", "la", {"teks": "sesungguhnya", "dari": ["inna"], "kutipan": "Sesungguhnya orang-orang yang membenci kamu"}, "wa"],
+          "jawab": 2,
+          "alasan": "Di terjemahannya: “Sesungguhnya orang-orang yang membenci kamu”."
+        }
+      ]
+    }
+  ]
+}
