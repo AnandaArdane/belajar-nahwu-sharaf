@@ -9,7 +9,8 @@ import '../komponen/ikon.dart';
 import '../komponen/kotak_tanda.dart';
 import '../komponen/lembar_besok.dart';
 
-/// Semua tahap berurutan. Tahap yang sedang dikerjakan menampilkan sesinya.
+/// Semua tahap berurutan. Tahap yang sedang dikerjakan menampilkan sesinya. Di
+/// versi development, semua tahap menampilkannya.
 class LayarJalur extends StatelessWidget {
   const LayarJalur(
     this.jalur, {
@@ -34,6 +35,12 @@ class LayarJalur extends StatelessWidget {
   Widget build(BuildContext context) {
     final sekarang = jalur.tahapSekarang(kemajuan);
     final letak = jalur.tahap.indexOf(sekarang);
+    Widget sesiTahap(TahapJalur t) => _TahapSekarang(
+      t,
+      keadaan: (s) => jalur.keadaan(s, kemajuan),
+      buka: buka,
+      latihan: latihan,
+    );
     return SafeArea(
       bottom: false,
       child: SingleChildScrollView(
@@ -41,21 +48,23 @@ class LayarJalur extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             _Kepala(sumber: sumber),
-            for (final (i, t) in jalur.tahap.take(letak).indexed)
-              _Tahap(
-                t,
-                selesai: t.sudahSelesai(kemajuan),
-                garis: i < letak - 1,
-              ),
-            _TahapSekarang(
-              sekarang,
-              keadaan: (s) => jalur.keadaan(s, kemajuan),
-              buka: buka,
-              latihan: latihan,
-            ),
-            const SizedBox(height: 4),
-            for (final t in jalur.tahap.skip(letak + 1))
-              _Tahap(t, selesai: t.sudahSelesai(kemajuan), garis: true),
+            if (jalur.bebas)
+              for (final t in jalur.tahap) ...[
+                sesiTahap(t),
+                const SizedBox(height: 12),
+              ]
+            else ...[
+              for (final (i, t) in jalur.tahap.take(letak).indexed)
+                _Tahap(
+                  t,
+                  selesai: t.sudahSelesai(kemajuan),
+                  garis: i < letak - 1,
+                ),
+              sesiTahap(sekarang),
+              const SizedBox(height: 4),
+              for (final t in jalur.tahap.skip(letak + 1))
+                _Tahap(t, selesai: t.sudahSelesai(kemajuan), garis: true),
+            ],
             const SizedBox(height: 20),
           ],
         ),

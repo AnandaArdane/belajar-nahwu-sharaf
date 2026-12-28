@@ -8,11 +8,15 @@ import 'gaya/tema.dart';
 import 'komponen/kepala_ungu.dart';
 import 'layar/utama.dart';
 
+/// Versi development untuk meninjau isi, dipasang terpisah dari versi biasa.
+/// Lihat docs/rilis-apk.md.
+const versiDev = bool.fromEnvironment('VERSI_DEV');
+
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   runApp(
     BelajarApp(
-      await Pemuat(rootBundle).isi(),
+      await Pemuat(rootBundle, bebas: versiDev).isi(),
       await Kemajuan.buka(),
       await DaftarTanda.buka(),
     ),

@@ -111,27 +111,40 @@ jobs:
             --target-platform android-arm,android-arm64 \
             --build-name "$VERSI" --build-number "$BUILD"
           mv build/app/outputs/flutter-apk/app-release.apk belajar-nahwu-sharaf.apk
+          flutter build apk --release --no-pub --dart-define=VERSI_DEV=true \
+            --target-platform android-arm,android-arm64 \
+            --build-name "$VERSI-dev" --build-number "$BUILD"
+          mv build/app/outputs/flutter-apk/app-release.apk belajar-nahwu-sharaf-dev.apk
 
       - name: Periksa tanda tangan dan nomor build
         env:
           BUILD: ${{ steps.nomor.outputs.build }}
         run: |
           alat=$(find "$ANDROID_HOME/build-tools" -mindepth 1 -maxdepth 1 | sort -V | tail -1)
-          "$alat/aapt2" dump badging belajar-nahwu-sharaf.apk > badging.txt
-          head -1 badging.txt
-          grep -q "versionCode='$BUILD'" badging.txt
-          "$alat/apksigner" verify --print-certs belajar-nahwu-sharaf.apk | tee sertifikat.txt
-          if [ -n "$KUNCI_APK_BERKAS" ]; then
-            grep -qi "SHA-256 digest: $(cat android/sidik-kunci.txt)" sertifikat.txt || {
-              echo "::error::Kunci APK berbeda dari android/sidik-kunci.txt."
-              exit 1
-            }
-          fi
+          periksa() {
+            local apk=$1 id=$2 nama=$3
+            "$alat/aapt2" dump badging "$apk" > badging.txt
+            grep -E "^(package|application-label):" badging.txt
+            grep -q "^package: name='$id' versionCode='$BUILD'" badging.txt
+            grep -qx "application-label:'$nama'" badging.txt
+            "$alat/apksigner" verify --print-certs "$apk" | tee sertifikat.txt
+            if [ -n "$KUNCI_APK_BERKAS" ]; then
+              grep -qi "SHA-256 digest: $(cat android/sidik-kunci.txt)" sertifikat.txt || {
+                echo "::error::Kunci APK berbeda dari android/sidik-kunci.txt."
+                exit 1
+              }
+            fi
+          }
+          id=io.github.anandaardane.belajar_nahwu_sharaf
+          periksa belajar-nahwu-sharaf.apk "$id" "Belajar Nahwu Sharaf"
+          periksa belajar-nahwu-sharaf-dev.apk "$id.dev" "Nahwu Dev"
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: apk
-          path: belajar-nahwu-sharaf.apk
+          path: |
+            belajar-nahwu-sharaf.apk
+            belajar-nahwu-sharaf-dev.apk
           if-no-files-found: error
           retention-days: 7
 
@@ -166,8 +179,13 @@ jobs:
               --title "Versi $VERSI" --notes-file catatan.md
           fi
 
+          # Versi development hanya ada di rilis terbaru.
+          dev=belajar-nahwu-sharaf-dev.apk
+          printf '\n`%s` adalah versi development untuk meninjau isi. Semua pelajaran bisa langsung dibuka. Terpasang terpisah dengan nama Nahwu Dev, dan kemajuannya sendiri.\n' \
+            "$dev" >> catatan.md
+
           if ! gh release view terbaru > /dev/null 2>&1; then
-            gh release create terbaru "$apk" --target "$GITHUB_SHA" --prerelease \
+            gh release create terbaru "$apk" "$dev" --target "$GITHUB_SHA" --prerelease \
               --title "APK terbaru" --notes-file catatan.md
             exit 0
           fi
@@ -176,7 +194,7 @@ jobs:
             echo "::warning::Rilis terbaru sudah lebih baru dari commit ini, jadi tidak ditimpa."
             exit 0
           fi
-          gh release upload terbaru "$apk" --clobber
+          gh release upload terbaru "$apk" "$dev" --clobber
           gh api -X PATCH "repos/$GITHUB_REPOSITORY/git/refs/tags/terbaru" -f sha="$GITHUB_SHA" --silent
           gh release edit terbaru --prerelease --title "APK terbaru" --notes-file catatan.md
 

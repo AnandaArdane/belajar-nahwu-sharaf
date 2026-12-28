@@ -12,7 +12,7 @@ enum KeadaanSesi {
   sekarang,
 
   /// Sudah dimulai, tetapi bukan [sekarang]. Hanya ada kalau kemajuannya dari
-  /// versi yang belum membatasi satu sesi baru sehari.
+  /// versi yang belum membatasi satu sesi baru sehari, atau di versi development.
   terbuka,
 
   /// Sesi berikutnya, setelah hari ini ada materi baru.
@@ -58,7 +58,7 @@ class TahapJalur {
 
 /// Urutan belajar dari `data/materi/jalur.json`.
 class Jalur {
-  Jalur(this.tahap)
+  Jalur(this.tahap, {this.bebas = false})
     : sesi = [
         for (final t in tahap)
           for (final s in t.sesi) ?s.sesi,
@@ -71,6 +71,7 @@ class Jalur {
     Map<String, (Pelajaran, List<Latihan>)> pelajaran, {
     required Map<String, String> judul,
     Map<int, Penutup> penutup = const {},
+    bool bebas = false,
   }) {
     final posisi = _bacaPosisi(
       periksaFormat(json, 'jalur')['tahap'],
@@ -114,7 +115,7 @@ class Jalur {
       );
     }
 
-    return Jalur([for (final Json t in json['tahap']) tahap(t)]);
+    return Jalur([for (final Json t in json['tahap']) tahap(t)], bebas: bebas);
   }
 
   static Map<String, Posisi> _bacaPosisi(
@@ -150,6 +151,9 @@ class Jalur {
 
   final List<TahapJalur> tahap;
 
+  /// Semua sesi boleh dibuka kapan saja. Hanya di versi development.
+  final bool bebas;
+
   /// Semua sesi yang berkasnya sudah ada, menurut urutannya.
   final List<Sesi> sesi;
 
@@ -164,7 +168,8 @@ class Jalur {
   /// kalau sesinya sudah boleh dibuka, atau tidak ada lagi yang tersedia.
   SesiJalur? besok(Kemajuan kemajuan) {
     final sekarang = this.sekarang(kemajuan);
-    return sekarang == sesi.first ||
+    return bebas ||
+            sekarang == sesi.first ||
             sekarang.sudahSelesai(kemajuan) ||
             sekarang.sudahMulai(kemajuan) ||
             !kemajuan.adaMateriBaru
@@ -204,7 +209,7 @@ class Jalur {
     if (sesi == sekarang(kemajuan)) {
       return besok(kemajuan) == null ? KeadaanSesi.sekarang : KeadaanSesi.besok;
     }
-    return sesi.sudahMulai(kemajuan)
+    return bebas || sesi.sudahMulai(kemajuan)
         ? KeadaanSesi.terbuka
         : KeadaanSesi.terkunci;
   }

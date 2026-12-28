@@ -48,26 +48,32 @@ void main() {
   Jalur jalurLengkap({
     Set<String> tanpa = const {},
     Json Function(Json)? ubah,
+    bool bebas = false,
   }) {
     final berkas = ubah == null ? berkasJalur : ubah(berkasJalur);
-    return Jalur.baca(berkas, {
-      for (final t in berkas['tahap'])
-        for (final s in t['sesi'])
-          for (final String id in s['pelajaran'])
-            if (!tanpa.contains(id))
-              id: (
-                Pelajaran(
-                  id: id,
-                  judul: id,
-                  gambaran: '',
-                  poin: const [],
-                  warna: contoh.warna,
-                  langkah: contoh.langkah,
-                  cek: contoh.cek,
+    return Jalur.baca(
+      berkas,
+      {
+        for (final t in berkas['tahap'])
+          for (final s in t['sesi'])
+            for (final String id in s['pelajaran'])
+              if (!tanpa.contains(id))
+                id: (
+                  Pelajaran(
+                    id: id,
+                    judul: id,
+                    gambaran: '',
+                    poin: const [],
+                    warna: contoh.warna,
+                    langkah: contoh.langkah,
+                    cek: contoh.cek,
+                  ),
+                  const [_LatihanKosong()],
                 ),
-                const [_LatihanKosong()],
-              ),
-    }, judul: judulKurikulum());
+      },
+      judul: judulKurikulum(),
+      bebas: bebas,
+    );
   }
 
   Future<void> selesaikan(Kemajuan kemajuan, Sesi sesi) async {
@@ -467,6 +473,52 @@ void main() {
       expect(jalur.tahap.every((t) => t.sudahSelesai(kemajuan)), isTrue);
       expect(jalur.sekarang(kemajuan), jalur.sesi.last);
       expect(jalur.besok(kemajuan), isNull);
+    });
+
+    test('versi development membuka semua sesi', () async {
+      final jalur = jalurLengkap(bebas: true);
+      final kemajuan = await Kemajuan.buka(null, () => rabu);
+      final baris = [for (final t in jalur.tahap) ...t.sesi];
+      expect(jalur.keadaan(baris.first, kemajuan), KeadaanSesi.sekarang);
+      for (final b in baris.skip(1)) {
+        expect(jalur.keadaan(b, kemajuan), KeadaanSesi.terbuka);
+      }
+      // Yang dibuka lebih dulu tidak mengubah sesi hari ini, dan sesi
+      // berikutnya tidak menunggu besok.
+      await selesaikan(kemajuan, baris.last.sesi!);
+      expect(jalur.keadaan(baris.last, kemajuan), KeadaanSesi.selesai);
+      await selesaikan(kemajuan, baris.first.sesi!);
+      expect(jalur.besok(kemajuan), isNull);
+      expect(jalur.keadaan(baris[1], kemajuan), KeadaanSesi.sekarang);
+    });
+
+    testWidgets('jalur versi development membuka sesi tahap mana pun', (
+      tester,
+    ) async {
+      expect(isi.jalur.bebas, isFalse);
+      final dev = (await tester.runAsync(Pemuat(rootBundle, bebas: true).isi))!
+          .jalur;
+      final kemajuan = await Kemajuan.buka(null, () => rabu);
+      Sesi? dibuka;
+      await tampilkan(
+        tester,
+        Scaffold(
+          body: LayarJalur(
+            dev,
+            kemajuan: kemajuan,
+            buka: (s) => dibuka = s,
+            latihan: () {},
+          ),
+        ),
+      );
+      for (final b in [for (final t in dev.tahap) ...t.sesi]) {
+        final judul = find.text(b.judul);
+        expect(judul, findsWidgets);
+        if (b.sesi == null) continue;
+        await tester.ensureVisible(judul.first);
+        await tester.tap(judul.first);
+        expect(dibuka, b.sesi);
+      }
     });
 
     test('latihan yang menyusul besoknya tidak mengunci', () async {
