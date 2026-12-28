@@ -21,6 +21,9 @@ abstract class Latihan {
   /// yang diulang besok.
   String namaSoal(int soal) => 'Soal latihan';
 
+  /// Materi soal nomor [soal], kalau soalnya berasal dari beberapa pelajaran.
+  String? materiSoal(int soal) => null;
+
   /// Bagian di dalam soal nomor [soal] yang dihitung di garis kemajuan, misalnya
   /// lima kata yang dipasangkan. Hanya dipakai kalau itu satu-satunya soal.
   ({String nama, int jumlah})? hitungan(int soal) => null;

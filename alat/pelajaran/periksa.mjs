@@ -71,8 +71,10 @@ export function periksaPelajaran(p, r) {
   if (!rencana) return [`pelajaran ${p.id} tidak ada di kurikulum`];
   const c = new Konteks(r, p.id);
   return jalankan(c, () => {
-    c.bidang(p, 'pelajaran', ['format', 'id', 'judul', 'gambaran', 'poin', 'warna', 'langkah', 'cek', 'latihan'], ['kata', 'ringkasan', 'sebutan']);
+    c.bidang(p, 'pelajaran', ['format', 'id', 'judul', 'gambaran', 'poin', 'warna', 'langkah', 'cek', 'latihan'], ['kata', 'pendek', 'ringkasan', 'sebutan']);
     if (p.judul !== rencana.judul) c.catat('judul', `berbeda dari kurikulum (${rencana.judul})`);
+    // Judul yang sudah pendek dipakai apa adanya.
+    c.teks(p.pendek ?? p.judul, 'pendek', { maks: BATAS.pendek });
     c.teks(p.gambaran, 'gambaran', { maks: BATAS.gambaran });
     if (c.daftar(p.poin, 'poin', 3, 3)) p.poin.forEach((b, i) => c.teks(b, `poin[${i}]`, { maks: BATAS.poin }));
     if (p.kata !== undefined) c.kata(p.kata, 'kata');
@@ -186,14 +188,18 @@ export function periksaJalur(j, pelajaran, r) {
       if (!c.bidang(t, di, ['nomor', 'nama', 'isi', 'sesi'], ['warna']) || !c.daftar(t.sesi, `${di}.sesi`)) return;
       const rencana = r.kurikulum.tahap[i];
       if (t.nomor !== rencana?.no) return c.catat(di, `nomornya harus ${rencana?.no}`);
-      c.teks(t.nama, `${di}.nama`, { maks: BATAS.pilihan });
+      c.teks(t.nama, `${di}.nama`, { maks: BATAS.tahap });
       c.teks(t.isi, `${di}.isi`, { maks: BATAS.jalur });
       if (!rapikanIstilah(rencana.nama).startsWith(rapikanIstilah(t.nama))) c.catat(`${di}.nama`, `berbeda dari kurikulum (${rencana.nama})`);
       if (t.warna !== undefined && !WARNA.includes(t.warna)) c.catat(`${di}.warna`, `${t.warna} tidak dikenal`);
       t.sesi.forEach((s, n) => {
         const d = `${di}.sesi[${n}]`;
-        if (!c.bidang(s, d, ['judul', 'pelajaran']) || !c.daftar(s.pelajaran, `${d}.pelajaran`)) return;
+        if (!c.bidang(s, d, ['judul', 'pelajaran'], ['pendek']) || !c.daftar(s.pelajaran, `${d}.pelajaran`)) return;
         c.teks(s.judul, `${d}.judul`, { maks: BATAS.jalur });
+        if (s.pendek !== undefined) c.teks(s.pendek, `${d}.pendek`, { maks: BATAS.pendek });
+        else if (s.pelajaran.length > 1 && s.pelajaran.every((id) => pelajaran[`${id}.json`])) {
+          c.catat(`${d}.pendek`, 'belum ada, padahal pelajarannya lebih dari satu');
+        }
         for (const id of s.pelajaran) {
           const p = pelajaran[`${id}.json`];
           const terakhir = id === s.pelajaran.at(-1);

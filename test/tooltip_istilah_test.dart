@@ -248,7 +248,7 @@ class _LayarTanda extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           KepalaPelajaran(
-            nama: 'Belajar',
+            materi: 'Tanda isim: tanwin',
             bagian: (ke: 3, dari: 5),
             keluar: () {},
             pintasan: 'Lewati',

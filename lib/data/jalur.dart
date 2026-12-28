@@ -76,7 +76,7 @@ class Jalur {
       periksaFormat(json, 'jalur')['tahap'],
       judul: judul,
     );
-    Sesi? sesi(List<String> id) {
+    Sesi? sesi(List<String> id, String? pendek) {
       final isi = [for (final i in id) ?pelajaran[i]];
       return isi.length < id.length
           ? null
@@ -84,13 +84,14 @@ class Jalur {
               [for (final (p, _) in isi) p],
               isi.last.$2,
               posisi: [for (final i in id) posisi[i]!],
+              pendek: pendek,
             );
     }
 
     TahapJalur tahap(Json t) {
       final baris = [
         for (final Json s in t['sesi'])
-          SesiJalur(s['judul'], sesi([...s['pelajaran']])),
+          SesiJalur(s['judul'], sesi([...s['pelajaran']], s['pendek'])),
       ];
       return TahapJalur(
         nomor: t['nomor'],

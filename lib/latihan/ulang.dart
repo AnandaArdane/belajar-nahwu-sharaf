@@ -70,10 +70,13 @@ class SoalKata extends SoalUlang {
 
 /// Soal latihan yang pernah keliru, dikerjakan lagi dengan tampilan aslinya.
 class SoalLatihan extends SoalUlang {
-  const SoalLatihan(super.id, this.latihan, this.nomor);
+  const SoalLatihan(super.id, this.latihan, this.nomor, {this.materi});
 
   final Latihan latihan;
   final int nomor;
+
+  /// Lihat [Sesi.materi].
+  final String? materi;
 
   String get kata => latihan.kataSoal(nomor);
   String get nama => latihan.namaSoal(nomor);
@@ -86,11 +89,12 @@ class SoalLatihan extends SoalUlang {
 /// Semua soal di [latihan] milik [pelajaran].
 Iterable<SoalLatihan> soalLatihan(
   String pelajaran,
-  Iterable<Latihan> latihan,
-) sync* {
+  Iterable<Latihan> latihan, {
+  String? materi,
+}) sync* {
   for (final l in latihan) {
     for (final (nomor, soal) in l.idSoal.indexed) {
-      yield SoalLatihan(idUlangSoal(pelajaran, soal), l, nomor);
+      yield SoalLatihan(idUlangSoal(pelajaran, soal), l, nomor, materi: materi);
     }
   }
 }

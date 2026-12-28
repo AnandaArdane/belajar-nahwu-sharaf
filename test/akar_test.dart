@@ -55,6 +55,7 @@ void main() {
         theme: temaAplikasi,
         home: LayarLatihan(
           latihan,
+          materi: 'Memilah setiap kata',
           key: UniqueKey(),
           keluar: () {},
           selesai: selesai ?? (_) {},

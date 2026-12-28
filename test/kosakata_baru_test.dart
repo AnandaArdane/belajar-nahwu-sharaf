@@ -37,6 +37,7 @@ void main() {
     Size ukuran = const Size(390, 844),
     double skala = 1,
     bool putaran = true,
+    String? materi,
     bool Function(String)? diajarkan,
     ValueChanged<Set<String>>? selesai,
   }) async {
@@ -51,6 +52,7 @@ void main() {
         theme: temaAplikasi,
         home: LayarLatihan(
           [latihan],
+          materi: materi,
           key: UniqueKey(),
           keluar: () {},
           selesai: selesai ?? (_) {},
@@ -85,7 +87,11 @@ void main() {
       (1, 'CariArtiBenar', 'ٱلْأَرْضَ'),
       (1, 'CariArtiSalah', 'خَلَقَ'),
     ]) {
-      await pasang(tester, _SoalKelima(latihan[jenis]));
+      await pasang(
+        tester,
+        _SoalKelima(latihan[jenis]),
+        materi: ['Kata yang sudah dikenal', 'Kata yang menamai'][jenis],
+      );
       for (var i = 0; i < 4; i++) {
         await ketuk(tester, find.text('benar'));
       }

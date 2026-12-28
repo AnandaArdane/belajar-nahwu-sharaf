@@ -16,6 +16,7 @@ class LayarRingkasan extends StatelessWidget {
   const LayarRingkasan(
     this.ringkasan, {
     super.key,
+    required this.materi,
     required this.warna,
     required this.bagian,
     required this.keluar,
@@ -25,6 +26,9 @@ class LayarRingkasan extends StatelessWidget {
   });
 
   final Ringkasan ringkasan;
+
+  /// Lihat [Sesi.materi].
+  final String materi;
 
   /// Warna kartunya, sama dengan pelajarannya.
   final JenisKartu warna;
@@ -46,7 +50,7 @@ class LayarRingkasan extends StatelessWidget {
         child: Column(
           children: [
             KepalaPelajaran(
-              nama: 'Belajar',
+              materi: materi,
               bagian: bagian,
               keluar: keluar,
               pintasan: 'Baca lagi',

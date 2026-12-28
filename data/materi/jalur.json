@@ -3,7 +3,7 @@
   "tahap": [
     {
       "nomor": 1,
-      "nama": "Langkah pertama",
+      "nama": "Kenalan dengan kata al-Quran",
       "isi": "Kata pertama dan kalimat pendek",
       "sesi": [
         {"judul": "Kata Arab yang sudah kamu kenal", "pelajaran": ["1.1"]},
@@ -25,7 +25,7 @@
       "warna": "isim",
       "sesi": [
         {"judul": "Isim, kata yang menamai", "pelajaran": ["2.1"]},
-        {"judul": "Tanda isim: ال dan tanwin", "pelajaran": ["2.2", "2.3"]},
+        {"judul": "Tanda isim: ال dan tanwin", "pendek": "Tanda isim", "pelajaran": ["2.2", "2.3"]},
         {"judul": "Sesuatu dan yang itu", "pelajaran": ["2.4"]},
         {"judul": "Laki-laki dan perempuan", "pelajaran": ["2.5"]},
         {"judul": "Untuk dua dan untuk banyak", "pelajaran": ["2.6", "2.7", "2.8"]},

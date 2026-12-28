@@ -147,6 +147,9 @@ class _Nomor extends StatelessWidget {
   }
 }
 
+/// Kata seperti al-Quran tidak dipenggal di tanda hubungnya.
+String _utuh(String nama) => nama.replaceAll('-', '-\u2060');
+
 /// Tahap yang tidak sedang dikerjakan.
 class _Tahap extends StatelessWidget {
   const _Tahap(this.tahap, {required this.selesai, required this.garis});
@@ -171,18 +174,19 @@ class _Tahap extends StatelessWidget {
               )
             : null,
         child: Row(
-          spacing: 14,
           children: [
             _Nomor(tahap.nomor, warna: Warna.unguSedang),
+            const SizedBox(width: 14),
             Expanded(
-              // Tanpa ini, pembulatan tinggi baris menurunkan kedua tulisannya.
+              // Nama dua baris tidak menempel ke tepi. Bawahnya lebih 2, karena
+              // pembulatan tinggi baris menurunkan kedua tulisannya.
               child: Padding(
-                padding: const EdgeInsets.only(bottom: 2),
+                padding: const EdgeInsets.only(top: 8, bottom: 10),
                 child: Column(
                   mainAxisSize: MainAxisSize.min,
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(tahap.nama, style: Huruf.tombol),
+                    Text(_utuh(tahap.nama), style: Huruf.tombol),
                     Text(
                       tahap.isi,
                       style: Huruf.kecil.copyWith(color: Warna.tintaRedup),
@@ -191,6 +195,7 @@ class _Tahap extends StatelessWidget {
                 ),
               ),
             ),
+            const SizedBox(width: 4),
             if (selesai)
               const KotakTanda.selesai()
             else
@@ -240,7 +245,7 @@ class _TahapSekarang extends StatelessWidget {
                 child: Semantics(
                   header: true,
                   child: Text(
-                    tahap.nama,
+                    _utuh(tahap.nama),
                     style: Huruf.judulBagian.copyWith(
                       height: 1.45,
                       color: Warna.latar,

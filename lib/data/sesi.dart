@@ -6,10 +6,16 @@ import 'posisi.dart';
 /// Pelajaran yang dikerjakan sekali jalan, lalu ditutup latihannya, seperti 2.2
 /// dan 2.3. Pengelompokannya dari `data/materi/jalur.json`.
 class Sesi {
-  Sesi(this.pelajaran, this.latihan, {required this.posisi})
-    : assert(pelajaran.isNotEmpty && pelajaran.length == posisi.length);
+  Sesi(this.pelajaran, this.latihan, {required this.posisi, String? pendek})
+    : assert(pelajaran.isNotEmpty && pelajaran.length == posisi.length),
+      materi = pendek ?? pelajaran.last.pendek;
 
-  Sesi._tanpaPelajaran(this.latihan) : pelajaran = const [], posisi = const [];
+  Sesi._tanpaPelajaran(this.latihan, this.materi)
+    : pelajaran = const [],
+      posisi = const [];
+
+  /// Nama pendek yang tetap terlihat selama ringkasan dan latihannya.
+  final String materi;
 
   final List<Pelajaran> pelajaran;
 
@@ -69,7 +75,7 @@ class Penutup extends Sesi {
     required this.isi,
     required this.ayat,
   }) : assert(latihan.isNotEmpty),
-       super._tanpaPelajaran(latihan);
+       super._tanpaPelajaran(latihan, 'Penutup Tahap $tahap');
 
   factory Penutup.baca(Json json, List<Latihan> latihan) {
     final Json hasil = periksaFormat(json, 'penutup')['hasil'];

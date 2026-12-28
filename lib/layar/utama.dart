@@ -158,6 +158,7 @@ class _LayarUtamaState extends State<LayarUtama> {
     MaterialPageRoute<void>(
       builder: (context) => LayarLatihan(
         [bahan.latihan],
+        materi: bahan.sesi.materi,
         tandai: Penanda(widget.tanda, AsalSoal.latihan(bahan.sesi.idLatihan)),
         keluar: () => Navigator.pop(context),
         teksAkhir: 'Selesai',

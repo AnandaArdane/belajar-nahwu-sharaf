@@ -23,12 +23,20 @@ class BahanPutaran {
         for (final s in sesi)
           (
             dipelajari: s.dipelajari,
-            soal: soalLatihan(s.idLatihan, s.latihan).toList(),
+            soal: soalLatihan(
+              s.idLatihan,
+              s.latihan,
+              materi: s.materi,
+            ).toList(),
           ),
         for (final MapEntry(key: id, value: latihan) in bank.entries)
           (
             dipelajari: (kemajuan) => kemajuan.pelajaran(id).lulus,
-            soal: soalLatihan(id, latihan).toList(),
+            soal: soalLatihan(
+              id,
+              latihan,
+              materi: sesi.where((s) => s.memuat(id)).firstOrNull?.materi,
+            ).toList(),
           ),
       ];
 
@@ -190,6 +198,9 @@ class LatihanPutaran extends Latihan {
 
   @override
   String namaSoal(int soal) => this.soal[soal].nama;
+
+  @override
+  String? materiSoal(int soal) => this.soal[soal].materi;
 
   @override
   bool kepalaUnguSoal(int soal) => this.soal[soal].kepalaUngu;

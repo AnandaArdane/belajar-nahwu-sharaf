@@ -42,6 +42,7 @@ Yang tetap perlu dibaca manusia: kebenaran penjelasan kaidah, `rujukan`, dan art
 | Bidang | Isi |
 | --- | --- |
 | `id`, `judul` | Sama dengan kurikulum. Tahap dan urutannya juga dibaca dari sana |
+| `pendek` | Boleh tidak ada kalau `judul` paling panjang 25 huruf. Nama materi di atas garis kemajuan selama belajar dan latihan. Untuk sesi yang berisi beberapa pelajaran, nama untuk ringkasan dan latihannya ada di `jalur.json` |
 | `sebutan` | Boleh tidak ada. Nama pendek di tombol yang membuka pelajaran ini, misalnya “tanwin” di “Lanjut ke tanwin” |
 | `gambaran` | Penjelasan singkat, dua kalimat, paling panjang 125 huruf. Tampil di halaman setelah judul |
 | `poin` | Tiga hal yang akan dipelajari, masing-masing paling panjang 35 huruf. Tidak boleh lebih tegas dari penjelasannya |

@@ -54,6 +54,7 @@ void main() {
     VoidCallback? keluar,
     ValueChanged<Set<String>>? selesai,
     Penanda? tandai,
+    String? materi,
     String? teksAkhir = 'Lihat hasilnya',
   }) async {
     tester.view.devicePixelRatio = 1;
@@ -67,6 +68,7 @@ void main() {
         theme: temaAplikasi,
         home: LayarLatihan(
           latihan,
+          materi: materi,
           key: UniqueKey(),
           keluar: keluar ?? () {},
           selesai: selesai ?? (_) {},
@@ -119,6 +121,7 @@ void main() {
       ],
       tandai: penandaUji,
       teksAkhir: null,
+      materi: 'Tanda isim',
     );
     await ketuk(tester, 'benar a akhir=true null');
     await expectLater(
@@ -137,14 +140,12 @@ void main() {
   testWidgets("berburu fi'il sama dengan desain", (tester) async {
     const lain = _LatihanUji(['a']);
     final buru = await baca(tester, _buruFiil);
-    await pasang(tester, [
-      lain,
-      lain,
-      ...buru,
-      lain,
-      lain,
-      lain,
-    ], tandai: penandaUji);
+    await pasang(
+      tester,
+      [lain, lain, ...buru, lain, lain, lain],
+      tandai: penandaUji,
+      materi: 'Memilah setiap kata',
+    );
     await ketuk(tester, 'benar a akhir=true null');
     await ketuk(tester, 'benar a akhir=true null');
     await expectLater(
@@ -168,14 +169,12 @@ void main() {
       ('BuruHurufKeliru', [0, 1]),
       ('JawabBuruHuruf', [0, 2, 3]),
     ]) {
-      await pasang(tester, [
-        lain,
-        lain,
-        ...buru,
-        lain,
-        lain,
-        lain,
-      ], tandai: penandaUji);
+      await pasang(
+        tester,
+        [lain, lain, ...buru, lain, lain, lain],
+        tandai: penandaUji,
+        materi: 'Memilah setiap kata',
+      );
       await ketuk(tester, 'benar a akhir=true null');
       await ketuk(tester, 'benar a akhir=true null');
       // Satu katanya muncul dua kali, jadi diketuk menurut urutannya.

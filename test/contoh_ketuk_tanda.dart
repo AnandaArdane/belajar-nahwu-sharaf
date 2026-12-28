@@ -1,8 +1,7 @@
 import 'package:belajar_nahwu_sharaf/data/ketuk_tanda.dart';
 import 'package:belajar_nahwu_sharaf/data/tanda.dart';
-import 'package:belajar_nahwu_sharaf/gaya/warna.dart';
+import 'package:belajar_nahwu_sharaf/komponen/kepala_latihan.dart';
 import 'package:belajar_nahwu_sharaf/komponen/ketuk_tanda.dart';
-import 'package:belajar_nahwu_sharaf/komponen/tombol.dart';
 import 'package:belajar_nahwu_sharaf/latihan/latihan.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -43,28 +42,12 @@ class _ContohKetukTandaState extends State<ContohKetukTanda> {
         child: Column(
           children: [
             widget.kepala ??
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(10, 18, 20, 6),
-                  child: Row(
-                    spacing: 5,
-                    children: [
-                      TombolSilang(
-                        nama: 'Keluar dari latihan',
-                        ketuk: () => setState(() => _ke = 0),
-                      ),
-                      const SizedBox(),
-                      for (final warna in [Warna.kuning, Warna.pudar])
-                        Expanded(
-                          child: Container(
-                            height: 8,
-                            decoration: BoxDecoration(
-                              color: warna,
-                              borderRadius: BorderRadius.circular(4),
-                            ),
-                          ),
-                        ),
-                    ],
-                  ),
+                KepalaLatihan(
+                  materi: 'Tanda isim',
+                  nama: 'Latihan',
+                  maju: 1,
+                  dari: 2,
+                  keluar: () => setState(() => _ke = 0),
                 ),
             Expanded(
               child: KetukTanda(
