@@ -58,7 +58,7 @@ class TahapJalur {
 
 /// Urutan belajar dari `data/materi/jalur.json`.
 class Jalur {
-  Jalur(this.tahap)
+  Jalur(this.tahap, {this.kunciHarian = true})
     : sesi = [
         for (final t in tahap)
           for (final s in t.sesi) ?s.sesi,
@@ -71,6 +71,7 @@ class Jalur {
     Map<String, (Pelajaran, List<Latihan>)> pelajaran, {
     required Map<String, String> judul,
     Map<int, Penutup> penutup = const {},
+    bool kunciHarian = true,
   }) {
     final posisi = _bacaPosisi(
       periksaFormat(json, 'jalur')['tahap'],
@@ -113,7 +114,9 @@ class Jalur {
       );
     }
 
-    return Jalur([for (final Json t in json['tahap']) tahap(t)]);
+    return Jalur([
+      for (final Json t in json['tahap']) tahap(t),
+    ], kunciHarian: kunciHarian);
   }
 
   static Map<String, Posisi> _bacaPosisi(
@@ -149,6 +152,9 @@ class Jalur {
 
   final List<TahapJalur> tahap;
 
+  /// Paling banyak satu sesi baru sehari. Hanya dimatikan di versi development.
+  final bool kunciHarian;
+
   /// Semua sesi yang berkasnya sudah ada, menurut urutannya.
   final List<Sesi> sesi;
 
@@ -163,7 +169,8 @@ class Jalur {
   /// kalau sesinya sudah boleh dibuka, atau tidak ada lagi yang tersedia.
   SesiJalur? besok(Kemajuan kemajuan) {
     final sekarang = this.sekarang(kemajuan);
-    return sekarang == sesi.first ||
+    return !kunciHarian ||
+            sekarang == sesi.first ||
             sekarang.sudahSelesai(kemajuan) ||
             sekarang.sudahMulai(kemajuan) ||
             !kemajuan.adaMateriBaru

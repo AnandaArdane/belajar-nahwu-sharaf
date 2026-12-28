@@ -1,3 +1,5 @@
+import java.util.Base64
+
 plugins {
     id("com.android.application")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
@@ -6,6 +8,11 @@ plugins {
 
 // Diisi oleh .github/workflows/apk.yml. Tanpa kunci, APK memakai kunci debug.
 val berkasKunci: String? = System.getenv("KUNCI_APK_BERKAS")
+
+// Dari `--dart-define=VERSI_DEV=true`. Flutter mengirimnya dalam base64, dipisah koma.
+val versiDev = (project.findProperty("dart-defines") as String?).orEmpty()
+    .split(",")
+    .any { String(Base64.getDecoder().decode(it)) == "VERSI_DEV=true" }
 
 android {
     namespace = "io.github.anandaardane.belajar_nahwu_sharaf"
@@ -29,6 +36,9 @@ android {
         // flag during build.
         versionCode = flutter.versionCode
         versionName = flutter.versionName
+        manifestPlaceholders["namaAplikasi"] = if (versiDev) "Nahwu Dev" else "Belajar Nahwu Sharaf"
+        // Id sendiri, supaya terpasang di samping versi biasa dan kemajuannya terpisah.
+        if (versiDev) applicationIdSuffix = ".dev"
     }
 
     signingConfigs {

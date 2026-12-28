@@ -4,7 +4,7 @@
 
 | Rilis | Isi |
 | --- | --- |
-| [`terbaru`](https://github.com/AnandaArdane/belajar-nahwu-sharaf/releases/tag/terbaru) | APK dari `main` yang paling baru. Selalu ditimpa. |
+| [`terbaru`](https://github.com/AnandaArdane/belajar-nahwu-sharaf/releases/tag/terbaru) | APK dari `main` yang paling baru. Selalu ditimpa. Berisi juga [versi development](#versi-development). |
 | `v0.1.0`, `v0.2.0`, dan seterusnya | Dibuat sekali saat `version` di `pubspec.yaml` naik. Tidak pernah ditimpa. |
 | `uji-pr-26` dan seterusnya | APK dari PR yang belum digabung, untuk dicoba di ponsel. Ditimpa kalau dibuat lagi. |
 
@@ -18,6 +18,14 @@ gh api -X POST repos/AnandaArdane/belajar-nahwu-sharaf/actions/workflows/apk.yml
 ```
 
 PR itu digabungkan dulu dengan `main` di mesin GitHub, tanpa mengubah `main`. PR dari fork ditolak.
+
+## Versi development
+
+`belajar-nahwu-sharaf-dev.apk` di rilis `terbaru` dipakai Nan untuk meninjau isi pelajaran. [Unduh langsung](https://github.com/AnandaArdane/belajar-nahwu-sharaf/releases/download/terbaru/belajar-nahwu-sharaf-dev.apk).
+
+- Tidak ada batas satu sesi baru sehari: sesi berikutnya langsung terbuka begitu yang sekarang selesai. Aturan lainnya sama.
+- Namanya "Nahwu Dev" dan id-nya berakhiran `.dev`, jadi terpasang di samping versi biasa dan kemajuannya terpisah.
+- Dibuat dari kode yang sama dengan `--dart-define=VERSI_DEV=true`. Di laptop: `flutter run --dart-define=VERSI_DEV=true`.
 
 ## Nomor build
 

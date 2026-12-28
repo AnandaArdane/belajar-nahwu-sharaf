@@ -48,26 +48,32 @@ void main() {
   Jalur jalurLengkap({
     Set<String> tanpa = const {},
     Json Function(Json)? ubah,
+    bool kunciHarian = true,
   }) {
     final berkas = ubah == null ? berkasJalur : ubah(berkasJalur);
-    return Jalur.baca(berkas, {
-      for (final t in berkas['tahap'])
-        for (final s in t['sesi'])
-          for (final String id in s['pelajaran'])
-            if (!tanpa.contains(id))
-              id: (
-                Pelajaran(
-                  id: id,
-                  judul: id,
-                  gambaran: '',
-                  poin: const [],
-                  warna: contoh.warna,
-                  langkah: contoh.langkah,
-                  cek: contoh.cek,
+    return Jalur.baca(
+      berkas,
+      {
+        for (final t in berkas['tahap'])
+          for (final s in t['sesi'])
+            for (final String id in s['pelajaran'])
+              if (!tanpa.contains(id))
+                id: (
+                  Pelajaran(
+                    id: id,
+                    judul: id,
+                    gambaran: '',
+                    poin: const [],
+                    warna: contoh.warna,
+                    langkah: contoh.langkah,
+                    cek: contoh.cek,
+                  ),
+                  const [_LatihanKosong()],
                 ),
-                const [_LatihanKosong()],
-              ),
-    }, judul: judulKurikulum());
+      },
+      judul: judulKurikulum(),
+      kunciHarian: kunciHarian,
+    );
   }
 
   Future<void> selesaikan(Kemajuan kemajuan, Sesi sesi) async {
@@ -467,6 +473,29 @@ void main() {
       expect(jalur.tahap.every((t) => t.sudahSelesai(kemajuan)), isTrue);
       expect(jalur.sekarang(kemajuan), jalur.sesi.last);
       expect(jalur.besok(kemajuan), isNull);
+    });
+
+    test('versi development membuka semua sesi di hari yang sama', () async {
+      final jalur = jalurLengkap(kunciHarian: false);
+      final jam = DateTime(2026, 12, 23, 9);
+      final kemajuan = await Kemajuan.buka(null, () => jam);
+      final baris = [for (final t in jalur.tahap) ...t.sesi];
+      for (final (i, b) in baris.indexed) {
+        expect(jalur.keadaan(b, kemajuan), KeadaanSesi.sekarang);
+        expect(jalur.besok(kemajuan), isNull);
+        // Urutannya tetap berlaku.
+        for (final s in baris.skip(i + 1)) {
+          expect(jalur.keadaan(s, kemajuan), KeadaanSesi.terkunci);
+        }
+        await selesaikan(kemajuan, b.sesi!);
+      }
+      expect(jalur.tahap.every((t) => t.sudahSelesai(kemajuan)), isTrue);
+    });
+
+    test('hanya pemuat versi development yang membuka kunci harian', () async {
+      expect((await Pemuat(rootBundle).isi()).jalur.kunciHarian, isTrue);
+      final dev = await Pemuat(rootBundle, kunciHarian: false).isi();
+      expect(dev.jalur.kunciHarian, isFalse);
     });
 
     test('latihan yang menyusul besoknya tidak mengunci', () async {

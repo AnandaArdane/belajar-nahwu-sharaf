@@ -14,7 +14,7 @@
 
 ## Sesi yang terbuka
 
-- **Satu sesi baru setiap hari.** Sesi berikutnya terbuka setelah latihan sesi sebelumnya selesai, dan hari ini belum ada cek paham yang lulus. Jadi latihan kemarin yang baru selesai hari ini tidak menghalangi sesi baru.
+- **Satu sesi baru setiap hari.** Sesi berikutnya terbuka setelah latihan sesi sebelumnya selesai, dan hari ini belum ada cek paham yang lulus. Jadi latihan kemarin yang baru selesai hari ini tidak menghalangi sesi baru. [Versi development](rilis-apk.md#versi-development) tidak memakai batas ini.
 - Sesi yang memuat beberapa pelajaran dihitung satu, dan yang sudah dimulai boleh diselesaikan. Hari yang terlewat tidak menabung sesi, dan hari libur boleh dipakai untuk sesi baru.
 - Mengulang sesi lama selalu boleh dan tidak mengunci hari itu.
 - Harinya berganti tengah malam menurut jam ponsel. Mengubah tanggal ponsel tidak dicegah.
