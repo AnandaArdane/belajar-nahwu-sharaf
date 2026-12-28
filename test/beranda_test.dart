@@ -48,7 +48,7 @@ void main() {
   Jalur jalurLengkap({
     Set<String> tanpa = const {},
     Json Function(Json)? ubah,
-    bool kunciHarian = true,
+    bool bebas = false,
   }) {
     final berkas = ubah == null ? berkasJalur : ubah(berkasJalur);
     return Jalur.baca(
@@ -72,7 +72,7 @@ void main() {
                 ),
       },
       judul: judulKurikulum(),
-      kunciHarian: kunciHarian,
+      bebas: bebas,
     );
   }
 
@@ -475,27 +475,50 @@ void main() {
       expect(jalur.besok(kemajuan), isNull);
     });
 
-    test('versi development membuka semua sesi di hari yang sama', () async {
-      final jalur = jalurLengkap(kunciHarian: false);
-      final jam = DateTime(2026, 12, 23, 9);
-      final kemajuan = await Kemajuan.buka(null, () => jam);
+    test('versi development membuka semua sesi', () async {
+      final jalur = jalurLengkap(bebas: true);
+      final kemajuan = await Kemajuan.buka(null, () => rabu);
       final baris = [for (final t in jalur.tahap) ...t.sesi];
-      for (final (i, b) in baris.indexed) {
-        expect(jalur.keadaan(b, kemajuan), KeadaanSesi.sekarang);
-        expect(jalur.besok(kemajuan), isNull);
-        // Urutannya tetap berlaku.
-        for (final s in baris.skip(i + 1)) {
-          expect(jalur.keadaan(s, kemajuan), KeadaanSesi.terkunci);
-        }
-        await selesaikan(kemajuan, b.sesi!);
+      expect(jalur.keadaan(baris.first, kemajuan), KeadaanSesi.sekarang);
+      for (final b in baris.skip(1)) {
+        expect(jalur.keadaan(b, kemajuan), KeadaanSesi.terbuka);
       }
-      expect(jalur.tahap.every((t) => t.sudahSelesai(kemajuan)), isTrue);
+      // Yang dibuka lebih dulu tidak mengubah sesi hari ini, dan sesi
+      // berikutnya tidak menunggu besok.
+      await selesaikan(kemajuan, baris.last.sesi!);
+      expect(jalur.keadaan(baris.last, kemajuan), KeadaanSesi.selesai);
+      await selesaikan(kemajuan, baris.first.sesi!);
+      expect(jalur.besok(kemajuan), isNull);
+      expect(jalur.keadaan(baris[1], kemajuan), KeadaanSesi.sekarang);
     });
 
-    test('hanya pemuat versi development yang membuka kunci harian', () async {
-      expect((await Pemuat(rootBundle).isi()).jalur.kunciHarian, isTrue);
-      final dev = await Pemuat(rootBundle, kunciHarian: false).isi();
-      expect(dev.jalur.kunciHarian, isFalse);
+    testWidgets('jalur versi development membuka sesi tahap mana pun', (
+      tester,
+    ) async {
+      expect(isi.jalur.bebas, isFalse);
+      final dev = (await tester.runAsync(Pemuat(rootBundle, bebas: true).isi))!
+          .jalur;
+      final kemajuan = await Kemajuan.buka(null, () => rabu);
+      Sesi? dibuka;
+      await tampilkan(
+        tester,
+        Scaffold(
+          body: LayarJalur(
+            dev,
+            kemajuan: kemajuan,
+            buka: (s) => dibuka = s,
+            latihan: () {},
+          ),
+        ),
+      );
+      for (final b in [for (final t in dev.tahap) ...t.sesi]) {
+        final judul = find.text(b.judul);
+        expect(judul, findsWidgets);
+        if (b.sesi == null) continue;
+        await tester.ensureVisible(judul.first);
+        await tester.tap(judul.first);
+        expect(dibuka, b.sesi);
+      }
     });
 
     test('latihan yang menyusul besoknya tidak mengunci', () async {

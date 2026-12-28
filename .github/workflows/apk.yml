@@ -181,7 +181,7 @@ jobs:
 
           # Versi development hanya ada di rilis terbaru.
           dev=belajar-nahwu-sharaf-dev.apk
-          printf '\n`%s` adalah versi development untuk meninjau isi, tanpa batas satu sesi baru sehari. Terpasang terpisah dengan nama Nahwu Dev, dan kemajuannya sendiri.\n' \
+          printf '\n`%s` adalah versi development untuk meninjau isi. Semua pelajaran bisa langsung dibuka. Terpasang terpisah dengan nama Nahwu Dev, dan kemajuannya sendiri.\n' \
             "$dev" >> catatan.md
 
           if ! gh release view terbaru > /dev/null 2>&1; then

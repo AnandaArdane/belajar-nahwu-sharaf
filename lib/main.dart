@@ -16,7 +16,7 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   runApp(
     BelajarApp(
-      await Pemuat(rootBundle, kunciHarian: !versiDev).isi(),
+      await Pemuat(rootBundle, bebas: versiDev).isi(),
       await Kemajuan.buka(),
       await DaftarTanda.buka(),
     ),

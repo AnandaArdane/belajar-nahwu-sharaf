@@ -26,7 +26,7 @@ typedef Isi = ({
 /// Membaca berkas `data/` yang ikut di dalam aplikasi. Berkas baru di folder
 /// yang terdaftar di `pubspec.yaml` langsung terbaca tanpa mengubah kode.
 class Pemuat {
-  Pemuat(this._bundel, {this.kunciHarian = true});
+  Pemuat(this._bundel, {this.bebas = false});
 
   static const _pelajaran = 'data/pelajaran/';
   static const _bank = 'data/bank/';
@@ -35,8 +35,8 @@ class Pemuat {
 
   final AssetBundle _bundel;
 
-  /// Diteruskan ke [Jalur.kunciHarian].
-  final bool kunciHarian;
+  /// Diteruskan ke [Jalur.bebas].
+  final bool bebas;
 
   late final Future<List<String>> _berkas = AssetManifest.loadFromAssetBundle(
     _bundel,
@@ -65,7 +65,7 @@ class Pemuat {
       },
       judul: judul,
       penutup: await penutup(),
-      kunciHarian: kunciHarian,
+      bebas: bebas,
     );
     final bank = await this.bank();
     return (
