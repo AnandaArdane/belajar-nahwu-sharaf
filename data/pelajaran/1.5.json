@@ -2,8 +2,13 @@
   "format": 1,
   "id": "1.5",
   "judul": "Kata yang menceritakan perbuatan",
-  "tujuan": "Membedakan kata perbuatan dari kata yang menamai.",
-  "inti": "Sebagian kata menceritakan yang dilakukan atau terjadi.",
+  "gambaran": "Sebagian kata menceritakan yang dilakukan atau terjadi. Di sini kamu belajar membedakannya dari kata yang menamai.",
+  "poin": [
+    "Satu kata perbuatan di dalam ayat",
+    "Tiga kata perbuatan lain",
+    "Pelaku yang ada di dalam kata"
+  ],
+  "kata": {"kosakata": "khalaqa"},
   "warna": "netral",
   "langkah": [
     {

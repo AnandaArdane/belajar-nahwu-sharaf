@@ -1,9 +1,13 @@
 {
   "format": 1,
   "id": "2.2",
-  "judul": "Tanda pertama: ال",
-  "tujuan": "Menemukan isim hanya dari awal katanya.",
-  "inti": "Kata yang diawali ال tambahan pasti isim.",
+  "judul": "Tanda isim: ال",
+  "gambaran": "Isim adalah kata yang menamai. Salah satu tandanya ال di awal kata, jadi kamu bisa mengenalinya tanpa tahu artinya dulu.",
+  "poin": [
+    "Bentuk ال di awal kata",
+    "Contohnya di tiga ayat",
+    "Kata yang mirip, tapi bukan isim"
+  ],
   "warna": "isim",
   "langkah": [
     {

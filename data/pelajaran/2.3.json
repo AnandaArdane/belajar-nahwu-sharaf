@@ -1,10 +1,14 @@
 {
   "format": 1,
   "id": "2.3",
-  "judul": "Tanda kedua: tanwin",
+  "judul": "Tanda isim: tanwin",
   "sebutan": "tanwin",
-  "tujuan": "Mengenali isim dari harakat rangkap di akhir kata.",
-  "inti": "Kata bertanwin hampir selalu isim.",
+  "gambaran": "Tanwin adalah harakat rangkap di akhir kata. Kata bertanwin hampir selalu isim, jadi ini tanda kedua setelah ال.",
+  "poin": [
+    "Bentuk tanwin di akhir kata",
+    "Tiga macam tanwin",
+    "ال dan tanwin tidak bertemu"
+  ],
   "warna": "isim",
   "langkah": [
     {

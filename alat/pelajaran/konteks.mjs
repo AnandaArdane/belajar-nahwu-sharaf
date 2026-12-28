@@ -14,7 +14,8 @@ export const BATAS = {
   umpanTashrif: 170, // 4 baris
   arabDaftar: 14,
   jalur: 40, // 2 baris di jalur belajar
-  pembuka: 60, // 2 baris di halaman awal pelajaran
+  gambaran: 125, // 3 baris di penjelasan singkat
+  poin: 35, // 1 baris
   penutup: 31, // sesudah “Penutup: ” di jalur belajar
   sebutan: 16, // sesudah “Lanjut ke” di tombol
 };

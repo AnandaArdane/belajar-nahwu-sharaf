@@ -75,7 +75,6 @@ class Jalur {
     final posisi = _bacaPosisi(
       periksaFormat(json, 'jalur')['tahap'],
       judul: judul,
-      inti: (id) => pelajaran[id]?.$1.inti,
     );
     Sesi? sesi(List<String> id) {
       final isi = [for (final i in id) ?pelajaran[i]];
@@ -120,7 +119,6 @@ class Jalur {
   static Map<String, Posisi> _bacaPosisi(
     List tahap, {
     required Map<String, String> judul,
-    required String? Function(String id) inti,
   }) {
     String judulDari(String id) =>
         judul[id] ??
@@ -131,7 +129,8 @@ class Jalur {
         [for (final s in t['sesi']) ...(s['pelajaran'] as List).cast<String>()],
     ];
     final semua = [for (final t in setahap) ...t];
-    var ke = 0;
+    String? sebelum(String id) =>
+        id == semua.first ? null : semua[semua.indexOf(id) - 1];
     return {
       for (final (i, t) in tahap.indexed)
         for (final id in setahap[i])
@@ -140,15 +139,10 @@ class Jalur {
             tahap: t['nomor'],
             namaTahap: t['nama'],
             setahap: setahap[i],
-            sebelum: switch (ke == 0 ? null : semua[ke - 1]) {
-              final lalu? => (
-                id: lalu,
-                judul: judulDari(lalu),
-                inti: inti(lalu),
-              ),
+            sebelum: switch (sebelum(id)) {
+              final lalu? => (id: lalu, judul: judulDari(lalu)),
               null => null,
             },
-            sesudah: ++ke < semua.length ? judulDari(semua[ke]) : null,
           ),
     };
   }

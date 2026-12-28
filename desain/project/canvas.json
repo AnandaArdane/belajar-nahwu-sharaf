@@ -14,6 +14,14 @@
    "name": "Desain"
   },
   {
+   "id": "judulbesar",
+   "name": "Judul pelajaran besar"
+  },
+  {
+   "id": "pengantar",
+   "name": "Pengantar materi, 3 variasi"
+  },
+  {
    "id": "pembuka",
    "name": "Halaman awal pelajaran"
   },
@@ -983,7 +991,7 @@
    "y": 0,
    "w": 390,
    "h": 844,
-   "title": "B. Posisi (dipilih)",
+   "title": "B. Posisi (dipakai sebelumnya)",
    "is_interactive": true,
    "page": "pembuka"
   },
@@ -1010,7 +1018,7 @@
    "y": 1200,
    "w": 390,
    "h": 844,
-   "title": "B. Posisi (dipilih), pelajaran pertama",
+   "title": "B. Posisi (dipakai sebelumnya), pelajaran pertama",
    "is_interactive": true,
    "page": "pembuka"
   },
@@ -1328,6 +1336,195 @@
    "title": "Kalau keliru",
    "is_interactive": true,
    "page": "kosa"
+  },
+  "PengantarA.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "A. Ringkasan",
+   "is_interactive": true,
+   "page": "pengantar"
+  },
+  "PengantarB.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "B. Sebelum dan sesudah",
+   "is_interactive": true,
+   "page": "pengantar"
+  },
+  "PengantarC.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "C. Peta materi",
+   "is_interactive": true,
+   "page": "pengantar"
+  },
+  "PengantarAAwal.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "A. Ringkasan",
+   "is_interactive": true,
+   "page": "pengantar"
+  },
+  "PengantarBAwal.dc.html": {
+   "x": 470,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "B. Sebelum dan sesudah",
+   "is_interactive": true,
+   "page": "pengantar"
+  },
+  "PengantarCAwal.dc.html": {
+   "x": 940,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "C. Peta materi",
+   "is_interactive": true,
+   "page": "pengantar"
+  },
+  "LabelBelajar.dc.html": {
+   "x": 0,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "Penjelasan",
+   "is_interactive": true,
+   "page": "pengantar"
+  },
+  "LabelCek.dc.html": {
+   "x": 470,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "Cek paham",
+   "is_interactive": true,
+   "page": "pengantar"
+  },
+  "LabelLatihan.dc.html": {
+   "x": 940,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "Latihan",
+   "is_interactive": true,
+   "page": "pengantar"
+  },
+  "LabelPutaran.dc.html": {
+   "x": 1410,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "Putaran campuran",
+   "is_interactive": true,
+   "page": "pengantar"
+  },
+  "JudulBesar.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Halaman judul",
+   "is_interactive": true,
+   "page": "judulbesar"
+  },
+  "JudulRingkas.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Setelah Masuk",
+   "is_interactive": true,
+   "page": "judulbesar"
+  },
+  "JudulBesarAwal.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Pelajaran pertama",
+   "is_interactive": true,
+   "page": "judulbesar"
+  },
+  "JudulRingkasAwal.dc.html": {
+   "x": 470,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Setelah Masuk",
+   "is_interactive": true,
+   "page": "judulbesar"
+  },
+  "JudulBesarPanjang.dc.html": {
+   "x": 940,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Judul terpanjang",
+   "is_interactive": true,
+   "page": "judulbesar"
+  },
+  "JudulRingkasPanjang.dc.html": {
+   "x": 1410,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Setelah Masuk",
+   "is_interactive": true,
+   "page": "judulbesar"
+  },
+  "SatuBesar.dc.html": {
+   "x": 0,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "Pelajaran 2.2",
+   "is_interactive": true,
+   "page": "judulbesar"
+  },
+  "SatuBesarAwal.dc.html": {
+   "x": 470,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "Pelajaran pertama",
+   "is_interactive": true,
+   "page": "judulbesar"
+  },
+  "SatuBesarPanjang.dc.html": {
+   "x": 940,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "title": "Judul terpanjang",
+   "is_interactive": true,
+   "page": "judulbesar"
+  },
+  "JudulBesar3.dc.html": {
+   "x": 0,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "Pelajaran 2.3",
+   "is_interactive": true,
+   "page": "judulbesar"
+  },
+  "JudulRingkas3.dc.html": {
+   "x": 470,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "Setelah Masuk",
+   "is_interactive": true,
+   "page": "judulbesar"
   }
  },
  "order": [
@@ -1473,7 +1670,28 @@
   "PilihArabSalah.dc.html",
   "CariArti.dc.html",
   "CariArtiBenar.dc.html",
-  "CariArtiSalah.dc.html"
+  "CariArtiSalah.dc.html",
+  "PengantarA.dc.html",
+  "PengantarB.dc.html",
+  "PengantarC.dc.html",
+  "PengantarAAwal.dc.html",
+  "PengantarBAwal.dc.html",
+  "PengantarCAwal.dc.html",
+  "LabelBelajar.dc.html",
+  "LabelCek.dc.html",
+  "LabelLatihan.dc.html",
+  "LabelPutaran.dc.html",
+  "JudulBesar.dc.html",
+  "JudulRingkas.dc.html",
+  "JudulBesarAwal.dc.html",
+  "JudulRingkasAwal.dc.html",
+  "JudulBesarPanjang.dc.html",
+  "JudulRingkasPanjang.dc.html",
+  "SatuBesar.dc.html",
+  "SatuBesarAwal.dc.html",
+  "SatuBesarPanjang.dc.html",
+  "JudulBesar3.dc.html",
+  "JudulRingkas3.dc.html"
  ],
  "notes": {
   "t1": {
@@ -1727,6 +1945,62 @@
    "kind": "title1",
    "maxW": 1330,
    "page": "kosa"
+  },
+  "pengantar0": {
+   "x": 0,
+   "y": -260,
+   "text": "Contoh pelajaran 2.2",
+   "kind": "title1",
+   "maxW": 1330,
+   "page": "pengantar"
+  },
+  "pengantar1": {
+   "x": 0,
+   "y": 940,
+   "text": "Contoh pelajaran pertama",
+   "kind": "title1",
+   "maxW": 1330,
+   "page": "pengantar"
+  },
+  "pengantar2": {
+   "x": 0,
+   "y": 2140,
+   "text": "Judul materi tetap terlihat, untuk ketiga variasi",
+   "kind": "title1",
+   "maxW": 1800,
+   "page": "pengantar"
+  },
+  "judulbesar0": {
+   "x": 0,
+   "y": -260,
+   "text": "1. Halaman khusus judul, lalu penjelasan (dipilih)",
+   "kind": "title1",
+   "maxW": 860,
+   "page": "judulbesar"
+  },
+  "judulbesar1": {
+   "x": 0,
+   "y": 940,
+   "text": "Halaman khusus untuk judul lain",
+   "kind": "title1",
+   "maxW": 1800,
+   "page": "judulbesar"
+  },
+  "judulbesar2": {
+   "x": 0,
+   "y": 2140,
+   "text": "2. Judul besar dan penjelasan di satu halaman",
+   "kind": "title1",
+   "maxW": 1330,
+   "page": "judulbesar"
+  },
+  "judulbesar3": {
+   "x": 0,
+   "y": 3340,
+   "text": "Sesudah lulus cek paham ال",
+   "kind": "title1",
+   "maxW": 860,
+   "page": "judulbesar"
   }
  },
  "designSystems": []

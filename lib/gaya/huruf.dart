@@ -5,6 +5,8 @@ import 'package:flutter/painting.dart';
 abstract final class Huruf {
   static const keluarga = 'Readex Pro';
 
+  /// Judul di halaman judul pelajaran.
+  static const TextStyle judulBesar = _Gaya(56, 1.15, FontWeight.w700);
   static const TextStyle judulLayar = _Gaya(26, 1.2, FontWeight.w700);
   static const TextStyle judulBagian = _Gaya(21, 1.25, FontWeight.w700);
 

@@ -2,8 +2,12 @@
   "format": 1,
   "id": "1.10",
   "judul": "Satu keluarga kata",
-  "tujuan": "Mengenali kata yang sekeluarga dari huruf intinya.",
-  "inti": "Kata yang berbagi huruf inti biasanya berkerabat arti.",
+  "gambaran": "Kata yang berbagi huruf inti biasanya berkerabat arti. Di sini kamu belajar mengenali keluarganya.",
+  "poin": [
+    "Tiga kata dari satu keluarga",
+    "Dua sifat Allah yang sekeluarga",
+    "Kata yang hanya mirip bunyinya"
+  ],
   "warna": "netral",
   "langkah": [
     {

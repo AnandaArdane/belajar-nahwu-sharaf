@@ -11,7 +11,7 @@ import 'package:belajar_nahwu_sharaf/komponen/tooltip_istilah.dart';
 import 'package:belajar_nahwu_sharaf/layar/ayat.dart';
 import 'package:belajar_nahwu_sharaf/layar/beranda.dart';
 import 'package:belajar_nahwu_sharaf/layar/jalur.dart';
-import 'package:belajar_nahwu_sharaf/layar/pembuka.dart';
+import 'package:belajar_nahwu_sharaf/layar/judul_pelajaran.dart';
 import 'package:belajar_nahwu_sharaf/layar/penjelasan.dart';
 import 'package:belajar_nahwu_sharaf/layar/ringkasan.dart';
 import 'package:belajar_nahwu_sharaf/layar/selesai.dart';
@@ -111,17 +111,18 @@ void main() {
       (tanwin, ['JelasTanwin', 'BTanwin2', 'BTanwin3'], 'CekTanwin'),
     ]) {
       // Pelajaran 2.1 belum lulus, jadi baru ada bekal di 2.3.
-      expect(find.byType(LayarPembuka), findsOneWidget);
+      expect(find.byType(LayarJudul), findsOneWidget);
+      if (pelajaran == al) {
+        await expectLater(
+          find.byType(MaterialApp),
+          matchesGoldenFile('gambar/judul_pelajaran.png'),
+        );
+      }
+      await tombol(tester, 'Masuk');
       expect(
         find.text('Sudah dipelajari'),
         pelajaran == al ? findsNothing : findsOneWidget,
       );
-      if (pelajaran == al) {
-        await expectLater(
-          find.byType(MaterialApp),
-          matchesGoldenFile('gambar/pembuka.png'),
-        );
-      }
       await tombol(tester, 'Mulai belajar');
       for (final (i, nama) in papan.indexed) {
         if (i > 0) await tombol(tester, 'Lanjut');
@@ -187,8 +188,8 @@ void main() {
     expect(find.text('Latihan lagi'), findsOneWidget);
     await ketuk(tester, find.text('Jalur'));
     await ketuk(tester, find.text('Tanda isim: ال dan tanwin'));
-    expect(find.byType(LayarPembuka), findsOneWidget);
-    expect(find.text(al.tujuan), findsOneWidget);
+    expect(find.byType(LayarJudul), findsOneWidget);
+    expect(find.text(al.judul, findRichText: true), findsOneWidget);
   });
 
   testWidgets('sesi yang diulang tidak menyalakan kata baru', (tester) async {
@@ -242,6 +243,7 @@ void main() {
     final [al, tanwin] = isi.jalur.sesi.first.pelajaran;
     await bukaAplikasi(tester, isi);
     await tombol(tester, 'Mulai sesi');
+    await tombol(tester, 'Masuk');
     await tombol(tester, 'Mulai belajar');
     await tombol(tester, 'Langsung cek');
     await luluskan(tester, al);
@@ -249,7 +251,8 @@ void main() {
     // Ditutup sebelum tombol lanjut diketuk.
     await bukaAplikasi(tester, isi);
     await tombol(tester, 'Lanjutkan sesi');
-    expect(find.text(tanwin.tujuan), findsOneWidget);
+    expect(find.text(tanwin.judul, findRichText: true), findsOneWidget);
+    await tombol(tester, 'Masuk');
     await tombol(tester, 'Mulai belajar');
     expect(find.byType(LayarPenjelasan), findsOneWidget);
     await tombol(tester, 'Langsung cek');

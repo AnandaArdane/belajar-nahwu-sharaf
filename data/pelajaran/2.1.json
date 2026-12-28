@@ -2,8 +2,12 @@
   "format": 1,
   "id": "2.1",
   "judul": "Isim, kata yang menamai",
-  "tujuan": "Membedakan isim dari kata perbuatan dan penghubung.",
-  "inti": "Isim menamai orang, benda, tempat, atau sifat.",
+  "gambaran": "Isim adalah kata yang menamai orang, benda, tempat, atau sifat. Kamu sudah mengenal banyak isim sejak Tahap 1.",
+  "poin": [
+    "Nama orang, benda, dan tempat",
+    "Nama sifat dan nama waktu",
+    "Beda isim dan kata perbuatan"
+  ],
   "warna": "isim",
   "langkah": [
     {

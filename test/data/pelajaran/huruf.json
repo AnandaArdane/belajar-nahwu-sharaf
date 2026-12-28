@@ -2,8 +2,12 @@
   "format": 1,
   "id": "4.1",
   "judul": "Huruf, kata kecil penghubung",
-  "tujuan": "Mengenali kata penghubung.",
-  "inti": "Huruf menghubungkan kata lain.",
+  "gambaran": "Huruf baru jelas artinya bersama kata lain. Di sini kamu belajar mengenalinya.",
+  "poin": [
+    "Satu huruf di dalam ayat",
+    "Tiga huruf lain",
+    "Beda huruf dan isim"
+  ],
   "warna": "huruf",
   "langkah": [
     {

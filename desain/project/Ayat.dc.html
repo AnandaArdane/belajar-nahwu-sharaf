@@ -30,7 +30,7 @@ class Component extends DCLogic {
 state = { k: -1, arti: false, panel: '' };
 componentDidMount() { const a = this.props.awal; if (a) this.setState(a === 'arti' ? { arti: true, panel: 'arti' } : { k: Number(a), panel: 'kata' }); }
 renderVals() {
-const K = [["صِرَٰطَ", 0, 4], ["ٱلَّذِينَ", 0, 4], ["أَنْعَمْتَ", 0, 3], ["عَلَيْهِمْ", 0, 4], ["غَيْرِ", 0, 4], ["ٱلْمَغْضُوبِ", "Isim, karena diawali ال.", "Tanda pertama: ال"], ["عَلَيْهِمْ", 0, 4], ["وَلَا", "Artinya “dan tidak”.", "Kata kecil penghubung"], ["ٱلضَّآلِّينَ", "Isim, karena diawali ال.", "Tanda pertama: ال"]];
+const K = [["صِرَٰطَ", 0, 4], ["ٱلَّذِينَ", 0, 4], ["أَنْعَمْتَ", 0, 3], ["عَلَيْهِمْ", 0, 4], ["غَيْرِ", 0, 4], ["ٱلْمَغْضُوبِ", "Isim, karena diawali ال.", "Tanda isim: ال"], ["عَلَيْهِمْ", 0, 4], ["وَلَا", "Artinya “dan tidak”.", "Kata kecil penghubung"], ["ٱلضَّآلِّينَ", "Isim, karena diawali ال.", "Tanda isim: ال"]];
 const T = { 3: "Mengenal fi'il", 4: 'Mengenal huruf' }, s = this.state, c = K[s.k];
 return { judul: K.filter((k) => k[1]).length + ' dari ' + K.length + ' kata kamu kenal',
 kata: K.map((k, i) => { const on = s.panel === 'kata' && i === s.k; return { t: k[0], on: on ? 'true' : 'false', latar: on ? (k[1] ? '#FFCF33' : '#54255F') : 'transparent', warna: on ? (k[1] ? '#3A1145' : '#FFFFFF') : (k[1] ? '#FFCF33' : '#BFA3C9'), ketuk: () => this.setState({ k: i, panel: 'kata' }) }; }),

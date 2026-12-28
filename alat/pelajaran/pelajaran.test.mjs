@@ -61,10 +61,13 @@ test('contoh harus sama persis dengan ayatnya', () => {
   ditolak('2.2', (p) => { p.langkah[2].isi = 'Pada أَلْقُ, alif dan lam asli.'; }, /أَلْقُ tidak ada di data/);
 });
 
-test('halaman awal perlu tujuan dan inti', () => {
-  ditolak('2.2', (p) => { delete p.tujuan; }, /tujuan belum diisi/);
-  ditolak('2.2', (p) => { p.inti = 'Kata '.repeat(13); }, /inti: 65 huruf, batasnya 60/);
-  ditolak('2.2', (p) => { p.tujuan = 'Mengenali {isim|isim}.'; }, /tidak bisa diketuk di sini/);
+test('penjelasan singkat perlu gambaran dan tiga poin', () => {
+  ditolak('2.2', (p) => { delete p.gambaran; }, /gambaran belum diisi/);
+  ditolak('2.2', (p) => { p.gambaran = 'Kata '.repeat(26); }, /gambaran: 130 huruf, batasnya 125/);
+  ditolak('2.2', (p) => { p.gambaran = 'Mengenali {isim|isim}.'; }, /tidak bisa diketuk di sini/);
+  ditolak('2.2', (p) => { p.poin.pop(); }, /poin: harus berupa daftar berisi 3/);
+  ditolak('2.2', (p) => { p.poin[1] = 'a'.repeat(36); }, /poin\[1\]: 36 huruf, batasnya 35/);
+  ditolak('2.2', (p) => { p.kata = { kosakata: 'tidakada' }; }, /kosakata tidakada tidak ada/);
 });
 
 test('contoh kurikulum yang ejaannya berbeda ditolak', () => {

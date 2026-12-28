@@ -2,8 +2,12 @@
   "format": 1,
   "id": "1.7",
   "judul": "Kalimat tanpa “adalah”",
-  "tujuan": "Mengartikan kalimat pendek yang tidak memakai kata “adalah”.",
-  "inti": "Baca yang dibicarakan dulu, lalu beritanya.",
+  "gambaran": "Bahasa Arab bisa menyusun kalimat tanpa kata “adalah”. Bacalah yang dibicarakan dulu, lalu beritanya.",
+  "poin": [
+    "Kalimat dari dua bagian",
+    "Yang dibicarakan, lalu beritanya",
+    "Kalimat yang lebih panjang"
+  ],
   "warna": "netral",
   "langkah": [
     {

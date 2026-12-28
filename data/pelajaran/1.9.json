@@ -2,8 +2,12 @@
   "format": 1,
   "id": "1.9",
   "judul": "Kata sama, akhirnya berbeda",
-  "tujuan": "Mengenali kata yang sama walau harakat akhirnya berganti.",
-  "inti": "Harakat akhir bisa berganti, artinya tetap sama.",
+  "gambaran": "Harakat terakhir sebuah kata bisa berganti, tetapi artinya tetap. Di sini kamu belajar mengenalinya.",
+  "poin": [
+    "Satu kata dengan tiga harakat akhir",
+    "Contohnya di dalam kalimat",
+    "Kata lain yang akhirnya berganti"
+  ],
   "warna": "netral",
   "langkah": [
     {

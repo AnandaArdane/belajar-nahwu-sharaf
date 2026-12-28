@@ -335,11 +335,12 @@ class Pelajaran {
     required this.id,
     required this.judul,
     this.sebutan,
-    required this.tujuan,
-    required this.inti,
+    required this.gambaran,
+    required this.poin,
     required this.warna,
     required this.langkah,
     required this.cek,
+    this.kataPilihan,
     this.ringkasan,
   });
 
@@ -349,8 +350,12 @@ class Pelajaran {
       id: json['id'],
       judul: json['judul'],
       sebutan: json['sebutan'],
-      tujuan: json['tujuan'],
-      inti: json['inti'],
+      gambaran: json['gambaran'],
+      poin: [...json['poin']],
+      kataPilihan: switch (json['kata']) {
+        final Json k => KataArab.baca(k, materi),
+        _ => null,
+      },
       warna: JenisKartu.values.byName(json['warna']),
       langkah: [
         for (final l in json['langkah'])
@@ -374,16 +379,20 @@ class Pelajaran {
   /// Nama pendek di tombol yang membuka pelajaran ini, misalnya "tanwin".
   final String? sebutan;
 
-  /// Yang bisa dilakukan setelah pelajaran ini, di halaman awalnya.
-  final String tujuan;
+  /// Penjelasan singkat sebelum pelajarannya dimulai.
+  final String gambaran;
 
-  /// Ringkasan satu kalimat, di halaman awal pelajaran berikutnya.
-  final String inti;
+  /// Yang akan dipelajari, satu untuk setiap [langkah].
+  final List<String> poin;
   final JenisKartu warna;
   final List<Langkah> langkah;
   final CekPaham cek;
   final Ringkasan? ringkasan;
 
-  /// Kata pertama di penjelasannya, untuk halaman awal.
-  KataArab get kata => langkah.first.visual.kataPertama;
+  /// Bidang `kata` di berkasnya, kalau ada.
+  final KataArab? kataPilihan;
+
+  /// Contoh di penjelasan singkatnya: [kataPilihan], atau kata pertama di
+  /// [langkah].
+  KataArab get kata => kataPilihan ?? langkah.first.visual.kataPertama;
 }

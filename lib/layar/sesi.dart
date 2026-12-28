@@ -11,15 +11,16 @@ import '../data/tanda.dart';
 import '../latihan/ulang.dart';
 import 'ayat.dart';
 import 'cek_paham.dart';
+import 'judul_pelajaran.dart';
 import 'latihan.dart';
-import 'pembuka.dart';
+import 'pengantar.dart';
 import 'penjelasan.dart';
 import 'ringkasan.dart';
 import 'selesai.dart';
 import 'tahap_selesai.dart';
 
-/// Menjalankan satu sesi: halaman awal, penjelasan, dan cek paham setiap
-/// pelajarannya, lalu ringkasan, latihan, ayat, dan hasilnya. Penutup tahap langsung
+/// Menjalankan satu sesi: halaman judul, penjelasan singkat, penjelasan, dan cek
+/// paham setiap pelajarannya, lalu ringkasan, latihan, ayat, dan hasilnya. Penutup tahap langsung
 /// ke latihannya.
 class LayarSesi extends StatefulWidget {
   const LayarSesi(
@@ -72,8 +73,15 @@ sealed class _Bagian {
   const _Bagian();
 }
 
-class _Pembuka extends _Bagian {
-  const _Pembuka(this.pelajaran, this.posisi);
+class _Judul extends _Bagian {
+  const _Judul(this.pelajaran, this.posisi);
+
+  final Pelajaran pelajaran;
+  final Posisi posisi;
+}
+
+class _Pengantar extends _Bagian {
+  const _Pengantar(this.pelajaran, this.posisi);
 
   final Pelajaran pelajaran;
   final Posisi posisi;
@@ -114,7 +122,8 @@ class _Selesai extends _Bagian {
 class _LayarSesiState extends State<LayarSesi> {
   late final List<_Bagian> _bagian = [
     for (final (i, p) in widget.sesi.pelajaran.indexed) ...[
-      _Pembuka(p, widget.sesi.posisi[i]),
+      _Judul(p, widget.sesi.posisi[i]),
+      _Pengantar(p, widget.sesi.posisi[i]),
       _Penjelasan(p),
       _Cek(p),
     ],
@@ -135,8 +144,8 @@ class _LayarSesiState extends State<LayarSesi> {
     if (sesi.sudahSelesai(kemajuan)) return 0;
     final ke = _bagian.indexWhere(
       (b) => switch (b) {
-        _Pembuka(:final pelajaran) => !kemajuan.sudahLulus(pelajaran.id),
-        _Penjelasan() || _Cek() => false,
+        _Judul(:final pelajaran) => !kemajuan.sudahLulus(pelajaran.id),
+        _Pengantar() || _Penjelasan() || _Cek() => false,
         _Ringkasan() || _Latihan() || _Ayat() || _Selesai() => true,
       },
     );
@@ -149,14 +158,14 @@ class _LayarSesiState extends State<LayarSesi> {
 
   /// Tulisan tombol yang membuka bagian sesudah ini.
   String get _namaLanjut => switch (_bagian.elementAtOrNull(_ke + 1)) {
-    _Pembuka(:final pelajaran) => switch (pelajaran.sebutan) {
+    _Judul(:final pelajaran) => switch (pelajaran.sebutan) {
       final sebutan? => 'Lanjut ke $sebutan',
       null => 'Lanjut',
     },
     _Ringkasan() => 'Lihat ringkasan',
     _Latihan() => 'Mulai latihan',
     _Selesai() => 'Selesai',
-    _Penjelasan() || _Cek() || _Ayat() || null => 'Lanjut',
+    _Pengantar() || _Penjelasan() || _Cek() || _Ayat() || null => 'Lanjut',
   };
 
   @override
@@ -169,7 +178,7 @@ class _LayarSesiState extends State<LayarSesi> {
   @override
   Widget build(BuildContext context) {
     final LayarSesi(:sesi, :kemajuan, :tanda, :keluar) = widget;
-    // Halaman awal dan latihan punya hitungannya sendiri, dan hasil bukan
+    // Halaman judul, penjelasan singkat, dan latihan punya hitungannya sendiri, dan hasil bukan
     // bagian belajar.
     bool dihitung(_Bagian b) =>
         b is _Penjelasan || b is _Cek || b is _Ringkasan;
@@ -180,7 +189,13 @@ class _LayarSesiState extends State<LayarSesi> {
     return KeyedSubtree(
       key: ValueKey(_ke),
       child: switch (_bagian[_ke]) {
-        _Pembuka(:final pelajaran, :final posisi) => LayarPembuka(
+        _Judul(:final pelajaran, :final posisi) => LayarJudul(
+          pelajaran,
+          posisi: posisi,
+          keluar: keluar,
+          masuk: _lanjut,
+        ),
+        _Pengantar(:final pelajaran, :final posisi) => LayarPengantar(
           pelajaran,
           posisi: posisi,
           kemajuan: kemajuan,

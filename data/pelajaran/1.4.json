@@ -2,8 +2,12 @@
   "format": 1,
   "id": "1.4",
   "judul": "Kata yang menamai",
-  "tujuan": "Mengartikan lima kata yang menamai, termasuk sifat.",
-  "inti": "Orang, benda, tempat, dan sifat punya kata yang menamainya.",
+  "gambaran": "Sebagian kata menamai orang, benda, atau tempat. Di sini kamu belajar mengartikan lima di antaranya.",
+  "poin": [
+    "Nama orang, benda, dan tempat",
+    "Sifat yang juga termasuk",
+    "Nama untuk yang tak terlihat"
+  ],
   "warna": "netral",
   "langkah": [
     {

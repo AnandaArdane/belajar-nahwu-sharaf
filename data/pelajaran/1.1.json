@@ -2,8 +2,12 @@
   "format": 1,
   "id": "1.1",
   "judul": "Kata Arab yang sudah kamu kenal",
-  "tujuan": "Mengartikan 5 kata al-Quran yang mirip bahasa Indonesia.",
-  "inti": "Banyak kata al-Quran sudah hidup di bahasa Indonesia.",
+  "gambaran": "Banyak kata al-Quran sudah hidup di bahasa Indonesia. Kita mulai dari lima kata yang bunyinya akrab di telinga.",
+  "poin": [
+    "Satu kata yang bunyinya sama",
+    "Tiga kata lain yang akrab",
+    "Kata yang artinya bergeser"
+  ],
   "warna": "netral",
   "langkah": [
     {

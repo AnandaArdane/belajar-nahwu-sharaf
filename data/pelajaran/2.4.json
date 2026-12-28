@@ -2,8 +2,12 @@
   "format": 1,
   "id": "2.4",
   "judul": "Sesuatu dan yang itu",
-  "tujuan": "Membedakan isim yang belum dan yang sudah tertentu.",
-  "inti": "Nakirah belum tertentu, sedangkan ma'rifah sudah tertentu.",
+  "gambaran": "Isim bisa belum tertentu, misalnya seorang rasul, atau sudah tertentu, misalnya rasul itu. Keduanya punya nama.",
+  "poin": [
+    "Arti nakirah dan ma'rifah",
+    "Kata yang disebut dua kali",
+    "Nama diri yang sudah tertentu"
+  ],
   "warna": "isim",
   "langkah": [
     {
