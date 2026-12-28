@@ -123,7 +123,7 @@ void main() {
     });
 
     testWidgets('soal', (tester) async {
-      Future<SoalLatihan> soal(String berkas, String id) async {
+      Future<SoalLatihan> soal(String berkas, String id, String materi) async {
         final latihan = await tester.runAsync(
           () async =>
               bacaLatihan(bacaJson(berkas), await Pemuat(rootBundle).materi),
@@ -131,13 +131,26 @@ void main() {
         return soalLatihan(
           'uji',
           latihan!,
+          materi: materi,
         ).firstWhere((s) => s.id == idUlangSoal('uji', id));
       }
 
       const desain = 'test/data/latihan';
-      final arti = await soal('$desain/penutup-desain.json', 'tutup-4');
-      final tanda = await soal('data/pelajaran/2.3.json', 'ketuk-1');
-      final buru = await soal('$desain/buru-isim-desain.json', 'buru-1');
+      final arti = await soal(
+        '$desain/penutup-desain.json',
+        'tutup-4',
+        'Dua kata yang berpasangan',
+      );
+      final tanda = await soal(
+        'data/pelajaran/2.3.json',
+        'ketuk-1',
+        'Tanda isim',
+      );
+      final buru = await soal(
+        '$desain/buru-isim-desain.json',
+        'buru-1',
+        'Tanda isim',
+      );
       SoalLatihan lain(int i) =>
           SoalLatihan('lain-$i', _LatihanUji(['lain-$i']), 0);
 
@@ -338,6 +351,11 @@ void main() {
         dipelajari.add(sesi.idLatihan);
         final soal = isi.putaran.susun(kemajuan);
         expect(soal, hasLength(BahanPutaran.jumlah));
+        // Nama materinya tidak menyebut jawaban soal 2.2 dan 2.3.
+        for (final s in soal) {
+          expect(s.materi, isIn([for (final x in isi.jalur.sesi) x.materi]));
+          expect(s.materi, isNot(contains('tanwin')));
+        }
         // Di 1.1 baru ada satu soal yang jenisnya lain, jadi belum bisa
         // diselingi.
         final awal = sesi == isi.jalur.sesi.first;

@@ -13,6 +13,7 @@ class LayarLatihan extends StatefulWidget {
   const LayarLatihan(
     this.latihan, {
     super.key,
+    this.materi,
     required this.keluar,
     required this.selesai,
     this.dijawab,
@@ -24,6 +25,10 @@ class LayarLatihan extends StatefulWidget {
   }) : assert(latihan.length > 0);
 
   final List<Latihan> latihan;
+
+  /// Materi semua soalnya. Yang dipakai lebih dulu [Latihan.materiSoal].
+  final String? materi;
+
   final VoidCallback keluar;
 
   /// Dipanggil setelah soal terakhir, dengan id soal yang pernah keliru. Kata
@@ -162,6 +167,7 @@ class _LayarLatihanState extends State<LayarLatihan> {
         child: Column(
           children: [
             KepalaLatihan(
+              materi: _latihan.materiSoal(soal) ?? widget.materi,
               nama: nama,
               maju: maju,
               dari: dari,

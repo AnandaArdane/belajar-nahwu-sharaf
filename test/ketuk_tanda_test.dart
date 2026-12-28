@@ -130,7 +130,7 @@ void main() {
         tester,
         latihan,
         kepala: KepalaPelajaran(
-          nama: 'Belajar',
+          materi: 'Tanda isim: tanwin',
           bagian: (ke: 4, dari: 5),
           keluar: () {},
           pintasan: 'Lewati',

@@ -334,6 +334,7 @@ class Pelajaran {
   const Pelajaran({
     required this.id,
     required this.judul,
+    String? pendek,
     this.sebutan,
     required this.gambaran,
     required this.poin,
@@ -342,13 +343,14 @@ class Pelajaran {
     required this.cek,
     this.kataPilihan,
     this.ringkasan,
-  });
+  }) : pendek = pendek ?? judul;
 
   factory Pelajaran.baca(Json json, Materi materi) {
     periksaFormat(json, 'Pelajaran ${json['id']}');
     return Pelajaran(
       id: json['id'],
       judul: json['judul'],
+      pendek: json['pendek'],
       sebutan: json['sebutan'],
       gambaran: json['gambaran'],
       poin: [...json['poin']],
@@ -375,6 +377,10 @@ class Pelajaran {
 
   final String id;
   final String judul;
+
+  /// Judul yang tetap terlihat selama belajar. Sama dengan [judul] kalau
+  /// judulnya sudah pendek.
+  final String pendek;
 
   /// Nama pendek di tombol yang membuka pelajaran ini, misalnya "tanwin".
   final String? sebutan;

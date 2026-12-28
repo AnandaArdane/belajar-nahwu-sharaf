@@ -220,6 +220,7 @@ class _LayarSesiState extends State<LayarSesi> {
         ),
         _Ringkasan(:final isi) => LayarRingkasan(
           isi,
+          materi: sesi.materi,
           warna: sesi.pelajaran.last.warna,
           bagian: letak,
           keluar: keluar,
@@ -229,6 +230,8 @@ class _LayarSesiState extends State<LayarSesi> {
         ),
         _Latihan() => LayarLatihan(
           sesi.latihan,
+          // Judul penutup sudah ada di layarnya.
+          materi: sesi is Penutup ? null : sesi.materi,
           tandai: Penanda(
             tanda,
             sesi is Penutup

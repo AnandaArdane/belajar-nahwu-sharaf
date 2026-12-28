@@ -1,7 +1,7 @@
 import 'package:flutter/widgets.dart';
 
-import '../gaya/huruf.dart';
 import '../gaya/warna.dart';
+import 'label_materi.dart';
 import 'tombol.dart';
 
 /// Letak layar di dalam satu sesi belajar, misalnya bagian 1 dari 5.
@@ -11,14 +11,15 @@ typedef LetakBagian = ({int ke, int dari});
 class KepalaPelajaran extends StatelessWidget {
   const KepalaPelajaran({
     super.key,
-    required this.nama,
+    required this.materi,
     required this.bagian,
     required this.keluar,
     required this.pintasan,
     required this.ketukPintasan,
   });
 
-  final String nama;
+  /// Nama materinya, misalnya "Tanda isim: tanwin".
+  final String materi;
   final LetakBagian bagian;
   final VoidCallback keluar;
   final String pintasan;
@@ -35,19 +36,7 @@ class KepalaPelajaran extends StatelessWidget {
           spacing: 8,
           children: [
             TombolSilang(nama: 'Keluar dari pelajaran', ketuk: keluar),
-            Text(
-              nama,
-              style: Huruf.keterangan.copyWith(
-                color: Warna.ungu,
-                fontWeight: FontWeight.w600,
-              ),
-            ),
-            Expanded(
-              child: Padding(
-                padding: const EdgeInsets.only(left: 4),
-                child: _Kemajuan(bagian),
-              ),
-            ),
+            Expanded(child: LabelMateri(materi, kemajuan: _Kemajuan(bagian))),
             TombolTeks(pintasan, ketuk: ketukPintasan),
           ],
         ),

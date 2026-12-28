@@ -16,6 +16,7 @@ export const BATAS = {
   jalur: 40, // 2 baris di jalur belajar
   gambaran: 125, // 3 baris di penjelasan singkat
   poin: 35, // 1 baris
+  pendek: 25, // 1 baris di atas garis kemajuan
   penutup: 31, // sesudah “Penutup: ” di jalur belajar
   sebutan: 16, // sesudah “Lanjut ke” di tombol
 };

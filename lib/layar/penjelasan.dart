@@ -44,7 +44,7 @@ class _LayarPenjelasanState extends State<LayarPenjelasan> {
         child: Column(
           children: [
             KepalaPelajaran(
-              nama: 'Belajar',
+              materi: widget.pelajaran.pendek,
               bagian: widget.bagian,
               keluar: widget.keluar,
               pintasan: 'Langsung cek',

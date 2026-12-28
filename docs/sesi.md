@@ -37,6 +37,15 @@ Setiap pelajaran diawali dua halaman: judul besar dengan tombol Masuk, lalu penj
 
 `test/judul_pelajaran_test.dart` membandingkan delapan papan desainnya.
 
+## Nama materi
+
+Nama materi tetap terlihat di atas garis kemajuan selama penjelasan, cek paham, ringkasan, dan latihan (`lib/komponen/label_materi.dart`). Dipilih Nan pada 28 Desember 2026.
+
+- Penjelasan dan cek paham memakai `pendek` di berkas pelajaran, atau `judul` kalau judulnya paling panjang 25 huruf.
+- Ringkasan dan latihan memakai nama sesinya. Untuk sesi berisi beberapa pelajaran, namanya `pendek` di `jalur.json`, misalnya "Tanda isim" untuk 2.2 dan 2.3. Nama itu tidak boleh menyebut jawaban soalnya, seperti "tanwin".
+- Di putaran latihan, namanya berganti mengikuti asal setiap soal. Soal dari penutup memakai "Penutup Tahap 1".
+- Penutup tahap dan ulangan harian belum memakainya, karena belum digambar di desain.
+
 Sesi yang diulang tidak menyalakan kata baru, jadi judul hasilnya "Sesi hari ini selesai". Bagian "Diulang besok" berisi semua yang dijadwalkan besok: soal yang keliru menurut yang dilatih, misalnya "Tanda ال", lalu kosakatanya di satu baris. Bagian ini tidak tampil kalau besok tidak ada ulangan.
 
 `test/sesi_test.dart` memainkan 2.2 dan 2.3 dari Beranda sampai selesai, dan mencocokkan setiap layar yang belum dijawab dengan papan desainnya.

@@ -120,7 +120,14 @@ void main() {
         await tombol('Mulai belajar');
         for (final langkah in p.langkah) {
           expect(find.byType(LayarPenjelasan), findsOneWidget);
-          expect(find.text(langkah.judul), findsOneWidget);
+          // Bisa sama dengan nama materi di atasnya.
+          expect(
+            find.descendant(
+              of: find.byType(SingleChildScrollView),
+              matching: find.text(langkah.judul),
+            ),
+            findsOneWidget,
+          );
           await ketuk(find.byType(Tombol).last);
         }
         expect(find.byType(LayarCekPaham), findsOneWidget);

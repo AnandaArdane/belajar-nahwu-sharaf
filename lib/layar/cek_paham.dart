@@ -96,7 +96,7 @@ class _LayarCekPahamState extends State<LayarCekPaham> {
         child: Column(
           children: [
             KepalaPelajaran(
-              nama: 'Belajar',
+              materi: widget.pelajaran.pendek,
               bagian: widget.bagian,
               keluar: widget.keluar,
               pintasan: 'Baca lagi',

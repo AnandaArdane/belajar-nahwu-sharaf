@@ -307,6 +307,19 @@ test('jalur belajar dicocokkan dengan kurikulum dan berkas pelajaran', () => {
   assert.match(ubah((t) => { t.length = 1; }), /pelajaran 2\.2 tidak ada di jalur/);
   assert.match(ubah((_, p) => { p['2.3.json'].latihan = []; }), /2\.3 menutup sesi/);
   assert.match(ubah((_, p) => { p['2.2.json'].latihan = p['2.3.json'].latihan; }), /latihan 2\.2 tidak akan tampil/);
+  assert.match(ubah((t) => { delete t[1].sesi[1].pendek; }), /pendek: belum ada/);
+  assert.match(ubah((t) => { t[1].sesi[1].pendek = 'x'.repeat(26); }), /pendek/);
+});
+
+test('judul panjang perlu nama pendek', () => {
+  const periksa = (id, f) => {
+    const p = salin(pelajaran[`${id}.json`]);
+    f(p);
+    return periksaPelajaran(p, r).join('\n');
+  };
+  assert.equal(periksa('1.1', () => {}), '');
+  assert.match(periksa('1.1', (p) => { delete p.pendek; }), /pendek/);
+  assert.equal(periksa('1.4', (p) => { delete p.pendek; }), '');
 });
 
 test('pilihan latihan dicocokkan dengan latihan di pelajaran', () => {
