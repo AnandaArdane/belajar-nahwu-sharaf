@@ -13,7 +13,7 @@
     {
       "judul": "Kata kecil penghubung",
       "isi": "Kata kecil baru jelas artinya bersama kata lain. فِى berarti di, jadi فِى ٱلْأَرْضِ berarti “di bumi”.",
-      "visual": {"jenis": "kata", "kata": {"lokasi": "2:30:7-8", "teks": "فِى ٱلْأَرْضِ", "bagian": ["فِى", " ٱلْأَرْضِ"], "tandai": [0]}}
+      "visual": {"jenis": "kata", "kata": {"lokasi": "2:30:7-8", "teks": "فِى ٱلْأَرْضِ", "dari": ["fi"], "bagian": ["فِى", " ٱلْأَرْضِ"], "tandai": [0]}}
     },
     {
       "judul": "Tiga kata kecil lagi",
@@ -21,12 +21,12 @@
       "visual": {
         "jenis": "daftar",
         "baris": [
-          {"label": "dari jin", "kata": {"lokasi": "114:6:1-2", "teks": "مِنَ ٱلْجِنَّةِ", "bagian": ["مِنَ", " ٱلْجِنَّةِ"], "tandai": [0]}},
+          {"label": "dari jin", "kata": {"lokasi": "114:6:1-2", "teks": "مِنَ ٱلْجِنَّةِ", "dari": ["jinnah"], "bagian": ["مِنَ", " ٱلْجِنَّةِ"], "tandai": [0]}},
           {
             "label": "kepada Fir’aun",
-            "kata": {"lokasi": "73:15:9-10", "teks": "إِلَىٰ فِرْعَوْنَ", "bagian": ["إِلَىٰ", " فِرْعَوْنَ"], "tandai": [0]}
+            "kata": {"lokasi": "73:15:9-10", "teks": "إِلَىٰ فِرْعَوْنَ", "dari": ["ila", "firawn"], "bagian": ["إِلَىٰ", " فِرْعَوْنَ"], "tandai": [0]}
           },
-          {"label": "tidak mau beriman", "kata": {"lokasi": "84:20:3-4", "teks": "لَا يُؤْمِنُونَ", "bagian": ["لَا", " يُؤْمِنُونَ"], "tandai": [0]}}
+          {"label": "tidak mau beriman", "kata": {"lokasi": "84:20:3-4", "teks": "لَا يُؤْمِنُونَ", "dari": ["la"], "bagian": ["لَا", " يُؤْمِنُونَ"], "tandai": [0]}}
         ]
       }
     },
@@ -36,10 +36,10 @@
       "visual": {
         "jenis": "banding",
         "baris": [
-          {"label": "ke kapal", "kata": {"lokasi": "37:140:3-4", "teks": "إِلَى ٱلْفُلْكِ", "bagian": ["إِلَى", " ٱلْفُلْكِ"], "tandai": [0]}},
+          {"label": "ke kapal", "kata": {"lokasi": "37:140:3-4", "teks": "إِلَى ٱلْفُلْكِ", "dari": ["ila"], "bagian": ["إِلَى", " ٱلْفُلْكِ"], "tandai": [0]}},
           {
             "label": "kepada Fir’aun",
-            "kata": {"lokasi": "73:15:9-10", "teks": "إِلَىٰ فِرْعَوْنَ", "bagian": ["إِلَىٰ", " فِرْعَوْنَ"], "tandai": [0]}
+            "kata": {"lokasi": "73:15:9-10", "teks": "إِلَىٰ فِرْعَوْنَ", "dari": ["ila", "firawn"], "bagian": ["إِلَىٰ", " فِرْعَوْنَ"], "tandai": [0]}
           }
         ]
       }

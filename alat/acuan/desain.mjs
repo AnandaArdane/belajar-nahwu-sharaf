@@ -12,8 +12,8 @@ export const TINGGI = 844;
 // Halaman kanvas yang bukan acuan, lihat CLAUDE.md. Halaman baru otomatis ikut menjadi acuan.
 const BUKAN_ACUAN = ['huruf', 'tanda', 'lama', 'pembuka', 'pengantar'];
 // Pilihan yang tidak dipakai. Papannya sehalaman dengan yang dipilih: JudulBesar dan JudulRingkas untuk
-// halaman awal pelajaran, dan TandaB untuk font tanda baca al-Quran.
-const PAPAN_BUKAN_ACUAN = /^(SatuBesar|Tanda(Kini|A|C)$)/;
+// halaman awal pelajaran, TandaB untuk font tanda baca al-Quran, dan BaruA serta BaruJelas untuk kata baru.
+const PAPAN_BUKAN_ACUAN = /^(SatuBesar|Tanda(Kini|A|C)$|Baru(Kini|B|C))/;
 
 export function bacaKanvas(folder = SUMBER) {
   return JSON.parse(readFileSync(join(folder, 'canvas.json'), 'utf8'));

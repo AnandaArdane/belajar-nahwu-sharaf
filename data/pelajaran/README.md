@@ -64,6 +64,7 @@ Yang tetap perlu dibaca manusia: kebenaran penjelasan kaidah, `rujukan`, dan art
 
 - `lokasi` adalah `surah:ayat:kata`, atau `surah:ayat:kata-kata` untuk frasa. `teks` disalin dari `data/olahan/kata.tsv`, bukan diketik, karena urutan harakatnya harus sama.
 - `kosakata` adalah id di [`data/kosakata`](../kosakata/README.md). Tulisan, arti, dan letaknya diambil dari sana.
+- `dari` hanya untuk kata dengan `lokasi`, di `langkah.visual` dan `ringkasan.baris`: daftar id kosakata yang membentuknya, misalnya `["nas"]` untuk ٱلنَّاسِ. Kalau salah satunya baru diajarkan di pelajaran itu, katanya diberi label “Baru”. Wajib diisi kalau pemeriksa menemukan kosakata baru di dalamnya. Isi `[]` kalau yang ditemukan bukan kosakata baru, misalnya رَبُّنَا di 1.8, yang sudah diajarkan utuh di 1.7.
 - `bagian` memotong tulisannya, dan `tandai` menyebut nomor bagian yang diwarnai, mulai dari 0.
 - `ayat` di latihan ditulis per kata: `{ "lokasi": "1:2", "kata": [...] }`. Tanda waqaf ikut di kata sebelumnya, dipisah spasi.
 

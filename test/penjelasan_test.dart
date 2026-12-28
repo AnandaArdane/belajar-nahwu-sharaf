@@ -73,7 +73,12 @@ void main() {
     ]) {
       testWidgets(papan.first, (tester) async {
         final pelajaran = sumber.endsWith('.json')
-            ? Pelajaran.baca(bacaJson(sumber), materiUji())
+            // Papan 1.1 digambar sebelum ada label "Baru", jadi dibaca sebagai
+            // pelajaran sesudahnya. Labelnya diuji di label_baru_test.dart.
+            ? Pelajaran.baca({
+                ...bacaJson(sumber),
+                if (sumber.endsWith('/1.1.json')) 'id': '1.2',
+              }, materiUji())
             : (await tester.runAsync(() => pemuat.pelajaran(sumber)))!;
         await pasang(tester, pelajaran, bagian: bagian);
         for (final (i, nama) in papan.indexed) {

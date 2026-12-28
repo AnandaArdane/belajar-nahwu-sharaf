@@ -8,6 +8,7 @@ import '../komponen/kalimat.dart';
 import '../komponen/kartu.dart';
 import '../komponen/kartu_visual.dart';
 import '../komponen/kepala_pelajaran.dart';
+import '../komponen/label_baru.dart';
 import '../komponen/teks_arab.dart';
 import '../komponen/tombol.dart';
 
@@ -115,20 +116,40 @@ class _Tanda extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return PanelKartu(
+    final baru = baris.kata.baru;
+    return DenganLabelBaru(
+      baru: baru,
       jenis: jenis,
-      tinggi: 150,
-      jarak: const EdgeInsets.symmetric(horizontal: 6),
-      child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          KataKartu(baris.kata, jenis: jenis, ukuran: 44),
-          Text(
-            baris.teks,
-            textAlign: TextAlign.center,
-            style: Huruf.keterangan.copyWith(fontWeight: FontWeight.w600),
-          ),
-        ],
+      tepi: 8,
+      child: PanelKartu(
+        jenis: jenis,
+        // Yang berlabel lebih rapat, supaya labelnya tidak menyentuh harakat.
+        tinggi: baru ? 156 : 150,
+        jarak: EdgeInsets.fromLTRB(
+          6,
+          baru ? MediaQuery.textScalerOf(context).scale(18) + 6 : 0,
+          6,
+          0,
+        ),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            KataKartu(
+              baris.kata,
+              jenis: jenis,
+              ukuran: 44,
+              tinggi: baru ? 1.5 : 1.75,
+            ),
+            Text(
+              baris.teks,
+              textAlign: TextAlign.center,
+              style: Huruf.keterangan.copyWith(
+                fontWeight: FontWeight.w600,
+                height: baru ? 1.3 : null,
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }

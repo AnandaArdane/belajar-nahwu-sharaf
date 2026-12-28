@@ -84,9 +84,11 @@ class KataArab {
     required this.surah,
     required this.ayat,
     this.arti,
+    this.baru = false,
   });
 
-  factory KataArab.baca(Json json, Materi materi) {
+  /// [pelajaran] diisi kalau kata barunya perlu ditandai, lihat [baru].
+  factory KataArab.baca(Json json, Materi materi, {String? pelajaran}) {
     final kosakata = switch (json['kosakata']) {
       final String id => materi.kosakata(id),
       _ => null,
@@ -103,6 +105,12 @@ class KataArab {
       surah: materi.surah(surah),
       ayat: ayat,
       arti: arti?.map((a) => a['arti']).join(', '),
+      baru:
+          pelajaran != null &&
+          [
+            ?json['kosakata'],
+            ...?json['dari'],
+          ].any((id) => materi.kosakata(id)['pelajaran'] == pelajaran),
     );
   }
 
@@ -116,6 +124,9 @@ class KataArab {
   /// Hanya ada kalau katanya dari kosakata.
   final String? arti;
 
+  /// Kosakatanya baru diajarkan di pelajaran yang sedang dibuka.
+  final bool baru;
+
   String get teks => bagian.join();
 }
 
@@ -126,28 +137,35 @@ sealed class Visual {
 
   KataArab get kataPertama;
 
-  factory Visual.baca(Json json, Materi materi) {
+  factory Visual.baca(Json json, Materi materi, {String? pelajaran}) {
     final baca =
         _visual[json['jenis']] ??
         (throw FormatException('Visual ${json['jenis']} belum terdaftar'));
-    return baca(json, materi);
+    return baca(json, materi, pelajaran);
   }
 }
 
-final _visual = <String, Visual Function(Json, Materi)>{
-  'kata': (json, materi) => VisualKata(KataArab.baca(json['kata'], materi)),
-  'daftar': (json, materi) => VisualDaftar(_bacaBaris(json['baris'], materi)),
-  'banding': (json, materi) => VisualBanding(_bacaBaris(json['baris'], materi)),
-  'geser': (json, materi) => VisualGeser(KataArab.baca(json['kata'], materi), [
-    for (final b in json['baris']) (label: b['label'], teks: b['teks']),
-  ]),
+final _visual = <String, Visual Function(Json, Materi, String?)>{
+  'kata': (json, materi, pelajaran) =>
+      VisualKata(KataArab.baca(json['kata'], materi, pelajaran: pelajaran)),
+  'daftar': (json, materi, pelajaran) =>
+      VisualDaftar(_bacaBaris(json['baris'], materi, pelajaran: pelajaran)),
+  'banding': (json, materi, pelajaran) =>
+      VisualBanding(_bacaBaris(json['baris'], materi, pelajaran: pelajaran)),
+  'geser': (json, materi, pelajaran) => VisualGeser(
+    KataArab.baca(json['kata'], materi, pelajaran: pelajaran),
+    [for (final b in json['baris']) (label: b['label'], teks: b['teks'])],
+  ),
 };
 
 typedef BarisKata = ({String? label, KataArab kata});
 
-List<BarisKata> _bacaBaris(List baris, Materi materi) => [
+List<BarisKata> _bacaBaris(List baris, Materi materi, {String? pelajaran}) => [
   for (final b in baris)
-    (label: b['label'], kata: KataArab.baca(b['kata'], materi)),
+    (
+      label: b['label'],
+      kata: KataArab.baca(b['kata'], materi, pelajaran: pelajaran),
+    ),
 ];
 
 /// Satu kata besar.
@@ -299,13 +317,15 @@ class Ringkasan {
     Materi materi, {
     required String pelajaran,
   }) {
-    BarisRingkasan baris(Json b) =>
-        (kata: KataArab.baca(b['kata'], materi), teks: b['teks']);
+    BarisRingkasan baris(Json b, {String? pelajaran}) => (
+      kata: KataArab.baca(b['kata'], materi, pelajaran: pelajaran),
+      teks: b['teks'],
+    );
     List<PotonganKalimat> kalimat(String teks) =>
         bacaKalimat(teks, materi, pelajaran: pelajaran);
     return Ringkasan(
       judul: json['judul'],
-      baris: [for (final b in json['baris']) baris(b)],
+      baris: [for (final b in json['baris']) baris(b, pelajaran: pelajaran)],
       isi: kalimat(json['isi']),
       selain: switch (json['selain']) {
         final Json b => baris(b),
@@ -322,7 +342,8 @@ class Ringkasan {
   final List<BarisRingkasan> baris;
   final List<PotonganKalimat> isi;
 
-  /// Contoh yang tidak mengikuti [baris].
+  /// Contoh yang tidak mengikuti [baris]. Kata barunya tidak ditandai, karena
+  /// labelnya di sini belum ada desainnya.
   final BarisRingkasan? selain;
 
   /// Yang baru diajarkan nanti. Kosong kalau tidak ada.
@@ -364,7 +385,7 @@ class Pelajaran {
           Langkah(
             judul: l['judul'],
             isi: bacaKalimat(l['isi'], materi, pelajaran: json['id']),
-            visual: Visual.baca(l['visual'], materi),
+            visual: Visual.baca(l['visual'], materi, pelajaran: json['id']),
           ),
       ],
       cek: CekPaham.baca(json['cek'], materi),

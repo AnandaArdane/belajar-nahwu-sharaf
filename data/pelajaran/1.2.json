@@ -41,7 +41,7 @@
         "jenis": "daftar",
         "baris": [
           {"label": "sukun, mati", "kata": {"kosakata": "min", "bagian": ["مِ", "نْ"], "tandai": [1]}},
-          {"label": "tasydid, dobel", "kata": {"lokasi": "2:8:2", "teks": "ٱلنَّاسِ", "bagian": ["ٱل", "نَّ", "اسِ"], "tandai": [1]}},
+          {"label": "tasydid, dobel", "kata": {"lokasi": "2:8:2", "teks": "ٱلنَّاسِ", "dari": ["nas"], "bagian": ["ٱل", "نَّ", "اسِ"], "tandai": [1]}},
           {"label": "tanwin, akhir -un", "kata": {"lokasi": "50:37:8", "teks": "قَلْبٌ", "bagian": ["قَلْ", "بٌ"], "tandai": [1]}}
         ]
       }

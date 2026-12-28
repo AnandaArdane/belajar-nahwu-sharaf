@@ -13,7 +13,7 @@
     {
       "judul": "Kalimat tanpa “adalah”",
       "isi": "Bahasa Arab bisa menyusun kalimat dari dua bagian saja. ٱللَّهُ رَبُّنَا berarti “Allah adalah Tuhan kami”.",
-      "visual": {"jenis": "kata", "kata": {"lokasi": "42:15:19-20", "teks": "ٱللَّهُ رَبُّنَا", "bagian": ["ٱللَّهُ", " رَبُّنَا"], "tandai": [1]}}
+      "visual": {"jenis": "kata", "kata": {"lokasi": "42:15:19-20", "teks": "ٱللَّهُ رَبُّنَا", "dari": ["rabbuna"], "bagian": ["ٱللَّهُ", " رَبُّنَا"], "tandai": [1]}}
     },
     {
       "judul": "Yang dibicarakan, lalu beritanya",
@@ -22,7 +22,7 @@
         "jenis": "banding",
         "baris": [
           {"label": "yang dibicarakan: Allah", "kata": {"lokasi": "42:15:19", "teks": "ٱللَّهُ"}},
-          {"label": "beritanya: Tuhan kami", "kata": {"lokasi": "42:15:20", "teks": "رَبُّنَا"}}
+          {"label": "beritanya: Tuhan kami", "kata": {"lokasi": "42:15:20", "teks": "رَبُّنَا", "dari": ["rabbuna"]}}
         ]
       }
     },
@@ -32,8 +32,8 @@
       "visual": {
         "jenis": "daftar",
         "baris": [
-          {"label": "hartamu", "kata": {"lokasi": "8:28:3", "teks": "أَمْوَٰلُكُمْ"}},
-          {"label": "dan anak-anakmu", "kata": {"lokasi": "8:28:4", "teks": "وَأَوْلَـٰدُكُمْ"}},
+          {"label": "hartamu", "kata": {"lokasi": "8:28:3", "teks": "أَمْوَٰلُكُمْ", "dari": ["amwal"]}},
+          {"label": "dan anak-anakmu", "kata": {"lokasi": "8:28:4", "teks": "وَأَوْلَـٰدُكُمْ", "dari": ["awlad"]}},
           {"label": "beritanya: cobaan", "kata": {"lokasi": "8:28:5", "teks": "فِتْنَةٌ"}}
         ]
       }

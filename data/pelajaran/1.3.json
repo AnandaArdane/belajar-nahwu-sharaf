@@ -13,7 +13,7 @@
     {
       "judul": "Satu tulisan, dua kata",
       "isi": "بِـ berarti dengan, dan selalu menempel pada kata sesudahnya. بِسْمِ berarti “dengan nama”.",
-      "visual": {"jenis": "kata", "kata": {"lokasi": "1:1:1", "teks": "بِسْمِ", "bagian": ["بِ", "سْمِ"], "tandai": [0]}}
+      "visual": {"jenis": "kata", "kata": {"lokasi": "1:1:1", "teks": "بِسْمِ", "dari": ["bi"], "bagian": ["بِ", "سْمِ"], "tandai": [0]}}
     },
     {
       "judul": "Tiga kata yang menempel",
@@ -21,9 +21,9 @@
       "visual": {
         "jenis": "daftar",
         "baris": [
-          {"label": "dan manusia", "kata": {"lokasi": "114:6:3", "teks": "وَٱلنَّاسِ", "bagian": ["وَ", "ٱلنَّاسِ"], "tandai": [0]}},
-          {"label": "dengan pena", "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]}},
-          {"label": "bagi Allah", "kata": {"lokasi": "1:2:2", "teks": "لِلَّهِ", "bagian": ["لِ", "لَّهِ"], "tandai": [0]}}
+          {"label": "dan manusia", "kata": {"lokasi": "114:6:3", "teks": "وَٱلنَّاسِ", "dari": ["wa"], "bagian": ["وَ", "ٱلنَّاسِ"], "tandai": [0]}},
+          {"label": "dengan pena", "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "dari": ["bi"], "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]}},
+          {"label": "bagi Allah", "kata": {"lokasi": "1:2:2", "teks": "لِلَّهِ", "dari": ["li"], "bagian": ["لِ", "لَّهِ"], "tandai": [0]}}
         ]
       }
     },
@@ -33,7 +33,7 @@
       "visual": {
         "jenis": "banding",
         "baris": [
-          {"label": "berarti dan", "kata": {"lokasi": "114:6:3", "teks": "وَٱلنَّاسِ", "bagian": ["وَ", "ٱلنَّاسِ"], "tandai": [0]}},
+          {"label": "berarti dan", "kata": {"lokasi": "114:6:3", "teks": "وَٱلنَّاسِ", "dari": ["wa"], "bagian": ["وَ", "ٱلنَّاسِ"], "tandai": [0]}},
           {"label": "bagian katanya", "kata": {"kosakata": "wajada"}}
         ]
       }
