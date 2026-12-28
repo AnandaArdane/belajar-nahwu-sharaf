@@ -1,6 +1,6 @@
 import 'kemajuan.dart';
 
-/// Letak satu pelajaran di jalur belajar, untuk halaman awalnya.
+/// Letak satu pelajaran di jalur belajar, untuk halaman judulnya.
 class Posisi {
   const Posisi({
     required this.id,
@@ -8,7 +8,6 @@ class Posisi {
     required this.namaTahap,
     required this.setahap,
     this.sebelum,
-    this.sesudah,
   });
 
   final String id;
@@ -19,22 +18,14 @@ class Posisi {
   final List<String> setahap;
 
   /// Kosong di pelajaran pertama.
-  final PelajaranSebelum? sebelum;
-
-  /// Judul pelajaran berikutnya. Kosong di pelajaran terakhir.
-  final String? sesudah;
+  final ({String id, String judul})? sebelum;
 
   /// Urutannya di dalam tahap, mulai dari 1.
   int get ke => setahap.indexOf(id) + 1;
 
-  /// [sebelum], hanya kalau memang sudah lulus.
-  ({String judul, String inti})? sudahDipelajari(Kemajuan kemajuan) =>
-      switch (sebelum) {
-        (:final id, :final judul, :final inti?) when kemajuan.sudahLulus(id) =>
-          (judul: judul, inti: inti),
-        _ => null,
-      };
+  /// Judul [sebelum], hanya kalau memang sudah lulus.
+  String? sudahDipelajari(Kemajuan kemajuan) => switch (sebelum) {
+    (:final id, :final judul) when kemajuan.sudahLulus(id) => judul,
+    _ => null,
+  };
 }
-
-/// [inti] kosong kalau berkas pelajarannya belum ada.
-typedef PelajaranSebelum = ({String id, String judul, String? inti});

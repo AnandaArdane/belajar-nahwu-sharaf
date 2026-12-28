@@ -130,6 +130,7 @@ void main() {
           ),
         );
         await tester.pumpAndSettle();
+        await tombol(tester, 'Masuk');
         await tombol(tester, 'Mulai belajar');
         await tombol(tester, 'Lanjut');
         await tombol(tester, 'Lanjut');

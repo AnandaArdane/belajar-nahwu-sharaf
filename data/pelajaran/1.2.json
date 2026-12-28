@@ -2,8 +2,12 @@
   "format": 1,
   "id": "1.2",
   "judul": "Tanda bunyi bisa mengubah arti",
-  "tujuan": "Membedakan مِنْ dan مَنْ dari tanda bunyinya.",
-  "inti": "Satu tanda bunyi saja bisa mengubah arti kata.",
+  "gambaran": "Satu tanda bunyi saja bisa mengubah arti kata. Di sini kamu mengenali tanda-tanda itu beserta namanya.",
+  "poin": [
+    "Dua kata yang beda satu tanda",
+    "Nama fathah, kasrah, dan dhammah",
+    "Nama sukun, tasydid, dan tanwin"
+  ],
   "warna": "netral",
   "langkah": [
     {

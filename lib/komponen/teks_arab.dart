@@ -47,6 +47,7 @@ class TeksArab extends StatelessWidget {
     this.tebal = FontWeight.w600,
     this.warna,
     this.huruf,
+    this.barisReadex = false,
   });
 
   final List<PotonganArab> potongan;
@@ -61,6 +62,10 @@ class TeksArab extends StatelessWidget {
   /// memuat tanda bacaan tetap memakai [HurufArab.notoSansArabic].
   final HurufArab? huruf;
 
+  /// Di sebagian papan, huruf lain duduk di garis dasar Readex Pro, jadi
+  /// barisnya sedikit lebih tinggi.
+  final bool barisReadex;
+
   @override
   Widget build(BuildContext context) {
     return Text.rich(
@@ -72,6 +77,15 @@ class TeksArab extends StatelessWidget {
         warna: warna,
         huruf: huruf,
       ),
+      strutStyle: barisReadex
+          ? StrutStyle(
+              fontFamily: HurufArab.readexPro.keluarga,
+              fontSize: ukuran,
+              fontWeight: tebal,
+              height: tinggi,
+              leadingDistribution: TextLeadingDistribution.even,
+            )
+          : null,
       textDirection: TextDirection.rtl,
       locale: const Locale('ar'),
     );

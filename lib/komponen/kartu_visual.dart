@@ -215,17 +215,24 @@ class KataKartu extends StatelessWidget {
     super.key,
     required this.jenis,
     required this.ukuran,
+    this.tinggi = 1.75,
     this.huruf,
+    this.barisReadex = false,
   });
 
   final KataArab kata;
   final JenisKartu jenis;
   final double ukuran;
+
+  /// Tinggi baris, sama dengan `line-height` di desain.
+  final double tinggi;
   final HurufArab? huruf;
+
+  /// Lihat [TeksArab.barisReadex].
+  final bool barisReadex;
 
   @override
   Widget build(BuildContext context) {
-    const tinggi = 1.75;
     final baris = ukuran * tinggi;
     return Transform.translate(
       // Tinggi baris yang pecahan dibulatkan ke atas oleh Flutter, dan ke
@@ -245,6 +252,7 @@ class KataKartu extends StatelessWidget {
           tinggi: tinggi,
           warna: jenis.tulisan,
           huruf: huruf,
+          barisReadex: barisReadex,
         ),
       ),
     );

@@ -2,8 +2,12 @@
   "format": 1,
   "id": "1.6",
   "judul": "Kata kecil penghubung",
-  "tujuan": "Mengartikan kata kecil bersama kata sesudahnya.",
-  "inti": "Kata kecil baru jelas artinya bersama kata lain.",
+  "gambaran": "Kata kecil baru jelas artinya bersama kata lain. Di sini kamu belajar empat kata, misalnya “di” dan “dari”.",
+  "poin": [
+    "Satu kata kecil di dalam ayat",
+    "Tiga kata kecil lagi",
+    "Satu kata dengan beberapa arti"
+  ],
   "warna": "netral",
   "langkah": [
     {

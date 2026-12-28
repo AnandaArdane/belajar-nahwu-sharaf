@@ -43,8 +43,9 @@ Yang tetap perlu dibaca manusia: kebenaran penjelasan kaidah, `rujukan`, dan art
 | --- | --- |
 | `id`, `judul` | Sama dengan kurikulum. Tahap dan urutannya juga dibaca dari sana |
 | `sebutan` | Boleh tidak ada. Nama pendek di tombol yang membuka pelajaran ini, misalnya “tanwin” di “Lanjut ke tanwin” |
-| `tujuan` | Satu kalimat, yang bisa dilakukan setelah pelajaran ini. Tampil di halaman awalnya |
-| `inti` | Satu kalimat, ringkasannya. Tampil di halaman awal pelajaran berikutnya |
+| `gambaran` | Penjelasan singkat, dua kalimat, paling panjang 125 huruf. Tampil di halaman setelah judul |
+| `poin` | Tiga hal yang akan dipelajari, masing-masing paling panjang 35 huruf. Tidak boleh lebih tegas dari penjelasannya |
+| `kata` | Boleh tidak ada. Kata di kartu penjelasan singkat. Kalau kosong, dipakai kata pertama di `langkah` |
 | `warna` | `netral`, `isim`, `fiil`, atau `huruf` |
 | `langkah` | Tiga penjelasan, masing-masing `judul`, `isi`, dan `visual` |
 | `cek` | Cek paham, minimal 5 soal |

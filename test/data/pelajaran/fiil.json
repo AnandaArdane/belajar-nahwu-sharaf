@@ -2,8 +2,12 @@
   "format": 1,
   "id": "3.2",
   "judul": "Tanda fi'il",
-  "tujuan": "Mengenali kata yang menceritakan perbuatan.",
-  "inti": "Fi’il menceritakan perbuatan.",
+  "gambaran": "Fi'il menceritakan perbuatan. Sebagian tandanya bisa dilihat di awal katanya.",
+  "poin": [
+    "Bentuk سَـ di awal kata",
+    "Tiga awalan lain",
+    "Kata yang mirip, tapi bukan fi'il"
+  ],
   "warna": "fiil",
   "langkah": [
     {

@@ -53,8 +53,8 @@ void main() {
                     Pelajaran(
                       id: id,
                       judul: id,
-                      tujuan: id,
-                      inti: id,
+                      gambaran: '',
+                      poin: const [],
                       warna: contoh.warna,
                       langkah: contoh.langkah,
                       cek: contoh.cek,

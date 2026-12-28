@@ -364,7 +364,7 @@
   {
    "id": "2.2",
    "tahap": 2,
-   "judul": "Tanda pertama: ال",
+   "judul": "Tanda isim: ال",
    "kaidah": "Kata yang diawali ال tambahan pasti isim: ٱلْقَلَم، ٱلْإِنسَٰن، ٱلْبَيْت.",
    "jebakan": "Pastikan ال itu tambahan. Pada أَلْقِ (lemparkanlah), alif dan lamnya bagian dari kata perbuatan.",
    "istilah_baru": [
@@ -394,7 +394,7 @@
   {
    "id": "2.3",
    "tahap": 2,
-   "judul": "Tanda kedua: tanwin",
+   "judul": "Tanda isim: tanwin",
    "kaidah": "Kata bertanwin (ـٌ ـً ـٍ) hampir selalu isim: أَحَدٌ، رَسُولًا، جُوعٍ.",
    "jebakan": "ال dan tanwin tidak pernah berkumpul pada satu kata. Isim tanpa keduanya tetap ada, seperti رَبُّكَ.",
    "istilah_baru": [],

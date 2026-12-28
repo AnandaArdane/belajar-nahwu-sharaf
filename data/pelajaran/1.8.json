@@ -2,8 +2,12 @@
   "format": 1,
   "id": "1.8",
   "judul": "Dua kata yang berpasangan",
-  "tujuan": "Mengartikan dua kata yang bersambung menjadi satu pasangan.",
-  "inti": "Dua kata bisa bersambung tanpa kata tambahan.",
+  "gambaran": "Dua kata bisa bersambung untuk menunjukkan “milik” atau “dari”. Di sini kamu belajar mengartikan keduanya.",
+  "poin": [
+    "Dua kata tanpa kata tambahan",
+    "Tiga pasangan kata",
+    "Beda pasangan dan kalimat"
+  ],
   "warna": "netral",
   "langkah": [
     {

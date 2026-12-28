@@ -71,9 +71,11 @@ export function periksaPelajaran(p, r) {
   if (!rencana) return [`pelajaran ${p.id} tidak ada di kurikulum`];
   const c = new Konteks(r, p.id);
   return jalankan(c, () => {
-    c.bidang(p, 'pelajaran', ['format', 'id', 'judul', 'tujuan', 'inti', 'warna', 'langkah', 'cek', 'latihan'], ['ringkasan', 'sebutan']);
+    c.bidang(p, 'pelajaran', ['format', 'id', 'judul', 'gambaran', 'poin', 'warna', 'langkah', 'cek', 'latihan'], ['kata', 'ringkasan', 'sebutan']);
     if (p.judul !== rencana.judul) c.catat('judul', `berbeda dari kurikulum (${rencana.judul})`);
-    for (const b of ['tujuan', 'inti']) c.teks(p[b], b, { maks: BATAS.pembuka });
+    c.teks(p.gambaran, 'gambaran', { maks: BATAS.gambaran });
+    if (c.daftar(p.poin, 'poin', 3, 3)) p.poin.forEach((b, i) => c.teks(b, `poin[${i}]`, { maks: BATAS.poin }));
+    if (p.kata !== undefined) c.kata(p.kata, 'kata');
     if (p.sebutan !== undefined) c.teks(p.sebutan, 'sebutan', { maks: BATAS.sebutan });
     if (!WARNA.includes(p.warna)) c.catat('warna', `${p.warna} tidak dikenal`);
     if (c.daftar(p.langkah, 'langkah', 3, 3)) {

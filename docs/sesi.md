@@ -7,7 +7,8 @@ Satu sesi adalah satu pelajaran atau lebih yang dikerjakan sekali jalan, lalu di
 | `data/materi/jalur.json` | Pelajaran yang menjadi satu sesi, lihat [Beranda dan jalur](beranda.md) |
 | `lib/data/sesi.dart` | `Sesi` |
 | `lib/layar/sesi.dart` | `LayarSesi` menjalankan bagiannya satu per satu dan mencatat kemajuannya |
-| `lib/layar/pembuka.dart` | `LayarPembuka`, halaman awal setiap pelajaran |
+| `lib/layar/judul_pelajaran.dart` | `LayarJudul`, halaman judul besar dengan tombol Masuk |
+| `lib/layar/pengantar.dart` | `LayarPengantar`, penjelasan singkat sebelum penjelasan pertama |
 | `lib/data/posisi.dart` | `Posisi`: letak pelajaran di tahapnya, beserta pelajaran sebelum dan sesudahnya |
 | `lib/layar/ringkasan.dart` | `LayarRingkasan`, dari bidang `ringkasan` |
 | `lib/layar/selesai.dart` | `LayarSelesai`, kata yang baru menyala |
@@ -23,13 +24,18 @@ Satu sesi adalah satu pelajaran atau lebih yang dikerjakan sekali jalan, lalu di
 
 ## Halaman awal pelajaran
 
-- Kata besarnya kata pertama di `langkah`. `tujuan` dan `inti` berasal dari berkas pelajaran, tahapnya dari `jalur.json`, dan judul pelajaran sebelum dan sesudahnya dari `kurikulum/kurikulum.json`.
-- "Sudah dipelajari" dan "Bekal untuk pelajaran ini sudah lengkap" hanya tampil kalau pelajaran sebelumnya sudah lulus dan berkasnya ada.
-- Ruas di atas berwarna kuning untuk pelajaran yang sudah lulus, bukan untuk semua yang letaknya lebih awal.
-- Halaman ini tidak masuk hitungan bagian. Penjelasan pertama tetap bagian 1 dari 5.
-- Kartu fi'il dan huruf belum digambar di desain. Katanya di atas panel terang, mengikuti aturan warna di pola layar.
+Setiap pelajaran diawali dua halaman: judul besar dengan tombol Masuk, lalu penjelasan singkat dengan tombol Mulai belajar. Setelah itu baru penjelasan pertama. Tombol tutup di keduanya kembali ke Beranda.
 
-`test/pembuka_test.dart` membandingkan tiga papan desainnya.
+- Latar halaman judul kuning untuk pelajaran `netral`, dengan tombol ungu. Pelajaran `isim` memakai latar biru dengan tombol kuning. Dipilih Nan pada 28 Desember 2026, supaya pelajaran yang belum membahas jenis kata tidak tampak seperti layar lain yang ungu.
+- Judul berukuran 56 kalau paling panjang 18 huruf, selain itu 46. Kalau kata terpanjangnya tetap tidak muat, misalnya di layar kecil, judulnya mengecil supaya tidak terpotong di tengah kata.
+- `gambaran` dan `poin` berasal dari berkas pelajaran, tahapnya dari `jalur.json`, dan judul pelajaran sebelumnya dari `kurikulum/kurikulum.json`.
+- Kata di kartunya kata pertama di `langkah`, atau `kata` di berkas pelajaran kalau diisi.
+- "Sudah dipelajari" hanya tampil kalau pelajaran sebelumnya sudah lulus dan berkasnya ada.
+- Ruas di atas penjelasan singkat berwarna kuning untuk pelajaran yang sudah lulus, bukan untuk semua yang letaknya lebih awal.
+- Kedua halaman ini tidak masuk hitungan bagian. Penjelasan pertama tetap bagian 1 dari 5.
+- Halaman judul untuk fi'il dan huruf belum digambar di desain, dan belum dipakai pelajaran mana pun. Desainnya perlu dibuat sebelum Tahap 3.
+
+`test/judul_pelajaran_test.dart` membandingkan delapan papan desainnya.
 
 Sesi yang diulang tidak menyalakan kata baru, jadi judul hasilnya "Sesi hari ini selesai". Bagian "Diulang besok" berisi semua yang dijadwalkan besok: soal yang keliru menurut yang dilatih, misalnya "Tanda ال", lalu kosakatanya di satu baris. Bagian ini tidak tampil kalau besok tidak ada ulangan.
 

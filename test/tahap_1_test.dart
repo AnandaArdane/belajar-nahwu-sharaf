@@ -12,7 +12,7 @@ import 'package:belajar_nahwu_sharaf/layar/beranda.dart';
 import 'package:belajar_nahwu_sharaf/layar/cek_paham.dart';
 import 'package:belajar_nahwu_sharaf/layar/jalur.dart';
 import 'package:belajar_nahwu_sharaf/layar/latihan.dart';
-import 'package:belajar_nahwu_sharaf/layar/pembuka.dart';
+import 'package:belajar_nahwu_sharaf/layar/judul_pelajaran.dart';
 import 'package:belajar_nahwu_sharaf/layar/penjelasan.dart';
 import 'package:belajar_nahwu_sharaf/layar/ringkasan.dart';
 import 'package:belajar_nahwu_sharaf/layar/selesai.dart';
@@ -113,8 +113,10 @@ void main() {
       }
 
       Future<void> belajar(Pelajaran p, Json json) async {
-        expect(find.byType(LayarPembuka), findsOneWidget);
-        expect(find.text(p.tujuan), findsOneWidget);
+        expect(find.byType(LayarJudul), findsOneWidget);
+        expect(find.text(p.judul), findsOneWidget);
+        await tombol('Masuk');
+        expect(find.text(p.gambaran), findsOneWidget);
         await tombol('Mulai belajar');
         for (final langkah in p.langkah) {
           expect(find.byType(LayarPenjelasan), findsOneWidget);
@@ -216,7 +218,7 @@ void main() {
       hari = hari.add(const Duration(days: 1));
       await buka();
       await tombol('Mulai sesi');
-      expect(find.text(lanjut.pelajaran.first.tujuan), findsOneWidget);
+      expect(find.text(lanjut.pelajaran.first.judul), findsOneWidget);
     });
   }
 }
