@@ -13,6 +13,7 @@
 - **Visual baru.** Daftarkan pembacanya di `_visual`, lalu tampilannya di `KartuVisual`. Kalau tampilannya belum ada, kodenya tidak bisa dibangun. Pemeriksanya didaftarkan di `VISUAL` di `alat/pelajaran/periksa.mjs`.
 - **Ukuran kata** mengikuti isi: baris yang memuat frasa lebih kecil daripada baris satu kata. Kalau tetap tidak muat, katanya mengecil atau turun ke bawah label.
 - **Font di kartu.** Kalau contoh pertama bertanwin, semua baris memakai Baloo Bhaijaan 2 seperti di desain. Selain itu dipilih `TeksArab`.
+- **Label "Baru"** (`lib/komponen/label_baru.dart`) menandai kata yang `pelajaran`-nya di `data/kosakata/` sama dengan pelajaran yang dibuka. Tampil di penjelasan dan di `baris` ringkasan, tidak di `selain`, cek paham, dan latihan. Kata yang ditulis dengan `lokasi` menyebut kosakatanya di `dari`. Dipilih Nan pada 28 Desember 2026.
 - **`bagian`** diisi [`LayarSesi`](sesi.md), karena satu sesi bisa berisi lebih dari satu pelajaran. Di desain, 2.2 dan 2.3 menjadi satu sesi lima bagian.
 
 `test/penjelasan_test.dart` membandingkan 15 papan desain, dan membuka semua pelajaran di `data/` di layar 320 × 568 dengan huruf sampai dua kali lipat. Kartu fi'il dan huruf memakai contoh di `test/data/pelajaran/` karena pelajarannya belum ada.

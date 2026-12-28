@@ -17,7 +17,7 @@
         "jenis": "daftar",
         "baris": [
           {"label": "orang: manusia", "kata": {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"}},
-          {"label": "benda: pelita", "kata": {"lokasi": "24:35:9", "teks": "مِصْبَاحٌ"}},
+          {"label": "benda: pelita", "kata": {"lokasi": "24:35:9", "teks": "مِصْبَاحٌ", "dari": ["misbah"]}},
           {"label": "tempat: bumi", "kata": {"lokasi": "2:30:8", "teks": "ٱلْأَرْضِ"}}
         ]
       }

@@ -16,8 +16,8 @@
       "visual": {
         "jenis": "banding",
         "baris": [
-          {"label": "seorang rasul", "kata": {"lokasi": "73:15:11", "teks": "رَسُولًا", "bagian": ["رَسُو", "لًا"], "tandai": [1]}},
-          {"label": "rasul itu", "kata": {"lokasi": "73:16:3", "teks": "ٱلرَّسُولَ", "bagian": ["ٱل", "رَّسُولَ"], "tandai": [0]}}
+          {"label": "seorang rasul", "kata": {"lokasi": "73:15:11", "teks": "رَسُولًا", "dari": ["rasul"], "bagian": ["رَسُو", "لًا"], "tandai": [1]}},
+          {"label": "rasul itu", "kata": {"lokasi": "73:16:3", "teks": "ٱلرَّسُولَ", "dari": ["rasul"], "bagian": ["ٱل", "رَّسُولَ"], "tandai": [0]}}
         ]
       }
     },
@@ -39,7 +39,7 @@
         "jenis": "banding",
         "baris": [
           {"label": "nama orang", "kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ", "bagian": ["مُّحَمَّ", "دٌ"], "tandai": [1]}},
-          {"label": "nama suku", "kata": {"lokasi": "106:1:2", "teks": "قُرَيْشٍ", "bagian": ["قُرَيْ", "شٍ"], "tandai": [1]}}
+          {"label": "nama suku", "kata": {"lokasi": "106:1:2", "teks": "قُرَيْشٍ", "dari": ["quraysh"], "bagian": ["قُرَيْ", "شٍ"], "tandai": [1]}}
         ]
       }
     }
@@ -112,10 +112,10 @@
   "ringkasan": {
     "judul": "Nakirah dan ma'rifah",
     "baris": [
-      {"kata": {"lokasi": "73:15:11", "teks": "رَسُولًا", "bagian": ["رَسُو", "لًا"], "tandai": [1]}, "teks": "Nakirah, berarti seorang rasul"},
-      {"kata": {"lokasi": "73:16:3", "teks": "ٱلرَّسُولَ", "bagian": ["ٱل", "رَّسُولَ"], "tandai": [0]}, "teks": "Ma'rifah, berarti rasul itu"},
+      {"kata": {"lokasi": "73:15:11", "teks": "رَسُولًا", "dari": ["rasul"], "bagian": ["رَسُو", "لًا"], "tandai": [1]}, "teks": "Nakirah, berarti seorang rasul"},
+      {"kata": {"lokasi": "73:16:3", "teks": "ٱلرَّسُولَ", "dari": ["rasul"], "bagian": ["ٱل", "رَّسُولَ"], "tandai": [0]}, "teks": "Ma'rifah, berarti rasul itu"},
       {"kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ"}, "teks": "Ma'rifah, karena nama orang"},
-      {"kata": {"lokasi": "106:1:2", "teks": "قُرَيْشٍ"}, "teks": "Ma'rifah, karena nama suku"}
+      {"kata": {"lokasi": "106:1:2", "teks": "قُرَيْشٍ", "dari": ["quraysh"]}, "teks": "Ma'rifah, karena nama suku"}
     ],
     "isi": "Isim yang diawali ال sudah tertentu. Isim yang bertanwin umumnya belum tertentu, kecuali nama diri."
   },

@@ -15,7 +15,7 @@
     {
       "judul": "Kata yang menceritakan perbuatan",
       "isi": "Sebagian kata menceritakan sesuatu yang dilakukan atau terjadi. خَلَقَ berarti menciptakan, dan إِنسَٰن berarti manusia.",
-      "visual": {"jenis": "kata", "kata": {"lokasi": "55:3:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "bagian": ["خَلَقَ", " ٱلْإِنسَـٰنَ"], "tandai": [0]}}
+      "visual": {"jenis": "kata", "kata": {"lokasi": "55:3:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "dari": ["khalaqa", "insan"], "bagian": ["خَلَقَ", " ٱلْإِنسَـٰنَ"], "tandai": [0]}}
     },
     {
       "judul": "Dua lagi, dan satu yang kamu kenal",
@@ -37,9 +37,9 @@
         "baris": [
           {
             "label": "Dia menciptakan manusia",
-            "kata": {"lokasi": "55:3:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "bagian": ["خَلَقَ", " ٱلْإِنسَـٰنَ"], "tandai": [0]}
+            "kata": {"lokasi": "55:3:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "dari": ["khalaqa", "insan"], "bagian": ["خَلَقَ", " ٱلْإِنسَـٰنَ"], "tandai": [0]}
           },
-          {"label": "Tuhanmu berfirman", "kata": {"lokasi": "2:30:2-3", "teks": "قَالَ رَبُّكَ", "bagian": ["قَالَ", " رَبُّكَ"], "tandai": [0]}}
+          {"label": "Tuhanmu berfirman", "kata": {"lokasi": "2:30:2-3", "teks": "قَالَ رَبُّكَ", "dari": ["qala", "rabbuka"], "bagian": ["قَالَ", " رَبُّكَ"], "tandai": [0]}}
         ]
       }
     }

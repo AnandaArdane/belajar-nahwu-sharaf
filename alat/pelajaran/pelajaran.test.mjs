@@ -61,6 +61,21 @@ test('contoh harus sama persis dengan ayatnya', () => {
   ditolak('2.2', (p) => { p.langkah[2].isi = 'Pada أَلْقُ, alif dan lam asli.'; }, /أَلْقُ tidak ada di data/);
 });
 
+test('kata dari ayat yang memuat kosakata baru harus menyebutnya', () => {
+  const uji = (ubah, id = '1.2') => {
+    const p = salin(pelajaran[`${id}.json`]);
+    ubah(p);
+    return periksaPelajaran(p, r).join('\n');
+  };
+  const nas = (p) => p.langkah[2].visual.baris[1].kata;
+  assert.match(uji((p) => { delete nas(p).dari; }), /memuat kosakata baru, isi dari: \["nas"\]/);
+  assert.equal(uji((p) => { nas(p).dari = []; }), '');
+  assert.match(uji((p) => { nas(p).dari = ['min']; }), /\.dari: \S+ tidak ada di \S+$/);
+  assert.match(uji((p) => { nas(p).dari = ['tidakada']; }), /kosakata tidakada tidak ada/);
+  assert.match(uji((p) => { p.langkah[0].visual.baris[0].kata.dari = ['min']; }), /dari tidak dikenal/);
+  assert.match(uji((p) => { p.ringkasan.selain.kata.dari = ['min']; }), /dari tidak dikenal/);
+});
+
 test('penjelasan singkat perlu gambaran dan tiga poin', () => {
   ditolak('2.2', (p) => { delete p.gambaran; }, /gambaran belum diisi/);
   ditolak('2.2', (p) => { p.gambaran = 'Kata '.repeat(26); }, /gambaran: 130 huruf, batasnya 125/);

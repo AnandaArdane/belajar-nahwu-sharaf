@@ -23,11 +23,11 @@
         "baris": [
           {
             "label": "Tuhan semesta alam",
-            "kata": {"lokasi": "1:2:3-4", "teks": "رَبِّ ٱلْعَـٰلَمِينَ", "bagian": ["رَبِّ", " ٱلْعَـٰلَمِينَ"], "tandai": [1]}
+            "kata": {"lokasi": "1:2:3-4", "teks": "رَبِّ ٱلْعَـٰلَمِينَ", "dari": ["rabb", "alamin"], "bagian": ["رَبِّ", " ٱلْعَـٰلَمِينَ"], "tandai": [1]}
           },
           {
             "label": "dengan nama Tuhanmu",
-            "kata": {"lokasi": "96:1:2-3", "teks": "بِٱسْمِ رَبِّكَ", "bagian": ["بِٱسْمِ", " رَبِّكَ"], "tandai": [1]}
+            "kata": {"lokasi": "96:1:2-3", "teks": "بِٱسْمِ رَبِّكَ", "dari": [], "bagian": ["بِٱسْمِ", " رَبِّكَ"], "tandai": [1]}
           },
           {"label": "hari pembalasan", "kata": {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ", "bagian": ["يَوْمِ", " ٱلدِّينِ"], "tandai": [1]}}
         ]
@@ -39,8 +39,8 @@
       "visual": {
         "jenis": "banding",
         "baris": [
-          {"label": "Tuhan semesta alam", "kata": {"lokasi": "1:2:3-4", "teks": "رَبِّ ٱلْعَـٰلَمِينَ"}},
-          {"label": "Allah adalah Tuhan kami", "kata": {"lokasi": "42:15:19-20", "teks": "ٱللَّهُ رَبُّنَا"}}
+          {"label": "Tuhan semesta alam", "kata": {"lokasi": "1:2:3-4", "teks": "رَبِّ ٱلْعَـٰلَمِينَ", "dari": ["rabb", "alamin"]}},
+          {"label": "Allah adalah Tuhan kami", "kata": {"lokasi": "42:15:19-20", "teks": "ٱللَّهُ رَبُّنَا", "dari": []}}
         ]
       }
     }
@@ -70,7 +70,7 @@
     "baris": [
       {"kata": {"kosakata": "rabb"}, "teks": "Berarti Tuhan"},
       {"kata": {"kosakata": "alamin"}, "teks": "Berarti semesta alam"},
-      {"kata": {"lokasi": "1:2:3-4", "teks": "رَبِّ ٱلْعَـٰلَمِينَ"}, "teks": "Pasangan, berarti Tuhan semesta alam"},
+      {"kata": {"lokasi": "1:2:3-4", "teks": "رَبِّ ٱلْعَـٰلَمِينَ", "dari": ["rabb", "alamin"]}, "teks": "Pasangan, berarti Tuhan semesta alam"},
       {"kata": {"lokasi": "1:1:1-2", "teks": "بِسْمِ ٱللَّهِ"}, "teks": "Pasangan, berarti dengan nama Allah"}
     ],
     "isi": "Kalau dua kata berpasangan, artikan yang pertama, lalu lengkapi dengan yang kedua. Kadang terasa ada “milik” atau “dari” di antaranya.",

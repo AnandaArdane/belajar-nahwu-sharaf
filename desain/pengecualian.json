@@ -70,6 +70,10 @@
     { "x": 20, "y": 142, "lebar": 350, "tinggi": 44, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" },
     { "x": 330, "y": 194, "lebar": 28, "tinggi": 18, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }
   ],
+  "BaruJelas": [
+    { "x": 204, "y": 441, "lebar": 122, "tinggi": 26, "alasan": "Di desain, istilah Tanwin tidak bergaris bawah dan tidak bisa diketuk seperti di papan penjelasan lain" },
+    { "x": 20, "y": 768, "lebar": 350, "tinggi": 56, "alasan": "Tombol kembali tidak digambar di papan ini. Tombolnya sudah dibandingkan di P11Jelas3" }
+  ],
   "JalurBesokKetuk": [
     { "x": 0, "y": 0, "lebar": 390, "tinggi": 627, "alasan": "Jalur di bawah tirai berselisih 1 tingkat warna dari 255 karena mesin gambarnya berbeda. Isinya sudah dibandingkan di JalurBesok" }
   ]

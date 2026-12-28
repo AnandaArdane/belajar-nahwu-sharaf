@@ -1,6 +1,7 @@
 // Memeriksa data/materi, data/pelajaran, data/penutup, dan contoh di kurikulum.
 // Formatnya dijelaskan di data/pelajaran/README.md.
 import { fileURLToPath } from 'node:url';
+import { memuatKata } from '../kosakata/periksa.mjs';
 import { hurufKata } from './akar.mjs';
 import { BATAS, FORMAT, Konteks } from './konteks.mjs';
 import { bacaFolder, bacaRujukan, kataDi, rapikanIstilah } from './rujukan.mjs';
@@ -8,16 +9,35 @@ import { CEK, DITANYA, LATIHAN, periksaBabak } from './soal.mjs';
 
 const WARNA = ['netral', 'isim', 'fiil', 'huruf'];
 
+/**
+ * Kata di penjelasan dan ringkasan, yang diberi label “Baru” kalau kosakatanya diajarkan di pelajaran ini.
+ * Kata dari ayat menyebut kosakatanya di `dari`. Daftar kosong berarti kata itu memang bukan kosakata baru.
+ */
+function kataBerlabel(c, w, di, pilihan = {}) {
+  const dariAyat = w?.lokasi !== undefined;
+  c.kata(w, di, { ...pilihan, boleh: dariAyat ? ['dari'] : [] });
+  if (!dariAyat || typeof w.teks !== 'string') return;
+  if (w.dari === undefined) {
+    const baru = [...c.r.kosakata.values()].filter((k) => k.pelajaran === c.sampai && memuatKata(w.teks, k.ar));
+    if (baru.length) c.catat(di, `${w.teks} memuat kosakata baru, isi dari: ${JSON.stringify(baru.map((k) => k.id))}, atau [] kalau bukan`);
+  } else if (c.daftar(w.dari, `${di}.dari`, 0)) {
+    for (const id of w.dari) {
+      const k = c.kosakata(id, `${di}.dari`);
+      if (k && !memuatKata(w.teks, k.ar)) c.catat(`${di}.dari`, `${k.ar} tidak ada di ${w.teks}`);
+    }
+  }
+}
+
 const VISUAL = {
   kata: (c, v, di) => {
     c.bidang(v, di, ['jenis', 'kata']);
-    c.kata(v.kata, `${di}.kata`);
+    kataBerlabel(c, v.kata, `${di}.kata`);
   },
   daftar: (c, v, di) => baris(c, v, di, 3, true),
   banding: (c, v, di) => baris(c, v, di, 2, false),
   geser: (c, v, di) => {
     c.bidang(v, di, ['jenis', 'kata', 'baris']);
-    c.kata(v.kata, `${di}.kata`);
+    kataBerlabel(c, v.kata, `${di}.kata`);
     if (!c.daftar(v.baris, `${di}.baris`, 2, 2)) return;
     v.baris.forEach((b, i) => {
       if (!c.bidang(b, `${di}.baris[${i}]`, ['label', 'teks'])) return;
@@ -35,7 +55,7 @@ function baris(c, v, di, jumlah, bolehTanpaLabel) {
     const d = `${di}.baris[${i}]`;
     if (!c.bidang(b, d, bolehTanpaLabel ? ['kata'] : ['label', 'kata'], ['label'])) return;
     if (b.label !== undefined) c.teks(b.label, `${d}.label`, { maks: BATAS.pilihan });
-    c.kata(b.kata, `${d}.kata`, { maks: BATAS.arabDaftar });
+    kataBerlabel(c, b.kata, `${d}.kata`, { maks: BATAS.arabDaftar });
   });
 }
 
@@ -48,7 +68,8 @@ function periksaRingkasan(c, r, di) {
   if (r.selain !== undefined) isi.push([r.selain, `${di}.selain`]);
   for (const [b, d] of isi) {
     if (!c.bidang(b, d, ['kata', 'teks'])) continue;
-    c.kata(b.kata, `${d}.kata`, { maks: BATAS.arabDaftar });
+    // Kartu `selain` tidak berlabel, karena kata barunya sudah berlabel di penjelasan.
+    (b === r.selain ? (...x) => c.kata(...x) : (...x) => kataBerlabel(c, ...x))(b.kata, `${d}.kata`, { maks: BATAS.arabDaftar });
     c.teks(b.teks, `${d}.teks`, { maks: 48 });
   }
 }

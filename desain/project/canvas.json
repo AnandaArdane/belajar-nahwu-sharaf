@@ -14,6 +14,10 @@
    "name": "Desain"
   },
   {
+   "id": "katabaru",
+   "name": "Tanda kosakata baru"
+  },
+  {
    "id": "judulbesar",
    "name": "Judul pelajaran besar"
   },
@@ -1525,6 +1529,69 @@
    "title": "Setelah Masuk",
    "is_interactive": true,
    "page": "judulbesar"
+  },
+  "BaruKini.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Sekarang",
+   "is_interactive": true,
+   "page": "katabaru"
+  },
+  "BaruA.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "A. Label Baru (dipilih)",
+   "is_interactive": true,
+   "page": "katabaru"
+  },
+  "BaruB.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "B. Label dan daftar",
+   "is_interactive": true,
+   "page": "katabaru"
+  },
+  "BaruC.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "C. Halaman kata baru dan label",
+   "is_interactive": true,
+   "page": "katabaru"
+  },
+  "BaruJelas.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "A. Penjelasan: kata lama tidak ditandai",
+   "is_interactive": true,
+   "page": "katabaru"
+  },
+  "BaruBDaftar.dc.html": {
+   "x": 940,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "B. Setelah 4 kata baru diketuk",
+   "is_interactive": true,
+   "page": "katabaru"
+  },
+  "BaruCDaftar.dc.html": {
+   "x": 1410,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "C. Muncul sebelum penjelasan",
+   "is_interactive": true,
+   "page": "katabaru"
   }
  },
  "order": [
@@ -1691,7 +1758,14 @@
   "SatuBesarAwal.dc.html",
   "SatuBesarPanjang.dc.html",
   "JudulBesar3.dc.html",
-  "JudulRingkas3.dc.html"
+  "JudulRingkas3.dc.html",
+  "BaruKini.dc.html",
+  "BaruA.dc.html",
+  "BaruB.dc.html",
+  "BaruC.dc.html",
+  "BaruJelas.dc.html",
+  "BaruBDaftar.dc.html",
+  "BaruCDaftar.dc.html"
  ],
  "notes": {
   "t1": {
@@ -2001,6 +2075,22 @@
    "kind": "title1",
    "maxW": 860,
    "page": "judulbesar"
+  },
+  "katabaru0": {
+   "x": 0,
+   "y": -260,
+   "text": "Layar yang kamu kirim, dengan tiga versi tanda",
+   "kind": "title1",
+   "maxW": 1800,
+   "page": "katabaru"
+  },
+  "katabaru1": {
+   "x": 0,
+   "y": 940,
+   "text": "Layar lain yang ikut berubah",
+   "kind": "title1",
+   "maxW": 1700,
+   "page": "katabaru"
   }
  },
  "designSystems": []

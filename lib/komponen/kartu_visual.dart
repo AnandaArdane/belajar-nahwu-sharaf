@@ -1,13 +1,19 @@
+import 'dart:math';
+
 import 'package:flutter/widgets.dart';
 
 import '../data/pelajaran.dart';
 import '../gaya/huruf.dart';
 import '../gaya/warna.dart';
 import 'kartu.dart';
+import 'label_baru.dart';
 import 'teks_arab.dart';
 
 const _tinggi = 300.0;
 const _tepi = 18.0;
+
+/// Jarak paling kecil antara keterangan dan katanya.
+const _celah = 8.0;
 
 /// Kartu di layar penjelasan. Titik di bawahnya menunjukkan [langkah] keberapa.
 class KartuVisual extends StatelessWidget {
@@ -35,15 +41,24 @@ class KartuVisual extends StatelessWidget {
         children: [
           Muncul(
             key: ValueKey(langkah),
-            child: Container(
-              // Isinya di tengah, di atas ruang untuk titik.
-              constraints: const BoxConstraints(minHeight: _tinggi - 24),
-              padding: const EdgeInsets.symmetric(
-                horizontal: _tepi,
-                vertical: 12,
+            child: DenganLabelBaru(
+              baru: switch (visual) {
+                VisualKata(:final kata) ||
+                VisualGeser(:final kata) => kata.baru,
+                VisualDaftar() || VisualBanding() => false,
+              },
+              jenis: jenis,
+              tepi: 16,
+              child: Container(
+                // Isinya di tengah, di atas ruang untuk titik.
+                constraints: const BoxConstraints(minHeight: _tinggi - 24),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: _tepi,
+                  vertical: 12,
+                ),
+                alignment: Alignment.center,
+                child: _isi(),
               ),
-              alignment: Alignment.center,
-              child: _isi(),
             ),
           ),
           Padding(
@@ -62,7 +77,12 @@ class KartuVisual extends StatelessWidget {
       jenis: jenis,
       ukuran: baris.any((b) => b.kata.teks.contains(' ')) ? 28 : 36,
       // Di kartu netral labelnya arti kata, bukan keterangan.
-      gayaLabel: jenis == JenisKartu.netral ? Huruf.tombol : Huruf.kecil,
+      gayaLabel: jenis != JenisKartu.netral
+          ? Huruf.kecil
+          // Lebih kecil kalau ada label "Baru", supaya tetap sebaris.
+          : baris.any((b) => b.kata.baru)
+          ? Huruf.isi.copyWith(fontWeight: FontWeight.w600)
+          : Huruf.tombol,
     ),
     VisualBanding(:final baris) => _Baris(
       baris,
@@ -168,9 +188,14 @@ class _Baris extends StatelessWidget {
           PanelKartu(
             jenis: jenis,
             child: _DuaSisi(
-              kiri: label == null
-                  ? Text('${kata.surah} ${kata.ayat}')
-                  : Text(label, style: gayaLabel),
+              kiri: _Keterangan(
+                label ?? '${kata.surah} ${kata.ayat}',
+                gaya: label == null ? null : gayaLabel,
+                kata: kata,
+                jenis: jenis,
+                ukuranKata: ukuran,
+                huruf: huruf,
+              ),
               kanan: KataKartu(
                 kata,
                 jenis: jenis,
@@ -180,6 +205,86 @@ class _Baris extends StatelessWidget {
             ),
           ),
       ],
+    );
+  }
+}
+
+/// Keterangan di kiri [kata], dengan label "Baru" di kanannya. Kalau tidak
+/// muat di samping [kata], labelnya pindah ke bawah keterangan.
+class _Keterangan extends StatelessWidget {
+  const _Keterangan(
+    this.teks, {
+    required this.gaya,
+    required this.kata,
+    required this.jenis,
+    required this.ukuranKata,
+    required this.huruf,
+  });
+
+  final String teks;
+  final TextStyle? gaya;
+  final KataArab kata;
+  final JenisKartu jenis;
+  final double ukuranKata;
+  final HurufArab? huruf;
+
+  static const _jarak = 10.0;
+
+  @override
+  Widget build(BuildContext context) {
+    final tulisan = Text(teks, style: gaya);
+    if (!kata.baru) return tulisan;
+    final label = LabelBaru(jenis: jenis);
+    double lebar(InlineSpan isi) {
+      final pengukur = TextPainter(
+        text: isi,
+        textDirection: TextDirection.ltr,
+        textScaler: MediaQuery.textScalerOf(context),
+      )..layout();
+      final hasil = pengukur.width;
+      pengukur.dispose();
+      return hasil;
+    }
+
+    final lebarTeks = lebar(
+      TextSpan(
+        text: teks,
+        style: DefaultTextStyle.of(context).style.merge(gaya),
+      ),
+    );
+    final lebarLabel = lebar(LabelBaru.tulisan) + 2 * LabelBaru.jarakSisi;
+    final lebarKata = lebar(
+      susunTeksArab(
+        [PotonganArab(kata.teks)],
+        ukuran: ukuranKata,
+        tinggi: 1,
+        huruf: huruf,
+      ),
+    );
+    return LayoutBuilder(
+      builder: (context, batas) {
+        final sisa = batas.maxWidth - _celah - lebarKata;
+        // Kalau katanya tetap turun ke bawah, seluruh lebarnya bisa dipakai.
+        final tempat = max(lebarTeks, lebarLabel) <= sisa
+            ? sisa
+            : batas.maxWidth;
+        if (lebarTeks + _jarak + lebarLabel > tempat) {
+          return Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            spacing: 2,
+            children: [tulisan, label],
+          );
+        }
+        return Row(
+          mainAxisSize: MainAxisSize.min,
+          spacing: _jarak,
+          children: [
+            Flexible(child: tulisan),
+            label,
+          ],
+        );
+      },
     );
   }
 }
@@ -199,7 +304,7 @@ class _DuaSisi extends StatelessWidget {
         child: Wrap(
           alignment: WrapAlignment.spaceBetween,
           crossAxisAlignment: WrapCrossAlignment.center,
-          spacing: 12,
+          spacing: _celah,
           children: [kiri, kanan],
         ),
       ),
