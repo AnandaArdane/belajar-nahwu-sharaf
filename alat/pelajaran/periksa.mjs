@@ -68,7 +68,7 @@ function periksaRingkasan(c, r, di) {
   if (r.selain !== undefined) isi.push([r.selain, `${di}.selain`]);
   for (const [b, d] of isi) {
     if (!c.bidang(b, d, ['kata', 'teks'])) continue;
-    // Kartu `selain` belum punya desain untuk labelnya.
+    // Kartu `selain` tidak berlabel, karena kata barunya sudah berlabel di penjelasan.
     (b === r.selain ? (...x) => c.kata(...x) : (...x) => kataBerlabel(c, ...x))(b.kata, `${d}.kata`, { maks: BATAS.arabDaftar });
     c.teks(b.teks, `${d}.teks`, { maks: 48 });
   }

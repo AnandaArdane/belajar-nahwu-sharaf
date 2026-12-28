@@ -343,7 +343,7 @@ class Ringkasan {
   final List<PotonganKalimat> isi;
 
   /// Contoh yang tidak mengikuti [baris]. Kata barunya tidak ditandai, karena
-  /// labelnya di sini belum ada desainnya.
+  /// sudah ditandai di penjelasan.
   final BarisRingkasan? selain;
 
   /// Yang baru diajarkan nanti. Kosong kalau tidak ada.
