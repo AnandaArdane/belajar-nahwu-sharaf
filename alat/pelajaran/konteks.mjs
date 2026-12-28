@@ -13,6 +13,7 @@ export const BATAS = {
   umpanBeruntun: 200, // 5 baris
   umpanTashrif: 170, // 4 baris
   arabDaftar: 14,
+  tahap: 30, // 1 baris di atas judul pelajaran
   jalur: 40, // 2 baris di jalur belajar
   gambaran: 125, // 3 baris di penjelasan singkat
   poin: 35, // 1 baris

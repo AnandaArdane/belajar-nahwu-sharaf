@@ -188,7 +188,7 @@ export function periksaJalur(j, pelajaran, r) {
       if (!c.bidang(t, di, ['nomor', 'nama', 'isi', 'sesi'], ['warna']) || !c.daftar(t.sesi, `${di}.sesi`)) return;
       const rencana = r.kurikulum.tahap[i];
       if (t.nomor !== rencana?.no) return c.catat(di, `nomornya harus ${rencana?.no}`);
-      c.teks(t.nama, `${di}.nama`, { maks: BATAS.pilihan });
+      c.teks(t.nama, `${di}.nama`, { maks: BATAS.tahap });
       c.teks(t.isi, `${di}.isi`, { maks: BATAS.jalur });
       if (!rapikanIstilah(rencana.nama).startsWith(rapikanIstilah(t.nama))) c.catat(`${di}.nama`, `berbeda dari kurikulum (${rencana.nama})`);
       if (t.warna !== undefined && !WARNA.includes(t.warna)) c.catat(`${di}.warna`, `${t.warna} tidak dikenal`);
