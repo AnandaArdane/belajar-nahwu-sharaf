@@ -13,7 +13,7 @@
             {"lokasi": "1:5", "kata": ["إِيَّاكَ", "نَعْبُدُ", "وَإِيَّاكَ", "نَسْتَعِينُ"]},
             {"lokasi": "1:6", "kata": ["ٱهْدِنَا", "ٱلصِّرَٰطَ", "ٱلْمُسْتَقِيمَ"]}
           ],
-          "petunjuk": "Ketuk kata yang menunjukkan perbuatan. Ada tiga.",
+          "petunjuk": "Ketuk kata kerjanya. Ada tiga.",
           "jawab": ["1:5:2", "1:5:4", "1:6:1"],
           "umpan": {
             "1:5:1": "Itu kata ganti. Kata ganti termasuk isim.",

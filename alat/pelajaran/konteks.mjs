@@ -26,13 +26,18 @@ export const panjang = (s) => s.replace(/\{[^|{}]*\|([^{}]*)\}/g, '$1').replace(
 const objek = (o) => o !== null && typeof o === 'object' && !Array.isArray(o);
 
 export class Konteks {
-  /** `sampai` adalah id pelajaran terakhir yang sudah diajarkan saat berkas ini dibuka. */
-  constructor(rujukan, sampai) {
+  /**
+   * `sampai` adalah id pelajaran terakhir yang sudah diajarkan saat berkas ini dibuka. `berTooltip` untuk
+   * berkas yang tampil di layar belajar: istilah Arabnya harus punya ringkasan dan bisa diketuk.
+   */
+  constructor(rujukan, sampai, { berTooltip = false } = {}) {
     this.r = rujukan;
     this.sampai = sampai;
     this.masalah = [];
     this.id = new Set();
-    this.istilahNanti = daftarIstilah(rujukan).filter((i) => !this.sudah(i.pelajaran));
+    const istilah = daftarIstilah(rujukan);
+    this.istilahNanti = istilah.filter((i) => !this.sudah(i.pelajaran));
+    this.istilahTampil = berTooltip ? istilah.filter((i) => this.sudah(i.pelajaran)) : [];
   }
 
   catat(di, pesan) {
@@ -73,8 +78,9 @@ export class Konteks {
   /**
    * Teks untuk pengguna. `isian` adalah nama isian seperti {kunci} yang boleh dipakai.
    * `tautan` mengizinkan istilah {id|teks} yang bisa diketuk, hanya di penjelasan.
+   * `wajib` mengharuskan sebutan pertama setiap istilah ditautkan.
    */
-  teks(s, di, { maks, isian = [], tautan = false } = {}) {
+  teks(s, di, { maks, isian = [], tautan = false, wajib = tautan } = {}) {
     if (typeof s !== 'string' || !s.trim()) {
       this.catat(di, 'teksnya kosong');
       return;
@@ -93,6 +99,22 @@ export class Konteks {
     const rapi = rapikanIstilah(polos);
     for (const i of this.istilahNanti) {
       if (i.pola.test(rapi)) this.catat(di, `“${i.nama}” baru diajarkan di ${i.pelajaran}`);
+    }
+    this.tooltip(s, di, wajib);
+  }
+
+  /** Istilah Arab yang tampil harus punya ringkasan, dan sebutan pertamanya di setiap penjelasan harus bisa diketuk. */
+  tooltip(s, di, wajib) {
+    let sisa = rapikanIstilah(s.replace(/\{([^|{}]*)\|[^{}]*\}/g, '<$1>'));
+    for (const i of this.istilahTampil) {
+      const letak = sisa.search(i.pola);
+      if (letak < 0) continue;
+      const tertaut = sisa.indexOf(`<${i.id}>`);
+      if (!i.arti) this.catat(di, `istilah “${i.nama}” belum punya ringkasan di istilah.json`);
+      else if (wajib && (tertaut < 0 || letak < tertaut)) {
+        this.catat(di, `“${i.nama}” harus bisa diketuk di sebutan pertamanya, tulis {${i.id}|${i.nama.toLowerCase()}}`);
+      }
+      sisa = sisa.replace(new RegExp(i.pola, 'gu'), ' ');
     }
   }
 
@@ -225,12 +247,13 @@ function daftarIstilah({ kurikulum, istilah }) {
   for (const p of kurikulum.pelajaran) {
     for (const i of p.istilah_baru) semua.set(rapikanIstilah(i), { nama: i, pelajaran: p.id });
   }
-  for (const i of Object.values(istilah.istilah)) {
+  for (const [id, i] of Object.entries(istilah.istilah)) {
     if (i.umum) semua.delete(rapikanIstilah(i.nama));
-    else semua.set(rapikanIstilah(i.nama), { nama: i.nama, pelajaran: i.pelajaran });
+    else semua.set(rapikanIstilah(i.nama), { id, nama: i.nama, pelajaran: i.pelajaran, arti: i.arti });
   }
-  return [...semua].map(([kunci, i]) => ({
+  // Nama yang lebih panjang lebih dulu, supaya “huruf jar” tidak terbaca sebagai “jar”.
+  return [...semua].sort(([a], [b]) => b.length - a.length).map(([kunci, i]) => ({
     ...i,
-    pola: new RegExp(`(?<!\\p{L})${kunci.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?!\\p{L})`, 'u'),
+    pola: new RegExp(`(?<![\\p{L}<])${kunci.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}>])`, 'u'),
   }));
 }

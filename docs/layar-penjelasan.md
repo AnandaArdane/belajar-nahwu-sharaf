@@ -9,7 +9,9 @@
 | `lib/komponen/kepala_pelajaran.dart` | Baris atas: keluar, kemajuan, dan pintasan. Di desain, cek paham dan ringkasan memakai baris yang sama |
 | `lib/komponen/kartu_visual.dart` | Kartu untuk keempat jenis visual dan keempat warna |
 | `lib/komponen/kalimat.dart` | Kalimat dengan istilah bergaris titik yang membuka ringkasannya |
+| `lib/komponen/kamus_istilah.dart` | `KamusIstilah`, tempat kalimat dengan `tautkan` mencari istilah yang tidak ditautkan di datanya |
 
+- **Istilah.** Di penjelasan dan ringkasan, tautannya ditulis di data. Di penjelasan jawaban dan keterangan kata di layar Ayat, sebutan pertama setiap istilah ditautkan sendiri. Petunjuk sebelum soal dijawab tidak ditautkan, supaya ringkasannya tidak membocorkan jawaban. Judul, tombol, dan label juga tidak.
 - **Visual baru.** Daftarkan pembacanya di `_visual`, lalu tampilannya di `KartuVisual`. Kalau tampilannya belum ada, kodenya tidak bisa dibangun. Pemeriksanya didaftarkan di `VISUAL` di `alat/pelajaran/periksa.mjs`.
 - **Ukuran kata** mengikuti isi: baris yang memuat frasa lebih kecil daripada baris satu kata. Kalau tetap tidak muat, katanya mengecil atau turun ke bawah label.
 - **Font di kartu.** Kalau contoh pertama bertanwin, semua baris memakai Baloo Bhaijaan 2 seperti di desain. Selain itu dipilih `TeksArab`.

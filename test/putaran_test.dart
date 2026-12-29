@@ -92,7 +92,7 @@ void main() {
       putaran: 3,
       benar: 9,
       jumlah: 10,
-      pelajaran: 'Sesuatu dan yang itu',
+      pelajaran: 'Nakirah dan ma\'rifah',
       ulangan: '4 soal',
       lagi: () {},
       cukup: () {},
@@ -139,7 +139,7 @@ void main() {
       final arti = await soal(
         '$desain/penutup-desain.json',
         'tutup-4',
-        'Dua kata yang berpasangan',
+        'Frasa, gabungan dua kata',
       );
       final tanda = await soal(
         'data/pelajaran/2.3.json',

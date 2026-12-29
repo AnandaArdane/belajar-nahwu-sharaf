@@ -90,10 +90,11 @@ export function periksaPelajaran(p, r) {
   if (p?.format !== FORMAT) return [`format ${p?.format} tidak dikenal, seharusnya ${FORMAT}`];
   const rencana = r.kurikulum.pelajaran.find((x) => x.id === p.id);
   if (!rencana) return [`pelajaran ${p.id} tidak ada di kurikulum`];
-  const c = new Konteks(r, p.id);
+  const c = new Konteks(r, p.id, { berTooltip: true });
   return jalankan(c, () => {
     c.bidang(p, 'pelajaran', ['format', 'id', 'judul', 'gambaran', 'poin', 'warna', 'langkah', 'cek', 'latihan'], ['kata', 'pendek', 'ringkasan', 'sebutan']);
-    if (p.judul !== rencana.judul) c.catat('judul', `berbeda dari kurikulum (${rencana.judul})`);
+    // Kurikulum memakai apostrof lengkung, sedangkan berkas pelajaran memakai yang lurus.
+    if (p.judul !== rencana.judul.replace(/[’‘]/g, "'")) c.catat('judul', `berbeda dari kurikulum (${rencana.judul})`);
     // Judul yang sudah pendek dipakai apa adanya.
     c.teks(p.pendek ?? p.judul, 'pendek', { maks: BATAS.pendek });
     c.teks(p.gambaran, 'gambaran', { maks: BATAS.gambaran });
@@ -149,7 +150,7 @@ export function periksaPenutup(p, r) {
   if (p?.format !== FORMAT) return [`format ${p?.format} tidak dikenal, seharusnya ${FORMAT}`];
   const terakhir = r.kurikulum.pelajaran.filter((x) => x.tahap === p.tahap).at(-1);
   if (!terakhir) return [`tahap ${p.tahap} tidak ada di kurikulum`];
-  const c = new Konteks(r, terakhir.id);
+  const c = new Konteks(r, terakhir.id, { berTooltip: true });
   return jalankan(c, () => {
     c.bidang(p, 'penutup', ['format', 'tahap', 'judul', 'latihan', 'hasil']);
     c.teks(p.judul, 'judul', { maks: BATAS.penutup });

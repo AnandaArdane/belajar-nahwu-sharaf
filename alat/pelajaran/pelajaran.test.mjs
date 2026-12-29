@@ -115,6 +115,23 @@ test('istilah yang belum sampai hanya boleh muncul sebagai tautan di penjelasan'
   ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {isim|isim.'; }, /tidak berpasangan/);
 });
 
+test('istilah Arab di penjelasan bisa diketuk di sebutan pertamanya', () => {
+  const isi = (teks) => (p) => { p.langkah[0].isi = teks; };
+  ditolak('2.3', isi('Kata ini isim.'), /“Isim” harus bisa diketuk di sebutan pertamanya, tulis \{isim\|isim\}/);
+  ditolak('2.3', isi('Kata isim ini {isim|isim}.'), /“Isim” harus bisa diketuk/);
+  ditolak('2.3', (p) => { p.ringkasan.isi = 'Kata bertanda sukun.'; }, /“Sukun” harus bisa diketuk/);
+  const benar = salin(berkas['2.3']);
+  isi('{isim|Isim} yang satu dan isim yang lain.')(benar);
+  // Di penjelasan jawaban, aplikasi yang memasang tautannya.
+  benar.latihan[0].soal[0].alasan = 'Kata ini isim.';
+  assert.deepEqual(periksaPelajaran(benar, r), []);
+  // Istilah yang sudah diajarkan tetapi belum punya ringkasan, di mana pun tulisannya.
+  const istilah = salin(r.istilah);
+  delete istilah.istilah.tanwin.arti;
+  delete istilah.istilah.tanwin.contoh;
+  ditolak('2.3', () => {}, /istilah “Tanwin” belum punya ringkasan/, { ...r, istilah });
+});
+
 test('kunci jawaban dicocokkan dengan data', () => {
   ditolak('2.2', (p) => { p.cek.soal[0].jawab = 0; }, /نَعْبُدُ tidak memenuhi al/);
   ditolak('2.2', (p) => { p.cek.soal[0].pilihan[0] = { lokasi: '1:4:3', teks: r.kata.get('1:4:3').teks }; }, /juga memenuhi al/);
@@ -364,13 +381,13 @@ test('pilihan latihan dicocokkan dengan latihan di pelajaran', () => {
   );
 });
 
-test('kunci kata perbuatan di 1.5 cocok dengan jenis katanya di data', () => {
+test('kunci kata kerja di 1.5 cocok dengan jenis katanya di data', () => {
   for (const s of pelajaran['1.5.json'].cek.soal) {
     s.pilihan.forEach((p, i) => assert.equal(r.kata.get(p.lokasi).jenis, i === s.jawab ? 'fiil' : 'isim', `${s.id} ${p.teks}`));
   }
 });
 
-test('kunci satu keluarga kata di 1.10 cocok dengan akarnya di data', () => {
+test('kunci kata yang seakar di 1.10 cocok dengan akarnya di data', () => {
   for (const s of pelajaran['1.10.json'].cek.soal) {
     s.pilihan.forEach((p, i) => assert.equal(r.kata.get(p.lokasi).akar === 'ع ل م', i === s.jawab, `${s.id} ${p.teks}`));
   }

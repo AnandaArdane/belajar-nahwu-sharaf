@@ -34,7 +34,8 @@ class UmpanBalik extends StatelessWidget {
   /// Kotak di bawah penjelasannya, misalnya arti ayatnya.
   final Widget? tambahan;
 
-  /// Menandai soal yang meragukan. Tombolnya hanya ada kalau ini diisi.
+  /// Menandai soal yang meragukan. Hanya diisi setelah soalnya dijawab. Tombol
+  /// dan tautan istilahnya hanya ada kalau ini diisi.
   final SoalDitandai? tandai;
 
   @override
@@ -63,6 +64,8 @@ class UmpanBalik extends StatelessWidget {
                     kalimat ?? [(teks: isi, istilah: null)],
                     gaya: Huruf.isi,
                     jarakTooltip: 6,
+                    // Sebelum dijawab, ringkasannya bisa membocorkan jawaban.
+                    tautkan: tandai != null,
                   ),
                 ),
                 if (tambahan case final kotak?)

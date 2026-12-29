@@ -4,7 +4,7 @@
   {
    "no": 1,
    "nama": "Kenalan dengan kata al-Quran",
-   "sasaran": "mengartikan 40 kata pertama, dan membedakan kata yang menamai, kata perbuatan, dan kata penghubung. Kata ganti, kata tunjuk, dan “yang” belum ikut",
+   "sasaran": "mengartikan 40 kata pertama, dan membedakan kata benda, kata kerja, dan kata depan. Kata ganti, kata tunjuk, dan “yang” belum ikut",
    "penutup": "al-Fatihah ayat 1–3, artinya saja",
    "rujukan": "pengantar buatan sendiri untuk pemula, tanpa istilah nahwu; arti kata perlu dicocokkan ke terjemahan sebelum dipakai"
   },
@@ -83,7 +83,7 @@
   {
    "id": "1.1",
    "tahap": 1,
-   "judul": "Kata Arab yang sudah kamu kenal",
+   "judul": "Kata serapan dari bahasa Arab",
    "kaidah": "Banyak kata al-Quran sudah hidup di bahasa Indonesia: كِتَٰب (kitab), عِلْم (ilmu), قَلْب (kalbu), قَلَم (kalam, pena). Mulai dari yang sudah akrab.",
    "jebakan": "Artinya kadang bergeser. فِتْنَة di al-Quran umumnya berarti ujian atau cobaan, bukan tuduhan palsu.",
    "istilah_baru": [],
@@ -111,10 +111,11 @@
   {
    "id": "1.2",
    "tahap": 1,
-   "judul": "Tanda bunyi bisa mengubah arti",
+   "judul": "Harakat bisa mengubah arti",
    "kaidah": "Kamu sudah bisa membacanya, sekarang kenali namanya. Satu tanda saja bisa mengubah arti: مِنْ berarti “dari”, مَنْ berarti “siapa” atau “orang yang”.",
    "jebakan": "Di mushaf, sukun bisa tidak tertulis atau berganti harakat karena kata sesudahnya, seperti مِنَ ٱلنَّاسِ. Katanya tetap مِنْ.",
    "istilah_baru": [
+    "harakat",
     "fathah",
     "kasrah",
     "dhammah",
@@ -162,9 +163,9 @@
   {
    "id": "1.4",
    "tahap": 1,
-   "judul": "Kata yang menamai",
-   "kaidah": "Sebagian kata menamai orang, benda, tempat, atau sifat: مُحَمَّد، قَلَم، أَرْض، رَحِيم.",
-   "jebakan": "Kata sifat juga masuk kelompok ini, karena di bahasa Arab sifat diperlakukan seperti nama.",
+   "judul": "Kata benda dan kata sifat",
+   "kaidah": "Kata benda adalah nama orang, benda, atau tempat, dan kata sifat masuk kelompok yang sama: مُحَمَّد، قَلَم، أَرْض، رَحِيم.",
+   "jebakan": "Kata sifat juga masuk kelompok ini, karena di bahasa Arab sifat diperlakukan seperti kata benda.",
    "istilah_baru": [],
    "contoh": [
     {
@@ -190,8 +191,8 @@
   {
    "id": "1.5",
    "tahap": 1,
-   "judul": "Kata yang menceritakan perbuatan",
-   "kaidah": "Sebagian kata menceritakan sesuatu yang dilakukan atau terjadi: خَلَقَ (menciptakan), قَالَ (berkata), يَعْلَمُ (mengetahui).",
+   "judul": "Kata kerja",
+   "kaidah": "Kata kerja menceritakan sesuatu yang dilakukan atau terjadi: خَلَقَ (menciptakan), قَالَ (berkata), يَعْلَمُ (mengetahui).",
    "jebakan": "Pelakunya sering sudah termasuk di dalam kata: خَلَقَ bisa berarti “dia menciptakan”. Kita pakai arti pendeknya dulu.",
    "istilah_baru": [],
    "contoh": [
@@ -214,9 +215,9 @@
   {
    "id": "1.6",
    "tahap": 1,
-   "judul": "Kata kecil penghubung",
-   "kaidah": "Kata kecil baru jelas artinya bersama kata lain: مِنْ (dari), فِى (di), إِلَىٰ (ke), وَ (dan), لَا (tidak).",
-   "jebakan": "Satu kata kecil bisa punya beberapa arti. Hafalkan dulu arti yang paling sering, lalu lihat ayatnya.",
+   "judul": "Kata depan: di, ke, dari",
+   "kaidah": "Kata depan baru jelas artinya bersama kata lain: مِنْ (dari), فِى (di), إِلَىٰ (ke). وَ (dan) dan لَا (tidak) bukan kata depan, tetapi dihafal bersamanya.",
+   "jebakan": "Satu kata depan bisa punya beberapa arti. Hafalkan dulu arti yang paling sering, lalu lihat ayatnya.",
    "istilah_baru": [],
    "contoh": [
     {
@@ -238,9 +239,9 @@
   {
    "id": "1.7",
    "tahap": 1,
-   "judul": "Kalimat tanpa “adalah”",
+   "judul": "Subjek dan predikat",
    "kaidah": "Bahasa Arab bisa menyusun kalimat dari dua bagian saja, tanpa kata “adalah”: ٱللَّهُ رَبُّنَا berarti “Allah adalah Tuhan kami”. Kata رَبُّنَا (Tuhan kami) dihafal utuh dulu.",
-   "jebakan": "Jangan mencari kata Arab untuk “adalah”. Cukup baca yang dibicarakan, lalu beritanya.",
+   "jebakan": "Jangan mencari kata Arab untuk “adalah”. Cukup baca subjeknya, lalu predikatnya.",
    "istilah_baru": [],
    "contoh": [
     {
@@ -258,9 +259,9 @@
   {
    "id": "1.8",
    "tahap": 1,
-   "judul": "Dua kata yang berpasangan",
-   "kaidah": "Dua kata bisa bersambung untuk menunjukkan “milik” atau “dari”, tanpa kata tambahan: بِسْمِ ٱللَّهِ (dengan nama Allah), رَبِّ ٱلْعَٰلَمِينَ (Tuhan semesta alam).",
-   "jebakan": "Pasangan seperti ini belum menjadi kalimat. Bandingkan dengan ٱللَّهُ رَبُّنَا, yang sudah kalimat utuh.",
+   "judul": "Frasa, gabungan dua kata",
+   "kaidah": "Dua kata bisa menjadi satu frasa untuk menunjukkan “milik” atau “dari”, tanpa kata tambahan: بِسْمِ ٱللَّهِ (dengan nama Allah), رَبِّ ٱلْعَٰلَمِينَ (Tuhan semesta alam).",
+   "jebakan": "Frasa belum menjadi kalimat. Bandingkan dengan ٱللَّهُ رَبُّنَا, yang sudah kalimat utuh.",
    "istilah_baru": [],
    "contoh": [
     {
@@ -282,7 +283,7 @@
   {
    "id": "1.9",
    "tahap": 1,
-   "judul": "Kata sama, akhirnya berbeda",
+   "judul": "Harakat akhir bisa berubah",
    "kaidah": "Harakat terakhir sebuah kata bisa berganti sesuai tempatnya di kalimat, sedangkan artinya tetap: ٱللَّهُ، ٱللَّهَ، ٱللَّهِ.",
    "jebakan": "Alasannya belum perlu dicari. Cukup kenali bahwa ini kata yang sama. Jawabannya ada di Tahap 5.",
    "istilah_baru": [],
@@ -306,9 +307,9 @@
   {
    "id": "1.10",
    "tahap": 1,
-   "judul": "Satu keluarga kata",
-   "kaidah": "Kata yang berbagi huruf inti biasanya berkerabat arti. Dari ع ل م lahir عِلْم (ilmu), يَعْلَمُ (mengetahui), dan عَٰلِم (yang mengetahui).",
-   "jebakan": "Mirip bunyi belum tentu sekeluarga. قَلْب berarti hati, sedangkan كَلْب berarti anjing. Huruf pertamanya berbeda.",
+   "judul": "Kata yang seakar",
+   "kaidah": "Kata yang berbagi huruf akar biasanya berkerabat arti. Dari ع ل م lahir عِلْم (ilmu), يَعْلَمُ (mengetahui), dan عَٰلِم (yang mengetahui).",
+   "jebakan": "Mirip bunyi belum tentu seakar. قَلْب berarti hati, sedangkan كَلْب berarti anjing. Huruf pertamanya berbeda.",
    "istilah_baru": [],
    "contoh": [
     {
@@ -338,8 +339,8 @@
   {
    "id": "2.1",
    "tahap": 2,
-   "judul": "Isim, kata yang menamai",
-   "kaidah": "Kata yang menamai orang, benda, tempat, atau sifat disebut isim. Bentuknya tidak menunjukkan sudah, sedang, atau akan.",
+   "judul": "Isim (kata benda)",
+   "kaidah": "Kata benda disebut isim, termasuk kata sifat dan nama waktu. Bentuknya tidak menunjukkan sudah, sedang, atau akan.",
    "jebakan": "Isim lebih luas dari “kata benda”. Kata sifat seperti ٱلرَّحِيمِ juga isim, begitu pula nama waktu seperti يَوْم (hari).",
    "istilah_baru": [
     "isim"
@@ -366,7 +367,7 @@
    "tahap": 2,
    "judul": "Tanda isim: ال",
    "kaidah": "Kata yang diawali ال tambahan pasti isim: ٱلْقَلَم، ٱلْإِنسَٰن، ٱلْبَيْت.",
-   "jebakan": "Pastikan ال itu tambahan. Pada أَلْقِ (lemparkanlah), alif dan lamnya bagian dari kata perbuatan.",
+   "jebakan": "Pastikan ال itu tambahan. Pada أَلْقِ (lemparkanlah), alif dan lamnya bagian dari kata kerja.",
    "istilah_baru": [
     "alif lam (ال)"
    ],
@@ -422,7 +423,7 @@
   {
    "id": "2.4",
    "tahap": 2,
-   "judul": "Sesuatu dan yang itu",
+   "judul": "Nakirah dan ma’rifah",
    "kaidah": "Nakirah belum tertentu: رَسُولًا (seorang rasul). Ma’rifah sudah tertentu: ٱلرَّسُولَ (rasul itu). Dua ayat berurutan ini menunjukkan keduanya.",
    "jebakan": "Nama diri (orang, suku, tempat) sudah tertentu walaupun bertanwin, seperti مُحَمَّدٌ dan قُرَيْشٍ.",
    "istilah_baru": [
@@ -457,7 +458,7 @@
   {
    "id": "2.5",
    "tahap": 2,
-   "judul": "Laki-laki dan perempuan",
+   "judul": "Mudzakkar dan muannats",
    "kaidah": "Setiap isim dianggap laki-laki (mudzakkar) atau perempuan (muannats), termasuk benda. Tanda muannats yang paling sering adalah ة di akhir. Isim tanpa tanda umumnya mudzakkar.",
    "jebakan": "Sebagian muannats tidak bertanda dan perlu dihafal, seperti أَرْض, نَار, dan شَمْس. Sebaliknya, خَلِيفَة berakhiran ة tetapi bisa dipakai untuk laki-laki.",
    "istilah_baru": [
@@ -484,10 +485,11 @@
   {
    "id": "2.6",
    "tahap": 2,
-   "judul": "Untuk dua",
+   "judul": "Mutsanna",
    "kaidah": "Isim untuk dua: akhiran ـَانِ atau ـَيْنِ ditambahkan pada bentuk tunggalnya.",
    "jebakan": "Akhiran ـَان belum tentu dua. ٱلْقُرْءَان dan ٱلْإِنسَٰن adalah satu.",
    "istilah_baru": [
+    "mufrad",
     "mutsanna"
    ],
    "contoh": [
@@ -514,7 +516,7 @@
   {
    "id": "2.7",
    "tahap": 2,
-   "judul": "Untuk banyak: akhirannya ditambah",
+   "judul": "Jamak salim",
    "kaidah": "Bentuk tunggalnya utuh, lalu ditambah ـُونَ atau ـِينَ (mudzakkar), atau ـَات (muannats, setelah ة tunggalnya dibuang).",
    "jebakan": "Bedakan ـَيْنِ (dua) dari ـِينَ (banyak). ٱلدِّين dan ٱلْمِسْكِين tunggal, karena ـِين-nya bagian dari kata. أَمْوَٰت juga bukan jamak salim: ta’nya sudah ada di bentuk tunggalnya, مَيِّت.",
    "istilah_baru": [
@@ -540,7 +542,7 @@
   {
    "id": "2.8",
    "tahap": 2,
-   "judul": "Untuk banyak: bentuknya berubah",
+   "judul": "Jamak taksir",
    "kaidah": "Bentuk tunggalnya berubah dari dalam: عَمَل menjadi أَعْمَٰل. Dihafal bersama bentuk tunggalnya.",
    "jebakan": "Tidak ada satu pola untuk semuanya. Pelajari selalu berpasangan: tunggal lalu jamaknya.",
    "istilah_baru": [
@@ -562,8 +564,8 @@
   {
    "id": "2.9",
    "tahap": 2,
-   "judul": "Kata ganti yang berdiri sendiri",
-   "kaidah": "هُوَ (dia laki-laki), هِىَ (dia perempuan), هُمْ (mereka), أَنتَ (kamu), أَنتُمْ (kalian), أَنَا (aku), نَحْنُ (kami). Untuk yang dikenai perbuatan: إِيَّاكَ (Engkau). Kata ganti termasuk isim dan selalu ma’rifah.",
+   "judul": "Dhamir munfashil (kata ganti terpisah)",
+   "kaidah": "هُوَ (dia laki-laki), هِىَ (dia perempuan), هُمْ (mereka), أَنتَ (kamu), أَنتُمْ (kalian), أَنَا (aku), نَحْنُ (kami). Untuk objek: إِيَّاكَ (Engkau). Kata ganti termasuk isim dan selalu ma’rifah.",
    "jebakan": "Kata “hanya” pada إِيَّاكَ نَعْبُدُ (hanya Engkau yang kami sembah) datang dari letaknya di depan, bukan dari arti إِيَّاكَ. Alif akhir أَنَا۠ dibaca pendek saat disambung.",
    "istilah_baru": [
     "dhamir munfashil"
@@ -588,7 +590,7 @@
   {
    "id": "2.10",
    "tahap": 2,
-   "judul": "Kata ganti milik",
+   "judul": "Dhamir muttashil (kata ganti milik)",
    "kaidah": "Kata ganti bisa menempel di akhir isim untuk menunjukkan milik: ـهُ dan ـهَا (‑nya), ـهُمْ (mereka), ـكَ (‑mu), ـكُمْ (kalian), ـِى (‑ku), ـنَا (kami). Isimnya menjadi ma’rifah.",
    "jebakan": "Isim yang diberi kata ganti milik tidak memakai ال dan tidak bertanwin. Isim yang dipasangkan dengan isim ma’rifah juga ma’rifah: رِحْلَةَ ٱلشِّتَآءِ.",
    "istilah_baru": [
@@ -622,7 +624,7 @@
   {
    "id": "2.11",
    "tahap": 2,
-   "judul": "Kata tunjuk",
+   "judul": "Isim isyarah (kata tunjuk)",
    "kaidah": "Untuk mudzakkar: هَٰذَا (ini), ذَٰلِكَ (itu). Untuk muannats: هَٰذِهِ (ini), تِلْكَ (itu). Untuk banyak orang: هَٰٓؤُلَآءِ (ini), أُو۟لَٰٓئِكَ (itu). Kata tunjuk termasuk isim dan selalu ma’rifah.",
    "jebakan": "Jamak benda umumnya diperlakukan seperti muannats tunggal, jadi memakai تِلْكَ: تِلْكَ ءَايَٰتُ ٱللَّهِ. Pada contoh pertama, وَ berarti “demi” (sumpah), bukan “dan”.",
    "istilah_baru": [
@@ -648,7 +650,7 @@
   {
    "id": "2.12",
    "tahap": 2,
-   "judul": "Sifat datang setelah yang disifati",
+   "judul": "Letak kata sifat",
    "kaidah": "Di bahasa Arab, sifat diletakkan setelah kata yang disifati: ٱلْبَلَدِ ٱلْأَمِينِ (negeri yang aman), نَارٌ حَامِيَةٌ (api yang sangat panas).",
    "jebakan": "Sifat ikut memakai ال atau tanwin seperti kata yang disifati. Bila hanya kata pertama yang ber-ال, biasanya itu bukan pasangan sifat.",
    "istilah_baru": [],
@@ -672,9 +674,9 @@
   {
    "id": "3.1",
    "tahap": 3,
-   "judul": "Fi’il, perbuatan dan waktunya",
-   "kaidah": "Kata perbuatan disebut fi’il. Bentuknya tiga: madhi (sudah), mudhari’ (sedang atau akan), amr (perintah).",
-   "jebakan": "Kata perbuatan bahasa Indonesia tidak berubah karena waktu. Di bahasa Arab, bentuk katanya yang berubah.",
+   "judul": "Fi’il (kata kerja)",
+   "kaidah": "Kata kerja disebut fi’il. Bentuknya tiga: madhi (sudah), mudhari’ (sedang atau akan), amr (perintah).",
+   "jebakan": "Kata kerja bahasa Indonesia tidak berubah karena waktu. Di bahasa Arab, bentuk katanya yang berubah.",
    "istilah_baru": [
     "fi’il",
     "madhi",
@@ -729,7 +731,7 @@
   {
    "id": "3.3",
    "tahap": 3,
-   "judul": "Madhi: dia dan mereka",
+   "judul": "Fi’il madhi: dia dan mereka",
    "kaidah": "Kita memakai فَعَلَ (melakukan) sebagai kata contoh. Yang dilihat akhirannya: فَعَلَ (dia laki-laki), فَعَلَتْ (dia perempuan), فَعَلُوا۟ (mereka).",
    "jebakan": "Alif setelah wawu jamak tidak dibaca. Jamak benda umumnya memakai bentuk perempuan tunggal: ثَقُلَتْ مَوَٰزِينُهُۥ.",
    "istilah_baru": [],
@@ -757,7 +759,7 @@
   {
    "id": "3.4",
    "tahap": 3,
-   "judul": "Madhi: kamu, kalian, aku, kami",
+   "judul": "Fi’il madhi: kamu, kalian, aku, kami",
    "kaidah": "Akhiran ـتَ (kamu laki-laki), ـتِ (kamu perempuan), ـتُمْ (kalian), ـتُ (aku), ـنَا (kami). Huruf sebelumnya bersukun.",
    "jebakan": "ـَتْ (dia perempuan) bisa dibaca ـَتِ karena bertemu ال: وَأَخْرَجَتِ ٱلْأَرْضُ. Lihat huruf sebelum ta’: berfathah berarti “dia”, bersukun berarti “kamu”.",
    "istilah_baru": [],
@@ -789,9 +791,9 @@
   {
    "id": "3.5",
    "tahap": 3,
-   "judul": "Madhi: berdua dan para perempuan",
-   "kaidah": "فَعَلَا (mereka berdua), فَعَلَتَا (mereka berdua, perempuan), فَعَلْنَ (para perempuan). Bentuk “kalian” فَعَلْتُمَا dan فَعَلْتُنَّ jarang muncul, jadi cukup dikenal dan tidak diujikan.",
-   "jebakan": "ـنَ (para perempuan) dan ـنَا (kami) hanya beda panjang: قُلْنَ dan قُلْنَا.",
+   "judul": "Fi’il madhi: mereka berdua dan mereka (perempuan)",
+   "kaidah": "فَعَلَا (mereka berdua), فَعَلَتَا (mereka berdua, perempuan), فَعَلْنَ (mereka, perempuan). Bentuk “kalian” فَعَلْتُمَا dan فَعَلْتُنَّ jarang muncul, jadi cukup dikenal dan tidak diujikan.",
+   "jebakan": "ـنَ (mereka, perempuan) dan ـنَا (kami) hanya beda panjang: قُلْنَ dan قُلْنَا.",
    "istilah_baru": [],
    "contoh": [
     {
@@ -813,11 +815,11 @@
   {
    "id": "3.6",
    "tahap": 3,
-   "judul": "Mudhari’: huruf depannya",
+   "judul": "Fi’il mudhari’: huruf mudhara’ah",
    "kaidah": "Mudhari’ diawali salah satu huruf أَنَيْتُ: hamzah untuk aku, nun untuk kami, ya’ untuk dia, ta’ untuk kamu atau dia perempuan.",
    "jebakan": "Awalan أ ن ي ت belum tentu mudhari’: تَبَّتْ dan أَخْرَجَ adalah madhi. تَفْعَلُ juga bisa berarti “kamu” atau “dia perempuan”.",
    "istilah_baru": [
-    "huruf mudhari’"
+    "huruf mudhara’ah"
    ],
    "contoh": [
     {
@@ -839,9 +841,9 @@
   {
    "id": "3.7",
    "tahap": 3,
-   "judul": "Mudhari’: akhirannya",
-   "kaidah": "يَفْعَلُونَ (mereka), تَفْعَلُونَ (kalian), يَفْعَلَانِ (mereka berdua), تَفْعَلِينَ (kamu perempuan), يَفْعَلْنَ (para perempuan).",
-   "jebakan": "Akhiran ـُونَ dan ـَانِ juga ada pada isim. Lihat depannya: تَعْبُدُونَ punya huruf mudhari’, jadi fi’il. عَٰبِدُونَ tidak, jadi isim.",
+   "judul": "Fi’il mudhari’: akhirannya",
+   "kaidah": "يَفْعَلُونَ (mereka), تَفْعَلُونَ (kalian), يَفْعَلَانِ (mereka berdua), تَفْعَلِينَ (kamu perempuan), يَفْعَلْنَ (mereka, perempuan).",
+   "jebakan": "Akhiran ـُونَ dan ـَانِ juga ada pada isim. Lihat depannya: تَعْبُدُونَ punya huruf mudhara’ah, jadi fi’il. عَٰبِدُونَ tidak, jadi isim.",
    "istilah_baru": [],
    "contoh": [
     {
@@ -871,7 +873,7 @@
   {
    "id": "3.8",
    "tahap": 3,
-   "judul": "Amr, bentuk perintah",
+   "judul": "Fi’il amr (kata perintah)",
    "kaidah": "Dari mudhari’ تَقْرَأُ, buang huruf depannya dan matikan akhirnya. Karena awalnya jadi mati, tambahkan alif: ٱقْرَأْ. Untuk banyak orang: ٱعْبُدُوا۟.",
    "jebakan": "Alif di depan amr ini tidak dibaca saat disambung: وَٱسْجُدْ. Sebagian amr dihafal dulu apa adanya, seperti قُلْ (katakanlah). Alasannya di Tahap 9.",
    "istilah_baru": [],
@@ -899,8 +901,8 @@
   {
    "id": "3.9",
    "tahap": 3,
-   "judul": "Kata ganti yang dikenai perbuatan",
-   "kaidah": "Kata ganti di akhir fi’il bisa menunjukkan yang dikenai: خَلَقَكُمْ (Dia menciptakan kalian), أَعْطَيْنَٰكَ (Kami memberimu). Untuk “aku” dipakai ـنِى: خَلَقَنِى (Dia menciptakanku).",
+   "judul": "Dhamir muttashil (kata ganti objek)",
+   "kaidah": "Kata ganti di akhir fi’il bisa menunjukkan objek: خَلَقَكُمْ (Dia menciptakan kalian), أَعْطَيْنَٰكَ (Kami memberimu). Untuk “aku” dipakai ـنِى: خَلَقَنِى (Dia menciptakanku).",
    "jebakan": "خَلَقْنَا berarti “Kami menciptakan”. خَلَقَنَا berarti “Dia menciptakan kami”. Beda satu tanda, beda pelaku.",
    "istilah_baru": [],
    "contoh": [
@@ -927,8 +929,8 @@
   {
    "id": "4.1",
    "tahap": 4,
-   "judul": "Huruf, kata kecil penghubung",
-   "kaidah": "Huruf di sini berarti kata tugas, bukan huruf hijaiyah. Ia tidak menerima tanda isim maupun tanda fi’il, dan artinya baru lengkap bersama kata lain.",
+   "judul": "Huruf (partikel)",
+   "kaidah": "Huruf di sini berarti partikel, bukan huruf hijaiyah. Ia tidak menerima tanda isim maupun tanda fi’il, dan artinya baru lengkap bersama kata lain.",
    "jebakan": "Kata pendek belum tentu huruf. هُوَ dan مَنْ adalah isim.",
    "istilah_baru": [
     "huruf"
@@ -976,7 +978,7 @@
   {
    "id": "4.3",
    "tahap": 4,
-   "judul": "Menyambung dan bertanya",
+   "judul": "Huruf ‘athaf dan istifham",
    "kaidah": "وَ (dan), فَـ (lalu, maka), dan ثُمَّ (kemudian) menyambung kata atau kalimat (‘athaf). أَ dan هَلْ (apakah) bertanya (istifham).",
    "jebakan": "Di awal banyak surah pendek, وَ berarti “demi” (sumpah), bukan “dan”: وَٱلْعَصْرِ.",
    "istilah_baru": [
@@ -1003,7 +1005,7 @@
   {
    "id": "4.4",
    "tahap": 4,
-   "judul": "Meniadakan",
+   "judul": "Huruf nafi (tidak, bukan)",
    "kaidah": "لَا (tidak), مَا (tidak), لَمْ (tidak, untuk yang lampau), dan لَنْ (tidak akan) meniadakan (nafi).",
    "jebakan": "مَا bisa berarti “tidak” (مَا وَدَّعَكَ) atau “apa yang” (مَا تَعْبُدُونَ). Lihat ayatnya.",
    "istilah_baru": [
@@ -1053,8 +1055,8 @@
   {
    "id": "4.6",
    "tahap": 4,
-   "judul": "Satu kata ganti, tiga tempat",
-   "kaidah": "Kata ganti yang sama bisa menempel pada isim (milik), fi’il (yang dikenai), atau huruf: رَبِّكَ (Tuhanmu), وَدَّعَكَ (meninggalkanmu), لَكَ (untukmu).",
+   "judul": "Dhamir muttashil di isim, fi’il, dan huruf",
+   "kaidah": "Kata ganti yang sama bisa menempel pada isim (milik), fi’il (objek), atau huruf: رَبِّكَ (Tuhanmu), وَدَّعَكَ (meninggalkanmu), لَكَ (untukmu).",
    "jebakan": "ـهُ bisa berbunyi ـهِ setelah kasrah atau ya’, seperti فِيهِ. Kata gantinya tetap sama. Sebelum kebanyakan kata ganti, لِـ dibaca لَـ: لَكَ.",
    "istilah_baru": [],
    "contoh": [
@@ -1081,7 +1083,7 @@
   {
    "id": "4.7",
    "tahap": 4,
-   "judul": "Kata sambung “yang”",
+   "judul": "Isim maushul (kata sambung “yang”)",
    "kaidah": "ٱلَّذِى (yang), ٱلَّتِى (yang, perempuan), ٱلَّذِينَ (orang-orang yang) disebut isim maushul. Artinya dilengkapi keterangan sesudahnya, yaitu shilah. Isim maushul selalu ma’rifah.",
    "jebakan": "مَنْ dan مَا juga bisa menjadi maushul, tidak selalu kata tanya.",
    "istilah_baru": [
@@ -1108,10 +1110,13 @@
   {
    "id": "4.8",
    "tahap": 4,
-   "judul": "Kata tanya dan kata syarat",
+   "judul": "Isim istifham dan isim syarat",
    "kaidah": "مَنْ (siapa), مَا (apa), أَيْنَ (di mana), كَيْفَ (bagaimana), أَىّ (yang mana) adalah isim, bukan huruf. Sebagiannya juga berarti “siapa saja yang” atau “apa saja yang” (syarat).",
    "jebakan": "مَا yang berarti “tidak” adalah huruf. مَا yang berarti “apa” atau “apa saja yang” adalah isim. هَلْ dan أَ juga bertanya, tetapi keduanya huruf.",
-   "istilah_baru": [],
+   "istilah_baru": [
+    "isim istifham",
+    "isim syarat"
+   ],
    "contoh": [
     {
      "lokasi": "105:1:1-4",
@@ -1148,7 +1153,7 @@
   {
    "id": "4.10",
    "tahap": 4,
-   "judul": "Akar yang hurufnya berubah",
+   "judul": "Akar dengan huruf ‘illat",
    "kaidah": "Huruf و dan ي di akar sering berubah atau hilang: قَالَ dari ق و ل, ٱهْدِ dari ه د ي. Cukup dikenali dulu.",
    "jebakan": "Perubahan rincinya belum diuji di sini. Itu tugas Tahap 9.",
    "istilah_baru": [
@@ -1219,7 +1224,7 @@
    "id": "5.2",
    "tahap": 5,
    "judul": "Mu’rab dan mabni",
-   "kaidah": "Mu’rab berubah akhirnya, mabni tetap. Yang mabni: semua huruf, madhi, amr, dhamir, kebanyakan isyarah dan maushul, serta mudhari’ yang langsung bersambung nun para perempuan atau nun penguat (Tahap 7).",
+   "kaidah": "Mu’rab berubah akhirnya, mabni tetap. Yang mabni: semua huruf, madhi, amr, dhamir, kebanyakan isyarah dan maushul, serta mudhari’ yang langsung bersambung nun mereka (perempuan) atau nun penguat (Tahap 7).",
    "jebakan": "Al-Ajurrumiyyah menyebut amr “majzum” (istilah Kufah). Aplikasi memakai istilah Bashrah, “mabni”. Bentuk katanya sama.",
    "istilah_baru": [],
    "contoh": [
@@ -1950,7 +1955,7 @@
   {
    "id": "8.3",
    "tahap": 8,
-   "judul": "Peta mazid dan ruba’i",
+   "judul": "Fi’il mazid dan ruba’i",
    "kaidah": "Akar tiga huruf bisa ditambah satu, dua, atau tiga huruf, dan tambahannya sering menggeser makna. Akar empat huruf berwazan فَعْلَلَ, seperti زَلْزَلَ.",
    "jebakan": "Makna wazan adalah kecenderungan, bukan rumus. Cocokkan dengan arti ayat.",
    "istilah_baru": [],
@@ -2230,7 +2235,7 @@
   {
    "id": "9.1",
    "tahap": 9,
-   "judul": "Peta shahih dan mu’tal",
+   "judul": "Fi’il shahih dan mu’tal",
    "kaidah": "Shahih: salim, mahmuz, mudha’af. Mu’tal: mitsal, ajwaf, naqish, dan lafif, menurut letak و atau ي.",
    "jebakan": "Kelas ditentukan dari akar, dan bisa rangkap: جَآءَ ajwaf sekaligus mahmuz. Soal menerima kedua jawaban.",
    "istilah_baru": [],
@@ -2646,7 +2651,7 @@
   {
    "id": "10.11",
    "tahap": 10,
-   "judul": "Bilangan dan yang dihitung",
+   "judul": "‘Adad dan ma’dud (bilangan)",
    "kaidah": "3–10: yang dihitung jamak dan jar. 11–99: tunggal dan nashab. 100 dan 1000: tunggal dan jar.",
    "jebakan": "Bilangan 3–10 berlawanan jenis dengan bentuk tunggal yang dihitung: سَبْعَ لَيَالٍ وَثَمَٰنِيَةَ أَيَّامٍ.",
    "istilah_baru": [],

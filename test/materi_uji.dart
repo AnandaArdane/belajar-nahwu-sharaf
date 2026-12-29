@@ -13,19 +13,12 @@ Map<String, String> judulKurikulum() => {
     p['id']: p['judul'],
 };
 
-/// Materi aplikasi, ditambah istilah yang pelajarannya belum ada di `data/`.
+/// Materi aplikasi.
 Materi materiUji() {
-  final istilah = bacaJson('data/materi/istilah.json');
   return Materi(
     surah: bacaJson('data/materi/surah.json'),
     syarat: bacaJson('data/materi/syarat.json'),
-    istilah: {
-      ...istilah,
-      'istilah': <String, dynamic>{
-        ...istilah['istilah'],
-        ...bacaJson('test/data/istilah.json'),
-      },
-    },
+    istilah: bacaJson('data/materi/istilah.json'),
     kosakata: [
       for (final berkas in Directory('data/kosakata').listSync())
         if (berkas.path.endsWith('.json')) bacaJson(berkas.path),
@@ -36,6 +29,7 @@ Materi materiUji() {
 /// Isi aplikasi seandainya hanya sesi yang memuat [pelajaran] yang berkasnya
 /// ada, supaya tesnya tidak berubah saat pelajaran lain ditambah.
 Isi hanyaSesi(Isi isi, String pelajaran) => (
+  materi: isi.materi,
   jalur: Jalur([
     for (final t in isi.jalur.tahap)
       TahapJalur(

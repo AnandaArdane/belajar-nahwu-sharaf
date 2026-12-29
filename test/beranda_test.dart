@@ -174,7 +174,7 @@ void main() {
         tombol: tombol,
         gaya: gaya,
         ketuk: () {},
-        besok: 'Sesuatu dan yang itu',
+        besok: 'Nakirah dan ma\'rifah',
       ),
       pekan: PekanIni(
         hariIni: rabu,
@@ -375,11 +375,11 @@ void main() {
 
     await pasang();
     await cocok('JalurBesok');
-    await ketuk('Sesuatu dan yang itu');
+    await ketuk('Nakirah dan ma\'rifah');
     await cocok('JalurBesokKetuk');
     await ketuk('Tutup');
     expect(latihan, 0);
-    await ketuk('Sesuatu dan yang itu');
+    await ketuk('Nakirah dan ma\'rifah');
     await ketuk('Latihan lagi');
     expect(latihan, 1);
     expect(find.text('Tutup'), findsNothing);
@@ -388,7 +388,7 @@ void main() {
     // Teks yang tidak muat akan melempar galat dan menggagalkan tes.
     for (final skala in [1.0, 1.5, 2.0]) {
       await pasang(ukuran: const Size(320, 568), skala: skala);
-      await ketuk('Sesuatu dan yang itu');
+      await ketuk('Nakirah dan ma\'rifah');
       expect(tester.takeException(), isNull);
       await ketuk('Tutup');
     }

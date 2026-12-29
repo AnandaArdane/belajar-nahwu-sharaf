@@ -1,11 +1,11 @@
 {
   "format": 1,
   "id": "1.7",
-  "judul": "Kalimat tanpa “adalah”",
-  "gambaran": "Bahasa Arab bisa menyusun kalimat tanpa kata “adalah”. Bacalah yang dibicarakan dulu, lalu beritanya.",
+  "judul": "Subjek dan predikat",
+  "gambaran": "Bahasa Arab bisa menyusun kalimat tanpa kata “adalah”. Temukan subjeknya dulu, lalu predikatnya.",
   "poin": [
     "Kalimat dari dua bagian",
-    "Yang dibicarakan, lalu beritanya",
+    "Subjek, lalu predikat",
     "Kalimat yang lebih panjang"
   ],
   "warna": "netral",
@@ -16,25 +16,25 @@
       "visual": {"jenis": "kata", "kata": {"lokasi": "42:15:19-20", "teks": "ٱللَّهُ رَبُّنَا", "dari": ["rabbuna"], "bagian": ["ٱللَّهُ", " رَبُّنَا"], "tandai": [1]}}
     },
     {
-      "judul": "Yang dibicarakan, lalu beritanya",
-      "isi": "Tidak ada kata Arab untuk “adalah” di antara keduanya. Hafalkan رَبُّنَا utuh dulu, artinya Tuhan kami.",
+      "judul": "Subjek, lalu predikat",
+      "isi": "Subjek adalah yang dibicarakan, dan predikat menjelaskannya. Tidak ada “adalah” di antaranya. Hafalkan رَبُّنَا utuh dulu, artinya Tuhan kami.",
       "visual": {
         "jenis": "banding",
         "baris": [
-          {"label": "yang dibicarakan: Allah", "kata": {"lokasi": "42:15:19", "teks": "ٱللَّهُ"}},
-          {"label": "beritanya: Tuhan kami", "kata": {"lokasi": "42:15:20", "teks": "رَبُّنَا", "dari": ["rabbuna"]}}
+          {"label": "subjek: Allah", "kata": {"lokasi": "42:15:19", "teks": "ٱللَّهُ"}},
+          {"label": "predikat: Tuhan kami", "kata": {"lokasi": "42:15:20", "teks": "رَبُّنَا", "dari": ["rabbuna"]}}
         ]
       }
     },
     {
-      "judul": "Yang dibicarakan bisa lebih panjang",
+      "judul": "Subjek bisa lebih panjang",
       "isi": "Bersama-sama, ketiganya berarti “hartamu dan anak-anakmu adalah cobaan”. Akhiran “-mu” dibahas di Tahap 2.",
       "visual": {
         "jenis": "daftar",
         "baris": [
           {"label": "hartamu", "kata": {"lokasi": "8:28:3", "teks": "أَمْوَٰلُكُمْ", "dari": ["amwal"]}},
           {"label": "dan anak-anakmu", "kata": {"lokasi": "8:28:4", "teks": "وَأَوْلَـٰدُكُمْ", "dari": ["awlad"]}},
-          {"label": "beritanya: cobaan", "kata": {"lokasi": "8:28:5", "teks": "فِتْنَةٌ"}}
+          {"label": "predikat: cobaan", "kata": {"lokasi": "8:28:5", "teks": "فِتْنَةٌ"}}
         ]
       }
     }
@@ -67,7 +67,7 @@
         "jawab": 0,
         "alasan": "Di ayatnya, kata ini disebut setelah harta."
       },
-      {"id": "cek-4", "kata": "fitnah", "pilihan": ["amwal", "alhamd", "awlad", "fitnah"], "jawab": 3, "alasan": "Di ayatnya, kata ini beritanya."},
+      {"id": "cek-4", "kata": "fitnah", "pilihan": ["amwal", "alhamd", "awlad", "fitnah"], "jawab": 3, "alasan": "Di ayatnya, kata ini predikatnya."},
       {
         "id": "cek-5",
         "kata": "rabbuna",
@@ -81,12 +81,12 @@
   "ringkasan": {
     "judul": "Dua bagian, sudah kalimat",
     "baris": [
-      {"kata": {"kosakata": "allah"}, "teks": "Yang dibicarakan, disebut dulu"},
-      {"kata": {"kosakata": "rabbuna"}, "teks": "Beritanya, berarti Tuhan kami"},
+      {"kata": {"kosakata": "allah"}, "teks": "Subjek, disebut dulu"},
+      {"kata": {"kosakata": "rabbuna"}, "teks": "Predikat, berarti Tuhan kami"},
       {"kata": {"kosakata": "amwal"}, "teks": "Berarti harta"},
       {"kata": {"kosakata": "awlad"}, "teks": "Berarti anak-anak"}
     ],
-    "isi": "Jangan mencari kata Arab untuk “adalah”. Baca yang dibicarakan, lalu beritanya, dan tambahkan “adalah” saat mengartikan.",
+    "isi": "Jangan mencari kata Arab untuk “adalah”. Baca subjeknya, lalu predikatnya, dan tambahkan “adalah” saat mengartikan.",
     "selain": {"kata": {"kosakata": "rabbuka"}, "teks": "Mirip, tetapi berarti Tuhanmu."}
   },
   "latihan": [
@@ -129,7 +129,7 @@
             {"teks": "bagi Allah, Tuhan kami", "dari": ["li", "allah", "rabbuna"]}
           ],
           "jawab": 2,
-          "alasan": "Yang dibicarakan Allah, dan beritanya Tuhan kami."
+          "alasan": "Subjeknya Allah, dan predikatnya Tuhan kami."
         },
         {
           "id": "ayat-2",
@@ -141,14 +141,14 @@
             {"teks": "hartamu dari anak-anakmu", "dari": ["amwal", "min", "awlad"]}
           ],
           "jawab": 0,
-          "alasan": "Keduanya yang dibicarakan. Beritanya ada di kata sesudahnya."
+          "alasan": "Keduanya subjek. Predikatnya ada di kata sesudahnya."
         },
         {
           "id": "ayat-3",
           "nyala": "8:28:5",
           "pilihan": ["amwal", "ilm", "alhamd", "fitnah"],
           "jawab": 3,
-          "alasan": "Ini beritanya: harta dan anak-anak adalah cobaan."
+          "alasan": "Ini predikatnya: harta dan anak-anak adalah cobaan."
         },
         {
           "id": "ayat-4",
@@ -160,7 +160,7 @@
             {"teks": "Tuhan kami dan Allah", "dari": ["rabbuna", "wa", "allah"]}
           ],
           "jawab": 1,
-          "alasan": "Sekarang yang dibicarakan Tuhan kami, dan beritanya Allah."
+          "alasan": "Sekarang subjeknya Tuhan kami, dan predikatnya Allah."
         },
         {
           "id": "ayat-5",
@@ -172,7 +172,7 @@
             {"teks": "Tuhan kami menciptakan", "dari": ["rabbuna", "khalaqa"]}
           ],
           "jawab": 2,
-          "alasan": "Beritanya bisa juga kata perbuatan."
+          "alasan": "Predikatnya bisa juga kata kerja."
         }
       ]
     }

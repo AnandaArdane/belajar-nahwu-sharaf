@@ -1,18 +1,18 @@
 {
   "format": 1,
   "id": "1.8",
-  "judul": "Dua kata yang berpasangan",
-  "gambaran": "Dua kata bisa bersambung untuk menunjukkan “milik” atau “dari”. Di sini kamu belajar mengartikan keduanya.",
+  "judul": "Frasa, gabungan dua kata",
+  "gambaran": "Frasa bisa menunjukkan “milik” atau “dari” tanpa kata tambahan. Di sini kamu belajar mengartikan keduanya.",
   "poin": [
     "Dua kata tanpa kata tambahan",
-    "Tiga pasangan kata",
-    "Beda pasangan dan kalimat"
+    "Tiga contoh frasa",
+    "Beda frasa dan kalimat"
   ],
   "warna": "netral",
   "langkah": [
     {
-      "judul": "Dua kata yang berpasangan",
-      "isi": "Dua kata bisa bersambung untuk menunjukkan “milik” atau “dari”, tanpa kata tambahan. بِسْمِ ٱللَّهِ berarti “dengan nama Allah”.",
+      "judul": "Frasa, gabungan dua kata",
+      "isi": "Dua kata bisa menjadi satu frasa untuk menunjukkan “milik” atau “dari”, tanpa kata tambahan. بِسْمِ ٱللَّهِ berarti “dengan nama Allah”.",
       "visual": {"jenis": "kata", "kata": {"lokasi": "1:1:1-2", "teks": "بِسْمِ ٱللَّهِ", "bagian": ["بِسْمِ", " ٱللَّهِ"], "tandai": [1]}}
     },
     {
@@ -34,8 +34,8 @@
       }
     },
     {
-      "judul": "Pasangan belum menjadi kalimat",
-      "isi": "Pasangan hanya menyebut sesuatu, belum memberi beritanya. Baris kedua sudah kalimat, karena ada yang dibicarakan dan ada beritanya.",
+      "judul": "Frasa belum menjadi kalimat",
+      "isi": "Frasa hanya menyebut sesuatu, belum punya predikat. Baris kedua sudah kalimat, karena ada subjek dan predikatnya.",
       "visual": {
         "jenis": "banding",
         "baris": [
@@ -66,14 +66,14 @@
     ]
   },
   "ringkasan": {
-    "judul": "Pasangan kata",
+    "judul": "Frasa dan artinya",
     "baris": [
       {"kata": {"kosakata": "rabb"}, "teks": "Berarti Tuhan"},
       {"kata": {"kosakata": "alamin"}, "teks": "Berarti semesta alam"},
-      {"kata": {"lokasi": "1:2:3-4", "teks": "رَبِّ ٱلْعَـٰلَمِينَ", "dari": ["rabb", "alamin"]}, "teks": "Pasangan, berarti Tuhan semesta alam"},
-      {"kata": {"lokasi": "1:1:1-2", "teks": "بِسْمِ ٱللَّهِ"}, "teks": "Pasangan, berarti dengan nama Allah"}
+      {"kata": {"lokasi": "1:2:3-4", "teks": "رَبِّ ٱلْعَـٰلَمِينَ", "dari": ["rabb", "alamin"]}, "teks": "Frasa, berarti Tuhan semesta alam"},
+      {"kata": {"lokasi": "1:1:1-2", "teks": "بِسْمِ ٱللَّهِ"}, "teks": "Frasa, berarti dengan nama Allah"}
     ],
-    "isi": "Kalau dua kata berpasangan, artikan yang pertama, lalu lengkapi dengan yang kedua. Kadang terasa ada “milik” atau “dari” di antaranya.",
+    "isi": "Kalau dua kata menjadi satu frasa, artikan yang pertama, lalu lengkapi dengan yang kedua. Kadang terasa ada “milik” atau “dari” di antaranya.",
     "selain": {"kata": {"lokasi": "42:15:19-20", "teks": "ٱللَّهُ رَبُّنَا"}, "teks": "Ini kalimat: Allah adalah Tuhan kami."}
   },
   "latihan": [
@@ -141,7 +141,7 @@
             {"teks": "dari Tuhan semesta alam", "dari": ["min", "rabb", "alamin"], "kutipan": "dari Tuhan semesta alam"}
           ],
           "jawab": 3,
-          "alasan": "مِنْ berarti dari, lalu disusul pasangan yang sudah kamu kenal."
+          "alasan": "مِنْ berarti dari, lalu disusul frasa yang sudah kamu kenal."
         },
         {
           "id": "ayat-4",
@@ -165,7 +165,7 @@
             {"teks": "Allah adalah Tuhanmu", "dari": ["allah", "rabbuka"]}
           ],
           "jawab": 1,
-          "alasan": "Ini bukan pasangan, tetapi kalimat. Tuhan kami adalah beritanya."
+          "alasan": "Ini bukan frasa, tetapi kalimat. Tuhan kami adalah predikatnya."
         }
       ]
     }

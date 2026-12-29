@@ -1,9 +1,9 @@
 {
   "format": 1,
   "id": "1.2",
-  "judul": "Tanda bunyi bisa mengubah arti",
-  "pendek": "Tanda bunyi",
-  "gambaran": "Satu tanda bunyi saja bisa mengubah arti kata. Di sini kamu mengenali tanda-tanda itu beserta namanya.",
+  "judul": "Harakat bisa mengubah arti",
+  "pendek": "Harakat",
+  "gambaran": "Satu harakat saja bisa mengubah arti kata. Di sini kamu mengenali harakat dan tanda lain beserta namanya.",
   "poin": [
     "Dua kata yang beda satu tanda",
     "Nama fathah, kasrah, dan dhammah",
@@ -23,8 +23,8 @@
       }
     },
     {
-      "judul": "Nama tiga tanda bunyi",
-      "isi": "Kamu sudah bisa membacanya, sekarang kenali namanya. يَقُولُ berarti berkata. Dhammahnya ada dua.",
+      "judul": "Nama tiga harakat",
+      "isi": "Nama tiga {harakat|harakat} ini {fathah|fathah}, {kasrah|kasrah}, dan {dhammah|dhammah}. يَقُولُ berarti berkata. Dhammahnya ada dua.",
       "visual": {
         "jenis": "daftar",
         "baris": [
@@ -36,7 +36,7 @@
     },
     {
       "judul": "Tiga tanda lainnya",
-      "isi": "ٱلنَّاسِ berarti manusia. {tanwin|Tanwin} adalah harakat rangkap di akhir kata, dibaca seperti ada bunyi n.",
+      "isi": "ٱلنَّاسِ berarti manusia. {sukun|Sukun} menandai huruf mati, {tasydid|tasydid} huruf dobel, dan {tanwin|tanwin} bunyi n di akhir kata.",
       "visual": {
         "jenis": "daftar",
         "baris": [
@@ -76,7 +76,7 @@
       {"kata": {"kosakata": "nas"}, "teks": "Berarti manusia"},
       {"kata": {"kosakata": "yaqulu"}, "teks": "Berarti berkata"}
     ],
-    "isi": "Di mushaf, sukun bisa tidak tertulis atau berganti harakat karena kata sesudahnya. Katanya tetap sama.",
+    "isi": "Di mushaf, {sukun|sukun} bisa tidak tertulis atau berganti {harakat|harakat} karena kata sesudahnya. Katanya tetap sama.",
     "selain": {"kata": {"lokasi": "114:6:1", "teks": "مِنَ"}, "teks": "Ini tetap مِنْ, artinya dari."}
   },
   "latihan": [

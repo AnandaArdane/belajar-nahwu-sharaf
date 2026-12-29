@@ -122,7 +122,7 @@ void main() {
     await ketuk(tester, 'Huruf');
     expect(find.text('Belum tepat'), findsOneWidget);
     // Yang dijelaskan jawabannya, bukan pilihannya.
-    expect(find.textContaining("Fi'il. Kata ini"), findsOneWidget);
+    expect(find.textContaining("Fi'il. Ini kata kerja"), findsOneWidget);
     // Jawabannya tidak bisa diganti.
     await ketuk(tester, "Fi'il");
     expect(find.text('Belum tepat'), findsOneWidget);

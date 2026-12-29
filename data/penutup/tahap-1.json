@@ -33,8 +33,8 @@
           "jawab": 1,
           "alasan": "بِـ berarti dengan, lalu disusul nama Allah."
         },
-        {"id": "tutup-2", "nyala": "1:1:3", "pilihan": ["rahman", "rahim", "alim", "rabbuna"], "jawab": 0, "alasan": "Kata ini menamai sifat."},
-        {"id": "tutup-3", "nyala": "1:1:4", "pilihan": ["alamin", "alim", "rahim", "rabbuna"], "jawab": 2, "alasan": "Kata ini juga menamai sifat."},
+        {"id": "tutup-2", "nyala": "1:1:3", "pilihan": ["rahman", "rahim", "alim", "rabbuna"], "jawab": 0, "alasan": "Ini kata sifat."},
+        {"id": "tutup-3", "nyala": "1:1:4", "pilihan": ["alamin", "alim", "rahim", "rabbuna"], "jawab": 2, "alasan": "Ini juga kata sifat."},
         {"id": "tutup-4", "nyala": "1:2:1", "pilihan": ["alim", "ism", "rahman", "alhamd"], "jawab": 3, "alasan": "Terjemahan ayat ini juga dimulai dengan segala puji."},
         {
           "id": "tutup-5",
@@ -58,7 +58,7 @@
             {"teks": "Tuhan semesta alam", "dari": ["rabb", "alamin"], "kutipan": "Tuhan[3] semesta alam"}
           ],
           "jawab": 3,
-          "alasan": "Dua kata ini berpasangan, jadi dibaca bersambung."
+          "alasan": "Dua kata ini satu frasa, jadi dibaca bersambung."
         },
         {"id": "tutup-7", "nyala": "1:3:2", "pilihan": ["rabbuna", "rahim", "ism", "alamin"], "jawab": 1, "alasan": "Kata ini sama dengan yang ada di ayat 1."}
       ]

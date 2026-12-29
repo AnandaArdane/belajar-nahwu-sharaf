@@ -37,11 +37,11 @@ class Component extends DCLogic {
 state = { on: [], akhir: -1, tanda: {} };
 componentDidMount() { const a = this.props.awal; if (a) this.setState(a === 'keliru' ? { on: [0, 1], akhir: 1 } : { on: [0, 2, 3], akhir: 3 }); }
 renderVals() {
-const K = [['فِى', 1, 'Dapat satu. Cari lagi.'], ['ٱلْحَمِيمِ', 0, 'Itu isim, karena diawali ال.'], ['ثُمَّ', 1, 'Dapat satu. Cari lagi.'], ['فِى', 1, 'Dapat satu. Cari lagi.'], ['ٱلنَّارِ', 0, 'Itu isim, karena diawali ال.'], ['يُسْجَرُونَ', 0, "Itu fi'il, karena menunjukkan perbuatan."]];
+const K = [['فِى', 1, 'Dapat satu. Cari lagi.'], ['ٱلْحَمِيمِ', 0, 'Itu isim, karena diawali ال.'], ['ثُمَّ', 1, 'Dapat satu. Cari lagi.'], ['فِى', 1, 'Dapat satu. Cari lagi.'], ['ٱلنَّارِ', 0, 'Itu isim, karena diawali ال.'], ['يُسْجَرُونَ', 0, "Itu fi'il, yaitu kata kerja."]];
 const s = this.state, n = s.on.filter((i) => K[i][1]).length, d = n === 3;
 const o = { belum: !(d), sudah: !!(d), fbBg: (true) ? '#FFCF33' : '#E2D3E7', fbJudul: (true) ? 'Benar' : 'Belum tepat',
 temu: n, titik: [0, 1, 2].map((i) => ({ bg: i < n ? '#8FE0C0' : 'transparent' })),
-petunjuk: s.akhir < 0 ? "Ketuk kata kecil yang artinya baru lengkap bersama kata lain. Ada tiga." : K[s.akhir][2],
+petunjuk: s.akhir < 0 ? "Ketuk partikel, misalnya kata depan. Ada tiga." : K[s.akhir][2],
 ulang: () => this.setState({ on: [], akhir: -1, tanda: {} }),
 kata: K.map((k, i) => { const on = s.on.includes(i), y = on && k[1]; return { t: k[0], on, r: y ? '0' : '18px', potong: y ? 'polygon(24px 0, calc(100% - 24px) 0, 100% 50%, calc(100% - 24px) 100%, 24px 100%, 0 50%)' : 'none', bg: y ? '#8FE0C0' : (on ? '#FFFFFF' : '#F6F0F8'), tepi: y ? '#8FE0C0' : (on ? '#BFA3C9' : '#F6F0F8'), garis: on && !y ? 'dashed' : 'solid', ketuk: () => !d && this.setState({ on: on ? s.on : [...s.on, i], akhir: i }) }; }) };
 const td = this.state.tanda || {}, ub = (x) => this.setState({ tanda: { ...td, ...x } });

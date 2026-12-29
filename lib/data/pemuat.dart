@@ -15,6 +15,7 @@ import 'sumber.dart';
 
 /// Isi aplikasi dari folder `data/`.
 typedef Isi = ({
+  Materi materi,
   Jalur jalur,
   List<SurahMenyala> surah,
   List<PilihanLatihan> latihan,
@@ -69,6 +70,7 @@ class Pemuat {
     );
     final bank = await this.bank();
     return (
+      materi: materi,
       jalur: jalur,
       surah: bacaMenyala(
         await _baca('data/materi/menyala.json'),

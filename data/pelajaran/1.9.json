@@ -1,8 +1,8 @@
 {
   "format": 1,
   "id": "1.9",
-  "judul": "Kata sama, akhirnya berbeda",
-  "pendek": "Akhir kata yang berbeda",
+  "judul": "Harakat akhir bisa berubah",
+  "pendek": "Harakat akhir",
   "gambaran": "Harakat terakhir sebuah kata bisa berganti, tetapi artinya tetap. Di sini kamu belajar mengenalinya.",
   "poin": [
     "Satu kata dengan tiga harakat akhir",
@@ -12,8 +12,8 @@
   "warna": "netral",
   "langkah": [
     {
-      "judul": "Kata sama, akhirnya berbeda",
-      "isi": "Harakat terakhir sebuah kata bisa berganti sesuai tempatnya di kalimat. Artinya tetap: ketiganya berarti Allah.",
+      "judul": "Harakat akhir bisa berubah",
+      "isi": "{harakat|Harakat} terakhir sebuah kata bisa berganti sesuai tempatnya di kalimat. Artinya tetap: ketiganya berarti Allah.",
       "visual": {
         "jenis": "daftar",
         "baris": [
@@ -66,7 +66,7 @@
       {"kata": {"lokasi": "1:1:2", "teks": "ٱللَّهِ", "bagian": ["ٱللَّ", "هِ"], "tandai": [1]}, "teks": "Berarti Allah, akhirnya kasrah"},
       {"kata": {"kosakata": "inna"}, "teks": "Kata baru, berarti sesungguhnya"}
     ],
-    "isi": "Kalau hanya harakat terakhirnya yang berbeda, artikan sebagai kata yang sama. Alasannya ada di Tahap 5.",
+    "isi": "Kalau hanya {harakat|harakat} terakhirnya yang berbeda, artikan sebagai kata yang sama. Alasannya ada di Tahap 5.",
     "selain": {"kata": {"kosakata": "rabbi"}, "teks": "Akhirannya yang berbeda, berarti Tuhanku."}
   },
   "latihan": [

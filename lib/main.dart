@@ -5,6 +5,7 @@ import 'data/kemajuan.dart';
 import 'data/pemuat.dart';
 import 'data/tanda.dart';
 import 'gaya/tema.dart';
+import 'komponen/kamus_istilah.dart';
 import 'komponen/kepala_ungu.dart';
 import 'layar/utama.dart';
 
@@ -48,8 +49,18 @@ class BelajarApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: temaAplikasi,
       // Layar berkepala ungu menggantinya sendiri.
-      builder: (context, layar) =>
-          AnnotatedRegion(value: gayaBarTerang, child: layar!),
+      builder: (context, layar) => AnnotatedRegion(
+        value: gayaBarTerang,
+        child: ListenableBuilder(
+          listenable: kemajuan,
+          builder: (context, layar) => KamusIstilah(
+            isi.materi,
+            pelajaran: isi.jalur.terakhirLulus(kemajuan),
+            child: layar!,
+          ),
+          child: layar,
+        ),
+      ),
       home: LayarUtama(isi, kemajuan: kemajuan, tanda: tanda, jam: jam),
     );
   }

@@ -1,7 +1,7 @@
 {
   "format": 1,
   "id": "2.4",
-  "judul": "Sesuatu dan yang itu",
+  "judul": "Nakirah dan ma'rifah",
   "gambaran": "Isim bisa belum tertentu, misalnya seorang rasul, atau sudah tertentu, misalnya rasul itu. Keduanya punya nama.",
   "poin": [
     "Arti nakirah dan ma'rifah",
@@ -11,7 +11,7 @@
   "warna": "isim",
   "langkah": [
     {
-      "judul": "Sesuatu dan yang itu",
+      "judul": "Nakirah dan ma'rifah",
       "isi": "{nakirah|Nakirah} belum tertentu: seorang rasul. {marifah|Ma'rifah} sudah tertentu: rasul itu. Keduanya ada di dua ayat yang berurutan.",
       "visual": {
         "jenis": "banding",
@@ -117,7 +117,7 @@
       {"kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ"}, "teks": "Ma'rifah, karena nama orang"},
       {"kata": {"lokasi": "106:1:2", "teks": "قُرَيْشٍ", "dari": ["quraysh"]}, "teks": "Ma'rifah, karena nama suku"}
     ],
-    "isi": "Isim yang diawali ال sudah tertentu. Isim yang bertanwin umumnya belum tertentu, kecuali nama diri."
+    "isi": "{isim|Isim} yang diawali ال sudah tertentu. Isim yang bertanwin umumnya belum tertentu, kecuali nama diri."
   },
   "latihan": [
     {

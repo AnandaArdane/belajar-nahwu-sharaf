@@ -18,7 +18,7 @@
       "kartu": { "gaya": "bentuk", "kata": [{ "lokasi": "1:5:2", "teks": "نَعْبُدُ", "bagian": ["نَ", "عْبُدُ"], "tandai": [0] }] }
     },
     {
-      "jenis": "akar", "tahap": 4, "judul": "Detektif akar", "isi": "Temukan tiga huruf asal",
+      "jenis": "akar", "tahap": 4, "judul": "Detektif akar", "isi": "Temukan tiga huruf akar",
       "kartu": { "gaya": "akar", "kata": [{ "lokasi": "2:13:19", "teks": "يَعْلَمُونَ", "bagian": ["يَ", "عْ", "لَ", "مُ", "ونَ"], "tandai": [1, 2, 3] }] }
     },
     {

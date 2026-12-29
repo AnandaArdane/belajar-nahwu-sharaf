@@ -71,7 +71,8 @@
     { "x": 330, "y": 194, "lebar": 28, "tinggi": 18, "alasan": "Alif kecil tanpa tatweel di desain, sedangkan aplikasi mengikuti Tanzil" }
   ],
   "BaruJelas": [
-    { "x": 204, "y": 441, "lebar": 122, "tinggi": 26, "alasan": "Di desain, istilah Tanwin tidak bergaris bawah dan tidak bisa diketuk seperti di papan penjelasan lain" },
+    { "x": 116, "y": 485, "lebar": 68, "tinggi": 9, "alasan": "Garis titik istilah turun kurang dari 1 px karena tinggi baris Flutter dibulatkan, jadi titiknya tidak jatuh di tempat yang sama" },
+    { "x": 22, "y": 509, "lebar": 60, "tinggi": 6, "alasan": "Garis titik istilah turun kurang dari 1 px karena tinggi baris Flutter dibulatkan, jadi titiknya tidak jatuh di tempat yang sama" },
     { "x": 20, "y": 768, "lebar": 350, "tinggi": 56, "alasan": "Tombol kembali tidak digambar di papan ini. Tombolnya sudah dibandingkan di P11Jelas3" }
   ],
   "JalurBesokKetuk": [

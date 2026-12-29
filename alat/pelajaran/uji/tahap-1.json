@@ -33,7 +33,7 @@
           "jawab": 1,
           "alasan": "بِـ berarti dengan, lalu disusul nama Allah."
         },
-        {"id": "tutup-2", "nyala": "1:1:4", "pilihan": ["alamin", "alim", "rahim", "rabbuna"], "jawab": 2, "alasan": "Kata ini menamai sifat."},
+        {"id": "tutup-2", "nyala": "1:1:4", "pilihan": ["alamin", "alim", "rahim", "rabbuna"], "jawab": 2, "alasan": "Ini kata sifat."},
         {
           "id": "tutup-3",
           "nyala": "1:2:3-4",
@@ -44,7 +44,7 @@
             {"teks": "Tuhan semesta alam", "dari": ["rabb", "alamin"], "kutipan": "Tuhan[3] semesta alam"}
           ],
           "jawab": 3,
-          "alasan": "Dua kata ini berpasangan, jadi dibaca bersambung."
+          "alasan": "Dua kata ini satu frasa, jadi dibaca bersambung."
         },
         {
           "id": "tutup-4",
