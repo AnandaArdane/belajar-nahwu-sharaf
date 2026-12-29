@@ -12,7 +12,7 @@
   "langkah": [
     {
       "judul": "Tanda pertama: ال",
-      "isi": "Kata yang diawali ال tambahan pasti {isim|isim}. Lihat bagian yang kuning.",
+      "isi": "Bagian kuning, ال, bukan bagian asli katanya, tetapi tambahan di depan. Kata yang mendapat tambahan ini pasti {isim|isim}.",
       "visual": {"jenis": "kata", "kata": {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "bagian": ["ٱلْ", "بَيْتِ"], "tandai": [0]}}
     },
     {
@@ -29,7 +29,7 @@
     },
     {
       "judul": "Awas yang mirip",
-      "isi": "Pada أَلْقِ, alif dan lam adalah huruf asli katanya, bukan ال tambahan. Alifnya pun berbeda: أ, bukan ٱ.",
+      "isi": "أَلْقِ juga diawali alif dan lam, tetapi itu bagian dari katanya, bukan ال yang ditambahkan. Bedanya terlihat di alif: أ, bukan ٱ.",
       "visual": {
         "jenis": "banding",
         "baris": [
@@ -60,7 +60,7 @@
       {
         "id": "cek-2",
         "pilihan": [
-          {"lokasi": "7:117:5", "teks": "أَلْقِ", "alasan": "Pada أَلْقِ, alif dan lam adalah huruf asli katanya."},
+          {"lokasi": "7:117:5", "teks": "أَلْقِ", "alasan": "Alif dan lam di أَلْقِ bagian dari katanya, bukan ال."},
           {"lokasi": "110:1:3", "teks": "نَصْرُ"},
           {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ"},
           {"lokasi": "1:4:1", "teks": "مَـٰلِكِ"}
@@ -71,7 +71,7 @@
         "id": "cek-3",
         "pilihan": [
           {"lokasi": "1:4:3", "teks": "ٱلدِّينِ"},
-          {"lokasi": "7:117:5", "teks": "أَلْقِ", "alasan": "Pada أَلْقِ, alif dan lam adalah huruf asli katanya."},
+          {"lokasi": "7:117:5", "teks": "أَلْقِ", "alasan": "Alif dan lam di أَلْقِ bagian dari katanya, bukan ال."},
           {"lokasi": "1:5:4", "teks": "نَسْتَعِينُ"},
           {"lokasi": "1:2:3", "teks": "رَبِّ"}
         ],
@@ -90,7 +90,7 @@
       {
         "id": "cek-5",
         "pilihan": [
-          {"lokasi": "7:117:5", "teks": "أَلْقِ", "alasan": "Pada أَلْقِ, alif dan lam adalah huruf asli katanya."},
+          {"lokasi": "7:117:5", "teks": "أَلْقِ", "alasan": "Alif dan lam di أَلْقِ bagian dari katanya, bukan ال."},
           {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"},
           {"lokasi": "1:5:2", "teks": "نَعْبُدُ"},
           {"lokasi": "1:4:2", "teks": "يَوْمِ"}

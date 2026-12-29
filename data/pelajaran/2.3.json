@@ -3,7 +3,7 @@
   "id": "2.3",
   "judul": "Tanda isim: tanwin",
   "sebutan": "tanwin",
-  "gambaran": "Tanwin adalah harakat rangkap di akhir kata. Kata bertanwin hampir selalu isim, jadi ini tanda kedua setelah ال.",
+  "gambaran": "Tanwin adalah harakat rangkap di akhir kata, dibaca -un, -an, atau -in. Kata bertanwin hampir selalu isim.",
   "poin": [
     "Bentuk tanwin di akhir kata",
     "Tiga macam tanwin",
@@ -13,12 +13,12 @@
   "langkah": [
     {
       "judul": "Tanda kedua: tanwin",
-      "isi": "{harakat|Harakat} rangkap di akhir kata disebut {tanwin|tanwin}. Kata bertanwin hampir selalu {isim|isim}.",
+      "isi": "{harakat|Harakat} di akhir kata ini rangkap, jadi dibaca ahadun. Itulah {tanwin|tanwin}. Kata bertanwin hampir selalu {isim|isim}, pengecualiannya jarang.",
       "visual": {"jenis": "kata", "kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ", "bagian": ["أَحَ", "دٌ"], "tandai": [1]}}
     },
     {
       "judul": "Bunyinya -un, -an, -in",
-      "isi": "Tiga bentuk ini semuanya {tanwin|tanwin}. Pada bunyi -an, biasanya ada tambahan alif di akhir.",
+      "isi": "{tanwin|Tanwin} punya tiga bunyi: -un, -an, dan -in. Yang berbunyi -an biasanya ditulis dengan tambahan alif di akhir, seperti di baris kedua.",
       "visual": {
         "jenis": "daftar",
         "baris": [
@@ -30,7 +30,7 @@
     },
     {
       "judul": "ال dan tanwin tidak bersama",
-      "isi": "Begitu kata ini diawali ال, tanwinnya hilang. Jadi satu tanda saja sudah cukup.",
+      "isi": "Kata ini tanpa ال dibaca rasulan. Setelah diberi ال, dibaca ar-rasula, tanpa {tanwin|tanwin}. Jadi cukup cari salah satunya.",
       "visual": {
         "jenis": "banding",
         "baris": [
@@ -106,9 +106,9 @@
       {"kata": {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "bagian": ["ٱلْ", "بَيْتِ"], "tandai": [0]}, "teks": "Diawali ال"},
       {"kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ", "bagian": ["أَحَ", "دٌ"], "tandai": [1]}, "teks": "Bertanwin"}
     ],
-    "isi": "Satu tanda saja sudah cukup. Keduanya tidak pernah ada di satu kata.",
+    "isi": "Cukup temukan salah satu, ال di awal atau {tanwin|tanwin} di akhir, dan kata itu {isim|isim}. Keduanya tidak pernah bersama di satu kata.",
     "selain": {"kata": {"lokasi": "2:30:3", "teks": "رَبُّكَ"}, "teks": "Isim tanpa kedua tanda ini juga ada."},
-    "nanti": "Tanda lain datang dari {hurufjar|huruf jar}. Itu pelajaran sendiri nanti."
+    "nanti": "{isim|Isim} juga bisa dikenali dari {hurufjar|huruf jar} di depannya, misalnya kata “dari”. Itu dipelajari di Tahap 4."
   },
   "latihan": [
     {

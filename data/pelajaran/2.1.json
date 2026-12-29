@@ -2,7 +2,7 @@
   "format": 1,
   "id": "2.1",
   "judul": "Isim (kata benda)",
-  "gambaran": "Isim adalah kata benda, termasuk kata sifat dan nama waktu. Kamu sudah mengenal banyak isim sejak Tahap 1.",
+  "gambaran": "Isim adalah kata yang menyebut nama: orang, benda, tempat, atau waktu. Kata sifat juga isim.",
   "poin": [
     "Nama orang, benda, dan tempat",
     "Kata sifat dan nama waktu",
@@ -12,7 +12,7 @@
   "langkah": [
     {
       "judul": "Isim (kata benda)",
-      "isi": "Kata benda disebut {isim|isim}, yaitu nama orang, benda, tempat, dan sebagainya. Kamu sudah mengenal banyak isim sejak Tahap 1.",
+      "isi": "{isim|Isim} adalah istilah nahwu untuk kata benda, yaitu kata yang menyebut nama orang, benda, atau tempat. Kata benda di Tahap 1 semuanya isim.",
       "visual": {
         "jenis": "daftar",
         "baris": [
@@ -23,8 +23,8 @@
       }
     },
     {
-      "judul": "Lebih luas dari kata benda",
-      "isi": "Kata sifat juga {isim|isim}, begitu pula nama waktu. Jadi isim tidak selalu bisa dilihat atau dipegang.",
+      "judul": "Kata sifat dan waktu juga isim",
+      "isi": "Maha Penyayang adalah kata sifat, dan itu {isim|isim}. Hari adalah nama waktu, itu juga isim. Jadi isim tidak harus bisa dilihat atau dipegang.",
       "visual": {
         "jenis": "banding",
         "baris": [
@@ -34,8 +34,8 @@
       }
     },
     {
-      "judul": "Tidak menunjukkan kapan",
-      "isi": "خَلَقَ berarti menciptakan, dan bentuknya menunjukkan sudah terjadi. Bentuk {isim|isim} tidak menunjukkan sudah, sedang, atau akan.",
+      "judul": "Isim tidak memberi tahu kapan",
+      "isi": "خَلَقَ berarti menciptakan, dan bentuknya memberi tahu bahwa itu sudah terjadi. Kata “manusia” tidak memberi tahu kapan. Begitulah {isim|isim}.",
       "visual": {
         "jenis": "banding",
         "baris": [

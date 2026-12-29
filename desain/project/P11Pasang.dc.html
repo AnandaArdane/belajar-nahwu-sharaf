@@ -21,7 +21,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #FFCF33;outline-offset:2p
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"awal":{"editor":null},"$preview":{"width":390,"height":844}}'>
-const K = {"hati": {"ar": "قَلْب", "arti": "hati", "lokasi": "Qaf ayat 37", "ingat": "Ingat kata kalbu."}, "kitab": {"ar": "كِتَٰب", "arti": "kitab", "lokasi": "al-Baqarah ayat 2", "ingat": "Bunyinya sama dengan kata kitab."}, "cobaan": {"ar": "فِتْنَة", "arti": "cobaan", "lokasi": "al-Anfal ayat 28", "ingat": "Artinya sudah bergeser dari kata fitnah."}, "ilmu": {"ar": "عِلْم", "arti": "ilmu", "lokasi": "an-Nur ayat 15", "ingat": "Bunyinya dekat dengan kata ilmu."}, "pena": {"ar": "قَلَم", "arti": "pena", "lokasi": "al-'Alaq ayat 4", "ingat": "Ingat kata kalam, alat untuk menulis."}};
+const K = {"hati": {"ar": "قَلْب", "arti": "hati", "lokasi": "Qaf ayat 37", "ingat": "Ingat kata kalbu."}, "kitab": {"ar": "كِتَٰب", "arti": "kitab", "lokasi": "al-Baqarah ayat 2", "ingat": "Bunyinya sama dengan kata kitab."}, "cobaan": {"ar": "فِتْنَة", "arti": "cobaan", "lokasi": "al-Anfal ayat 28", "ingat": "Mirip kata fitnah, tetapi artinya berbeda."}, "ilmu": {"ar": "عِلْم", "arti": "ilmu", "lokasi": "an-Nur ayat 15", "ingat": "Bunyinya dekat dengan kata ilmu."}, "pena": {"ar": "قَلَم", "arti": "pena", "lokasi": "al-'Alaq ayat 4", "ingat": "Ingat kata kalam, alat untuk menulis."}};
 const KIRI = ["hati", "kitab", "cobaan", "ilmu", "pena"], KANAN = ["kitab", "ilmu", "hati", "pena", "cobaan"];
 const AWAL = { pilih: { cocok: ['kitab'], b: 'ilmu', akhir: 'pilih' }, salah: { cocok: ['kitab'], a: 'hati', b: 'ilmu', akhir: 'salah', ulang: ['ilmu'] }, habis: { cocok: KIRI, akhir: 'cocok', b: 'cobaan', ulang: ['ilmu'] } };
 class Component extends DCLogic {

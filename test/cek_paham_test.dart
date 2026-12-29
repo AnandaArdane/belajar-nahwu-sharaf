@@ -276,10 +276,10 @@ void main() {
     expect(arti.jenis, JenisCek.pilihArti);
     expect(arti.soal[1].kata!.surah, 'Qaf');
     expect(arti.soal[1].pilihan.map((p) => p.umpan), [
-      'قَلْب berarti hati. Ilmu adalah عِلْم.',
-      'قَلْب berarti hati. Cobaan adalah فِتْنَة.',
+      'قَلْب berarti hati. Kata Arab untuk “ilmu” adalah عِلْم.',
+      'قَلْب berarti hati. Kata Arab untuk “cobaan” adalah فِتْنَة.',
       'قَلْب berarti hati. Ingat kata kalbu.',
-      'قَلْب berarti hati. Pena adalah قَلَم.',
+      'قَلْب berarti hati. Kata Arab untuk “pena” adalah قَلَم.',
     ]);
     expect(
       arti.soal[2].pilihan[1].umpan,
@@ -289,7 +289,7 @@ void main() {
     final kata = (await baca(tester, '2.2')).cek;
     expect(kata.jenis, JenisCek.pilihKata);
     expect(kata.soal[1].pilihan.map((p) => p.umpan).take(3), [
-      'Pada أَلْقِ, alif dan lam adalah huruf asli katanya. '
+      'Alif dan lam di أَلْقِ bagian dari katanya, bukan ال. '
           'ٱلْبَيْتِ diawali ال, jadi isim.',
       'Di awal نَصْرُ tidak ada ال. ٱلْبَيْتِ diawali ال, jadi isim.',
       'ٱلْبَيْتِ diawali ال, jadi isim.',

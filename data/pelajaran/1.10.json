@@ -2,7 +2,7 @@
   "format": 1,
   "id": "1.10",
   "judul": "Kata yang seakar",
-  "gambaran": "Kata yang huruf akarnya sama disebut seakar. Di sini kamu belajar mengenalinya.",
+  "gambaran": "Di bahasa Arab, beberapa kata bisa dibentuk dari huruf pokok yang sama. Kata seperti itu disebut seakar.",
   "poin": [
     "Tiga kata yang seakar",
     "Dua sifat Allah yang seakar",
@@ -12,7 +12,7 @@
   "langkah": [
     {
       "judul": "Kata yang seakar",
-      "isi": "Kata yang seakar punya huruf akar yang sama, dan artinya biasanya berkerabat. Huruf akar ketiganya ع ل م.",
+      "isi": "Ketiganya punya huruf ع ل م, dengan urutan yang sama. Huruf pokok ini disebut akar. Karena akarnya sama, artinya berdekatan: soal mengetahui.",
       "visual": {
         "jenis": "daftar",
         "baris": [
@@ -115,8 +115,8 @@
       {"kata": {"kosakata": "alim"}, "teks": "Berarti yang mengetahui"},
       {"kata": {"kosakata": "qalb"}, "teks": "Akarnya lain, berarti hati"}
     ],
-    "isi": "Cari huruf yang sama di setiap kata, dengan urutan yang sama. Huruf lain di depan, tengah, atau belakang bisa berbeda.",
-    "selain": {"kata": {"kosakata": "kalb"}, "teks": "Mirip bunyinya dengan hati, artinya anjing."}
+    "isi": "Cari huruf yang selalu ada, dengan urutan yang sama. Huruf selain itu hanya tambahan, misalnya ya di awal يَعْلَمُ.",
+    "selain": {"kata": {"kosakata": "kalb"}, "teks": "Diawali kaf, bukan qaf. Artinya anjing."}
   },
   "latihan": [
     {

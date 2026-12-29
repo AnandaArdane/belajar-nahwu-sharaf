@@ -5,8 +5,8 @@
   "gambaran": "Kata benda adalah nama orang, benda, atau tempat. Di sini kamu belajar mengartikan lima kata benda dan sifat.",
   "poin": [
     "Nama orang, benda, dan tempat",
-    "Kata sifat yang juga termasuk",
-    "Nama untuk yang tak terlihat"
+    "Kata sifat satu kelompok juga",
+    "Kata benda yang tidak terlihat"
   ],
   "warna": "netral",
   "langkah": [
@@ -23,8 +23,8 @@
       }
     },
     {
-      "judul": "Kata sifat juga termasuk",
-      "isi": "Di bahasa Arab, kata sifat diperlakukan seperti kata benda. Dua sifat Allah ini kamu baca di basmalah.",
+      "judul": "Kata sifat satu kelompok juga",
+      "isi": "Di bahasa Arab, kata sifat satu kelompok dengan kata benda. Contohnya dua sifat Allah di basmalah: Maha Pemurah dan Maha Penyayang.",
       "visual": {
         "jenis": "banding",
         "baris": [
@@ -34,8 +34,8 @@
       }
     },
     {
-      "judul": "Yang tak terlihat juga punya nama",
-      "isi": "Puji tidak bisa dilihat, tetapi tetap punya nama. ٱلْحَمْد berarti segala puji.",
+      "judul": "Kata benda bisa tidak terlihat",
+      "isi": "Kata benda tidak harus bisa dilihat atau dipegang. Pujian tidak bisa dilihat, tetapi tetap kata benda. ٱلْحَمْد berarti segala puji.",
       "visual": {"jenis": "kata", "kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ", "dari": ["alhamd"]}}
     }
   ],
@@ -43,7 +43,7 @@
     "jenis": "pilih-arti",
     "tanya": "Apa arti kata ini?",
     "benar": "{kata} berarti {kunci}.",
-    "salah": "{pilihan} adalah {katanya}.",
+    "salah": "Kata Arab untuk “{pilihan}” adalah {katanya}.",
     "lulus": "Kamu mengenali artinya dua kali berturut-turut. Lihat ringkasannya sebelum latihan.",
     "soal": [
       {"id": "cek-1", "kata": "ard", "pilihan": ["alhamd", "ard", "yawm", "qalam"], "jawab": 1, "alasan": "Ini kata benda, nama tempat."},
@@ -114,7 +114,7 @@
           "jawab": 1,
           "alasan": "Ini kata sifat, dan disebut lebih dulu."
         },
-        {"id": "ayat-2", "nyala": "1:1:4", "pilihan": ["ard", "rahman", "yawm", "rahim"], "jawab": 3, "alasan": "Ini juga kata sifat."},
+        {"id": "ayat-2", "nyala": "1:1:4", "pilihan": ["ard", "rahman", "yawm", "rahim"], "jawab": 3, "alasan": "Kata sifat ini ada di akhir basmalah."},
         {
           "id": "ayat-3",
           "nyala": "1:2:1",

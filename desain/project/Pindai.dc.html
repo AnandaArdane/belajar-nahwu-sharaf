@@ -52,9 +52,9 @@ berikut: () => this.setState({ i: i + 1, ketuk: [], akhir: -1, nihil: false, tip
 o['p' + j] = c[2][j]; o['l' + j] = k ? (y ? '#FFCF33' : '#BFCDF6') : '#FFFFFF'; o['s' + j] = k ? (y ? c[3][j] : 'Bukan') : '';
 o['t' + j] = () => { if (!beres) this.setState({ ketuk: ketuk.includes(j) ? ketuk : ketuk.concat(j), akhir: j, nihil: false }); }; });
 const T = {
-irab: ["I'rab", 'Perubahan di akhir kata karena pengaruh kata lain dalam kalimat.', [['ٱللَّهُ', 'akhir -u'], ['ٱللَّهَ', 'akhir -a'], ['ٱللَّهِ', 'akhir -i']], 'dipelajari di Tahap 5'],
-jar: ['Jar', "Keadaan isim yang tandanya umumnya kasrah di akhir kata.", [['بِسْمِ', 'setelah بِ'], ['بِٱلْقَلَمِ', 'setelah بِ']], 'dipelajari di Tahap 4'],
-hurufjar: ['Huruf jar', 'Huruf di depan isim yang membuat isim itu jar. Akhirnya umumnya menjadi kasrah.', [['مِنْ', 'min'], ['فِى', 'fi'], ['بِـ', 'bi-'], ['لِـ', 'li-']], 'dipelajari di Tahap 4'],
+irab: ["I'rab", 'Bunyi akhir kata yang berganti karena pengaruh kata lain di kalimat. Nama Allah bisa dibaca Allahu, Allaha, atau Allahi.', [['ٱللَّهُ', 'akhir -u'], ['ٱللَّهَ', 'akhir -a'], ['ٱللَّهِ', 'akhir -i']], 'dipelajari di Tahap 5'],
+jar: ['Jar', "Sebutan untuk isim yang akhirnya umumnya kasrah, misalnya karena ada kata “dengan” di depannya.", [['بِسْمِ', 'setelah بِ'], ['بِٱلْقَلَمِ', 'setelah بِ']], 'dipelajari di Tahap 4'],
+hurufjar: ['Huruf jar', 'Kata seperti dari, di, dan dengan. Kalau ada di depan isim, akhir isim itu umumnya menjadi kasrah.', [['مِنْ', 'min'], ['فِى', 'fi'], ['بِـ', 'bi-'], ['لِـ', 'li-']], 'dipelajari di Tahap 4'],
 tanwin: ['Tanwin', 'Harakat rangkap di akhir kata, dibaca seperti ada bunyi n.', [['أَحَدٌ', 'akhir -un'], ['رَسُولًا', 'akhir -an'], ['جُوعٍ', 'akhir -in']], 'dikenalkan di Tahap 1']};
 const tip = this.state.tip, tt = T[tip];
 o.tipBuka = !!tt; o.tipNama = tt ? tt[0] : ''; o.tipArti = tt ? tt[1] : ''; o.tipNanti = tt ? tt[3] : '';

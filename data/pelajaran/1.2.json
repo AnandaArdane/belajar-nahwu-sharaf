@@ -3,7 +3,7 @@
   "id": "1.2",
   "judul": "Harakat bisa mengubah arti",
   "pendek": "Harakat",
-  "gambaran": "Satu harakat saja bisa mengubah arti kata. Di sini kamu mengenali harakat dan tanda lain beserta namanya.",
+  "gambaran": "Harakat adalah tanda bunyi a, i, atau u pada huruf. Kalau harakatnya berbeda, arti katanya bisa berbeda juga.",
   "poin": [
     "Dua kata yang beda satu tanda",
     "Nama fathah, kasrah, dan dhammah",
@@ -13,7 +13,7 @@
   "langkah": [
     {
       "judul": "Beda satu tanda, beda arti",
-      "isi": "Hurufnya sama, hanya tanda di huruf pertama yang berbeda. مِنْ berarti dari. مَنْ berarti siapa, atau orang yang.",
+      "isi": "Hurufnya sama, bunyinya berbeda. مِنْ dibaca min, artinya dari. مَنْ dibaca man, artinya siapa, atau “orang yang”.",
       "visual": {
         "jenis": "banding",
         "baris": [
@@ -24,7 +24,7 @@
     },
     {
       "judul": "Nama tiga harakat",
-      "isi": "Nama tiga {harakat|harakat} ini {fathah|fathah}, {kasrah|kasrah}, dan {dhammah|dhammah}. يَقُولُ berarti berkata. Dhammahnya ada dua.",
+      "isi": "Ada tiga {harakat|harakat}: {fathah|fathah} dibaca a, {kasrah|kasrah} dibaca i, {dhammah|dhammah} dibaca u. يَقُولُ berarti berkata, dan punya dua dhammah.",
       "visual": {
         "jenis": "daftar",
         "baris": [
@@ -36,7 +36,7 @@
     },
     {
       "judul": "Tiga tanda lainnya",
-      "isi": "ٱلنَّاسِ berarti manusia. {sukun|Sukun} menandai huruf mati, {tasydid|tasydid} huruf dobel, dan {tanwin|tanwin} bunyi n di akhir kata.",
+      "isi": "{sukun|Sukun}: huruf mati. {tasydid|Tasydid}: huruf dibaca dobel. {tanwin|Tanwin}: akhir kata dibaca -un, -an, atau -in. ٱلنَّاسِ berarti manusia.",
       "visual": {
         "jenis": "daftar",
         "baris": [
@@ -51,12 +51,12 @@
     "jenis": "pilih-arti",
     "tanya": "Apa arti kata ini?",
     "benar": "{kata} berarti {kunci}.",
-    "salah": "{pilihan} adalah {katanya}.",
+    "salah": "Kata Arab untuk “{pilihan}” adalah {katanya}.",
     "lulus": "Kamu mengenali artinya dua kali berturut-turut. Lihat ringkasannya sebelum latihan.",
     "soal": [
       {"id": "cek-1", "kata": "min", "pilihan": ["man", "min", "nas", "qalb"], "jawab": 1, "alasan": "Mimnya berharakat kasrah, dibaca min."},
       {"id": "cek-2", "kata": "man", "pilihan": ["min", "yaqulu", "man", "kitab"], "jawab": 2, "alasan": "Mimnya berharakat fathah, dibaca man."},
-      {"id": "cek-3", "kata": "yaqulu", "pilihan": ["yaqulu", "nas", "min", "ilm"], "jawab": 0, "alasan": "Kata ini berakhir dengan dhammah."},
+      {"id": "cek-3", "kata": "yaqulu", "pilihan": ["yaqulu", "nas", "min", "ilm"], "jawab": 0, "alasan": "Kata ini tadi menjadi contoh dhammah."},
       {"id": "cek-4", "kata": "man", "pilihan": ["nas", "qalam", "min", "man"], "jawab": 3, "alasan": "Mimnya berharakat fathah, dibaca man."},
       {"id": "cek-5", "kata": "min", "pilihan": ["min", "man", "yaqulu", "kitab"], "jawab": 0, "alasan": "Mimnya berharakat kasrah, dibaca min."},
       {
@@ -64,7 +64,7 @@
         "kata": "nas",
         "pilihan": ["man", "qalb", "nas", "yaqulu"],
         "jawab": 2,
-        "alasan": "Di ayat, nunnya bertasydid karena didahului ال."
+        "alasan": "Di ayat tadi kata ini tertulis ٱلنَّاسِ, contoh tasydid."
       }
     ]
   },
@@ -76,7 +76,7 @@
       {"kata": {"kosakata": "nas"}, "teks": "Berarti manusia"},
       {"kata": {"kosakata": "yaqulu"}, "teks": "Berarti berkata"}
     ],
-    "isi": "Di mushaf, {sukun|sukun} bisa tidak tertulis atau berganti {harakat|harakat} karena kata sesudahnya. Katanya tetap sama.",
+    "isi": "Di mushaf, {sukun|sukun} di akhir kata kadang tidak ditulis, atau diganti {harakat|harakat} supaya mudah disambung. Artinya tetap.",
     "selain": {"kata": {"lokasi": "114:6:1", "teks": "مِنَ"}, "teks": "Ini tetap مِنْ, artinya dari."}
   },
   "latihan": [
@@ -92,7 +92,7 @@
             "min": "Kasrah, dibaca min.",
             "man": "Fathah, dibaca man.",
             "nas": "Kata ini ada di nama surah terakhir, an-Nas.",
-            "yaqulu": "Berakhir dengan dhammah.",
+            "yaqulu": "Tadi menjadi contoh dhammah.",
             "qalb": "Ingat kata kalbu."
           }
         }
@@ -114,7 +114,7 @@
           "nyala": "114:6:1",
           "pilihan": ["man", "min", "nas", "yaqulu"],
           "jawab": 1,
-          "alasan": "Ini kata مِنْ. Sukunnya berganti fathah karena kata sesudahnya."
+          "alasan": "Ini kata مِنْ. Nunnya diberi fathah supaya mudah disambung."
         },
         {
           "id": "ayat-2",
@@ -128,9 +128,9 @@
           "nyala": "2:8:2",
           "pilihan": ["nas", "yaqulu", "min", "man"],
           "jawab": 0,
-          "alasan": "Tasydid di nun menunjukkan huruf yang dibaca dobel."
+          "alasan": "Kata ini tadi menjadi contoh tasydid."
         },
-        {"id": "ayat-4", "nyala": "75:10:1", "pilihan": ["kitab", "min", "nas", "yaqulu"], "jawab": 3, "alasan": "Kata ini berakhir dengan dhammah."}
+        {"id": "ayat-4", "nyala": "75:10:1", "pilihan": ["kitab", "min", "nas", "yaqulu"], "jawab": 3, "alasan": "Kata ini tadi menjadi contoh dhammah."}
       ]
     }
   ]

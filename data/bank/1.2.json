@@ -15,7 +15,7 @@
             "man": "Fathah, dibaca man.",
             "kitab": "Bunyinya sama dengan kata kitab.",
             "ilm": "Bunyinya dekat dengan kata ilmu.",
-            "yaqulu": "Berakhir dengan dhammah."
+            "yaqulu": "Tadi menjadi contoh dhammah."
           }
         },
         {
@@ -24,7 +24,7 @@
           "kata": ["min", "fitnah", "nas", "qalam", "qalb"],
           "ingat": {
             "min": "Kasrah, dibaca min.",
-            "fitnah": "Artinya sudah bergeser dari kata fitnah.",
+            "fitnah": "Mirip kata fitnah, tetapi artinya berbeda.",
             "nas": "Kata ini ada di nama surah terakhir, an-Nas.",
             "qalam": "Ingat kata kalam, alat untuk menulis.",
             "qalb": "Ingat kata kalbu."
@@ -35,8 +35,8 @@
           "arti": ["fitnah", "yaqulu", "man", "min", "qalam"],
           "kata": ["yaqulu", "fitnah", "min", "qalam", "man"],
           "ingat": {
-            "yaqulu": "Berakhir dengan dhammah.",
-            "fitnah": "Artinya sudah bergeser dari kata fitnah.",
+            "yaqulu": "Tadi menjadi contoh dhammah.",
+            "fitnah": "Mirip kata fitnah, tetapi artinya berbeda.",
             "min": "Kasrah, dibaca min.",
             "qalam": "Ingat kata kalam, alat untuk menulis.",
             "man": "Fathah, dibaca man."

@@ -27,7 +27,7 @@
             "yawm": "Ada di al-Fatihah ayat 4.",
             "kitab": "Bunyinya sama dengan kata kitab.",
             "ilm": "Bunyinya dekat dengan kata ilmu.",
-            "wajada": "Wawunya bagian dari katanya sendiri."
+            "wajada": "Wawunya huruf pertama kata itu, bukan “dan”."
           }
         },
         {
@@ -35,7 +35,7 @@
           "arti": ["bi", "qalb", "allah", "wajada", "yawm"],
           "kata": ["wajada", "yawm", "bi", "qalb", "allah"],
           "ingat": {
-            "wajada": "Wawunya bagian dari katanya sendiri.",
+            "wajada": "Wawunya huruf pertama kata itu, bukan “dan”.",
             "yawm": "Ada di al-Fatihah ayat 4.",
             "bi": "Ingat بِسْمِ, dengan nama.",
             "qalb": "Ingat kata kalbu.",

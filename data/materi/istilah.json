@@ -4,7 +4,7 @@
     "isim": {
       "nama": "Isim",
       "pelajaran": "2.1",
-      "arti": "Kata benda, yaitu nama orang, benda, atau tempat. Kata sifat juga termasuk.",
+      "arti": "Kata benda, yaitu kata yang menyebut nama orang, benda, tempat, atau waktu. Kata sifat juga isim.",
       "contoh": [
         {"kata": {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"}},
         {"kata": {"lokasi": "24:35:9", "teks": "مِصْبَاحٌ"}},
@@ -25,7 +25,7 @@
     "nakirah": {
       "nama": "Nakirah",
       "pelajaran": "2.4",
-      "arti": "Isim yang belum tertentu, misalnya seorang rasul atau sebuah kitab.",
+      "arti": "Isim yang belum jelas yang mana. “Seorang rasul” bisa rasul siapa saja, dan “sebuah kitab” bisa kitab mana saja.",
       "contoh": [
         {"kata": {"lokasi": "73:15:11", "teks": "رَسُولًا"}, "label": "seorang rasul"},
         {"kata": {"lokasi": "68:37:3", "teks": "كِتَـٰبٌ"}, "label": "sebuah kitab"}
@@ -34,7 +34,7 @@
     "marifah": {
       "nama": "Ma'rifah",
       "pelajaran": "2.4",
-      "arti": "Isim yang sudah tertentu, misalnya rasul itu. Nama diri juga termasuk.",
+      "arti": "Isim yang sudah jelas yang mana, misalnya “rasul itu”. Nama orang juga ma'rifah, karena kita tahu siapa yang dimaksud.",
       "contoh": [
         {"kata": {"lokasi": "73:16:3", "teks": "ٱلرَّسُولَ"}, "label": "rasul itu"},
         {"kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ"}, "label": "nama orang"}
@@ -73,7 +73,7 @@
     "hurufjar": {
       "nama": "Huruf jar",
       "pelajaran": "4.2",
-      "arti": "Huruf di depan isim yang membuat isim itu jar. Akhirnya umumnya menjadi kasrah.",
+      "arti": "Kata seperti dari, di, dan dengan. Kalau ada di depan isim, akhir isim itu umumnya menjadi kasrah.",
       "contoh": [
         {"kata": {"kosakata": "min"}, "label": "min"},
         {"kata": {"kosakata": "fi"}, "label": "fi"},
@@ -84,13 +84,13 @@
     "jar": {
       "nama": "Jar",
       "pelajaran": "4.2",
-      "arti": "Keadaan isim yang tandanya umumnya kasrah di akhir kata.",
+      "arti": "Sebutan untuk isim yang akhirnya umumnya kasrah, misalnya karena ada kata “dengan” di depannya.",
       "contoh": [{"kata": {"lokasi": "1:1:1", "teks": "بِسْمِ"}, "label": "setelah بِ"}, {"kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ"}, "label": "setelah بِ"}]
     },
     "irab": {
       "nama": "I'rab",
       "pelajaran": "5.1",
-      "arti": "Perubahan di akhir kata karena pengaruh kata lain dalam kalimat.",
+      "arti": "Bunyi akhir kata yang berganti karena pengaruh kata lain di kalimat. Nama Allah bisa dibaca Allahu, Allaha, atau Allahi.",
       "contoh": [
         {"kata": {"lokasi": "42:15:19", "teks": "ٱللَّهُ"}, "label": "akhir -u"},
         {"kata": {"lokasi": "3:51:2", "teks": "ٱللَّهَ"}, "label": "akhir -a"},
@@ -110,7 +110,7 @@
     "mudzakkar": {
       "nama": "Mudzakkar",
       "pelajaran": "2.5",
-      "arti": "Isim yang dianggap laki-laki, termasuk benda. Umumnya tidak punya tanda khusus.",
+      "arti": "Isim yang dianggap laki-laki. Di bahasa Arab, benda juga begitu, misalnya kitab. Umumnya tidak punya tanda khusus.",
       "contoh": [
         {"kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ"}, "label": "nama orang"},
         {"kata": {"lokasi": "2:2:2", "teks": "ٱلْكِتَـٰبُ"}, "label": "kitab itu"}
@@ -119,7 +119,7 @@
     "muannats": {
       "nama": "Muannats",
       "pelajaran": "2.5",
-      "arti": "Isim yang dianggap perempuan, termasuk benda. Tandanya paling sering ة di akhir kata.",
+      "arti": "Isim yang dianggap perempuan. Di bahasa Arab, benda juga begitu, misalnya bumi. Tandanya paling sering ة di akhir kata.",
       "contoh": [
         {"kata": {"lokasi": "101:11:2", "teks": "حَامِيَةٌۢ"}, "label": "ة di akhir"},
         {"kata": {"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ"}, "label": "bumi, tanpa tanda"}
@@ -146,7 +146,7 @@
     "jamaksalim": {
       "nama": "Jamak salim",
       "pelajaran": "2.7",
-      "arti": "Isim untuk banyak. Bentuk tunggalnya tetap utuh, lalu diberi akhiran.",
+      "arti": "Isim untuk tiga atau lebih. Kata tunggalnya tetap utuh, hanya ditambah akhiran -una, -ina, atau -at.",
       "contoh": [
         {"kata": {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ"}, "label": "akhir -una"},
         {"kata": {"lokasi": "1:7:9", "teks": "ٱلضَّآلِّينَ"}, "label": "akhir -ina"},
@@ -156,7 +156,7 @@
     "jamaktaksir": {
       "nama": "Jamak taksir",
       "pelajaran": "2.8",
-      "arti": "Isim untuk banyak. Bentuk tunggalnya berubah dari dalam, jadi dihafal bersama tunggalnya.",
+      "arti": "Isim untuk tiga atau lebih. Kata tunggalnya berubah, tidak hanya ditambah akhiran. Jadi hafalkan bersama tunggalnya.",
       "contoh": [
         {"kata": {"lokasi": "99:6:6", "teks": "أَعْمَـٰلَهُمْ"}, "label": "amal mereka"},
         {"kata": {"lokasi": "8:28:3", "teks": "أَمْوَٰلُكُمْ"}, "label": "harta kalian"}
@@ -185,7 +185,7 @@
     "isimisyarah": {
       "nama": "Isim isyarah",
       "pelajaran": "2.11",
-      "arti": "Kata tunjuk, misalnya ini dan itu. Kata tunjuk selalu ma'rifah.",
+      "arti": "Kata tunjuk, misalnya ini dan itu. Selalu ma'rifah, karena yang ditunjuk sudah jelas yang mana.",
       "contoh": [
         {"kata": {"lokasi": "95:3:1", "teks": "وَهَـٰذَا"}, "label": "dan ini"},
         {"kata": {"lokasi": "2:252:1", "teks": "تِلْكَ"}, "label": "itu"},
@@ -244,7 +244,7 @@
       "nama": "Huruf",
       "pelajaran": "4.1",
       "umum": true,
-      "arti": "Partikel, misalnya kata depan. Artinya baru lengkap bersama kata lain.",
+      "arti": "Kata seperti di, ke, dan dari. Kalau diucapkan sendiri belum jelas maksudnya: di mana? Artinya jelas setelah ada lanjutannya.",
       "contoh": [
         {"label": "dari", "kata": {"kosakata": "min"}},
         {"label": "di", "kata": {"kosakata": "fi"}},
@@ -270,7 +270,7 @@
     "nafi": {
       "nama": "Nafi",
       "pelajaran": "4.4",
-      "arti": "Meniadakan. Hurufnya disebut huruf nafi, artinya tidak atau bukan.",
+      "arti": "Mengatakan tidak. Hurufnya disebut huruf nafi, artinya tidak atau bukan.",
       "contoh": [
         {"kata": {"lokasi": "112:3:1", "teks": "لَمْ"}, "label": "tidak, untuk yang lampau"},
         {"kata": {"lokasi": "109:2:1", "teks": "لَآ"}, "label": "tidak"},
@@ -280,7 +280,7 @@
     "isimmaushul": {
       "nama": "Isim maushul",
       "pelajaran": "4.7",
-      "arti": "Kata sambung “yang”. Selalu diikuti keterangan, dan selalu ma'rifah.",
+      "arti": "Kata “yang”. Sesudahnya selalu ada keterangan yang memperjelas siapa atau apa yang dimaksud, jadi selalu ma'rifah.",
       "contoh": [
         {"kata": {"lokasi": "107:1:2", "teks": "ٱلَّذِى"}, "label": "yang"},
         {"kata": {"lokasi": "104:7:1", "teks": "ٱلَّتِى"}, "label": "yang (perempuan)"},
@@ -290,7 +290,7 @@
     "shilah": {
       "nama": "Shilah",
       "pelajaran": "4.7",
-      "arti": "Keterangan sesudah isim maushul yang melengkapi artinya.",
+      "arti": "Keterangan sesudah kata “yang”. Tanpa keterangan ini, “orang yang” belum jelas orang yang mana.",
       "contoh": [
         {"kata": {"lokasi": "107:1:3", "teks": "يُكَذِّبُ"}, "label": "setelah “yang”"},
         {"kata": {"lokasi": "104:7:2", "teks": "تَطَّلِعُ"}, "label": "setelah “yang”"}

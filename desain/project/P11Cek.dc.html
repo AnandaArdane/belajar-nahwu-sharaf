@@ -21,7 +21,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #FFCF33;outline-offset:2p
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"awal":{"editor":null},"$preview":{"width":390,"height":844}}'>
-const Q = [{"ar": "كِتَٰب", "arti": "kitab", "lokasi": "al-Baqarah ayat 2", "ingat": "Bunyinya sama dengan kata kitab.", "opsi": ["pena", "kitab", "hati", "ilmu"], "kunci": 1}, {"ar": "قَلْب", "arti": "hati", "lokasi": "Qaf ayat 37", "ingat": "Ingat kata kalbu.", "opsi": ["ilmu", "cobaan", "hati", "pena"], "kunci": 2}, {"ar": "فِتْنَة", "arti": "cobaan", "lokasi": "al-Anfal ayat 28", "ingat": "Artinya sudah bergeser dari kata fitnah.", "opsi": ["cobaan", "tuduhan palsu", "ilmu", "kitab"], "kunci": 0}, {"ar": "قَلَم", "arti": "pena", "lokasi": "al-'Alaq ayat 4", "ingat": "Ingat kata kalam, alat untuk menulis.", "opsi": ["hati", "kitab", "cobaan", "pena"], "kunci": 3}, {"ar": "عِلْم", "arti": "ilmu", "lokasi": "an-Nur ayat 15", "ingat": "Bunyinya dekat dengan kata ilmu.", "opsi": ["cobaan", "ilmu", "pena", "hati"], "kunci": 1}];
+const Q = [{"ar": "كِتَٰب", "arti": "kitab", "lokasi": "al-Baqarah ayat 2", "ingat": "Bunyinya sama dengan kata kitab.", "opsi": ["pena", "kitab", "hati", "ilmu"], "kunci": 1}, {"ar": "قَلْب", "arti": "hati", "lokasi": "Qaf ayat 37", "ingat": "Ingat kata kalbu.", "opsi": ["ilmu", "cobaan", "hati", "pena"], "kunci": 2}, {"ar": "فِتْنَة", "arti": "cobaan", "lokasi": "al-Anfal ayat 28", "ingat": "Mirip kata fitnah, tetapi artinya berbeda.", "opsi": ["cobaan", "tuduhan palsu", "ilmu", "kitab"], "kunci": 0}, {"ar": "قَلَم", "arti": "pena", "lokasi": "al-'Alaq ayat 4", "ingat": "Ingat kata kalam, alat untuk menulis.", "opsi": ["hati", "kitab", "cobaan", "pena"], "kunci": 3}, {"ar": "عِلْم", "arti": "ilmu", "lokasi": "an-Nur ayat 15", "ingat": "Bunyinya dekat dengan kata ilmu.", "opsi": ["cobaan", "ilmu", "pena", "hati"], "kunci": 1}];
 const LAIN = {"kitab": "كِتَٰب", "ilmu": "عِلْم", "hati": "قَلْب", "pena": "قَلَم", "cobaan": "فِتْنَة", "dari": "مِنْ", "menciptakan": "خَلَقَ", "di": "فِى", "bumi": "أَرْض", "berkata": "قَالَ", "Tuhan kami": "رَبُّنَا"}, KHUSUS = {"tuduhan palsu": "Itu arti fitnah di bahasa Indonesia."};
 const AWAL = { salah: { i: 1, pilih: 0, runtut: 0 }, lulus: { i: 1, pilih: Q[1].kunci, runtut: 2 }, tandai: { i: 1, pilih: 0, tanda: { buka: true, pilih: 0 } } };
 class Component extends DCLogic {
@@ -29,7 +29,7 @@ state = { i: 0, pilih: -1, runtut: 0, tanda: {} };
 componentDidMount() { const a = AWAL[this.props.awal]; if (a) this.setState(a); }
 renderVals() {
 const { i, pilih, runtut } = this.state, c = Q[i % Q.length], jawab = pilih !== -1, y = pilih === c.kunci, lulus = runtut >= 2;
-const kenapa = (t) => KHUSUS[t] || (t && LAIN[t] ? t[0].toUpperCase() + t.slice(1) + ' adalah ' + LAIN[t] + '.' : '');
+const kenapa = (t) => KHUSUS[t] || (t && LAIN[t] ? 'Kata Arab untuk “' + t + '” adalah ' + LAIN[t] + '.' : '');
 const o = { runtut, ar: c.ar, lokasi: c.lokasi, belum: !jawab, salah: jawab && !y, lagi: jawab && !lulus, lulus,
 judul: !jawab ? 'Pilih satu arti' : lulus ? 'Kamu sudah paham' : y ? 'Benar' : pilih === 9 ? 'Tidak apa-apa' : 'Belum tepat',
 isi: !jawab ? 'Kalau ragu, jangan menebak. Ketuk tombol di bawah.' : lulus ? "Kamu mengenali artinya dua kali berturut-turut. Sekarang latih kelima katanya." : c.ar + ' berarti ' + c.arti + '. ' + (y || pilih === 9 ? c.ingat : kenapa(c.opsi[pilih])),

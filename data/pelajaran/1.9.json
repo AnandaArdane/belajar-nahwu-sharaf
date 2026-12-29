@@ -3,7 +3,7 @@
   "id": "1.9",
   "judul": "Harakat akhir bisa berubah",
   "pendek": "Harakat akhir",
-  "gambaran": "Harakat terakhir sebuah kata bisa berganti, tetapi artinya tetap. Di sini kamu belajar mengenalinya.",
+  "gambaran": "Nama Allah bisa dibaca Allahu, Allaha, atau Allahi. Yang berganti hanya harakat akhirnya, artinya tetap.",
   "poin": [
     "Satu kata dengan tiga harakat akhir",
     "Contohnya di dalam kalimat",
@@ -13,7 +13,7 @@
   "langkah": [
     {
       "judul": "Harakat akhir bisa berubah",
-      "isi": "{harakat|Harakat} terakhir sebuah kata bisa berganti sesuai tempatnya di kalimat. Artinya tetap: ketiganya berarti Allah.",
+      "isi": "Kata ini bisa dibaca Allahu, Allaha, atau Allahi, sesuai tempatnya di kalimat. {harakat|Harakat} akhirnya berganti, artinya tetap Allah.",
       "visual": {
         "jenis": "daftar",
         "baris": [
@@ -25,15 +25,15 @@
     },
     {
       "judul": "Lihat di dalam kalimat",
-      "isi": "إِنَّ berarti sesungguhnya, dan رَبِّى berarti Tuhanku. Jadi artinya “sesungguhnya Allah adalah Tuhanku”.",
+      "isi": "Di sini nama Allah berakhir {fathah|fathah}. إِنَّ berarti sesungguhnya, dan رَبِّى berarti Tuhanku. Artinya “sesungguhnya Allah adalah Tuhanku”.",
       "visual": {
         "jenis": "kata",
         "kata": {"lokasi": "3:51:1-3", "teks": "إِنَّ ٱللَّهَ رَبِّى", "dari": ["inna", "rabbi"], "bagian": ["إِنَّ", " ٱللَّهَ", " رَبِّى"], "tandai": [1]}
       }
     },
     {
-      "judul": "Alasannya belum perlu dicari",
-      "isi": "Cukup kenali bahwa ini kata yang sama. Kenapa harakatnya berganti dijelaskan di Tahap 5.",
+      "judul": "Contoh lain: manusia",
+      "isi": "Dua tulisan ini sama-sama berarti manusia. Sekarang cukup tahu bahwa katanya sama. Alasan harakatnya berganti dijelaskan di Tahap 5.",
       "visual": {
         "jenis": "banding",
         "baris": [
@@ -47,7 +47,7 @@
     "jenis": "pilih-arti",
     "tanya": "Apa arti kata ini?",
     "benar": "{kata} berarti {kunci}.",
-    "salah": "{pilihan} adalah {katanya}.",
+    "salah": "Kata Arab untuk “{pilihan}” adalah {katanya}.",
     "lulus": "Kamu mengenali artinya dua kali berturut-turut. Lihat ringkasannya sebelum latihan.",
     "soal": [
       {"id": "cek-1", "kata": "inna", "pilihan": ["rabbi", "min", "inna", "la"], "jawab": 2, "alasan": "Kata ini sering membuka kalimat."},
@@ -67,7 +67,7 @@
       {"kata": {"kosakata": "inna"}, "teks": "Kata baru, berarti sesungguhnya"}
     ],
     "isi": "Kalau hanya {harakat|harakat} terakhirnya yang berbeda, artikan sebagai kata yang sama. Alasannya ada di Tahap 5.",
-    "selain": {"kata": {"kosakata": "rabbi"}, "teks": "Akhirannya yang berbeda, berarti Tuhanku."}
+    "selain": {"kata": {"kosakata": "rabbi"}, "teks": "Yang ini beda akhiran, berarti Tuhanku."}
   },
   "latihan": [
     {
@@ -80,7 +80,7 @@
           "kata": ["rabbuna", "rabb", "inna", "rabbi", "rabbuka"],
           "ingat": {
             "rabbuna": "Akhirannya berarti kami.",
-            "rabb": "Tanpa akhiran, artinya Tuhan saja.",
+            "rabb": "Tidak ada akhiran yang berarti kami atau -mu.",
             "inna": "Kata ini sering membuka kalimat.",
             "rabbi": "Akhirannya berarti -ku.",
             "rabbuka": "Akhirannya berarti -mu."
@@ -134,7 +134,7 @@
             {"teks": "hari Tuhanmu", "dari": ["yawm", "rabbuka"]}
           ],
           "jawab": 0,
-          "alasan": "Harakat kedua kata berganti, tetapi artinya tetap."
+          "alasan": "Harakat akhir kedua kata ini berganti, tetapi artinya tetap."
         },
         {
           "id": "ayat-4",

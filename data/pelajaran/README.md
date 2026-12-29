@@ -75,6 +75,17 @@ Yang tetap perlu dibaca manusia: kebenaran penjelasan kaidah, `rujukan`, dan art
 - Istilah yang belum diajarkan hanya boleh muncul sebagai tautan seperti itu, karena ringkasannya bisa langsung dibuka. Di soal yang belum dijawab tidak boleh sama sekali.
 - `{kunci}`, `{pilihan}`, `{kata}`, dan `{katanya}` diisi aplikasi saat soal dijawab. Huruf pertama kalimat dibesarkan.
 
+### Menulis penjelasan
+
+Pembaca harus paham maksudnya tanpa menebak. Caranya mengikuti kitab an-Nahwu al-Wadhih dan al-Ajurrumiyyah:
+
+- Contohnya dulu, nama istilahnya belakangan.
+- Jelaskan apa yang terbayang oleh pendengar. “Seorang rasul” belum jelas rasul yang mana, bukan “belum tertentu”.
+- Munculkan pertanyaannya, lalu jawab: “Nama siapa? Kata kedua menjawabnya: Allah.”
+- Beri alasannya, dan cara mengujinya sendiri.
+- Hindari kiasan seperti “bergeser”, dan rujukan yang tidak disebut seperti “keduanya” atau “juga termasuk”.
+- Alasan jawaban harus menjelaskan jawaban itu, bukan ciri yang juga dimiliki pilihan lain.
+
 ### Visual
 
 | `jenis` | Isi |

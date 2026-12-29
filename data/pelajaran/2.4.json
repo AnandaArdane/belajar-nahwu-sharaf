@@ -2,17 +2,17 @@
   "format": 1,
   "id": "2.4",
   "judul": "Nakirah dan ma'rifah",
-  "gambaran": "Isim bisa belum tertentu, misalnya seorang rasul, atau sudah tertentu, misalnya rasul itu. Keduanya punya nama.",
+  "gambaran": "“Seorang rasul” belum jelas rasul yang mana. “Rasul itu” sudah jelas yang mana. Bahasa Arab membedakan keduanya.",
   "poin": [
     "Arti nakirah dan ma'rifah",
     "Kata yang disebut dua kali",
-    "Nama diri yang sudah tertentu"
+    "Kenapa nama orang ma'rifah"
   ],
   "warna": "isim",
   "langkah": [
     {
       "judul": "Nakirah dan ma'rifah",
-      "isi": "{nakirah|Nakirah} belum tertentu: seorang rasul. {marifah|Ma'rifah} sudah tertentu: rasul itu. Keduanya ada di dua ayat yang berurutan.",
+      "isi": "“Seorang rasul” belum jelas rasul yang mana. Itu {nakirah|nakirah}. “Rasul itu” sudah jelas yang mana. Itu {marifah|ma'rifah}, dan tandanya ال.",
       "visual": {
         "jenis": "banding",
         "baris": [
@@ -22,8 +22,8 @@
       }
     },
     {
-      "judul": "Disebut lagi, jadi tertentu",
-      "isi": "Pelita ini baru disebut, jadi {nakirah|nakirah}. Kata berikutnya menyebut pelita yang sama, jadi {marifah|ma'rifah} dan diawali ال.",
+      "judul": "Disebut lagi, jadi ma'rifah",
+      "isi": "Saat pelita pertama kali disebut, kita belum tahu pelita yang mana: {nakirah|nakirah}. Saat disebut lagi, kita sudah tahu: {marifah|ma'rifah}, memakai ال.",
       "visual": {
         "jenis": "banding",
         "baris": [
@@ -33,8 +33,8 @@
       }
     },
     {
-      "judul": "Nama diri sudah tertentu",
-      "isi": "Nama orang, suku, dan tempat selalu {marifah|ma'rifah}, walaupun bertanwin. Orang sudah tahu siapa atau apa yang dimaksud.",
+      "judul": "Nama orang selalu ma'rifah",
+      "isi": "Begitu nama Muhammad disebut, kita tahu siapa yang dimaksud. Karena itu nama orang, suku, dan tempat selalu {marifah|ma'rifah}, walaupun bertanwin.",
       "visual": {
         "jenis": "banding",
         "baris": [
@@ -48,7 +48,7 @@
     "jenis": "pilih-kata",
     "tanya": "Mana yang nakirah?",
     "rujukan": "Kolom bentuk di data/olahan/kata.tsv: kuncinya tertentu=nakirah. Pengecohnya berawalan ال atau nama diri (kelas PN) di potongan.tsv",
-    "benar": "{kunci} belum tertentu, jadi nakirah.",
+    "benar": "{kunci} belum jelas yang mana, jadi nakirah.",
     "salah": "{pilihan} diawali ال, jadi ma'rifah.",
     "lulus": "Kamu membedakan nakirah dan ma'rifah dua kali berturut-turut. Lihat ringkasannya sebelum latihan.",
     "soal": [
@@ -94,7 +94,7 @@
           {"lokasi": "73:16:3", "teks": "ٱلرَّسُولَ"}
         ],
         "jawab": 1,
-        "alasan": "Artinya hati, entah hati siapa."
+        "alasan": "Artinya sebuah hati."
       },
       {
         "id": "cek-5",
@@ -105,7 +105,7 @@
           {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ", "alasan": "مُّحَمَّدٌ nama orang, jadi ma'rifah walaupun bertanwin."}
         ],
         "jawab": 2,
-        "alasan": "Artinya ilmu, entah ilmu apa."
+        "alasan": "Artinya suatu ilmu."
       }
     ]
   },
@@ -117,7 +117,7 @@
       {"kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ"}, "teks": "Ma'rifah, karena nama orang"},
       {"kata": {"lokasi": "106:1:2", "teks": "قُرَيْشٍ", "dari": ["quraysh"]}, "teks": "Ma'rifah, karena nama suku"}
     ],
-    "isi": "{isim|Isim} yang diawali ال sudah tertentu. Isim yang bertanwin umumnya belum tertentu, kecuali nama diri."
+    "isi": "Tanyakan: sudah jelas yang mana? Kalau sudah, {marifah|ma'rifah}: diawali ال atau nama orang. Kalau belum, {nakirah|nakirah}, umumnya bertanwin."
   },
   "latihan": [
     {
@@ -160,7 +160,7 @@
             "firawn"
           ],
           "jawab": 1,
-          "alasan": "Bertanwin dan bukan nama diri, jadi nakirah."
+          "alasan": "Bertanwin dan bukan nama orang, jadi nakirah: belum jelas rasul yang mana."
         },
         {
           "id": "ayat-2",
@@ -184,7 +184,7 @@
             {"teks": "sebuah kitab", "dari": ["kitab"], "kutipan": "sebuah kitab"}
           ],
           "jawab": 3,
-          "alasan": "Bertanwin dan bukan nama diri, jadi nakirah."
+          "alasan": "Bertanwin dan bukan nama orang, jadi nakirah: belum jelas kitab yang mana."
         },
         {
           "id": "ayat-4",
@@ -196,7 +196,7 @@
             {"teks": "sebuah kitab", "dari": ["kitab"]}
           ],
           "jawab": 2,
-          "alasan": "Diawali ال, jadi ma'rifah."
+          "alasan": "Diawali ال, jadi ma'rifah. Kita tahu bumi yang mana."
         },
         {
           "id": "ayat-5",
