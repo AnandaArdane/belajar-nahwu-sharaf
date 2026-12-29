@@ -275,6 +275,42 @@ void main() {
     expect(find.text('Lanjutkan sesi'), findsOneWidget);
   });
 
+  testWidgets('versi development selalu membuka sesi dari halaman judul', (
+    tester,
+  ) async {
+    final isi = (await tester.runAsync(Pemuat(rootBundle, bebas: true).isi))!;
+    final kemajuan = await bukaAplikasi(tester, isi);
+    await tester.tap(find.text('Jalur'));
+    await tester.pumpAndSettle();
+
+    Future<void> periksa(Sesi sesi, Pelajaran pelajaran) async {
+      final judul = [for (final t in isi.jalur.tahap) ...t.sesi]
+          .firstWhere((b) => b.sesi == sesi)
+          .judul;
+      await ketuk(tester, find.text(judul).first);
+      expect(
+        tester.widget<LayarJudul>(find.byType(LayarJudul)).pelajaran.id,
+        pelajaran.id,
+      );
+      await tester.tap(find.bySemanticsLabel('Keluar dari pelajaran'));
+      await tester.pumpAndSettle();
+    }
+
+    for (final sesi in isi.jalur.sesi) {
+      if (sesi is Penutup) continue;
+      for (final p in sesi.pelajaran) {
+        await periksa(sesi, p);
+        await kemajuan.catatLulus(p.id);
+        await tester.pumpAndSettle();
+      }
+      // Ditinggal sebelum latihannya selesai.
+      await periksa(sesi, sesi.pelajaran.first);
+      await kemajuan.catatLatihan(sesi.idLatihan, {});
+      await tester.pumpAndSettle();
+      await periksa(sesi, sesi.pelajaran.first);
+    }
+  });
+
   testWidgets('tombol kembali menutup ringkasan istilah dulu, lalu sesinya', (
     tester,
   ) async {

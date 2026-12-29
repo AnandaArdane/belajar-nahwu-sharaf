@@ -138,10 +138,14 @@ class _LayarSesiState extends State<LayarSesi> {
   late final bool _pertama = !widget.sesi.sudahSelesai(widget.kemajuan);
 
   /// Bagian pertama yang belum selesai. Sesi yang sudah selesai diulang dari
-  /// awal.
+  /// awal. Di versi development, begitu juga yang tinggal latihannya, supaya
+  /// yang meninjau selalu melihat halaman judulnya.
   int _mulai() {
-    final LayarSesi(:sesi, :kemajuan) = widget;
-    if (sesi.sudahSelesai(kemajuan)) return 0;
+    final LayarSesi(:sesi, :jalur, :kemajuan) = widget;
+    if (sesi.sudahSelesai(kemajuan) ||
+        jalur.bebas && sesi.sudahLulus(kemajuan)) {
+      return 0;
+    }
     final ke = _bagian.indexWhere(
       (b) => switch (b) {
         _Judul(:final pelajaran) => !kemajuan.sudahLulus(pelajaran.id),
