@@ -12,7 +12,7 @@
           "kata": ["qalam", "fitnah", "kitab", "alim", "kalb"],
           "ingat": {
             "qalam": "Ingat kata kalam, alat untuk menulis.",
-            "fitnah": "Artinya sudah bergeser dari kata fitnah.",
+            "fitnah": "Mirip kata fitnah, tetapi artinya berbeda.",
             "kitab": "Bunyinya sama dengan kata kitab.",
             "alim": "Ini sebutan untuk yang punya ilmu.",
             "kalb": "Diawali kaf, bukan qaf."
@@ -23,7 +23,7 @@
           "arti": ["muhammad", "amwal", "kalb", "alim", "rabbuna"],
           "kata": ["amwal", "kalb", "alim", "rabbuna", "muhammad"],
           "ingat": {
-            "amwal": "Di ayatnya disebut sebelum anak-anak.",
+            "amwal": "Ingat urutannya: hartamu, lalu anak-anakmu.",
             "kalb": "Diawali kaf, bukan qaf.",
             "alim": "Ini sebutan untuk yang punya ilmu.",
             "rabbuna": "Ingat “Allah adalah Tuhan kami”.",

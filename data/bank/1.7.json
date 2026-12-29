@@ -11,10 +11,10 @@
           "arti": ["rabbuna", "insan", "awlad", "la", "amwal"],
           "kata": ["amwal", "rabbuna", "la", "awlad", "insan"],
           "ingat": {
-            "amwal": "Di ayatnya disebut sebelum anak-anak.",
+            "amwal": "Ingat urutannya: hartamu, lalu anak-anakmu.",
             "rabbuna": "Ingat “Allah adalah Tuhan kami”.",
             "la": "Ingat “tidak mau beriman”.",
-            "awlad": "Di ayatnya disebut setelah harta.",
+            "awlad": "Ingat urutannya: hartamu, lalu anak-anakmu.",
             "insan": "Bunyinya dekat dengan kata insan."
           }
         },
@@ -23,9 +23,9 @@
           "arti": ["amwal", "awlad", "muhammad", "rabbuna", "rabbuka"],
           "kata": ["awlad", "muhammad", "amwal", "rabbuka", "rabbuna"],
           "ingat": {
-            "awlad": "Di ayatnya disebut setelah harta.",
+            "awlad": "Ingat urutannya: hartamu, lalu anak-anakmu.",
             "muhammad": "Ini kata benda, nama orang.",
-            "amwal": "Di ayatnya disebut sebelum anak-anak.",
+            "amwal": "Ingat urutannya: hartamu, lalu anak-anakmu.",
             "rabbuka": "Ini kata benda, bukan kata kerja.",
             "rabbuna": "Ingat “Allah adalah Tuhan kami”."
           }
@@ -35,7 +35,7 @@
           "arti": ["qalam", "fi", "wa", "amwal", "rabbuna"],
           "kata": ["amwal", "rabbuna", "qalam", "wa", "fi"],
           "ingat": {
-            "amwal": "Di ayatnya disebut sebelum anak-anak.",
+            "amwal": "Ingat urutannya: hartamu, lalu anak-anakmu.",
             "rabbuna": "Ingat “Allah adalah Tuhan kami”.",
             "qalam": "Ingat kata kalam, alat untuk menulis.",
             "wa": "Ingat وَٱلنَّاسِ, dan manusia.",

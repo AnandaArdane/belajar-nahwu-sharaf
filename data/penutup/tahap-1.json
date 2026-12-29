@@ -58,7 +58,7 @@
             {"teks": "Tuhan semesta alam", "dari": ["rabb", "alamin"], "kutipan": "Tuhan[3] semesta alam"}
           ],
           "jawab": 3,
-          "alasan": "Dua kata ini satu frasa, jadi dibaca bersambung."
+          "alasan": "Tuhan siapa? Kata kedua menjawabnya: semesta alam."
         },
         {"id": "tutup-7", "nyala": "1:3:2", "pilihan": ["rabbuna", "rahim", "ism", "alamin"], "jawab": 1, "alasan": "Kata ini sama dengan yang ada di ayat 1."}
       ]

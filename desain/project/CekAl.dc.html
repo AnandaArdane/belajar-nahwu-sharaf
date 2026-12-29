@@ -34,7 +34,7 @@ renderVals() {
 const { i, pilih, runtut } = this.state, c = Q[i % Q.length], jawab = pilih !== -1, y = pilih === c[1], lulus = runtut >= 2;
 const o = { runtut, belum: !jawab, salah: jawab && !y, lagi: jawab && !lulus, lulus,
 judul: !jawab ? 'Pilih satu kata' : lulus ? 'Kamu sudah paham' : y ? 'Benar' : pilih === 9 ? 'Tidak apa-apa' : 'Belum tepat',
-isi: !jawab ? 'Kalau ragu, jangan menebak. Ketuk tombol di bawah.' : (lulus ? "Kamu bisa mengenali ال dua kali berturut-turut. Sekarang kita ke tanda kedua." : (jawab && !y && pilih !== 9 ? ((k) => k === 'أَلْقِ' ? 'Pada أَلْقِ, alif dan lam adalah huruf asli katanya.' : 'Di awal ' + k + ' tidak ada ال.')(c[0][pilih]) + ' ' : '') + ((k) => k + ' diawali ال, jadi isim.')(c[0][c[1]])),
+isi: !jawab ? 'Kalau ragu, jangan menebak. Ketuk tombol di bawah.' : (lulus ? "Kamu bisa mengenali ال dua kali berturut-turut. Sekarang kita ke tanda kedua." : (jawab && !y && pilih !== 9 ? ((k) => k === 'أَلْقِ' ? 'Alif dan lam di أَلْقِ bagian dari katanya, bukan ال.\u200E' : 'Di awal ' + k + ' tidak ada ال.')(c[0][pilih]) + ' ' : '') + ((k) => k + ' diawali ال, jadi isim.')(c[0][c[1]])),
 ragu: () => this.setState({ pilih: 9, runtut: 0 }),
 berikut: () => this.setState({ i: i + 1, pilih: -1, tanda: {} }) };
 [0, 1].forEach((j) => { const n = runtut > j; o['bt' + j] = n ? '#FFCF33' : '#BFA3C9'; o['bl' + j] = n ? '#FFCF33' : '#FFFFFF'; o['bo' + j] = n ? 1 : 0; });

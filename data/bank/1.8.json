@@ -14,8 +14,8 @@
             "ism": "Ingat “dengan nama Allah”.",
             "alamin": "Kata ini menutup al-Fatihah ayat 2.",
             "qala": "Kadang diterjemahkan berfirman.",
-            "rabb": "Tanpa akhiran, artinya Tuhan saja.",
-            "wajada": "Wawunya bagian dari katanya sendiri."
+            "rabb": "Tidak ada akhiran yang berarti kami atau -mu.",
+            "wajada": "Wawunya huruf pertama kata itu, bukan “dan”."
           }
         },
         {
@@ -24,7 +24,7 @@
           "kata": ["kitab", "rabb", "ila", "alamin", "ism"],
           "ingat": {
             "kitab": "Bunyinya sama dengan kata kitab.",
-            "rabb": "Tanpa akhiran, artinya Tuhan saja.",
+            "rabb": "Tidak ada akhiran yang berarti kami atau -mu.",
             "ila": "Bisa juga berarti kepada.",
             "alamin": "Kata ini menutup al-Fatihah ayat 2.",
             "ism": "Ingat “dengan nama Allah”."
@@ -35,8 +35,8 @@
           "arti": ["rahman", "alamin", "man", "rabb", "awlad"],
           "kata": ["awlad", "rabb", "rahman", "alamin", "man"],
           "ingat": {
-            "awlad": "Di ayatnya disebut setelah harta.",
-            "rabb": "Tanpa akhiran, artinya Tuhan saja.",
+            "awlad": "Ingat urutannya: hartamu, lalu anak-anakmu.",
+            "rabb": "Tidak ada akhiran yang berarti kami atau -mu.",
             "rahman": "Di basmalah, kata ini disebut lebih dulu.",
             "alamin": "Kata ini menutup al-Fatihah ayat 2.",
             "man": "Fathah, dibaca man."

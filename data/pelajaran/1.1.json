@@ -3,22 +3,22 @@
   "id": "1.1",
   "judul": "Kata serapan dari bahasa Arab",
   "pendek": "Kata serapan",
-  "gambaran": "Kata serapan diambil dari bahasa lain. Kita mulai dari lima kata Arab yang bunyinya akrab di telinga.",
+  "gambaran": "Kata serapan adalah kata yang diambil dari bahasa lain. Kata kitab, misalnya, diambil dari bahasa Arab.",
   "poin": [
     "Satu kata yang bunyinya sama",
     "Tiga kata lain yang akrab",
-    "Kata yang artinya bergeser"
+    "Kata mirip yang artinya berbeda"
   ],
   "warna": "netral",
   "langkah": [
     {
       "judul": "Kata yang sudah kamu kenal",
-      "isi": "Banyak kata al-Quran sudah hidup di bahasa Indonesia. Bunyi dan artinya langsung terasa akrab.",
+      "isi": "Banyak kata Indonesia diambil dari bahasa Arab. Kata ini dibaca kitab, dan artinya juga kitab.",
       "visual": {"jenis": "kata", "kata": {"kosakata": "kitab"}}
     },
     {
       "judul": "Tiga lagi yang akrab",
-      "isi": "Kata ilmu, kalbu, dan kalam di bahasa Indonesia berasal dari kata-kata ini.",
+      "isi": "Kata ilmu, kalbu, dan kalam diambil dari tiga kata ini. Kalbu artinya hati. Kalam di sini artinya pena, alat untuk menulis.",
       "visual": {
         "jenis": "daftar",
         "baris": [
@@ -29,8 +29,8 @@
       }
     },
     {
-      "judul": "Artinya kadang bergeser",
-      "isi": "فِتْنَة mirip kata fitnah. Di al-Quran artinya umumnya ujian atau cobaan, bukan tuduhan palsu.",
+      "judul": "Mirip, tetapi artinya berbeda",
+      "isi": "فِتْنَة mirip kata fitnah, tetapi jangan diartikan tuduhan palsu. Di al-Quran, artinya umumnya ujian atau cobaan.",
       "visual": {
         "jenis": "geser",
         "kata": {"kosakata": "fitnah"},
@@ -42,7 +42,7 @@
     "jenis": "pilih-arti",
     "tanya": "Apa arti kata ini?",
     "benar": "{kata} berarti {kunci}.",
-    "salah": "{pilihan} adalah {katanya}.",
+    "salah": "Kata Arab untuk “{pilihan}” adalah {katanya}.",
     "lulus": "Kamu mengenali artinya dua kali berturut-turut. Sekarang latih kelima katanya.",
     "soal": [
       {"id": "cek-1", "kata": "kitab", "pilihan": ["qalam", "kitab", "qalb", "ilm"], "jawab": 1, "alasan": "Bunyinya sama dengan kata kitab."},
@@ -52,7 +52,7 @@
         "kata": "fitnah",
         "pilihan": ["fitnah", {"teks": "tuduhan palsu", "alasan": "Itu arti fitnah di bahasa Indonesia."}, "ilm", "kitab"],
         "jawab": 0,
-        "alasan": "Artinya sudah bergeser dari kata fitnah."
+        "alasan": "Mirip kata fitnah, tetapi artinya berbeda."
       },
       {"id": "cek-4", "kata": "qalam", "pilihan": ["qalb", "kitab", "fitnah", "qalam"], "jawab": 3, "alasan": "Ingat kata kalam, alat untuk menulis."},
       {"id": "cek-5", "kata": "ilm", "pilihan": ["fitnah", "ilm", "qalam", "qalb"], "jawab": 1, "alasan": "Bunyinya dekat dengan kata ilmu."}
@@ -70,7 +70,7 @@
           "ingat": {
             "qalb": "Ingat kata kalbu.",
             "kitab": "Bunyinya sama dengan kata kitab.",
-            "fitnah": "Artinya sudah bergeser dari kata fitnah.",
+            "fitnah": "Mirip kata fitnah, tetapi artinya berbeda.",
             "ilm": "Bunyinya dekat dengan kata ilmu.",
             "qalam": "Ingat kata kalam, alat untuk menulis."
           }

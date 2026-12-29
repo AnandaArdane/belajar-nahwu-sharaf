@@ -2,17 +2,17 @@
   "format": 1,
   "id": "1.6",
   "judul": "Kata depan: di, ke, dari",
-  "gambaran": "Kata depan baru jelas artinya bersama kata lain. Di sini kamu belajar tiga kata depan, dan kata “tidak”.",
+  "gambaran": "Kalau hanya mendengar “di”, kita bertanya: di mana? Kata seperti di, ke, dan dari disebut kata depan.",
   "poin": [
     "Satu kata depan di dalam ayat",
     "Dua kata depan lagi, dan “tidak”",
-    "Satu kata dengan beberapa arti"
+    "Kapan “ke”, kapan “kepada”"
   ],
   "warna": "netral",
   "langkah": [
     {
       "judul": "Kata depan",
-      "isi": "Kata depan baru jelas artinya bersama kata lain. فِى berarti di, jadi فِى ٱلْأَرْضِ berarti “di bumi”.",
+      "isi": "Kata “di” saja belum jelas: di mana? Setelah ada lanjutannya, baru jelas. فِى berarti di, dan فِى ٱلْأَرْضِ berarti “di bumi”.",
       "visual": {"jenis": "kata", "kata": {"lokasi": "2:30:7-8", "teks": "فِى ٱلْأَرْضِ", "dari": ["fi"], "bagian": ["فِى", " ٱلْأَرْضِ"], "tandai": [0]}}
     },
     {
@@ -31,8 +31,8 @@
       }
     },
     {
-      "judul": "Satu kata, beberapa arti",
-      "isi": "Kata depan yang sama bisa punya beberapa arti. Hafalkan dulu arti yang paling sering, lalu lihat ayatnya.",
+      "judul": "Satu kata, dua terjemahan",
+      "isi": "إِلَىٰ diterjemahkan “ke” kalau yang dituju tempat atau benda, dan “kepada” kalau yang dituju orang. Kata Arabnya tetap sama.",
       "visual": {
         "jenis": "banding",
         "baris": [
@@ -49,7 +49,7 @@
     "jenis": "pilih-arti",
     "tanya": "Apa arti kata ini?",
     "benar": "{kata} berarti {kunci}.",
-    "salah": "{pilihan} adalah {katanya}.",
+    "salah": "Kata Arab untuk “{pilihan}” adalah {katanya}.",
     "lulus": "Kamu mengenali artinya dua kali berturut-turut. Lihat ringkasannya sebelum latihan.",
     "soal": [
       {"id": "cek-1", "kata": "fi", "pilihan": ["min", "ila", "fi", "la"], "jawab": 2, "alasan": "Ingat فِى ٱلْأَرْضِ, di bumi."},
@@ -68,7 +68,7 @@
       {"kata": {"kosakata": "ila"}, "teks": "Berarti ke atau kepada"},
       {"kata": {"kosakata": "la"}, "teks": "Bukan kata depan, berarti tidak"}
     ],
-    "isi": "Artikan kata depan bersama kata sesudahnya. Kalau artinya terasa janggal, lihat ayatnya lagi.",
+    "isi": "Jangan artikan kata depan sendirian. Baca sampai kata sesudahnya, misalnya “di bumi”, “dari jin”, atau “kepada Fir’aun”.",
     "selain": {"kata": {"kosakata": "wa"}, "teks": "Kata sambung yang menempel. Berarti dan."}
   },
   "latihan": [
@@ -112,7 +112,7 @@
             {"teks": "dan jin", "dari": ["wa", "jinnah"]}
           ],
           "jawab": 2,
-          "alasan": "Ini kata مِنْ. Sukunnya berganti fathah karena kata sesudahnya."
+          "alasan": "Ini kata مِنْ. Nunnya diberi fathah supaya mudah disambung."
         },
         {
           "id": "ayat-2",

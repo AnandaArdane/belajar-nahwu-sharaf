@@ -35,11 +35,11 @@
           "arti": ["ard", "fitnah", "rahim", "yaqulu", "alhamd"],
           "kata": ["fitnah", "alhamd", "ard", "rahim", "yaqulu"],
           "ingat": {
-            "fitnah": "Artinya sudah bergeser dari kata fitnah.",
+            "fitnah": "Mirip kata fitnah, tetapi artinya berbeda.",
             "alhamd": "Kata ini membuka al-Fatihah ayat 2.",
             "ard": "Ini kata benda, nama tempat.",
             "rahim": "Kata ini ada di akhir basmalah.",
-            "yaqulu": "Berakhir dengan dhammah."
+            "yaqulu": "Tadi menjadi contoh dhammah."
           }
         }
       ]

@@ -38,9 +38,9 @@ const { i, buka } = this.state, c = S[i], n = 4 - buka.length;
 const o = { huruf: c[2].includes('ٌ') ? "'Baloo Bhaijaan 2', 'Readex Pro', sans-serif" : "'Readex Pro', sans-serif", x: c[1], y: c[2], z: c[3], dari: c[4], isi: c[5], sisa: n ? 'Ketuk ' + n + ' tanda lagi untuk melihat semuanya.' : 'Semua tanda sudah kamu lihat.' };
 S.forEach((_, j) => { o['p' + j] = () => this.setState({ i: j, tip: '', buka: buka.includes(j) ? buka : [...buka, j] }); o['a' + j] = j === i; o['t' + j] = j === i ? '#3A1145' : '#F6F0F8'; o['l' + j] = j === i ? '#FFCF33' : '#F6F0F8'; o['s' + j] = buka.includes(j) ? 1 : 0; });
 const T = {
-irab: ["I'rab", 'Perubahan di akhir kata karena pengaruh kata lain dalam kalimat.', [['ٱللَّهُ', 'akhir -u'], ['ٱللَّهَ', 'akhir -a'], ['ٱللَّهِ', 'akhir -i']], 'dipelajari di Tahap 5'],
-jar: ['Jar', "Keadaan isim yang tandanya umumnya kasrah di akhir kata.", [['بِسْمِ', 'setelah بِ'], ['بِٱلْقَلَمِ', 'setelah بِ']], 'dipelajari di Tahap 4'],
-hurufjar: ['Huruf jar', 'Huruf di depan isim yang membuat isim itu jar. Akhirnya umumnya menjadi kasrah.', [['مِنْ', 'min'], ['فِى', 'fi'], ['بِـ', 'bi-'], ['لِـ', 'li-']], 'dipelajari di Tahap 4'],
+irab: ["I'rab", 'Bunyi akhir kata yang berganti karena pengaruh kata lain di kalimat. Nama Allah bisa dibaca Allahu, Allaha, atau Allahi.', [['ٱللَّهُ', 'akhir -u'], ['ٱللَّهَ', 'akhir -a'], ['ٱللَّهِ', 'akhir -i']], 'dipelajari di Tahap 5'],
+jar: ['Jar', "Sebutan untuk isim yang akhirnya umumnya kasrah, misalnya karena ada kata “dengan” di depannya.", [['بِسْمِ', 'setelah بِ'], ['بِٱلْقَلَمِ', 'setelah بِ']], 'dipelajari di Tahap 4'],
+hurufjar: ['Huruf jar', 'Kata seperti dari, di, dan dengan. Kalau ada di depan isim, akhir isim itu umumnya menjadi kasrah.', [['مِنْ', 'min'], ['فِى', 'fi'], ['بِـ', 'bi-'], ['لِـ', 'li-']], 'dipelajari di Tahap 4'],
 tanwin: ['Tanwin', 'Harakat rangkap di akhir kata, dibaca seperti ada bunyi n.', [['أَحَدٌ', 'akhir -un'], ['رَسُولًا', 'akhir -an'], ['جُوعٍ', 'akhir -in']], 'dikenalkan di Tahap 1']};
 const tip = this.state.tip, tt = T[tip];
 o.tipBuka = !!tt; o.tipNama = tt ? tt[0] : ''; o.tipArti = tt ? tt[1] : ''; o.tipNanti = tt ? tt[3] : '';

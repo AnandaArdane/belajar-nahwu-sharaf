@@ -2,7 +2,7 @@
   "format": 1,
   "id": "1.7",
   "judul": "Subjek dan predikat",
-  "gambaran": "Bahasa Arab bisa menyusun kalimat tanpa kata “adalah”. Temukan subjeknya dulu, lalu predikatnya.",
+  "gambaran": "Di bahasa Arab, “Allah Tuhan kami” sudah kalimat lengkap. Artinya Allah adalah Tuhan kami.",
   "poin": [
     "Kalimat dari dua bagian",
     "Subjek, lalu predikat",
@@ -12,12 +12,12 @@
   "langkah": [
     {
       "judul": "Kalimat tanpa “adalah”",
-      "isi": "Bahasa Arab bisa menyusun kalimat dari dua bagian saja. ٱللَّهُ رَبُّنَا berarti “Allah adalah Tuhan kami”.",
+      "isi": "Kalimat ini hanya dua kata: “Allah”, lalu “Tuhan kami”. Kata “adalah” tidak ditulis, tetapi artinya tetap “Allah adalah Tuhan kami”.",
       "visual": {"jenis": "kata", "kata": {"lokasi": "42:15:19-20", "teks": "ٱللَّهُ رَبُّنَا", "dari": ["rabbuna"], "bagian": ["ٱللَّهُ", " رَبُّنَا"], "tandai": [1]}}
     },
     {
       "judul": "Subjek, lalu predikat",
-      "isi": "Subjek adalah yang dibicarakan, dan predikat menjelaskannya. Tidak ada “adalah” di antaranya. Hafalkan رَبُّنَا utuh dulu, artinya Tuhan kami.",
+      "isi": "Siapa yang dibicarakan? Allah. Itu subjek. Apa yang dikatakan tentang-Nya? Tuhan kami. Itu predikat. Hafalkan رَبُّنَا sebagai satu kata dulu.",
       "visual": {
         "jenis": "banding",
         "baris": [
@@ -28,7 +28,7 @@
     },
     {
       "judul": "Subjek bisa lebih panjang",
-      "isi": "Bersama-sama, ketiganya berarti “hartamu dan anak-anakmu adalah cobaan”. Akhiran “-mu” dibahas di Tahap 2.",
+      "isi": "Subjeknya dua: hartamu dan anak-anakmu. Predikatnya cobaan. Artinya “hartamu dan anak-anakmu adalah cobaan”. Akhiran “-mu” dibahas di Tahap 2.",
       "visual": {
         "jenis": "daftar",
         "baris": [
@@ -43,7 +43,7 @@
     "jenis": "pilih-arti",
     "tanya": "Apa arti kata ini?",
     "benar": "{kata} berarti {kunci}.",
-    "salah": "{pilihan} adalah {katanya}.",
+    "salah": "Kata Arab untuk “{pilihan}” adalah {katanya}.",
     "lulus": "Kamu mengenali artinya dua kali berturut-turut. Lihat ringkasannya sebelum latihan.",
     "soal": [
       {
@@ -58,31 +58,31 @@
         "kata": "amwal",
         "pilihan": ["awlad", "fitnah", "amwal", "ilm"],
         "jawab": 2,
-        "alasan": "Di ayatnya, kata ini disebut sebelum anak-anak."
+        "alasan": "Ingat urutannya: hartamu, lalu anak-anakmu."
       },
       {
         "id": "cek-3",
         "kata": "awlad",
         "pilihan": ["awlad", "amwal", "insan", "fitnah"],
         "jawab": 0,
-        "alasan": "Di ayatnya, kata ini disebut setelah harta."
+        "alasan": "Ingat urutannya: hartamu, lalu anak-anakmu."
       },
-      {"id": "cek-4", "kata": "fitnah", "pilihan": ["amwal", "alhamd", "awlad", "fitnah"], "jawab": 3, "alasan": "Di ayatnya, kata ini predikatnya."},
+      {"id": "cek-4", "kata": "fitnah", "pilihan": ["amwal", "alhamd", "awlad", "fitnah"], "jawab": 3, "alasan": "Ingat “hartamu dan anak-anakmu adalah cobaan”."},
       {
         "id": "cek-5",
         "kata": "rabbuna",
         "pilihan": ["allah", {"teks": "adalah Tuhan", "alasan": "Tidak ada kata yang berarti “adalah” di sini."}, "rabbuna", "rabbuka"],
         "jawab": 2,
-        "alasan": "Kata ini dihafal utuh dulu."
+        "alasan": "Ingat “Allah adalah Tuhan kami”."
       },
-      {"id": "cek-6", "kata": "amwal", "pilihan": ["fitnah", "amwal", "kitab", "awlad"], "jawab": 1, "alasan": "Yang disebut setelahnya anak-anak."}
+      {"id": "cek-6", "kata": "amwal", "pilihan": ["fitnah", "amwal", "kitab", "awlad"], "jawab": 1, "alasan": "Ingat urutannya: hartamu, lalu anak-anakmu."}
     ]
   },
   "ringkasan": {
     "judul": "Dua bagian, sudah kalimat",
     "baris": [
-      {"kata": {"kosakata": "allah"}, "teks": "Subjek, disebut dulu"},
-      {"kata": {"kosakata": "rabbuna"}, "teks": "Predikat, berarti Tuhan kami"},
+      {"kata": {"kosakata": "allah"}, "teks": "Subjek di “Allah adalah Tuhan kami”"},
+      {"kata": {"kosakata": "rabbuna"}, "teks": "Predikatnya, berarti Tuhan kami"},
       {"kata": {"kosakata": "amwal"}, "teks": "Berarti harta"},
       {"kata": {"kosakata": "awlad"}, "teks": "Berarti anak-anak"}
     ],
@@ -100,10 +100,10 @@
           "kata": ["rabbuna", "awlad", "fitnah", "rabbuka", "amwal"],
           "ingat": {
             "rabbuna": "Ingat “Allah adalah Tuhan kami”.",
-            "awlad": "Di ayatnya disebut setelah harta.",
+            "awlad": "Ingat urutannya: hartamu, lalu anak-anakmu.",
             "fitnah": "Bunyinya dekat dengan kata fitnah, tetapi artinya lain.",
             "rabbuka": "Akhirannya berbeda dari Tuhan kami.",
-            "amwal": "Di ayatnya disebut sebelum anak-anak."
+            "amwal": "Ingat urutannya: hartamu, lalu anak-anakmu."
           }
         }
       ]
@@ -172,7 +172,7 @@
             {"teks": "Tuhan kami menciptakan", "dari": ["rabbuna", "khalaqa"]}
           ],
           "jawab": 2,
-          "alasan": "Predikatnya bisa juga kata kerja."
+          "alasan": "Subjeknya Tuhan kami. Predikatnya mengetahui, sebuah kata kerja."
         }
       ]
     }

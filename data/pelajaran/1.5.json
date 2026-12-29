@@ -2,23 +2,23 @@
   "format": 1,
   "id": "1.5",
   "judul": "Kata kerja",
-  "gambaran": "Kata kerja menceritakan yang dilakukan atau terjadi. Di sini kamu belajar membedakannya dari kata benda.",
+  "gambaran": "Kata kerja memberi tahu apa yang dilakukan atau terjadi, misalnya menciptakan dan berkata.",
   "poin": [
     "Satu kata kerja di dalam ayat",
     "Tiga kata kerja lain",
-    "Pelaku yang ada di dalam kata"
+    "Satu kata yang memuat “Dia”"
   ],
   "kata": {"kosakata": "khalaqa"},
   "warna": "netral",
   "langkah": [
     {
       "judul": "Kata kerja",
-      "isi": "Kata kerja menceritakan sesuatu yang dilakukan atau terjadi. خَلَقَ berarti menciptakan, dan إِنسَٰن berarti manusia.",
+      "isi": "خَلَقَ berarti menciptakan. Kata ini memberi tahu apa yang dilakukan, jadi kata kerja. إِنسَٰن berarti manusia, jadi kata benda.",
       "visual": {"jenis": "kata", "kata": {"lokasi": "55:3:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "dari": ["khalaqa", "insan"], "bagian": ["خَلَقَ", " ٱلْإِنسَـٰنَ"], "tandai": [0]}}
     },
     {
-      "judul": "Dua lagi, dan satu yang kamu kenal",
-      "isi": "Ketiganya kata kerja. Kalau yang berkata Allah, قَالَ diterjemahkan “berfirman”.",
+      "judul": "Tiga kata kerja lagi",
+      "isi": "Ketiganya memberi tahu apa yang dilakukan. قَالَ berarti berkata. Kalau yang berkata Allah, terjemahannya “berfirman”.",
       "visual": {
         "jenis": "daftar",
         "baris": [
@@ -29,8 +29,8 @@
       }
     },
     {
-      "judul": "Pelakunya bisa di dalam kata",
-      "isi": "Di kalimat pertama, “Dia” sudah termasuk di خَلَقَ. Di kalimat kedua, pelakunya disebut: رَبُّكَ, artinya Tuhanmu.",
+      "judul": "Siapa yang melakukannya?",
+      "isi": "خَلَقَ saja sudah berarti “Dia menciptakan”. Di contoh kedua, yang berfirman disebut dengan kata sendiri: رَبُّكَ, artinya Tuhanmu.",
       "visual": {
         "jenis": "banding",
         "baris": [
@@ -114,9 +114,9 @@
       {"kata": {"kosakata": "khalaqa"}, "teks": "Berarti menciptakan"},
       {"kata": {"kosakata": "qala"}, "teks": "Berarti berkata, atau berfirman"},
       {"kata": {"kosakata": "yalamu"}, "teks": "Berarti mengetahui"},
-      {"kata": {"kosakata": "rabbuka"}, "teks": "Pelaku, berarti Tuhanmu"}
+      {"kata": {"kosakata": "rabbuka"}, "teks": "Kata benda, berarti Tuhanmu"}
     ],
-    "isi": "Tanyakan: kata ini menceritakan sesuatu yang dilakukan atau terjadi? Kalau ya, itu kata kerja.",
+    "isi": "Tanyakan: apa yang dilakukan, atau apa yang terjadi? Kata yang menjawabnya adalah kata kerja, misalnya menciptakan.",
     "selain": {"kata": {"kosakata": "insan"}, "teks": "Berarti manusia. Ini kata benda."}
   },
   "latihan": [
@@ -153,21 +153,21 @@
           "nyala": "55:3:1",
           "pilihan": ["qala", "khalaqa", "yalamu", "wajada"],
           "jawab": 1,
-          "alasan": "“Dia” sudah termasuk di dalam katanya."
+          "alasan": "Satu kata ini sudah berarti “Dia menciptakan”."
         },
         {
           "id": "ayat-2",
           "nyala": "55:3:2",
           "pilihan": ["rabbuka", "ard", "insan", "yawm"],
           "jawab": 2,
-          "alasan": "Ini kata benda, bukan kata kerja."
+          "alasan": "Mirip kata insan, yang artinya juga manusia."
         },
         {
           "id": "ayat-3",
           "nyala": "26:117:1",
           "pilihan": ["qala", "wajada", "khalaqa", "yalamu"],
           "jawab": 0,
-          "alasan": "Ini kata kerja."
+          "alasan": "Kalau yang berkata Allah, terjemahannya berfirman."
         },
         {
           "id": "ayat-4",
@@ -179,14 +179,14 @@
             {"teks": "dan Tuhanmu", "dari": ["wa", "rabbuka"], "kutipan": "Dan Tuhan-mu"}
           ],
           "jawab": 3,
-          "alasan": "وَ yang menempel berarti dan. Kata sesudahnya menyebut pelakunya."
+          "alasan": "وَ yang menempel berarti dan. Sisanya berarti Tuhanmu."
         },
         {
           "id": "ayat-5",
           "nyala": "28:69:2",
           "pilihan": ["khalaqa", "yalamu", "qala", "insan"],
           "jawab": 1,
-          "alasan": "Pelakunya disebut di kata sebelumnya."
+          "alasan": "Yang mengetahui adalah Tuhanmu, disebut di kata sebelumnya."
         }
       ]
     }

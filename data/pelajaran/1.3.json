@@ -2,7 +2,7 @@
   "format": 1,
   "id": "1.3",
   "judul": "Kata yang menempel",
-  "gambaran": "Ada kata yang selalu menempel pada kata sesudahnya. Di sini kamu belajar memisahkan dan mengartikannya.",
+  "gambaran": "Di bahasa Arab, kata “dan” ditulis menempel pada kata sesudahnya. Di sini kamu belajar memisahkan kata seperti itu.",
   "poin": [
     "Dua kata dalam satu tulisan",
     "Tiga kata yang menempel",
@@ -12,7 +12,7 @@
   "langkah": [
     {
       "judul": "Satu tulisan, dua kata",
-      "isi": "بِـ berarti dengan, dan selalu menempel pada kata sesudahnya. بِسْمِ berarti “dengan nama”.",
+      "isi": "بِسْمِ terlihat seperti satu kata, padahal dua. بِـ berarti dengan, dan sisanya berarti nama. Jadi artinya “dengan nama”.",
       "visual": {"jenis": "kata", "kata": {"lokasi": "1:1:1", "teks": "بِسْمِ", "dari": ["bi"], "bagian": ["بِ", "سْمِ"], "tandai": [0]}}
     },
     {
@@ -29,7 +29,7 @@
     },
     {
       "judul": "Awas yang mirip",
-      "isi": "Tidak semua وَ di depan berarti dan. وَجَدَ berarti mendapati, dan wawunya bagian dari katanya sendiri.",
+      "isi": "Di وَجَدَ, artinya mendapati, وَ adalah huruf pertama katanya. Kalau dibuang, katanya rusak. Jadi وَ di sini bukan “dan”.",
       "visual": {
         "jenis": "banding",
         "baris": [
@@ -43,16 +43,16 @@
     "jenis": "pilih-arti",
     "tanya": "Apa arti kata ini?",
     "benar": "{kata} berarti {kunci}.",
-    "salah": "{pilihan} adalah {katanya}.",
+    "salah": "Kata Arab untuk “{pilihan}” adalah {katanya}.",
     "lulus": "Kamu mengenali artinya dua kali berturut-turut. Lihat ringkasannya sebelum latihan.",
     "soal": [
       {"id": "cek-1", "kata": "bi", "pilihan": ["li", "wa", "bi", "min"], "jawab": 2, "alasan": "Ingat بِسْمِ, dengan nama."},
       {
         "id": "cek-2",
         "kata": "wajada",
-        "pilihan": ["wajada", {"teks": "dan", "alasan": "Wawunya bagian dari katanya sendiri, bukan kata yang menempel."}, "yaqulu", "bi"],
+        "pilihan": ["wajada", {"teks": "dan", "alasan": "Wawunya huruf pertama kata itu, bukan “dan”."}, "yaqulu", "bi"],
         "jawab": 0,
-        "alasan": "Wawunya bagian dari katanya sendiri."
+        "alasan": "Wawunya huruf pertama kata itu, bukan “dan”."
       },
       {"id": "cek-3", "kata": "li", "pilihan": ["bi", "li", "wa", "man"], "jawab": 1, "alasan": "Ingat لِلَّهِ, bagi Allah."},
       {"id": "cek-4", "kata": "wa", "pilihan": ["min", "bi", "li", "wa"], "jawab": 3, "alasan": "Ingat وَٱلنَّاسِ, dan manusia."},
@@ -67,8 +67,8 @@
       {"kata": {"kosakata": "li"}, "teks": "Menempel, berarti bagi atau untuk"},
       {"kata": {"kosakata": "yawm"}, "teks": "Kata baru, berarti hari"}
     ],
-    "isi": "Lihat awal katanya. Kalau ada kata yang menempel, artikan itu dulu, lalu kata sesudahnya.",
-    "selain": {"kata": {"kosakata": "wajada"}, "teks": "Wawunya asli, artinya mendapati."}
+    "isi": "Lihat awal tulisannya. Kalau ada وَ, بِـ, atau لِـ yang menempel, artikan itu dulu, lalu artikan sisanya.",
+    "selain": {"kata": {"kosakata": "wajada"}, "teks": "Wawunya bukan “dan”. Artinya mendapati."}
   },
   "latihan": [
     {
@@ -84,7 +84,7 @@
             "bi": "Ingat بِسْمِ, dengan nama.",
             "li": "Ingat لِلَّهِ, bagi Allah.",
             "yawm": "Ada di al-Fatihah ayat 4.",
-            "wajada": "Wawunya bagian dari katanya sendiri."
+            "wajada": "Wawunya huruf pertama kata itu, bukan “dan”."
           }
         }
       ]
@@ -141,9 +141,9 @@
         {
           "id": "ayat-5",
           "nyala": "28:23:5",
-          "pilihan": ["yaqulu", {"teks": "dan", "alasan": "Wawunya bagian dari katanya sendiri."}, "wajada", "yawm"],
+          "pilihan": ["yaqulu", {"teks": "dan", "alasan": "Wawunya huruf pertama kata itu, bukan “dan”."}, "wajada", "yawm"],
           "jawab": 2,
-          "alasan": "Wawunya bagian dari katanya sendiri, bukan kata yang menempel."
+          "alasan": "Wawunya huruf pertama kata itu, bukan “dan”."
         }
       ]
     }
