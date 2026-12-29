@@ -10,6 +10,7 @@ Status: uji coba. Tahap 1 sudah lengkap, dan Tahap 2 baru terisi sebagian.
 - `data/olahan/`: tabel semua kata al-Quran dengan jenis, akar, dan bentuknya
 - `docs/acuan-desain.md`: gambar acuan tampilan dan cara membandingkannya dengan aplikasi
 - `docs/gaya-dasar.md`: warna, huruf, tombol, dan kartu yang dipakai semua layar
+- `docs/logo.md`: logo dan ikon aplikasi
 - `docs/layar-penjelasan.md`: layar penjelasan dan cara membaca berkas pelajaran
 - `docs/beranda.md`: Beranda, jalur belajar, dan aturan kata yang menyala
 - `docs/sesi.md`: alur dari Beranda, penjelasan, cek paham, ringkasan, sampai latihan
