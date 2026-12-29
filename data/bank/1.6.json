@@ -15,7 +15,7 @@
             "fi": "Ingat فِى ٱلْأَرْضِ, di bumi.",
             "jinnah": "Bunyinya dekat dengan kata jin.",
             "la": "Ingat “tidak mau beriman”.",
-            "firawn": "Kata ini menamai orang."
+            "firawn": "Ini kata benda, nama orang."
           }
         },
         {
@@ -25,7 +25,7 @@
           "ingat": {
             "fi": "Ingat فِى ٱلْأَرْضِ, di bumi.",
             "la": "Ingat “tidak mau beriman”.",
-            "firawn": "Kata ini menamai orang.",
+            "firawn": "Ini kata benda, nama orang.",
             "jinnah": "Bunyinya dekat dengan kata jin.",
             "ila": "Bisa juga berarti kepada."
           }
@@ -35,7 +35,7 @@
           "arti": ["jinnah", "allah", "nas", "ilm", "firawn"],
           "kata": ["firawn", "ilm", "jinnah", "nas", "allah"],
           "ingat": {
-            "firawn": "Kata ini menamai orang.",
+            "firawn": "Ini kata benda, nama orang.",
             "ilm": "Bunyinya dekat dengan kata ilmu.",
             "jinnah": "Bunyinya dekat dengan kata jin.",
             "nas": "Kata ini ada di nama surah terakhir, an-Nas.",

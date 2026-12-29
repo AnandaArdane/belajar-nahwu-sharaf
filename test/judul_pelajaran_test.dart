@@ -121,7 +121,7 @@ void main() {
     ]) {
       await pasang(tester, await pengantar(dariIsi('2.2'), lulus: lulus));
       expect(find.text('Sudah dipelajari'), tampil);
-      expect(find.text('Isim, kata yang menamai'), tampil);
+      expect(find.text('Isim (kata benda)'), tampil);
       expect(find.text('Ini pelajaran pertama'), findsNothing);
     }
   });
@@ -130,7 +130,7 @@ void main() {
     final (_, al) = dariIsi('2.2');
     expect((al.tahap, al.namaTahap), (2, 'Mengenal isim'));
     expect((al.ke, al.setahap.length), (2, 12));
-    expect(al.sebelum, (id: '2.1', judul: 'Isim, kata yang menamai'));
+    expect(al.sebelum, (id: '2.1', judul: 'Isim (kata benda)'));
     expect(dariIsi('2.3').$2.sebelum, (id: '2.2', judul: 'Tanda isim: ال'));
     expect(dariIsi('1.1').$2.sebelum, isNull);
   });

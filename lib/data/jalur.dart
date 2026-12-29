@@ -184,6 +184,12 @@ class Jalur {
     return letak == 0 ? null : sesi[letak - 1];
   }
 
+  /// Id pelajaran terakhir yang sudah lulus. Kalau belum ada, yang pertama.
+  String terakhirLulus(Kemajuan kemajuan) => sesi
+      .expand((s) => s.pelajaran)
+      .map((p) => p.id)
+      .lastWhere(kemajuan.sudahLulus, orElse: () => '${tahap.first.nomor}.1');
+
   /// Tahap pelajaran [id], juga kalau berkasnya belum ada.
   TahapJalur tahapDari(String id) {
     final nomor = int.parse(id.split('.').first);

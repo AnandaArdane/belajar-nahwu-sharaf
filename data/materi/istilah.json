@@ -4,7 +4,7 @@
     "isim": {
       "nama": "Isim",
       "pelajaran": "2.1",
-      "arti": "Kata yang menamai orang, benda, tempat, atau sifat.",
+      "arti": "Kata benda, yaitu nama orang, benda, atau tempat. Kata sifat juga termasuk.",
       "contoh": [
         {"kata": {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"}},
         {"kata": {"lokasi": "24:35:9", "teks": "مِصْبَاحٌ"}},
@@ -97,7 +97,231 @@
         {"kata": {"lokasi": "1:1:2", "teks": "ٱللَّهِ"}, "label": "akhir -i"}
       ]
     },
-    "huruf": {"nama": "Huruf", "pelajaran": "4.1", "umum": true},
+    "harakat": {
+      "nama": "Harakat",
+      "pelajaran": "1.2",
+      "arti": "Tanda bunyi huruf, misalnya fathah, kasrah, dan dhammah.",
+      "contoh": [
+        {"kata": {"kosakata": "man"}, "label": "fathah"},
+        {"kata": {"kosakata": "min"}, "label": "kasrah"},
+        {"kata": {"kosakata": "yaqulu"}, "label": "dhammah"}
+      ]
+    },
+    "mudzakkar": {
+      "nama": "Mudzakkar",
+      "pelajaran": "2.5",
+      "arti": "Isim yang dianggap laki-laki, termasuk benda. Umumnya tidak punya tanda khusus.",
+      "contoh": [
+        {"kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ"}, "label": "nama orang"},
+        {"kata": {"lokasi": "2:2:2", "teks": "ٱلْكِتَـٰبُ"}, "label": "kitab itu"}
+      ]
+    },
+    "muannats": {
+      "nama": "Muannats",
+      "pelajaran": "2.5",
+      "arti": "Isim yang dianggap perempuan, termasuk benda. Tandanya paling sering ة di akhir kata.",
+      "contoh": [
+        {"kata": {"lokasi": "101:11:2", "teks": "حَامِيَةٌۢ"}, "label": "ة di akhir"},
+        {"kata": {"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ"}, "label": "bumi, tanpa tanda"}
+      ]
+    },
+    "mufrad": {
+      "nama": "Mufrad",
+      "pelajaran": "2.6",
+      "arti": "Isim tunggal, untuk satu orang atau satu benda.",
+      "contoh": [
+        {"kata": {"lokasi": "73:15:11", "teks": "رَسُولًا"}, "label": "seorang rasul"},
+        {"kata": {"lokasi": "68:37:3", "teks": "كِتَـٰبٌ"}, "label": "sebuah kitab"}
+      ]
+    },
+    "mutsanna": {
+      "nama": "Mutsanna",
+      "pelajaran": "2.6",
+      "arti": "Isim untuk dua, berakhiran -ani atau -aini.",
+      "contoh": [
+        {"kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ"}, "label": "dua laki-laki"},
+        {"kata": {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ"}, "label": "dua mata"}
+      ]
+    },
+    "jamaksalim": {
+      "nama": "Jamak salim",
+      "pelajaran": "2.7",
+      "arti": "Isim untuk banyak. Bentuk tunggalnya tetap utuh, lalu diberi akhiran.",
+      "contoh": [
+        {"kata": {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ"}, "label": "akhir -una"},
+        {"kata": {"lokasi": "1:7:9", "teks": "ٱلضَّآلِّينَ"}, "label": "akhir -ina"},
+        {"kata": {"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ"}, "label": "akhir -at"}
+      ]
+    },
+    "jamaktaksir": {
+      "nama": "Jamak taksir",
+      "pelajaran": "2.8",
+      "arti": "Isim untuk banyak. Bentuk tunggalnya berubah dari dalam, jadi dihafal bersama tunggalnya.",
+      "contoh": [
+        {"kata": {"lokasi": "99:6:6", "teks": "أَعْمَـٰلَهُمْ"}, "label": "amal mereka"},
+        {"kata": {"lokasi": "8:28:3", "teks": "أَمْوَٰلُكُمْ"}, "label": "harta kalian"}
+      ]
+    },
+    "dhamirmunfashil": {
+      "nama": "Dhamir munfashil",
+      "pelajaran": "2.9",
+      "arti": "Kata ganti yang berdiri sendiri, misalnya aku, kalian, atau Engkau.",
+      "contoh": [
+        {"kata": {"lokasi": "109:4:2", "teks": "أَنَا۠"}, "label": "aku"},
+        {"kata": {"lokasi": "109:3:2", "teks": "أَنتُمْ"}, "label": "kalian"},
+        {"kata": {"lokasi": "1:5:1", "teks": "إِيَّاكَ"}, "label": "Engkau"}
+      ]
+    },
+    "dhamirmuttashil": {
+      "nama": "Dhamir muttashil",
+      "pelajaran": "2.10",
+      "arti": "Kata ganti yang menempel di akhir kata, misalnya -ku, -mu, atau kami.",
+      "contoh": [
+        {"kata": {"lokasi": "3:51:3", "teks": "رَبِّى"}, "label": "Tuhanku"},
+        {"kata": {"lokasi": "2:30:3", "teks": "رَبُّكَ"}, "label": "Tuhanmu"},
+        {"kata": {"lokasi": "42:15:20", "teks": "رَبُّنَا"}, "label": "Tuhan kami"}
+      ]
+    },
+    "isimisyarah": {
+      "nama": "Isim isyarah",
+      "pelajaran": "2.11",
+      "arti": "Kata tunjuk, misalnya ini dan itu. Kata tunjuk selalu ma'rifah.",
+      "contoh": [
+        {"kata": {"lokasi": "95:3:1", "teks": "وَهَـٰذَا"}, "label": "dan ini"},
+        {"kata": {"lokasi": "2:252:1", "teks": "تِلْكَ"}, "label": "itu"},
+        {"kata": {"lokasi": "98:7:6", "teks": "أُو۟لَـٰٓئِكَ"}, "label": "itu, untuk banyak orang"}
+      ]
+    },
+    "fiil": {
+      "nama": "Fi'il",
+      "pelajaran": "3.1",
+      "arti": "Kata kerja. Menceritakan sesuatu yang dilakukan atau terjadi.",
+      "contoh": [
+        {"kata": {"lokasi": "2:29:3", "teks": "خَلَقَ"}},
+        {"kata": {"lokasi": "2:77:5", "teks": "يَعْلَمُ"}},
+        {"kata": {"lokasi": "17:14:1", "teks": "ٱقْرَأْ"}}
+      ]
+    },
+    "madhi": {
+      "nama": "Madhi",
+      "pelajaran": "3.1",
+      "arti": "Bentuk fi'il untuk yang sudah terjadi.",
+      "contoh": [
+        {"kata": {"lokasi": "55:3:1", "teks": "خَلَقَ"}, "label": "menciptakan"},
+        {"kata": {"lokasi": "26:117:1", "teks": "قَالَ"}, "label": "berkata"}
+      ]
+    },
+    "mudhari": {
+      "nama": "Mudhari'",
+      "pelajaran": "3.1",
+      "arti": "Bentuk fi'il untuk yang sedang atau akan terjadi.",
+      "contoh": [
+        {"kata": {"lokasi": "109:2:2", "teks": "أَعْبُدُ"}, "label": "aku menyembah"},
+        {"kata": {"lokasi": "100:9:2", "teks": "يَعْلَمُ"}, "label": "mengetahui"}
+      ]
+    },
+    "amr": {
+      "nama": "Amr",
+      "pelajaran": "3.1",
+      "arti": "Bentuk fi'il untuk perintah.",
+      "contoh": [
+        {"kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ"}, "label": "bacalah"},
+        {"kata": {"lokasi": "114:1:1", "teks": "قُلْ"}, "label": "katakanlah"}
+      ]
+    },
+    "hurufmudharaah": {
+      "nama": "Huruf mudhara'ah",
+      "pelajaran": "3.6",
+      "arti": "Huruf di awal fi'il mudhari' yang menunjukkan pelakunya, yaitu أ, ن, ي, atau ت.",
+      "contoh": [
+        {"kata": {"lokasi": "109:2:2", "teks": "أَعْبُدُ"}, "label": "hamzah: aku"},
+        {"kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}, "label": "nun: kami"},
+        {"kata": {"lokasi": "100:9:2", "teks": "يَعْلَمُ"}, "label": "ya': dia"},
+        {"kata": {"lokasi": "99:4:2", "teks": "تُحَدِّثُ"}, "label": "ta': dia (perempuan)"}
+      ]
+    },
+    "huruf": {
+      "nama": "Huruf",
+      "pelajaran": "4.1",
+      "umum": true,
+      "arti": "Partikel, misalnya kata depan. Artinya baru lengkap bersama kata lain.",
+      "contoh": [
+        {"label": "dari", "kata": {"kosakata": "min"}},
+        {"label": "di", "kata": {"kosakata": "fi"}},
+        {"label": "ke", "kata": {"kosakata": "ila"}}
+      ]
+    },
+    "athaf": {
+      "nama": "'Athaf",
+      "pelajaran": "4.3",
+      "arti": "Menyambung kata atau kalimat. Hurufnya disebut huruf 'athaf, misalnya dan.",
+      "contoh": [
+        {"kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ"}, "label": "dan kemenangan"}
+      ]
+    },
+    "istifham": {
+      "nama": "Istifham",
+      "pelajaran": "4.3",
+      "arti": "Bertanya. Hurufnya disebut huruf istifham, artinya apakah.",
+      "contoh": [
+        {"kata": {"lokasi": "55:60:1", "teks": "هَلْ"}, "label": "apakah"}
+      ]
+    },
+    "nafi": {
+      "nama": "Nafi",
+      "pelajaran": "4.4",
+      "arti": "Meniadakan. Hurufnya disebut huruf nafi, artinya tidak atau bukan.",
+      "contoh": [
+        {"kata": {"lokasi": "112:3:1", "teks": "لَمْ"}, "label": "tidak, untuk yang lampau"},
+        {"kata": {"lokasi": "109:2:1", "teks": "لَآ"}, "label": "tidak"},
+        {"kata": {"lokasi": "93:3:1", "teks": "مَا"}, "label": "tidak"}
+      ]
+    },
+    "isimmaushul": {
+      "nama": "Isim maushul",
+      "pelajaran": "4.7",
+      "arti": "Kata sambung “yang”. Selalu diikuti keterangan, dan selalu ma'rifah.",
+      "contoh": [
+        {"kata": {"lokasi": "107:1:2", "teks": "ٱلَّذِى"}, "label": "yang"},
+        {"kata": {"lokasi": "104:7:1", "teks": "ٱلَّتِى"}, "label": "yang (perempuan)"},
+        {"kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"}, "label": "orang-orang yang"}
+      ]
+    },
+    "shilah": {
+      "nama": "Shilah",
+      "pelajaran": "4.7",
+      "arti": "Keterangan sesudah isim maushul yang melengkapi artinya.",
+      "contoh": [
+        {"kata": {"lokasi": "107:1:3", "teks": "يُكَذِّبُ"}, "label": "setelah “yang”"},
+        {"kata": {"lokasi": "104:7:2", "teks": "تَطَّلِعُ"}, "label": "setelah “yang”"}
+      ]
+    },
+    "isimistifham": {
+      "nama": "Isim istifham",
+      "pelajaran": "4.8",
+      "arti": "Kata tanya yang termasuk isim, misalnya apa dan bagaimana.",
+      "contoh": [
+        {"kata": {"lokasi": "99:3:3", "teks": "مَا"}, "label": "apa"},
+        {"kata": {"lokasi": "105:1:3", "teks": "كَيْفَ"}, "label": "bagaimana"}
+      ]
+    },
+    "isimsyarat": {
+      "nama": "Isim syarat",
+      "pelajaran": "4.8",
+      "arti": "Isim yang berarti “siapa saja yang” atau “apa saja yang”.",
+      "contoh": [
+        {"kata": {"lokasi": "99:7:1", "teks": "فَمَن"}, "label": "maka siapa saja yang"}
+      ]
+    },
+    "hurufillat": {
+      "nama": "Huruf 'illat",
+      "pelajaran": "4.10",
+      "arti": "Huruf و dan ي di akar kata. Di banyak kata, huruf ini berubah atau hilang.",
+      "contoh": [
+        {"kata": {"lokasi": "99:3:1", "teks": "وَقَالَ"}, "label": "akarnya ق و ل"},
+        {"kata": {"lokasi": "1:6:1", "teks": "ٱهْدِنَا"}, "label": "akarnya ه د ي"}
+      ]
+    },
     "murab": {"nama": "Mu'rab", "pelajaran": "5.2"},
     "mabni": {"nama": "Mabni", "pelajaran": "5.2"},
     "rafa": {"nama": "Rafa'", "pelajaran": "5.3"},

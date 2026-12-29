@@ -19,5 +19,6 @@ Perbedaan yang disengaja antara aplikasi dan desain.
 | Main, bagian Ulang | Tidak ada jalan dari Beranda ke layar Ulang | Bagian Ulang bisa diketuk, dan tombolnya menjadi "Mulai ulangan" setelah latihan hari ini selesai. Tampilannya sama |
 | UlangKosong, kalau sesi berikutnya baru terbuka besok | "Kamu bisa langsung belajar hal baru" dan "Lanjut belajar", padahal hari ini tidak ada sesi baru | Kalimatnya mengajak latihan dan tombolnya "Latihan lagi". Di hari lain tetap seperti di desain |
 | Tashrif, sesudah dijawab keliru | Penjelasannya tetap "Bentuk ini ada di al-Fatihah ayat 5", padahal bentuk yang tampil adalah pilihan yang keliru, dan jawabannya tidak disebut | Penjelasannya menyebut jawabannya dulu, lalu letak ayatnya |
-| BaruJelas | Tidak ada tombol kembali di langkah ketiga, dan istilah Tanwin tidak bisa diketuk | Keduanya ada, seperti di papan penjelasan lain |
+| BaruJelas | Tidak ada tombol kembali di langkah ketiga | Ada, seperti di papan penjelasan lain |
+| Penjelasan jawaban dan keterangan kata di Ayat, kalau memuat istilah seperti isim atau tanwin | Istilahnya tulisan biasa, padahal di penjelasan pelajaran bisa diketuk | Istilahnya bergaris titik dan bisa diketuk, dengan gaya yang sama. Di latar ungu garisnya kuning. Papannya tetap dicocokkan tanpa tautan |
 | Baris daftar berlabel "Baru" yang tidak muat, misalnya "dhammah, bunyi u" di 1.2 | Aturannya label di kanan keterangan, tetapi kata Arabnya jadi turun ke baris bawah | Label pindah ke bawah keterangan, jadi kata Arabnya tetap di kanan |

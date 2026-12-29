@@ -205,8 +205,8 @@ function ketukTanda(c, b, di) {
   for (const k of ['petunjuk', 'bukan', 'terlewat']) c.teks(b[k], `${di}.${k}`, { maks: BATAS.umpan });
   return (s, d) => {
     if (!c.bidang(s, d, ['id', 'kata', 'jawab', 'alasan'])) return;
-    // Muncul setelah dijawab, jadi istilahnya boleh bisa diketuk.
-    c.teks(s.alasan, `${d}.alasan`, { maks: BATAS.umpan, tautan: true });
+    // Muncul setelah dijawab, jadi istilahnya boleh bisa diketuk. Yang belum ditautkan ditautkan aplikasi.
+    c.teks(s.alasan, `${d}.alasan`, { maks: BATAS.umpan, tautan: true, wajib: false });
     const kata = c.kata(s.kata, `${d}.kata`);
     if (!kata) return;
     if (kata.length !== 1) return c.catat(d, 'harus satu kata dari ayat');

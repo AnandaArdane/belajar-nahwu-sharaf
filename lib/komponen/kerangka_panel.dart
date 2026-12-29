@@ -238,6 +238,7 @@ class PanelHasil extends StatelessWidget {
                 pembuka: pembuka,
                 gayaArab: gayaArab,
                 gaya: Huruf.keterangan,
+                tautkan: true,
               ),
               if (tambahan case final teks?)
                 Padding(

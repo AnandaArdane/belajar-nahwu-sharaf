@@ -48,7 +48,7 @@ void main() {
         theme: temaAplikasi,
         home: LayarLatihan(
           bacaLatihan(berkas, materi),
-          materi: 'Kata yang sudah dikenal',
+          materi: 'Kata serapan',
           key: UniqueKey(),
           keluar: () {},
           selesai: selesai ?? (_) {},

@@ -8,6 +8,7 @@ import '../data/pelajaran.dart';
 import '../data/posisi.dart';
 import '../data/sesi.dart';
 import '../data/tanda.dart';
+import '../komponen/kamus_istilah.dart';
 import '../latihan/ulang.dart';
 import 'ayat.dart';
 import 'cek_paham.dart';
@@ -190,9 +191,17 @@ class _LayarSesiState extends State<LayarSesi> {
       ke: _bagian.take(_ke + 1).where(dihitung).length,
       dari: _bagian.where(dihitung).length,
     );
-    return KeyedSubtree(
+    final bagian = _bagian[_ke];
+    final pelajaran = switch (bagian) {
+      _Judul(:final pelajaran) ||
+      _Pengantar(:final pelajaran) ||
+      _Penjelasan(:final pelajaran) ||
+      _Cek(:final pelajaran) => pelajaran,
+      _ => sesi.pelajaran.lastOrNull,
+    };
+    final layar = KeyedSubtree(
       key: ValueKey(_ke),
-      child: switch (_bagian[_ke]) {
+      child: switch (bagian) {
         _Judul(:final pelajaran, :final posisi) => LayarJudul(
           pelajaran,
           posisi: posisi,
@@ -275,5 +284,12 @@ class _LayarSesiState extends State<LayarSesi> {
         ),
       },
     );
+    return pelajaran == null
+        ? layar
+        : KamusIstilah.dilihatDari(
+            pelajaran.id,
+            context: context,
+            child: layar,
+          );
   }
 }

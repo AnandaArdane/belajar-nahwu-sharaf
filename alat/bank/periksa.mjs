@@ -94,7 +94,7 @@ export function periksaBank(bank, pelajaran, r) {
     const beri = (masalah) => masalah.map((m) => `data/bank/${nama} ${m}`);
     if (b?.format !== FORMAT) return beri([`format ${b?.format} tidak dikenal, seharusnya ${FORMAT}`]);
     if (!pelajaran[`${b.id}.json`]) return beri([`pelajaran ${b.id} tidak ada`]);
-    const c = new Konteks(r, b.id);
+    const c = new Konteks(r, b.id, { berTooltip: true });
     if (nama !== `${b.id}.json`) c.catat('id', 'nama berkas harus sama dengan id');
     try {
       c.bidang(b, 'bank', ['format', 'id', 'latihan']);

@@ -18,6 +18,7 @@ class TooltipIstilah extends StatelessWidget {
     required this.letak,
     required this.kalimat,
     required this.jarak,
+    this.gelap = false,
     required this.ketukLuar,
     required this.tutup,
   });
@@ -35,6 +36,9 @@ class TooltipIstilah extends StatelessWidget {
 
   /// Jarak kotaknya ke [letak].
   final double jarak;
+
+  /// Kalimatnya di latar ungu, jadi kotaknya diberi garis tepi supaya terlihat.
+  final bool gelap;
   final GestureTapUpCallback ketukLuar;
   final VoidCallback tutup;
 
@@ -60,7 +64,7 @@ class TooltipIstilah extends StatelessWidget {
             children: [
               LayoutId(
                 id: _Bagian.kotak,
-                child: _Kotak(istilah, tutup: tutup),
+                child: _Kotak(istilah, gelap: gelap, tutup: tutup),
               ),
               LayoutId(
                 id: _Bagian.tulisan,
@@ -159,9 +163,10 @@ class _Panah extends CustomPainter {
 }
 
 class _Kotak extends StatelessWidget {
-  const _Kotak(this.istilah, {required this.tutup});
+  const _Kotak(this.istilah, {required this.gelap, required this.tutup});
 
   final Istilah istilah;
+  final bool gelap;
   final VoidCallback tutup;
 
   @override
@@ -176,6 +181,7 @@ class _Kotak extends StatelessWidget {
         decoration: BoxDecoration(
           color: Warna.ungu,
           borderRadius: BorderRadius.circular(22),
+          border: gelap ? Border.all(color: Warna.garisPudar, width: 2) : null,
           boxShadow: const [
             BoxShadow(
               color: Warna.bayangan,
@@ -224,6 +230,7 @@ class _Kotak extends StatelessWidget {
                   const SizedBox(height: 4),
                   Text(
                     arti,
+                    textAlign: TextAlign.start,
                     style: Huruf.isi.copyWith(height: 1.4, color: Warna.latar),
                   ),
                   const SizedBox(height: 10),

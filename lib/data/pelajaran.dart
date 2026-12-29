@@ -66,6 +66,68 @@ class Materi {
         _ => throw FormatException('Istilah $id belum punya ringkasan'),
       };
 
+  /// Istilah yang bisa ditautkan sendiri. Yang `umum` tidak, karena katanya
+  /// juga dipakai sehari-hari.
+  late final Map<String, String> _bisaDitautkan = {
+    for (final MapEntry(:key, :value) in _istilah.entries)
+      if (value case {'nama': final String nama, 'arti': String _}
+          when value['umum'] != true)
+        key: nama,
+  };
+
+  /// Nama yang lebih panjang lebih dulu, supaya "huruf jar" tidak terbaca
+  /// sebagai "jar". Apostrofnya boleh berbeda atau tidak ditulis.
+  late final RegExp? _polaIstilah = _bisaDitautkan.isEmpty
+      ? null
+      : RegExp(
+          r'(?<!\p{L})(?:' +
+              [
+                for (final MapEntry(:key, :value)
+                    in _bisaDitautkan.entries.toList()
+                      ..sort((a, b) => b.value.length - a.value.length))
+                  '(?<$key>${value.split(_apostrof).map(RegExp.escape).join("['’‘ʻ]?")})',
+              ].join('|') +
+              r')(?!\p{L})',
+          caseSensitive: false,
+          unicode: true,
+        );
+
+  static final _apostrof = RegExp("['’‘ʻ]");
+
+  /// Membuat sebutan pertama setiap istilah di [kalimat] bisa diketuk.
+  List<PotonganKalimat> tautkan(
+    List<PotonganKalimat> kalimat, {
+    required String pelajaran,
+  }) {
+    final pola = _polaIstilah;
+    if (pola == null) return kalimat;
+    final sudah = {
+      for (final p in kalimat)
+        if (p.istilah case final istilah?) istilah.nama,
+    };
+    final hasil = <PotonganKalimat>[];
+    for (final p in kalimat) {
+      if (p.istilah != null) {
+        hasil.add(p);
+        continue;
+      }
+      var awal = 0;
+      for (final m in pola.allMatches(p.teks).cast<RegExpMatch>()) {
+        final id = m.groupNames.firstWhere((n) => m.namedGroup(n) != null);
+        if (!sudah.add(_bisaDitautkan[id]!)) continue;
+        if (m.start > awal) {
+          hasil.add((teks: p.teks.substring(awal, m.start), istilah: null));
+        }
+        hasil.add((teks: m[0]!, istilah: istilah(id, pelajaran: pelajaran)));
+        awal = m.end;
+      }
+      if (awal < p.teks.length) {
+        hasil.add((teks: p.teks.substring(awal), istilah: null));
+      }
+    }
+    return hasil;
+  }
+
   /// Jenis kata yang memenuhi semua [syarat] ini, untuk warnanya.
   JenisKartu jenisSyarat(Iterable<String> syarat) {
     final jenis = {for (final id in syarat) _syarat[id]?['berarti'] as String?};

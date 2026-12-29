@@ -355,6 +355,7 @@ void main() {
         await bukaAplikasi(
           tester,
           (
+            materi: isi.materi,
             jalur: Jalur([
               for (final t in isi.jalur.tahap)
                 TahapJalur(

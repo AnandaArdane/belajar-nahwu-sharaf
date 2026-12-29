@@ -13,7 +13,7 @@
   "langkah": [
     {
       "judul": "Tanda kedua: tanwin",
-      "isi": "Harakat rangkap di akhir kata disebut {tanwin|tanwin}. Kata bertanwin hampir selalu {isim|isim}.",
+      "isi": "{harakat|Harakat} rangkap di akhir kata disebut {tanwin|tanwin}. Kata bertanwin hampir selalu {isim|isim}.",
       "visual": {"jenis": "kata", "kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ", "bagian": ["أَحَ", "دٌ"], "tandai": [1]}}
     },
     {

@@ -101,7 +101,10 @@ void main() {
     await tampilkan(tester, ayat(7), lulus: ['1.6']);
     await ketuk(tester, find.text('وَلَا'));
     expect(find.text('Artinya “dan tidak”.'), findsOneWidget);
-    expect(find.text('Dari pelajaran “Kata kecil penghubung”'), findsOneWidget);
+    expect(
+      find.text('Dari pelajaran “Kata depan: di, ke, dari”'),
+      findsOneWidget,
+    );
   });
 
   // Teks yang tidak muat akan melempar galat dan menggagalkan tes.

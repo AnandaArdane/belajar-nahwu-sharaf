@@ -142,6 +142,7 @@ void main() {
     await tester.pumpWidget(
       BelajarApp(
         (
+          materi: isi.materi,
           jalur: j,
           surah: isi.surah,
           sumber: isi.sumber,

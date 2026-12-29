@@ -1,18 +1,18 @@
 {
   "format": 1,
   "id": "1.10",
-  "judul": "Satu keluarga kata",
-  "gambaran": "Kata yang berbagi huruf inti biasanya berkerabat arti. Di sini kamu belajar mengenali keluarganya.",
+  "judul": "Kata yang seakar",
+  "gambaran": "Kata yang huruf akarnya sama disebut seakar. Di sini kamu belajar mengenalinya.",
   "poin": [
-    "Tiga kata dari satu keluarga",
-    "Dua sifat Allah yang sekeluarga",
+    "Tiga kata yang seakar",
+    "Dua sifat Allah yang seakar",
     "Kata yang hanya mirip bunyinya"
   ],
   "warna": "netral",
   "langkah": [
     {
-      "judul": "Satu keluarga kata",
-      "isi": "Kata yang berbagi huruf inti biasanya berkerabat arti. Ketiganya punya huruf inti ع ل م.",
+      "judul": "Kata yang seakar",
+      "isi": "Kata yang seakar punya huruf akar yang sama, dan artinya biasanya berkerabat. Huruf akar ketiganya ع ل م.",
       "visual": {
         "jenis": "daftar",
         "baris": [
@@ -23,16 +23,16 @@
       }
     },
     {
-      "judul": "Keluarga yang sudah kamu kenal",
-      "isi": "Dua sifat Allah ini berbagi huruf inti ر ح م. Artinya berdekatan, dan keduanya kamu baca di basmalah.",
+      "judul": "Kata seakar yang sudah kamu kenal",
+      "isi": "Dua sifat Allah ini seakar, huruf akarnya ر ح م. Artinya berdekatan, dan keduanya kamu baca di basmalah.",
       "visual": {
         "jenis": "banding",
         "baris": [{"label": "Maha Pemurah", "kata": {"kosakata": "rahman"}}, {"label": "Maha Penyayang", "kata": {"kosakata": "rahim"}}]
       }
     },
     {
-      "judul": "Mirip bunyi belum tentu sekeluarga",
-      "isi": "قَلْب berarti hati, sedangkan كَلْب berarti anjing. Huruf pertamanya berbeda, jadi keduanya bukan satu keluarga.",
+      "judul": "Mirip bunyi belum tentu seakar",
+      "isi": "قَلْب berarti hati, sedangkan كَلْب berarti anjing. Huruf pertamanya berbeda, jadi keduanya tidak seakar.",
       "visual": {
         "jenis": "banding",
         "baris": [
@@ -44,19 +44,19 @@
   ],
   "cek": {
     "jenis": "pilih-kata",
-    "tanya": "Mana keluarga kata ilmu?",
+    "tanya": "Mana yang akarnya ع ل م?",
     "rujukan": "Kolom akar di data/olahan/kata.tsv: kuncinya ع ل م, pengecohnya akar lain",
-    "benar": "{kunci} punya huruf inti ع ل م.",
-    "salah": "{pilihan} punya huruf inti lain.",
-    "lulus": "Kamu mengenali satu keluarga kata dua kali berturut-turut. Lihat ringkasannya sebelum latihan.",
+    "benar": "{kunci} punya huruf akar ع ل م.",
+    "salah": "{pilihan} punya huruf akar lain.",
+    "lulus": "Kamu mengenali kata seakar dua kali berturut-turut. Lihat ringkasannya sebelum latihan.",
     "soal": [
       {
         "id": "cek-1",
         "pilihan": [
-          {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "alasan": "بِٱلْقَلَمِ berarti dengan pena. Huruf intinya berbeda."},
-          {"lokasi": "75:10:1", "teks": "يَقُولُ", "alasan": "يَقُولُ berarti berkata. Huruf intinya berbeda."},
+          {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "alasan": "بِٱلْقَلَمِ berarti dengan pena. Huruf akarnya berbeda."},
+          {"lokasi": "75:10:1", "teks": "يَقُولُ", "alasan": "يَقُولُ berarti berkata. Huruf akarnya berbeda."},
           {"lokasi": "100:9:2", "teks": "يَعْلَمُ"},
-          {"lokasi": "2:2:2", "teks": "ٱلْكِتَـٰبُ", "alasan": "ٱلْكِتَـٰبُ berarti kitab. Huruf intinya berbeda."}
+          {"lokasi": "2:2:2", "teks": "ٱلْكِتَـٰبُ", "alasan": "ٱلْكِتَـٰبُ berarti kitab. Huruf akarnya berbeda."}
         ],
         "jawab": 2,
         "alasan": "Artinya mengetahui."
@@ -65,9 +65,9 @@
         "id": "cek-2",
         "pilihan": [
           {"lokasi": "59:22:8", "teks": "عَـٰلِمُ"},
-          {"lokasi": "7:176:13", "teks": "ٱلْكَلْبِ", "alasan": "ٱلْكَلْبِ berarti anjing. Huruf intinya berbeda."},
-          {"lokasi": "26:117:1", "teks": "قَالَ", "alasan": "قَالَ berarti berkata. Huruf intinya berbeda."},
-          {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ", "alasan": "ٱلرَّحِيمِ berarti Maha Penyayang. Huruf intinya berbeda."}
+          {"lokasi": "7:176:13", "teks": "ٱلْكَلْبِ", "alasan": "ٱلْكَلْبِ berarti anjing. Huruf akarnya berbeda."},
+          {"lokasi": "26:117:1", "teks": "قَالَ", "alasan": "قَالَ berarti berkata. Huruf akarnya berbeda."},
+          {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ", "alasan": "ٱلرَّحِيمِ berarti Maha Penyayang. Huruf akarnya berbeda."}
         ],
         "jawab": 0,
         "alasan": "Artinya yang mengetahui."
@@ -75,9 +75,9 @@
       {
         "id": "cek-3",
         "pilihan": [
-          {"lokasi": "55:3:1", "teks": "خَلَقَ", "alasan": "خَلَقَ berarti menciptakan. Huruf intinya berbeda."},
-          {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ", "alasan": "ٱلْحَمْدُ berarti segala puji. Huruf intinya berbeda."},
-          {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "alasan": "بِٱلْقَلَمِ berarti dengan pena. Huruf intinya berbeda."},
+          {"lokasi": "55:3:1", "teks": "خَلَقَ", "alasan": "خَلَقَ berarti menciptakan. Huruf akarnya berbeda."},
+          {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ", "alasan": "ٱلْحَمْدُ berarti segala puji. Huruf akarnya berbeda."},
+          {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "alasan": "بِٱلْقَلَمِ berarti dengan pena. Huruf akarnya berbeda."},
           {"lokasi": "67:26:3", "teks": "ٱلْعِلْمُ"}
         ],
         "jawab": 3,
@@ -86,10 +86,10 @@
       {
         "id": "cek-4",
         "pilihan": [
-          {"lokasi": "26:117:1", "teks": "قَالَ", "alasan": "قَالَ berarti berkata. Huruf intinya berbeda."},
+          {"lokasi": "26:117:1", "teks": "قَالَ", "alasan": "قَالَ berarti berkata. Huruf akarnya berbeda."},
           {"lokasi": "23:92:1", "teks": "عَـٰلِمِ"},
-          {"lokasi": "26:89:5", "teks": "بِقَلْبٍ", "alasan": "بِقَلْبٍ berarti dengan hati. Huruf intinya berbeda."},
-          {"lokasi": "1:4:2", "teks": "يَوْمِ", "alasan": "يَوْمِ berarti hari. Huruf intinya berbeda."}
+          {"lokasi": "26:89:5", "teks": "بِقَلْبٍ", "alasan": "بِقَلْبٍ berarti dengan hati. Huruf akarnya berbeda."},
+          {"lokasi": "1:4:2", "teks": "يَوْمِ", "alasan": "يَوْمِ berarti hari. Huruf akarnya berbeda."}
         ],
         "jawab": 1,
         "alasan": "Artinya yang mengetahui."
@@ -97,10 +97,10 @@
       {
         "id": "cek-5",
         "pilihan": [
-          {"lokasi": "75:10:1", "teks": "يَقُولُ", "alasan": "يَقُولُ berarti berkata. Huruf intinya berbeda."},
-          {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ", "alasan": "ٱلرَّحِيمِ berarti Maha Penyayang. Huruf intinya berbeda."},
+          {"lokasi": "75:10:1", "teks": "يَقُولُ", "alasan": "يَقُولُ berarti berkata. Huruf akarnya berbeda."},
+          {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ", "alasan": "ٱلرَّحِيمِ berarti Maha Penyayang. Huruf akarnya berbeda."},
           {"lokasi": "16:19:2", "teks": "يَعْلَمُ"},
-          {"lokasi": "7:176:13", "teks": "ٱلْكَلْبِ", "alasan": "ٱلْكَلْبِ berarti anjing. Huruf intinya berbeda."}
+          {"lokasi": "7:176:13", "teks": "ٱلْكَلْبِ", "alasan": "ٱلْكَلْبِ berarti anjing. Huruf akarnya berbeda."}
         ],
         "jawab": 2,
         "alasan": "Artinya mengetahui."
@@ -108,12 +108,12 @@
     ]
   },
   "ringkasan": {
-    "judul": "Satu keluarga, huruf intinya sama",
+    "judul": "Seakar, huruf akarnya sama",
     "baris": [
       {"kata": {"kosakata": "ilm"}, "teks": "Berarti ilmu"},
       {"kata": {"kosakata": "yalamu"}, "teks": "Berarti mengetahui"},
       {"kata": {"kosakata": "alim"}, "teks": "Berarti yang mengetahui"},
-      {"kata": {"kosakata": "qalb"}, "teks": "Keluarga lain, berarti hati"}
+      {"kata": {"kosakata": "qalb"}, "teks": "Akarnya lain, berarti hati"}
     ],
     "isi": "Cari huruf yang sama di setiap kata, dengan urutan yang sama. Huruf lain di depan, tengah, atau belakang bisa berbeda.",
     "selain": {"kata": {"kosakata": "kalb"}, "teks": "Mirip bunyinya dengan hati, artinya anjing."}
@@ -130,8 +130,8 @@
           "ingat": {
             "ilm": "Bunyinya dekat dengan kata ilmu.",
             "kalb": "Diawali kaf, bukan qaf.",
-            "alim": "Kata ini menamai yang punya ilmu.",
-            "yalamu": "Kata ini menceritakan perbuatan.",
+            "alim": "Ini sebutan untuk yang punya ilmu.",
+            "yalamu": "Ini kata kerja.",
             "qalb": "Diawali qaf. Ingat kata kalbu."
           }
         }
@@ -159,16 +159,16 @@
             {"teks": "bagi Allah, ilmu", "dari": ["li", "allah", "ilm"]}
           ],
           "jawab": 2,
-          "alasan": "Huruf intinya ع ل م, dan kata ini menceritakan perbuatan."
+          "alasan": "Huruf akarnya ع ل م, dan ini kata kerja."
         },
         {
           "id": "ayat-2",
           "nyala": "64:18:1",
           "pilihan": ["alim", "kitab", "rahim", "kalb"],
           "jawab": 0,
-          "alasan": "Huruf intinya ع ل م, sekeluarga dengan ilmu."
+          "alasan": "Huruf akarnya ع ل م, seakar dengan ilmu."
         },
-        {"id": "ayat-3", "nyala": "67:26:3", "pilihan": ["qalam", "ilm", "qalb", "alhamd"], "jawab": 1, "alasan": "Huruf intinya ع ل م."},
+        {"id": "ayat-3", "nyala": "67:26:3", "pilihan": ["qalam", "ilm", "qalb", "alhamd"], "jawab": 1, "alasan": "Huruf akarnya ع ل م."},
         {
           "id": "ayat-4",
           "nyala": "26:89:5",

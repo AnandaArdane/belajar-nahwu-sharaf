@@ -39,7 +39,7 @@ const { i } = this.state, ke = (n) => this.setState({ i: n, tip: '' });
 const o = { judul: S[i][0], isi: S[i][1], ke: i + 1, s0: i === 0, s1: i === 1, s2: i === 2, o0: i === 0 ? 1 : 0.4, o1: i === 1 ? 1 : 0.4, o2: i === 2 ? 1 : 0.4,
 bisaMundur: i > 0, bisaMaju: i < 2, terakhir: i === 2, maju: () => ke(i + 1), mundur: () => ke(i - 1) };
 const T = {
-isim: ['Isim', 'Kata yang menamai orang, benda, tempat, atau sifat.', [['ٱلْإِنسَٰنَ', ''], ['مِصْبَاحٌ', ''], ['ٱلرَّحِيمِ', '']], 'sudah dipelajari'],
+isim: ['Isim', 'Kata benda, yaitu nama orang, benda, atau tempat. Kata sifat juga termasuk.', [['ٱلْإِنسَٰنَ', ''], ['مِصْبَاحٌ', ''], ['ٱلرَّحِيمِ', '']], 'sudah dipelajari'],
 irab: ["I'rab", 'Perubahan di akhir kata karena pengaruh kata lain dalam kalimat.', [['ٱللَّهُ', 'akhir -u'], ['ٱللَّهَ', 'akhir -a'], ['ٱللَّهِ', 'akhir -i']], 'dipelajari di Tahap 5'],
 jar: ['Jar', "Keadaan isim yang tandanya umumnya kasrah di akhir kata.", [['بِسْمِ', 'setelah بِ'], ['بِٱلْقَلَمِ', 'setelah بِ']], 'dipelajari di Tahap 4'],
 hurufjar: ['Huruf jar', 'Huruf di depan isim yang membuat isim itu jar. Akhirnya umumnya menjadi kasrah.', [['مِنْ', 'min'], ['فِى', 'fi'], ['بِـ', 'bi-'], ['لِـ', 'li-']], 'dipelajari di Tahap 4'],

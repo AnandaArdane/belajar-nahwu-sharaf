@@ -41,7 +41,7 @@ const K = [['إِيَّاكَ', 0, 'Itu kata ganti. Kata ganti termasuk isim.'],
 const s = this.state, n = s.on.filter((i) => K[i][1]).length, d = n === 3;
 const o = { belum: !(d), sudah: !!(d), fbBg: (true) ? '#FFCF33' : '#E2D3E7', fbJudul: (true) ? 'Benar' : 'Belum tepat',
 temu: n, titik: [0, 1, 2].map((i) => ({ bg: i < n ? '#FF9A4D' : 'transparent' })),
-petunjuk: s.akhir < 0 ? "Ketuk kata yang menunjukkan perbuatan. Ada tiga." : K[s.akhir][2],
+petunjuk: s.akhir < 0 ? "Ketuk kata kerjanya. Ada tiga." : K[s.akhir][2],
 ulang: () => this.setState({ on: [], akhir: -1, tanda: {} }),
 kata: K.map((k, i) => { const on = s.on.includes(i), y = on && k[1]; return { t: k[0], on, r: y ? '44px' : '18px', bg: y ? '#FF9A4D' : (on ? '#FFFFFF' : '#F6F0F8'), tepi: y ? '#FF9A4D' : (on ? '#BFA3C9' : '#F6F0F8'), garis: on && !y ? 'dashed' : 'solid', ketuk: () => !d && this.setState({ on: on ? s.on : [...s.on, i], akhir: i }) }; }) };
 const td = this.state.tanda || {}, ub = (x) => this.setState({ tanda: { ...td, ...x } });

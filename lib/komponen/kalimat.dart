@@ -1,8 +1,10 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 
 import '../data/pelajaran.dart';
 import '../gaya/huruf.dart';
 import '../gaya/warna.dart';
+import 'kamus_istilah.dart';
 import 'teks_arab.dart';
 import 'tooltip_istilah.dart';
 
@@ -16,6 +18,7 @@ class Kalimat extends StatefulWidget {
     this.gaya = Huruf.penjelasan,
     this.gayaArab,
     this.jarakTooltip = 5,
+    this.tautkan = false,
   });
 
   final List<PotonganKalimat> potongan;
@@ -31,6 +34,9 @@ class Kalimat extends StatefulWidget {
   /// menjadi 25 dan dimulai 1 lebih atas, jadi di sana jaraknya 5.
   final double jarakTooltip;
 
+  /// Istilah yang belum ditautkan di datanya dicari di [KamusIstilah].
+  final bool tautkan;
+
   @override
   State<Kalimat> createState() => _KalimatState();
 }
@@ -39,23 +45,21 @@ class _KalimatState extends State<Kalimat> {
   // Selalu terpasang. Isinya kosong selama tidak ada istilah yang dibuka.
   final _lapisan = OverlayPortalController()..show();
   final _kunciKalimat = GlobalKey();
+  late List<PotonganKalimat> _potongan;
   late Map<PotonganKalimat, GlobalKey> _kunci;
 
   /// Istilah yang sedang dibuka, dan letaknya di dalam kalimat.
   ({PotonganKalimat potongan, Rect letak})? _terbuka;
 
   @override
-  void initState() {
-    super.initState();
-    _buatKunci();
-  }
-
-  @override
   void didUpdateWidget(Kalimat lama) {
     super.didUpdateWidget(lama);
-    if (lama.potongan == widget.potongan) return;
+    if (lama.tautkan == widget.tautkan &&
+        listEquals(lama.potongan, widget.potongan)) {
+      return;
+    }
     _terbuka = null;
-    _buatKunci();
+    _bacaPotongan();
   }
 
   @override
@@ -65,13 +69,19 @@ class _KalimatState extends State<Kalimat> {
     MediaQuery.sizeOf(context);
     MediaQuery.textScalerOf(context);
     _terbuka = null;
+    _bacaPotongan();
   }
 
-  void _buatKunci() => _kunci = Map.identity()
-    ..addEntries([
-      for (final p in widget.potongan)
-        if (p.istilah != null) MapEntry(p, GlobalKey()),
-    ]);
+  void _bacaPotongan() {
+    _potongan = widget.tautkan
+        ? KamusIstilah.tautkan(context, widget.potongan)
+        : widget.potongan;
+    _kunci = Map.identity()
+      ..addEntries([
+        for (final p in _potongan)
+          if (p.istilah != null) MapEntry(p, GlobalKey()),
+      ]);
+  }
 
   RenderBox _kotak(GlobalKey kunci) =>
       kunci.currentContext!.findRenderObject()! as RenderBox;
@@ -127,7 +137,7 @@ class _KalimatState extends State<Kalimat> {
               text: '$pembuka ',
               style: const TextStyle(fontWeight: FontWeight.w700),
             ),
-          for (final p in widget.potongan)
+          for (final p in _potongan)
             if (p.istilah == null)
               ..._denganArab(p.teks, widget.gayaArab)
             else
@@ -176,6 +186,7 @@ class _KalimatState extends State<Kalimat> {
               letak: diLayar(terbuka.letak),
               kalimat: diLayar(Offset.zero & tata.childSize),
               jarak: widget.jarakTooltip,
+              gelap: gaya.color == Warna.latar,
               ketukLuar: _ketuk,
               tutup: _tutup,
             );
@@ -236,7 +247,7 @@ List<TextSpan> _denganArab(String teks, TextStyle? gaya) {
 }
 
 /// Tulisan istilah dengan garis titik di bawahnya. Latarnya [menyala] selama
-/// ringkasannya terbuka.
+/// ringkasannya terbuka. Di latar gelap, garisnya kuning.
 class TulisanIstilah extends StatelessWidget {
   const TulisanIstilah(
     this.teks, {
@@ -251,15 +262,22 @@ class TulisanIstilah extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final gelap = gaya.color == Warna.latar;
     return CustomPaint(
-      painter: _LatarIstilah(menyala: menyala),
+      painter: _LatarIstilah(
+        menyala: menyala,
+        garis: gelap && !menyala ? Warna.kuning : Warna.ungu,
+      ),
       child: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 2),
         // Ukurannya sudah diperbesar oleh kalimat di luarnya.
         child: Text(
           teks,
           textScaler: TextScaler.noScaling,
-          style: gaya.copyWith(fontWeight: FontWeight.w600),
+          style: gaya.copyWith(
+            fontWeight: FontWeight.w600,
+            color: gelap && menyala ? Warna.tinta : null,
+          ),
         ),
       ),
     );
@@ -268,9 +286,10 @@ class TulisanIstilah extends StatelessWidget {
 
 /// Garisnya sama dengan `border-bottom: 2px dotted` di desain.
 class _LatarIstilah extends CustomPainter {
-  const _LatarIstilah({required this.menyala});
+  const _LatarIstilah({required this.menyala, required this.garis});
 
   final bool menyala;
+  final Color garis;
 
   static const _tebal = 2.0;
   static const _lengkung = 5.0;
@@ -291,7 +310,7 @@ class _LatarIstilah extends CustomPainter {
 
     // Garisnya ikut melengkung dan menipis di kedua sudut bawah.
     final Rect(:right, :bottom) = latar.outerRect;
-    final garis = Path()
+    final jalur = Path()
       ..moveTo(0, bottom - _naik)
       ..quadraticBezierTo(
         0,
@@ -302,8 +321,8 @@ class _LatarIstilah extends CustomPainter {
       ..lineTo(right - _lengkung, bottom - _tebal / 2)
       ..quadraticBezierTo(right, bottom - _tebal / 2, right, bottom - _naik);
     canvas.clipRRect(latar);
-    final kuas = Paint()..color = Warna.ungu;
-    for (final ukur in garis.computeMetrics()) {
+    final kuas = Paint()..color = garis;
+    for (final ukur in jalur.computeMetrics()) {
       final jumlah = (ukur.length / (_tebal * 2)).round();
       for (var i = 0; i <= jumlah; i++) {
         final titik = ukur.getTangentForOffset(ukur.length * i / jumlah)!;
@@ -313,5 +332,6 @@ class _LatarIstilah extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(_LatarIstilah lama) => menyala != lama.menyala;
+  bool shouldRepaint(_LatarIstilah lama) =>
+      menyala != lama.menyala || garis != lama.garis;
 }

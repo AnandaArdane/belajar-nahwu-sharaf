@@ -179,12 +179,16 @@ class _LayarAyatState extends State<LayarAyat> {
               warna: dikenal ? Warna.kuning : Warna.latar,
               huruf: _huruf,
             ),
-            Kalimat([
-              (
-                teks: dikenal ? isi : 'Kata ini belum dipelajari.',
-                istilah: null,
-              ),
-            ], gaya: Huruf.tombol.copyWith(color: Warna.latar)),
+            Kalimat(
+              [
+                (
+                  teks: dikenal ? isi : 'Kata ini belum dipelajari.',
+                  istilah: null,
+                ),
+              ],
+              gaya: Huruf.tombol.copyWith(color: Warna.latar),
+              tautkan: dikenal,
+            ),
             const SizedBox(height: 4),
             Kalimat([
               (

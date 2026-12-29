@@ -11,8 +11,8 @@
           "arti": ["alhamd", "rahim", "ard", "muhammad", "rahman"],
           "kata": ["muhammad", "ard", "rahim", "rahman", "alhamd"],
           "ingat": {
-            "muhammad": "Kata ini menamai orang.",
-            "ard": "Kata ini menamai tempat.",
+            "muhammad": "Ini kata benda, nama orang.",
+            "ard": "Ini kata benda, nama tempat.",
             "rahim": "Kata ini ada di akhir basmalah.",
             "rahman": "Di basmalah, kata ini disebut lebih dulu.",
             "alhamd": "Kata ini membuka al-Fatihah ayat 2."
@@ -23,7 +23,7 @@
           "arti": ["alhamd", "muhammad", "nas", "rahman", "li"],
           "kata": ["muhammad", "li", "alhamd", "nas", "rahman"],
           "ingat": {
-            "muhammad": "Kata ini menamai orang.",
+            "muhammad": "Ini kata benda, nama orang.",
             "li": "Ingat لِلَّهِ, bagi Allah.",
             "alhamd": "Kata ini membuka al-Fatihah ayat 2.",
             "nas": "Kata ini ada di nama surah terakhir, an-Nas.",
@@ -37,7 +37,7 @@
           "ingat": {
             "fitnah": "Artinya sudah bergeser dari kata fitnah.",
             "alhamd": "Kata ini membuka al-Fatihah ayat 2.",
-            "ard": "Kata ini menamai tempat.",
+            "ard": "Ini kata benda, nama tempat.",
             "rahim": "Kata ini ada di akhir basmalah.",
             "yaqulu": "Berakhir dengan dhammah."
           }

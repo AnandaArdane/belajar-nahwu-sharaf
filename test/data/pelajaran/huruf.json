@@ -1,8 +1,8 @@
 {
   "format": 1,
   "id": "4.1",
-  "judul": "Huruf, kata kecil penghubung",
-  "pendek": "Huruf penghubung",
+  "judul": "Huruf (partikel)",
+  "pendek": "Huruf (partikel)",
   "gambaran": "Huruf baru jelas artinya bersama kata lain. Di sini kamu belajar mengenalinya.",
   "poin": [
     "Satu huruf di dalam ayat",
@@ -12,8 +12,8 @@
   "warna": "huruf",
   "langkah": [
     {
-      "judul": "Huruf, kata kecil penghubung",
-      "isi": "{huruf|Huruf} di sini berarti kata tugas, bukan huruf hijaiyah. Contohnya فِى, artinya “di”.",
+      "judul": "Huruf (partikel)",
+      "isi": "{huruf|Huruf} di sini berarti partikel, bukan huruf hijaiyah. Contohnya فِى, artinya “di”.",
       "visual": {"jenis": "kata", "kata": {"lokasi": "2:30:7-8", "teks": "فِى ٱلْأَرْضِ", "bagian": ["فِى", " ٱلْأَرْضِ"], "tandai": [0]}}
     },
     {
@@ -53,7 +53,7 @@
           {"lokasi": "2:62:8", "teks": "مَنْ", "alasan": "مَنْ berarti “siapa”, jadi isim."},
           {"lokasi": "2:11:7", "teks": "ٱلْأَرْضِ"},
           {"lokasi": "2:10:1", "teks": "فِى"},
-          {"lokasi": "2:29:3", "teks": "خَلَقَ", "alasan": "خَلَقَ menceritakan perbuatan, jadi fi'il."}
+          {"lokasi": "2:29:3", "teks": "خَلَقَ", "alasan": "خَلَقَ adalah kata kerja, jadi fi'il."}
         ],
         "jawab": 2
       },
@@ -63,14 +63,14 @@
           {"lokasi": "2:62:8", "teks": "مَنْ", "alasan": "مَنْ berarti “siapa”, jadi isim."},
           {"lokasi": "2:74:30", "teks": "مِنْ"},
           {"lokasi": "1:2:3", "teks": "رَبِّ"},
-          {"lokasi": "2:30:2", "teks": "قَالَ", "alasan": "قَالَ menceritakan perbuatan, jadi fi'il."}
+          {"lokasi": "2:30:2", "teks": "قَالَ", "alasan": "قَالَ adalah kata kerja, jadi fi'il."}
         ],
         "jawab": 1
       },
       {
         "id": "cek-3",
         "pilihan": [
-          {"lokasi": "2:77:5", "teks": "يَعْلَمُ", "alasan": "يَعْلَمُ menceritakan perbuatan, jadi fi'il."},
+          {"lokasi": "2:77:5", "teks": "يَعْلَمُ", "alasan": "يَعْلَمُ adalah kata kerja, jadi fi'il."},
           {"lokasi": "2:14:9", "teks": "إِلَىٰ"},
           {"lokasi": "2:127:6", "teks": "ٱلْبَيْتِ"},
           {"lokasi": "3:73:14", "teks": "أَحَدٌ"}
@@ -81,7 +81,7 @@
         "id": "cek-4",
         "pilihan": [
           {"lokasi": "1:4:2", "teks": "يَوْمِ"},
-          {"lokasi": "2:29:3", "teks": "خَلَقَ", "alasan": "خَلَقَ menceritakan perbuatan, jadi fi'il."},
+          {"lokasi": "2:29:3", "teks": "خَلَقَ", "alasan": "خَلَقَ adalah kata kerja, jadi fi'il."},
           {"lokasi": "2:62:8", "teks": "مَنْ", "alasan": "مَنْ berarti “siapa”, jadi isim."},
           {"lokasi": "2:6:8", "teks": "لَمْ"}
         ],
@@ -90,7 +90,7 @@
       {
         "id": "cek-5",
         "pilihan": [
-          {"lokasi": "2:30:2", "teks": "قَالَ", "alasan": "قَالَ menceritakan perbuatan, jadi fi'il."},
+          {"lokasi": "2:30:2", "teks": "قَالَ", "alasan": "قَالَ adalah kata kerja, jadi fi'il."},
           {"lokasi": "2:10:1", "teks": "فِى"},
           {"lokasi": "2:127:6", "teks": "ٱلْبَيْتِ"},
           {"lokasi": "2:62:8", "teks": "مَنْ", "alasan": "مَنْ berarti “siapa”, jadi isim."}

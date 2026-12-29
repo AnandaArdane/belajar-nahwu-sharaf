@@ -90,7 +90,7 @@ void main() {
       await pasang(
         tester,
         _SoalKelima(latihan[jenis]),
-        materi: ['Kata yang sudah dikenal', 'Kata yang menamai'][jenis],
+        materi: ['Kata serapan', 'Kata benda dan kata sifat'][jenis],
       );
       for (var i = 0; i < 4; i++) {
         await ketuk(tester, find.text('benar'));
