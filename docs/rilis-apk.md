@@ -24,6 +24,7 @@ PR itu digabungkan dulu dengan `main` di mesin GitHub, tanpa mengubah `main`. PR
 `belajar-nahwu-sharaf-dev.apk` di rilis `terbaru` dipakai Nan untuk meninjau isi pelajaran. [Unduh langsung](https://github.com/AnandaArdane/belajar-nahwu-sharaf/releases/download/terbaru/belajar-nahwu-sharaf-dev.apk).
 
 - Semua pelajaran yang berkasnya sudah ada bisa langsung dibuka dari Jalur, tanpa batas satu sesi baru sehari dan tanpa menyelesaikan yang sebelumnya. Jalur menampilkan sesi semua tahap. Di dalam sesi, cek pahamnya tetap berlaku.
+- Sesi selalu dibuka dari halaman judul, juga kalau yang tersisa hanya latihannya. Versi biasa langsung melanjutkan ke ringkasan.
 - Namanya "Nahwu Dev" dan id-nya berakhiran `.dev`, jadi terpasang di samping versi biasa dan kemajuannya terpisah.
 - Dibuat dari kode yang sama dengan `--dart-define=VERSI_DEV=true`. Di laptop: `flutter run --dart-define=VERSI_DEV=true`.
 

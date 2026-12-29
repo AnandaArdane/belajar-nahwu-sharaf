@@ -151,7 +151,8 @@ class Jalur {
 
   final List<TahapJalur> tahap;
 
-  /// Semua sesi boleh dibuka kapan saja. Hanya di versi development.
+  /// Semua sesi boleh dibuka kapan saja, dan selalu dari halaman judulnya.
+  /// Hanya di versi development.
   final bool bebas;
 
   /// Semua sesi yang berkasnya sudah ada, menurut urutannya.
