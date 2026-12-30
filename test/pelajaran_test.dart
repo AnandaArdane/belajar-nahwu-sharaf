@@ -3,13 +3,16 @@ import 'dart:io';
 import 'package:belajar_nahwu_sharaf/data/kemajuan.dart';
 import 'package:belajar_nahwu_sharaf/data/pelajaran.dart';
 import 'package:belajar_nahwu_sharaf/data/pemuat.dart';
+import 'package:belajar_nahwu_sharaf/data/sesi.dart';
 import 'package:belajar_nahwu_sharaf/data/tanda.dart';
 import 'package:belajar_nahwu_sharaf/gaya/tema.dart';
 import 'package:belajar_nahwu_sharaf/komponen/kartu.dart';
+import 'package:belajar_nahwu_sharaf/komponen/teks_arab.dart';
 import 'package:belajar_nahwu_sharaf/komponen/tombol.dart';
 import 'package:belajar_nahwu_sharaf/layar/ringkasan.dart';
 import 'package:belajar_nahwu_sharaf/layar/selesai.dart';
 import 'package:belajar_nahwu_sharaf/layar/sesi.dart';
+import 'package:belajar_nahwu_sharaf/layar/tahap_selesai.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -20,9 +23,10 @@ import 'ketuk_teori.dart';
 import 'materi_uji.dart';
 import 'muat_huruf.dart';
 
-/// Memainkan setiap sesi berisi satu pelajaran di Tahap 1 dan 2, dari halaman
-/// awal sampai selesai, langsung dari berkasnya. Berkas baru ikut dimainkan
-/// tanpa mengubah tes ini. Sesi 2.2 dan 2.3 dimainkan di `sesi_test.dart`.
+/// Memainkan setiap sesi di Tahap 1 dan 2, dari halaman awal sampai selesai,
+/// lalu penutup setiap tahap, langsung dari berkasnya. Berkas baru ikut
+/// dimainkan tanpa mengubah tes ini. Sesi 2.2 dan 2.3 dimainkan di
+/// `sesi_test.dart`.
 void main() {
   setUpAll(muatHuruf);
   setUp(
@@ -31,16 +35,23 @@ void main() {
   );
 
   final materi = materiUji();
-  final sendiri = {
-    for (final Json t in bacaJson('data/materi/jalur.json')['tahap'])
-      for (final Json s in t['sesi'])
-        if (t['nomor'] <= 2 && s['pelajaran'].length == 1) s['pelajaran'][0],
-  };
-  final semua = [
+  final berkas = {
     for (final b in Directory('data/pelajaran').listSync())
       if (b.path.endsWith('.json'))
-        if (bacaJson(b.path) case final p when sendiri.contains(p['id'])) p,
-  ]..sort((a, b) => bandingkanPelajaran(a['id'], b['id']));
+        if (bacaJson(b.path) case final p) p['id'] as String: p,
+  };
+  final sesiSemua = [
+    for (final Json t in bacaJson('data/materi/jalur.json')['tahap'])
+      if (t['nomor'] <= 2)
+        for (final Json s in t['sesi'])
+          if (List<String>.from(s['pelajaran']) case final id
+              when !id.contains('2.2') && id.every(berkas.containsKey))
+            id,
+  ];
+  final penutup = [
+    for (final b in Directory('data/penutup').listSync())
+      if (b.path.endsWith('.json')) bacaJson(b.path),
+  ]..sort((a, b) => a['tahap'] - b['tahap']);
 
   Future<void> ketuk(WidgetTester tester, Finder apa) async {
     await tester.ensureVisible(apa);
@@ -89,83 +100,137 @@ void main() {
         await ketuk(tester, teks.first);
       }
     },
+    'ketuk-tanda': (tester, soal) async {
+      final Json jawab = soal['jawab'];
+      if (jawab.isEmpty) return tombol(tester, 'Tidak ada tanda');
+      for (final ke in jawab.keys) {
+        final String teks = soal['kata']['bagian'][int.parse(ke)];
+        await ketuk(
+          tester,
+          find.byWidgetPredicate(
+            (w) =>
+                w is TeksArab &&
+                w.potongan.length == 1 &&
+                w.ukuran == 48 &&
+                w.potongan.single.teks.contains(teks),
+          ),
+        );
+      }
+    },
   };
+
+  Future<void> kerjakan(WidgetTester tester, List daftar) async {
+    for (final Json latihan in daftar) {
+      for (final Json soal in latihan['soal']) {
+        await mainkan[latihan['jenis']]!(tester, soal);
+        await ketuk(tester, find.byType(Tombol).last);
+      }
+    }
+  }
+
+  void aturLayar(WidgetTester tester, Size ukuran, double skala) {
+    tester.view.devicePixelRatio = 1;
+    tester.view.physicalSize = ukuran;
+    tester.platformDispatcher.textScaleFactorTestValue = skala;
+    addTearDown(tester.view.reset);
+    addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+  }
+
+  Future<void> buka(
+    WidgetTester tester,
+    Isi isi,
+    Sesi sesi,
+    Kemajuan kemajuan,
+    void Function() selesai,
+  ) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        theme: temaAplikasi,
+        home: LayarSesi(
+          sesi,
+          jalur: isi.jalur,
+          surah: isi.surah,
+          ulang: isi.ulang,
+          kemajuan: kemajuan,
+          tanda: await DaftarTanda.buka(),
+          keluar: () {},
+          selesai: selesai,
+          latihan: () {},
+          mulaiUlang: () {},
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+  }
 
   for (final (ukuran, skala) in [
     (const Size(390, 844), 1.0),
     (const Size(320, 568), 1.0),
     (const Size(320, 568), 2.0),
   ]) {
-    for (final json in semua) {
-      final String id = json['id'];
-      testWidgets('$id di ${ukuran.width.toInt()}, huruf $skala kali', (
-        tester,
-      ) async {
-        tester.view.devicePixelRatio = 1;
-        tester.view.physicalSize = ukuran;
-        tester.platformDispatcher.textScaleFactorTestValue = skala;
-        addTearDown(tester.view.reset);
-        addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+    final layar = 'di ${ukuran.width.toInt()}, huruf $skala kali';
+    for (final semuaId in sesiSemua) {
+      testWidgets('${semuaId.join(', ')} $layar', (tester) async {
+        aturLayar(tester, ukuran, skala);
         final isi = (await tester.runAsync(Pemuat(rootBundle).isi))!;
         final kemajuan = await Kemajuan.buka();
         final sesi = isi.jalur.sesi.firstWhere(
-          (s) => s.pelajaran.any((p) => p.id == id),
+          (s) => s.pelajaran.any((p) => p.id == semuaId.first),
         );
-        expect(sesi.pelajaran, hasLength(1));
+        expect([for (final p in sesi.pelajaran) p.id], semuaId);
         var selesai = false;
-        await tester.pumpWidget(
-          MaterialApp(
-            theme: temaAplikasi,
-            home: LayarSesi(
-              sesi,
-              jalur: isi.jalur,
-              surah: isi.surah,
-              ulang: isi.ulang,
-              kemajuan: kemajuan,
-              tanda: await DaftarTanda.buka(),
-              keluar: () {},
-              selesai: () => selesai = true,
-              latihan: () {},
-              mulaiUlang: () {},
-            ),
-          ),
-        );
-        await tester.pumpAndSettle();
-        await tombol(tester, 'Masuk');
-        await tombol(tester, 'Mulai belajar');
-        await lewatiTeori(tester, sesi.pelajaran.single.teori!);
-        await tombol(tester, 'Lanjut');
-        await tombol(tester, 'Lanjut');
-        await tombol(tester, 'Saya paham, cek sekarang');
-        final List cek = json['cek']['soal'];
-        // Setiap soal sempat keliru, supaya semua penjelasannya tampil.
-        for (final Json soal in cek) {
-          await ketuk(
-            tester,
-            find.byType(KartuPilihan).at((soal['jawab'] + 1) % 4),
-          );
+        await buka(tester, isi, sesi, kemajuan, () => selesai = true);
+        for (final (i, pelajaran) in sesi.pelajaran.indexed) {
+          final id = pelajaran.id;
+          await tombol(tester, 'Masuk');
+          await tombol(tester, 'Mulai belajar');
+          await lewatiTeori(tester, pelajaran.teori!);
+          await tombol(tester, 'Lanjut');
+          await tombol(tester, 'Lanjut');
+          await tombol(tester, 'Saya paham, cek sekarang');
+          final List cek = berkas[id]!['cek']['soal'];
+          // Setiap soal sempat keliru, supaya semua penjelasannya tampil.
+          for (final Json soal in cek) {
+            await ketuk(
+              tester,
+              find.byType(KartuPilihan).at((soal['jawab'] + 1) % 4),
+            );
+            await tombol(tester, 'Soal lain');
+          }
+          expect(kemajuan.sudahLulus(id), isFalse);
+          await jawab(tester, cek[0]);
           await tombol(tester, 'Soal lain');
+          await jawab(tester, cek[1]);
+          expect(kemajuan.sudahLulus(id), isTrue);
+          if (i < sesi.pelajaran.length - 1) {
+            await tombol(tester, 'Lanjut ke ${sesi.pelajaran[i + 1].sebutan}');
+          }
         }
-        expect(kemajuan.sudahLulus(id), isFalse);
-        await jawab(tester, cek[0]);
-        await tombol(tester, 'Soal lain');
-        await jawab(tester, cek[1]);
-        expect(kemajuan.sudahLulus(id), isTrue);
-
         if (sesi.ringkasan != null) {
           await tombol(tester, 'Lihat ringkasan');
           expect(find.byType(LayarRingkasan), findsOneWidget);
         }
         await tombol(tester, 'Mulai latihan');
-        for (final Json latihan in json['latihan']) {
-          for (final Json soal in latihan['soal']) {
-            await mainkan[latihan['jenis']]!(tester, soal);
-            await ketuk(tester, find.byType(Tombol).last);
-          }
-        }
+        await kerjakan(tester, berkas[semuaId.last]!['latihan']);
         expect(find.byType(LayarSelesai), findsOneWidget);
-        expect(kemajuan.pelajaran(id).keliru, isEmpty);
+        expect(kemajuan.pelajaran(sesi.idLatihan).keliru, isEmpty);
         await tombol(tester, 'Selesai');
+        expect(selesai, isTrue);
+      });
+    }
+
+    for (final json in penutup) {
+      testWidgets('penutup Tahap ${json['tahap']} $layar', (tester) async {
+        aturLayar(tester, ukuran, skala);
+        final isi = (await tester.runAsync(Pemuat(rootBundle).isi))!;
+        final kemajuan = await Kemajuan.buka();
+        final sesi = isi.jalur.tahap[json['tahap'] - 1].sesi.last.sesi!;
+        var selesai = false;
+        await buka(tester, isi, sesi, kemajuan, () => selesai = true);
+        await kerjakan(tester, json['latihan']);
+        expect(find.byType(LayarTahapSelesai), findsOneWidget);
+        expect(kemajuan.pelajaran(sesi.idLatihan).keliru, isEmpty);
+        await ketuk(tester, find.byType(Tombol).last);
         expect(selesai, isTrue);
       });
     }

@@ -97,6 +97,24 @@ export function kataDi(lokasi, { kata }) {
   return hasil.length ? hasil : null;
 }
 
+// Syarat isim yang dilihat dari potongan katanya, karena tidak disebut di kolom bentuk.
+const inti = (potongan) => potongan.filter((p) => p.peran === 'inti');
+const ISIM = {
+  // Kata ganti yang berdiri sendiri. Pada لَهُمْ dan عَلَيْهِ, kata gantinya menempel di huruf jar.
+  dhamir: (p) => inti(p).some((x) => x.kelas === 'PRON') && !p.some((x) => x.peran === 'awalan' && x.kelas === 'P'),
+  // Isim yang ditempeli kata ganti milik. Pada رَبِّ, "ku" ada tetapi tidak ditulis, jadi tidak dipakai di soal.
+  milik: (p) => {
+    const akhiran = p.filter((x) => x.peran === 'akhiran' && x.kelas === 'PRON');
+    if (!akhiran.length || !inti(p).every((x) => x.jenis === 'isim' && x.kelas !== 'PRON')) return false;
+    return akhiran.some((x) => x.teks) ? true : null;
+  },
+  // Kata tunjuk untuk benda atau orang. هُنَا berarti di sini dan diajarkan sendiri, jadi tidak dipakai di soal.
+  isyarah: (p) => {
+    const tunjuk = inti(p).filter((x) => x.kelas === 'DEM');
+    return tunjuk.length ? (tunjuk.some((x) => x.bentuk !== '-') ? true : null) : false;
+  },
+};
+
 /**
  * Apakah satu kata memenuhi syarat soal? true, false, atau null kalau datanya
  * tidak cukup jelas. Kata yang null tidak boleh dipakai di soal itu.
@@ -121,9 +139,12 @@ export function penuhi(syarat, k, r) {
     const sama = jenis.filter((j) => j === nilai).length;
     return sama === 0 ? false : sama === jenis.length ? true : null;
   }
+  if (kunci === 'isim' && ISIM[nilai]) return ISIM[nilai](r.potongan.get(k.lokasi));
   if (jenis.length > 1) return null;
   const bentuk = new Map(k.bentuk.split(';').map((b) => b.split('=')));
   if (bentuk.has(kunci)) return bentuk.get(kunci) === nilai;
+  // Isim untuk dua selalu disebut di sumber. Yang tidak disebut dan berakhiran -an, misalnya شَيْطَٰن, untuk satu.
+  if (kunci === 'jumlah' && nilai === 'dua' && k.jenis === 'isim') return false;
   // Sumber selalu menyebut waktu fi'il, jadi kata tanpa waktu memang bukan fi'il.
   // Keterangan lain yang kosong berarti tidak disebut, bukan berarti tidak ada.
   return kunci === 'waktu' ? false : null;

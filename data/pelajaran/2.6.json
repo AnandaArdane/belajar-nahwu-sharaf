@@ -1,0 +1,181 @@
+{
+  "format": 1,
+  "id": "2.6",
+  "judul": "Mutsanna",
+  "gambaran": "Di bahasa Arab, dua belum disebut banyak. Isim untuk dua punya bentuk sendiri, yaitu mutsanna.",
+  "poin": ["Arti mufrad dan mutsanna", "Akhiran -ani dan -aini", "Kata yang mirip, tetapi satu"],
+  "warna": "isim",
+  "teori": {
+    "arti": {
+      "kartu": [
+        {"nama": "Mufrad", "kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ"}, "arti": "Isim untuk satu.", "isi": "Artinya seorang laki-laki. Orangnya cuma satu."},
+        {
+          "nama": "Mutsanna",
+          "kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "bagian": ["رَجُلَ", "انِ"], "tandai": [1]},
+          "arti": "Isim untuk dua.",
+          "isi": "Artinya dua orang laki-laki. Tidak perlu ditambah kata “dua”, cukup akhirannya."
+        }
+      ],
+      "catatan": "Karena di bahasa Arab, dua belum disebut banyak. Dua punya bentuk sendiri."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Lihat akhirannya",
+          "baris": [
+            {"teks": "Akhirannya -ani", "ket": "Dua orang laki-laki", "kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "bagian": ["رَجُلَ", "انِ"], "tandai": [1]}},
+            {"teks": "Atau akhirannya -aini", "ket": "Dua mata", "kata": {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ", "bagian": ["عَيْنَ", "يْنِ"], "tandai": [1]}},
+            {"teks": "Bentuk satunya masih utuh", "ket": "Laki-laki, sebelum ditambah akhiran", "kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ"}}
+          ]
+        }
+      ],
+      "awas": "akhiran -an belum tentu dua. ٱلْقُرْءَانَ artinya al-Quran, dan itu cuma satu."
+    },
+    "dalam": {
+      "judul": "Satu, dua, dan banyak",
+      "isi": "Bahasa Indonesia cukup dengan satu dan banyak. Bahasa Arab punya tiga hitungan.",
+      "baris": [
+        {"teks": "Satu: mufrad", "ket": "Seorang laki-laki", "kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ"}},
+        {"teks": "Dua: mutsanna", "ket": "Dua orang laki-laki", "kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "bagian": ["رَجُلَ", "انِ"], "tandai": [1]}},
+        {"teks": "Tiga atau lebih: jamak", "ket": "Beberapa laki-laki. Pelajaran 2.7 dan 2.8", "kata": {"lokasi": "24:37:1", "teks": "رِجَالٌ"}},
+        {"teks": "Kapan -ani, kapan -aini", "ket": "Pelajaran 5.7"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab tanda i'rab. an-Nahw al-Wadhih"
+    },
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari yang dua",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata untuk dua.",
+          "ajak": "Lihat akhirannya, lalu cari bentuk satunya.",
+          "ubin": [
+            {"kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ"}},
+            {"kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ"}},
+            {"kata": {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ"}},
+            {"kata": {"lokasi": "55:2:2", "teks": "ٱلْقُرْءَانَ"}},
+            {"kata": {"lokasi": "90:9:2", "teks": "وَشَفَتَيْنِ"}},
+            {"kata": {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"}}
+          ],
+          "syarat": "isim=mutsanna",
+          "benar": [0, 2, 4],
+          "salah": "Kata itu untuk satu. Cari yang berakhiran -ani atau -aini, dan sisanya masih kata yang utuh.",
+          "nama": "Mutsanna",
+          "isi": "Benar. Ada akhiran -ani atau -aini setelah bentuk satunya."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang berarti “dua mata”.",
+          "ajak": "Mata dibaca 'ain.",
+          "ubin": [
+            {"kata": {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ"}},
+            {"kata": {"lokasi": "90:9:2", "teks": "وَشَفَتَيْنِ"}},
+            {"kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ"}},
+            {"kata": {"lokasi": "90:10:2", "teks": "ٱلنَّجْدَيْنِ"}}
+          ],
+          "benar": [0],
+          "salah": "Kata itu untuk dua, tetapi bukan mata. Cari yang diawali huruf ع.",
+          "nama": "Dua mata",
+          "kata": {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ", "bagian": ["عَيْنَ", "يْنِ"], "tandai": [1]},
+          "isi": "Benar. Mata dibaca 'ain. Ditambah -aini, jadi dua mata."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Dua cukup dengan akhiran",
+      "isi": "Untuk satu orang, bentuknya {mufrad|mufrad}. Untuk dua orang, tinggal ditambah akhiran -ani. Itulah {mutsanna|mutsanna}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "seorang laki-laki", "kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ"}},
+          {"label": "dua orang laki-laki", "kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "bagian": ["رَجُلَ", "انِ"], "tandai": [1]}}
+        ]
+      }
+    },
+    {
+      "judul": "Akhirannya -ani atau -aini",
+      "isi": "{mutsanna|Mutsanna} punya dua akhiran, dan artinya sama. Yang kedua dan ketiga berakhiran -aini. Kapan memakai yang mana, dipelajari nanti.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "dua orang laki-laki", "kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "bagian": ["رَجُلَ", "انِ"], "tandai": [1]}},
+          {"label": "dua mata", "kata": {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ", "bagian": ["عَيْنَ", "يْنِ"], "tandai": [1], "dari": ["ayn"]}},
+          {"label": "dua jalan", "kata": {"lokasi": "90:10:2", "teks": "ٱلنَّجْدَيْنِ", "bagian": ["ٱلنَّجْدَ", "يْنِ"], "tandai": [1]}}
+        ]
+      }
+    },
+    {
+      "judul": "Berakhiran -an, tetapi satu",
+      "isi": "Cara mengujinya: lepaskan akhirannya. Kalau sisanya kata yang utuh, itu {mutsanna|mutsanna}. Pada kata al-Quran, -an bagian dari katanya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "Dua: dua orang laki-laki", "kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "bagian": ["رَجُلَ", "انِ"], "tandai": [1]}},
+          {"label": "Satu: al-Quran", "kata": {"lokasi": "55:2:2", "teks": "ٱلْقُرْءَانَ"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang untuk dua?",
+    "syarat": "isim=mutsanna",
+    "benar": "{kunci} mutsanna.",
+    "salah": "{pilihan} untuk satu.",
+    "lulus": "Kamu bisa mengenali isim untuk dua. Sekarang kita ke isim untuk banyak.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [{"lokasi": "28:20:2", "teks": "رَجُلٌ"}, {"lokasi": "5:23:2", "teks": "رَجُلَانِ"}, {"lokasi": "68:37:3", "teks": "كِتَـٰبٌ"}, {"lokasi": "50:37:8", "teks": "قَلْبٌ"}],
+        "jawab": 1,
+        "alasan": "Artinya dua orang laki-laki."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "55:2:2", "teks": "ٱلْقُرْءَانَ", "alasan": "ٱلْقُرْءَانَ cuma satu, karena -an bagian dari katanya."},
+          {"lokasi": "24:35:19", "teks": "شَجَرَةٍ"},
+          {"lokasi": "2:2:2", "teks": "ٱلْكِتَـٰبُ"},
+          {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya dua mata."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "90:10:2", "teks": "ٱلنَّجْدَيْنِ"},
+          {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ", "alasan": "ٱلْإِنسَـٰنَ untuk satu, karena -an bagian dari katanya."},
+          {"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ"},
+          {"lokasi": "90:9:1", "teks": "وَلِسَانًا"}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya dua jalan."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "90:9:1", "teks": "وَلِسَانًا"},
+          {"lokasi": "55:2:2", "teks": "ٱلْقُرْءَانَ", "alasan": "ٱلْقُرْءَانَ cuma satu, karena -an bagian dari katanya."},
+          {"lokasi": "90:9:2", "teks": "وَشَفَتَيْنِ"},
+          {"lokasi": "88:10:2", "teks": "جَنَّةٍ"}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya dan dua bibir."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "2:168:12", "teks": "ٱلشَّيْطَـٰنِ", "alasan": "ٱلشَّيْطَـٰنِ untuk satu, karena -an bagian dari katanya."},
+          {"lokasi": "28:15:10", "teks": "رَجُلَيْنِ"},
+          {"lokasi": "28:20:2", "teks": "رَجُلٌ"},
+          {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ", "alasan": "ٱلْإِنسَـٰنَ untuk satu, karena -an bagian dari katanya."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya dua orang laki-laki."
+      }
+    ]
+  },
+  "latihan": []
+}

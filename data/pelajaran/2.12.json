@@ -1,0 +1,257 @@
+{
+  "format": 1,
+  "id": "2.12",
+  "judul": "Letak kata sifat",
+  "gambaran": "Kata sifat terletak setelah bendanya, seperti di bahasa Indonesia. Bentuknya mengikuti benda itu.",
+  "poin": ["Sifat selalu di belakang", "Sama-sama ال atau bertanwin", "Beda dengan gabungan milik"],
+  "warna": "isim",
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Kata sifat",
+          "kata": {"lokasi": "95:3:2-3", "teks": "ٱلْبَلَدِ ٱلْأَمِينِ", "bagian": ["ٱلْبَلَدِ ", "ٱلْأَمِينِ"], "tandai": [1]},
+          "arti": "Isim yang menjelaskan isim di depannya.",
+          "isi": "Kata pertama artinya kota. Kota yang seperti apa? Yang aman. Bagian yang berwarna adalah sifatnya."
+        }
+      ],
+      "catatan": "Karena urutannya sama dengan bahasa Indonesia: bendanya dulu, baru sifatnya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Lihat kedua katanya",
+          "baris": [
+            {
+              "teks": "Sifat ada di belakang",
+              "ket": "Artinya jalan yang lurus",
+              "kata": {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ", "bagian": ["ٱلصِّرَٰطَ ", "ٱلْمُسْتَقِيمَ"], "tandai": [1]}
+            },
+            {"teks": "Sama-sama memakai ال", "ket": "Artinya kota yang aman", "kata": {"lokasi": "95:3:2-3", "teks": "ٱلْبَلَدِ ٱلْأَمِينِ"}},
+            {"teks": "Atau sama-sama bertanwin", "ket": "Artinya api yang sangat panas", "kata": {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ"}}
+          ]
+        }
+      ],
+      "awas": "kalau hanya kata kedua yang memakai ال, biasanya itu bukan sifat. يَوْمِ ٱلدِّينِ artinya hari pembalasan."
+    },
+    "dalam": {
+      "judul": "Sifat mengikuti bendanya",
+      "isi": "Seperti bayangan, sifat meniru benda di depannya dalam empat hal.",
+      "baris": [
+        {"teks": "Ikut jelas atau belum jelasnya", "ket": "Sama-sama ma'rifah", "kata": {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"}},
+        {"teks": "Ikut jenisnya", "ket": "Api muannats, jadi sifatnya memakai ة", "kata": {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ"}},
+        {"teks": "Ikut jumlahnya", "ket": "Dua mata air yang memancar", "kata": {"lokasi": "55:66:2-3", "teks": "عَيْنَانِ نَضَّاخَتَانِ"}},
+        {"teks": "Ikut bunyi akhirnya", "ket": "Pelajaran 5.12"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab na'at. an-Nahw al-Wadhih"
+    },
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari sifatnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu gabungan benda dan sifat.",
+          "ajak": "Lihat apakah kedua katanya sama bentuknya.",
+          "ubin": [
+            {"kata": {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"}},
+            {"kata": {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ"}},
+            {"kata": {"lokasi": "95:3:2-3", "teks": "ٱلْبَلَدِ ٱلْأَمِينِ"}},
+            {"kata": {"lokasi": "106:2:2-3", "teks": "رِحْلَةَ ٱلشِّتَآءِ"}}
+          ],
+          "benar": [0, 2],
+          "salah": "Pada gabungan itu, hanya kata kedua yang memakai ال. Cari yang keduanya sama.",
+          "nama": "Benda dan sifat",
+          "isi": "Benar. Kata kedua menjawab “seperti apa?”, dan bentuknya meniru kata pertama."
+        },
+        {
+          "minta": "Pada “api yang sangat panas”, mana sifatnya?",
+          "ajak": "Sifat ada di belakang dan mengikuti bendanya.",
+          "ubin": [{"kata": {"lokasi": "101:11:1", "teks": "نَارٌ"}}, {"kata": {"lokasi": "101:11:2", "teks": "حَامِيَةٌۢ"}}, {"kata": {"lokasi": "1:6:2", "teks": "ٱلصِّرَٰطَ"}}],
+          "benar": [1],
+          "salah": "Itu bendanya, bukan sifatnya. Cari kata yang ada ة di akhirnya.",
+          "nama": "Sifat",
+          "kata": {"lokasi": "101:11:2", "teks": "حَامِيَةٌۢ"},
+          "isi": "Benar. Sifat ada di belakang, dan memakai ة karena api muannats."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Bendanya dulu, baru sifatnya",
+      "isi": "Urutannya sama dengan bahasa Indonesia. Kata pertama artinya jalan, dan kata kedua artinya lurus. Keduanya memakai ال.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ", "bagian": ["ٱلصِّرَٰطَ ", "ٱلْمُسْتَقِيمَ"], "tandai": [1], "dari": ["shirath", "mustaqim"]}}
+    },
+    {
+      "judul": "Sifat meniru bendanya",
+      "isi": "Kalau bendanya {marifah|ma'rifah}, sifatnya juga. Kalau bendanya {nakirah|nakirah}, sifatnya juga. Pada pasangan kedua, surga {muannats|muannats}, jadi sifatnya memakai ة.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "kota yang aman", "kata": {"lokasi": "95:3:2-3", "teks": "ٱلْبَلَدِ ٱلْأَمِينِ", "dari": ["balad", "amin"]}},
+          {"label": "surga yang tinggi", "kata": {"lokasi": "88:10:2-3", "teks": "جَنَّةٍ عَالِيَةٍ"}}
+        ]
+      }
+    },
+    {
+      "judul": "Kalau hanya kata kedua ber-ال",
+      "isi": "Pasangan kedua bukan benda dan sifat, tetapi dua benda yang digabung: hari pembalasan. Kata pertamanya tanpa ال dan tanpa {tanwin|tanwin}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "jalan yang lurus", "kata": {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ", "dari": ["shirath", "mustaqim"]}},
+          {"label": "hari pembalasan", "kata": {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana benda dan sifatnya?",
+    "rujukan": "data/olahan: kata kedua di kuncinya berkelas ADJ di potongan.tsv atau berlabel Adj di irab-isim-disisihkan.tsv. Kata kedua di pengecohnya berlabel mudhaf-ilaih di irab-isim.tsv",
+    "benar": "{kunci} benda dan sifatnya.",
+    "salah": "{pilihan} dua benda digabung.",
+    "lulus": "Kamu bisa menemukan kata sifat dan bendanya. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ"},
+          {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"},
+          {"lokasi": "114:2:1-2", "teks": "مَلِكِ ٱلنَّاسِ"},
+          {"lokasi": "106:2:2-3", "teks": "رِحْلَةَ ٱلشِّتَآءِ"}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya jalan yang lurus."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "90:18:2-3", "teks": "أَصْحَـٰبُ ٱلْمَيْمَنَةِ"},
+          {"lokasi": "1:1:1-2", "teks": "بِسْمِ ٱللَّهِ"},
+          {"lokasi": "114:3:1-2", "teks": "إِلَـٰهِ ٱلنَّاسِ"},
+          {"lokasi": "95:3:2-3", "teks": "ٱلْبَلَدِ ٱلْأَمِينِ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya kota yang aman."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "88:10:2-3", "teks": "جَنَّةٍ عَالِيَةٍ"},
+          {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ"},
+          {"lokasi": "2:252:2-3", "teks": "ءَايَـٰتُ ٱللَّهِ"},
+          {"lokasi": "90:18:2-3", "teks": "أَصْحَـٰبُ ٱلْمَيْمَنَةِ"}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya surga yang tinggi."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "114:2:1-2", "teks": "مَلِكِ ٱلنَّاسِ"},
+          {"lokasi": "106:2:2-3", "teks": "رِحْلَةَ ٱلشِّتَآءِ"},
+          {"lokasi": "78:2:2-3", "teks": "ٱلنَّبَإِ ٱلْعَظِيمِ"},
+          {"lokasi": "1:1:1-2", "teks": "بِسْمِ ٱللَّهِ"}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya berita yang besar."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ"},
+          {"lokasi": "2:252:2-3", "teks": "ءَايَـٰتُ ٱللَّهِ"},
+          {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ"},
+          {"lokasi": "114:3:1-2", "teks": "إِلَـٰهِ ٱلنَّاسِ"}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya api yang sangat panas."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Letak kata sifat",
+    "baris": [
+      {"kata": {"lokasi": "95:3:2-3", "teks": "ٱلْبَلَدِ ٱلْأَمِينِ", "bagian": ["ٱلْبَلَدِ ", "ٱلْأَمِينِ"], "tandai": [1], "dari": ["balad", "amin"]}, "teks": "Sifat di belakang, sama-sama ال"},
+      {"kata": {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ", "bagian": ["نَارٌ ", "حَامِيَةٌۢ"], "tandai": [1]}, "teks": "Sama-sama bertanwin dan muannats"}
+    ],
+    "isi": "Sifat ada setelah bendanya, dan menirunya: sama-sama {marifah|ma'rifah} atau {nakirah|nakirah}, sama jenis, dan sama jumlah.",
+    "selain": {"kata": {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ"}, "teks": "Hanya kata kedua ber-ال, jadi bukan sifat."},
+    "nanti": "Akhiran sifat juga mengikuti bendanya. Itu dipelajari di Tahap 5, bersama {irab|i'rab}."
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["azhim", "balad", "mustaqim", "amin", "shirath"],
+          "kata": ["shirath", "amin", "azhim", "balad", "mustaqim"],
+          "ingat": {
+            "shirath": "Di al-Fatihah, disebut tepat sebelum kata lurus.",
+            "amin": "Di at-Tin, menjadi sifat kota Mekah.",
+            "azhim": "Kata sifat, jadi letaknya setelah bendanya.",
+            "balad": "Di at-Tin, yang dimaksud kota Mekah.",
+            "mustaqim": "Di al-Fatihah, menjadi sifat jalan."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "1:6", "kata": ["ٱهْدِنَا", "ٱلصِّرَٰطَ", "ٱلْمُسْتَقِيمَ"]},
+        {"lokasi": "95:3", "kata": ["وَهَـٰذَا", "ٱلْبَلَدِ", "ٱلْأَمِينِ"]},
+        {"lokasi": "88:10", "kata": ["فِى", "جَنَّةٍ", "عَالِيَةٍ"]},
+        {"lokasi": "83:5", "kata": ["لِيَوْمٍ", "عَظِيمٍ"]},
+        {"lokasi": "1:4", "kata": ["مَـٰلِكِ", "يَوْمِ", "ٱلدِّينِ"]},
+        {"lokasi": "101:11", "kata": ["نَارٌ", "حَامِيَةٌۢ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "1:6:2-3",
+          "pilihan": [
+            {"teks": "jalan yang besar", "dari": ["shirath", "azhim"]},
+            {"teks": "kota yang lurus", "dari": ["balad", "mustaqim"]},
+            {"teks": "jalan yang lurus", "dari": ["shirath", "mustaqim"], "kutipan": "jalan yang lurus"},
+            {"teks": "jalan ini", "dari": ["shirath", "hadza"]}
+          ],
+          "jawab": 2,
+          "alasan": "Keduanya diawali ال. Kata kedua adalah sifatnya."
+        },
+        {"id": "ayat-2", "nyala": "95:3:3", "pilihan": ["amin", "azhim", "mustaqim", "balad"], "jawab": 0, "alasan": "Ini sifat untuk kota yang disebut sebelumnya."},
+        {"id": "ayat-3", "nyala": "88:10:2", "pilihan": ["ard", "bayt", "balad", "jannah"], "jawab": 3, "alasan": "Kata sesudahnya adalah sifatnya, artinya tinggi."},
+        {
+          "id": "ayat-4",
+          "nyala": "83:5:1-2",
+          "pilihan": [
+            {"teks": "hari ini", "dari": ["yawm", "hadza"]},
+            {"teks": "pada hari yang besar", "dari": ["yawm", "azhim"], "kutipan": "hari yang besar"},
+            {"teks": "pada hari yang lurus", "dari": ["fi", "yawm", "mustaqim"]},
+            {"teks": "bagi kota yang besar", "dari": ["li", "balad", "azhim"]}
+          ],
+          "jawab": 1,
+          "alasan": "Keduanya bertanwin. Kata kedua adalah sifatnya."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "1:4:2-3",
+          "pilihan": [
+            {"teks": "hari pembalasan", "dari": ["yawm", "din"], "kutipan": "hari pembalasan"},
+            {"teks": "hari yang besar", "dari": ["yawm", "azhim"]},
+            {"teks": "hari ini", "dari": ["yawm", "hadza"]},
+            {"teks": "agama yang lurus", "dari": ["din", "mustaqim"]}
+          ],
+          "jawab": 0,
+          "alasan": "Hanya kata kedua yang memakai ال, jadi dua benda digabung."
+        },
+        {"id": "ayat-6", "nyala": "101:11:1", "pilihan": ["syams", "ard", "nar", "jannah"], "jawab": 2, "alasan": "Muannats, jadi sifatnya memakai ة."}
+      ]
+    }
+  ]
+}

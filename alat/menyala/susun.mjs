@@ -16,8 +16,9 @@ const PELAJARAN_PILAH = '4.11';
 
 const JENIS = { isim: 'Isim', fiil: "Fi'il", huruf: 'Huruf' };
 
-// “Isim” sendiri bukan tanda: isim baru dikenali dari ال, tanwin, atau pelajaran lain.
-const BUKAN_TANDA = 'jenis=isim';
+// “Isim” sendiri bukan tanda: isim baru dikenali dari ال, tanwin, atau pelajaran lain. Syarat `isim=` juga bukan,
+// karena jenis dan jumlah isim tidak selalu terlihat dari tulisannya, misalnya ٱلَّذِينَ yang baru diajarkan di Tahap 4.
+const BUKAN_TANDA = /^(jenis=isim$|isim=)/;
 
 /** Yang dibaca pengguna di layar Ayat setelah mengetuk katanya. */
 function keterangan(id, s) {
@@ -78,7 +79,7 @@ export function susun(r, potongan, daftarSurah = SURAH) {
   };
   const tanda = (k) =>
     Object.entries(r.syarat.syarat)
-      .filter(([id]) => id !== BUKAN_TANDA && penuhi(id, k, r) === true)
+      .filter(([id]) => !BUKAN_TANDA.test(id) && penuhi(id, k, r) === true)
       .map(([id, s]) => ({ pelajaran: s.pelajaran, isi: keterangan(id, s) }))
       .sort((a, b) => urut(a.pelajaran, b.pelajaran))[0];
   /** Jenis katanya kalau sudah diajarkan sampai [pelajaran]. Selain itu hanya disebut sebagai contoh. */

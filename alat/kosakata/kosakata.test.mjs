@@ -50,6 +50,7 @@ test('arti dicocokkan sebagai kata, dengan akhiran dan ejaan berbeda', () => {
 test('kata dicocokkan dengan teks ayat tanpa mengabaikan harakat di tengahnya', () => {
   assert.ok(memuatKata('وَٱلنَّاسِ', 'نَاس'));
   assert.ok(memuatKata('ٱلْكِتَـٰبُ', 'كِتَٰب'));
+  assert.ok(memuatKata('ٱلصَّـٰلِحَـٰتِ', 'صَٰلِحَٰت'));
   assert.ok(memuatKata('لَآ', 'لَا'));
   assert.ok(memuatKata('وَلِلَّهِ', 'لِـ'));
   assert.ok(!memuatKata('مَن', 'مِنْ'));

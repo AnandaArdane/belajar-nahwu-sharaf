@@ -11,6 +11,125 @@
     ]},
     {"id": "quraysh", "ar": "قُرَيْش", "pelajaran": "2.4", "arti": [
       {"arti": "Quraisy", "lokasi": "106:1:2", "kutipan": "orang-orang Quraisy"}
+    ]},
+    {"id": "syajarah", "ar": "شَجَرَة", "pelajaran": "2.5", "arti": [
+      {"arti": "pohon", "lokasi": "24:35:19", "kutipan": "pohon yang banyak berkahnya"}
+    ]},
+    {"id": "nar", "ar": "نَار", "pelajaran": "2.5", "arti": [
+      {"arti": "api", "lokasi": "101:11:1", "kutipan": "api yang sangat panas"}
+    ]},
+    {"id": "syams", "ar": "شَمْس", "pelajaran": "2.5", "arti": [
+      {"arti": "matahari", "lokasi": "55:5:1", "kutipan": "Matahari dan bulan"}
+    ]},
+    {"id": "rajul", "ar": "رَجُل", "pelajaran": "2.5", "arti": [
+      {"arti": "laki-laki", "lokasi": "28:20:2", "kutipan": "seorang laki-laki"}
+    ]},
+    {"id": "khalifah", "ar": "خَلِيفَة", "pelajaran": "2.5", "arti": [
+      {"arti": "khalifah", "lokasi": "2:30:9", "kutipan": "seorang khalifah"}
+    ]},
+    {"id": "ayn", "ar": "عَيْن", "pelajaran": "2.6", "arti": [
+      {"arti": "mata", "lokasi": "90:8:4", "kutipan": "dua buah mata"},
+      {"arti": "mata air", "lokasi": "88:12:2", "kutipan": "ada mata air"},
+      {"arti": "sumber", "lokasi": "88:5:3", "kutipan": "sumber yang sangat panas"}
+    ]},
+    {"id": "lisan", "ar": "لِسَان", "pelajaran": "2.6", "arti": [
+      {"arti": "lidah", "lokasi": "90:9:1", "kutipan": "lidah, dan dua buah bibir"}
+    ]},
+    {"id": "muminun", "ar": "مُؤْمِنُون", "pelajaran": "2.7", "arti": [
+      {"arti": "orang-orang yang beriman", "lokasi": "23:1:3", "kutipan": "orang-orang yang beriman"}
+    ]},
+    {"id": "kafirun", "ar": "كَٰفِرُون", "pelajaran": "2.7", "arti": [
+      {"arti": "orang-orang kafir", "lokasi": "109:1:3", "kutipan": "orang-orang kafir"}
+    ]},
+    {"id": "jannah", "ar": "جَنَّة", "pelajaran": "2.7", "arti": [
+      {"arti": "surga", "lokasi": "88:10:2", "kutipan": "surga yang tinggi"}
+    ]},
+    {"id": "shalihat", "ar": "صَٰلِحَٰت", "pelajaran": "2.7", "arti": [
+      {"arti": "amal saleh", "lokasi": "98:7:5", "kutipan": "mengerjakan amal saleh"}
+    ]},
+    {"id": "kutub", "ar": "كُتُب", "pelajaran": "2.8", "arti": [
+      {"arti": "kitab-kitab", "lokasi": "98:3:2", "kutipan": "Kitab-kitab yang lurus"}
+    ]},
+    {"id": "jibal", "ar": "جِبَال", "pelajaran": "2.8", "arti": [
+      {"arti": "gunung-gunung", "lokasi": "101:5:2", "kutipan": "gunung-gunung adalah"}
+    ]},
+    {"id": "amal", "ar": "عَمَل", "pelajaran": "2.8", "arti": [
+      {"arti": "amal", "lokasi": "25:23:6", "kutipan": "segala amal"}
+    ]},
+    {"id": "huwa", "ar": "هُوَ", "pelajaran": "2.9", "arti": [
+      {"arti": "dia", "lokasi": "112:1:2", "kutipan": "Dia-lah Allah"}
+    ]},
+    {"id": "hiya", "ar": "هِىَ", "pelajaran": "2.9", "arti": [
+      {"arti": "dia", "lokasi": "57:15:12", "kutipan": "Dialah tempat berlindungmu"}
+    ]},
+    {"id": "hum", "ar": "هُمْ", "pelajaran": "2.9", "arti": [
+      {"arti": "mereka", "lokasi": "70:23:2", "kutipan": "mereka itu tetap mengerjakan"}
+    ]},
+    {"id": "anta", "ar": "أَنتَ", "pelajaran": "2.9", "arti": [
+      {"arti": "Engkau", "lokasi": "2:32:10", "kutipan": "Engkau-lah Yang Maha Mengetahui"}
+    ]},
+    {"id": "antum", "ar": "أَنتُمْ", "pelajaran": "2.9", "arti": [
+      {"arti": "kamu sekalian", "lokasi": "26:39:4", "kutipan": "kamu sekalian"},
+      {"arti": "kamu", "lokasi": "109:3:2", "kutipan": "kamu bukan penyembah"}
+    ]},
+    {"id": "ana", "ar": "أَنَا۠", "pelajaran": "2.9", "arti": [
+      {"arti": "aku", "lokasi": "109:4:2", "kutipan": "aku tidak pernah"}
+    ]},
+    {"id": "nahnu", "ar": "نَحْنُ", "pelajaran": "2.9", "arti": [
+      {"arti": "kami", "lokasi": "2:11:10", "kutipan": "kami orang-orang yang mengadakan perbaikan"}
+    ]},
+    {"id": "iyyaka", "ar": "إِيَّاكَ", "pelajaran": "2.9", "arti": [
+      {"arti": "Engkau", "lokasi": "1:5:1", "kutipan": "Hanya kepada Engkau-lah"}
+    ]},
+    {"id": "din", "ar": "دِين", "pelajaran": "2.10", "arti": [
+      {"arti": "agama", "lokasi": "109:6:2", "kutipan": "agamamu"},
+      {"arti": "pembalasan", "lokasi": "1:4:3", "kutipan": "hari pembalasan"}
+    ]},
+    {"id": "qawm", "ar": "قَوْم", "pelajaran": "2.10", "arti": [
+      {"arti": "kaum", "lokasi": "26:117:4", "kutipan": "kaumku"}
+    ]},
+    {"id": "rihlah", "ar": "رِحْلَة", "pelajaran": "2.10", "arti": [
+      {"arti": "bepergian", "lokasi": "106:2:2", "kutipan": "bepergian pada musim dingin"}
+    ]},
+    {"id": "syita", "ar": "شِتَآء", "pelajaran": "2.10", "arti": [
+      {"arti": "musim dingin", "lokasi": "106:2:3", "kutipan": "musim dingin"}
+    ]},
+    {"id": "shayf", "ar": "صَيْف", "pelajaran": "2.10", "arti": [
+      {"arti": "musim panas", "lokasi": "106:2:4", "kutipan": "musim panas"}
+    ]},
+    {"id": "hadza", "ar": "هَٰذَا", "pelajaran": "2.11", "arti": [
+      {"arti": "ini", "lokasi": "106:3:3", "kutipan": "rumah ini"}
+    ]},
+    {"id": "hadzihi", "ar": "هَٰذِهِ", "pelajaran": "2.11", "arti": [
+      {"arti": "ini", "lokasi": "2:35:14", "kutipan": "pohon ini"}
+    ]},
+    {"id": "dzalika", "ar": "ذَٰلِكَ", "pelajaran": "2.11", "arti": [
+      {"arti": "itu", "lokasi": "107:2:1", "kutipan": "Itulah orang"}
+    ]},
+    {"id": "tilka", "ar": "تِلْكَ", "pelajaran": "2.11", "arti": [
+      {"arti": "itu", "lokasi": "2:252:1", "kutipan": "Itu adalah ayat-ayat"}
+    ]},
+    {"id": "ulaika", "ar": "أُو۟لَٰٓئِكَ", "pelajaran": "2.11", "arti": [
+      {"arti": "mereka itu", "lokasi": "98:7:6", "kutipan": "mereka itu adalah"}
+    ]},
+    {"id": "bayt", "ar": "بَيْت", "pelajaran": "2.11", "arti": [
+      {"arti": "rumah", "lokasi": "106:3:4", "kutipan": "rumah ini"}
+    ]},
+    {"id": "shirath", "ar": "صِرَٰط", "pelajaran": "2.12", "arti": [
+      {"arti": "jalan", "lokasi": "1:6:2", "kutipan": "jalan yang lurus"}
+    ]},
+    {"id": "mustaqim", "ar": "مُسْتَقِيم", "pelajaran": "2.12", "arti": [
+      {"arti": "lurus", "lokasi": "1:6:3", "kutipan": "jalan yang lurus"}
+    ]},
+    {"id": "balad", "ar": "بَلَد", "pelajaran": "2.12", "arti": [
+      {"arti": "kota", "lokasi": "95:3:2", "kutipan": "kota (Mekah) ini"}
+    ]},
+    {"id": "amin", "ar": "أَمِين", "pelajaran": "2.12", "arti": [
+      {"arti": "aman", "lokasi": "95:3:3", "kutipan": "yang aman"}
+    ]},
+    {"id": "azhim", "ar": "عَظِيم", "pelajaran": "2.12", "arti": [
+      {"arti": "besar", "lokasi": "83:5:2", "kutipan": "hari yang besar"},
+      {"arti": "agung", "lokasi": "68:4:4", "kutipan": "yang agung"}
     ]}
   ]
 }

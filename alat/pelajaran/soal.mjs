@@ -32,7 +32,8 @@ function pilihKata(c, b, di) {
       const kata = c.kata(p, dp, { boleh: ['alasan'] });
       if (p?.alasan !== undefined) c.teks(p.alasan, `${dp}.alasan`);
       if (!kata) return;
-      if (kata.length !== 1) return c.catat(dp, 'harus satu kata dari ayat');
+      // Gabungan dua kata, misalnya benda dan sifatnya, tidak bisa dicocokkan dengan syarat untuk satu kata.
+      if (kata.length > (syarat ? 1 : 2)) return c.catat(dp, syarat ? 'harus satu kata dari ayat' : 'paling banyak dua kata dari ayat');
       if (syarat) {
         const ya = c.uji(syarat, kata[0], dp);
         if (ya !== null && ya !== (i === s.jawab)) {

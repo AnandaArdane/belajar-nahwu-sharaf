@@ -1,0 +1,289 @@
+{
+  "format": 1,
+  "id": "2.5",
+  "judul": "Mudzakkar dan muannats",
+  "gambaran": "Di bahasa Arab, setiap isim dianggap laki-laki atau perempuan. Kata sifat dan kata tunjuknya ikut menyesuaikan.",
+  "poin": ["Arti mudzakkar dan muannats", "Tanda ة di akhir kata", "Yang muannats tanpa tanda"],
+  "warna": "isim",
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Mudzakkar",
+          "kata": {"lokasi": "68:37:3", "teks": "كِتَـٰبٌ"},
+          "arti": "Isim yang dianggap laki-laki.",
+          "isi": "Bukan hanya orang, benda juga dibagi begitu. Kata yang artinya kitab ini termasuk laki-laki."
+        },
+        {"nama": "Muannats", "kata": {"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ"}, "arti": "Isim yang dianggap perempuan.", "isi": "Kata ini artinya bumi. Di bahasa Arab, bumi termasuk perempuan."}
+      ],
+      "catatan": "Karena kata lain ikut menyesuaikan. “Ini” untuk kitab berbeda dengan “ini” untuk pohon."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Ciri muannats",
+          "baris": [
+            {"teks": "Ada ة di akhirnya", "ket": "Tanda yang paling sering. Artinya pohon", "kata": {"lokasi": "24:35:19", "teks": "شَجَرَةٍ", "bagian": ["شَجَرَ", "ةٍ"], "tandai": [1]}},
+            {"teks": "Memang perempuan", "ket": "Maryam, nama orang", "kata": {"lokasi": "3:36:17", "teks": "مَرْيَمَ"}},
+            {"teks": "Tanpa tanda, dihafal", "ket": "Misalnya api, bumi, dan matahari", "kata": {"lokasi": "101:11:1", "teks": "نَارٌ"}}
+          ]
+        },
+        {"judul": "Ciri mudzakkar", "baris": [{"teks": "Biasanya tanpa tanda", "ket": "Artinya seorang laki-laki", "kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ"}}]}
+      ],
+      "awas": "tidak semua kata yang ada ة-nya untuk perempuan. خَلِيفَةً artinya khalifah, dan bisa dipakai untuk laki-laki."
+    },
+    "dalam": {
+      "judul": "Tiga tanda muannats",
+      "isi": "Kalau ada, tandanya selalu di akhir kata. Yang pertama paling sering kamu temui.",
+      "baris": [
+        {"teks": "Huruf ة", "ket": "Artinya pohon", "kata": {"lokasi": "24:35:19", "teks": "شَجَرَةٍ", "bagian": ["شَجَرَ", "ةٍ"], "tandai": [1]}},
+        {"teks": "Alif yang ditulis seperti ya'", "ket": "Artinya yang terbaik", "kata": {"lokasi": "7:180:3", "teks": "ٱلْحُسْنَىٰ", "bagian": ["ٱلْحُسْنَ", "ىٰ"], "tandai": [1]}},
+        {"teks": "Alif dan hamzah", "ket": "Artinya putih", "kata": {"lokasi": "37:46:1", "teks": "بَيْضَآءَ", "bagian": ["بَيْضَ", "آءَ"], "tandai": [1]}}
+      ],
+      "rujukan": "an-Nahw al-Wadhih"
+    },
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba bedakan jenisnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata yang muannats.",
+          "ajak": "Cari ة di akhir, atau ingat yang dihafal.",
+          "ubin": [
+            {"kata": {"lokasi": "24:35:19", "teks": "شَجَرَةٍ"}, "teks": "pohon"},
+            {"kata": {"lokasi": "68:37:3", "teks": "كِتَـٰبٌ"}, "teks": "kitab"},
+            {"kata": {"lokasi": "101:11:1", "teks": "نَارٌ"}, "teks": "api"},
+            {"kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ"}, "teks": "laki-laki"},
+            {"kata": {"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ"}, "teks": "bumi"},
+            {"kata": {"lokasi": "68:1:2", "teks": "وَٱلْقَلَمِ"}, "teks": "pena"}
+          ],
+          "syarat": "isim=muannats",
+          "benar": [0, 2, 4],
+          "salah": "Kata itu mudzakkar. Cari yang ada ة di akhirnya, atau yang tadi dihafal: api dan bumi.",
+          "nama": "Muannats",
+          "isi": "Benar. Kata itu dianggap perempuan, karena ada ة atau karena memang dihafal begitu."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang tandanya terlihat.",
+          "ajak": "Lihat huruf terakhirnya.",
+          "ubin": [
+            {"kata": {"lokasi": "101:11:1", "teks": "نَارٌ"}, "teks": "api"},
+            {"kata": {"lokasi": "24:35:19", "teks": "شَجَرَةٍ"}, "teks": "pohon"},
+            {"kata": {"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ"}, "teks": "bumi"},
+            {"kata": {"lokasi": "3:36:17", "teks": "مَرْيَمَ"}, "teks": "Maryam"}
+          ],
+          "benar": [1],
+          "salah": "Kata itu muannats, tetapi tandanya tidak terlihat. Cari huruf ة di akhir kata.",
+          "nama": "Ada ة",
+          "kata": {"lokasi": "24:35:19", "teks": "شَجَرَةٍ", "bagian": ["شَجَرَ", "ةٍ"], "tandai": [1]},
+          "isi": "Benar. Huruf ة di akhirnya adalah tanda muannats."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Benda juga ada jenisnya",
+      "isi": "Kitab dianggap laki-laki, jadi disebut {mudzakkar|mudzakkar}. Pohon dianggap perempuan, jadi disebut {muannats|muannats}. Lihat akhir katanya: pohon memakai ة.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "Mudzakkar: kitab", "kata": {"lokasi": "68:37:3", "teks": "كِتَـٰبٌ"}},
+          {"label": "Muannats: pohon", "kata": {"lokasi": "24:35:19", "teks": "شَجَرَةٍ", "bagian": ["شَجَرَ", "ةٍ"], "tandai": [1], "dari": ["syajarah"]}}
+        ]
+      }
+    },
+    {
+      "judul": "Yang tanpa tanda, dihafal",
+      "isi": "Tiga kata ini {muannats|muannats}, padahal tidak ada ة-nya. Tidak ada cara mengenalinya dari tulisan, jadi hafalkan bersama artinya.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "api", "kata": {"lokasi": "101:11:1", "teks": "نَارٌ", "dari": ["nar"]}},
+          {"label": "bumi", "kata": {"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ"}},
+          {"label": "matahari", "kata": {"lokasi": "55:5:1", "teks": "ٱلشَّمْسُ", "dari": ["syams"]}}
+        ]
+      }
+    },
+    {
+      "judul": "Ada ة, tetapi mudzakkar",
+      "isi": "Khalifah di ayat ini adalah Nabi Adam. Karena yang dimaksud laki-laki, katanya {mudzakkar|mudzakkar} walaupun berakhiran ة. Kata seperti ini sedikit.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "Muannats: pohon", "kata": {"lokasi": "24:35:19", "teks": "شَجَرَةٍ", "bagian": ["شَجَرَ", "ةٍ"], "tandai": [1], "dari": ["syajarah"]}},
+          {"label": "Mudzakkar: khalifah", "kata": {"lokasi": "2:30:9", "teks": "خَلِيفَةً", "bagian": ["خَلِيفَ", "ةً"], "tandai": [1], "dari": ["khalifah"]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang muannats?",
+    "syarat": "isim=muannats",
+    "benar": "{kunci} muannats.",
+    "salah": "{pilihan} tidak ada tanda muannatsnya, jadi mudzakkar.",
+    "lulus": "Kamu bisa membedakan mudzakkar dan muannats. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [{"lokasi": "68:37:3", "teks": "كِتَـٰبٌ"}, {"lokasi": "28:20:2", "teks": "رَجُلٌ"}, {"lokasi": "24:35:19", "teks": "شَجَرَةٍ"}, {"lokasi": "68:1:2", "teks": "وَٱلْقَلَمِ"}],
+        "jawab": 2,
+        "alasan": "Di akhirnya ada ة."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [{"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ"}, {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ"}, {"lokasi": "24:35:9", "teks": "مِصْبَاحٌ"}, {"lokasi": "2:2:2", "teks": "ٱلْكِتَـٰبُ"}],
+        "jawab": 0,
+        "alasan": "Artinya bumi, dan kata ini dihafal."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "2:30:9", "teks": "خَلِيفَةً", "alasan": "خَلِيفَةً dipakai untuk Nabi Adam, jadi mudzakkar."},
+          {"lokasi": "28:20:2", "teks": "رَجُلٌ"},
+          {"lokasi": "68:37:3", "teks": "كِتَـٰبٌ"},
+          {"lokasi": "88:10:2", "teks": "جَنَّةٍ"}
+        ],
+        "jawab": 3,
+        "alasan": "Di akhirnya ada ة."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [{"lokasi": "68:1:2", "teks": "وَٱلْقَلَمِ"}, {"lokasi": "101:11:1", "teks": "نَارٌ"}, {"lokasi": "55:2:2", "teks": "ٱلْقُرْءَانَ"}, {"lokasi": "28:20:2", "teks": "رَجُلٌ"}],
+        "jawab": 1,
+        "alasan": "Artinya api, dan kata ini dihafal."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "68:37:3", "teks": "كِتَـٰبٌ"},
+          {"lokasi": "90:9:1", "teks": "وَلِسَانًا"},
+          {"lokasi": "55:5:1", "teks": "ٱلشَّمْسُ"},
+          {"lokasi": "2:30:9", "teks": "خَلِيفَةً", "alasan": "خَلِيفَةً dipakai untuk Nabi Adam, jadi mudzakkar."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya matahari, dan kata ini dihafal."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Mudzakkar dan muannats",
+    "baris": [
+      {"kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ", "dari": ["rajul"]}, "teks": "Mudzakkar, berarti seorang laki-laki"},
+      {"kata": {"lokasi": "24:35:19", "teks": "شَجَرَةٍ", "bagian": ["شَجَرَ", "ةٍ"], "tandai": [1], "dari": ["syajarah"]}, "teks": "Muannats, karena ada ة"},
+      {"kata": {"lokasi": "3:36:17", "teks": "مَرْيَمَ"}, "teks": "Muannats, karena nama perempuan"},
+      {"kata": {"lokasi": "101:11:1", "teks": "نَارٌ", "dari": ["nar"]}, "teks": "Muannats tanpa tanda, dihafal"}
+    ],
+    "isi": "Lihat akhir katanya. Kalau ada ة, umumnya {muannats|muannats}. Kalau tidak ada, umumnya {mudzakkar|mudzakkar}, kecuali yang dihafal seperti api, bumi, dan matahari.",
+    "selain": {"kata": {"lokasi": "2:30:9", "teks": "خَلِيفَةً"}, "teks": "Ada ة, tetapi mudzakkar karena untuk laki-laki."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["syams", "rajul", "syajarah", "khalifah", "nar"],
+          "kata": ["nar", "syajarah", "khalifah", "syams", "rajul"],
+          "ingat": {
+            "nar": "Muannats, walaupun tidak ada ة.",
+            "syajarah": "Muannats, karena ada ة di akhirnya.",
+            "khalifah": "Bunyinya sama dengan kata khalifah di bahasa Indonesia.",
+            "syams": "Muannats, walaupun tidak ada ة.",
+            "rajul": "Mudzakkar, karena memang laki-laki."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru yang muannats",
+      "syarat": ["isim=muannats"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "88:10", "kata": ["فِى", "جَنَّةٍ", "عَالِيَةٍ"]}],
+          "petunjuk": "Ketuk isim yang muannats. Ada dua.",
+          "jawab": ["88:10:2", "88:10:3"],
+          "umpan": {
+            "88:10:1": "Kata ini berarti di. Itu kata depan, bukan isim.",
+            "88:10:2": "Benar, kata ini berarti surga, dan ada ة di akhirnya. Cari lagi.",
+            "88:10:3": "Benar, ini kata sifat, artinya tinggi. Di akhirnya ada ة. Cari lagi."
+          },
+          "alasan": "Surga muannats. Kata sifatnya ikut memakai ة.",
+          "arti": {"ayat": "88:10", "teks": "dalam surga yang tinggi,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "99:2", "kata": ["وَأَخْرَجَتِ", "ٱلْأَرْضُ", "أَثْقَالَهَا"]}],
+          "petunjuk": "Ketuk isim yang muannats. Ada satu.",
+          "jawab": ["99:2:2"],
+          "umpan": {
+            "99:2:1": "Kata ini berarti dan telah mengeluarkan. Itu kata kerja, bukan isim.",
+            "99:2:2": "Benar, kata ini berarti bumi.",
+            "99:2:3": "Kata ini berarti beban-bebannya. Isim ini mudzakkar."
+          },
+          "alasan": "Bumi muannats, walaupun tidak ada ة di akhirnya.",
+          "arti": {"ayat": "99:2", "teks": "dan bumi telah mengeluarkan beban-beban berat (yang dikandung)nya,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "111:4", "kata": ["وَٱمْرَأَتُهُۥ", "حَمَّالَةَ", "ٱلْحَطَبِ"]}],
+          "petunjuk": "Ketuk isim yang muannats. Ada dua.",
+          "jawab": ["111:4:1", "111:4:2"],
+          "umpan": {
+            "111:4:1": "Benar, kata ini berarti dan istrinya, jadi memang perempuan. Cari lagi.",
+            "111:4:2": "Benar, kata ini berarti pembawa, dan ada ة di akhirnya. Cari lagi.",
+            "111:4:3": "Kata ini berarti kayu bakar. Tidak ada ة-nya, jadi mudzakkar."
+          },
+          "alasan": "Yang satu memang perempuan, dan yang satu lagi ada ة-nya.",
+          "arti": {"ayat": "111:4", "teks": "Dan (begitu pula) istrinya, pembawa kayu bakar."}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "101:11", "kata": ["نَارٌ", "حَامِيَةٌۢ"]},
+        {"lokasi": "55:5:1-2", "kata": ["ٱلشَّمْسُ", "وَٱلْقَمَرُ"]},
+        {"lokasi": "28:20:1-2", "kata": ["وَجَآءَ", "رَجُلٌ"]},
+        {"lokasi": "2:35:14-15", "kata": ["هَـٰذِهِ", "ٱلشَّجَرَةَ"]},
+        {"lokasi": "2:30:7-9", "kata": ["فِى", "ٱلْأَرْضِ", "خَلِيفَةً ۖ"]}
+      ],
+      "soal": [
+        {"id": "ayat-1", "nyala": "101:11:1", "pilihan": ["ard", "nar", "syams", "syajarah"], "jawab": 1, "alasan": "Kata ini muannats, walaupun tidak ada ة."},
+        {"id": "ayat-2", "nyala": "55:5:1", "pilihan": ["syams", "nar", "ard", "misbah"], "jawab": 0, "alasan": "Kata ini muannats, walaupun tidak ada ة."},
+        {
+          "id": "ayat-3",
+          "nyala": "28:20:2",
+          "pilihan": ["khalifah", "rasul", {"teks": "seorang laki-laki", "dari": ["rajul"], "kutipan": "seorang laki-laki"}, {"teks": "seorang khalifah", "dari": ["khalifah"]}],
+          "jawab": 2,
+          "alasan": "Bertanwin, jadi belum jelas laki-laki yang mana."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "2:35:15",
+          "pilihan": ["ard", "nar", {"teks": "sebuah pohon", "dari": ["syajarah"]}, {"teks": "pohon itu", "dari": ["syajarah"], "kutipan": "pohon ini"}],
+          "jawab": 3,
+          "alasan": "Diawali ال, jadi sudah jelas pohon yang mana. Kata sebelumnya berarti ini."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "2:30:9",
+          "pilihan": [
+            {"teks": "seorang khalifah", "dari": ["khalifah"], "kutipan": "seorang khalifah"},
+            {"teks": "khalifah itu", "dari": ["khalifah"]},
+            {"teks": "seorang rasul", "dari": ["rasul"]},
+            {"teks": "rasul itu", "dari": ["rasul"]}
+          ],
+          "jawab": 0,
+          "alasan": "Bertanwin, jadi nakirah. Kata ini mudzakkar walaupun berakhiran ة."
+        }
+      ]
+    }
+  ]
+}

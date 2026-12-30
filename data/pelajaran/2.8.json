@@ -1,0 +1,339 @@
+{
+  "format": 1,
+  "id": "2.8",
+  "judul": "Jamak taksir",
+  "sebutan": "jamak taksir",
+  "gambaran": "Pada jamak taksir, bentuk satunya berubah dari dalam. Karena itu hafalkan satu dan banyaknya bersamaan.",
+  "poin": ["Arti jamak taksir", "Apa saja yang berubah", "Beda dengan jamak salim"],
+  "warna": "isim",
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Jamak taksir",
+          "kata": {"lokasi": "98:3:2", "teks": "كُتُبٌ"},
+          "arti": "Isim untuk tiga atau lebih, yang bentuk satunya berubah.",
+          "isi": "Sebuah kitab dibaca kitab. Kalau banyak, tidak ditambah akhiran, tetapi berubah menjadi kutub."
+        }
+      ],
+      "catatan": "Karena jamak seperti ini banyak di al-Quran, dan harus dihafal bersama bentuk satunya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Kenali dari bentuk satunya",
+          "baris": [
+            {"teks": "Bagian dalamnya berubah", "ket": "Kitab, menjadi kitab-kitab", "kata": {"lokasi": "98:3:2", "teks": "كُتُبٌ"}},
+            {"teks": "Huruf akarnya masih ada", "ket": "Hati, menjadi hati mereka semua", "kata": {"lokasi": "2:10:2", "teks": "قُلُوبِهِم"}},
+            {"teks": "Dihafal berpasangan", "ket": "Laki-laki, menjadi beberapa laki-laki", "kata": {"lokasi": "24:37:1", "teks": "رِجَالٌ"}}
+          ]
+        }
+      ],
+      "awas": "akhiran -at belum tentu {jamaksalim|jamak salim}. Pada أَمْوَٰتٌ, yang mati, huruf ت sudah ada di bentuk satunya, مَيِّتٌ."
+    },
+    "dalam": {
+      "judul": "Apa saja yang berubah?",
+      "isi": "Taksir artinya memecah. Bentuk satunya “dipecah”, lalu disusun lagi menjadi bentuk banyak.",
+      "baris": [
+        {"teks": "Hurufnya bertambah", "ket": "رَجُلٌ menjadi رِجَالٌ, laki-laki", "kata": {"lokasi": "24:37:1", "teks": "رِجَالٌ"}},
+        {"teks": "Hurufnya berkurang", "ket": "كِتَـٰبٌ menjadi كُتُبٌ, kitab", "kata": {"lokasi": "98:3:2", "teks": "كُتُبٌ"}},
+        {"teks": "Cuma harakatnya", "ket": "سَقْفًا menjadi سُقُفًا, atap", "kata": {"lokasi": "43:33:12", "teks": "سُقُفًا"}}
+      ],
+      "rujukan": "at-Tuhfah as-Saniyyah, bab tanda i'rab"
+    },
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari yang berubah",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu jamak taksir.",
+          "ajak": "Cari yang artinya banyak, lalu lihat bentuknya.",
+          "ubin": [
+            {"kata": {"lokasi": "98:3:2", "teks": "كُتُبٌ"}, "teks": "kitab-kitab"},
+            {"kata": {"lokasi": "68:37:3", "teks": "كِتَـٰبٌ"}, "teks": "sebuah kitab"},
+            {"kata": {"lokasi": "24:37:1", "teks": "رِجَالٌ"}, "teks": "beberapa laki-laki"},
+            {"kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ"}, "teks": "seorang laki-laki"},
+            {"kata": {"lokasi": "101:5:2", "teks": "ٱلْجِبَالُ"}, "teks": "banyak gunung"},
+            {"kata": {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ"}, "teks": "orang-orang kafir"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Kata itu untuk satu, atau hanya ditambah akhiran. Cari yang banyak dan berubah dari dalam.",
+          "nama": "Jamak taksir",
+          "isi": "Benar. Artinya banyak, dan bentuk satunya berubah dari dalam."
+        },
+        {
+          "minta": "Sekarang tunjukkan jamak dari hati, qalb.",
+          "ajak": "Cari huruf ق, ل, dan ب.",
+          "ubin": [
+            {"kata": {"lokasi": "98:3:2", "teks": "كُتُبٌ"}},
+            {"kata": {"lokasi": "2:10:2", "teks": "قُلُوبِهِم"}},
+            {"kata": {"lokasi": "24:37:1", "teks": "رِجَالٌ"}},
+            {"kata": {"lokasi": "101:5:2", "teks": "ٱلْجِبَالُ"}}
+          ],
+          "benar": [1],
+          "salah": "Huruf akarnya bukan ق, ل, dan ب. Coba cari lagi.",
+          "nama": "Hati mereka",
+          "kata": {"lokasi": "2:10:2", "teks": "قُلُوبِهِم"},
+          "isi": "Benar. Huruf ق, ل, dan ب masih ada. Akhiran -him artinya mereka."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Berubah dari dalam",
+      "isi": "Tidak ada akhiran yang ditambahkan. Kitab menjadi kutub: alifnya hilang dan harakatnya berganti. Inilah {jamaktaksir|jamak taksir}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [{"label": "sebuah kitab", "kata": {"lokasi": "68:37:3", "teks": "كِتَـٰبٌ"}}, {"label": "kitab-kitab", "kata": {"lokasi": "98:3:2", "teks": "كُتُبٌ", "dari": ["kutub"]}}]
+      }
+    },
+    {
+      "judul": "Hafalkan berpasangan",
+      "isi": "Tidak ada satu pola untuk semuanya. Ada yang ditambah alif di depan, ada yang di tengah. Jadi hafalkan satu dan banyaknya sekaligus.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "amal-amal mereka", "kata": {"lokasi": "99:6:6", "teks": "أَعْمَـٰلَهُمْ"}},
+          {"label": "gunung-gunung", "kata": {"lokasi": "101:5:2", "teks": "ٱلْجِبَالُ", "dari": ["jibal"]}},
+          {"label": "beberapa laki-laki", "kata": {"lokasi": "24:37:1", "teks": "رِجَالٌ"}}
+        ]
+      }
+    },
+    {
+      "judul": "Bedakan dari jamak salim",
+      "isi": "Pada {jamaksalim|jamak salim}, bentuk satunya masih bisa dibaca utuh sebelum akhirannya. Pada {jamaktaksir|jamak taksir}, bentuk satunya sudah berubah.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "Salim: orang-orang kafir", "kata": {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ", "bagian": ["ٱلْكَـٰفِرُ", "ونَ"], "tandai": [1]}},
+          {"label": "Taksir: kitab-kitab", "kata": {"lokasi": "98:3:2", "teks": "كُتُبٌ", "dari": ["kutub"]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang jamak taksir?",
+    "rujukan": "data/olahan: kuncinya jumlah=banyak, dan susunan hurufnya berbeda dari bentuk tunggal di kolom lema potongan.tsv. Pengecohnya tunggal, jumlah=dua, atau jamak salim",
+    "benar": "{kunci} jamak taksir.",
+    "salah": "{pilihan} untuk satu.",
+    "lulus": "Kamu mengenali semua hitungan isim: satu, dua, dan banyak. Lihat ringkasannya.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "68:37:3", "teks": "كِتَـٰبٌ"},
+          {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ", "alasan": "ٱلْكَـٰفِرُونَ jamak salim, hanya ditambah akhiran."},
+          {"lokasi": "28:20:2", "teks": "رَجُلٌ"},
+          {"lokasi": "98:3:2", "teks": "كُتُبٌ"}
+        ],
+        "jawab": 3,
+        "alasan": "Bentuk satunya كِتَـٰبٌ."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "alasan": "رَجُلَانِ untuk dua."},
+          {"lokasi": "101:5:2", "teks": "ٱلْجِبَالُ"},
+          {"lokasi": "24:35:19", "teks": "شَجَرَةٍ"},
+          {"lokasi": "42:22:15", "teks": "ٱلْجَنَّاتِ", "alasan": "ٱلْجَنَّاتِ jamak salim, berakhiran -at."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya gunung-gunung, satunya jabal."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "24:37:1", "teks": "رِجَالٌ"},
+          {"lokasi": "28:20:2", "teks": "رَجُلٌ"},
+          {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ", "alasan": "ٱلْمُؤْمِنُونَ jamak salim, hanya ditambah akhiran."},
+          {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ", "alasan": "عَيْنَيْنِ untuk dua."}
+        ],
+        "jawab": 0,
+        "alasan": "Bentuk satunya رَجُلٌ."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"},
+          {"lokasi": "1:7:9", "teks": "ٱلضَّآلِّينَ", "alasan": "ٱلضَّآلِّينَ jamak salim, hanya ditambah akhiran."},
+          {"lokasi": "99:6:6", "teks": "أَعْمَـٰلَهُمْ"},
+          {"lokasi": "50:37:8", "teks": "قَلْبٌ"}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya amal-amal mereka."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "50:37:8", "teks": "قَلْبٌ"},
+          {"lokasi": "2:10:2", "teks": "قُلُوبِهِم"},
+          {"lokasi": "90:9:2", "teks": "وَشَفَتَيْنِ", "alasan": "وَشَفَتَيْنِ untuk dua."},
+          {"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ", "alasan": "ٱلصَّـٰلِحَـٰتِ jamak salim, berakhiran -at."}
+        ],
+        "jawab": 1,
+        "alasan": "Bentuk satunya قَلْبٌ."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Satu, dua, dan banyak",
+    "baris": [
+      {"kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ"}, "teks": "Mufrad, untuk satu"},
+      {"kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "bagian": ["رَجُلَ", "انِ"], "tandai": [1]}, "teks": "Mutsanna, berakhiran -ani atau -aini"},
+      {"kata": {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ", "bagian": ["ٱلْكَـٰفِرُ", "ونَ"], "tandai": [1]}, "teks": "Jamak salim, bentuk satunya utuh"},
+      {"kata": {"lokasi": "98:3:2", "teks": "كُتُبٌ", "dari": ["kutub"]}, "teks": "Jamak taksir, bentuk satunya berubah"}
+    ],
+    "isi": "Cari bentuk satunya. Kalau masih utuh dan ada akhiran, itu {mutsanna|mutsanna} atau {jamaksalim|jamak salim}. Kalau berubah, itu {jamaktaksir|jamak taksir}.",
+    "selain": {"kata": {"lokasi": "55:2:2", "teks": "ٱلْقُرْءَانَ"}, "teks": "Berakhiran -an, tetapi cuma satu."},
+    "nanti": "Kapan memakai -ani atau -aini, dan -una atau -ina, bergantung pada {irab|i'rab}. Itu dipelajari di Tahap 5."
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["muminun", "ayn", "kutub", "jannah", "lisan"],
+          "kata": ["kutub", "lisan", "muminun", "jannah", "ayn"],
+          "ingat": {
+            "kutub": "Jamak taksir dari kitab.",
+            "lisan": "Bunyinya sama dengan kata lisan. Di al-Balad ayat 9 disebut sebelum dua bibir.",
+            "muminun": "Jamak salim, karena hanya ditambah -una.",
+            "jannah": "Muannats, karena ada ة di akhirnya.",
+            "ayn": "Untuk dua mata, tambahkan akhiran -aini."
+          }
+        },
+        {
+          "id": "pasang-2",
+          "arti": ["jibal", "kafirun", "amal", "awlad", "shalihat"],
+          "kata": ["awlad", "jibal", "shalihat", "amal", "kafirun"],
+          "ingat": {
+            "awlad": "Jamak taksir, untuk tiga anak atau lebih.",
+            "jibal": "Jamak taksir. Satu gunung disebut jabal.",
+            "shalihat": "Jamak salim, karena berakhiran -at.",
+            "amal": "Mufrad. Jamak taksirnya a'mal.",
+            "kafirun": "Jamak salim, karena hanya ditambah -una."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru yang untuk dua",
+      "syarat": ["isim=mutsanna"],
+      "soal": [
+        {
+          "id": "buru-dua-1",
+          "ayat": [{"lokasi": "90:8", "kata": ["أَلَمْ", "نَجْعَل", "لَّهُۥ", "عَيْنَيْنِ"]}, {"lokasi": "90:9", "kata": ["وَلِسَانًا", "وَشَفَتَيْنِ"]}],
+          "petunjuk": "Ketuk isim untuk dua. Ada dua kata.",
+          "jawab": ["90:8:4", "90:9:2"],
+          "umpan": {
+            "90:8:1": "Kata ini berarti bukankah. Itu bukan isim.",
+            "90:8:2": "Kata ini berarti Kami menjadikan. Itu kata kerja.",
+            "90:8:3": "Kata ini berarti untuknya, yaitu untuk satu orang.",
+            "90:8:4": "Benar, kata ini berarti dua mata. Cari lagi.",
+            "90:9:1": "Kata ini berarti dan lidah. Lidahnya cuma satu.",
+            "90:9:2": "Benar, kata ini berarti dan dua bibir. Cari lagi."
+          },
+          "alasan": "Dua mata dan dua bibir berakhiran -aini. Lidah hanya satu."
+        },
+        {
+          "id": "buru-dua-2",
+          "ayat": [{"lokasi": "55:66", "kata": ["فِيهِمَا", "عَيْنَانِ", "نَضَّاخَتَانِ"]}],
+          "petunjuk": "Ketuk isim untuk dua. Ada dua kata.",
+          "jawab": ["55:66:2", "55:66:3"],
+          "umpan": {
+            "55:66:1": "Kata ini berarti di dalam keduanya. Itu kata depan yang ditempeli kata ganti.",
+            "55:66:2": "Benar, kata ini berarti dua mata air. Cari lagi.",
+            "55:66:3": "Benar, ini kata sifat, artinya yang memancar. Cari lagi."
+          },
+          "alasan": "Mata airnya dua, jadi kata sifatnya juga berakhiran -ani.",
+          "arti": {"ayat": "55:66", "teks": "Di dalam kedua surga itu ada dua mata air yang memancar."}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru yang untuk banyak",
+      "syarat": ["isim=jamak"],
+      "soal": [
+        {
+          "id": "buru-banyak-1",
+          "ayat": [{"lokasi": "15:45", "kata": ["إِنَّ", "ٱلْمُتَّقِينَ", "فِى", "جَنَّـٰتٍ", "وَعُيُونٍ"]}],
+          "petunjuk": "Ketuk isim jamak, salim atau taksir. Ada tiga.",
+          "jawab": ["15:45:2", "15:45:4", "15:45:5"],
+          "umpan": {
+            "15:45:1": "Kata ini berarti sesungguhnya. Itu bukan isim.",
+            "15:45:2": "Benar, artinya orang-orang yang bertakwa, berakhiran -ina. Cari lagi.",
+            "15:45:3": "Kata ini berarti di. Itu kata depan.",
+            "15:45:4": "Benar, artinya surga-surga, berakhiran -at. Cari lagi.",
+            "15:45:5": "Benar, artinya dan mata air-mata air. Bentuk satunya berubah. Cari lagi."
+          },
+          "alasan": "Dua yang pertama jamak salim, dan yang terakhir jamak taksir."
+        },
+        {
+          "id": "buru-banyak-2",
+          "ayat": [{"lokasi": "78:7", "kata": ["وَٱلْجِبَالَ", "أَوْتَادًا"]}],
+          "petunjuk": "Ketuk isim jamak. Ada dua.",
+          "jawab": ["78:7:1", "78:7:2"],
+          "umpan": {"78:7:1": "Benar, artinya dan gunung-gunung. Cari lagi.", "78:7:2": "Benar, artinya pasak-pasak. Cari lagi."},
+          "alasan": "Keduanya jamak taksir, karena bentuk satunya berubah.",
+          "arti": {"ayat": "78:7", "teks": "dan gunung-gunung sebagai pasak?,"}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "98:3", "kata": ["فِيهَا", "كُتُبٌ", "قَيِّمَةٌ"]},
+        {"lokasi": "90:8", "kata": ["أَلَمْ", "نَجْعَل", "لَّهُۥ", "عَيْنَيْنِ"]},
+        {"lokasi": "5:23:1-2", "kata": ["قَالَ", "رَجُلَانِ"]},
+        {"lokasi": "101:5:1-2", "kata": ["وَتَكُونُ", "ٱلْجِبَالُ"]},
+        {"lokasi": "109:1", "kata": ["قُلْ", "يَـٰٓأَيُّهَا", "ٱلْكَـٰفِرُونَ"]},
+        {"lokasi": "98:7:1-5", "kata": ["إِنَّ", "ٱلَّذِينَ", "ءَامَنُوا۟", "وَعَمِلُوا۟", "ٱلصَّـٰلِحَـٰتِ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "98:3:2",
+          "pilihan": [{"teks": "sebuah kitab", "dari": ["kitab"]}, {"teks": "dua kitab", "dari": ["kitab"]}, "kutub", "jibal"],
+          "jawab": 2,
+          "alasan": "Ini jamak taksir dari kitab."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "90:8:4",
+          "pilihan": [{"teks": "dua mata", "dari": ["ayn"], "kutipan": "dua buah mata"}, {"teks": "satu mata", "dari": ["ayn"]}, {"teks": "dua lidah", "dari": ["lisan"]}, "lisan"],
+          "jawab": 0,
+          "alasan": "Berakhiran -aini, jadi mutsanna."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "5:23:2",
+          "pilihan": [
+            {"teks": "seorang laki-laki", "dari": ["rajul"]},
+            {"teks": "dua orang kafir", "dari": ["kafirun"]},
+            {"teks": "beberapa laki-laki", "dari": ["rajul"]},
+            {"teks": "dua orang laki-laki", "dari": ["rajul"], "kutipan": "dua orang"}
+          ],
+          "jawab": 3,
+          "alasan": "Berakhiran -ani, jadi mutsanna."
+        },
+        {"id": "ayat-4", "nyala": "101:5:2", "pilihan": ["kutub", "jibal", "ard", {"teks": "dua gunung", "dari": ["jibal"]}], "jawab": 1, "alasan": "Ini jamak taksir. Satu gunung disebut jabal."},
+        {
+          "id": "ayat-5",
+          "nyala": "109:1:3",
+          "pilihan": ["muminun", {"teks": "dua orang kafir", "dari": ["kafirun"]}, "kafirun", {"teks": "seorang kafir", "dari": ["kafirun"]}],
+          "jawab": 2,
+          "alasan": "Berakhiran -una, jadi jamak salim."
+        },
+        {"id": "ayat-6", "nyala": "98:7:5", "pilihan": ["shalihat", "awlad", "muminun", "jannah"], "jawab": 0, "alasan": "Berakhiran -at, jadi jamak salim."}
+      ]
+    }
+  ]
+}

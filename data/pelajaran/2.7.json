@@ -1,0 +1,188 @@
+{
+  "format": 1,
+  "id": "2.7",
+  "judul": "Jamak salim",
+  "sebutan": "jamak salim",
+  "gambaran": "Jamak adalah isim untuk tiga atau lebih. Pada jamak salim, bentuk satunya tetap utuh dan hanya ditambah akhiran.",
+  "poin": ["Arti jamak salim", "Akhiran untuk laki-laki", "Akhiran untuk perempuan"],
+  "warna": "isim",
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Jamak salim",
+          "kata": {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ", "bagian": ["ٱلْمُؤْمِنُ", "ونَ"], "tandai": [1]},
+          "arti": "Isim untuk tiga atau lebih, yang bentuk satunya tetap utuh.",
+          "isi": "Satu orang beriman disebut mu'min. Ditambah -una di belakang, artinya jadi orang-orang beriman."
+        }
+      ],
+      "catatan": "Karena polanya tetap. Dengan menghafal tiga akhiran, kamu bisa mengenali banyak kata."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Untuk laki-laki",
+          "baris": [
+            {"teks": "Akhirannya -una", "ket": "Orang-orang kafir", "kata": {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ", "bagian": ["ٱلْكَـٰفِرُ", "ونَ"], "tandai": [1]}},
+            {"teks": "Atau akhirannya -ina", "ket": "Orang-orang yang sesat", "kata": {"lokasi": "1:7:9", "teks": "ٱلضَّآلِّينَ", "bagian": ["ٱلضَّآلِّ", "ينَ"], "tandai": [1]}}
+          ]
+        },
+        {
+          "judul": "Untuk perempuan",
+          "baris": [{"teks": "Akhirannya -at", "ket": "Artinya surga, lebih dari satu", "kata": {"lokasi": "42:22:15", "teks": "ٱلْجَنَّاتِ", "bagian": ["ٱلْجَنَّ", "اتِ"], "tandai": [1]}}]
+        }
+      ],
+      "awas": "-aini untuk dua, -ina untuk banyak. ٱلْمِسْكِينِ artinya orang miskin dan cuma satu, karena -in bagian dari katanya."
+    },
+    "dalam": {
+      "judul": "Kenapa disebut salim?",
+      "isi": "Salim artinya selamat. Bentuk satunya “selamat”: tidak ada huruf yang berubah di dalamnya, hanya ditambah akhiran.",
+      "baris": [
+        {"teks": "Jamak mudzakkar salim", "ket": "Akhirannya -una atau -ina", "kata": {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ", "bagian": ["ٱلْمُؤْمِنُ", "ونَ"], "tandai": [1]}},
+        {"teks": "Jamak muannats salim", "ket": "ة dibuang, lalu ditambah -at", "kata": {"lokasi": "42:22:15", "teks": "ٱلْجَنَّاتِ", "bagian": ["ٱلْجَنَّ", "اتِ"], "tandai": [1]}},
+        {"teks": "Jamak yang bentuknya berubah", "ket": "Pelajaran 2.8"},
+        {"teks": "Kapan -una, kapan -ina", "ket": "Pelajaran 5.7"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab tanda i'rab. an-Nahw al-Wadhih"
+    },
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari yang banyak",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu jamak salim.",
+          "ajak": "Cari akhiran -una, -ina, atau -at.",
+          "ubin": [
+            {"kata": {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ"}},
+            {"kata": {"lokasi": "107:3:5", "teks": "ٱلْمِسْكِينِ"}},
+            {"kata": {"lokasi": "42:22:15", "teks": "ٱلْجَنَّاتِ"}},
+            {"kata": {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ"}},
+            {"kata": {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ"}},
+            {"kata": {"lokasi": "55:2:2", "teks": "ٱلْقُرْءَانَ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Kata itu untuk satu atau dua. Cari akhiran -una, -ina, atau -at setelah bentuk satunya.",
+          "nama": "Jamak salim",
+          "isi": "Benar. Bentuk satunya utuh, lalu ditambah akhiran untuk banyak."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang untuk perempuan.",
+          "ajak": "Akhirannya berbeda dari yang lain.",
+          "ubin": [
+            {"kata": {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ"}},
+            {"kata": {"lokasi": "1:7:9", "teks": "ٱلضَّآلِّينَ"}},
+            {"kata": {"lokasi": "42:22:15", "teks": "ٱلْجَنَّاتِ"}},
+            {"kata": {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ"}}
+          ],
+          "benar": [2],
+          "salah": "Akhiran itu untuk laki-laki. Cari yang berakhiran -at.",
+          "nama": "Untuk perempuan",
+          "kata": {"lokasi": "42:22:15", "teks": "ٱلْجَنَّاتِ", "bagian": ["ٱلْجَنَّ", "اتِ"], "tandai": [1]},
+          "isi": "Benar. Akhirannya -at. Bentuk satunya jannah, dan ة-nya dibuang dulu."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Laki-laki: tambah -una atau -ina",
+      "isi": "Kata pertama berarti orang beriman, satu orang. Kata kedua berarti orang-orang beriman. Bentuk satunya utuh, jadi disebut {jamaksalim|jamak salim}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "satu orang beriman", "kata": {"lokasi": "4:124:10", "teks": "مُؤْمِنٌ"}},
+          {"label": "orang-orang beriman", "kata": {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ", "bagian": ["ٱلْمُؤْمِنُ", "ونَ"], "tandai": [1], "dari": ["muminun"]}}
+        ]
+      }
+    },
+    {
+      "judul": "Perempuan: tambah -at",
+      "isi": "Surga {muannats|muannats} karena ada ة. Untuk banyak, ة dibuang, lalu ditambah -at. Bentuk ini juga {jamaksalim|jamak salim}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "sebuah surga", "kata": {"lokasi": "88:10:2", "teks": "جَنَّةٍ", "bagian": ["جَنَّ", "ةٍ"], "tandai": [1], "dari": ["jannah"]}},
+          {"label": "surga-surga", "kata": {"lokasi": "42:22:15", "teks": "ٱلْجَنَّاتِ", "bagian": ["ٱلْجَنَّ", "اتِ"], "tandai": [1]}}
+        ]
+      }
+    },
+    {
+      "judul": "Awas -aini dan -in",
+      "isi": "Yang pertama banyak. Yang kedua dua, karena berakhiran -aini. Yang ketiga satu: tanpa -in, sisanya bukan kata yang utuh.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "orang-orang yang sesat", "kata": {"lokasi": "1:7:9", "teks": "ٱلضَّآلِّينَ", "bagian": ["ٱلضَّآلِّ", "ينَ"], "tandai": [1]}},
+          {"label": "dua mata", "kata": {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ", "bagian": ["عَيْنَ", "يْنِ"], "tandai": [1]}},
+          {"label": "orang miskin", "kata": {"lokasi": "107:3:5", "teks": "ٱلْمِسْكِينِ"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang jamak salim?",
+    "rujukan": "data/olahan: kuncinya jumlah=banyak, dan akhirannya terpisah dari bentuk tunggal di kolom lema potongan.tsv. Pengecohnya jumlah=satu, jumlah=dua, atau sama dengan lemanya",
+    "benar": "{kunci} jamak salim.",
+    "salah": "{pilihan} untuk satu.",
+    "lulus": "Kamu bisa mengenali jamak salim. Berikutnya, jamak yang bentuknya berubah.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ"},
+          {"lokasi": "28:20:2", "teks": "رَجُلٌ"},
+          {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ", "alasan": "عَيْنَيْنِ untuk dua, karena berakhiran -aini."},
+          {"lokasi": "107:3:5", "teks": "ٱلْمِسْكِينِ"}
+        ],
+        "jawab": 0,
+        "alasan": "Akhirannya -una, artinya orang-orang kafir."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "55:2:2", "teks": "ٱلْقُرْءَانَ"},
+          {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "alasan": "رَجُلَانِ untuk dua, karena berakhiran -ani."},
+          {"lokasi": "42:22:15", "teks": "ٱلْجَنَّاتِ"},
+          {"lokasi": "88:10:2", "teks": "جَنَّةٍ"}
+        ],
+        "jawab": 2,
+        "alasan": "Akhirannya -at."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "107:3:5", "teks": "ٱلْمِسْكِينِ", "alasan": "ٱلْمِسْكِينِ untuk satu, karena -in bagian dari katanya."},
+          {"lokasi": "90:10:2", "teks": "ٱلنَّجْدَيْنِ", "alasan": "ٱلنَّجْدَيْنِ untuk dua, karena berakhiran -aini."},
+          {"lokasi": "68:37:3", "teks": "كِتَـٰبٌ"},
+          {"lokasi": "1:7:9", "teks": "ٱلضَّآلِّينَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Akhirannya -ina."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"},
+          {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ"},
+          {"lokasi": "90:9:2", "teks": "وَشَفَتَيْنِ", "alasan": "وَشَفَتَيْنِ untuk dua, karena berakhiran -aini."},
+          {"lokasi": "24:35:19", "teks": "شَجَرَةٍ"}
+        ],
+        "jawab": 1,
+        "alasan": "Akhirannya -una, artinya orang-orang beriman."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "1:4:3", "teks": "ٱلدِّينِ"},
+          {"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ"},
+          {"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ"},
+          {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "alasan": "رَجُلَانِ untuk dua, karena berakhiran -ani."}
+        ],
+        "jawab": 2,
+        "alasan": "Akhirannya -at."
+      }
+    ]
+  },
+  "latihan": []
+}

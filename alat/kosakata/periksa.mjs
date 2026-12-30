@@ -30,7 +30,9 @@ export function memuatKata(teks, ar) {
   const huruf = rapikanArab(ar).match(/\P{M}\p{M}*/gu) ?? [];
   if (huruf.length > 1) huruf.push(huruf.pop().replace(/\p{M}/gu, ''));
   const [awal = '', ...sisa] = huruf;
-  return new RegExp(`${awal}\u0651?${sisa.join('')}`, 'u').test(rapikanArab(teks));
+  // Tasydid ditulis sebelum alif kecil, seperti di ٱلصَّٰلِحَٰت.
+  const bertasydid = awal.replace(/\u0670?$/, (alif) => `\u0651?${alif}`);
+  return new RegExp(`${bertasydid}${sisa.join('')}`, 'u').test(rapikanArab(teks));
 }
 
 // Menyamakan ejaan: "Tuhan-ku" dan "Tuhanku", "Firʻawn" dan "Fir’aun".

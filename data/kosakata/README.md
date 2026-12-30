@@ -44,7 +44,10 @@ Arti yang diganti atau dirujuk ke ayat lain, karena terjemahan ayat contohnya be
 
 ## Kata Tahap 2
 
-`tahap-2.json` berisi kata yang artinya dijelaskan di pelajaran Tahap 2 dan belum ada di Tahap 1: مِصْبَاح di 2.1, serta رَسُول dan قُرَيْش di 2.4.
+`tahap-2.json` berisi kata yang artinya dijelaskan di pelajaran Tahap 2 dan belum ada di Tahap 1: مِصْبَاح di 2.1, رَسُول dan قُرَيْش di 2.4, lalu setiap pelajaran 2.5 sampai 2.12.
+
+- Kata ganti dan kata tunjuk yang artinya sama, misalnya هُوَ dan هِىَ, tidak boleh menjadi pilihan satu sama lain di latihan. Pemeriksa pelajaran menolaknya.
+- عَيْن punya tiga arti: mata, mata air, dan sumber. Yang tampil di latihan mengikuti terjemahan ayatnya.
 
 ## Memeriksa
 
