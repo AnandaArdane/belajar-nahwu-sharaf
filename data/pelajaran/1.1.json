@@ -10,6 +10,72 @@
     "Kata mirip yang artinya berbeda"
   ],
   "warna": "netral",
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Kata serapan",
+          "kata": {"kosakata": "kitab"},
+          "arti": "Kata dari bahasa lain yang kita pakai sehari-hari.",
+          "isi": "كِتَٰب dibaca kitab. Kamu pasti sudah tahu artinya, karena kita juga bilang kitab."
+        }
+      ],
+      "catatan": "Karena banyak kata al-Quran ternyata sudah kamu kenal. Belajarnya jadi lebih ringan."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Kata serapan dari bahasa Arab",
+          "baris": [
+            {"teks": "Bunyinya mirip", "ket": "kitab tetap kitab", "kata": {"kosakata": "kitab"}},
+            {"teks": "Bunyinya berubah sedikit", "ket": "qalb menjadi kalbu", "kata": {"kosakata": "qalb"}},
+            {"teks": "Artinya masih dekat", "ket": "ilm artinya ilmu", "kata": {"kosakata": "ilm"}}
+          ]
+        }
+      ],
+      "awas": "jangan langsung percaya bunyinya. فِتْنَة mirip fitnah, tetapi di al-Quran biasanya artinya ujian."
+    },
+    "dalam": {
+      "judul": "Apa yang bisa berubah?",
+      "isi": "Kata yang pindah bahasa itu seperti orang yang pindah kota. Ada yang tetap sama, ada juga yang berubah.",
+      "baris": [
+        {"teks": "Bunyinya", "ket": "qalam menjadi kalam", "kata": {"kosakata": "qalam"}},
+        {"teks": "Tulisannya", "ket": "Huruf Arab menjadi huruf Latin", "kata": {"kosakata": "kitab"}},
+        {"teks": "Artinya", "ket": "Ujian menjadi tuduhan palsu", "kata": {"kosakata": "fitnah"}}
+      ],
+      "rujukan": "KBBI, kata kitab, kalbu, kalam, dan fitnah"
+    },
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari kata serapannya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata yang diambil dari bahasa Arab.",
+          "ajak": "Ingat kata yang sudah kamu lihat di halaman sebelumnya.",
+          "ubin": [{"teks": "kitab"}, {"teks": "batu"}, {"teks": "ilmu"}, {"teks": "rumah"}, {"teks": "kalbu"}, {"teks": "air"}],
+          "benar": [0, 2, 4],
+          "salah": "Kata itu bukan dari bahasa Arab. Cari yang mirip kata Arab di halaman sebelumnya.",
+          "nama": "Kata serapan",
+          "isi": "Benar. Kata itu diambil dari bahasa Arab, jadi disebut kata serapan."
+        },
+        {
+          "minta": "Sekarang tunjukkan asal kata kalbu.",
+          "ajak": "Kata Arabnya dibaca qalb.",
+          "ubin": [
+            {"kata": {"kosakata": "kitab"}, "teks": "kitab"},
+            {"kata": {"kosakata": "qalb"}, "teks": "qalb"},
+            {"kata": {"kosakata": "ilm"}, "teks": "ilm"},
+            {"kata": {"kosakata": "qalam"}, "teks": "qalam"}
+          ],
+          "benar": [1],
+          "salah": "Belum tepat. Cari yang bunyinya mirip kalbu, yaitu qalb.",
+          "nama": "Kalbu",
+          "kata": {"kosakata": "qalb"},
+          "isi": "Benar. قَلْب dibaca qalb. Di bahasa Indonesia menjadi kalbu, artinya hati."
+        }
+      ]
+    }
+  },
   "langkah": [
     {
       "judul": "Kata yang sudah kamu kenal",

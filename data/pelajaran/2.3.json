@@ -10,6 +10,95 @@
     "ال dan tanwin tidak bertemu"
   ],
   "warna": "isim",
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Tanwin",
+          "kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ", "bagian": ["أَحَ", "دٌ"], "tandai": [1]},
+          "arti": "Bunyi n di akhir kata yang terdengar, tetapi huruf nun-nya tidak ditulis.",
+          "isi": "Kata ini dibaca ahadun, padahal tidak ada huruf nun. Bunyi n datang dari {harakat|harakat} yang ditulis dobel."
+        }
+      ],
+      "catatan": "Karena kata yang ada {tanwin|tanwin} hampir pasti {isim|isim}, walaupun kamu belum tahu artinya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Harakat akhirnya dobel",
+          "baris": [
+            {
+              "teks": "Dhammah dobel",
+              "ket": "Dibaca -un",
+              "kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ", "bagian": ["أَحَ", "دٌ"], "tandai": [1]}
+            },
+            {
+              "teks": "Fathah dobel",
+              "ket": "Dibaca -an, sering ditambah alif",
+              "kata": {"lokasi": "73:15:11", "teks": "رَسُولًا", "bagian": ["رَسُو", "لًا"], "tandai": [1]}
+            },
+            {
+              "teks": "Kasrah dobel",
+              "ket": "Dibaca -in",
+              "kata": {"lokasi": "106:4:4", "teks": "جُوعٍ", "bagian": ["جُو", "عٍ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "kalau sudah ada ال, tidak ada {tanwin|tanwin}. Jadi kata tanpa tanwin bisa saja {isim|isim} juga."
+    },
+    "dalam": {
+      "judul": "Ada empat tanda isim",
+      "isi": "Temukan satu tanda saja, dan kamu tahu kata itu {isim|isim}. Dua tanda pertama sudah kamu kenal.",
+      "baris": [
+        {
+          "teks": "Ada ال di depannya",
+          "ket": "Pelajaran 2.2",
+          "kata": {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "bagian": ["ٱلْ", "بَيْتِ"], "tandai": [0]}
+        },
+        {
+          "teks": "Ada tanwin di akhirnya",
+          "ket": "Pelajaran ini",
+          "kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ", "bagian": ["أَحَ", "دٌ"], "tandai": [1]}
+        },
+        {"teks": "Ada {hurufjar|huruf jar} di depannya", "ket": "Misalnya “di” dan “dari”. Tahap 4"},
+        {"teks": "Akhirnya {jar|jar}", "ket": "Biasanya berbunyi i. Tahap 5"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab kalam"
+    },
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari tanwinnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata yang bertanwin.",
+          "ajak": "Lihat harakat di akhir katanya.",
+          "ubin": [
+            {"kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ"}},
+            {"kata": {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ"}},
+            {"kata": {"lokasi": "73:15:11", "teks": "رَسُولًا"}},
+            {"kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ"}},
+            {"kata": {"lokasi": "106:4:4", "teks": "جُوعٍ"}},
+            {"kata": {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"}}
+          ],
+          "syarat": "tanwin",
+          "benar": [0, 2, 4],
+          "salah": "Kata itu ada ال, jadi tidak ada tanwinnya. Cari yang harakat akhirnya dobel.",
+          "nama": "Tanwin",
+          "isi": "Benar. Harakat akhirnya dobel, jadi terdengar bunyi n."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang dibaca -in.",
+          "ajak": "Kasrah ada di bawah huruf.",
+          "benar": [4],
+          "salah": "Belum tepat. Cari yang harakat dobelnya di bawah huruf.",
+          "nama": "Kasrah dobel",
+          "kata": {"lokasi": "106:4:4", "teks": "جُوعٍ", "bagian": ["جُو", "عٍ"], "tandai": [1]},
+          "isi": "Benar. Harakat dobelnya di bawah huruf, jadi dibaca -in."
+        }
+      ]
+    }
+  },
   "langkah": [
     {
       "judul": "Tanda kedua: tanwin",

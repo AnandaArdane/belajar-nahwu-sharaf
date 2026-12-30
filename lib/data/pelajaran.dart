@@ -1,5 +1,6 @@
 import '../gaya/warna.dart';
 import 'cek_paham.dart';
+import 'teori.dart';
 
 /// Versi format berkas di `data/`. Sama dengan `FORMAT` di `alat/pelajaran/konteks.mjs`.
 const formatData = 1;
@@ -422,6 +423,7 @@ class Pelajaran {
     required this.gambaran,
     required this.poin,
     required this.warna,
+    this.teori,
     required this.langkah,
     required this.cek,
     this.kataPilihan,
@@ -442,6 +444,10 @@ class Pelajaran {
         _ => null,
       },
       warna: JenisKartu.values.byName(json['warna']),
+      teori: switch (json['teori']) {
+        final Json t => Teori.baca(t, materi, pelajaran: json['id']),
+        _ => null,
+      },
       langkah: [
         for (final l in json['langkah'])
           Langkah(
@@ -474,6 +480,9 @@ class Pelajaran {
   /// Yang akan dipelajari, satu untuk setiap [langkah].
   final List<String> poin;
   final JenisKartu warna;
+
+  /// Dibaca sebelum [langkah]. Wajib di `data/`, kosong hanya di berkas uji.
+  final Teori? teori;
   final List<Langkah> langkah;
   final CekPaham cek;
   final Ringkasan? ringkasan;

@@ -14,6 +14,10 @@
    "name": "Desain"
   },
   {
+   "id": "teori",
+   "name": "Teori sebelum contoh"
+  },
+  {
    "id": "katabaru",
    "name": "Tanda kosakata baru"
   },
@@ -1592,6 +1596,222 @@
    "title": "C. Muncul sebelum penjelasan",
    "is_interactive": true,
    "page": "katabaru"
+  },
+  "TeoriArti.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Arti",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "TeoriCiri.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Ciri-ciri",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "TeoriDalam.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Lebih dalam",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "CobaKitab.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Coba, bagian 1",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "CobaKitabBenar.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Benar",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "CobaKitabLagi.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Coba, bagian 2",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "CobaKitabLagiSalah.dc.html": {
+   "x": 2820,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Kalau keliru",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "CobaKitabSelesai.dc.html": {
+   "x": 3290,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Selesai mencoba",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "TeoriArti3.dc.html": {
+   "x": 0,
+   "y": 1300,
+   "w": 390,
+   "h": 844,
+   "title": "Arti",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "TeoriCiri3.dc.html": {
+   "x": 470,
+   "y": 1300,
+   "w": 390,
+   "h": 844,
+   "title": "Ciri-ciri",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "TeoriDalam3.dc.html": {
+   "x": 940,
+   "y": 1300,
+   "w": 390,
+   "h": 844,
+   "title": "Lebih dalam",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "CobaTanwin.dc.html": {
+   "x": 1410,
+   "y": 1300,
+   "w": 390,
+   "h": 844,
+   "title": "Coba, bagian 1",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "CobaTanwinSalah.dc.html": {
+   "x": 1880,
+   "y": 1300,
+   "w": 390,
+   "h": 844,
+   "title": "Kalau keliru",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "CobaTanwinBenar.dc.html": {
+   "x": 2350,
+   "y": 1300,
+   "w": 390,
+   "h": 844,
+   "title": "Benar",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "CobaTanwinLagi.dc.html": {
+   "x": 2820,
+   "y": 1300,
+   "w": 390,
+   "h": 844,
+   "title": "Coba, bagian 2",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "CobaTanwinSelesai.dc.html": {
+   "x": 3290,
+   "y": 1300,
+   "w": 390,
+   "h": 844,
+   "title": "Selesai mencoba",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "TeoriArtiAwal.dc.html": {
+   "x": 0,
+   "y": 2600,
+   "w": 390,
+   "h": 844,
+   "title": "Arti",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "TeoriCiriAwal.dc.html": {
+   "x": 470,
+   "y": 2600,
+   "w": 390,
+   "h": 844,
+   "title": "Ciri-ciri",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "TeoriDalamAwal.dc.html": {
+   "x": 940,
+   "y": 2600,
+   "w": 390,
+   "h": 844,
+   "title": "Lebih dalam",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "CobaKata.dc.html": {
+   "x": 1410,
+   "y": 2600,
+   "w": 390,
+   "h": 844,
+   "title": "Coba, bagian 1",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "CobaKataSalah.dc.html": {
+   "x": 1880,
+   "y": 2600,
+   "w": 390,
+   "h": 844,
+   "title": "Kalau keliru",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "CobaKataBenar.dc.html": {
+   "x": 2350,
+   "y": 2600,
+   "w": 390,
+   "h": 844,
+   "title": "Benar",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "CobaKataLagi.dc.html": {
+   "x": 2820,
+   "y": 2600,
+   "w": 390,
+   "h": 844,
+   "title": "Coba, bagian 2",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "CobaKataSelesai.dc.html": {
+   "x": 3290,
+   "y": 2600,
+   "w": 390,
+   "h": 844,
+   "title": "Selesai mencoba",
+   "is_interactive": true,
+   "page": "teori"
   }
  },
  "order": [
@@ -1765,7 +1985,31 @@
   "BaruC.dc.html",
   "BaruJelas.dc.html",
   "BaruBDaftar.dc.html",
-  "BaruCDaftar.dc.html"
+  "BaruCDaftar.dc.html",
+  "TeoriArti.dc.html",
+  "TeoriCiri.dc.html",
+  "TeoriDalam.dc.html",
+  "CobaKitab.dc.html",
+  "CobaKitabBenar.dc.html",
+  "CobaKitabLagi.dc.html",
+  "CobaKitabLagiSalah.dc.html",
+  "CobaKitabSelesai.dc.html",
+  "TeoriArti3.dc.html",
+  "TeoriCiri3.dc.html",
+  "TeoriDalam3.dc.html",
+  "CobaTanwin.dc.html",
+  "CobaTanwinSalah.dc.html",
+  "CobaTanwinBenar.dc.html",
+  "CobaTanwinLagi.dc.html",
+  "CobaTanwinSelesai.dc.html",
+  "TeoriArtiAwal.dc.html",
+  "TeoriCiriAwal.dc.html",
+  "TeoriDalamAwal.dc.html",
+  "CobaKata.dc.html",
+  "CobaKataSalah.dc.html",
+  "CobaKataBenar.dc.html",
+  "CobaKataLagi.dc.html",
+  "CobaKataSelesai.dc.html"
  ],
  "notes": {
   "t1": {
@@ -2091,6 +2335,30 @@
    "kind": "title1",
    "maxW": 1700,
    "page": "katabaru"
+  },
+  "teori0": {
+   "x": 0,
+   "y": -230,
+   "text": "2.4 Nakirah dan ma'rifah",
+   "kind": "title1",
+   "maxW": 3700,
+   "page": "teori"
+  },
+  "teori1": {
+   "x": 0,
+   "y": 1070,
+   "text": "2.3 Tanda isim: tanwin",
+   "kind": "title1",
+   "maxW": 3700,
+   "page": "teori"
+  },
+  "teori2": {
+   "x": 0,
+   "y": 2370,
+   "text": "1.5 Kata kerja",
+   "kind": "title1",
+   "maxW": 3700,
+   "page": "teori"
   }
  },
  "designSystems": []

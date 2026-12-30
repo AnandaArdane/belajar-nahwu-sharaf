@@ -1,6 +1,6 @@
 # Sesi belajar
 
-Satu sesi adalah satu pelajaran atau lebih yang dikerjakan sekali jalan, lalu ditutup latihannya. Urutannya halaman awal, penjelasan, dan cek paham setiap pelajaran, ringkasan kalau ada, latihan, [satu ayat](beranda.md#bagian-ayat), lalu hasilnya.
+Satu sesi adalah satu pelajaran atau lebih yang dikerjakan sekali jalan, lalu ditutup latihannya. Urutannya halaman awal, teori, penjelasan, dan cek paham setiap pelajaran, ringkasan kalau ada, latihan, [satu ayat](beranda.md#bagian-ayat), lalu hasilnya.
 
 | Berkas | Isi |
 | --- | --- |
@@ -9,6 +9,8 @@ Satu sesi adalah satu pelajaran atau lebih yang dikerjakan sekali jalan, lalu di
 | `lib/layar/sesi.dart` | `LayarSesi` menjalankan bagiannya satu per satu dan mencatat kemajuannya |
 | `lib/layar/judul_pelajaran.dart` | `LayarJudul`, halaman judul besar dengan tombol Masuk |
 | `lib/layar/pengantar.dart` | `LayarPengantar`, penjelasan singkat sebelum penjelasan pertama |
+| `lib/layar/teori.dart` | `LayarTeori`, empat halaman dari bidang `teori` |
+| `lib/layar/coba_sendiri.dart` | `LayarCoba`, halaman terakhirnya |
 | `lib/data/posisi.dart` | `Posisi`: letak pelajaran di tahapnya, beserta pelajaran sebelum dan sesudahnya |
 | `lib/layar/ringkasan.dart` | `LayarRingkasan`, dari bidang `ringkasan` |
 | `lib/layar/selesai.dart` | `LayarSelesai`, kata yang baru menyala |
@@ -24,7 +26,7 @@ Satu sesi adalah satu pelajaran atau lebih yang dikerjakan sekali jalan, lalu di
 
 ## Halaman awal pelajaran
 
-Setiap pelajaran diawali dua halaman: judul besar dengan tombol Masuk, lalu penjelasan singkat dengan tombol Mulai belajar. Setelah itu baru penjelasan pertama. Tombol tutup di keduanya kembali ke Beranda.
+Setiap pelajaran diawali dua halaman: judul besar dengan tombol Masuk, lalu penjelasan singkat dengan tombol Mulai belajar. Setelah itu teori, baru penjelasan pertama. Tombol tutup di keduanya kembali ke Beranda.
 
 - Latar halaman judul kuning untuk pelajaran `netral`, dengan tombol ungu. Pelajaran `isim` memakai latar biru dengan tombol kuning. Dipilih Nan pada 28 Desember 2026, supaya pelajaran yang belum membahas jenis kata tidak tampak seperti layar lain yang ungu.
 - Judul berukuran 56 kalau paling panjang 18 huruf, selain itu 46. Kalau kata terpanjangnya tetap tidak muat, misalnya di layar kecil, judulnya mengecil supaya tidak terpotong di tengah kata.
@@ -36,6 +38,16 @@ Setiap pelajaran diawali dua halaman: judul besar dengan tombol Masuk, lalu penj
 - Halaman judul untuk fi'il dan huruf belum digambar di desain, dan belum dipakai pelajaran mana pun. Desainnya perlu dibuat sebelum Tahap 3.
 
 `test/judul_pelajaran_test.dart` membandingkan delapan papan desainnya.
+
+## Teori sebelum penjelasan
+
+Empat halaman di setiap pelajaran: Arti, Ciri-ciri, Lebih dalam, dan Coba. Dipilih Nan pada 30 Desember 2026, supaya istilahnya dijelaskan dulu sebelum masuk contoh. Isi dan aturannya ada di `data/pelajaran/README.md`.
+
+- Halaman Coba tidak dinilai dan tidak dicatat di kemajuan. Pilihan yang keliru boleh diganti sampai benar, dan tombol Lanjut menyala setelah benar.
+- Keempat halamannya punya penanda sendiri dan tidak masuk hitungan bagian. "Baca lagi" di cek paham kembali ke penjelasan, bukan ke teori.
+- Warna kartunya mengikuti `warna` pelajaran. Teori untuk fi'il dan huruf belum digambar di desain. Desainnya perlu dibuat sebelum Tahap 3.
+
+`test/teori_test.dart` membandingkan 24 papan desainnya, memastikan semua pelajaran muat tanpa digulir di 390 × 844, dan memainkannya di 320 × 568 dengan huruf sampai dua kali lipat.
 
 ## Nama materi
 

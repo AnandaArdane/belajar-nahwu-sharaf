@@ -9,6 +9,87 @@
     "Beda frasa dan kalimat"
   ],
   "warna": "netral",
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Frasa",
+          "kata": {"lokasi": "1:1:1-2", "teks": "بِسْمِ ٱللَّهِ", "bagian": ["بِسْمِ ", "ٱللَّهِ"], "tandai": [1]},
+          "arti": "Dua kata atau lebih yang digabung, tetapi belum jadi kalimat.",
+          "isi": "Mirip “buku Ali”: kata kedua menjelaskan buku siapa. Yang ini artinya “dengan nama Allah”."
+        }
+      ],
+      "catatan": "Karena kata yang bergandengan harus diartikan bersama, seperti “rumah sakit”."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Ciri frasa",
+          "baris": [
+            {
+              "teks": "Dua kata bergandengan",
+              "ket": "Tuhan semesta alam",
+              "kata": {"lokasi": "1:2:3-4", "teks": "رَبِّ ٱلْعَـٰلَمِينَ", "bagian": ["رَبِّ", " ٱلْعَـٰلَمِينَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Kata kedua menjelaskan",
+              "ket": "Hari apa? Hari pembalasan",
+              "kata": {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ", "bagian": ["يَوْمِ", " ٱلدِّينِ"], "tandai": [1]}
+            },
+            {
+              "teks": "Urutannya seperti bahasa kita",
+              "ket": "Dengan nama Tuhanmu",
+              "kata": {"lokasi": "96:1:2-3", "teks": "بِٱسْمِ رَبِّكَ", "bagian": ["بِٱسْمِ ", "رَبِّكَ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "frasa belum selesai. Kalau kamu cuma bilang “hari pembalasan”, orang masih menunggu lanjutannya."
+    },
+    "dalam": {
+      "judul": "Apa hubungan dua katanya?",
+      "isi": "“Buku Ali” dan “cincin besi” sama-sama dua kata, tetapi hubungannya berbeda. Di bahasa Arab juga begitu.",
+      "baris": [
+        {
+          "teks": "Milik, atau untuk",
+          "ket": "Tuhan bagi semesta alam",
+          "kata": {"lokasi": "1:2:3-4", "teks": "رَبِّ ٱلْعَـٰلَمِينَ", "bagian": ["رَبِّ", " ٱلْعَـٰلَمِينَ"], "tandai": [1]}
+        },
+        {"teks": "Terbuat dari", "ket": "Misalnya “cincin besi”. Pelajaran 5.6"},
+        {"teks": "Benda dan sifatnya", "ket": "Misalnya “rumah besar”. Pelajaran 2.12"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab makhfudhat"
+    },
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari frasanya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu frasa.",
+          "ajak": "Cari yang belum jadi kalimat.",
+          "ubin": [{"teks": "nama Allah"}, {"teks": "Allah adalah Tuhan kami"}, {"teks": "harta adalah cobaan"}, {"teks": "hari pembalasan"}],
+          "benar": [0, 3],
+          "salah": "Itu sudah kalimat. Cari yang masih menunggu lanjutannya.",
+          "nama": "Frasa",
+          "isi": "Benar. Dua katanya digabung, tetapi orang masih menunggu lanjutannya."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang berarti “hari pembalasan”.",
+          "ajak": "يَوْم berarti hari.",
+          "ubin": [
+            {"kata": {"lokasi": "1:1:1-2", "teks": "بِسْمِ ٱللَّهِ"}},
+            {"kata": {"lokasi": "1:2:3-4", "teks": "رَبِّ ٱلْعَـٰلَمِينَ"}},
+            {"kata": {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ"}},
+            {"kata": {"lokasi": "96:1:2-3", "teks": "بِٱسْمِ رَبِّكَ"}}
+          ],
+          "benar": [2],
+          "salah": "Belum tepat. Cari yang diawali kata yang berarti hari.",
+          "nama": "Hari pembalasan",
+          "isi": "Benar. Kata pertamanya berarti hari, dan kata keduanya menjelaskan hari apa."
+        }
+      ]
+    }
+  },
   "langkah": [
     {
       "judul": "Frasa, gabungan dua kata",

@@ -29,7 +29,8 @@ if (salahUkuran.length) gagal(`Ukuran bukan ${LEBAR} × ${TINGGI}: ${salahUkuran
 let diperbarui = 0;
 const browser = await chromium.launch({
   // Tanpa ini, piksel di tepi lengkung berbeda sedikit setiap kali gambar dibuat ulang.
-  args: ['--disable-partial-raster', '--num-raster-threads=1'],
+  // Petaknya dibuat lebih tinggi dari layar, supaya bagian yang tembus pandang sewarna dari atas sampai bawah.
+  args: ['--disable-partial-raster', '--num-raster-threads=1', '--default-tile-width=1024', '--default-tile-height=1024'],
 });
 try {
   const konteks = await browser.newContext({ viewport: { width: LEBAR, height: TINGGI }, reducedMotion: 'reduce' });

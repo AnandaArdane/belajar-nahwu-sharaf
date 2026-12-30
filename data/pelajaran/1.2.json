@@ -10,6 +10,89 @@
     "Nama sukun, tasydid, dan tanwin"
   ],
   "warna": "netral",
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Harakat",
+          "kata": {"kosakata": "yaqulu", "bagian": ["يَ", "قُ", "و", "لُ"], "tandai": [0, 1, 3]},
+          "arti": "Tanda kecil di atas atau di bawah huruf, untuk bunyi a, i, dan u.",
+          "isi": "Tanpa {harakat|harakat}, kita bisa salah baca. Dengan harakat, kata ini jelas dibaca yaqulu."
+        }
+      ],
+      "catatan": "Karena salah {harakat|harakat} bisa salah arti. مِنْ artinya dari, sedangkan مَنْ artinya siapa."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Tiga harakat",
+          "baris": [
+            {
+              "teks": "Fathah",
+              "ket": "Garis miring di atas, bunyi a",
+              "kata": {"kosakata": "man", "bagian": ["مَ", "نْ"], "tandai": [0]}
+            },
+            {
+              "teks": "Kasrah",
+              "ket": "Garis miring di bawah, bunyi i",
+              "kata": {"kosakata": "min", "bagian": ["مِ", "نْ"], "tandai": [0]}
+            },
+            {
+              "teks": "Dhammah",
+              "ket": "Seperti huruf wau kecil, bunyi u",
+              "kata": {"kosakata": "yaqulu", "bagian": ["يَ", "قُ", "و", "لُ"], "tandai": [1, 3]}
+            }
+          ]
+        }
+      ],
+      "awas": "koran dan buku berbahasa Arab biasanya tidak memakai {harakat|harakat}. Di mushaf al-Quran, harakatnya lengkap."
+    },
+    "dalam": {
+      "judul": "Dua ilmu tentang harakat",
+      "isi": "Kamu mungkin sering mendengar kata nahwu dan sharaf. Bedanya, lihat {harakat|harakat} bagian mana yang dibahas.",
+      "baris": [
+        {
+          "teks": "Sharaf",
+          "ket": "Harakat di awal dan tengah kata",
+          "kata": {"kosakata": "man", "bagian": ["مَ", "نْ"], "tandai": [0]}
+        },
+        {"teks": "Nahwu", "ket": "Harakat di akhir kata. Pelajaran 1.9"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab i'rab. Tashrif al-'Izzi"
+    },
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba baca harakatnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata yang huruf pertamanya berbunyi i.",
+          "ajak": "Lihat tanda di bawah huruf pertamanya.",
+          "ubin": [
+            {"kata": {"kosakata": "kitab"}},
+            {"kata": {"kosakata": "qalam"}},
+            {"kata": {"kosakata": "ilm"}},
+            {"kata": {"kosakata": "man"}},
+            {"kata": {"kosakata": "fitnah"}},
+            {"kata": {"kosakata": "qalb"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Huruf pertama kata itu berbunyi a. Cari yang garisnya di bawah huruf.",
+          "nama": "Kasrah",
+          "isi": "Benar. Garisnya di bawah huruf pertama, jadi dibaca i."
+        },
+        {
+          "minta": "Sekarang tunjukkan kata yang berarti “dari”.",
+          "ajak": "Kata itu dibaca min.",
+          "ubin": [{"kata": {"kosakata": "man"}}, {"kata": {"kosakata": "yaqulu"}}, {"kata": {"kosakata": "nas"}}, {"kata": {"kosakata": "min"}}],
+          "benar": [3],
+          "salah": "Belum tepat. Cari yang dibaca min, dengan garis di bawah huruf mim.",
+          "nama": "Dari",
+          "kata": {"kosakata": "min", "bagian": ["مِ", "نْ"], "tandai": [0]},
+          "isi": "Benar. مِنْ dibaca min, artinya dari."
+        }
+      ]
+    }
+  },
   "langkah": [
     {
       "judul": "Beda satu tanda, beda arti",
