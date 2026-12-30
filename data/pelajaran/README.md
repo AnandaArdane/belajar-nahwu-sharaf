@@ -48,6 +48,7 @@ Yang tetap perlu dibaca manusia: kebenaran penjelasan kaidah, `rujukan`, dan art
 | `poin` | Tiga hal yang akan dipelajari, masing-masing paling panjang 35 huruf. Tidak boleh lebih tegas dari penjelasannya |
 | `kata` | Boleh tidak ada. Kata di kartu penjelasan singkat. Kalau kosong, dipakai kata pertama di `langkah` |
 | `warna` | `netral`, `isim`, `fiil`, atau `huruf` |
+| `teori` | Empat halaman sebelum penjelasan: arti, ciri-ciri, lebih dalam, dan coba sendiri. Lihat [Teori](#teori) |
 | `langkah` | Tiga penjelasan, masing-masing `judul`, `isi`, dan `visual` |
 | `cek` | Cek paham, minimal 5 soal |
 | `ringkasan` | Boleh tidak ada. `judul`, `baris`, `isi`, lalu `selain` dan `nanti` kalau perlu |
@@ -70,8 +71,8 @@ Yang tetap perlu dibaca manusia: kebenaran penjelasan kaidah, `rujukan`, dan art
 
 ### Kalimat
 
-- `{isim|isim}` adalah istilah yang bisa diketuk: id di `istilah.json`, lalu tulisannya. Hanya di `langkah.isi`, `ringkasan.isi`, `ringkasan.nanti`, dan `alasan` soal `ketuk-tanda`, yang baru muncul setelah dijawab.
-- Sebutan pertama setiap istilah Arab di `langkah.isi`, `ringkasan.isi`, dan `ringkasan.nanti` wajib ditautkan, dan istilah yang tampil wajib punya ringkasan. Di penjelasan jawaban, tulis istilahnya biasa saja. Aplikasi menautkannya sendiri setelah soal dijawab.
+- `{isim|isim}` adalah istilah yang bisa diketuk: id di `istilah.json`, lalu tulisannya. Hanya di `teori`, `langkah.isi`, `ringkasan.isi`, `ringkasan.nanti`, dan `alasan` soal `ketuk-tanda`, yang baru muncul setelah dijawab.
+- Sebutan pertama setiap istilah Arab di kalimat `teori` (`arti.kartu.isi`, `arti.catatan`, `ciri.awas`, dan `dalam.isi`), `langkah.isi`, `ringkasan.isi`, dan `ringkasan.nanti` wajib ditautkan, dan istilah yang tampil wajib punya ringkasan. Di penjelasan jawaban, tulis istilahnya biasa saja. Aplikasi menautkannya sendiri setelah soal dijawab.
 - Istilah yang belum diajarkan hanya boleh muncul sebagai tautan seperti itu, karena ringkasannya bisa langsung dibuka. Di soal yang belum dijawab tidak boleh sama sekali.
 - `{kunci}`, `{pilihan}`, `{kata}`, dan `{katanya}` diisi aplikasi saat soal dijawab. Huruf pertama kalimat dibesarkan.
 
@@ -94,6 +95,26 @@ Pembaca harus paham maksudnya tanpa menebak. Caranya mengikuti kitab an-Nahwu al
 | `daftar` | 3 `baris` berisi `kata`, dan `label` kalau bukan letak ayatnya |
 | `banding` | 2 `baris` berisi `label` dan `kata` |
 | `geser` | `kata`, dan 2 `baris` berisi `label` dan `teks` |
+
+## Teori
+
+Tampil di setiap pelajaran sebelum `langkah`. Bahasanya untuk pemula: kalimat pendek, contoh sehari-hari dulu, dan istilah hanya kalau perlu.
+
+| Bidang | Isi |
+| --- | --- |
+| `arti.kartu` | Satu atau dua: `nama` istilahnya, `kata` contoh, `arti` satu kalimat (75 huruf), dan `isi` (115 huruf) |
+| `arti.catatan` | Alasan materinya perlu diketahui, setelah tulisan "Kenapa perlu tahu?" |
+| `ciri.grup` | Satu atau dua kelompok berisi `judul` dan `baris`, semuanya paling banyak empat baris. Setiap baris punya `teks`, `ket`, dan `kata` |
+| `ciri.awas` | Yang sering keliru, setelah tulisan "Awas:" |
+| `dalam` | `judul`, `isi`, dua sampai lima `baris`, dan `rujukan`. Baris tanpa `kata` berarti baru dipelajari nanti |
+| `coba` | `jenis`, `judul`, dan dua `ronde` yang dijawab dengan mengetuk. Tidak dinilai |
+
+Setiap ronde berisi `minta`, `ajak` (petunjuk sebelum diketuk), `salah` (petunjuk kalau keliru), lalu `nama`, `kata`, dan `isi` yang tampil setelah benar. Jenisnya:
+
+- `ubin`: tiga, empat, atau enam `ubin` berisi `teks`, `kata`, atau keduanya, dan `benar` berisi nomor semua yang benar. Ronde kedua tanpa `ubin` memakai ubin ronde pertama. Kalau `syarat` diisi, `benar` dicocokkan dengan data ayat.
+- `kitab`: enam gambar kitab. Di ronde pertama semuanya benar, dan di ronde kedua hanya kitab yang tadi dipilih.
+
+Jenis baru didaftarkan di `COBA` di `alat/pelajaran/teori.mjs` dan `_jenis` di `lib/data/teori.dart`.
 
 ## Cek paham
 

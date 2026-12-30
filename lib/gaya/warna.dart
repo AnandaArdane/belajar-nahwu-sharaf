@@ -13,6 +13,9 @@ abstract final class Warna {
   /// Latar pilihan dan kotak keterangan.
   static const lembut = Color(0xFFF6F0F8);
 
+  /// Latar kotak peringatan.
+  static const kuningLembut = Color(0xFFFFF3CC);
+
   /// Pilihan yang keliru, dan bagian kemajuan yang belum dicapai.
   static const pudar = Color(0xFFE2D3E7);
   static const garisPudar = Color(0xFFBFA3C9);

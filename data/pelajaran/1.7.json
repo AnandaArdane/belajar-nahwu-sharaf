@@ -9,6 +9,90 @@
     "Kalimat yang lebih panjang"
   ],
   "warna": "netral",
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Subjek",
+          "kata": {"lokasi": "42:15:19", "teks": "ٱللَّهُ"},
+          "arti": "Siapa atau apa yang dibicarakan.",
+          "isi": "“Allah adalah Tuhan kami.” Siapa yang dibicarakan? Allah."
+        },
+        {
+          "nama": "Predikat",
+          "kata": {"kosakata": "rabbuna"},
+          "arti": "Apa yang dikatakan tentang subjeknya.",
+          "isi": "Apa yang dikatakan tentang Allah? “Tuhan kami.” Itulah predikatnya."
+        }
+      ],
+      "catatan": "Karena setelah tahu keduanya, kamu bisa mengartikan satu kalimat, bukan cuma kata per kata."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Subjek",
+          "baris": [{"teks": "Yang dibicarakan", "ket": "Biasanya di depan", "kata": {"lokasi": "42:15:19", "teks": "ٱللَّهُ"}}]
+        },
+        {
+          "judul": "Predikat",
+          "baris": [
+            {"teks": "Yang dikatakan tentang subjek", "ket": "Biasanya di belakang", "kata": {"kosakata": "rabbuna"}},
+            {"teks": "Bisa cuma satu kata", "ket": "Artinya cobaan", "kata": {"lokasi": "8:28:5", "teks": "فِتْنَةٌ"}}
+          ]
+        }
+      ],
+      "awas": "bahasa Arab tidak menulis kata “adalah” di kalimat seperti ini. Kamu yang menambahkannya saat mengartikan."
+    },
+    "dalam": {
+      "judul": "Ada dua macam kalimat",
+      "isi": "Disebut kalimat kalau orang sudah paham dan tidak menunggu lanjutannya. Macamnya dilihat dari kata pertama.",
+      "baris": [
+        {
+          "teks": "Diawali kata benda",
+          "ket": "“Allah adalah Tuhan kami”",
+          "kata": {"lokasi": "42:15:19-20", "teks": "ٱللَّهُ رَبُّنَا"}
+        },
+        {
+          "teks": "Diawali kata kerja",
+          "ket": "“Dia menciptakan manusia”",
+          "kata": {"lokasi": "55:3:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ"}
+        },
+        {"teks": "Nama Arab keduanya", "ket": "Dibahas di Tahap 6"}
+      ],
+      "rujukan": "an-Nahw al-Wadhih. al-Ajurrumiyyah, bab mubtada"
+    },
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari bagiannya",
+      "ronde": [
+        {
+          "minta": "“Allah adalah Tuhan kami.” Mana subjeknya?",
+          "ajak": "Cari yang sedang dibicarakan.",
+          "ubin": [{"teks": "Tuhan kami"}, {"teks": "adalah"}, {"teks": "Allah"}],
+          "benar": [2],
+          "salah": "Belum tepat. Siapa yang dibicarakan di kalimat itu?",
+          "nama": "Subjek",
+          "kata": {"lokasi": "42:15:19", "teks": "ٱللَّهُ"},
+          "isi": "Benar. Kalimat itu membicarakan Allah, jadi itulah subjeknya."
+        },
+        {
+          "minta": "“Harta adalah cobaan.” Mana predikatnya?",
+          "ajak": "Apa yang dikatakan tentang harta?",
+          "ubin": [
+            {"kata": {"kosakata": "amwal"}, "teks": "harta"},
+            {"kata": {"kosakata": "awlad"}, "teks": "anak-anak"},
+            {"kata": {"kosakata": "allah"}, "teks": "Allah"},
+            {"kata": {"kosakata": "fitnah"}, "teks": "cobaan"}
+          ],
+          "benar": [3],
+          "salah": "Belum tepat. Harta itu apa, menurut kalimatnya?",
+          "nama": "Predikat",
+          "kata": {"kosakata": "fitnah"},
+          "isi": "Benar. Yang dikatakan tentang harta adalah “cobaan”, jadi itulah predikatnya."
+        }
+      ]
+    }
+  },
   "langkah": [
     {
       "judul": "Kalimat tanpa “adalah”",

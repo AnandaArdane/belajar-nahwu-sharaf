@@ -10,6 +10,93 @@
     "Kata lain yang akhirnya berganti"
   ],
   "warna": "netral",
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Harakat akhir",
+          "kata": {"lokasi": "42:15:19", "teks": "ٱللَّهُ", "bagian": ["ٱللَّ", "هُ"], "tandai": [1]},
+          "arti": "Harakat di huruf terakhir sebuah kata.",
+          "isi": "Huruf terakhir kata ini berharakat {dhammah|dhammah}, jadi dibaca Allahu."
+        }
+      ],
+      "catatan": "Karena {harakat|harakat} akhir memberi tahu siapa yang melakukan dan siapa yang dikenai."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Satu kata, tiga akhiran",
+          "baris": [
+            {
+              "teks": "Akhirnya u",
+              "ket": "Dhammah, dibaca Allahu",
+              "kata": {"lokasi": "42:15:19", "teks": "ٱللَّهُ", "bagian": ["ٱللَّ", "هُ"], "tandai": [1]}
+            },
+            {
+              "teks": "Akhirnya a",
+              "ket": "Fathah, dibaca Allaha",
+              "kata": {"lokasi": "3:51:2", "teks": "ٱللَّهَ", "bagian": ["ٱللَّ", "هَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Akhirnya i",
+              "ket": "Kasrah, dibaca Allahi",
+              "kata": {"lokasi": "1:1:2", "teks": "ٱللَّهِ", "bagian": ["ٱللَّ", "هِ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "yang berganti cuma bunyi akhirnya. Artinya tetap sama: Allah."
+    },
+    "dalam": {
+      "judul": "Kenapa akhirnya berganti?",
+      "isi": "Bunyi akhir sebuah kata mengikuti kalimatnya. Kata lain di depannya bisa membuat bunyi itu berganti.",
+      "baris": [
+        {
+          "teks": "Ada kata yang mengubahnya",
+          "ket": "Setelah إِنَّ, dibaca Allaha",
+          "kata": {"lokasi": "3:51:1-2", "teks": "إِنَّ ٱللَّهَ", "bagian": ["إِنَّ", " ٱللَّ", "هَ"], "tandai": [2]}
+        },
+        {
+          "teks": "Ada kata yang tidak berubah",
+          "ket": "Kata ini selalu berakhir a",
+          "kata": {"kosakata": "khalaqa", "bagian": ["خَلَ", "قَ"], "tandai": [1]}
+        },
+        {"teks": "Nama Arab perubahan ini", "ket": "Dibahas di Tahap 5"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab i'rab. an-Nahw al-Wadhih"
+    },
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba baca akhirnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata yang akhirnya berbunyi u.",
+          "ajak": "Lihat tanda di huruf terakhirnya.",
+          "ubin": [
+            {"kata": {"lokasi": "42:15:19", "teks": "ٱللَّهُ"}},
+            {"kata": {"lokasi": "1:1:2", "teks": "ٱللَّهِ"}},
+            {"kata": {"lokasi": "75:10:2", "teks": "ٱلْإِنسَـٰنُ"}},
+            {"kata": {"lokasi": "3:51:2", "teks": "ٱللَّهَ"}},
+            {"kata": {"kosakata": "yaqulu"}},
+            {"kata": {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Akhir kata itu bukan u. Cari yang ada wau kecil di atas huruf terakhirnya.",
+          "nama": "Dhammah",
+          "isi": "Benar. Akhirnya dhammah, jadi dibaca u."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang dibaca Allahi.",
+          "ajak": "Bunyi i ditandai garis di bawah huruf.",
+          "benar": [1],
+          "salah": "Belum tepat. Cari yang huruf terakhirnya bergaris di bawah.",
+          "nama": "Kasrah",
+          "kata": {"lokasi": "1:1:2", "teks": "ٱللَّهِ", "bagian": ["ٱللَّ", "هِ"], "tandai": [1]},
+          "isi": "Benar. Akhirnya kasrah, jadi dibaca Allahi."
+        }
+      ]
+    }
+  },
   "langkah": [
     {
       "judul": "Harakat akhir bisa berubah",

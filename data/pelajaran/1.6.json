@@ -9,6 +9,75 @@
     "Kapan “ke”, kapan “kepada”"
   ],
   "warna": "netral",
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Kata depan",
+          "kata": {"kosakata": "fi"},
+          "arti": "Kata seperti di, ke, dan dari.",
+          "isi": "فِى artinya di. Kalau kamu cuma bilang “di”, orang pasti bertanya, “Di mana?”"
+        }
+      ],
+      "catatan": "Karena kata depan memberi tahu tempat dan arah: di mana, ke mana, atau dari mana."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Ciri kata depan",
+          "baris": [
+            {
+              "teks": "Selalu butuh lanjutan",
+              "ket": "Di mana? Di bumi",
+              "kata": {"lokasi": "2:30:7-8", "teks": "فِى ٱلْأَرْضِ", "bagian": ["فِى", " ٱلْأَرْضِ"], "tandai": [0]}
+            },
+            {
+              "teks": "Lanjutannya kata benda",
+              "ket": "Dari siapa? Dari jin",
+              "kata": {"lokasi": "114:6:1-2", "teks": "مِنَ ٱلْجِنَّةِ", "bagian": ["مِنَ", " ٱلْجِنَّةِ"], "tandai": [0]}
+            },
+            {"teks": "Artinya bisa lebih dari satu", "ket": "Bisa “ke”, bisa “kepada”", "kata": {"kosakata": "ila"}}
+          ]
+        }
+      ],
+      "awas": "kata pendek belum tentu kata depan. لَا juga pendek, tetapi artinya tidak."
+    },
+    "dalam": {
+      "judul": "Jenis kata yang ketiga",
+      "isi": "Kata benda dan kata kerja sudah jelas walaupun sendirian. Jenis ketiga baru jelas kalau ada temannya.",
+      "baris": [
+        {"teks": "Kata depan", "ket": "Misalnya “di”", "kata": {"kosakata": "fi"}},
+        {"teks": "Kata penghubung", "ket": "Misalnya “dan”", "kata": {"kosakata": "wa"}},
+        {"teks": "Kata untuk menolak", "ket": "Misalnya “tidak”", "kata": {"kosakata": "la"}}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab kalam. an-Nahw al-Wadhih"
+    },
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari kata depannya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata depan.",
+          "ajak": "Cari kata yang masih butuh lanjutan.",
+          "ubin": [{"teks": "di"}, {"teks": "bumi"}, {"teks": "ke"}, {"teks": "pena"}, {"teks": "dari"}, {"teks": "berkata"}],
+          "benar": [0, 2, 4],
+          "salah": "Kata itu sudah jelas walaupun sendirian. Cari yang masih butuh lanjutan.",
+          "nama": "Kata depan",
+          "isi": "Benar. Kata itu masih butuh lanjutan, jadi kata depan."
+        },
+        {
+          "minta": "Sekarang tunjukkan kata yang berarti “dari”.",
+          "ajak": "Kata ini sudah muncul di pelajaran 1.2.",
+          "ubin": [{"kata": {"kosakata": "fi"}}, {"kata": {"kosakata": "min"}}, {"kata": {"kosakata": "ila"}}, {"kata": {"kosakata": "la"}}],
+          "benar": [1],
+          "salah": "Belum tepat. Cari yang dibaca min.",
+          "nama": "Dari",
+          "kata": {"kosakata": "min"},
+          "isi": "Benar. مِنْ dibaca min, artinya dari."
+        }
+      ]
+    }
+  },
   "langkah": [
     {
       "judul": "Kata depan",

@@ -17,6 +17,7 @@ import 'package:belajar_nahwu_sharaf/layar/ringkasan.dart';
 import 'package:belajar_nahwu_sharaf/layar/selesai.dart';
 import 'package:belajar_nahwu_sharaf/layar/sesi.dart';
 import 'package:belajar_nahwu_sharaf/layar/sumber.dart';
+import 'package:belajar_nahwu_sharaf/layar/teori.dart';
 import 'package:belajar_nahwu_sharaf/main.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -24,6 +25,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences_platform_interface/in_memory_shared_preferences_async.dart';
 import 'package:shared_preferences_platform_interface/shared_preferences_async_platform_interface.dart';
 
+import 'ketuk_teori.dart';
 import 'materi_uji.dart';
 import 'muat_huruf.dart';
 
@@ -124,6 +126,8 @@ void main() {
         pelajaran == al ? findsNothing : findsOneWidget,
       );
       await tombol(tester, 'Mulai belajar');
+      expect(find.byType(LayarTeori), findsOneWidget);
+      await lewatiTeori(tester, pelajaran.teori!);
       for (final (i, nama) in papan.indexed) {
         if (i > 0) await tombol(tester, 'Lanjut');
         await cocok(nama);
@@ -245,6 +249,7 @@ void main() {
     await tombol(tester, 'Mulai sesi');
     await tombol(tester, 'Masuk');
     await tombol(tester, 'Mulai belajar');
+    await lewatiTeori(tester, al.teori!);
     await tombol(tester, 'Langsung cek');
     await luluskan(tester, al);
 
@@ -254,6 +259,7 @@ void main() {
     expect(find.text(tanwin.judul, findRichText: true), findsOneWidget);
     await tombol(tester, 'Masuk');
     await tombol(tester, 'Mulai belajar');
+    await lewatiTeori(tester, tanwin.teori!);
     expect(find.byType(LayarPenjelasan), findsOneWidget);
     await tombol(tester, 'Langsung cek');
     await tombol(tester, 'Baca lagi');

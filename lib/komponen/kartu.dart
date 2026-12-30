@@ -72,16 +72,18 @@ class KartuKeterangan extends StatelessWidget {
     required this.child,
     this.lengkung = 18,
     this.jarak = const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+    this.warna = Warna.lembut,
   });
 
   final Widget child;
   final double lengkung;
   final EdgeInsets jarak;
+  final Color warna;
 
   @override
   Widget build(BuildContext context) {
     return _Kotak(
-      warna: Warna.lembut,
+      warna: warna,
       lengkung: lengkung,
       jarak: jarak,
       tulisan: Huruf.keterangan.copyWith(color: Warna.tinta),

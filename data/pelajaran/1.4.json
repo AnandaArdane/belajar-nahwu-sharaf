@@ -9,6 +9,81 @@
     "Kata benda yang tidak terlihat"
   ],
   "warna": "netral",
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Kata benda",
+          "kata": {"kosakata": "ard"},
+          "arti": "Kata untuk menyebut orang, benda, atau tempat.",
+          "isi": "أَرْض artinya bumi. Bumi itu tempat, jadi termasuk kata benda."
+        },
+        {
+          "nama": "Kata sifat",
+          "kata": {"kosakata": "rahim"},
+          "arti": "Kata untuk menjawab “seperti apa?”",
+          "isi": "رَحِيم artinya Maha Penyayang. Di bahasa Arab, kata sifat satu kelompok dengan kata benda."
+        }
+      ],
+      "catatan": "Karena satu kelompok, cara mengenalinya juga sama. Belajar sekali untuk dua-duanya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Kata benda",
+          "baris": [
+            {"teks": "Siapa?", "ket": "Muhammad, nama orang", "kata": {"kosakata": "muhammad"}},
+            {"teks": "Apa?", "ket": "Bumi, nama tempat", "kata": {"kosakata": "ard"}}
+          ]
+        },
+        {
+          "judul": "Kata sifat",
+          "baris": [{"teks": "Seperti apa?", "ket": "Maha Penyayang", "kata": {"kosakata": "rahim"}}]
+        }
+      ],
+      "awas": "kata benda tidak harus bisa dipegang. ٱلْحَمْد artinya segala puji, dan itu juga kata benda."
+    },
+    "dalam": {
+      "judul": "Kenapa satu kelompok?",
+      "isi": "Dua-duanya hanya menyebut nama atau sifat. Tidak ada keterangan kapan, seperti “sudah” atau “sedang”.",
+      "baris": [
+        {"teks": "Kata benda", "ket": "Bumi, tidak ada keterangan kapan", "kata": {"kosakata": "ard"}},
+        {"teks": "Kata sifat", "ket": "Maha Penyayang, juga tidak ada", "kata": {"kosakata": "rahim"}},
+        {"teks": "Letak kata sifat", "ket": "Sesudah kata bendanya. Pelajaran 2.12"}
+      ],
+      "rujukan": "an-Nahw al-Wadhih. an-Nahw al-Wafi, jilid 1"
+    },
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba kelompokkan katanya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata benda.",
+          "ajak": "Cari nama tempat, benda, atau hal.",
+          "ubin": [{"teks": "bumi"}, {"teks": "menulis"}, {"teks": "pena"}, {"teks": "pergi"}, {"teks": "ilmu"}, {"teks": "berkata"}],
+          "benar": [0, 2, 4],
+          "salah": "Itu perbuatan, bukan nama. Cari nama tempat, benda, atau hal.",
+          "nama": "Kata benda",
+          "isi": "Benar. Kata itu menyebut nama, jadi kata benda."
+        },
+        {
+          "minta": "Sekarang tunjukkan kata sifatnya.",
+          "ajak": "Cari jawaban untuk “seperti apa?”",
+          "ubin": [
+            {"kata": {"kosakata": "ard"}, "teks": "bumi"},
+            {"kata": {"kosakata": "qalam"}, "teks": "pena"},
+            {"kata": {"kosakata": "rahim"}, "teks": "Maha Penyayang"},
+            {"kata": {"kosakata": "muhammad"}, "teks": "Muhammad"}
+          ],
+          "benar": [2],
+          "salah": "Itu nama orang, tempat, atau benda. Cari jawaban untuk “seperti apa?”",
+          "nama": "Kata sifat",
+          "kata": {"kosakata": "rahim"},
+          "isi": "Benar. رَحِيم artinya Maha Penyayang, jadi menjawab “seperti apa?”"
+        }
+      ]
+    }
+  },
   "langkah": [
     {
       "judul": "Kata benda",

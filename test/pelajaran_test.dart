@@ -16,6 +16,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences_platform_interface/in_memory_shared_preferences_async.dart';
 import 'package:shared_preferences_platform_interface/shared_preferences_async_platform_interface.dart';
 
+import 'ketuk_teori.dart';
 import 'materi_uji.dart';
 import 'muat_huruf.dart';
 
@@ -132,6 +133,7 @@ void main() {
         await tester.pumpAndSettle();
         await tombol(tester, 'Masuk');
         await tombol(tester, 'Mulai belajar');
+        await lewatiTeori(tester, sesi.pelajaran.single.teori!);
         await tombol(tester, 'Lanjut');
         await tombol(tester, 'Lanjut');
         await tombol(tester, 'Saya paham, cek sekarang');

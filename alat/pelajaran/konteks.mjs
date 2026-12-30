@@ -20,6 +20,13 @@ export const BATAS = {
   pendek: 25, // 1 baris di atas garis kemajuan
   penutup: 31, // sesudah “Penutup: ” di jalur belajar
   sebutan: 16, // sesudah “Lanjut ke” di tombol
+  teoriArti: 75, // 3 baris di kartu arti
+  teoriIsi: 115, // 4 baris di kartu arti
+  teoriCatatan: 120, // 4 baris bersama label tebalnya
+  teoriBaris: 34, // 2 baris di samping kata
+  teoriKet: 48,
+  teoriMinta: 60, // 2 baris
+  rujukan: 60, // 2 baris
 };
 
 export const panjang = (s) => s.replace(/\{[^|{}]*\|([^{}]*)\}/g, '$1').replace(/[\p{M}\u0640]/gu, '').length;

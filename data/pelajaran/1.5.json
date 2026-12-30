@@ -10,6 +10,75 @@
   ],
   "kata": {"kosakata": "khalaqa"},
   "warna": "netral",
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Kata kerja",
+          "kata": {"kosakata": "khalaqa"},
+          "arti": "Kata yang memberi tahu apa yang dilakukan.",
+          "isi": "خَلَقَ artinya menciptakan. Coba tanya, “Apa yang dilakukan?” Jawabannya kata ini."
+        }
+      ],
+      "catatan": "Karena dari kata kerja, kamu tahu apa yang terjadi di sebuah ayat."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Kata kerja di bahasa Arab",
+          "baris": [
+            {"teks": "Menyebut perbuatan", "ket": "Artinya berkata", "kata": {"kosakata": "qala"}},
+            {"teks": "Sering sudah ada pelakunya", "ket": "Artinya “Dia menciptakan”", "kata": {"kosakata": "khalaqa"}}
+          ]
+        },
+        {
+          "judul": "Bandingkan dengan kata benda",
+          "baris": [{"teks": "Menyebut nama", "ket": "Artinya manusia", "kata": {"kosakata": "insan"}}]
+        }
+      ],
+      "awas": "tidak perlu mencari kata “dia”. خَلَقَ cuma satu kata, tetapi artinya sudah “Dia menciptakan”."
+    },
+    "dalam": {
+      "judul": "Hanya ada tiga jenis kata",
+      "isi": "Kabar baiknya, kata di bahasa Arab cuma ada tiga jenis. Kata apa pun yang kamu temui pasti salah satunya.",
+      "baris": [
+        {"teks": "Kata benda", "ket": "Termasuk kata sifat. Pelajaran 1.4", "kata": {"kosakata": "ard"}},
+        {"teks": "Kata kerja", "ket": "Pelajaran ini", "kata": {"kosakata": "khalaqa"}},
+        {"teks": "Kata seperti “di” dan “dan”", "ket": "Dibahas di pelajaran 1.6"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab kalam. an-Nahw al-Wadhih"
+    },
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari perbuatannya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu perbuatan.",
+          "ajak": "Pilih kata yang bisa dilakukan.",
+          "ubin": [{"teks": "menulis"}, {"teks": "pena"}, {"teks": "berjalan"}, {"teks": "bumi"}, {"teks": "berkata"}, {"teks": "manusia"}],
+          "benar": [0, 2, 4],
+          "salah": "Itu nama, bukan perbuatan. Cari kata yang bisa dilakukan.",
+          "nama": "Kata kerja",
+          "isi": "Benar. Kata itu menyebut perbuatan, jadi kata kerja."
+        },
+        {
+          "minta": "Sekarang tunjukkan kata kerja bahasa Arabnya.",
+          "ajak": "Lihat artinya, lalu pilih yang menyebut perbuatan.",
+          "ubin": [
+            {"kata": {"kosakata": "ard"}, "teks": "bumi"},
+            {"kata": {"kosakata": "khalaqa"}, "teks": "menciptakan"},
+            {"kata": {"kosakata": "qalam"}, "teks": "pena"},
+            {"kata": {"kosakata": "insan"}, "teks": "manusia"}
+          ],
+          "benar": [1],
+          "salah": "Itu kata benda. Cari yang menyebut perbuatan.",
+          "nama": "Kata kerja",
+          "kata": {"kosakata": "khalaqa"},
+          "isi": "Benar. خَلَقَ berarti menciptakan, dan menciptakan adalah perbuatan."
+        }
+      ]
+    }
+  },
   "langkah": [
     {
       "judul": "Kata kerja",

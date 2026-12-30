@@ -9,6 +9,93 @@
     "Kenapa nama orang ma'rifah"
   ],
   "warna": "isim",
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Nakirah",
+          "kata": {"lokasi": "73:15:11", "teks": "رَسُولًا", "bagian": ["رَسُو", "لًا"], "tandai": [1]},
+          "arti": "Belum jelas yang mana.",
+          "isi": "Seperti “seorang rasul”. Rasul yang mana? Kita belum tahu."
+        },
+        {
+          "nama": "Ma'rifah",
+          "kata": {"lokasi": "73:16:3", "teks": "ٱلرَّسُولَ", "bagian": ["ٱل", "رَّسُولَ"], "tandai": [0]},
+          "arti": "Sudah jelas yang mana.",
+          "isi": "Seperti “rasul itu”. Kita sudah tahu siapa yang dimaksud."
+        }
+      ],
+      "catatan": "Karena artinya berbeda. “Ambilkan sebuah kitab” boleh kitab apa saja. “Ambilkan kitab itu” cuma satu."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Ciri nakirah",
+          "baris": [
+            {
+              "teks": "Biasanya bertanwin",
+              "ket": "Berakhir -un, -an, atau -in",
+              "kata": {"lokasi": "68:37:3", "teks": "كِتَـٰبٌ", "bagian": ["كِتَـٰ", "بٌ"], "tandai": [1]}
+            },
+            {
+              "teks": "Bisa diberi ال",
+              "ket": "Setelah diberi ال, jadi ma'rifah",
+              "kata": {"lokasi": "2:2:2", "teks": "ٱلْكِتَـٰبُ", "bagian": ["ٱلْ", "كِتَـٰبُ"], "tandai": [0]}
+            }
+          ]
+        },
+        {
+          "judul": "Ciri ma'rifah",
+          "baris": [
+            {
+              "teks": "Ada ال di depannya",
+              "ket": "Tanwinnya hilang",
+              "kata": {"lokasi": "73:16:3", "teks": "ٱلرَّسُولَ", "bagian": ["ٱل", "رَّسُولَ"], "tandai": [0]}
+            },
+            {"teks": "Nama", "ket": "Nama orang, suku, atau tempat", "kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ"}}
+          ]
+        }
+      ],
+      "awas": "nama orang tetap {marifah|ma'rifah} walaupun ada {tanwin|tanwin}, seperti مُّحَمَّدٌ."
+    },
+    "dalam": {
+      "judul": "Ada lima macam ma'rifah",
+      "isi": "Kesamaannya satu: semuanya sudah jelas yang mana. Hari ini cukup kenal dua dulu.",
+      "baris": [
+        {"teks": "Nama", "ket": "Orang, suku, atau tempat", "kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ"}},
+        {
+          "teks": "Isim yang ada ال",
+          "ket": "Misalnya “rasul itu”",
+          "kata": {"lokasi": "73:16:3", "teks": "ٱلرَّسُولَ", "bagian": ["ٱل", "رَّسُولَ"], "tandai": [0]}
+        },
+        {"teks": "Kata ganti", "ket": "Misalnya “dia”. Pelajaran 2.9"},
+        {"teks": "Isim yang digabung dengan ma'rifah", "ket": "Misalnya “Tuhanmu”. Pelajaran 2.10"},
+        {"teks": "Kata tunjuk", "ket": "Misalnya “ini”. Pelajaran 2.11"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab na'at. an-Nahw al-Wadhih"
+    },
+    "coba": {
+      "jenis": "kitab",
+      "judul": "Coba ambilkan kitabnya",
+      "ronde": [
+        {
+          "minta": "Tolong ambilkan sebuah kitab.",
+          "ajak": "Ketuk kitab yang ingin kamu ambil.",
+          "nama": "Nakirah",
+          "kata": {"lokasi": "68:37:3", "teks": "كِتَـٰبٌ", "bagian": ["كِتَـٰ", "بٌ"], "tandai": [1]},
+          "isi": "Benar. Kitab mana pun boleh, karena “sebuah kitab” belum jelas yang mana."
+        },
+        {
+          "minta": "Tadi kamu mengambil satu. Ambilkan lagi kitab itu.",
+          "ajak": "Ketuk kitab yang dimaksud.",
+          "salah": "Itu kitab yang lain. Cari yang ada pita kuningnya, karena itu yang tadi kamu ambil.",
+          "nama": "Ma'rifah",
+          "kata": {"lokasi": "2:2:2", "teks": "ٱلْكِتَـٰبُ", "bagian": ["ٱلْ", "كِتَـٰبُ"], "tandai": [0]},
+          "isi": "Benar. Cuma satu yang tepat, karena “kitab itu” sudah jelas yang mana."
+        }
+      ]
+    }
+  },
   "langkah": [
     {
       "judul": "Nakirah dan ma'rifah",

@@ -9,6 +9,94 @@
     "Kata yang mirip, tapi bukan isim"
   ],
   "warna": "isim",
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Awalan ال",
+          "kata": {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "bagian": ["ٱلْ", "بَيْتِ"], "tandai": [0]},
+          "arti": "Dua huruf, alif dan lam, yang ditambahkan di depan isim.",
+          "isi": "Kata aslinya artinya rumah. Bagian kuning adalah ال yang ditambahkan di depannya."
+        }
+      ],
+      "catatan": "Karena begitu melihat ال, kamu langsung tahu katanya {isim|isim}, walaupun belum tahu artinya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Ciri ال",
+          "baris": [
+            {
+              "teks": "Selalu di depan",
+              "ket": "Tidak pernah di tengah atau belakang",
+              "kata": {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْ", "إِنسَـٰنَ"], "tandai": [0]}
+            },
+            {
+              "teks": "Ada yang dibaca al-",
+              "ket": "Dibaca al-hamdu",
+              "kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ", "bagian": ["ٱلْ", "حَمْدُ"], "tandai": [0]}
+            },
+            {
+              "teks": "Ada yang bunyi lam-nya hilang",
+              "ket": "Dibaca ar-rahimi",
+              "kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ", "bagian": ["ٱل", "رَّحِيمِ"], "tandai": [0]}
+            }
+          ]
+        }
+      ],
+      "awas": "tidak semua alif dan lam di depan kata adalah ال. أَلْقِ artinya lemparkan, dan awalannya bagian dari katanya."
+    },
+    "dalam": {
+      "judul": "Kapan dibaca al-?",
+      "isi": "Lihat huruf sesudah lam. Kalau bertasydid, bunyi lam hilang. Kalau tidak, lam dibaca biasa.",
+      "baris": [
+        {
+          "teks": "Lam dibaca: qamariyyah",
+          "ket": "Dibaca al-bayti",
+          "kata": {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "bagian": ["ٱلْ", "بَيْتِ"], "tandai": [0]}
+        },
+        {
+          "teks": "Lam hilang: syamsiyyah",
+          "ket": "Dibaca ar-rahimi",
+          "kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ", "bagian": ["ٱل", "رَّ", "حِيمِ"], "tandai": [1]}
+        },
+        {"teks": "Arti ال", "ket": "Mirip “itu”. Pelajaran 2.4"}
+      ],
+      "rujukan": "Tuhfatul Athfal, hukum lam ال"
+    },
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari ال",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata yang diberi ال.",
+          "ajak": "Lihat awal katanya.",
+          "ubin": [
+            {"kata": {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"}},
+            {"kata": {"lokasi": "7:117:5", "teks": "أَلْقِ"}},
+            {"kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ"}},
+            {"kata": {"lokasi": "1:2:3", "teks": "رَبِّ"}},
+            {"kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ"}},
+            {"kata": {"lokasi": "1:4:1", "teks": "مَـٰلِكِ"}}
+          ],
+          "syarat": "al",
+          "benar": [0, 2, 4],
+          "salah": "Di awal kata itu tidak ada tambahan ال. Cari yang diawali ٱل.",
+          "nama": "Isim",
+          "isi": "Benar. Kata itu diberi ال, jadi pasti isim."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang dibaca ar-.",
+          "ajak": "Bunyi lam-nya hilang.",
+          "benar": [2],
+          "salah": "Belum tepat. Cari yang sesudah ٱل ada huruf ra bertasydid.",
+          "nama": "Lam hilang",
+          "kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ", "bagian": ["ٱل", "رَّ", "حِيمِ"], "tandai": [1]},
+          "isi": "Benar. Huruf ra-nya bertasydid, jadi bunyi lam hilang: ar-rahimi."
+        }
+      ]
+    }
+  },
   "langkah": [
     {
       "judul": "Tanda pertama: ال",

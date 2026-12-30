@@ -6,6 +6,7 @@ import { hurufKata } from './akar.mjs';
 import { BATAS, FORMAT, Konteks } from './konteks.mjs';
 import { bacaFolder, bacaRujukan, kataDi, rapikanIstilah } from './rujukan.mjs';
 import { CEK, DITANYA, LATIHAN, periksaBabak } from './soal.mjs';
+import { periksaTeori } from './teori.mjs';
 
 const WARNA = ['netral', 'isim', 'fiil', 'huruf'];
 
@@ -92,7 +93,7 @@ export function periksaPelajaran(p, r) {
   if (!rencana) return [`pelajaran ${p.id} tidak ada di kurikulum`];
   const c = new Konteks(r, p.id, { berTooltip: true });
   return jalankan(c, () => {
-    c.bidang(p, 'pelajaran', ['format', 'id', 'judul', 'gambaran', 'poin', 'warna', 'langkah', 'cek', 'latihan'], ['kata', 'pendek', 'ringkasan', 'sebutan']);
+    c.bidang(p, 'pelajaran', ['format', 'id', 'judul', 'gambaran', 'poin', 'warna', 'teori', 'langkah', 'cek', 'latihan'], ['kata', 'pendek', 'ringkasan', 'sebutan']);
     // Kurikulum memakai apostrof lengkung, sedangkan berkas pelajaran memakai yang lurus.
     if (p.judul !== rencana.judul.replace(/[’‘]/g, "'")) c.catat('judul', `berbeda dari kurikulum (${rencana.judul})`);
     // Judul yang sudah pendek dipakai apa adanya.
@@ -102,6 +103,7 @@ export function periksaPelajaran(p, r) {
     if (p.kata !== undefined) c.kata(p.kata, 'kata');
     if (p.sebutan !== undefined) c.teks(p.sebutan, 'sebutan', { maks: BATAS.sebutan });
     if (!WARNA.includes(p.warna)) c.catat('warna', `${p.warna} tidak dikenal`);
+    if (p.teori !== undefined) periksaTeori(c, p.teori, 'teori');
     if (c.daftar(p.langkah, 'langkah', 3, 3)) {
       p.langkah.forEach((l, i) => {
         const di = `langkah[${i}]`;

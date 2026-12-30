@@ -9,6 +9,7 @@ class LabelMateri extends StatelessWidget {
     this.nama, {
     super.key,
     this.warna = Warna.ungu,
+    this.jarak = 6,
     required this.kemajuan,
   });
 
@@ -17,6 +18,9 @@ class LabelMateri extends StatelessWidget {
   final Color warna;
   final Widget kemajuan;
 
+  /// Jarak nama ke [kemajuan].
+  final double jarak;
+
   @override
   Widget build(BuildContext context) {
     final nama = this.nama;
@@ -24,7 +28,7 @@ class LabelMateri extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       mainAxisSize: MainAxisSize.min,
-      spacing: 6,
+      spacing: jarak,
       children: [
         Text(
           nama,

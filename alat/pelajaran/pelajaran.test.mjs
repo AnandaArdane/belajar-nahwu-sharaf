@@ -85,6 +85,29 @@ test('penjelasan singkat perlu gambaran dan tiga poin', () => {
   ditolak('2.2', (p) => { p.kata = { kosakata: 'tidakada' }; }, /kosakata tidakada tidak ada/);
 });
 
+test('teori berisi arti, ciri-ciri, lebih dalam, dan coba sendiri', () => {
+  const uji = (id, ubah, pesan) => {
+    const p = salin(pelajaran[`${id}.json`]);
+    ubah(p.teori, p);
+    const masalah = periksaPelajaran(p, r);
+    assert.ok(masalah.some((m) => pesan.test(m)), `${pesan} tidak ada di:\n${masalah.join('\n') || '(lulus)'}`);
+  };
+  uji('2.4', (_, p) => { delete p.teori; }, /teori belum diisi/);
+  uji('2.4', (t) => { t.arti.kartu[0].kata.teks = 'رَسُول'; }, /arti\.kartu\[0\]\.kata/);
+  uji('2.4', (t) => { t.arti.kartu[0].arti = 'a'.repeat(76); }, /76 huruf, batasnya 75/);
+  uji('2.4', (t) => { delete t.ciri.grup[0].baris[0].kata; }, /ciri\.grup\[0\]\.baris\[0\]: kata belum diisi/);
+  uji('2.4', (t) => { t.ciri.grup[0].baris.push(salin(t.ciri.grup[0].baris[0])); }, /5 ciri, paling banyak 4/);
+  uji('2.4', (t) => { t.ciri.awas = t.ciri.awas.replace('{tanwin|tanwin}', 'tanwin'); }, /ciri\.awas/);
+  uji('2.4', (t) => { t.dalam.rujukan = ' '; }, /rujukan: belum diisi/);
+  uji('2.4', (t) => { t.coba.jenis = 'gambar'; }, /gambar tidak dikenal/);
+  uji('2.4', (t) => { delete t.coba.ronde[1].salah; }, /ronde\[1\]: salah belum diisi/);
+  uji('1.5', (t) => { t.coba.ronde[0].ubin.pop(); }, /berisi 5, barisnya tidak penuh/);
+  uji('1.5', (t) => { t.coba.ronde[0].ubin[1] = salin(t.coba.ronde[0].ubin[0]); }, /ada pilihan yang sama/);
+  uji('1.5', (t) => { t.coba.ronde[0].benar = [0, 1, 2, 3, 4, 5]; }, /semua pilihannya benar/);
+  // Kunci tanwin dicocokkan dengan ayatnya.
+  uji('2.3', (t) => { t.coba.ronde[0].benar.pop(); }, /tidak cocok dengan \S+ menurut data/);
+});
+
 test('contoh kurikulum yang ejaannya berbeda ditolak', () => {
   const k = salin(r.kurikulum);
   k.pelajaran[0].contoh[0].teks = 'ٱلْكِتَٰبُ';

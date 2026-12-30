@@ -9,6 +9,89 @@
     "Huruf yang mirip kata tempelan"
   ],
   "warna": "netral",
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Kata menempel",
+          "kata": {"lokasi": "1:1:1", "teks": "بِسْمِ", "bagian": ["بِ", "سْمِ"], "tandai": [0]},
+          "arti": "Kata pendek yang ditulis menyambung dengan kata berikutnya.",
+          "isi": "Kelihatannya satu kata, padahal dua: بِـ artinya dengan, dan sisanya artinya nama."
+        }
+      ],
+      "catatan": "Karena kata yang sudah kamu kenal bisa kelihatan asing kalau ada tempelannya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Kata yang menempel",
+          "baris": [
+            {
+              "teks": "Cuma satu huruf",
+              "ket": "وَ artinya dan",
+              "kata": {"lokasi": "114:6:3", "teks": "وَٱلنَّاسِ", "bagian": ["وَ", "ٱلنَّاسِ"], "tandai": [0]}
+            },
+            {
+              "teks": "Selalu di depan",
+              "ket": "بِـ artinya dengan",
+              "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]}
+            },
+            {
+              "teks": "Punya arti sendiri",
+              "ket": "لِـ artinya untuk atau bagi",
+              "kata": {"lokasi": "1:2:2", "teks": "لِلَّهِ", "bagian": ["لِ", "لَّهِ"], "tandai": [0]}
+            }
+          ]
+        }
+      ],
+      "awas": "huruf depan yang sama belum tentu tempelan. وَجَدَ artinya menjumpai, dan وَ di situ bagian dari katanya."
+    },
+    "dalam": {
+      "judul": "Kapan ditulis menyambung?",
+      "isi": "Di bahasa Indonesia, “dan” ditulis terpisah. Di bahasa Arab, kata yang cuma satu huruf menumpang ke kata berikutnya.",
+      "baris": [
+        {
+          "teks": "Satu huruf: menyambung",
+          "ket": "Misalnya “dengan”",
+          "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]}
+        },
+        {"teks": "Lebih dari satu huruf", "ket": "Biasanya terpisah, misalnya “dari”", "kata": {"kosakata": "min"}},
+        {"teks": "Ada juga tempelan di belakang", "ket": "Misalnya “-mu”. Pelajaran 2.10"}
+      ],
+      "rujukan": "Mausu'ah al-Lughah al-'Arabiyyah, bab imla"
+    },
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari dua kata",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu tulisan yang isinya dua kata.",
+          "ajak": "Lihat huruf pertamanya: dan, dengan, atau bagi.",
+          "ubin": [
+            {"kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ"}},
+            {"kata": {"kosakata": "qalam"}},
+            {"kata": {"lokasi": "114:6:3", "teks": "وَٱلنَّاسِ"}},
+            {"kata": {"kosakata": "wajada"}},
+            {"kata": {"lokasi": "1:2:2", "teks": "لِلَّهِ"}},
+            {"kata": {"kosakata": "yawm"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Itu cuma satu kata. Cari yang huruf depannya punya arti sendiri.",
+          "nama": "Dua kata",
+          "isi": "Benar. Huruf depannya punya arti sendiri, jadi isinya dua kata."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang berarti “dan manusia”.",
+          "ajak": "وَ berarti dan.",
+          "benar": [2],
+          "salah": "Belum tepat. Cari yang diawali وَ, lalu kata yang berarti manusia.",
+          "nama": "Dan manusia",
+          "kata": {"lokasi": "114:6:3", "teks": "وَٱلنَّاسِ", "bagian": ["وَ", "ٱلنَّاسِ"], "tandai": [0]},
+          "isi": "Benar. وَ berarti dan, lalu ٱلنَّاسِ berarti manusia."
+        }
+      ]
+    }
+  },
   "langkah": [
     {
       "judul": "Satu tulisan, dua kata",

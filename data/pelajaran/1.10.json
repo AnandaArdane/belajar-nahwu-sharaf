@@ -9,6 +9,81 @@
     "Kata yang hanya mirip bunyinya"
   ],
   "warna": "netral",
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Kata seakar",
+          "kata": {"kosakata": "ilm"},
+          "arti": "Kata-kata yang berasal dari huruf yang sama.",
+          "isi": "عِلْم artinya ilmu. Huruf asalnya ع ل م. Tiga huruf ini disebut akar."
+        }
+      ],
+      "catatan": "Karena hafal satu kata membantumu menebak kata lain yang satu keluarga dengannya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Ciri kata seakar",
+          "baris": [
+            {
+              "teks": "Huruf akarnya sama",
+              "ket": "Sama-sama ada ع ل م",
+              "kata": {"kosakata": "yalamu", "bagian": ["يَ", "عْلَمُ"], "tandai": [1]}
+            },
+            {"teks": "Urutannya sama", "ket": "ع dulu, lalu ل, lalu م", "kata": {"kosakata": "alim"}},
+            {"teks": "Artinya berdekatan", "ket": "Ilmu dan mengetahui", "kata": {"kosakata": "ilm"}}
+          ]
+        }
+      ],
+      "awas": "mirip bunyi belum tentu seakar. قَلْب artinya hati, كَلْب artinya anjing, dan huruf pertamanya berbeda."
+    },
+    "dalam": {
+      "judul": "Huruf asal dan tambahannya",
+      "isi": "Kata “main” bisa menjadi “bermain” dan “mainan”. Kata Arab juga begitu: ada huruf asal, ada huruf tambahan.",
+      "baris": [
+        {"teks": "Semuanya huruf asal", "ket": "خَلَقَ artinya menciptakan", "kata": {"kosakata": "khalaqa"}},
+        {
+          "teks": "Ada tambahan di depan",
+          "ket": "يَـ di awal kata ini tambahan",
+          "kata": {"kosakata": "yalamu", "bagian": ["يَ", "عْلَمُ"], "tandai": [1]}
+        },
+        {"teks": "Macam-macam tambahannya", "ket": "Dibahas di Tahap 8"}
+      ],
+      "rujukan": "Syadza al-'Arf, bab timbangan sharaf"
+    },
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari yang seakar",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata yang akarnya ع ل م.",
+          "ajak": "Perhatikan urutan hurufnya, dari kanan ke kiri.",
+          "ubin": [
+            {"kata": {"kosakata": "ilm"}},
+            {"kata": {"kosakata": "qalam"}},
+            {"kata": {"kosakata": "yalamu"}},
+            {"kata": {"kosakata": "qalb"}},
+            {"kata": {"kosakata": "alim"}},
+            {"kata": {"kosakata": "rahim"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Huruf akarnya bukan ع ل م. Perhatikan hurufnya satu per satu.",
+          "nama": "Seakar",
+          "isi": "Benar. Di dalamnya ada ع ل م, dengan urutan yang sama."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang seakar dengan رَحْمَٰن.",
+          "ajak": "Huruf akarnya ر ح م.",
+          "benar": [5],
+          "salah": "Belum tepat. Cari yang punya ر ح م, dengan urutan itu.",
+          "nama": "Seakar",
+          "kata": {"kosakata": "rahim"},
+          "isi": "Benar. رَحْمَٰن dan رَحِيم seakar, dan artinya berdekatan."
+        }
+      ]
+    }
+  },
   "langkah": [
     {
       "judul": "Kata yang seakar",
