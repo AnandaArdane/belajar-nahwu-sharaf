@@ -28,7 +28,7 @@
         {"judul": "Tanda isim: ال dan tanwin", "pendek": "Tanda isim", "pelajaran": ["2.2", "2.3"]},
         {"judul": "Nakirah dan ma'rifah", "pelajaran": ["2.4"]},
         {"judul": "Mudzakkar dan muannats", "pelajaran": ["2.5"]},
-        {"judul": "Mufrad, mutsanna, dan jamak", "pelajaran": ["2.6", "2.7", "2.8"]},
+        {"judul": "Mufrad, mutsanna, dan jamak", "pendek": "Jumlah isim", "pelajaran": ["2.6", "2.7", "2.8"]},
         {"judul": "Dhamir munfashil (kata ganti terpisah)", "pelajaran": ["2.9"]},
         {"judul": "Dhamir muttashil (kata ganti milik)", "pelajaran": ["2.10"]},
         {"judul": "Isim isyarah (kata tunjuk)", "pelajaran": ["2.11"]},

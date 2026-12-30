@@ -1,0 +1,312 @@
+{
+  "format": 1,
+  "id": "2.11",
+  "judul": "Isim isyarah (kata tunjuk)",
+  "pendek": "Isim isyarah",
+  "sebutan": "kata tunjuk",
+  "gambaran": "Isim isyarah adalah kata tunjuk, seperti ini dan itu. Bentuknya mengikuti dekat atau jauh, dan jenis yang ditunjuk.",
+  "poin": ["Ini, untuk yang dekat", "Itu, untuk yang jauh", "Bentuk untuk banyak orang"],
+  "warna": "isim",
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Isim isyarah",
+          "kata": {"lokasi": "106:3:3", "teks": "هَـٰذَا"},
+          "arti": "Kata tunjuk, seperti ini dan itu.",
+          "isi": "Kata ini artinya ini. Di ayatnya, yang ditunjuk adalah rumah, yaitu Kakbah."
+        }
+      ],
+      "catatan": "Karena kata tunjuk memberi tahu dekat atau jauh, dan laki-laki atau perempuan."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Ini, untuk yang dekat",
+          "baris": [
+            {"teks": "Mudzakkar", "ket": "Menunjuk rumah", "kata": {"lokasi": "106:3:3", "teks": "هَـٰذَا"}},
+            {"teks": "Muannats", "ket": "Menunjuk pohon", "kata": {"lokasi": "2:35:14", "teks": "هَـٰذِهِ"}}
+          ]
+        },
+        {
+          "judul": "Itu, untuk yang jauh",
+          "baris": [
+            {"teks": "Mudzakkar", "ket": "Menunjuk pengembalian", "kata": {"lokasi": "50:3:5", "teks": "ذَٰلِكَ"}},
+            {"teks": "Muannats", "ket": "Menunjuk ayat-ayat", "kata": {"lokasi": "2:252:1", "teks": "تِلْكَ"}}
+          ]
+        }
+      ],
+      "awas": "benda yang banyak dianggap seperti satu perempuan. Karena itu ayat-ayat ditunjuk dengan تِلْكَ."
+    },
+    "dalam": {
+      "judul": "Untuk banyak orang",
+      "isi": "Kalau yang ditunjuk banyak orang, bentuknya sama untuk laki-laki dan perempuan. Yang dibedakan hanya dekat dan jauhnya.",
+      "baris": [
+        {"teks": "Mereka ini, dekat", "ket": "Dibaca ha'ula'i", "kata": {"lokasi": "2:31:12", "teks": "هَـٰٓؤُلَآءِ"}},
+        {"teks": "Mereka itu, jauh", "ket": "Dibaca ula'ika", "kata": {"lokasi": "98:7:6", "teks": "أُو۟لَـٰٓئِكَ"}},
+        {"teks": "Selalu ma'rifah", "ket": "Yang ditunjuk pasti sudah jelas", "kata": {"lokasi": "106:3:3", "teks": "هَـٰذَا"}},
+        {"teks": "Akhirnya tidak berganti", "ket": "Pelajaran 5.2"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab na'at. an-Nahw al-Wadhih"
+    },
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba tunjuk",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata yang berarti “itu”.",
+          "ajak": "Keduanya berakhiran -ka.",
+          "ubin": [
+            {"kata": {"lokasi": "50:3:5", "teks": "ذَٰلِكَ"}},
+            {"kata": {"lokasi": "106:3:3", "teks": "هَـٰذَا"}},
+            {"kata": {"lokasi": "2:252:1", "teks": "تِلْكَ"}},
+            {"kata": {"lokasi": "2:35:14", "teks": "هَـٰذِهِ"}},
+            {"kata": {"lokasi": "112:1:2", "teks": "هُوَ"}},
+            {"kata": {"lokasi": "109:4:2", "teks": "أَنَا۠"}}
+          ],
+          "benar": [0, 2],
+          "salah": "Kata itu bukan “itu”. Cari kata tunjuk yang berakhiran -ka.",
+          "nama": "Itu",
+          "isi": "Benar. Kata itu menunjuk sesuatu yang jauh."
+        },
+        {
+          "minta": "Mana “ini” untuk كِتَـٰبٌ, sebuah kitab?",
+          "ajak": "Kitab mudzakkar atau muannats?",
+          "ubin": [
+            {"kata": {"lokasi": "2:35:14", "teks": "هَـٰذِهِ"}},
+            {"kata": {"lokasi": "106:3:3", "teks": "هَـٰذَا"}},
+            {"kata": {"lokasi": "2:252:1", "teks": "تِلْكَ"}},
+            {"kata": {"lokasi": "98:7:6", "teks": "أُو۟لَـٰٓئِكَ"}}
+          ],
+          "benar": [1],
+          "salah": "Kitab mudzakkar dan cuma satu. Cari “ini” untuk yang mudzakkar.",
+          "nama": "Ini, mudzakkar",
+          "kata": {"lokasi": "106:3:3", "teks": "هَـٰذَا"},
+          "isi": "Benar. Kitab mudzakkar, jadi memakai هَـٰذَا."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Ini: hadza dan hadzihi",
+      "isi": "Keduanya {isimisyarah|isim isyarah} untuk yang dekat. Hadza menunjuk yang {mudzakkar|mudzakkar}, dan hadzihi menunjuk yang {muannats|muannats}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "rumah ini", "kata": {"lokasi": "106:3:3-4", "teks": "هَـٰذَا ٱلْبَيْتِ", "dari": ["hadza", "bayt"]}},
+          {"label": "pohon ini", "kata": {"lokasi": "2:35:14-15", "teks": "هَـٰذِهِ ٱلشَّجَرَةَ", "dari": ["hadzihi"]}}
+        ]
+      }
+    },
+    {
+      "judul": "Itu: dzalika dan tilka",
+      "isi": "Untuk yang jauh, keduanya berakhiran -ka. Dzalika menunjuk yang {mudzakkar|mudzakkar}, dan tilka menunjuk yang {muannats|muannats}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "itu, mudzakkar", "kata": {"lokasi": "50:3:5", "teks": "ذَٰلِكَ", "dari": ["dzalika"]}},
+          {"label": "itu, muannats", "kata": {"lokasi": "2:252:1", "teks": "تِلْكَ", "dari": ["tilka"]}}
+        ]
+      }
+    },
+    {
+      "judul": "Mereka itu: ula'ika",
+      "isi": "Untuk banyak orang yang jauh, ada satu bentuk saja. Huruf وَ yang ditulis di dalamnya tidak dibaca panjang.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "98:7:6", "teks": "أُو۟لَـٰٓئِكَ", "dari": ["ulaika"]}}
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana kata tunjuk?",
+    "syarat": "isim=isyarah",
+    "benar": "{kunci} kata tunjuk.",
+    "salah": "{pilihan} bukan kata tunjuk.",
+    "lulus": "Kamu mengenali kata tunjuk. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "106:3:3", "teks": "هَـٰذَا"},
+          {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ"},
+          {"lokasi": "112:1:2", "teks": "هُوَ", "alasan": "هُوَ kata ganti, artinya dia."},
+          {"lokasi": "106:3:2", "teks": "رَبَّ"}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya ini."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "2:252:2", "teks": "ءَايَـٰتُ"},
+          {"lokasi": "2:252:3", "teks": "ٱللَّهِ"},
+          {"lokasi": "2:252:1", "teks": "تِلْكَ"},
+          {"lokasi": "2:30:3", "teks": "رَبُّكَ", "alasan": "Akhiran di رَبُّكَ artinya -mu, bukan kata tunjuk."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya itu."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "70:23:2", "teks": "هُمْ", "alasan": "هُمْ kata ganti, artinya mereka."},
+          {"lokasi": "24:35:19", "teks": "شَجَرَةٍ"},
+          {"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ"},
+          {"lokasi": "2:35:14", "teks": "هَـٰذِهِ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya ini."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "109:3:2", "teks": "أَنتُمْ", "alasan": "أَنتُمْ kata ganti, artinya kamu sekalian."},
+          {"lokasi": "98:7:6", "teks": "أُو۟لَـٰٓئِكَ"},
+          {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ"},
+          {"lokasi": "98:7:5", "teks": "ٱلصَّـٰلِحَـٰتِ"}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya mereka itu."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "1:5:1", "teks": "إِيَّاكَ", "alasan": "إِيَّاكَ kata ganti, artinya Engkau."},
+          {"lokasi": "1:4:1", "teks": "مَـٰلِكِ"},
+          {"lokasi": "50:3:5", "teks": "ذَٰلِكَ"},
+          {"lokasi": "68:37:3", "teks": "كِتَـٰبٌ"}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya itu."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Isim isyarah",
+    "baris": [
+      {"kata": {"lokasi": "106:3:3", "teks": "هَـٰذَا", "dari": ["hadza"]}, "teks": "Ini, untuk yang mudzakkar"},
+      {"kata": {"lokasi": "2:35:14", "teks": "هَـٰذِهِ", "dari": ["hadzihi"]}, "teks": "Ini, untuk yang muannats"},
+      {"kata": {"lokasi": "50:3:5", "teks": "ذَٰلِكَ", "dari": ["dzalika"]}, "teks": "Itu. Untuk yang muannats: تِلْكَ"},
+      {"kata": {"lokasi": "98:7:6", "teks": "أُو۟لَـٰٓئِكَ", "dari": ["ulaika"]}, "teks": "Mereka itu, untuk banyak orang"}
+    ],
+    "isi": "Lihat dua hal: dekat atau jauh, lalu {mudzakkar|mudzakkar} atau {muannats|muannats}. Semua {isimisyarah|isim isyarah} termasuk {marifah|ma'rifah}.",
+    "selain": {"kata": {"lokasi": "2:252:1-2", "teks": "تِلْكَ ءَايَـٰتُ"}, "teks": "Benda yang banyak ditunjuk dengan tilka."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["hadza", "ulaika", "bayt", "syajarah", "tilka"],
+          "kata": ["tilka", "bayt", "hadza", "ulaika", "syajarah"],
+          "ingat": {
+            "tilka": "Untuk yang jauh dan muannats.",
+            "bayt": "Mudzakkar, jadi ditunjuk dengan hadza.",
+            "hadza": "Untuk yang dekat dan mudzakkar.",
+            "ulaika": "Untuk banyak orang yang jauh.",
+            "syajarah": "Muannats, jadi ditunjuk dengan hadzihi."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru kata tunjuk",
+      "syarat": ["isim=isyarah"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "106:3", "kata": ["فَلْيَعْبُدُوا۟", "رَبَّ", "هَـٰذَا", "ٱلْبَيْتِ"]}],
+          "petunjuk": "Ketuk kata tunjuknya. Ada satu.",
+          "jawab": ["106:3:3"],
+          "umpan": {
+            "106:3:1": "Kata ini berarti maka hendaklah mereka menyembah. Itu kata kerja.",
+            "106:3:2": "Kata ini berarti Tuhan. Itu bukan kata tunjuk.",
+            "106:3:3": "Benar, kata ini berarti ini.",
+            "106:3:4": "Kata ini berarti rumah, yaitu yang ditunjuk."
+          },
+          "alasan": "Rumah mudzakkar, jadi ditunjuk dengan hadza.",
+          "arti": {"ayat": "106:3", "teks": "Maka hendaklah mereka menyembah Tuhan pemilik rumah ini (Kakbah)."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "95:3", "kata": ["وَهَـٰذَا", "ٱلْبَلَدِ", "ٱلْأَمِينِ"]}],
+          "petunjuk": "Ketuk kata tunjuknya. Ada satu.",
+          "jawab": ["95:3:1"],
+          "umpan": {
+            "95:3:1": "Benar. Huruf di depannya berarti demi, lalu sesudahnya ini.",
+            "95:3:2": "Kata ini berarti kota, yaitu yang ditunjuk.",
+            "95:3:3": "Kata ini berarti yang aman. Itu kata sifat."
+          },
+          "alasan": "Kota yang dimaksud adalah Mekah. Katanya mudzakkar, jadi memakai hadza.",
+          "arti": {"ayat": "95:3", "teks": "dan demi kota (Mekah) ini yang aman,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "23:10", "kata": ["أُو۟لَـٰٓئِكَ", "هُمُ", "ٱلْوَٰرِثُونَ"]}],
+          "petunjuk": "Ketuk kata tunjuknya. Ada satu.",
+          "jawab": ["23:10:1"],
+          "umpan": {"23:10:1": "Benar, kata ini berarti mereka itu.", "23:10:2": "Kata ini berarti mereka. Itu kata ganti.", "23:10:3": "Kata ini berarti orang-orang yang akan mewarisi."},
+          "alasan": "Yang ditunjuk banyak orang, jadi memakai ula'ika.",
+          "arti": {"ayat": "23:10", "teks": "Mereka itulah orang-orang yang akan mewarisi,"}
+        },
+        {
+          "id": "buru-4",
+          "ayat": [{"lokasi": "26:2", "kata": ["تِلْكَ", "ءَايَـٰتُ", "ٱلْكِتَـٰبِ", "ٱلْمُبِينِ"]}],
+          "petunjuk": "Ketuk kata tunjuknya. Ada satu.",
+          "jawab": ["26:2:1"],
+          "umpan": {
+            "26:2:1": "Benar, kata ini berarti itu.",
+            "26:2:2": "Kata ini berarti ayat-ayat, yaitu yang ditunjuk.",
+            "26:2:3": "Kata ini berarti kitab. Itu bukan kata tunjuk.",
+            "26:2:4": "Kata ini berarti yang jelas. Itu kata sifat."
+          },
+          "alasan": "Ayat-ayat adalah banyak benda, jadi ditunjuk dengan tilka."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "106:3", "kata": ["فَلْيَعْبُدُوا۟", "رَبَّ", "هَـٰذَا", "ٱلْبَيْتِ"]},
+        {"lokasi": "2:35:12-15", "kata": ["وَلَا", "تَقْرَبَا", "هَـٰذِهِ", "ٱلشَّجَرَةَ"]},
+        {"lokasi": "2:252:1-3", "kata": ["تِلْكَ", "ءَايَـٰتُ", "ٱللَّهِ"]},
+        {"lokasi": "98:7:6-9", "kata": ["أُو۟لَـٰٓئِكَ", "هُمْ", "خَيْرُ", "ٱلْبَرِيَّةِ"]},
+        {"lokasi": "107:2", "kata": ["فَذَٰلِكَ", "ٱلَّذِى", "يَدُعُّ", "ٱلْيَتِيمَ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "106:3:3-4",
+          "pilihan": [
+            {"teks": "rumah itu", "dari": ["bayt", "tilka"]},
+            {"teks": "rumah ini", "dari": ["bayt", "hadza"], "kutipan": "rumah ini"},
+            {"teks": "rumah kami", "dari": ["bayt", "rabbuna"]},
+            {"teks": "agama ini", "dari": ["din", "hadza"]}
+          ],
+          "jawab": 1,
+          "alasan": "Kata pertama menunjuk yang dekat."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "2:35:14-15",
+          "pilihan": [
+            {"teks": "pohon itu", "dari": ["syajarah", "tilka"]},
+            {"teks": "bumi ini", "dari": ["ard", "hadzihi"]},
+            {"teks": "pohon kami", "dari": ["syajarah", "rabbuna"]},
+            {"teks": "pohon ini", "dari": ["syajarah", "hadzihi"], "kutipan": "pohon ini"}
+          ],
+          "jawab": 3,
+          "alasan": "Pohon muannats, jadi ditunjuk dengan hadzihi."
+        },
+        {"id": "ayat-3", "nyala": "2:252:1", "pilihan": ["tilka", "hadzihi", "hum", "huwa"], "jawab": 0, "alasan": "Untuk yang jauh dan muannats."},
+        {"id": "ayat-4", "nyala": "98:7:6", "pilihan": ["antum", "hadza", "ulaika", "nahnu"], "jawab": 2, "alasan": "Untuk banyak orang yang jauh."},
+        {"id": "ayat-5", "nyala": "107:2:1", "pilihan": ["hadza", "dzalika", "antum", "anta"], "jawab": 1, "alasan": "Huruf di depannya hanya menyambung. Sesudahnya kata tunjuk untuk yang jauh."}
+      ]
+    }
+  ]
+}

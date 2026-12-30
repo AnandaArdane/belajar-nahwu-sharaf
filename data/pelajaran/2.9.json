@@ -1,0 +1,274 @@
+{
+  "format": 1,
+  "id": "2.9",
+  "judul": "Dhamir munfashil (kata ganti terpisah)",
+  "pendek": "Dhamir munfashil",
+  "sebutan": "kata ganti",
+  "gambaran": "Dhamir adalah kata ganti, seperti aku, kamu, dan dia. Dhamir munfashil ditulis sendiri, tidak menempel ke kata lain.",
+  "poin": ["Aku, kami, kamu, dan kalian", "Dia dan mereka", "Kenapa ada kata iyyaka"],
+  "warna": "isim",
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Dhamir",
+          "kata": {"lokasi": "112:1:2", "teks": "هُوَ"},
+          "arti": "Kata ganti, seperti aku, kamu, dan dia.",
+          "isi": "Kata ini artinya dia, untuk laki-laki. Di ayat ini, yang dimaksud adalah Allah."
+        },
+        {"nama": "Munfashil", "kata": {"lokasi": "109:4:2", "teks": "أَنَا۠"}, "arti": "Kata ganti yang ditulis sendiri.", "isi": "Munfashil artinya terpisah. Kata ini artinya aku."}
+      ],
+      "catatan": "Karena al-Quran sering memakai “Dia”, “kami”, dan “kamu”. Kamu perlu tahu siapa yang dimaksud."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Yang berbicara",
+          "baris": [
+            {"teks": "Aku", "ket": "Satu orang", "kata": {"lokasi": "109:4:2", "teks": "أَنَا۠"}},
+            {"teks": "Kami", "ket": "Dua orang atau lebih", "kata": {"lokasi": "2:11:10", "teks": "نَحْنُ"}}
+          ]
+        },
+        {
+          "judul": "Yang diajak bicara",
+          "baris": [
+            {"teks": "Kamu", "ket": "Satu laki-laki", "kata": {"lokasi": "2:32:10", "teks": "أَنتَ"}},
+            {"teks": "Kalian", "ket": "Banyak orang", "kata": {"lokasi": "109:3:2", "teks": "أَنتُمْ"}}
+          ]
+        }
+      ],
+      "awas": "أَنَا۠ ada alif di akhirnya, tetapi dibaca pendek kalau disambung."
+    },
+    "dalam": {
+      "judul": "Dia, mereka, dan iyyaka",
+      "isi": "Iyyaka artinya Engkau juga, tetapi dipakai untuk yang dikenai perbuatan: Engkau yang kami sembah.",
+      "baris": [
+        {"teks": "Dia laki-laki", "ket": "Untuk isim yang mudzakkar", "kata": {"lokasi": "112:1:2", "teks": "هُوَ"}},
+        {"teks": "Dia perempuan", "ket": "Untuk isim yang muannats", "kata": {"lokasi": "97:5:2", "teks": "هِىَ"}},
+        {"teks": "Mereka", "ket": "Untuk banyak orang", "kata": {"lokasi": "70:23:2", "teks": "هُمْ"}},
+        {"teks": "Engkau, yang dikenai perbuatan", "ket": "Di depan, jadi artinya hanya kepada Engkau", "kata": {"lokasi": "1:5:1", "teks": "إِيَّاكَ"}}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab mubtada dan bab maf'ul bih"
+    },
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari kata gantinya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata ganti.",
+          "ajak": "Cari yang menggantikan nama orang.",
+          "ubin": [
+            {"kata": {"lokasi": "109:4:2", "teks": "أَنَا۠"}},
+            {"kata": {"lokasi": "112:1:3", "teks": "ٱللَّهُ"}},
+            {"kata": {"lokasi": "112:1:2", "teks": "هُوَ"}},
+            {"kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ"}},
+            {"kata": {"lokasi": "2:11:10", "teks": "نَحْنُ"}},
+            {"kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ"}}
+          ],
+          "syarat": "isim=dhamir",
+          "benar": [0, 2, 4],
+          "salah": "Kata itu menyebut orangnya langsung, bukan menggantikannya. Coba yang lain.",
+          "nama": "Dhamir",
+          "isi": "Benar. Kata itu menggantikan nama orang, dan ditulis sendiri."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang berarti “mereka”.",
+          "ajak": "Dibaca hum.",
+          "ubin": [
+            {"kata": {"lokasi": "112:1:2", "teks": "هُوَ"}},
+            {"kata": {"lokasi": "109:3:2", "teks": "أَنتُمْ"}},
+            {"kata": {"lokasi": "70:23:2", "teks": "هُمْ"}},
+            {"kata": {"lokasi": "2:11:10", "teks": "نَحْنُ"}}
+          ],
+          "benar": [2],
+          "salah": "Itu kata ganti, tetapi bukan mereka. Cari yang dibaca hum.",
+          "nama": "Mereka",
+          "kata": {"lokasi": "70:23:2", "teks": "هُمْ"},
+          "isi": "Benar. Kata ini dibaca hum, artinya mereka."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Yang berbicara dan yang diajak bicara",
+      "isi": "{dhamirmunfashil|Dhamir munfashil} berdiri sendiri, seperti kata biasa. Hafalkan bersama artinya, dimulai dari yang paling sering.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "aku", "kata": {"lokasi": "109:4:2", "teks": "أَنَا۠", "dari": ["ana"]}},
+          {"label": "kami", "kata": {"lokasi": "2:11:10", "teks": "نَحْنُ", "dari": ["nahnu"]}},
+          {"label": "kamu, satu laki-laki", "kata": {"lokasi": "2:32:10", "teks": "أَنتَ", "dari": ["anta"]}}
+        ]
+      }
+    },
+    {
+      "judul": "Dia: huwa dan hiya",
+      "isi": "Huwa untuk yang {mudzakkar|mudzakkar}, dan hiya untuk yang {muannats|muannats}. Benda juga memakai kata ganti ini, sesuai jenisnya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "dia, mudzakkar", "kata": {"lokasi": "112:1:2", "teks": "هُوَ", "dari": ["huwa"]}},
+          {"label": "dia, muannats", "kata": {"lokasi": "57:15:12", "teks": "هِىَ", "dari": ["hiya"]}}
+        ]
+      }
+    },
+    {
+      "judul": "Anta dan iyyaka",
+      "isi": "Keduanya berarti Engkau. Anta untuk yang melakukan atau yang dibicarakan. Iyyaka untuk yang dikenai perbuatan, seperti di al-Fatihah.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "Engkau", "kata": {"lokasi": "2:32:10", "teks": "أَنتَ", "dari": ["anta"]}},
+          {"label": "Engkau, yang disembah", "kata": {"lokasi": "1:5:1", "teks": "إِيَّاكَ", "dari": ["iyyaka"]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana kata ganti?",
+    "syarat": "isim=dhamir",
+    "benar": "{kunci} kata ganti.",
+    "salah": "{pilihan} bukan kata ganti.",
+    "lulus": "Kamu mengenali kata ganti yang berdiri sendiri. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [{"lokasi": "112:1:3", "teks": "ٱللَّهُ"}, {"lokasi": "112:1:2", "teks": "هُوَ"}, {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ"}, {"lokasi": "28:20:2", "teks": "رَجُلٌ"}],
+        "jawab": 1,
+        "alasan": "Artinya dia."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [{"lokasi": "68:37:3", "teks": "كِتَـٰبٌ"}, {"lokasi": "50:37:8", "teks": "قَلْبٌ"}, {"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ"}, {"lokasi": "109:4:2", "teks": "أَنَا۠"}],
+        "jawab": 3,
+        "alasan": "Artinya aku."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [{"lokasi": "2:11:10", "teks": "نَحْنُ"}, {"lokasi": "2:11:11", "teks": "مُصْلِحُونَ"}, {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ"}, {"lokasi": "24:37:1", "teks": "رِجَالٌ"}],
+        "jawab": 0,
+        "alasan": "Artinya kami."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [{"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ"}, {"lokasi": "107:3:5", "teks": "ٱلْمِسْكِينِ"}, {"lokasi": "70:23:2", "teks": "هُمْ"}, {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"}],
+        "jawab": 2,
+        "alasan": "Artinya mereka."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [{"lokasi": "1:4:3", "teks": "ٱلدِّينِ"}, {"lokasi": "1:5:1", "teks": "إِيَّاكَ"}, {"lokasi": "1:3:1", "teks": "ٱلرَّحْمَـٰنِ"}, {"lokasi": "1:2:4", "teks": "ٱلْعَـٰلَمِينَ"}],
+        "jawab": 1,
+        "alasan": "Artinya Engkau."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Dhamir munfashil",
+    "baris": [
+      {"kata": {"lokasi": "109:4:2", "teks": "أَنَا۠", "dari": ["ana"]}, "teks": "Aku. Untuk kami: نَحْنُ"},
+      {"kata": {"lokasi": "2:32:10", "teks": "أَنتَ", "dari": ["anta"]}, "teks": "Kamu. Untuk kalian: أَنتُمْ"},
+      {"kata": {"lokasi": "112:1:2", "teks": "هُوَ", "dari": ["huwa"]}, "teks": "Dia laki-laki. Untuk perempuan: هِىَ"},
+      {"kata": {"lokasi": "70:23:2", "teks": "هُمْ", "dari": ["hum"]}, "teks": "Mereka"}
+    ],
+    "isi": "{dhamirmunfashil|Dhamir munfashil} ditulis sendiri. Karena sudah jelas siapa yang dimaksud, semuanya {marifah|ma'rifah}.",
+    "selain": {"kata": {"lokasi": "1:5:1", "teks": "إِيَّاكَ"}, "teks": "Engkau, tetapi untuk yang dikenai perbuatan."},
+    "nanti": "Ada juga {dhamirmuttashil|dhamir muttashil}, yaitu kata ganti yang menempel di akhir kata."
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["hum", "ana", "antum", "nahnu", "anta"],
+          "kata": ["nahnu", "anta", "hum", "ana", "antum"],
+          "ingat": {
+            "nahnu": "Untuk dua orang atau lebih yang berbicara.",
+            "anta": "Untuk satu laki-laki. Kepada Allah, artinya Engkau.",
+            "hum": "Untuk banyak orang yang dibicarakan.",
+            "ana": "Untuk satu orang yang berbicara.",
+            "antum": "Untuk banyak orang yang diajak bicara."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru kata ganti",
+      "syarat": ["isim=dhamir"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "112:1", "kata": ["قُلْ", "هُوَ", "ٱللَّهُ", "أَحَدٌ"]}],
+          "petunjuk": "Ketuk kata gantinya. Ada satu.",
+          "jawab": ["112:1:2"],
+          "umpan": {
+            "112:1:1": "Kata ini berarti katakanlah. Itu kata kerja.",
+            "112:1:2": "Benar, kata ini berarti dia.",
+            "112:1:3": "Ini nama Allah, bukan kata ganti.",
+            "112:1:4": "Kata ini berarti Yang Maha Esa. Itu bukan kata ganti."
+          },
+          "alasan": "Huwa menggantikan nama Allah yang disebut sesudahnya.",
+          "arti": {"ayat": "112:1", "teks": "Katakanlah, \"Dia-lah Allah, Yang Maha Esa."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "109:3", "kata": ["وَلَآ", "أَنتُمْ", "عَـٰبِدُونَ", "مَآ", "أَعْبُدُ"]}],
+          "petunjuk": "Ketuk kata gantinya. Ada satu.",
+          "jawab": ["109:3:2"],
+          "umpan": {
+            "109:3:1": "Kata ini berarti dan bukan. Itu bukan isim.",
+            "109:3:2": "Benar, kata ini berarti kamu sekalian.",
+            "109:3:3": "Kata ini berarti para penyembah. Itu bukan kata ganti.",
+            "109:3:4": "Kata ini berarti apa yang. Itu bukan kata ganti.",
+            "109:3:5": "Kata ini berarti aku menyembah. Itu kata kerja."
+          },
+          "alasan": "Yang diajak bicara orang-orang kafir, jadi memakai kata untuk banyak orang.",
+          "arti": {"ayat": "109:3", "teks": "Dan kamu bukan penyembah Tuhan yang aku sembah."}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "37:19", "kata": ["فَإِنَّمَا", "هِىَ", "زَجْرَةٌ", "وَٰحِدَةٌ", "فَإِذَا", "هُمْ", "يَنظُرُونَ"]}],
+          "petunjuk": "Ketuk kata gantinya. Ada dua.",
+          "jawab": ["37:19:2", "37:19:6"],
+          "umpan": {
+            "37:19:1": "Kata ini berarti maka sesungguhnya. Itu bukan isim.",
+            "37:19:2": "Benar, kata ini berarti dia, untuk yang muannats. Cari lagi.",
+            "37:19:3": "Kata ini berarti teriakan. Itu bukan kata ganti.",
+            "37:19:4": "Kata ini berarti satu. Itu bukan kata ganti.",
+            "37:19:5": "Kata ini berarti maka tiba-tiba. Itu bukan kata ganti.",
+            "37:19:6": "Benar, kata ini berarti mereka. Cari lagi.",
+            "37:19:7": "Kata ini berarti melihat. Itu kata kerja."
+          },
+          "alasan": "Hiya untuk yang muannats, dan hum untuk banyak orang.",
+          "arti": {"ayat": "37:19", "teks": "Maka sesungguhnya kebangkitan itu hanya dengan satu teriakan saja, maka tiba-tiba mereka meIihatnya."}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "112:1", "kata": ["قُلْ", "هُوَ", "ٱللَّهُ", "أَحَدٌ"]},
+        {"lokasi": "109:4:1-3", "kata": ["وَلَآ", "أَنَا۠", "عَابِدٌ"]},
+        {"lokasi": "109:3:1-3", "kata": ["وَلَآ", "أَنتُمْ", "عَـٰبِدُونَ"]},
+        {"lokasi": "1:5:1-2", "kata": ["إِيَّاكَ", "نَعْبُدُ"]},
+        {"lokasi": "2:11:8-11", "kata": ["قَالُوٓا۟", "إِنَّمَا", "نَحْنُ", "مُصْلِحُونَ"]},
+        {"lokasi": "57:15:12-13", "kata": ["هِىَ", "مَوْلَىٰكُمْ ۖ"]}
+      ],
+      "soal": [
+        {"id": "ayat-1", "nyala": "112:1:2", "pilihan": ["ana", "huwa", "nahnu", "hum"], "jawab": 1, "alasan": "Untuk satu laki-laki. Untuk Allah juga dipakai kata ini."},
+        {"id": "ayat-2", "nyala": "109:4:2", "pilihan": ["huwa", "hum", "antum", "ana"], "jawab": 3, "alasan": "Yang berbicara satu orang."},
+        {"id": "ayat-3", "nyala": "109:3:2", "pilihan": ["antum", "nahnu", "hum", "ana"], "jawab": 0, "alasan": "Yang diajak bicara banyak orang."},
+        {"id": "ayat-4", "nyala": "1:5:1", "pilihan": ["nahnu", "hum", "iyyaka", "ana"], "jawab": 2, "alasan": "Untuk yang dikenai perbuatan. Kata sesudahnya berarti kami menyembah."},
+        {"id": "ayat-5", "nyala": "2:11:10", "pilihan": ["hum", "nahnu", "ana", "antum"], "jawab": 1, "alasan": "Yang berbicara lebih dari satu orang."},
+        {"id": "ayat-6", "nyala": "57:15:12", "pilihan": ["nahnu", "ana", "hum", "hiya"], "jawab": 3, "alasan": "Untuk yang muannats. Yang dimaksud neraka, disebut tepat sebelumnya."}
+      ]
+    }
+  ]
+}

@@ -464,3 +464,45 @@ test('bentuk dipecah menjadi awalan dan akhiran', () => {
   assert.deepEqual(pecah('95:4:2'), { awalan: '', akhiran: 'ـْـنَا' }); // خَلَقْنَا
   assert.equal(pecah('7:23:1'), null); // قَالَا
 });
+
+test('syarat isim Tahap 2 mengikuti potongan dan bentuk katanya', () => {
+  const uji = (syarat, lokasi) => penuhi(syarat, r.kata.get(lokasi), r);
+  for (const [syarat, ya, bukan, ragu] of [
+    ['isim=muannats', ['24:35:19', '99:2:2'], ['68:37:3', '2:30:9'], []],
+    ['isim=mutsanna', ['5:23:2', '90:8:4'], ['28:20:2', '55:2:2', '55:3:2', '107:3:5'], []],
+    ['isim=jamak', ['109:1:3', '98:3:2'], ['5:23:2'], []],
+    // Pada لَهُمْ, kata gantinya menempel di huruf jar.
+    ['isim=dhamir', ['112:1:2', '1:5:1', '90:2:1'], ['112:1:3', '2:11:3', '2:30:3'], []],
+    // Pada رَبِّ di 26:117, "ku" tidak ditulis. ك di مَـٰلِكِ bagian dari katanya.
+    ['isim=milik', ['2:30:3', '80:35:1'], ['1:4:1', '114:3:1', '70:23:2', '1:7:4'], ['26:117:2']],
+    ['isim=isyarah', ['106:3:3', '95:3:1', '98:7:6'], ['112:1:2', '106:3:4'], ['5:24:15']],
+  ]) {
+    for (const l of ya) assert.equal(uji(syarat, l), true, `${syarat} ${l}`);
+    for (const l of bukan) assert.equal(uji(syarat, l), false, `${syarat} ${l}`);
+    for (const l of ragu) assert.equal(uji(syarat, l), null, `${syarat} ${l}`);
+  }
+});
+
+test('isim yang jumlahnya tidak disebut dan berakhiran seperti mutsanna memang untuk satu', () => {
+  const mirip = /[َا\u0670]نِ?[\u064B-\u0652]?$|َيْنِ$/u;
+  const lema = new Set();
+  for (const k of r.kata.values()) {
+    if (k.jenis !== 'isim' || /jumlah=/.test(k.bentuk) || !mirip.test(k.teks)) continue;
+    const inti = r.potongan.get(k.lokasi).find((p) => p.peran === 'inti');
+    if (inti.kelas === 'N' || inti.kelas === 'ADJ') lema.add(inti.lema);
+  }
+  // Pada setiap lema ini, -an bagian dari bentuk satunya. Lema baru perlu dibaca dulu.
+  assert.deepEqual([...lema].filter((l) => !/ن$/u.test(l)), []);
+});
+
+test('pilihan cek boleh gabungan dua kata, hanya dengan rujukan', () => {
+  const masalah = (ubah) => {
+    const p = salin(pelajaran['2.12.json']);
+    ubah(p.cek);
+    return periksaPelajaran(p, r).join('\n');
+  };
+  const pilihan = (lokasi, teks) => (cek) => { cek.soal[0].pilihan[0] = { lokasi, teks }; };
+  assert.equal(masalah(() => {}), '');
+  assert.match(masalah(pilihan('1:4', 'مَـٰلِكِ يَوْمِ ٱلدِّينِ')), /paling banyak dua kata/);
+  assert.match(masalah((cek) => { delete cek.rujukan; cek.syarat = 'tanwin'; }), /harus satu kata dari ayat/);
+});

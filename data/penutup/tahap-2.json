@@ -1,0 +1,96 @@
+{
+  "format": 1,
+  "tahap": 2,
+  "judul": "Quraisy ayat 1–4",
+  "hasil": {
+    "isi": "Kamu sudah mengenali isim di surah ini, lengkap dengan tandanya.",
+    "ayat": [
+      {"lokasi": "106:1", "kata": ["لِإِيلَـٰفِ", "قُرَيْشٍ"], "tandai": [1], "arti": "Karena kebiasaan orang-orang Quraisy,"},
+      {"lokasi": "106:2", "kata": ["إِۦلَـٰفِهِمْ", "رِحْلَةَ", "ٱلشِّتَآءِ", "وَٱلصَّيْفِ"], "tandai": [0, 1, 2, 3], "arti": "(yaitu) kebiasaan mereka bepergian pada musim dingin dan musim panas."},
+      {"lokasi": "106:3", "kata": ["فَلْيَعْبُدُوا۟", "رَبَّ", "هَـٰذَا", "ٱلْبَيْتِ"], "tandai": [1, 2, 3], "arti": "Maka hendaklah mereka menyembah Tuhan pemilik rumah ini (Kakbah)."},
+      {
+        "lokasi": "106:4",
+        "kata": ["ٱلَّذِىٓ", "أَطْعَمَهُم", "مِّن", "جُوعٍ", "وَءَامَنَهُم", "مِّنْ", "خَوْفٍۭ"],
+        "tandai": [6],
+        "arti": "Yang telah memberi makanan kepada mereka untuk menghilangkan lapar dan mengamankan mereka dari ketakutan."
+      }
+    ]
+  },
+  "latihan": [
+    {
+      "jenis": "ketuk-tanda",
+      "judul": "Ketuk bagian yang jadi tanda",
+      "syarat": ["al", "tanwin"],
+      "petunjuk": "Ketuk ال atau tanwin yang ada di kata ini.",
+      "bukan": "Cari ال di awal, atau harakat rangkap di akhir.",
+      "terlewat": "Lihat lagi: ada ال di awal, atau tanwin di akhir?",
+      "soal": [
+        {
+          "id": "tutup-1",
+          "kata": {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "bagian": ["ٱلْ", "بَيْ", "تِ"]},
+          "jawab": {"0": "al"},
+          "alasan": "Diawali ال, jadi ma'rifah: rumah yang sudah jelas, yaitu Kakbah."
+        },
+        {
+          "id": "tutup-2",
+          "kata": {"lokasi": "106:2:3", "teks": "ٱلشِّتَآءِ", "bagian": ["ٱل", "شِّتَآ", "ءِ"]},
+          "jawab": {"0": "al"},
+          "alasan": "Diawali ال, jadi ma'rifah. Bunyi lam-nya melebur ke huruf sesudahnya."
+        },
+        {"id": "tutup-3", "kata": {"lokasi": "106:3:2", "teks": "رَبَّ", "bagian": ["رَ", "بَّ"]}, "jawab": {}, "alasan": "Kata ini tetap isim walaupun tidak punya ال atau tanwin."},
+        {"id": "tutup-4", "kata": {"lokasi": "106:4:7", "teks": "خَوْفٍۭ", "bagian": ["خَوْ", "فٍۭ"]}, "jawab": {"1": "tanwin"}, "alasan": "Akhirnya bertanwin, jadi nakirah. Artinya ketakutan."}
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "106:1", "kata": ["لِإِيلَـٰفِ", "قُرَيْشٍ"]},
+        {"lokasi": "106:2", "kata": ["إِۦلَـٰفِهِمْ", "رِحْلَةَ", "ٱلشِّتَآءِ", "وَٱلصَّيْفِ"]},
+        {"lokasi": "106:3", "kata": ["فَلْيَعْبُدُوا۟", "رَبَّ", "هَـٰذَا", "ٱلْبَيْتِ"]}
+      ],
+      "soal": [
+        {"id": "tutup-5", "nyala": "106:1:2", "pilihan": ["muhammad", "quraysh", "firawn", "rasul"], "jawab": 1, "alasan": "Nama suku. Bertanwin, tetapi tetap ma'rifah."},
+        {
+          "id": "tutup-6",
+          "nyala": "106:2:1",
+          "pilihan": [
+            {"teks": "kebiasaan kami", "dari": ["rabbuna"]},
+            {"teks": "kebiasaanmu", "dari": ["rabbuka"]},
+            {"teks": "kebiasaanku", "dari": ["rabbi"]},
+            {"teks": "kebiasaan mereka", "dari": ["hum"], "kutipan": "kebiasaan mereka"}
+          ],
+          "jawab": 3,
+          "alasan": "Akhirannya -him, artinya milik mereka."
+        },
+        {"id": "tutup-7", "nyala": "106:2:2", "pilihan": ["rihlah", "bayt", "qawm", "din"], "jawab": 0, "alasan": "Muannats, karena ada ة di akhirnya."},
+        {"id": "tutup-8", "nyala": "106:2:3", "pilihan": ["shayf", "yawm", "syita", "ard"], "jawab": 2, "alasan": "Diawali ال. Musim yang satu lagi disebut sesudahnya."},
+        {
+          "id": "tutup-9",
+          "nyala": "106:2:4",
+          "pilihan": [
+            {"teks": "dan musim dingin", "dari": ["wa", "syita"]},
+            {"teks": "dan musim panas", "dari": ["wa", "shayf"], "kutipan": "dan musim panas"},
+            {"teks": "dan bumi", "dari": ["wa", "ard"]},
+            {"teks": "dan rumah", "dari": ["wa", "bayt"]}
+          ],
+          "jawab": 1,
+          "alasan": "Huruf di depannya berarti dan."
+        },
+        {
+          "id": "tutup-10",
+          "nyala": "106:3:3-4",
+          "pilihan": [
+            {"teks": "rumah itu", "dari": ["bayt", "tilka"]},
+            {"teks": "kota ini", "dari": ["balad", "hadza"]},
+            {"teks": "rumah mereka", "dari": ["bayt", "hum"]},
+            {"teks": "rumah ini", "dari": ["bayt", "hadza"], "kutipan": "rumah ini"}
+          ],
+          "jawab": 3,
+          "alasan": "Rumah mudzakkar dan dekat, jadi ditunjuk dengan hadza."
+        }
+      ]
+    }
+  ]
+}

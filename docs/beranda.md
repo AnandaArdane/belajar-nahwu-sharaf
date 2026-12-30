@@ -46,7 +46,7 @@ Satu kata menyala setelah pelajaran paling awal yang memenuhi salah satu dari in
 | `dasar` | Artinya |
 | --- | --- |
 | `arti` | Arti semua bagian katanya sudah diajarkan di kosakata. ال tidak dihitung |
-| `tanda` | Jenis katanya bisa dikenali dari syarat yang sudah diajarkan, misalnya ال di 2.2 atau fi'il di 3.1 |
+| `tanda` | Jenis katanya bisa dikenali dari syarat yang sudah diajarkan, misalnya ال di 2.2 atau fi'il di 3.1. Syarat `isim=` tidak dihitung, karena tidak selalu terlihat dari tulisannya |
 | `contoh` | Kata di ayat itu menjadi contoh pelajarannya di kurikulum |
 | `pilah` | Tidak ada yang cocok, jadi menunggu 4.11, "Memilah setiap kata" |
 
