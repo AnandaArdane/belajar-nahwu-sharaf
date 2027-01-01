@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "tahap": 6,
+  "kata": [
+    {"id": "shulh", "ar": "صُلْح", "pelajaran": "6.1", "arti": [
+      {"arti": "perdamaian", "lokasi": "4:128:16", "kutipan": "perdamaian itu lebih baik"}
+    ]},
+    {"id": "khayr", "ar": "خَيْر", "pelajaran": "6.1", "arti": [
+      {"arti": "lebih baik", "lokasi": "97:3:3", "kutipan": "lebih baik dari seribu bulan"}
+    ]},
+    {"id": "akhraja", "ar": "أَخْرَجَ", "pelajaran": "6.1", "arti": [
+      {"arti": "mengeluarkan", "lokasi": "99:2:1", "kutipan": "bumi telah mengeluarkan"}
+    ]},
+    {"id": "atsqal", "ar": "أَثْقَال", "pelajaran": "6.1", "arti": [
+      {"arti": "beban-beban berat", "lokasi": "99:2:3", "kutipan": "beban-beban berat"}
+    ]},
+    {"id": "wayl", "ar": "وَيْل", "pelajaran": "6.1", "arti": [
+      {"arti": "kecelakaan", "lokasi": "104:1:1", "kutipan": "Kecelakaanlah bagi setiap pengumpat"}
+    ]},
+    {"id": "akhirah", "ar": "ٱلْـَٔاخِرَة", "pelajaran": "6.2", "arti": [
+      {"arti": "akhirat", "lokasi": "87:17:1", "kutipan": "kehidupan akhirat adalah lebih baik"}
+    ]},
+    {"id": "ghafur", "ar": "غَفُور", "pelajaran": "6.2", "arti": [
+      {"arti": "Maha Pengampun", "lokasi": "85:14:2", "kutipan": "Yang Maha Pengampun"}
+    ]},
+    {"id": "wadud", "ar": "وَدُود", "pelajaran": "6.2", "arti": [
+      {"arti": "Maha Pengasih", "lokasi": "85:14:3", "kutipan": "Maha Pengasih"}
+    ]},
+    {"id": "muhith", "ar": "مُحِيط", "pelajaran": "6.2", "arti": [
+      {"arti": "mengepung", "lokasi": "85:20:4", "kutipan": "mengepung mereka"}
+    ]},
+    {"id": "majid", "ar": "مَجِيد", "pelajaran": "6.2", "arti": [
+      {"arti": "yang mulia", "lokasi": "85:21:4", "kutipan": "yang mulia"}
+    ]},
+    {"id": "maradh", "ar": "مَرَض", "pelajaran": "6.3", "arti": [
+      {"arti": "penyakit", "lokasi": "2:10:3", "kutipan": "ada penyakit"}
+    ]},
+    {"id": "adzab", "ar": "عَذَاب", "pelajaran": "6.3", "arti": [
+      {"arti": "siksa", "lokasi": "2:7:11", "kutipan": "bagi mereka siksa"}
+    ]},
+    {"id": "habl", "ar": "حَبْل", "pelajaran": "6.3", "arti": [
+      {"arti": "tali", "lokasi": "111:5:3", "kutipan": "ada tali dari sabut"}
+    ]},
+    {"id": "jid", "ar": "جِيد", "pelajaran": "6.3", "arti": [
+      {"arti": "leher", "lokasi": "111:5:2", "kutipan": "di lehernya"}
+    ]},
+    {"id": "masad", "ar": "مَسَد", "pelajaran": "6.3", "arti": [
+      {"arti": "sabut", "lokasi": "111:5:5", "kutipan": "dari sabut"}
+    ]}
+  ]
+}

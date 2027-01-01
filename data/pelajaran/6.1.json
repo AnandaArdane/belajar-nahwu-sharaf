@@ -1,0 +1,457 @@
+{
+  "format": 1,
+  "id": "6.1",
+  "judul": "Jumlah ismiyyah dan fi'liyyah",
+  "pendek": "Ismiyyah dan fi'liyyah",
+  "gambaran": "Kalimat bahasa Arab dibagi dua, dilihat dari kata pokok pertamanya: isim atau fi'il.",
+  "poin": ["Kalimat yang diawali isim", "Kalimat yang diawali fi'il", "Huruf di depan tidak dihitung"],
+  "warna": "netral",
+  "kata": {"lokasi": "4:128:16-17", "teks": "وَٱلصُّلْحُ خَيْرٌ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Jumlah ismiyyah",
+          "kata": {"lokasi": "4:128:16-17", "teks": "وَٱلصُّلْحُ خَيْرٌ"},
+          "arti": "Kalimat yang diawali isim.",
+          "isi": "Artinya perdamaian itu lebih baik. Kata pertamanya {isim|isim}, yaitu perdamaian."
+        },
+        {
+          "nama": "Jumlah fi'liyyah",
+          "kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ"},
+          "arti": "Kalimat yang diawali fi'il.",
+          "isi": "Artinya Dia menciptakan manusia. Kata pertamanya {fiil|fi'il}, yaitu menciptakan."
+        }
+      ],
+      "catatan": "Karena dari kata pertama, kamu sudah tahu harus mencari apa: berita, atau pelaku."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Lihat kata pertamanya",
+          "baris": [
+            {
+              "teks": "Ismiyyah: cari beritanya",
+              "ket": "Perdamaian itu kenapa? Lebih baik",
+              "kata": {"lokasi": "4:128:16-17", "teks": "وَٱلصُّلْحُ خَيْرٌ"}
+            },
+            {
+              "teks": "Fi'liyyah: cari pelakunya",
+              "ket": "Siapa yang datang? Pertolongan Allah",
+              "kata": {"lokasi": "110:1:2-3", "teks": "جَآءَ نَصْرُ"}
+            },
+            {
+              "teks": "Huruf di depan tidak dihitung",
+              "ket": "Dan, sungguh, tidak",
+              "kata": {"lokasi": "91:9:1-2", "teks": "قَدْ أَفْلَحَ"}
+            }
+          ]
+        }
+      ],
+      "awas": "Yang dilihat kata pokoknya. إِيَّاكَ نَعْبُدُ tetap {filiyyah|fi'liyyah}, karena {isim|isim} di depannya cuma objek yang dipindah."
+    },
+    "dalam": {
+      "judul": "Apa bedanya di telinga orang Arab?",
+      "isi": "Isinya bisa mirip, tetapi rasanya lain.",
+      "baris": [
+        {
+          "teks": "Ismiyyah: keadaan yang tetap",
+          "ket": "Segala puji bagi Allah",
+          "kata": {"lokasi": "1:2:1-2", "teks": "ٱلْحَمْدُ لِلَّهِ"}
+        },
+        {
+          "teks": "Fi'liyyah: kejadian, ada waktunya",
+          "ket": "Telah datang pertolongan",
+          "kata": {"lokasi": "110:1:2-3", "teks": "جَآءَ نَصْرُ"}
+        }
+      ],
+      "rujukan": "at-Tathbiq an-Nahwi, bab jumlah"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Dua orang menceritakan hal yang sama. Yang satu mulai dari orangnya: “Ali, dia sudah makan.” Yang satu mulai dari kejadiannya: “Sudah makan si Ali.”",
+          "Bahasa Arab memberi nama untuk dua cara ini: jumlah {ismiyyah|ismiyyah} dan jumlah {filiyyah|fi'liyyah}. Jumlah artinya kalimat."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Dilihat dari kata pertamanya",
+        "isi": [
+          "Kalimat bahasa Arab dibagi dua. Kalau kata pokok pertamanya {isim|isim}, namanya jumlah {ismiyyah|ismiyyah}. Kalau kata pokok pertamanya {fiil|fi'il}, namanya jumlah {filiyyah|fi'liyyah}.",
+          "Kalimat yang diawali {fiil|fi'il} menceritakan kejadian: apa yang terjadi, lalu siapa pelakunya. Kalimat yang diawali {isim|isim} menyebut dulu siapa yang dibicarakan, baru beritanya."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Isi sama, pembukanya beda",
+        "isi": "Dua baris ini isinya sama, yaitu Ali makan. Lihat kata paling kanan, karena bahasa Arab dibaca dari kanan.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Fi'liyyah",
+                "arti": "Diawali “makan”",
+                "kata": {"bentuk": "أَكَلَ عَلِيٌّ"},
+                "baca": "akala 'aliyyun"
+              },
+              {
+                "nama": "Ismiyyah",
+                "arti": "Diawali “Ali”",
+                "kata": {"bentuk": "عَلِيٌّ أَكَلَ"},
+                "baca": "'aliyyun akala"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara menentukannya",
+        "isi": "Jangan tertipu huruf kecil di depan.",
+        "baris": [
+          {
+            "teks": "Lewati huruf di depan",
+            "ket": "“Sungguh” dilewati",
+            "kata": [{"lokasi": "91:9:1-2", "teks": "قَدْ أَفْلَحَ"}]
+          },
+          {
+            "teks": "Lihat kata pokok pertama",
+            "ket": "Beruntung: fi'il",
+            "kata": [{"lokasi": "91:9:2", "teks": "أَفْلَحَ"}]
+          },
+          {
+            "teks": "Cek apakah kata itu dipindah",
+            "ket": "Objek yang dimajukan tidak dihitung",
+            "kata": [{"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: az-Zalzalah ayat 2",
+        "isi": "{ismiyyah|Ismiyyah} atau {filiyyah|fi'liyyah}?",
+        "ayat": {"lokasi": "99:2", "teks": "وَأَخْرَجَتِ ٱلْأَرْضُ أَثْقَالَهَا"},
+        "baris": [
+          {
+            "arti": "dan mengeluarkan",
+            "baca": "wa akhrajati",
+            "kata": {"lokasi": "99:2:1", "teks": "وَأَخْرَجَتِ"}
+          },
+          {"arti": "bumi", "baca": "al-ardhu", "kata": {"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ"}},
+          {
+            "arti": "beban-bebannya",
+            "baca": "atsqaalahaa",
+            "kata": {"lokasi": "99:2:3", "teks": "أَثْقَالَهَا"}
+          }
+        ],
+        "penutup": "Lewati “dan”. Kata pokok pertamanya {fiil|fi'il}, jadi ini jumlah {filiyyah|fi'liyyah}."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Ada {fiil|fi'il} di dalamnya berarti {filiyyah|fi'liyyah}",
+            "benar": "Yang dilihat kata pembukanya. “Ali, dia makan” tetap {ismiyyah|ismiyyah}."
+          },
+          {"salah": "Jumlah artinya banyaknya", "benar": "Di nahwu, jumlah artinya kalimat."}
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba lihat kata pertamanya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu jumlah fi'liyyah.",
+          "ajak": "Cari yang dibuka dengan perbuatan.",
+          "ubin": [
+            {"kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ"}},
+            {"kata": {"lokasi": "4:128:16-17", "teks": "وَٱلصُّلْحُ خَيْرٌ"}},
+            {"kata": {"lokasi": "110:1:2-3", "teks": "جَآءَ نَصْرُ"}},
+            {"kata": {"lokasi": "1:2:1-2", "teks": "ٱلْحَمْدُ لِلَّهِ"}},
+            {"kata": {"lokasi": "2:54:2-3", "teks": "قَالَ مُوسَىٰ"}},
+            {"kata": {"lokasi": "112:2:1-2", "teks": "ٱللَّهُ ٱلصَّمَدُ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Kata pertamanya isim.",
+          "nama": "Jumlah fi'liyyah",
+          "isi": "Benar. Kata pokok pertamanya fi'il."
+        },
+        {
+          "minta": "إِيَّاكَ نَعْبُدُ termasuk kalimat apa?",
+          "ajak": "Artinya: hanya Engkau yang kami sembah.",
+          "ubin": [{"teks": "ismiyyah"}, {"teks": "fi'liyyah"}],
+          "benar": [1],
+          "salah": "Belum. Isim di depan itu objek yang dipindah.",
+          "nama": "Fi'liyyah",
+          "kata": {"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ"},
+          "isi": "Benar. Asalnya “kami menyembah Engkau”. Objeknya dipindah ke depan supaya artinya “hanya”."
+        },
+        {
+          "minta": "لَيْلَةُ ٱلْقَدْرِ خَيْرٌ. Kalimat ini termasuk apa?",
+          "ajak": "Artinya: malam kemuliaan itu lebih baik.",
+          "ubin": [{"teks": "ismiyyah"}, {"teks": "fi'liyyah"}],
+          "benar": [0],
+          "salah": "Belum. Kata pertamanya “malam”. Itu isim atau fi'il?",
+          "nama": "Ismiyyah",
+          "kata": {"lokasi": "97:3:1", "teks": "لَيْلَةُ"},
+          "isi": "Benar. Diawali “malam”, dan itu isim."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Lihat kata pokok pertamanya",
+      "isi": "Kalau kata pertamanya {isim|isim}, kalimatnya jumlah {ismiyyah|ismiyyah}. Kalau {fiil|fi'il}, kalimatnya jumlah {filiyyah|fi'liyyah}. Jumlah artinya kalimat.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "ismiyyah",
+            "kata": {"lokasi": "4:128:16-17", "teks": "وَٱلصُّلْحُ خَيْرٌ", "dari": ["shulh", "khayr"]}
+          },
+          {"label": "fi'liyyah", "kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "dari": []}}
+        ]
+      }
+    },
+    {
+      "judul": "Isinya boleh memuat fi'il",
+      "isi": "Yang dilihat hanya pembukanya. Kalimat “matahari berjalan” diawali matahari, jadi tetap {ismiyyah|ismiyyah}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "ismiyyah, lalu fi'il",
+            "kata": {"lokasi": "36:38:1-2", "teks": "وَٱلشَّمْسُ تَجْرِى", "dari": []}
+          },
+          {
+            "label": "fi'liyyah",
+            "kata": {"lokasi": "99:2:1-2", "teks": "وَأَخْرَجَتِ ٱلْأَرْضُ", "dari": ["akhraja"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Yang tidak dihitung",
+      "isi": "Huruf di depan dilewati. Objek yang dipindah ke depan juga tidak dihitung, jadi kalimatnya tetap {filiyyah|fi'liyyah}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "huruf di depan", "kata": {"lokasi": "91:9:1-2", "teks": "قَدْ أَفْلَحَ", "dari": []}},
+          {"label": "objek di depan", "kata": {"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ", "dari": []}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana jumlah ismiyyah?",
+    "syarat": "susunan=ismiyyah",
+    "benar": "{kunci} diawali isim.",
+    "salah": "{pilihan} diawali fi'il.",
+    "lulus": "Kamu sudah bisa membedakan dua jenis kalimat. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "89:6:4-5", "teks": "فَعَلَ رَبُّكَ"},
+          {"lokasi": "110:1:2-3", "teks": "جَآءَ نَصْرُ"},
+          {"lokasi": "1:2:1-2", "teks": "ٱلْحَمْدُ لِلَّهِ"},
+          {"lokasi": "97:4:1-2", "teks": "تَنَزَّلُ ٱلْمَلَـٰٓئِكَةُ"}
+        ],
+        "jawab": 2,
+        "alasan": "Segala puji, lalu beritanya: bagi Allah."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "91:11:1-2", "teks": "كَذَّبَتْ ثَمُودُ"},
+          {"lokasi": "4:128:16-17", "teks": "وَٱلصُّلْحُ خَيْرٌ"},
+          {"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ", "alasan": "Kata pertamanya objek yang dipindah."},
+          {"lokasi": "91:9:1-2", "teks": "قَدْ أَفْلَحَ", "alasan": "Lewati hurufnya, lalu ada fi'il."}
+        ],
+        "jawab": 1,
+        "alasan": "Perdamaian itu, lalu beritanya: lebih baik."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "63:1:9-10", "teks": "وَٱللَّهُ يَعْلَمُ"},
+          {"lokasi": "89:22:1-2", "teks": "وَجَآءَ رَبُّكَ"},
+          {"lokasi": "96:5:1-2", "teks": "عَلَّمَ ٱلْإِنسَـٰنَ"},
+          {"lokasi": "99:6:2-3", "teks": "يَصْدُرُ ٱلنَّاسُ"}
+        ],
+        "jawab": 0,
+        "alasan": "Kata keduanya fi'il, tetapi pembukanya nama Allah."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "80:34:2-3", "teks": "يَفِرُّ ٱلْمَرْءُ"},
+          {"lokasi": "105:1:4-5", "teks": "فَعَلَ رَبُّكَ"},
+          {"lokasi": "83:6:2-3", "teks": "يَقُومُ ٱلنَّاسُ"},
+          {"lokasi": "112:1:2-3", "teks": "هُوَ ٱللَّهُ"}
+        ],
+        "jawab": 3,
+        "alasan": "Kata ganti juga isim. Artinya Dialah Allah."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "97:4:1-2", "teks": "تَنَزَّلُ ٱلْمَلَـٰٓئِكَةُ"},
+          {"lokasi": "14:24:11-12", "teks": "أَصْلُهَا ثَابِتٌ"},
+          {"lokasi": "110:1:2-3", "teks": "جَآءَ نَصْرُ"},
+          {"lokasi": "95:4:1-2", "teks": "لَقَدْ خَلَقْنَا", "alasan": "Lewati hurufnya, lalu ada fi'il."}
+        ],
+        "jawab": 1,
+        "alasan": "Akarnya, lalu beritanya: teguh."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Dua jenis kalimat",
+    "baris": [
+      {
+        "kata": {"lokasi": "4:128:16-17", "teks": "وَٱلصُّلْحُ خَيْرٌ", "dari": ["shulh", "khayr"]},
+        "teks": "Ismiyyah: diawali isim"
+      },
+      {
+        "kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "dari": []},
+        "teks": "Fi'liyyah: diawali fi'il"
+      }
+    ],
+    "isi": "Lewati huruf di depan, lalu lihat kata pokok pertamanya. Di {ismiyyah|ismiyyah} cari beritanya, di {filiyyah|fi'liyyah} cari pelakunya.",
+    "selain": {
+      "kata": {"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ"},
+      "teks": "Tetap fi'liyyah. Isimnya objek yang dipindah."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["shulh", "khayr", "akhraja", "atsqal", "wayl"],
+          "kata": ["akhraja", "wayl", "shulh", "atsqal", "khayr"],
+          "ingat": {
+            "shulh": "Ada di an-Nisa' ayat 128, saat suami istri berselisih.",
+            "khayr": "Ada di al-Qadr ayat 3, tentang malam kemuliaan.",
+            "akhraja": "Ada di az-Zalzalah ayat 2, yang dilakukan bumi.",
+            "atsqal": "Ada di az-Zalzalah ayat 2. Seakar dengan ثَقُلَتْ, berat.",
+            "wayl": "Membuka surah al-Humazah dan al-Mutaffifin."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru fi'il pembukanya",
+      "syarat": ["jenis=fiil"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "96:2", "kata": ["خَلَقَ", "ٱلْإِنسَـٰنَ", "مِنْ", "عَلَقٍ"]}],
+          "petunjuk": "Ketuk fi'il yang membuka kalimat ini.",
+          "jawab": ["96:2:1"],
+          "umpan": {
+            "96:2:1": "Benar, artinya menciptakan. Kalimatnya dibuka dengan perbuatan.",
+            "96:2:2": "Artinya manusia. Itu isim, yang diciptakan.",
+            "96:2:3": "Artinya dari. Itu huruf jar.",
+            "96:2:4": "Artinya segumpal darah. Itu isim."
+          },
+          "alasan": "Kata pertamanya fi'il, jadi ini jumlah fi'liyyah. Pelakunya Dia, yaitu Allah.",
+          "arti": {"ayat": "96:2", "teks": "Dia telah menciptakan manusia dari segumpal darah."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "99:2", "kata": ["وَأَخْرَجَتِ", "ٱلْأَرْضُ", "أَثْقَالَهَا"]}],
+          "petunjuk": "Ketuk fi'il yang membuka kalimat ini.",
+          "jawab": ["99:2:1"],
+          "umpan": {
+            "99:2:1": "Benar, artinya dan mengeluarkan. “Dan” dilewati.",
+            "99:2:2": "Artinya bumi. Itu isim, pelakunya.",
+            "99:2:3": "Artinya beban-beban beratnya. Itu isim, yang dikeluarkan."
+          },
+          "alasan": "Lewati “dan”, lalu kata pokok pertamanya fi'il. Ini jumlah fi'liyyah.",
+          "arti": {"ayat": "99:2", "teks": "dan bumi telah mengeluarkan beban-beban berat (yang dikandung)nya,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [
+            {"lokasi": "95:4", "kata": ["لَقَدْ", "خَلَقْنَا", "ٱلْإِنسَـٰنَ", "فِىٓ", "أَحْسَنِ", "تَقْوِيمٍ"]}
+          ],
+          "petunjuk": "Ketuk fi'il yang membuka kalimat ini.",
+          "jawab": ["95:4:2"],
+          "umpan": {
+            "95:4:1": "Artinya sesungguhnya. Itu huruf, jadi dilewati.",
+            "95:4:2": "Benar, artinya Kami menciptakan.",
+            "95:4:3": "Artinya manusia. Itu isim, yang diciptakan.",
+            "95:4:4": "Artinya di dalam. Itu huruf jar.",
+            "95:4:5": "Artinya sebaik-baik. Itu isim.",
+            "95:4:6": "Artinya bentuk. Itu isim."
+          },
+          "alasan": "Kata pertamanya huruf. Kata pokok pertamanya fi'il, jadi ini jumlah fi'liyyah.",
+          "arti": {
+            "ayat": "95:4",
+            "teks": "sesungguhnya Kami telah menciptakan manusia dalam bentuk yang sebaik-baiknya."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "4:128:16-17", "kata": ["وَٱلصُّلْحُ", "خَيْرٌ ۗ"]},
+        {"lokasi": "97:3", "kata": ["لَيْلَةُ", "ٱلْقَدْرِ", "خَيْرٌ", "مِّنْ", "أَلْفِ", "شَهْرٍ"]},
+        {"lokasi": "99:2", "kata": ["وَأَخْرَجَتِ", "ٱلْأَرْضُ", "أَثْقَالَهَا"]},
+        {"lokasi": "104:1", "kata": ["وَيْلٌ", "لِّكُلِّ", "هُمَزَةٍ", "لُّمَزَةٍ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "4:128:16",
+          "pilihan": ["fitnah", "shulh", "ju", "nimah"],
+          "jawab": 1,
+          "alasan": "Ini isim yang membuka kalimatnya, jadi kalimat ini ismiyyah."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "97:3:3",
+          "pilihan": ["aliyah", "amin", "khayr", "azhim"],
+          "jawab": 2,
+          "alasan": "Ini berita tentang malam kemuliaan."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "99:2:1",
+          "pilihan": ["akhraja", "khalaqa", "jaala", "arsala"],
+          "jawab": 0,
+          "alasan": "Fi'il yang membuka kalimat. Pelakunya bumi."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "99:2:3",
+          "pilihan": ["jibal", "hijarah", "amwal", "atsqal"],
+          "jawab": 3,
+          "alasan": "Ini yang dikeluarkan bumi."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "104:1:1",
+          "pilihan": ["khawf", "wayl", "khusr", "fitnah"],
+          "jawab": 1,
+          "alasan": "Isim ini membuka kalimat, jadi kalimatnya ismiyyah."
+        }
+      ]
+    }
+  ]
+}

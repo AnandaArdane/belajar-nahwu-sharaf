@@ -1,0 +1,482 @@
+{
+  "format": 1,
+  "id": "6.2",
+  "judul": "Mubtada dan khabar",
+  "gambaran": "Kalimat ismiyyah punya dua bagian: yang dibicarakan dan beritanya. Keduanya rafa'.",
+  "poin": ["Yang dibicarakan: mubtada", "Beritanya: khabar", "Bedanya dengan na'at"],
+  "warna": "netral",
+  "kata": {"lokasi": "4:128:16-17", "teks": "وَٱلصُّلْحُ خَيْرٌ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Mubtada",
+          "kata": {"lokasi": "4:128:16", "teks": "وَٱلصُّلْحُ"},
+          "arti": "Isim yang dibicarakan.",
+          "isi": "Dulu kita sebut subjek. Di sini yang dibicarakan adalah perdamaian."
+        },
+        {
+          "nama": "Khabar",
+          "kata": {"lokasi": "4:128:17", "teks": "خَيْرٌ"},
+          "arti": "Berita tentang mubtada.",
+          "isi": "Dulu kita sebut predikat. Perdamaian itu kenapa? Lebih baik."
+        }
+      ],
+      "catatan": "Karena kalimat tanpa {khabar|khabar} terasa menggantung. “Perdamaian itu...” membuat orang menunggu lanjutannya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Ciri mubtada dan khabar",
+          "baris": [
+            {
+              "teks": "Dua-duanya rafa'",
+              "ket": "Akhirnya sama-sama dhammah",
+              "kata": {"lokasi": "4:128:16-17", "teks": "وَٱلصُّلْحُ خَيْرٌ"}
+            },
+            {
+              "teks": "Mubtada biasanya ma'rifah",
+              "ket": "Supaya jelas siapa yang dibicarakan",
+              "kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ"}
+            },
+            {
+              "teks": "Khabar biasanya nakirah",
+              "ket": "Maha Pengampun",
+              "kata": {"lokasi": "2:218:14-15", "teks": "وَٱللَّهُ غَفُورٌ"}
+            }
+          ]
+        }
+      ],
+      "awas": "{khabar|Khabar} bukan {naat|na'at}. “Negeri yang aman” belum selesai, sedangkan “negeri itu aman” sudah selesai."
+    },
+    "dalam": {
+      "judul": "Kenapa rafa'?",
+      "isi": "Setiap {irab|i'rab} ada 'amilnya. Di sini 'amilnya tidak terlihat.",
+      "baris": [
+        {
+          "teks": "Mubtada rafa'",
+          "ket": "Karena di awal, tanpa 'amil yang tampak",
+          "kata": {"lokasi": "2:218:14", "teks": "وَٱللَّهُ", "bagian": ["وَٱللَّ", "هُ"], "tandai": [1]}
+        },
+        {
+          "teks": "Khabar rafa'",
+          "ket": "Karena menjadi pasangan mubtada",
+          "kata": {"lokasi": "2:218:15", "teks": "غَفُورٌ", "bagian": ["غَفُو", "رٌ"], "tandai": [1]}
+        },
+        {"teks": "Kalau ada كَانَ atau إِنَّ", "ket": "Salah satunya nashab. Pelajaran 6.9 dan 6.10"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab mubtada dan khabar. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Kamu menelepon teman: “Eh, si Budi...” Temanmu langsung bertanya, “Kenapa Budi?” Nah, Budi adalah {mubtada|mubtada}, dan jawaban “kenapa”-nya adalah {khabar|khabar}.",
+          "Tanpa {khabar|khabar}, temanmu akan terus menunggu."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Dua bagian kalimat ismiyyah",
+        "isi": [
+          "{mubtada|Mubtada} adalah yang dibicarakan. {khabar|Khabar} adalah berita tentangnya. Kalau salah satunya tidak ada, kalimatnya belum selesai.",
+          "Dua-duanya {rafa|rafa'}, jadi biasanya berbunyi u. {mubtada|Mubtada} umumnya sudah jelas yang mana, misalnya ada ال, nama orang, atau kata ganti. {khabar|Khabar} umumnya tanpa ال.",
+          "Kata “adalah” tidak ditulis. Kamu menambahkannya sendiri saat mengartikan."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Mubtada dan khabar dalam kalimat pendek",
+        "isi": "Kata kanan {mubtada|mubtada}, kata kiri {khabar|khabar}. Tulisan kecil menjelaskan jenis mubtadanya.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Rumah itu besar",
+                "arti": "Mubtada ada ال, khabar tidak",
+                "kata": {"bentuk": "ٱلْبَيْتُ كَبِيرٌ", "bagian": ["ٱلْبَيْتُ كَبِي", "رٌ"], "tandai": [1]},
+                "baca": "al-baitu kabiirun"
+              },
+              {
+                "nama": "Muhammad seorang rasul",
+                "arti": "Mubtada nama orang",
+                "kata": {"bentuk": "مُحَمَّدٌ رَسُولٌ", "bagian": ["مُحَمَّدٌ رَسُو", "لٌ"], "tandai": [1]},
+                "baca": "muhammadun rasuulun"
+              },
+              {
+                "nama": "Dia Maha Mengetahui",
+                "arti": "Mubtada kata ganti",
+                "kata": {"bentuk": "هُوَ عَلِيمٌ", "bagian": ["هُوَ عَلِي", "مٌ"], "tandai": [1]},
+                "baca": "huwa 'aliimun"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara menemukannya",
+        "isi": "Dua pertanyaan dan satu pengecekan.",
+        "baris": [
+          {
+            "teks": "Siapa atau apa yang dibicarakan?",
+            "ket": "Allah",
+            "kata": [{"lokasi": "2:218:14", "teks": "وَٱللَّهُ"}]
+          },
+          {
+            "teks": "Kenapa dengan dia?",
+            "ket": "Maha Pengampun",
+            "kata": [{"lokasi": "2:218:15", "teks": "غَفُورٌ"}]
+          },
+          {
+            "teks": "Cek akhirnya",
+            "ket": "Sama-sama rafa'",
+            "kata": [{"lokasi": "2:218:14-15", "teks": "وَٱللَّهُ غَفُورٌ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Ikhlas ayat 2",
+        "isi": "Di sini khabarnya memakai ال.",
+        "ayat": {"lokasi": "112:2", "teks": "ٱللَّهُ ٱلصَّمَدُ"},
+        "baris": [
+          {
+            "arti": "Allah",
+            "baca": "allaahu",
+            "kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ", "bagian": ["ٱللَّ", "هُ"], "tandai": [1]}
+          },
+          {
+            "arti": "tempat meminta segala sesuatu",
+            "baca": "ash-shamadu",
+            "kata": {"lokasi": "112:2:2", "teks": "ٱلصَّمَدُ", "bagian": ["ٱلصَّمَ", "دُ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "{khabar|Khabar} biasanya tanpa ال. Kalau memakai ال seperti ini, artinya terasa lebih tegas: cuma Dia, bukan yang lain."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "{khabar|Khabar} harus memakai ال seperti mubtadanya",
+            "benar": "Itu aturan sifat. {mubtada|Mubtada} dan {khabar|khabar} justru biasanya berbeda."
+          },
+          {
+            "salah": "Mencari kata “adalah”",
+            "benar": "Tidak ada di tulisan Arabnya. Tambahkan sendiri saat mengartikan."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari pasangannya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu mubtada.",
+          "ajak": "Cari yang dibicarakan, bukan beritanya.",
+          "ubin": [
+            {"kata": {"lokasi": "4:128:16", "teks": "وَٱلصُّلْحُ"}},
+            {"kata": {"lokasi": "4:128:17", "teks": "خَيْرٌ"}},
+            {"kata": {"lokasi": "2:218:14", "teks": "وَٱللَّهُ"}},
+            {"kata": {"lokasi": "2:218:15", "teks": "غَفُورٌ"}},
+            {"kata": {"lokasi": "97:3:1-2", "teks": "لَيْلَةُ ٱلْقَدْرِ"}},
+            {"kata": {"lokasi": "2:218:16", "teks": "رَّحِيمٌ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Itu beritanya. Cari yang dibicarakan.",
+          "nama": "Mubtada",
+          "isi": "Benar. Itulah yang dibicarakan di kalimatnya."
+        },
+        {
+          "minta": "Pada لَيْلَةُ ٱلْقَدْرِ خَيْرٌ, mana khabarnya?",
+          "ajak": "Artinya: malam kemuliaan itu lebih baik.",
+          "ubin": [
+            {"kata": {"lokasi": "97:3:1", "teks": "لَيْلَةُ"}},
+            {"kata": {"lokasi": "97:3:2", "teks": "ٱلْقَدْرِ"}},
+            {"kata": {"lokasi": "97:3:3", "teks": "خَيْرٌ"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. Cari berita tentang malam itu.",
+          "nama": "Khabar",
+          "kata": {"lokasi": "97:3:3", "teks": "خَيْرٌ"},
+          "isi": "Benar. Kata ini berita tentang malam kemuliaan."
+        },
+        {
+          "minta": "“Rumah itu besar”, ٱلْبَيْتُ كَبِيرٌ. Kata kedua itu apa?",
+          "ajak": "Bandingkan ال di dua katanya.",
+          "ubin": [{"teks": "sifat"}, {"teks": "khabar"}],
+          "benar": [1],
+          "salah": "Belum. Kata keduanya tanpa ال, padahal kata pertamanya ada ال.",
+          "nama": "Khabar",
+          "kata": {"lokasi": "2:217:10", "teks": "كَبِيرٌ", "bagian": ["كَبِي", "رٌ"], "tandai": [1]},
+          "isi": "Benar. Cuma kata pertama yang ada ال, jadi ini kalimat, bukan benda dan sifatnya."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Siapa yang dibicarakan, dan kenapa dia?",
+      "isi": "Yang dibicarakan disebut {mubtada|mubtada}, beritanya disebut {khabar|khabar}. Dua-duanya {rafa|rafa'}. Kata “adalah” tidak ditulis.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "mubtada",
+            "kata": {"lokasi": "4:128:16", "teks": "وَٱلصُّلْحُ", "bagian": ["وَٱلصُّلْ", "حُ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "khabar",
+            "kata": {"lokasi": "4:128:17", "teks": "خَيْرٌ", "bagian": ["خَيْ", "رٌ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Khabar bukan na'at",
+      "isi": "{naat|Na'at} meniru man'utnya, jadi sama-sama tanpa ال. {khabar|Khabar} biasanya tanpa ال, sedangkan mubtadanya {marifah|ma'rifah}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "na'at, belum selesai",
+            "kata": {"lokasi": "88:12:2-3", "teks": "عَيْنٌ جَارِيَةٌ", "dari": []}
+          },
+          {
+            "label": "khabar, sudah selesai",
+            "kata": {"lokasi": "87:17:1-2", "teks": "وَٱلْـَٔاخِرَةُ خَيْرٌ", "dari": ["akhirah"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Mubtada bisa berupa kata ganti",
+      "isi": "Kata ganti sudah {marifah|ma'rifah}, jadi sering menjadi {mubtada|mubtada}. Ia {mabni|mabni}, jadi i'rabnya dilihat dari tempatnya.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "nama", "kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ", "dari": []}},
+          {
+            "label": "isim dengan ال",
+            "kata": {"lokasi": "87:17:1", "teks": "وَٱلْـَٔاخِرَةُ", "dari": ["akhirah"]}
+          },
+          {"label": "kata ganti", "kata": {"lokasi": "112:1:2", "teks": "هُوَ", "dari": []}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana mubtada dan khabar?",
+    "syarat": "susunan=mubtada-khabar",
+    "benar": "{kunci} mubtada dan khabarnya.",
+    "salah": "{pilihan} bukan mubtada dan khabar.",
+    "lulus": "Kamu sudah bisa menemukan mubtada dan khabar. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "78:2:2-3", "teks": "ٱلنَّبَإِ ٱلْعَظِيمِ", "alasan": "Man'ut dan na'at."},
+          {"lokasi": "97:3:1-2", "teks": "لَيْلَةُ ٱلْقَدْرِ", "alasan": "Idhafah."},
+          {"lokasi": "4:128:16-17", "teks": "وَٱلصُّلْحُ خَيْرٌ"},
+          {"lokasi": "105:1:4-5", "teks": "فَعَلَ رَبُّكَ", "alasan": "Diawali fi'il."}
+        ],
+        "jawab": 2,
+        "alasan": "Perdamaian itu kenapa? Lebih baik."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "87:17:1-2", "teks": "وَٱلْـَٔاخِرَةُ خَيْرٌ"},
+          {"lokasi": "95:3:2-3", "teks": "ٱلْبَلَدِ ٱلْأَمِينِ", "alasan": "Man'ut dan na'at."},
+          {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ", "alasan": "Huruf jar dan isimnya."},
+          {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ", "alasan": "Idhafah."}
+        ],
+        "jawab": 0,
+        "alasan": "Akhirat itu kenapa? Lebih baik."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "88:12:2-3", "teks": "عَيْنٌ جَارِيَةٌ", "alasan": "Man'ut dan na'at."},
+          {"lokasi": "83:6:2-3", "teks": "يَقُومُ ٱلنَّاسُ", "alasan": "Diawali fi'il."},
+          {"lokasi": "114:1:3-4", "teks": "بِرَبِّ ٱلنَّاسِ", "alasan": "Idhafah."},
+          {"lokasi": "14:24:11-12", "teks": "أَصْلُهَا ثَابِتٌ"}
+        ],
+        "jawab": 3,
+        "alasan": "Akarnya kenapa? Teguh."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ", "alasan": "Man'ut dan na'at."},
+          {"lokasi": "112:1:2-3", "teks": "هُوَ ٱللَّهُ"},
+          {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ", "alasan": "Idhafah."},
+          {"lokasi": "110:1:2-3", "teks": "جَآءَ نَصْرُ", "alasan": "Diawali fi'il."}
+        ],
+        "jawab": 1,
+        "alasan": "Siapa Dia? Allah."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "104:6:1-2", "teks": "نَارُ ٱللَّهِ", "alasan": "Idhafah."},
+          {"lokasi": "88:13:2-3", "teks": "سُرُرٌ مَّرْفُوعَةٌ", "alasan": "Man'ut dan na'at."},
+          {"lokasi": "49:5:10-11", "teks": "وَٱللَّهُ غَفُورٌ"},
+          {"lokasi": "97:4:1-2", "teks": "تَنَزَّلُ ٱلْمَلَـٰٓئِكَةُ", "alasan": "Diawali fi'il."}
+        ],
+        "jawab": 2,
+        "alasan": "Dan Allah Maha Pengampun."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Mubtada dan khabar",
+    "baris": [
+      {
+        "kata": {"lokasi": "4:128:16", "teks": "وَٱلصُّلْحُ", "bagian": ["وَٱلصُّلْ", "حُ"], "tandai": [1], "dari": []},
+        "teks": "Mubtada: yang dibicarakan"
+      },
+      {
+        "kata": {"lokasi": "4:128:17", "teks": "خَيْرٌ", "bagian": ["خَيْ", "رٌ"], "tandai": [1], "dari": []},
+        "teks": "Khabar: beritanya"
+      }
+    ],
+    "isi": "Keduanya {rafa|rafa'}. {mubtada|Mubtada} biasanya {marifah|ma'rifah} dan {khabar|khabar} biasanya {nakirah|nakirah}.",
+    "selain": {
+      "kata": {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ"},
+      "teks": "Ini man'ut dan na'at, belum menjadi kalimat."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["akhirah", "ghafur", "wadud", "muhith", "majid"],
+          "kata": ["wadud", "majid", "akhirah", "muhith", "ghafur"],
+          "ingat": {
+            "akhirah": "Ada di al-A'la ayat 17, kehidupan sesudah dunia.",
+            "ghafur": "Ada di al-Buruj ayat 14. Ingat kata istigfar.",
+            "wadud": "Ada di al-Buruj ayat 14, sesudah Maha Pengampun.",
+            "muhith": "Ada di al-Buruj ayat 20, khabar untuk nama Allah.",
+            "majid": "Ada di al-Buruj ayat 21, sifat al-Quran."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {
+          "id": "kenapa-1",
+          "kata": {"lokasi": "97:3:1", "teks": "لَيْلَةُ", "bagian": ["لَيْلَ", "ةُ"], "tandai": [1]},
+          "ayat": {"lokasi": "97:3", "kata": ["لَيْلَةُ", "ٱلْقَدْرِ", "خَيْرٌ", "مِّنْ", "أَلْفِ", "شَهْرٍ"]},
+          "pilihan": ["kedudukan=mubtada", "kedudukan=mudhaf-ilaih", "kedudukan=dikenai"],
+          "jawab": 0,
+          "petunjuk": "Apa yang dibicarakan di ayat ini?",
+          "alasan": "Malam itu yang dibicarakan, dan beritanya خَيْرٌ, jadi {kata} mubtada."
+        },
+        {
+          "id": "kenapa-2",
+          "kata": {"lokasi": "14:24:12", "teks": "ثَابِتٌ", "bagian": ["ثَابِ", "تٌ"], "tandai": [1]},
+          "ayat": {"lokasi": "14:24:11-12", "kata": ["أَصْلُهَا", "ثَابِتٌ"]},
+          "pilihan": ["kedudukan=pelaku", "kedudukan=mubtada", "kedudukan=khabar"],
+          "jawab": 2,
+          "petunjuk": "Akarnya kenapa?",
+          "alasan": "Ini berita tentang أَصْلُهَا, akarnya, jadi {kata} khabar."
+        },
+        {
+          "id": "kenapa-3",
+          "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ", "bagian": ["نَصْ", "رُ"], "tandai": [1]},
+          "ayat": {"lokasi": "110:1", "kata": ["إِذَا", "جَآءَ", "نَصْرُ", "ٱللَّهِ", "وَٱلْفَتْحُ"]},
+          "pilihan": ["kedudukan=khabar", "kedudukan=pelaku", "kedudukan=mubtada"],
+          "jawab": 1,
+          "petunjuk": "Kalimat ini diawali fi'il. Siapa pelakunya?",
+          "alasan": "Kata sebelumnya fi'il جَآءَ, datang. Yang datang pertolongan, jadi {kata} pelaku."
+        },
+        {
+          "id": "kenapa-4",
+          "kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ", "bagian": ["ٱللَّ", "هُ"], "tandai": [1]},
+          "ayat": {"lokasi": "112:2", "kata": ["ٱللَّهُ", "ٱلصَّمَدُ"]},
+          "pilihan": ["kedudukan=mubtada", "kedudukan=khabar", "kedudukan=pelaku"],
+          "jawab": 0,
+          "petunjuk": "Siapa yang dibicarakan?",
+          "alasan": "Allah yang dibicarakan, dan beritanya ٱلصَّمَدُ, jadi {kata} mubtada."
+        },
+        {
+          "id": "kenapa-5",
+          "kata": {"lokasi": "97:3:2", "teks": "ٱلْقَدْرِ", "bagian": ["ٱلْقَدْ", "رِ"], "tandai": [1]},
+          "ayat": {"lokasi": "97:3", "kata": ["لَيْلَةُ", "ٱلْقَدْرِ", "خَيْرٌ", "مِّنْ", "أَلْفِ", "شَهْرٍ"]},
+          "pilihan": ["kedudukan=khabar", "kedudukan=majrur", "kedudukan=mudhaf-ilaih"],
+          "jawab": 2,
+          "petunjuk": "Malam apa? Lihat kata sebelumnya.",
+          "alasan": "Kata ini ada sesudah لَيْلَةُ, malam, dan menjelaskan malam apa, jadi {kata} mudhaf ilaih."
+        },
+        {
+          "id": "kenapa-6",
+          "kata": {"lokasi": "87:17:2", "teks": "خَيْرٌ", "bagian": ["خَيْ", "رٌ"], "tandai": [1]},
+          "ayat": {"lokasi": "87:17", "kata": ["وَٱلْـَٔاخِرَةُ", "خَيْرٌ", "وَأَبْقَىٰٓ"]},
+          "pilihan": ["kedudukan=mudhaf-ilaih", "kedudukan=khabar", "kedudukan=mubtada"],
+          "jawab": 1,
+          "petunjuk": "Akhirat itu kenapa?",
+          "alasan": "Ini berita tentang وَٱلْـَٔاخِرَةُ, jadi {kata} khabar."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "87:17", "kata": ["وَٱلْـَٔاخِرَةُ", "خَيْرٌ", "وَأَبْقَىٰٓ"]},
+        {"lokasi": "85:14", "kata": ["وَهُوَ", "ٱلْغَفُورُ", "ٱلْوَدُودُ"]},
+        {"lokasi": "85:20", "kata": ["وَٱللَّهُ", "مِن", "وَرَآئِهِم", "مُّحِيطٌۢ"]},
+        {"lokasi": "85:21", "kata": ["بَلْ", "هُوَ", "قُرْءَانٌ", "مَّجِيدٌ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "87:17:1",
+          "pilihan": ["dunya", "akhirah", "jannah", "qiyamah"],
+          "jawab": 1,
+          "alasan": "Ini mubtadanya. Beritanya: lebih baik."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "85:14:2",
+          "pilihan": ["rahim", "wadud", "rahman", "ghafur"],
+          "jawab": 3,
+          "alasan": "Ini khabar. Mubtadanya kata ganti “dia”."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "85:14:3",
+          "pilihan": ["wadud", "ghafur", "alim", "malik"],
+          "jawab": 0,
+          "alasan": "Ini berita kedua tentang Allah di ayat ini."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "85:20:4",
+          "pilihan": ["khalaqa", "jaala", "muhith", "arsala"],
+          "jawab": 2,
+          "alasan": "Ini khabar. Mubtadanya nama Allah di awal ayat."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "85:21:4",
+          "pilihan": ["mustaqim", "majid", "amin", "aliyah"],
+          "jawab": 1,
+          "alasan": "Ini na'at, sifat untuk kata sebelumnya: bacaan, yaitu al-Quran."
+        }
+      ]
+    }
+  ]
+}

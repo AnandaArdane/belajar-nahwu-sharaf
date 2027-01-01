@@ -467,10 +467,42 @@
         {"kata": {"lokasi": "95:3:2", "teks": "ٱلْبَلَدِ"}, "label": "kota"}
       ]
     },
-    "ismiyyah": {"nama": "Ismiyyah", "pelajaran": "6.1"},
-    "filiyyah": {"nama": "Fi'liyyah", "pelajaran": "6.1"},
-    "mubtada": {"nama": "Mubtada", "pelajaran": "6.2"},
-    "khabar": {"nama": "Khabar", "pelajaran": "6.2"},
+    "ismiyyah": {
+      "nama": "Ismiyyah",
+      "pelajaran": "6.1",
+      "arti": "Jumlah ismiyyah adalah kalimat yang kata pokok pertamanya isim.",
+      "contoh": [
+        {"kata": {"lokasi": "4:128:16-17", "teks": "وَٱلصُّلْحُ خَيْرٌ"}, "label": "perdamaian itu lebih baik"},
+        {"kata": {"lokasi": "112:1:2-3", "teks": "هُوَ ٱللَّهُ"}, "label": "Dialah Allah"}
+      ]
+    },
+    "filiyyah": {
+      "nama": "Fi'liyyah",
+      "pelajaran": "6.1",
+      "arti": "Jumlah fi'liyyah adalah kalimat yang kata pokok pertamanya fi'il.",
+      "contoh": [
+        {"kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ"}, "label": "menciptakan manusia"},
+        {"kata": {"lokasi": "110:1:2-3", "teks": "جَآءَ نَصْرُ"}, "label": "datang pertolongan"}
+      ]
+    },
+    "mubtada": {
+      "nama": "Mubtada",
+      "pelajaran": "6.2",
+      "arti": "Isim yang dibicarakan di kalimat, biasanya di awal. I'rabnya rafa'.",
+      "contoh": [
+        {"kata": {"lokasi": "4:128:16", "teks": "وَٱلصُّلْحُ"}, "label": "perdamaian"},
+        {"kata": {"lokasi": "97:3:1", "teks": "لَيْلَةُ"}, "label": "malam"}
+      ]
+    },
+    "khabar": {
+      "nama": "Khabar",
+      "pelajaran": "6.2",
+      "arti": "Berita tentang mubtada. Kalau berupa satu isim, i'rabnya rafa'.",
+      "contoh": [
+        {"kata": {"lokasi": "4:128:17", "teks": "خَيْرٌ"}, "label": "lebih baik"},
+        {"kata": {"lokasi": "14:24:12", "teks": "ثَابِتٌ"}, "label": "teguh"}
+      ]
+    },
     "fail": {"nama": "Fa'il", "pelajaran": "6.4"},
     "mutaaddi": {"nama": "Muta'addi", "pelajaran": "6.5"},
     "mafulbih": {"nama": "Maf'ul bih", "pelajaran": "6.6"},
