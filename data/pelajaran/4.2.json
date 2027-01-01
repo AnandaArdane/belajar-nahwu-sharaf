@@ -1,0 +1,562 @@
+{
+  "format": 1,
+  "id": "4.2",
+  "judul": "Huruf jar, dan tanda isim ketiga",
+  "pendek": "Huruf jar",
+  "gambaran": "Huruf jar adalah kata depan seperti dari, di, dan dengan. Kata sesudahnya pasti isim, dan umumnya berakhir kasrah.",
+  "poin": ["Yang ditulis terpisah", "Yang menempel di depan isim", "Akhir isim sesudahnya"],
+  "warna": "huruf",
+  "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Huruf jar",
+          "kata": {"lokasi": "106:4:3", "teks": "مِّن"},
+          "arti": "Huruf yang membuat akhir isim sesudahnya menjadi jar.",
+          "isi": "Kata ini artinya dari."
+        },
+        {
+          "nama": "Jar",
+          "kata": {"lokasi": "106:4:4", "teks": "جُوعٍ", "bagian": ["جُو", "عٍ"], "tandai": [1]},
+          "arti": "Keadaan akhir isim, biasanya berbunyi i.",
+          "isi": "Kata ini artinya lapar. Karena ada “dari” di depannya, akhirnya jadi -in."
+        }
+      ],
+      "catatan": "Karena begitu melihat {hurufjar|huruf jar}, kamu tahu kata sesudahnya pasti {isim|isim}."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Yang ditulis terpisah",
+          "baris": [
+            {"teks": "Dari", "ket": "Asal", "kata": {"lokasi": "96:2:3", "teks": "مِنْ"}},
+            {
+              "teks": "Di, atau di dalam",
+              "ket": "Tempat atau waktu",
+              "kata": {"lokasi": "2:30:7", "teks": "فِى"}
+            }
+          ]
+        },
+        {
+          "judul": "Yang menempel",
+          "baris": [
+            {
+              "teks": "Dengan",
+              "ket": "Dengan pena",
+              "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]}
+            },
+            {
+              "teks": "Untuk, atau milik",
+              "ket": "Untuk Tuhanmu",
+              "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِ", "رَبِّكَ"], "tandai": [0]}
+            }
+          ]
+        }
+      ],
+      "awas": "tidak semua {isim|isim} sesudahnya berbunyi i. إِلَىٰ فِرْعَوْنَ artinya kepada Fir'aun. Alasannya di pelajaran 5.10."
+    },
+    "dalam": {
+      "judul": "Tanda isim, sekarang lengkap",
+      "isi": "Kamu sudah kenal ال dan {tanwin|tanwin}. Ini dua tanda {isim|isim} sisanya.",
+      "baris": [
+        {
+          "teks": "Ada ال di depannya",
+          "ket": "Pelajaran 2.2",
+          "kata": {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ"}
+        },
+        {
+          "teks": "Ada tanwin di akhirnya",
+          "ket": "Pelajaran 2.3",
+          "kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ"}
+        },
+        {
+          "teks": "Ada huruf jar di depannya",
+          "ket": "Dengan pena",
+          "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]}
+        },
+        {
+          "teks": "Akhirnya jar",
+          "ket": "Lapar, sesudah “dari”",
+          "kata": {"lokasi": "106:4:4", "teks": "جُوعٍ", "bagian": ["جُو", "عٍ"], "tandai": [1]}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab kalam. an-Nahw al-Wadhih"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "{hurufjar|Huruf jar} itu seperti magnet kecil. {isim|Isim} yang ada tepat di belakangnya ikut tertarik, dan bunyi akhirnya jadi i.",
+          "Jadi kamu dapat dua petunjuk sekaligus: kata berikutnya pasti {isim|isim}, dan akhirnya biasanya i."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa yang dilakukan huruf jar?",
+        "isi": [
+          "{hurufjar|Huruf jar} adalah nama Arab untuk kata depan yang kamu kenal di pelajaran 1.6. Selain punya arti, ia juga mengubah bunyi akhir {isim|isim} sesudahnya.",
+          "Umumnya {isim|isim} itu menjadi berakhir i, atau in kalau bertanwin. Keadaan inilah yang disebut {jar|jar}.",
+          "Jadi baca setiap baris dari kanan: huruf jarnya dulu, lalu isimnya. Perhatikan {harakat|harakat} di ujung {isim|isim}. Pada “Tuhanmu”, yang dilihat adalah huruf ba', karena -ka di ujungnya cuma tempelan."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Huruf jar yang paling sering",
+        "isi": "Lihat bunyi akhir {isim|isim} sesudahnya.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Dari",
+                "arti": "Dari segumpal darah",
+                "kata": {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ"},
+                "baca": "min 'alaqin"
+              },
+              {
+                "nama": "Ke, kepada",
+                "arti": "Dan kepada Tuhanmu",
+                "kata": {"lokasi": "94:8:1-2", "teks": "وَإِلَىٰ رَبِّكَ"},
+                "baca": "wa ilaa rabbika"
+              },
+              {
+                "nama": "Di",
+                "arti": "Di bumi",
+                "kata": {"lokasi": "2:30:7-8", "teks": "فِى ٱلْأَرْضِ"},
+                "baca": "fil ardhi"
+              },
+              {
+                "nama": "Dengan",
+                "arti": "Dengan pena",
+                "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]},
+                "baca": "bil-qalami"
+              },
+              {
+                "nama": "Untuk",
+                "arti": "Untuk Tuhanmu",
+                "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِ", "رَبِّكَ"], "tandai": [0]},
+                "baca": "li-rabbika"
+              },
+              {
+                "nama": "Seperti",
+                "arti": "Seperti kupu-kupu",
+                "kata": {"lokasi": "101:4:4", "teks": "كَٱلْفَرَاشِ", "bagian": ["كَ", "ٱلْفَرَاشِ"], "tandai": [0]},
+                "baca": "kal-faraasyi"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Dua tanda isim yang baru",
+        "isi": "Lengkap sudah empat tandanya.",
+        "baris": [
+          {
+            "teks": "Tanda ketiga: ada huruf jar di depannya",
+            "ket": "Dari, di, dengan, dan temannya",
+            "kata": [{"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]}]
+          },
+          {
+            "teks": "Tanda keempat: akhirnya jar",
+            "ket": "Biasanya bunyi i",
+            "kata": [{"lokasi": "2:30:8", "teks": "ٱلْأَرْضِ", "bagian": ["ٱلْأَرْ", "ضِ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Fil ayat 4",
+        "isi": "Ada dua {hurufjar|huruf jar} di ayat ini.",
+        "ayat": {"lokasi": "105:4", "teks": "تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ"},
+        "baris": [
+          {
+            "arti": "melempari mereka",
+            "baca": "tarmiihim",
+            "kata": {"lokasi": "105:4:1", "teks": "تَرْمِيهِم"}
+          },
+          {
+            "arti": "dengan batu",
+            "baca": "bi-hijaaratin",
+            "kata": {"lokasi": "105:4:2", "teks": "بِحِجَارَةٍ", "bagian": ["بِ", "حِجَارَةٍ"], "tandai": [0]}
+          },
+          {"arti": "dari", "baca": "min", "kata": {"lokasi": "105:4:3", "teks": "مِّن"}},
+          {
+            "arti": "tanah yang dibakar",
+            "baca": "sijjiilin",
+            "kata": {"lokasi": "105:4:4", "teks": "سِجِّيلٍ", "bagian": ["سِجِّي", "لٍ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Dua {isim|isim} sesudah {hurufjar|huruf jar} sama-sama berakhir -in."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "{hurufjar|Huruf jar} mengubah semua kata sesudahnya",
+            "benar": "Cuma {isim|isim} tepat sesudahnya, dan kata yang mengikutinya."
+          },
+          {
+            "salah": "Sesudah {hurufjar|huruf jar} pasti terdengar i",
+            "benar": "Umumnya begitu, tetapi ada yang berakhir a. Alasannya di pelajaran 5.10."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari huruf jarnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu yang ada huruf jarnya.",
+          "ajak": "Lihat bagian depannya.",
+          "ubin": [
+            {"kata": {"lokasi": "106:4:3-4", "teks": "مِّن جُوعٍ"}},
+            {"kata": {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ"}},
+            {"kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ"}},
+            {"kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ"}},
+            {"kata": {"lokasi": "2:30:7-8", "teks": "فِى ٱلْأَرْضِ"}},
+            {"kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang artinya memuat dari, di, atau dengan.",
+          "nama": "Huruf jar",
+          "isi": "Benar. Di depan isimnya ada huruf jar."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang berarti “dengan pena”.",
+          "ajak": "“Dengan” cuma satu huruf.",
+          "ubin": [
+            {"kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ"}},
+            {"kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ"}},
+            {"kata": {"lokasi": "106:4:3-4", "teks": "مِّن جُوعٍ"}},
+            {"kata": {"lokasi": "101:4:4", "teks": "كَٱلْفَرَاشِ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. “Dengan” ditulis menempel di depan.",
+          "nama": "Dengan pena",
+          "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ"},
+          "isi": "Benar. بِـ artinya dengan, dan membuat akhir isimnya berbunyi i."
+        },
+        {
+          "minta": "“Di dalam kerugian”. Kenapa kata kedua berakhir -in?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [
+            {"teks": "karena artinya buruk"},
+            {"teks": "karena ada “di dalam”"},
+            {"teks": "karena kata terakhir"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Ingat tugas huruf jar pada isim sesudahnya.",
+          "nama": "Karena huruf jar",
+          "kata": {"lokasi": "103:2:4", "teks": "خُسْرٍ", "bagian": ["خُسْ", "رٍ"], "tandai": [1]},
+          "isi": "Benar. Huruf jar membuat isim sesudahnya menjadi jar."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Kata depan disebut huruf jar",
+      "isi": "Dari, ke, di, di atas, dan tentang ditulis terpisah. Sesudahnya pasti {isim|isim}, jadi ini tanda isim yang ketiga.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "dari segumpal darah",
+            "kata": {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ", "bagian": ["مِنْ", " عَلَقٍ"], "tandai": [0]}
+          },
+          {
+            "label": "di bumi",
+            "kata": {"lokasi": "2:30:7-8", "teks": "فِى ٱلْأَرْضِ", "bagian": ["فِى", " ٱلْأَرْضِ"], "tandai": [0]}
+          },
+          {
+            "label": "tentang berita itu",
+            "kata": {"lokasi": "78:2:1-2", "teks": "عَنِ ٱلنَّبَإِ", "bagian": ["عَنِ", " ٱلنَّبَإِ"], "tandai": [0], "dari": ["an"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Yang menempel",
+      "isi": "Dengan, untuk, dan seperti cuma satu huruf, jadi ditulis menempel di depan isimnya.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "dengan pena",
+            "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]}
+          },
+          {
+            "label": "untuk Tuhanmu",
+            "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِ", "رَبِّكَ"], "tandai": [0], "dari": []}
+          },
+          {
+            "label": "seperti kupu-kupu",
+            "kata": {"lokasi": "101:4:4", "teks": "كَٱلْفَرَاشِ", "bagian": ["كَ", "ٱلْفَرَاشِ"], "tandai": [0], "dari": ["ka", "farasy"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Akhir isimnya umumnya kasrah",
+      "isi": "Keadaan ini disebut {jar|jar}. Ada yang tidak berakhir {kasrah|kasrah}, misalnya فِرْعَوْنَ. Alasannya dijelaskan di Tahap 5.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "dari ketakutan",
+            "kata": {"lokasi": "106:4:7", "teks": "خَوْفٍۭ", "bagian": ["خَوْ", "فٍۭ"], "tandai": [1], "dari": ["khawf"]}
+          },
+          {
+            "label": "kepada Fir'aun",
+            "kata": {"lokasi": "73:15:10", "teks": "فِرْعَوْنَ", "bagian": ["فِرْعَوْ", "نَ"], "tandai": [1]}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Di mana ada huruf jar?",
+    "syarat": "huruf=jar",
+    "benar": "{kunci} memuat huruf jar.",
+    "salah": "{pilihan} tidak memuat huruf jar.",
+    "lulus": "Kamu bisa menemukan huruf jar, juga yang menempel. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "alasan": "Diawali ال, tanpa huruf jar."},
+          {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ"},
+          {"lokasi": "112:1:4", "teks": "أَحَدٌ", "alasan": "Hamzahnya huruf asli."},
+          {"lokasi": "96:2:1", "teks": "خَلَقَ", "alasan": "Ini fi'il, artinya menciptakan."}
+        ],
+        "jawab": 1,
+        "alasan": "Huruf بِ di depannya berarti dengan."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "112:3:1", "teks": "لَمْ", "alasan": "Artinya tidak. Huruf, tetapi bukan huruf jar."},
+          {"lokasi": "91:9:1", "teks": "قَدْ", "alasan": "Artinya sungguh, dipakai di depan fi'il."},
+          {"lokasi": "112:1:2", "teks": "هُوَ", "alasan": "Artinya dia, jadi isim."},
+          {"lokasi": "114:5:3", "teks": "فِى"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya di dalam."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "108:2:2", "teks": "لِرَبِّكَ"},
+          {"lokasi": "2:30:3", "teks": "رَبُّكَ", "alasan": "Artinya Tuhanmu, tanpa huruf jar."},
+          {"lokasi": "3:51:3", "teks": "رَبِّى", "alasan": "Artinya Tuhanku, tanpa huruf jar."},
+          {"lokasi": "109:2:1", "teks": "لَآ", "alasan": "Artinya tidak. Huruf, tetapi bukan huruf jar."}
+        ],
+        "jawab": 0,
+        "alasan": "Huruf لِ di depannya berarti untuk."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "2:60:15", "teks": "عَلِمَ", "alasan": "Artinya mengetahui, jadi fi'il."},
+          {"lokasi": "2:2:1", "teks": "ذَٰلِكَ", "alasan": "Artinya itu, jadi isim."},
+          {"lokasi": "56:15:1", "teks": "عَلَىٰ"},
+          {"lokasi": "103:3:4", "teks": "وَعَمِلُوا۟", "alasan": "Artinya mengerjakan, jadi fi'il."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya di atas."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "68:37:3", "teks": "كِتَـٰبٌ", "alasan": "Kafnya huruf asli. Artinya sebuah kitab."},
+          {"lokasi": "101:4:4", "teks": "كَٱلْفَرَاشِ"},
+          {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ", "alasan": "Kafnya huruf asli. Artinya orang-orang kafir."},
+          {"lokasi": "98:3:2", "teks": "كُتُبٌ", "alasan": "Kafnya huruf asli. Artinya kitab-kitab."}
+        ],
+        "jawab": 1,
+        "alasan": "Huruf كَ di depannya berarti seperti."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Empat tanda isim",
+    "baris": [
+      {"kata": {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ"}, "teks": "Ada ال di depannya"},
+      {"kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ"}, "teks": "Ada tanwin di akhirnya"},
+      {
+        "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]},
+        "teks": "Ada huruf jar di depannya"
+      },
+      {
+        "kata": {"lokasi": "106:4:7", "teks": "خَوْفٍۭ", "bagian": ["خَوْ", "فٍۭ"], "tandai": [1], "dari": ["khawf"]},
+        "teks": "Akhirnya jar, sesudah “dari”"
+      }
+    ],
+    "isi": "Kata sesudah {hurufjar|huruf jar} pasti {isim|isim}, dan akhirnya umumnya {kasrah|kasrah}. Yang cuma satu huruf ditulis menempel.",
+    "selain": {
+      "kata": {"lokasi": "73:15:9-10", "teks": "إِلَىٰ فِرْعَوْنَ", "bagian": ["إِلَىٰ", " فِرْعَوْنَ"], "tandai": [0]},
+      "teks": "Kepada Fir'aun. Akhirnya tidak kasrah."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "ketuk-tanda",
+      "judul": "Ketuk huruf jar yang menempel",
+      "syarat": ["huruf=jar"],
+      "petunjuk": "Ketuk huruf jar di kata ini: dengan, untuk, atau seperti.",
+      "bukan": "Huruf jar yang menempel cuma satu huruf, paling depan.",
+      "terlewat": "Lihat lagi huruf paling depan. Apa artinya?",
+      "soal": [
+        {
+          "id": "ketuk-1",
+          "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْ", "قَلَمِ"]},
+          "jawab": {"0": "huruf=jar"},
+          "alasan": "Huruf بِ berarti dengan, jadi kata sesudahnya isim: pena."
+        },
+        {
+          "id": "ketuk-2",
+          "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِ", "رَبِّ", "كَ"]},
+          "jawab": {"0": "huruf=jar"},
+          "alasan": "Huruf لِ berarti untuk, jadi kata sesudahnya isim: Tuhanmu."
+        },
+        {
+          "id": "ketuk-3",
+          "kata": {"lokasi": "2:2:2", "teks": "ٱلْكِتَـٰبُ", "bagian": ["ٱلْ", "كِتَـٰ", "بُ"]},
+          "jawab": {},
+          "alasan": "Kafnya huruf asli dari kata kitab, bukan “seperti”."
+        },
+        {
+          "id": "ketuk-4",
+          "kata": {"lokasi": "101:4:4", "teks": "كَٱلْفَرَاشِ", "bagian": ["كَ", "ٱلْ", "فَرَاشِ"]},
+          "jawab": {"0": "huruf=jar"},
+          "alasan": "Huruf كَ berarti seperti, jadi kata sesudahnya isim: kupu-kupu."
+        },
+        {
+          "id": "ketuk-5",
+          "kata": {"lokasi": "105:4:2", "teks": "بِحِجَارَةٍ", "bagian": ["بِ", "حِجَا", "رَةٍ"]},
+          "jawab": {"0": "huruf=jar"},
+          "alasan": "Huruf بِ berarti dengan, jadi kata sesudahnya isim: batu."
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru semua huruf jar",
+      "syarat": ["huruf=jar"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "53:3", "kata": ["وَمَا", "يَنطِقُ", "عَنِ", "ٱلْهَوَىٰٓ"]}],
+          "petunjuk": "Ketuk huruf jarnya. Ada satu.",
+          "jawab": ["53:3:3"],
+          "umpan": {
+            "53:3:1": "Kata ini berarti dan tidak. Itu huruf, tetapi bukan huruf jar.",
+            "53:3:2": "Kata ini berarti berbicara. Itu fi'il, diawali ya'.",
+            "53:3:3": "Benar, inilah huruf jarnya.",
+            "53:3:4": "Kata ini berarti hawa nafsu. Itu isim, karena diawali ال."
+          },
+          "alasan": "Kata sesudah huruf jar pasti isim. Buktinya, kata itu diawali ال.",
+          "arti": {
+            "ayat": "53:3",
+            "teks": "dan tiadalah yang diucapkannya itu (Al-Qur`ān) menurut kemauan hawa nafsunya."
+          }
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "56:80", "kata": ["تَنزِيلٌ", "مِّن", "رَّبِّ", "ٱلْعَـٰلَمِينَ"]}],
+          "petunjuk": "Ketuk huruf jarnya. Ada satu.",
+          "jawab": ["56:80:2"],
+          "umpan": {
+            "56:80:1": "Kata ini isim, karena bertanwin.",
+            "56:80:2": "Benar, artinya dari.",
+            "56:80:3": "Kata ini berarti Tuhan. Itu isim, dan akhirnya kasrah.",
+            "56:80:4": "Kata ini berarti semesta alam. Itu isim, karena diawali ال."
+          },
+          "alasan": "Huruf jar di depannya membuat akhir kata Tuhan menjadi kasrah.",
+          "arti": {"ayat": "56:80", "teks": "Diturunkan dari Tuhan semesta alam."}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "44:51", "kata": ["إِنَّ", "ٱلْمُتَّقِينَ", "فِى", "مَقَامٍ", "أَمِينٍ"]}],
+          "petunjuk": "Ketuk huruf jarnya. Ada satu.",
+          "jawab": ["44:51:3"],
+          "umpan": {
+            "44:51:1": "Kata ini berarti sesungguhnya. Itu huruf, tetapi bukan huruf jar.",
+            "44:51:2": "Kata ini berarti orang-orang yang bertakwa. Itu isim, karena diawali ال.",
+            "44:51:3": "Benar, artinya di dalam.",
+            "44:51:4": "Kata ini berarti tempat. Itu isim, karena bertanwin.",
+            "44:51:5": "Kata ini berarti aman. Itu isim, karena bertanwin."
+          },
+          "alasan": "Isim sesudahnya berakhir -in, dan sifatnya ikut berakhir -in.",
+          "arti": {"ayat": "44:51", "teks": "Sesungguhnya orang-orang yang bertakwa berada dalam tempat yang aman,"}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "96:4", "kata": ["ٱلَّذِى", "عَلَّمَ", "بِٱلْقَلَمِ"]},
+        {"lokasi": "101:4", "kata": ["يَوْمَ", "يَكُونُ", "ٱلنَّاسُ", "كَٱلْفَرَاشِ", "ٱلْمَبْثُوثِ"]},
+        {"lokasi": "106:4", "kata": ["ٱلَّذِىٓ", "أَطْعَمَهُم", "مِّن", "جُوعٍ", "وَءَامَنَهُم", "مِّنْ", "خَوْفٍۭ"]},
+        {"lokasi": "105:4", "kata": ["تَرْمِيهِم", "بِحِجَارَةٍ", "مِّن", "سِجِّيلٍ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "96:4:3",
+          "pilihan": [
+            {"teks": "untuk pena", "dari": ["li", "qalam"]},
+            {"teks": "dari pena", "dari": ["min", "qalam"]},
+            {"teks": "dengan pena", "dari": ["bi", "qalam"], "kutipan": "dengan perantaran kalam"},
+            {"teks": "seperti pena", "dari": ["ka", "qalam"]}
+          ],
+          "jawab": 2,
+          "alasan": "Huruf di depannya بِ. Kalam adalah nama lain pena."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "101:4:4",
+          "pilihan": [
+            {"teks": "seperti kupu-kupu", "dari": ["ka", "farasy"], "kutipan": "seperti kupu-kupu"},
+            {"teks": "dengan kupu-kupu", "dari": ["bi", "farasy"]},
+            {"teks": "untuk kupu-kupu", "dari": ["li", "farasy"]},
+            {"teks": "di atas kupu-kupu", "dari": ["ala", "farasy"]}
+          ],
+          "jawab": 0,
+          "alasan": "Huruf di depannya كَ, untuk menyerupakan."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "106:4:6-7",
+          "pilihan": [
+            {"teks": "untuk ketakutan", "dari": ["li", "khawf"]},
+            {"teks": "dari ketakutan", "dari": ["min", "khawf"], "kutipan": "dari ketakutan"},
+            {"teks": "seperti ketakutan", "dari": ["ka", "khawf"]},
+            {"teks": "dengan ketakutan", "dari": ["bi", "khawf"]}
+          ],
+          "jawab": 1,
+          "alasan": "Huruf jarnya ditulis terpisah, dan isimnya berakhir -in."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "105:4:2",
+          "pilihan": [
+            {"teks": "di atas batu", "dari": ["ala", "hijarah"]},
+            {"teks": "seperti batu", "dari": ["ka", "hijarah"]},
+            {"teks": "dari batu", "dari": ["min", "hijarah"]},
+            {"teks": "dengan batu", "dari": ["bi", "hijarah"], "kutipan": "dengan batu"}
+          ],
+          "jawab": 3,
+          "alasan": "Huruf di depannya بِ. Batu adalah alat untuk melempar."
+        }
+      ]
+    }
+  ]
+}

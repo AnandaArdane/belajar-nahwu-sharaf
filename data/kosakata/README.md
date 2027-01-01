@@ -53,6 +53,10 @@ Arti yang diganti atau dirujuk ke ayat lain, karena terjemahan ayat contohnya be
 
 `tahap-3.json` berisi kata yang artinya dijelaskan di Tahap 3 dan belum ada di tahap sebelumnya. Fi'il ditulis dengan bentuk yang pertama ditemui di pelajarannya, misalnya أَعْبُدُ di 3.1 dan ءَامَنُوا۟ di 3.3.
 
+## Kata Tahap 4
+
+`tahap-4.json` berisi kata di pelajaran 4.1 sampai 4.4 yang belum ada di tahap sebelumnya. Huruf yang menempel ditulis dengan tatwil, misalnya كَـ. مَا punya dua arti, “tidak” dan “apa yang”, jadi yang tampil mengikuti terjemahan ayatnya.
+
 ## Memeriksa
 
 ```

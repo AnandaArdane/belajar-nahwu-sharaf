@@ -139,6 +139,8 @@ function bertandaFiil(k, r) {
 
 /** Syarat yang tandanya boleh berada di kata sebelumnya, jadi pilihannya boleh dua kata: قَدْ أَفْلَحَ. */
 const FRASA = {
+  // مَا saja belum jelas artinya. Kata sesudahnya yang membedakan مَا وَدَّعَكَ dari مَا تَعْبُدُونَ.
+  'huruf=nafi': (kata, r) => gabung(kata.map((k) => penuhi('huruf=nafi', k, r))),
   'fiil=tanda': ([a, b], r) => (penandaFiil(a, r) && b.jenis === 'fiil' ? true : gabung([a, b].map((k) => bertandaFiil(k, r)))),
 };
 
@@ -158,6 +160,24 @@ function berobjek(k, r) {
   const objek = akhiran.filter((_, i) => i !== letak);
   if (!objek.length) return false;
   return objek.some((p) => p.teks && p.teks !== 'نِ') ? true : null;
+}
+
+// Tugas huruf, dilihat dari kelas potongannya. `ragu` untuk kelas yang golongannya diperselisihkan atau baru
+// diajarkan nanti, misalnya فَـ yang memulai kalimat baru, atau لِـ di depan fi'il. Kata yang memuatnya tidak dipakai.
+const HURUF = {
+  jar: { ya: ['P'], ragu: ['PRP', 'SUB'] },
+  athaf: { ya: ['CONJ'], ragu: ['REM', 'RSLT', 'SUP', 'CIRC', 'CAUS', 'COM'] },
+  istifham: { ya: ['INTG'], ragu: ['EQ'] },
+  nafi: { ya: ['NEG'], ragu: ['PRO'] },
+};
+// وَ dan تَـ untuk sumpah sekelas dengan huruf jar di sumber, tetapi artinya “demi” dan baru dikenalkan di 4.3.
+const sumpah = (p) => p.kelas === 'P' && p.peran === 'awalan' && /^[وت]/u.test(p.teks);
+
+/** Apakah satu potongan kata adalah huruf dengan tugas itu, misalnya `jar`. */
+export function hurufBertugas(tugas, p) {
+  if (p.jenis !== 'huruf') return false;
+  if (sumpah(p)) return tugas === 'jar' ? null : false;
+  return HURUF[tugas].ya.includes(p.kelas) ? true : HURUF[tugas].ragu.includes(p.kelas) ? null : false;
 }
 
 const gabung = (hasil) => (hasil.includes(true) ? true : hasil.includes(null) ? null : false);
@@ -192,6 +212,7 @@ export function penuhi(syarat, k, r) {
     const sama = jenis.filter((j) => j === nilai).length;
     return sama === 0 ? false : sama === jenis.length ? true : null;
   }
+  if (kunci === 'huruf') return gabung(r.potongan.get(k.lokasi).map((p) => hurufBertugas(nilai, p)));
   if (kunci === 'isim' && ISIM[nilai]) return ISIM[nilai](r.potongan.get(k.lokasi));
   if (jenis.length > 1) return null;
   const bentuk = new Map(k.bentuk.split(';').map((b) => b.split('=')));

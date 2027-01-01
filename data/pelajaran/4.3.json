@@ -1,0 +1,487 @@
+{
+  "format": 1,
+  "id": "4.3",
+  "judul": "Huruf 'athaf dan istifham",
+  "pendek": "Penyambung dan penanya",
+  "gambaran": "Huruf kecil seperti “dan” menyambung kata atau kalimat. Huruf lain di awal kalimat mengubahnya menjadi pertanyaan.",
+  "poin": ["Dan, lalu, kemudian", "Dua kata untuk “apakah”", "Wawu yang berarti “demi”"],
+  "warna": "huruf",
+  "kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ", "bagian": ["وَ", "ٱلْفَتْحُ"], "tandai": [0]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "'Athaf",
+          "kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ", "bagian": ["وَ", "ٱلْفَتْحُ"], "tandai": [0]},
+          "arti": "Menyambung kata atau kalimat, seperti “dan”.",
+          "isi": "Bagian depannya artinya dan. Kata ini artinya “dan kemenangan”."
+        },
+        {
+          "nama": "Istifham",
+          "kata": {"lokasi": "55:60:1", "teks": "هَلْ"},
+          "arti": "Bertanya.",
+          "isi": "Kata ini artinya apakah."
+        }
+      ],
+      "catatan": "Karena huruf-huruf kecil ini memberi tahu urutan kejadian, dan mana yang berupa pertanyaan."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Menyambung",
+          "baris": [
+            {
+              "teks": "Dan",
+              "ket": "Tidak memberi tahu urutan",
+              "kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ", "bagian": ["وَ", "ٱلْفَتْحُ"], "tandai": [0]}
+            },
+            {
+              "teks": "Lalu",
+              "ket": "Langsung sesudahnya",
+              "kata": {"lokasi": "93:7:3", "teks": "فَهَدَىٰ", "bagian": ["فَ", "هَدَىٰ"], "tandai": [0]}
+            },
+            {"teks": "Kemudian", "ket": "Ada jeda", "kata": {"lokasi": "95:5:1", "teks": "ثُمَّ"}}
+          ]
+        },
+        {
+          "judul": "Bertanya",
+          "baris": [
+            {
+              "teks": "Apakah",
+              "ket": "Ada juga yang menempel: أَ",
+              "kata": {"lokasi": "55:60:1", "teks": "هَلْ"}
+            }
+          ]
+        }
+      ],
+      "awas": "wawu di awal surah sering berarti demi, bukan dan. وَٱلْعَصْرِ artinya “demi masa”."
+    },
+    "dalam": {
+      "judul": "Bedanya “dan”, “lalu”, “kemudian”",
+      "isi": "Bayangkan tamu yang datang.",
+      "baris": [
+        {"teks": "Ali dan Umar datang", "ket": "Siapa yang dulu? Tidak disebut", "kata": {"kosakata": "wa"}},
+        {"teks": "Ali lalu Umar datang", "ket": "Umar datang tepat sesudahnya", "kata": {"kosakata": "fa"}},
+        {
+          "teks": "Ali kemudian Umar datang",
+          "ket": "Ada jeda di antaranya",
+          "kata": {"lokasi": "95:5:1", "teks": "ثُمَّ"}
+        },
+        {"teks": "Masih ada huruf 'athaf lain", "ket": "Misalnya “atau”. Dibahas di pelajaran 6.12"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab 'athaf. an-Nahw al-Wadhih"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Bayangkan kamu bercerita tentang pagi hari. “Aku mandi dan sarapan, lalu berangkat, kemudian sampai.” Kata “dan”, “lalu”, “kemudian” mengatur urutannya.",
+          "Bahasa Arab punya huruf khusus untuk masing-masing. Ada juga huruf yang mengubah pernyataan jadi pertanyaan."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Dua kelompok huruf",
+        "isi": [
+          "Huruf {athaf|'athaf} menyambung dua hal. Hal itu bisa dua kata, bisa juga dua kalimat. Di bahasa kita contohnya “dan”, “lalu”, dan “kemudian”.",
+          "Huruf {istifham|istifham} ditaruh di awal kalimat untuk mengubahnya menjadi pertanyaan. Artinya “apakah”, dan jawabannya biasanya ya atau tidak.",
+          "Huruf yang cuma satu, seperti wawu, fa', dan hamzah, selalu ditulis menempel pada kata sesudahnya. Yang lebih dari satu huruf ditulis terpisah."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Penyambung dan penanya",
+        "isi": "Sebagian menempel, sebagian terpisah.",
+        "grup": [
+          {
+            "nama": "Menyambung",
+            "baris": [
+              {"nama": "Dan", "arti": "Tanpa memberi tahu urutan", "kata": {"bentuk": "وَ"}, "baca": "wa"},
+              {"nama": "Lalu, maka", "arti": "Langsung sesudahnya", "kata": {"bentuk": "فَـ"}, "baca": "fa"},
+              {"nama": "Kemudian", "arti": "Sesudah ada jeda", "kata": {"bentuk": "ثُمَّ"}, "baca": "tsumma"}
+            ]
+          },
+          {
+            "nama": "Bertanya",
+            "baris": [
+              {
+                "nama": "Apakah",
+                "arti": "Ditulis terpisah",
+                "kata": {"lokasi": "2:210:1", "teks": "هَلْ"},
+                "baca": "hal"
+              },
+              {"nama": "Apakah", "arti": "Ditulis menempel", "kata": {"bentuk": "أَ"}, "baca": "a"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Wawu ini “dan” atau “demi”?",
+        "isi": "Lihat letak dan akhir kata sesudahnya.",
+        "baris": [
+          {
+            "teks": "Di awal surah, dan isimnya berakhir i?",
+            "ket": "Biasanya “demi”",
+            "kata": [{"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ"}]
+          },
+          {
+            "teks": "Menyambung dua kata atau kalimat?",
+            "ket": "“Dan”",
+            "kata": [{"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Qiyamah ayat 38",
+        "isi": "Ayat ini tentang awal kejadian manusia. Ada dua macam penyambung.",
+        "ayat": {"lokasi": "75:38", "teks": "ثُمَّ كَانَ عَلَقَةً فَخَلَقَ فَسَوَّىٰ"},
+        "baris": [
+          {"arti": "kemudian", "baca": "tsumma", "kata": {"lokasi": "75:38:1", "teks": "ثُمَّ"}},
+          {"arti": "menjadi", "baca": "kaana", "kata": {"lokasi": "75:38:2", "teks": "كَانَ"}},
+          {"arti": "segumpal darah", "baca": "'alaqatan", "kata": {"lokasi": "75:38:3", "teks": "عَلَقَةً"}},
+          {
+            "arti": "lalu Dia menciptakannya",
+            "baca": "fa-khalaqa",
+            "kata": {"lokasi": "75:38:4", "teks": "فَخَلَقَ", "bagian": ["فَ", "خَلَقَ"], "tandai": [0]}
+          },
+          {
+            "arti": "lalu Dia menyempurnakannya",
+            "baca": "fa-sawwaa",
+            "kata": {"lokasi": "75:38:5", "teks": "فَسَوَّىٰ", "bagian": ["فَ", "سَوَّىٰ"], "tandai": [0]}
+          }
+        ],
+        "penutup": "“Kemudian” memberi jeda dari tahap sebelumnya. “Lalu” menyambung kejadian yang menyusul."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "“Dan” berarti yang disebut dulu terjadi dulu",
+            "benar": "Tidak selalu. “Dan” cuma mengumpulkan."
+          },
+          {
+            "salah": "Alif di awal kata pasti huruf tanya",
+            "benar": "Lihat artinya. أَكَلَ diawali hamzah, tetapi itu huruf aslinya."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari tugasnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu yang berupa pertanyaan.",
+          "ajak": "Ada yang ditulis menempel.",
+          "ubin": [
+            {"kata": {"lokasi": "55:60:1", "teks": "هَلْ"}},
+            {"kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ"}},
+            {"kata": {"lokasi": "105:1:1", "teks": "أَلَمْ"}},
+            {"kata": {"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ"}},
+            {"kata": {"lokasi": "95:5:1", "teks": "ثُمَّ"}},
+            {"kata": {"lokasi": "106:4:3", "teks": "مِّن"}}
+          ],
+          "benar": [0, 2],
+          "salah": "Belum. Cari yang berarti atau diawali “apakah”.",
+          "nama": "Istifham",
+          "isi": "Benar. Kata itu diawali atau berupa kata “apakah”."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang berarti “kemudian”.",
+          "ajak": "Lihat yang ditulis terpisah.",
+          "ubin": [
+            {"kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ"}},
+            {"kata": {"lokasi": "55:60:1", "teks": "هَلْ"}},
+            {"kata": {"lokasi": "95:5:1", "teks": "ثُمَّ"}},
+            {"kata": {"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. “Kemudian” ditulis terpisah.",
+          "nama": "Kemudian",
+          "kata": {"lokasi": "95:5:1", "teks": "ثُمَّ"},
+          "isi": "Benar. ثُمَّ dipakai kalau ada jeda di antara dua kejadian."
+        },
+        {
+          "minta": "Kamu mau bilang “Umar datang tepat sesudah Ali”. Pakai apa?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"kata": {"bentuk": "وَ"}}, {"kata": {"bentuk": "فَـ"}}, {"kata": {"bentuk": "ثُمَّ"}}],
+          "benar": [1],
+          "salah": "Belum. Yang dicari: langsung sesudahnya, tanpa jeda.",
+          "nama": "Lalu",
+          "kata": {"bentuk": "فَـ"},
+          "isi": "Benar. فَـ dipakai kalau kejadian kedua langsung sesudah yang pertama."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Dan, lalu, kemudian",
+      "isi": "Ketiganya menyambung, dan disebut huruf {athaf|'athaf}. “Lalu” berarti langsung sesudahnya, “kemudian” memberi jeda.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "dan kemenangan",
+            "kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ", "bagian": ["وَ", "ٱلْفَتْحُ"], "tandai": [0], "dari": ["fath"]}
+          },
+          {
+            "label": "lalu memberi petunjuk",
+            "kata": {"lokasi": "93:7:3", "teks": "فَهَدَىٰ", "bagian": ["فَ", "هَدَىٰ"], "tandai": [0], "dari": ["fa", "hada"]}
+          },
+          {"label": "kemudian", "kata": {"lokasi": "95:5:1", "teks": "ثُمَّ", "dari": ["tsumma"]}}
+        ]
+      }
+    },
+    {
+      "judul": "Apakah",
+      "isi": "Huruf untuk bertanya disebut huruf {istifham|istifham}. Ada yang terpisah, dan ada yang cuma hamzah di depan kata.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "apakah", "kata": {"lokasi": "26:203:2", "teks": "هَلْ", "dari": ["hal"]}},
+          {
+            "label": "apakah tidak",
+            "kata": {"lokasi": "105:1:1", "teks": "أَلَمْ", "bagian": ["أَ", "لَمْ"], "tandai": [0], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Wawu yang berarti “demi”",
+      "isi": "Di awal banyak surah pendek, wawu dipakai untuk bersumpah. {isim|Isim} sesudahnya berakhir {kasrah|kasrah}, karena wawu ini termasuk {hurufjar|huruf jar}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "dan kemenangan",
+            "kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ", "bagian": ["وَ", "ٱلْفَتْحُ"], "tandai": [0], "dari": ["fath"]}
+          },
+          {
+            "label": "demi masa",
+            "kata": {"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ", "bagian": ["وَ", "ٱلْعَصْرِ"], "tandai": [0], "dari": ["ashr"]}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang menyambung?",
+    "syarat": "huruf=athaf",
+    "benar": "{kunci} memuat huruf 'athaf.",
+    "salah": "{pilihan} tidak memuat huruf 'athaf.",
+    "lulus": "Kamu bisa membedakan penyambung dari huruf lain. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ", "alasan": "Wawunya berarti demi, untuk bersumpah."},
+          {"lokasi": "4:95:24", "teks": "وَعَدَ", "alasan": "Wawunya huruf asli, artinya menjanjikan."},
+          {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ"},
+          {"lokasi": "55:60:1", "teks": "هَلْ", "alasan": "Artinya apakah, untuk bertanya."}
+        ],
+        "jawab": 2,
+        "alasan": "Wawunya berarti dan."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "95:5:1", "teks": "ثُمَّ"},
+          {"lokasi": "26:203:2", "teks": "هَلْ", "alasan": "Artinya apakah, untuk bertanya."},
+          {"lokasi": "106:4:3", "teks": "مِّن", "alasan": "Artinya dari, huruf jar."},
+          {"lokasi": "112:3:1", "teks": "لَمْ", "alasan": "Artinya tidak."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya kemudian."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "114:5:3", "teks": "فِى", "alasan": "Artinya di dalam, huruf jar."},
+          {"lokasi": "105:1:4", "teks": "فَعَلَ", "alasan": "Fa'-nya huruf asli, artinya berbuat."},
+          {"lokasi": "105:1:1", "teks": "أَلَمْ", "alasan": "Hamzahnya untuk bertanya."},
+          {"lokasi": "93:7:3", "teks": "فَهَدَىٰ"}
+        ],
+        "jawab": 3,
+        "alasan": "Fa'-nya berarti lalu."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "93:1:1", "teks": "وَٱلضُّحَىٰ", "alasan": "Wawunya berarti demi, untuk bersumpah."},
+          {"lokasi": "108:2:3", "teks": "وَٱنْحَرْ"},
+          {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "alasan": "Huruf di depannya berarti untuk."},
+          {"lokasi": "90:8:1", "teks": "أَلَمْ", "alasan": "Hamzahnya untuk bertanya."}
+        ],
+        "jawab": 1,
+        "alasan": "Wawunya berarti dan."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "95:1:1", "teks": "وَٱلتِّينِ", "alasan": "Wawunya berarti demi, untuk bersumpah."},
+          {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "alasan": "Huruf di depannya berarti dengan."},
+          {"lokasi": "87:2:3", "teks": "فَسَوَّىٰ"},
+          {"lokasi": "101:4:4", "teks": "كَٱلْفَرَاشِ", "alasan": "Huruf di depannya berarti seperti."}
+        ],
+        "jawab": 2,
+        "alasan": "Fa'-nya menyambung dua perbuatan."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Penyambung dan penanya",
+    "baris": [
+      {
+        "kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ", "bagian": ["وَ", "ٱلْفَتْحُ"], "tandai": [0], "dari": ["fath"]},
+        "teks": "Dan, tanpa urutan"
+      },
+      {
+        "kata": {"lokasi": "93:7:3", "teks": "فَهَدَىٰ", "bagian": ["فَ", "هَدَىٰ"], "tandai": [0], "dari": ["fa", "hada"]},
+        "teks": "Lalu, langsung sesudahnya"
+      },
+      {"kata": {"lokasi": "95:5:1", "teks": "ثُمَّ", "dari": ["tsumma"]}, "teks": "Kemudian, ada jeda"},
+      {"kata": {"lokasi": "26:203:2", "teks": "هَلْ", "dari": ["hal"]}, "teks": "Apakah, ditulis terpisah"}
+    ],
+    "isi": "Huruf {athaf|'athaf} menyambung, huruf {istifham|istifham} bertanya. Yang cuma satu huruf ditulis menempel.",
+    "selain": {
+      "kata": {"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ", "bagian": ["وَ", "ٱلْعَصْرِ"], "tandai": [0]},
+      "teks": "Di sini wawu berarti demi, untuk bersumpah."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["tsumma", "fath", "hal", "hada", "wa"],
+          "kata": ["hal", "wa", "fath", "hada", "tsumma"],
+          "ingat": {
+            "tsumma": "Membuka at-Tin ayat 5. Memberi jeda.",
+            "fath": "Kata terakhir di an-Nasr ayat 1.",
+            "hal": "Dipakai di awal pertanyaan, dan ditulis terpisah.",
+            "hada": "Kata terakhir di adh-Dhuha ayat 7.",
+            "wa": "Cuma satu huruf, jadi ditulis menempel."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru semua huruf",
+      "syarat": ["jenis=huruf"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "40:72", "kata": ["فِى", "ٱلْحَمِيمِ", "ثُمَّ", "فِى", "ٱلنَّارِ", "يُسْجَرُونَ"]}],
+          "petunjuk": "Ketuk hurufnya. Ada tiga.",
+          "jawab": ["40:72:1", "40:72:3", "40:72:4"],
+          "umpan": {
+            "40:72:1": "Benar, artinya ke dalam. Cari lagi.",
+            "40:72:2": "Kata ini berarti air yang sangat panas. Itu isim, karena diawali ال.",
+            "40:72:3": "Benar, artinya kemudian. Cari lagi.",
+            "40:72:4": "Benar, artinya dalam. Cari lagi.",
+            "40:72:5": "Kata ini berarti api. Itu isim, karena diawali ال.",
+            "40:72:6": "Kata ini berarti mereka dibakar. Itu fi'il, diawali ya'."
+          },
+          "alasan": "Dua huruf jar, dan satu huruf 'athaf di tengahnya.",
+          "arti": {"ayat": "40:72", "teks": "ke dalam air yang sangat panas, kemudian mereka dibakar dalam api,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "79:15", "kata": ["هَلْ", "أَتَىٰكَ", "حَدِيثُ", "مُوسَىٰٓ"]}],
+          "petunjuk": "Ketuk hurufnya. Ada satu.",
+          "jawab": ["79:15:1"],
+          "umpan": {
+            "79:15:1": "Benar. Ini pertanyaan, dan hurufnya ditulis terpisah.",
+            "79:15:2": "Kata ini berarti datang kepadamu. Itu fi'il.",
+            "79:15:3": "Kata ini berarti kisah. Itu isim.",
+            "79:15:4": "Kata ini nama Nabi Musa, jadi isim."
+          },
+          "alasan": "Huruf istifham ada di awal kalimat tanya.",
+          "arti": {"ayat": "79:15", "teks": "Sudahkah sampai kepadamu (ya Muhammad) kisah Musa."}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "37:82", "kata": ["ثُمَّ", "أَغْرَقْنَا", "ٱلْـَٔاخَرِينَ"]}],
+          "petunjuk": "Ketuk hurufnya. Ada satu.",
+          "jawab": ["37:82:1"],
+          "umpan": {
+            "37:82:1": "Benar, artinya kemudian.",
+            "37:82:2": "Kata ini berarti Kami tenggelamkan. Itu fi'il. Hamzah di depannya bukan untuk bertanya.",
+            "37:82:3": "Kata ini berarti orang-orang yang lain. Itu isim, karena diawali ال."
+          },
+          "alasan": "Huruf ini menyambung ke kejadian sebelumnya, dengan jeda.",
+          "arti": {"ayat": "37:82", "teks": "Kemudian, Kami tenggelamkan orang-orang yang lain."}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "110:1", "kata": ["إِذَا", "جَآءَ", "نَصْرُ", "ٱللَّهِ", "وَٱلْفَتْحُ"]},
+        {"lokasi": "103:1", "kata": ["وَٱلْعَصْرِ"]},
+        {"lokasi": "95:5", "kata": ["ثُمَّ", "رَدَدْنَـٰهُ", "أَسْفَلَ", "سَـٰفِلِينَ"]},
+        {"lokasi": "93:7", "kata": ["وَوَجَدَكَ", "ضَآلًّا", "فَهَدَىٰ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "110:1:5",
+          "pilihan": [
+            {"teks": "demi kemenangan", "dari": ["fath"]},
+            {"teks": "dan kemenangan", "dari": ["wa", "fath"], "kutipan": "dan kemenangan"},
+            {"teks": "lalu kemenangan", "dari": ["fa", "fath"]},
+            {"teks": "dengan kemenangan", "dari": ["bi", "fath"]}
+          ],
+          "jawab": 1,
+          "alasan": "Wawu ini menyambung dua isim: pertolongan dan kemenangan."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "103:1:1",
+          "pilihan": [
+            {"teks": "dan masa", "dari": ["wa", "ashr"]},
+            {"teks": "untuk masa", "dari": ["li", "ashr"]},
+            {"teks": "lalu masa", "dari": ["fa", "ashr"]},
+            {"teks": "demi masa", "dari": ["ashr"], "kutipan": "Demi masa"}
+          ],
+          "jawab": 3,
+          "alasan": "Wawu ini di awal surah dan isimnya berakhir kasrah, jadi untuk bersumpah."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "95:5:1",
+          "pilihan": ["hal", "tsumma", "fa", "wa"],
+          "jawab": 1,
+          "alasan": "Ditulis terpisah, dan memberi jeda."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "93:7:3",
+          "pilihan": [
+            {
+              "teks": "lalu memberikan petunjuk",
+              "dari": ["fa", "hada"],
+              "kutipan": "lalu Dia memberikan petunjuk"
+            },
+            {"teks": "dan memberikan petunjuk", "dari": ["wa", "hada"]},
+            {"teks": "lalu menciptakan", "dari": ["fa", "khalaqa"]},
+            {"teks": "lalu mendapati", "dari": ["fa", "wajada"]}
+          ],
+          "jawab": 0,
+          "alasan": "Fa' di depannya berarti lalu."
+        }
+      ]
+    }
+  ]
+}

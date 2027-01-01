@@ -80,9 +80,10 @@ void main() {
     await tester.pumpAndSettle();
   }
 
-  Future<void> ketuk(WidgetTester tester, String teks) async {
+  Future<void> ketuk(WidgetTester tester, String teks, [int? ke]) async {
     // Yang belum tergulir ke layar ikut dicari.
-    final tujuan = find.text(teks, skipOffstage: false);
+    final semua = find.text(teks, skipOffstage: false);
+    final tujuan = ke == null ? semua : semua.at(ke);
     await tester.ensureVisible(tujuan);
     await tester.pumpAndSettle();
     await tester.tap(tujuan);
@@ -278,7 +279,12 @@ void main() {
             for (final lokasi in soal['jawab']) {
               final petunjuk = tester.getRect(find.byType(PanelPetunjuk));
               expect(petunjuk.bottom, 568);
-              await ketuk(tester, kata[lokasi]!);
+              // Kata yang sama bisa muncul dua kali di satu ayat, misalnya فِى.
+              final urutan = kata.keys
+                  .takeWhile((l) => l != lokasi)
+                  .where((l) => kata[l] == kata[lokasi])
+                  .length;
+              await ketuk(tester, kata[lokasi]!, urutan);
             }
             // Tombolnya selalu terlihat, juga dengan huruf besar.
             final tombol = find.byType(Tombol);

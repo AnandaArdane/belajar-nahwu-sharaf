@@ -561,3 +561,39 @@ test('syarat fiil=objek membedakan pelaku dan yang dikenai', () => {
   // Ya' untuk aku tidak ditulis: يَهْدِينِ
   assert.equal(uji('26:78:4'), null);
 });
+
+test('syarat huruf= dibaca dari kelas potongannya, dan yang golongannya diragukan tidak dipakai', () => {
+  const uji = (syarat, hasil, ...lokasi) => {
+    for (const l of lokasi) assert.equal(penuhi(syarat, r.kata.get(l), r), hasil, `${syarat} ${l}`);
+  };
+  // بِٱلْقَلَمِ, لِرَبِّكَ, فِى, كَٱلْفَرَاشِ
+  uji('huruf=jar', true, '96:4:3', '108:2:2', '114:5:3', '101:4:4');
+  // كِتَـٰبٌ, لَآ
+  uji('huruf=jar', false, '68:37:3', '109:2:1');
+  // وَ untuk sumpah: وَٱلْعَصْرِ
+  uji('huruf=jar', null, '103:1:1');
+  uji('huruf=athaf', false, '103:1:1');
+  // وَٱلْفَتْحُ, ثُمَّ, فَهَدَىٰ
+  uji('huruf=athaf', true, '110:1:5', '95:5:1', '93:7:3');
+  // فَصَلِّ memulai kalimat baru di sumber
+  uji('huruf=athaf', null, '108:2:1');
+  // هَلْ, أَلَمْ
+  uji('huruf=istifham', true, '55:60:1', '105:1:1');
+  uji('huruf=nafi', true, '112:3:1');
+  // مَا وَدَّعَكَ dan مَا تَعْبُدُونَ
+  const frasa = (...l) => penuhiPilihan('huruf=nafi', l.map((x) => r.kata.get(x)), r);
+  assert.equal(frasa('93:3:1', '93:3:2'), true);
+  assert.equal(frasa('109:2:3', '109:2:4'), false);
+});
+
+test('huruf jar yang diketuk harus dipotong tepat di batasnya', () => {
+  const masalah = (ubah) => {
+    const p = salin(pelajaran['4.2.json']);
+    ubah(p.latihan[0].soal[0]);
+    return periksaPelajaran(p, r).join('\n');
+  };
+  assert.equal(masalah(() => {}), '');
+  assert.match(masalah((s) => { s.kata.bagian = ['بِٱلْ', 'قَلَمِ']; }), /bagian 0 tidak memuat huruf=jar/);
+  assert.match(masalah((s) => { s.jawab = { 1: 'huruf=jar' }; }), /bagian 1 tidak memuat huruf=jar/);
+  assert.match(masalah((s) => { s.jawab = {}; }), /tandanya menurut data: huruf=jar/);
+});

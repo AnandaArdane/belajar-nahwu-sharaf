@@ -2,7 +2,7 @@
 // dan pelajaran memakainya lewat bidang `jenis`.
 import { akar } from './akar.mjs';
 import { kenalDi, mirip, terjemahan, tolakCari } from './balik.mjs';
-import { bolehFrasa, kerangka, penuhi } from './rujukan.mjs';
+import { bolehFrasa, hurufBertugas, kerangka, penuhi } from './rujukan.mjs';
 import { BATAS, panjang } from './konteks.mjs';
 import { bacaBentuk, pecahBentuk, tolakTashrif, tulisanPelaku } from './tashrif.mjs';
 
@@ -198,7 +198,12 @@ function cariArti(c, b, di) {
 const syaratLatihan = (c, b, di) => (c.daftar(b.syarat, `${di}.syarat`) ? b.syarat.filter((s) => c.syarat(s, di)) : []);
 
 // Bagian yang boleh ditunjuk sebagai tandanya. Syarat lain belum bisa diketuk.
-const LETAK = { al: /[\u0671ل]\p{M}*ل/u, tanwin: /[\u064B-\u064D]/ };
+const LETAK = {
+  al: (kata) => /[\u0671ل]\p{M}*ل/u.test(kata.teks),
+  tanwin: (kata) => /[\u064B-\u064D]/.test(kata.teks),
+  // Huruf yang menempel harus dipotong tepat di batasnya.
+  'huruf=jar': ({ isi }) => isi?.length === 1 && hurufBertugas('jar', isi[0]) === true,
+};
 
 function ketukTanda(c, b, di) {
   c.bidang(b, di, ['jenis', 'judul', 'syarat', 'petunjuk', 'bukan', 'terlewat', 'soal']);
@@ -220,7 +225,8 @@ function ketukTanda(c, b, di) {
       c.catat(d, `tandanya menurut data: ${ada.join(', ') || 'tidak ada'}`);
     }
     for (const [i, x] of Object.entries(s.jawab)) {
-      if (!LETAK[x]?.test(s.kata.bagian[i] ?? '')) c.catat(d, `bagian ${i} tidak memuat ${x}`);
+      const bagian = s.kata.bagian[i];
+      if (!bagian || !LETAK[x]?.({ teks: bagian, isi: potonganDi(c.r.potongan.get(kata[0].lokasi), s.kata.bagian, Number(i)) })) c.catat(d, `bagian ${i} tidak memuat ${x}`);
     }
   };
 }

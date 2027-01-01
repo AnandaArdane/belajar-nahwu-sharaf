@@ -254,8 +254,9 @@ export class Konteks {
     const ya = penuhiPilihan(syarat, kata, this.r);
     const k = kata.at(-1);
     if (ya === null) this.catat(di, `${k.teks} (${k.lokasi}) meragukan untuk ${syarat}, pakai kata lain`);
-    const berarti = this.r.syarat.syarat[syarat].berarti;
-    if (ya && berarti && k.jenis !== berarti) this.catat(di, `${k.teks} memenuhi ${syarat} tetapi bukan ${berarti}`);
+    const { berarti, menempel } = this.r.syarat.syarat[syarat];
+    // Huruf boleh menempel di kata lain, misalnya بِٱلْقَلَمِ. Latihan `buru` menolaknya sendiri.
+    if (ya && berarti && !menempel && k.jenis !== berarti) this.catat(di, `${k.teks} memenuhi ${syarat} tetapi bukan ${berarti}`);
     return ya;
   }
 

@@ -420,7 +420,7 @@
       "salah": "{pilihan} berarti {artinya}.",
       "belum": "{pilihan} belum dipelajari.",
       "soal": [
-        {"id":"bank-cari-20-50-2","ayat":{"lokasi":"20:50","kata":["قَالَ","رَبُّنَا","ٱلَّذِىٓ","أَعْطَىٰ","كُلَّ","شَىْءٍ","خَلْقَهُۥ","ثُمَّ","هَدَىٰ"]},"cari":"20:50:2","kosakata":"rabbuna","arti":"Tuhan kami","terjemahan":"Musa berkata, \"Tuhan kami ialah (Tuhan) yang telah memberikan kepada tiap-tiap sesuatu bentuk kejadiannya, kemudian memberinya petunjuk.\"","kenal":{"20:50:1":{"dari":["qala"],"teks":"berkata"}}}
+        {"id":"bank-cari-20-50-2","ayat":{"lokasi":"20:50","kata":["قَالَ","رَبُّنَا","ٱلَّذِىٓ","أَعْطَىٰ","كُلَّ","شَىْءٍ","خَلْقَهُۥ","ثُمَّ","هَدَىٰ"]},"cari":"20:50:2","kosakata":"rabbuna","arti":"Tuhan kami","terjemahan":"Musa berkata, \"Tuhan kami ialah (Tuhan) yang telah memberikan kepada tiap-tiap sesuatu bentuk kejadiannya, kemudian memberinya petunjuk.\"","kenal":{"20:50:1":{"dari":["qala"],"teks":"berkata"},"20:50:8":{"dari":["tsumma"],"teks":"kemudian"},"20:50:9":{"dari":["hada"],"teks":"memberikan petunjuk"}}}
       ]
     }
   ]
