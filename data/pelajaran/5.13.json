@@ -1,0 +1,475 @@
+{
+  "format": 1,
+  "id": "5.13",
+  "judul": "I'rab mahalli",
+  "gambaran": "Kata mabni bunyinya tetap, tetapi tetap punya tugas di kalimat. Dari tugas itulah i'rabnya diketahui.",
+  "poin": ["I'rab dilihat dari tempatnya", "Satu kata ganti, tiga tempat", "Huruf tidak punya tempat"],
+  "warna": "netral",
+  "kata": {"lokasi": "1:7:1-2", "teks": "صِرَٰطَ ٱلَّذِينَ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "I'rab mahalli",
+          "kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"},
+          "arti": "I'rab untuk kata mabni, dilihat dari tempatnya.",
+          "isi": "Kata ini {mabni|mabni}, akhirnya tetap -na. Tetapi tempatnya pemilik, jadi disebut “di tempat {jar|jar}”."
+        }
+      ],
+      "catatan": "Karena kata {mabni|mabni} juga punya tugas di kalimat. Kita cuma tidak bisa melihatnya dari bunyi."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Tiga tempat",
+          "baris": [
+            {
+              "teks": "Di tempat rafa'",
+              "ket": "Dia, sebagai yang dibicarakan",
+              "kata": {"lokasi": "112:1:2", "teks": "هُوَ"}
+            },
+            {
+              "teks": "Di tempat nashab",
+              "ket": "-mu yang diberi",
+              "kata": {"lokasi": "108:1:2", "teks": "أَعْطَيْنَـٰكَ", "bagian": ["أَعْطَيْنَـٰ", "كَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Di tempat jar",
+              "ket": "-mu yang memiliki",
+              "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِرَبِّ", "كَ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "“Di tempat {jar|jar}” tidak berarti akhirnya berbunyi i. Bunyinya tetap seperti semula."
+    },
+    "dalam": {
+      "judul": "Tiga cara i'rab tampil",
+      "isi": "Sekarang kamu sudah kenal semuanya.",
+      "baris": [
+        {
+          "teks": "Kelihatan",
+          "ket": "Ada tandanya di akhir kata",
+          "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ", "bagian": ["نَصْ", "رُ"], "tandai": [1]}
+        },
+        {
+          "teks": "Tersembunyi: taqdiri",
+          "ket": "Punya tanda, tetapi tidak bisa diucapkan",
+          "kata": {"lokasi": "2:54:3", "teks": "مُوسَىٰ"}
+        },
+        {
+          "teks": "Dari tempatnya: mahalli",
+          "ket": "Tidak punya tanda, karena mabni",
+          "kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"}
+        },
+        {
+          "teks": "Huruf tidak punya tempat",
+          "ket": "Jadi huruf tidak perlu dii'rab",
+          "kata": {"lokasi": "96:2:3", "teks": "مِنْ"}
+        }
+      ],
+      "rujukan": "an-Nahw al-Wadhih, bab i'rab mahalli"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Seorang dokter yang tidak memakai jas putih tetap dokter kalau ia duduk di kursi dokter. Kita tahu dari tempatnya, bukan dari bajunya.",
+          "Kata {mabni|mabni} juga begitu. Bajunya tidak berganti, jadi kita lihat duduk di kursi mana."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Menentukan i'rab dari tempat",
+        "isi": [
+          "Kata {mabni|mabni} bunyinya selalu tetap, jadi i'rabnya tidak bisa didengar. Karena itu ulama melihat tempatnya: kata itu sedang menjadi pelaku, yang dikenai, atau pemilik?",
+          "Pelaku berarti di tempat {rafa|rafa'}. Yang dikenai berarti di tempat {nashab|nashab}. Pemilik berarti di tempat {jar|jar}."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Satu kata ganti, tiga kursi",
+        "isi": "Akhiran -naa selalu berbunyi sama. Yang berbeda adalah tugasnya, dan itu ditulis di bawah nama i'rabnya.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Di tempat rafa'",
+                "arti": "Kami menciptakan: pelaku",
+                "kata": {"lokasi": "95:4:2", "teks": "خَلَقْنَا", "bagian": ["خَلَقْ", "نَا"], "tandai": [1]},
+                "baca": "khalaqnaa"
+              },
+              {
+                "nama": "Di tempat nashab",
+                "arti": "Tunjukilah kami: yang dikenai",
+                "kata": {"lokasi": "1:6:1", "teks": "ٱهْدِنَا", "bagian": ["ٱهْدِ", "نَا"], "tandai": [1]},
+                "baca": "ihdinaa"
+              },
+              {
+                "nama": "Di tempat jar",
+                "arti": "Tuhan kami: pemilik",
+                "kata": {"lokasi": "42:15:20", "teks": "رَبُّنَا", "bagian": ["رَبُّ", "نَا"], "tandai": [1]},
+                "baca": "rabbunaa"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara menentukannya",
+        "isi": "Ganti katanya dengan {isim|isim} biasa, lalu dengar.",
+        "baris": [
+          {
+            "teks": "“Tunjukilah kami”",
+            "ket": "Ganti “kami” dengan “manusia”",
+            "kata": [{"lokasi": "1:6:1", "teks": "ٱهْدِنَا"}]
+          },
+          {"teks": "“Tunjukilah manusia”", "ket": "Manusia yang dikenai, jadi nashab"},
+          {
+            "teks": "Berarti “kami” di tempat nashab",
+            "ket": "Walaupun bunyinya tidak berubah",
+            "kata": [{"lokasi": "1:6:1", "teks": "ٱهْدِنَا", "bagian": ["ٱهْدِ", "نَا"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Kafirun ayat 6",
+        "isi": "Dua akhiran -kum, dua-duanya di tempat {jar|jar}.",
+        "ayat": {"lokasi": "109:6:1-2", "teks": "لَكُمْ دِينُكُمْ"},
+        "baris": [
+          {
+            "arti": "untuk kalian",
+            "baca": "lakum",
+            "kata": {"lokasi": "109:6:1", "teks": "لَكُمْ", "bagian": ["لَ", "كُمْ"], "tandai": [1]}
+          },
+          {
+            "arti": "agama kalian",
+            "baca": "diinukum",
+            "kata": {"lokasi": "109:6:2", "teks": "دِينُكُمْ", "bagian": ["دِينُ", "كُمْ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Yang pertama {jar|jar} karena huruf lam. Yang kedua jar karena menjadi pemilik."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Kata {mabni|mabni} tidak punya {irab|i'rab} sama sekali",
+            "benar": "Punya, tetapi dilihat dari tempatnya."
+          },
+          {
+            "salah": "Huruf juga punya tempat",
+            "benar": "Huruf tidak punya tugas seperti pelaku atau pemilik, jadi tidak punya tempat {irab|i'rab}."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari tempatnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu yang i'rabnya mahalli.",
+          "ajak": "Cari yang mabni.",
+          "ubin": [
+            {"kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"}},
+            {"kata": {"lokasi": "2:54:3", "teks": "مُوسَىٰ"}},
+            {"kata": {"lokasi": "112:1:2", "teks": "هُوَ"}},
+            {"kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}},
+            {"kata": {"lokasi": "106:3:3", "teks": "هَـٰذَا"}},
+            {"kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Kata itu mu'rab, bukan mabni.",
+          "nama": "I'rab mahalli",
+          "isi": "Benar. Kata itu mabni, jadi i'rabnya dilihat dari tempatnya."
+        },
+        {
+          "minta": "Pada صِرَٰطَ ٱلَّذِينَ, kata keduanya di tempat apa?",
+          "ajak": "Lihat tugas kata keduanya.",
+          "ubin": [{"teks": "rafa'"}, {"teks": "nashab"}, {"teks": "jar"}],
+          "benar": [2],
+          "salah": "Belum. Mudhaf ilaih selalu apa?",
+          "nama": "Di tempat jar",
+          "kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"},
+          "isi": "Benar. Ia mudhaf ilaih, dan mudhaf ilaih selalu jar."
+        },
+        {
+          "minta": "وَدَّعَكَ, meninggalkanmu. Akhiran “-mu” di tempat apa?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "rafa'"}, {"teks": "nashab"}, {"teks": "jar"}],
+          "benar": [1],
+          "salah": "Belum. “-mu” yang ditinggalkan, bukan yang meninggalkan.",
+          "nama": "Di tempat nashab",
+          "kata": {"lokasi": "93:3:2", "teks": "وَدَّعَكَ", "bagian": ["وَدَّعَ", "كَ"], "tandai": [1]},
+          "isi": "Benar. “-mu” adalah yang dikenai perbuatan."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Lihat tempatnya, bukan bunyinya",
+      "isi": "Kata “orang-orang yang” {mabni|mabni}, akhirnya selalu -na. Di sini ia {mudhafilaih|mudhaf ilaih}, jadi di tempat {jar|jar}. Ini disebut {irab|i'rab} {mahalli|mahalli}.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "1:7:1-2", "teks": "صِرَٰطَ ٱلَّذِينَ", "dari": []}}
+    },
+    {
+      "judul": "Satu kata ganti, tiga tempat",
+      "isi": "Akhiran -naa selalu berbunyi sama. Sebagai pelaku di tempat {rafa|rafa'}, yang dikenai di tempat {nashab|nashab}, dan pemilik di tempat {jar|jar}.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "rafa': pelaku",
+            "kata": {"lokasi": "95:4:2", "teks": "خَلَقْنَا", "bagian": ["خَلَقْ", "نَا"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "nashab: yang dikenai",
+            "kata": {"lokasi": "1:6:1", "teks": "ٱهْدِنَا", "bagian": ["ٱهْدِ", "نَا"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "jar: pemilik",
+            "kata": {"lokasi": "42:15:20", "teks": "رَبُّنَا", "bagian": ["رَبُّ", "نَا"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Di tempat jar, bunyinya tetap",
+      "isi": "Nama Allah {jar|jar}, dan kasrahnya kelihatan. Akhiran -ka juga di tempat jar karena menjadi pemilik, tetapi bunyinya tetap a.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "kasrah kelihatan",
+            "kata": {"lokasi": "110:1:4", "teks": "ٱللَّهِ", "bagian": ["ٱللَّ", "هِ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "di tempat jar",
+            "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِرَبِّ", "كَ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang di tempat jar?",
+    "syarat": "tempat=jar",
+    "benar": "Di {kunci} ada yang di tempat jar.",
+    "salah": "Di {pilihan} tidak ada.",
+    "lulus": "Kamu sudah bisa menentukan i'rab dari tempatnya. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "108:1:2", "teks": "أَعْطَيْنَـٰكَ", "alasan": "“-mu” yang diberi, jadi di tempat nashab."},
+          {"lokasi": "108:2:2", "teks": "لِرَبِّكَ"},
+          {"lokasi": "112:1:2", "teks": "هُوَ", "alasan": "Dia yang dibicarakan, jadi di tempat rafa'."},
+          {"lokasi": "96:2:4", "teks": "عَلَقٍ", "alasan": "Jar, tetapi kasrahnya kelihatan."}
+        ],
+        "jawab": 1,
+        "alasan": "“-mu” adalah pemiliknya: Tuhanmu."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "1:6:1", "teks": "ٱهْدِنَا", "alasan": "Kami yang ditunjuki, jadi di tempat nashab."},
+          {"lokasi": "95:4:2", "teks": "خَلَقْنَا", "alasan": "Kami yang menciptakan, jadi di tempat rafa'."},
+          {"lokasi": "1:5:1", "teks": "إِيَّاكَ", "alasan": "Dia yang disembah, jadi di tempat nashab."},
+          {"lokasi": "109:6:1", "teks": "لَكُمْ"}
+        ],
+        "jawab": 3,
+        "alasan": "Akhiran -kum ada sesudah huruf jar لَ."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "1:7:1-2", "teks": "صِرَٰطَ ٱلَّذِينَ"},
+          {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ", "alasan": "Jar, tetapi kasrahnya kelihatan."},
+          {"lokasi": "112:1:1-2", "teks": "قُلْ هُوَ", "alasan": "Dia yang dibicarakan, jadi di tempat rafa'."},
+          {"lokasi": "99:3:1-2", "teks": "وَقَالَ ٱلْإِنسَـٰنُ", "alasan": "Rafa', dan dhammahnya kelihatan."}
+        ],
+        "jawab": 0,
+        "alasan": "Kata keduanya mudhaf ilaih."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "93:3:2", "teks": "وَدَّعَكَ", "alasan": "“-mu” yang ditinggalkan, jadi di tempat nashab."},
+          {"lokasi": "114:1:4", "teks": "ٱلنَّاسِ", "alasan": "Jar, tetapi kasrahnya kelihatan."},
+          {"lokasi": "109:6:2", "teks": "دِينُكُمْ"},
+          {"lokasi": "109:3:2", "teks": "أَنتُمْ", "alasan": "Kalian yang dibicarakan, jadi di tempat rafa'."}
+        ],
+        "jawab": 2,
+        "alasan": "Akhiran -kum adalah pemilik agamanya."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ", "alasan": "Jar, tetapi kasrahnya kelihatan."},
+          {"lokasi": "106:3:2-3", "teks": "رَبَّ هَـٰذَا"},
+          {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "alasan": "Nashab, dan fathahnya kelihatan."},
+          {"lokasi": "93:3:1-2", "teks": "مَا وَدَّعَكَ", "alasan": "“-mu” yang ditinggalkan, jadi di tempat nashab."}
+        ],
+        "jawab": 1,
+        "alasan": "Kata “ini” mudhaf ilaih."
+      },
+      {
+        "id": "cek-6",
+        "pilihan": [
+          {"lokasi": "105:5:1", "teks": "فَجَعَلَهُمْ", "alasan": "Mereka yang dijadikan, jadi di tempat nashab."},
+          {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "alasan": "Mudhari', rafa'nya kelihatan."},
+          {"lokasi": "80:42:2", "teks": "هُمُ", "alasan": "Mereka yang dibicarakan, jadi di tempat rafa'."},
+          {"lokasi": "105:2:3", "teks": "كَيْدَهُمْ"}
+        ],
+        "jawab": 3,
+        "alasan": "Akhiran -hum adalah pemiliknya."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "I'rab dari tempatnya",
+    "baris": [
+      {"kata": {"lokasi": "112:1:2", "teks": "هُوَ", "dari": []}, "teks": "Yang dibicarakan: di tempat rafa'"},
+      {
+        "kata": {"lokasi": "93:3:2", "teks": "وَدَّعَكَ", "bagian": ["وَدَّعَ", "كَ"], "tandai": [1], "dari": []},
+        "teks": "Yang dikenai: di tempat nashab"
+      },
+      {
+        "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِرَبِّ", "كَ"], "tandai": [1], "dari": []},
+        "teks": "Pemilik: di tempat jar"
+      }
+    ],
+    "isi": "Kalau katanya {mabni|mabni}, lihat tugasnya. Ganti dengan {isim|isim} biasa di tempat yang sama, lalu tentukan i'rabnya.",
+    "selain": {"kata": {"lokasi": "96:2:3", "teks": "مِنْ"}, "teks": "Huruf, jadi tidak punya tempat i'rab."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["ashhab", "kayd", "tadhlil", "arsala", "ashf"],
+          "kata": ["kayd", "arsala", "ashf", "ashhab", "tadhlil"],
+          "ingat": {
+            "ashhab": "Ada di al-Fil ayat 1, pasukan yang membawa gajah.",
+            "kayd": "Ada di al-Fil ayat 2, rencana jahat tentara itu.",
+            "tadhlil": "Ada di al-Fil ayat 2, akhir dari rencana jahat itu.",
+            "arsala": "Ada di al-Fil ayat 3. Seakar dengan رَسُول, utusan.",
+            "ashf": "Ada di al-Fil ayat 5, yang dimakan ulat."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru isim yang i'rabnya mahalli",
+      "syarat": ["isim=mabni"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "112:1", "kata": ["قُلْ", "هُوَ", "ٱللَّهُ", "أَحَدٌ"]}],
+          "petunjuk": "Ketuk isim yang i'rabnya mahalli. Ada satu.",
+          "jawab": ["112:1:2"],
+          "umpan": {
+            "112:1:1": "Artinya katakanlah. Itu fi'il amr.",
+            "112:1:2": "Benar, artinya dia. Ia yang dibicarakan, jadi di tempat rafa'.",
+            "112:1:3": "Ini nama Allah. Dhammahnya kelihatan, jadi mu'rab.",
+            "112:1:4": "Artinya esa. Dhammahnya kelihatan, jadi mu'rab."
+          },
+          "alasan": "Kata ganti mabni, jadi i'rabnya dilihat dari tempatnya.",
+          "arti": {"ayat": "112:1", "teks": "Katakanlah, \"Dia-lah Allah, Yang Maha Esa."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "107:1", "kata": ["أَرَءَيْتَ", "ٱلَّذِى", "يُكَذِّبُ", "بِٱلدِّينِ"]}],
+          "petunjuk": "Ketuk isim yang i'rabnya mahalli. Ada satu.",
+          "jawab": ["107:1:2"],
+          "umpan": {
+            "107:1:1": "Artinya tahukah kamu. Itu huruf dan fi'il.",
+            "107:1:2": "Benar, artinya orang yang. Ia yang dikenai perbuatan, jadi di tempat nashab.",
+            "107:1:3": "Artinya mendustakan. Itu mudhari'.",
+            "107:1:4": "Artinya agama, sesudah huruf jar. Kasrahnya kelihatan."
+          },
+          "alasan": "Coba ganti dengan “manusia”: tahukah kamu manusia itu? Manusia di situ nashab.",
+          "arti": {"ayat": "107:1", "teks": "Tahukah kamu (orang) yang mendustakan agama?"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "106:3", "kata": ["فَلْيَعْبُدُوا۟", "رَبَّ", "هَـٰذَا", "ٱلْبَيْتِ"]}],
+          "petunjuk": "Ketuk isim yang i'rabnya mahalli. Ada satu.",
+          "jawab": ["106:3:3"],
+          "umpan": {
+            "106:3:1": "Artinya maka hendaklah mereka menyembah. Itu huruf dan fi'il.",
+            "106:3:2": "Artinya Tuhan. Fathahnya kelihatan.",
+            "106:3:3": "Benar, artinya ini. Ia mudhaf ilaih, jadi di tempat jar.",
+            "106:3:4": "Artinya rumah. Kasrahnya kelihatan."
+          },
+          "alasan": "Kata “ini” tidak berakhir i, tetapi tempatnya jar.",
+          "arti": {"ayat": "106:3", "teks": "Maka hendaklah mereka menyembah Tuhan pemilik rumah ini (Kakbah)."}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "105:2", "kata": ["أَلَمْ", "يَجْعَلْ", "كَيْدَهُمْ", "فِى", "تَضْلِيلٍ"]},
+        {"lokasi": "105:3", "kata": ["وَأَرْسَلَ", "عَلَيْهِمْ", "طَيْرًا", "أَبَابِيلَ"]},
+        {"lokasi": "105:5", "kata": ["فَجَعَلَهُمْ", "كَعَصْفٍ", "مَّأْكُولٍۭ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "105:2:3",
+          "pilihan": [
+            {"teks": "kebiasaan mereka", "dari": ["hum"]},
+            {"teks": "agama mereka", "dari": ["din", "hum"]},
+            {"teks": "tentara mereka", "dari": ["ashhab", "hum"]},
+            {"teks": "tipu daya mereka", "dari": ["kayd", "hum"], "kutipan": "tipu daya mereka"}
+          ],
+          "jawab": 3,
+          "alasan": "Akhiran -hum adalah pemiliknya, jadi di tempat jar."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "105:2:5",
+          "pilihan": ["ashf", "tadhlil", "khusr", "khawf"],
+          "jawab": 1,
+          "alasan": "Tipu daya itu tidak berhasil. Jar karena huruf فِى."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "105:3:1",
+          "pilihan": [
+            {"teks": "dan Dia mengirimkan", "dari": ["wa", "arsala"], "kutipan": "dan Dia mengirimkan"},
+            {"teks": "dan Dia menciptakan", "dari": ["wa", "khalaqa"]},
+            {"teks": "dan Dia menjadikan", "dari": ["wa", "jaala"]},
+            {"teks": "dan Dia meninggikan", "dari": ["wa", "rafaa"]}
+          ],
+          "jawab": 0,
+          "alasan": "Yang dikirimkan disebut sesudahnya: burung."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "105:5:2",
+          "pilihan": [
+            {"teks": "seperti batu", "dari": ["ka", "hijarah"]},
+            {"teks": "seperti burung", "dari": ["ka", "thayr"]},
+            {"teks": "seperti daun-daun", "dari": ["ka", "ashf"], "kutipan": "seperti daun-daun"},
+            {"teks": "seperti bulu", "dari": ["ka", "ihn"]}
+          ],
+          "jawab": 2,
+          "alasan": "Sifatnya disebut sesudahnya: yang dimakan."
+        }
+      ]
+    }
+  ]
+}

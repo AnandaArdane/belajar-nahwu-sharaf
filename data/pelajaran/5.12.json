@@ -1,0 +1,494 @@
+{
+  "format": 1,
+  "id": "5.12",
+  "judul": "Na'at dan man'ut",
+  "gambaran": "Kamu sudah tahu sifat ada di belakang bendanya. Sekarang lihat akhirnya: i'rab sifat selalu ikut bendanya.",
+  "poin": ["Na'at ikut i'rab man'utnya", "Empat hal yang ditiru", "Bedanya dengan idhafah"],
+  "warna": "netral",
+  "kata": {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Na'at",
+          "kata": {"lokasi": "1:6:3", "teks": "ٱلْمُسْتَقِيمَ"},
+          "arti": "Kata sifat.",
+          "isi": "Artinya yang lurus. Kamu sudah kenal di pelajaran 2.12, sekarang tahu nama Arabnya."
+        },
+        {
+          "nama": "Man'ut",
+          "kata": {"lokasi": "1:6:2", "teks": "ٱلصِّرَٰطَ"},
+          "arti": "Kata yang disifati.",
+          "isi": "Artinya jalan. Jalan yang seperti apa? Yang lurus."
+        }
+      ],
+      "catatan": "Karena kalau dua kata bunyi akhirnya sama, bisa jadi yang kedua adalah sifat dari yang pertama."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Na'at ikut man'ut dalam empat hal",
+          "baris": [
+            {
+              "teks": "I'rabnya",
+              "ket": "Sama-sama nashab",
+              "kata": {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"}
+            },
+            {
+              "teks": "Ma'rifah atau nakirah",
+              "ket": "Sama-sama nakirah",
+              "kata": {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ"}
+            },
+            {
+              "teks": "Jenisnya",
+              "ket": "Sama-sama muannats",
+              "kata": {"lokasi": "88:10:2-3", "teks": "جَنَّةٍ عَالِيَةٍ"}
+            },
+            {
+              "teks": "Jumlahnya",
+              "ket": "Sama-sama satu",
+              "kata": {"lokasi": "95:3:2-3", "teks": "ٱلْبَلَدِ ٱلْأَمِينِ"}
+            }
+          ]
+        }
+      ],
+      "awas": "نَصْرُ ٱللَّهِ adalah {idhafah|idhafah}, bukan sifat. Kata pertama tanpa ال, dan yang kedua selalu {jar|jar}."
+    },
+    "dalam": {
+      "judul": "Sifat atau idhafah?",
+      "isi": "Dua-duanya gabungan dua kata. Coba tanyakan dua hal ini.",
+      "baris": [
+        {
+          "teks": "Sama-sama ada ال atau tanwin?",
+          "ket": "Kalau ya, itu sifat",
+          "kata": {"lokasi": "95:3:2-3", "teks": "ٱلْبَلَدِ ٱلْأَمِينِ"}
+        },
+        {
+          "teks": "Kata pertama tanpa ال dan tanwin?",
+          "ket": "Itu idhafah",
+          "kata": {"lokasi": "106:2:2-3", "teks": "رِحْلَةَ ٱلشِّتَآءِ"}
+        },
+        {
+          "teks": "Benda yang banyak",
+          "ket": "Dianggap satu perempuan, sifatnya memakai ة",
+          "kata": {"lokasi": "88:13:2-3", "teks": "سُرُرٌ مَّرْفُوعَةٌ"}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab na'at"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Ingat “seragam” di pelajaran 2.12? Sekarang seragamnya lengkap empat: {irab|i'rab}, jelas atau belum, jenis, dan jumlah.",
+          "{naat|Na'at} itu seperti adik kembar. Apa pun yang dipakai man'utnya, ia ikut."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa yang ditiru na'at?",
+        "isi": [
+          "{naat|Na'at} adalah kata sifat, dan {manut|man'ut} adalah benda yang disifati. Na'at tidak punya {irab|i'rab} pilihan sendiri. Ia meniru man'utnya.",
+          "Kalau man'utnya {rafa|rafa'}, na'atnya rafa'. Kalau {nashab|nashab} atau {jar|jar}, ikut juga. Kalau man'utnya memakai ال, na'atnya memakai ال."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Sifat ikut ke mana pun",
+        "isi": "Contohnya “rumah besar”. Kata kanan bendanya, kata kiri sifatnya. Lihat ujung kedua kata di setiap baris.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Rafa'",
+                "arti": "Sama-sama -un",
+                "kata": {"bentuk": "بَيْتٌ كَبِيرٌ", "bagian": ["بَيْتٌ كَبِي", "رٌ"], "tandai": [1]},
+                "baca": "baitun kabiirun"
+              },
+              {
+                "nama": "Nashab",
+                "arti": "Sama-sama -an",
+                "kata": {"bentuk": "بَيْتًا كَبِيرًا", "bagian": ["بَيْتًا كَبِي", "رًا"], "tandai": [1]},
+                "baca": "baitan kabiiran"
+              },
+              {
+                "nama": "Jar",
+                "arti": "Sama-sama -in",
+                "kata": {"bentuk": "بَيْتٍ كَبِيرٍ", "bagian": ["بَيْتٍ كَبِي", "رٍ"], "tandai": [1]},
+                "baca": "baitin kabiirin"
+              },
+              {
+                "nama": "Diberi ال",
+                "arti": "Sama-sama ال",
+                "kata": {"bentuk": "ٱلْبَيْتُ ٱلْكَبِيرُ", "bagian": ["ٱلْبَيْتُ ٱلْكَبِي", "رُ"], "tandai": [1]},
+                "baca": "al-baitul kabiiru"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Sifat, idhafah, atau kalimat?",
+        "isi": "Lihat ال di dua katanya.",
+        "baris": [
+          {
+            "teks": "Dua-duanya ada ال, atau sama-sama tidak",
+            "ket": "Sifat. Jalan yang lurus",
+            "kata": [{"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"}]
+          },
+          {
+            "teks": "Cuma kata kedua",
+            "ket": "Idhafah. Hari pembalasan",
+            "kata": [{"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ"}]
+          },
+          {
+            "teks": "Cuma kata pertama",
+            "ket": "Kalimat. Rumah itu besar",
+            "kata": [{"bentuk": "ٱلْبَيْتُ كَبِيرٌ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Humazah ayat 6",
+        "isi": "Ada sifat, tetapi jaraknya satu kata dari bendanya.",
+        "ayat": {"lokasi": "104:6", "teks": "نَارُ ٱللَّهِ ٱلْمُوقَدَةُ"},
+        "baris": [
+          {
+            "arti": "api",
+            "baca": "naaru",
+            "kata": {"lokasi": "104:6:1", "teks": "نَارُ", "bagian": ["نَا", "رُ"], "tandai": [1]}
+          },
+          {"arti": "Allah", "baca": "allaahi", "kata": {"lokasi": "104:6:2", "teks": "ٱللَّهِ"}},
+          {
+            "arti": "yang dinyalakan",
+            "baca": "al-muuqadatu",
+            "kata": {"lokasi": "104:6:3", "teks": "ٱلْمُوقَدَةُ", "bagian": ["ٱلْمُوقَدَ", "ةُ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Yang dinyalakan adalah api, bukan Allah. Buktinya: sama-sama berakhir u, dan sama-sama {muannats|muannats}."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "{naat|Na'at} selalu menempel tepat sesudah {manut|man'ut}",
+            "benar": "Bisa ada kata lain di antaranya. Cocokkan seragamnya."
+          },
+          {"salah": "Cukup cocok bunyi akhirnya", "benar": "Periksa empat-empatnya."}
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba bedakan",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu na'at dan man'ut.",
+          "ajak": "Lihat ال dan tanwin di dua katanya.",
+          "ubin": [
+            {"kata": {"lokasi": "88:12:2-3", "teks": "عَيْنٌ جَارِيَةٌ"}},
+            {"kata": {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ"}},
+            {"kata": {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ"}},
+            {"kata": {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ"}},
+            {"kata": {"lokasi": "88:10:2-3", "teks": "جَنَّةٍ عَالِيَةٍ"}},
+            {"kata": {"lokasi": "97:3:1-2", "teks": "لَيْلَةُ ٱلْقَدْرِ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Itu idhafah, kata keduanya pemilik.",
+          "nama": "Na'at dan man'ut",
+          "isi": "Benar. Kata kedua meniru kata pertama, termasuk i'rabnya."
+        },
+        {
+          "minta": "ٱلْبَلَدِ di ayatnya jar. Apa i'rab sifatnya, ٱلْأَمِينِ?",
+          "ajak": "Lihat i'rab man'utnya.",
+          "ubin": [{"teks": "rafa'"}, {"teks": "nashab"}, {"teks": "jar"}],
+          "benar": [2],
+          "salah": "Belum. Na'at meniru man'utnya.",
+          "nama": "Jar",
+          "kata": {"lokasi": "95:3:3", "teks": "ٱلْأَمِينِ"},
+          "isi": "Benar. Na'at selalu ikut i'rab man'utnya."
+        },
+        {
+          "minta": "“Kota yang aman” diberi huruf jar. Sifatnya bagaimana?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "tetap rafa'"}, {"teks": "ikut jar"}],
+          "benar": [1],
+          "salah": "Belum. Na'at tidak punya i'rab sendiri.",
+          "nama": "Ikut jar",
+          "kata": {"lokasi": "95:3:2-3", "teks": "ٱلْبَلَدِ ٱلْأَمِينِ", "bagian": ["ٱلْبَلَدِ ٱلْأَمِي", "نِ"], "tandai": [1]},
+          "isi": "Benar. Na'at selalu ikut i'rab man'utnya."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Na'at ikut i'rab man'utnya",
+      "isi": "{naat|Na'at} adalah kata sifat, dan {manut|man'ut} adalah {isim|isim} yang disifati. Kalau man'utnya {rafa|rafa'}, {nashab|nashab}, atau {jar|jar}, na'atnya ikut.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "sama-sama rafa'",
+            "kata": {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ", "dari": ["nar", "hamiyah"]}
+          },
+          {
+            "label": "sama-sama nashab",
+            "kata": {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ", "dari": []}
+          },
+          {
+            "label": "sama-sama jar",
+            "kata": {"lokasi": "95:3:2-3", "teks": "ٱلْبَلَدِ ٱلْأَمِينِ", "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Bukan cuma i'rabnya",
+      "isi": "{naat|Na'at} juga ikut man'utnya dalam {marifah|ma'rifah} atau {nakirah|nakirah}, jenis, dan jumlah. Surga {muannats|muannats}, jadi sifatnya memakai ة.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "nakirah, muannats",
+            "kata": {"lokasi": "88:10:2-3", "teks": "جَنَّةٍ عَالِيَةٍ", "dari": ["jannah", "aliyah"]}
+          },
+          {
+            "label": "ma'rifah, mudzakkar",
+            "kata": {"lokasi": "78:2:2-3", "teks": "ٱلنَّبَإِ ٱلْعَظِيمِ", "dari": ["naba", "azhim"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Bedanya dengan idhafah",
+      "isi": "{mudhafilaih|Mudhaf ilaih} selalu {jar|jar}, apa pun {irab|i'rab} kata pertamanya. {naat|Na'at} tidak begitu, karena ikut man'utnya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "na'at ikut rafa'",
+            "kata": {"lokasi": "88:12:2-3", "teks": "عَيْنٌ جَارِيَةٌ", "dari": []}
+          },
+          {
+            "label": "mudhaf ilaih tetap jar",
+            "kata": {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ", "dari": []}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana na'at dan man'ut?",
+    "syarat": "susunan=naat",
+    "benar": "{kunci} man'ut dan na'atnya.",
+    "salah": "{pilihan} bukan man'ut dan na'at.",
+    "lulus": "Kamu sudah mengenali na'at dari i'rabnya. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ", "alasan": "Idhafah. Kata pertamanya tanpa ال."},
+          {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ"},
+          {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "alasan": "Kata pertamanya fi'il."},
+          {"lokasi": "106:4:3-4", "teks": "مِّن جُوعٍ", "alasan": "Kata pertamanya huruf jar."}
+        ],
+        "jawab": 1,
+        "alasan": "Sama-sama rafa', nakirah, dan muannats."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "78:2:2-3", "teks": "ٱلنَّبَإِ ٱلْعَظِيمِ"},
+          {"lokasi": "114:2:1-2", "teks": "مَلِكِ ٱلنَّاسِ", "alasan": "Idhafah. Akhirnya sama, tetapi kata pertamanya tanpa ال."},
+          {"lokasi": "104:2:2-3", "teks": "جَمَعَ مَالًا", "alasan": "Kata pertamanya fi'il."},
+          {"lokasi": "97:3:1-2", "teks": "لَيْلَةُ ٱلْقَدْرِ", "alasan": "Idhafah. Yang pertama rafa', yang kedua jar."}
+        ],
+        "jawab": 0,
+        "alasan": "Sama-sama jar dan ma'rifah."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "88:1:3-4", "teks": "حَدِيثُ ٱلْغَـٰشِيَةِ", "alasan": "Idhafah. Yang pertama rafa', yang kedua jar."},
+          {"lokasi": "100:9:6-7", "teks": "فِى ٱلْقُبُورِ", "alasan": "Kata pertamanya huruf jar."},
+          {"lokasi": "110:1:2-3", "teks": "جَآءَ نَصْرُ", "alasan": "Kata pertamanya fi'il."},
+          {"lokasi": "88:12:2-3", "teks": "عَيْنٌ جَارِيَةٌ"}
+        ],
+        "jawab": 3,
+        "alasan": "Sama-sama rafa', nakirah, dan muannats."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "113:1:3-4", "teks": "بِرَبِّ ٱلْفَلَقِ", "alasan": "Idhafah. Akhirnya sama, tetapi kata pertamanya tanpa ال."},
+          {"lokasi": "99:2:1-2", "teks": "وَأَخْرَجَتِ ٱلْأَرْضُ", "alasan": "Kata pertamanya fi'il."},
+          {"lokasi": "95:3:2-3", "teks": "ٱلْبَلَدِ ٱلْأَمِينِ"},
+          {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ", "alasan": "Kata pertamanya huruf jar."}
+        ],
+        "jawab": 2,
+        "alasan": "Sama-sama jar dan ma'rifah."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "102:5:4-5", "teks": "عِلْمَ ٱلْيَقِينِ", "alasan": "Idhafah. Yang pertama nashab, yang kedua jar."},
+          {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"},
+          {"lokasi": "99:3:1-2", "teks": "وَقَالَ ٱلْإِنسَـٰنُ", "alasan": "Kata pertamanya fi'il."},
+          {"lokasi": "104:6:1-2", "teks": "نَارُ ٱللَّهِ", "alasan": "Idhafah. Yang pertama rafa', yang kedua jar."}
+        ],
+        "jawab": 1,
+        "alasan": "Sama-sama nashab dan ma'rifah."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Na'at ikut man'utnya",
+    "baris": [
+      {
+        "kata": {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ", "dari": ["nar", "hamiyah"]},
+        "teks": "Sama-sama rafa'"
+      },
+      {
+        "kata": {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ", "dari": []},
+        "teks": "Sama-sama nashab"
+      },
+      {"kata": {"lokasi": "95:3:2-3", "teks": "ٱلْبَلَدِ ٱلْأَمِينِ", "dari": []}, "teks": "Sama-sama jar"}
+    ],
+    "isi": "{naat|Na'at} ikut man'utnya dalam empat hal: {irab|i'rab}, {marifah|ma'rifah} atau {nakirah|nakirah}, jenis, dan jumlah. Kalau ada yang tidak cocok, periksa lagi.",
+    "selain": {
+      "kata": {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ"},
+      "teks": "Ini idhafah. Kata keduanya selalu jar."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["hamiyah", "aliyah", "naba", "thayr", "makul"],
+          "kata": ["thayr", "naba", "makul", "hamiyah", "aliyah"],
+          "ingat": {
+            "hamiyah": "Ada di al-Qari'ah ayat 11, sifat api neraka.",
+            "aliyah": "Ada di al-Gasyiyah ayat 10, sifat surga.",
+            "naba": "Jadi nama surah an-Naba', ada di ayat 2.",
+            "thayr": "Ada di al-Fil ayat 3, yang dikirim kepada tentara bergajah.",
+            "makul": "Ada di al-Fil ayat 5. Seakar dengan أَكَلَ, memakan."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru na'atnya",
+      "syarat": ["isim=naat"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "88:13", "kata": ["فِيهَا", "سُرُرٌ", "مَّرْفُوعَةٌ"]}],
+          "petunjuk": "Ketuk na'atnya. Ada satu.",
+          "jawab": ["88:13:3"],
+          "umpan": {
+            "88:13:1": "Artinya di dalamnya. Itu huruf jar dan kata ganti.",
+            "88:13:2": "Artinya takhta-takhta. Itu man'utnya, yang disifati.",
+            "88:13:3": "Benar, artinya yang ditinggikan. Rafa', ikut kata takhta-takhta."
+          },
+          "alasan": "Takhtanya banyak. Benda yang banyak dianggap satu perempuan, jadi sifatnya memakai ة.",
+          "arti": {"ayat": "88:13", "teks": "Di dalamnya ada takhta-takhta yang ditinggikan,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "85:21", "kata": ["بَلْ", "هُوَ", "قُرْءَانٌ", "مَّجِيدٌ"]}],
+          "petunjuk": "Ketuk na'atnya. Ada satu.",
+          "jawab": ["85:21:4"],
+          "umpan": {
+            "85:21:1": "Artinya bahkan. Itu huruf.",
+            "85:21:2": "Artinya dia. Itu kata ganti, jadi mabni.",
+            "85:21:3": "Artinya bacaan, yaitu al-Quran. Itu man'utnya.",
+            "85:21:4": "Benar, artinya yang mulia. Rafa' dan nakirah, ikut man'utnya."
+          },
+          "alasan": "Dua kata terakhir sama-sama bertanwin dan sama-sama rafa'.",
+          "arti": {"ayat": "85:21", "teks": "Bahkan yang didustakan mereka itu ialah Al-Qur`ān yang mulia,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "78:2", "kata": ["عَنِ", "ٱلنَّبَإِ", "ٱلْعَظِيمِ"]}],
+          "petunjuk": "Ketuk na'atnya. Ada satu.",
+          "jawab": ["78:2:3"],
+          "umpan": {
+            "78:2:1": "Artinya tentang. Itu huruf jar.",
+            "78:2:2": "Artinya berita. Itu man'utnya, jar karena huruf jar.",
+            "78:2:3": "Benar, artinya yang besar. Jar karena ikut man'utnya."
+          },
+          "alasan": "Huruf jarnya cuma satu. Sifatnya ikut jar karena man'utnya jar."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "101:11", "kata": ["نَارٌ", "حَامِيَةٌۢ"]},
+        {"lokasi": "88:10", "kata": ["فِى", "جَنَّةٍ", "عَالِيَةٍ"]},
+        {"lokasi": "78:2", "kata": ["عَنِ", "ٱلنَّبَإِ", "ٱلْعَظِيمِ"]},
+        {"lokasi": "105:3", "kata": ["وَأَرْسَلَ", "عَلَيْهِمْ", "طَيْرًا", "أَبَابِيلَ"]},
+        {"lokasi": "105:5", "kata": ["فَجَعَلَهُمْ", "كَعَصْفٍ", "مَّأْكُولٍۭ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "101:11:2",
+          "pilihan": ["hamiyah", "aliyah", "azhim", "mustaqim"],
+          "jawab": 0,
+          "alasan": "Ini sifat api. Sama-sama rafa' dan muannats."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "88:10:2-3",
+          "pilihan": [
+            {"teks": "api yang sangat panas", "dari": ["nar", "hamiyah"]},
+            {"teks": "surga yang besar", "dari": ["jannah", "azhim"]},
+            {"teks": "surga yang tinggi", "dari": ["jannah", "aliyah"], "kutipan": "surga yang tinggi"},
+            {"teks": "kota yang tinggi", "dari": ["balad", "aliyah"]}
+          ],
+          "jawab": 2,
+          "alasan": "Surga muannats, jadi sifatnya memakai ة."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "78:2:2-3",
+          "pilihan": [
+            {"teks": "hari yang besar", "dari": ["yawm", "azhim"]},
+            {"teks": "berita yang besar", "dari": ["naba", "azhim"], "kutipan": "berita yang besar"},
+            {"teks": "berita yang lurus", "dari": ["naba", "mustaqim"]},
+            {"teks": "jalan yang besar", "dari": ["shirath", "azhim"]}
+          ],
+          "jawab": 1,
+          "alasan": "Sama-sama ber-ال dan sama-sama jar, jadi man'ut dan na'at."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "105:3:3",
+          "pilihan": ["hijarah", "farasy", "jibal", "thayr"],
+          "jawab": 3,
+          "alasan": "Kata sesudahnya adalah sifatnya: berbondong-bondong."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "105:5:3",
+          "pilihan": ["makul", "hamiyah", "maghdhub", "aliyah"],
+          "jawab": 0,
+          "alasan": "Ini sifat daun-daun. Sama-sama jar."
+        }
+      ]
+    }
+  ]
+}
