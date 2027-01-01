@@ -22,3 +22,4 @@ Perbedaan yang disengaja antara aplikasi dan desain.
 | BaruJelas | Tidak ada tombol kembali di langkah ketiga | Ada, seperti di papan penjelasan lain |
 | Penjelasan jawaban dan keterangan kata di Ayat, kalau memuat istilah seperti isim atau tanwin | Istilahnya tulisan biasa, padahal di penjelasan pelajaran bisa diketuk | Istilahnya bergaris titik dan bisa diketuk, dengan gaya yang sama. Di latar ungu garisnya kuning. Papannya tetap dicocokkan tanpa tautan |
 | Baris daftar berlabel "Baru" yang tidak muat, misalnya "dhammah, bunyi u" di 1.2 | Aturannya label di kanan keterangan, tetapi kata Arabnya jadi turun ke baris bawah | Label pindah ke bawah keterangan, jadi kata Arabnya tetap di kanan |
+| Kenapa, kata berharakat akhir kasrah, misalnya خُسْرٍ | Kasrah di bawah huruf berekor menimpa nama surah di bawahnya | Nama surahnya turun 16 piksel kalau yang ditanyakan kasrah. Papannya berisi dhammah, jadi gambarnya sama |

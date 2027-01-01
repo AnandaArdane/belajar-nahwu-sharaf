@@ -289,6 +289,48 @@ test('detektif akar', () => {
   assert.match(tolak('110:1:3'), /tidak punya huruf tambahan/); // نَصْرُ
 });
 
+test('kenapa harakatnya begitu', () => {
+  const contoh = bacaJson('alat/pelajaran/uji/kenapa.json').latihan[0];
+  const periksa = (ubah = () => {}, { sampai = '6.10', n = 0 } = {}) => {
+    const c = new Konteks(r, sampai);
+    const b = salin(contoh);
+    ubah(b.soal[n], b);
+    periksaBabak(c, b, 'kenapa', LATIHAN);
+    return c.masalah.join('\n');
+  };
+  assert.equal(periksa(), '');
+  assert.match(periksa(undefined, { sampai: '6.4' }), /kedudukan=naibul-fail baru diajarkan di 6\.8/);
+  assert.match(periksa((s) => { s.jawab = 0; }), /tidak memenuhi kedudukan=mubtada[^]*juga memenuhi kedudukan=fail/);
+  // Nama sementara di 5.3 dan nama aslinya di 6.4 sama-sama benar.
+  assert.match(periksa((s) => { s.pilihan[0] = 'kedudukan=pelaku'; }), /juga memenuhi kedudukan=pelaku/);
+  assert.match(periksa((s) => { s.pilihan[0] = 'al'; }), /al bukan kedudukan/);
+  assert.match(periksa((s) => { s.pilihan.pop(); }), /berisi 3/);
+  assert.match(periksa((s) => { s.alasan = 'Karena {kata} pelakunya.'; }), /alasan: harus menyebut .+, kata yang menentukan i'rabnya/);
+  assert.match(periksa((_, b) => { b.judul = 'Kenapa begitu?'; }), /harus menyebut \{harakat\}/);
+  assert.match(periksa((s) => { s.ayat = { lokasi: '110:1:1-2', kata: s.ayat.kata.slice(0, 2) }; }), /tidak ada di potongan ayatnya/);
+  // Yang ditandai harus harakat akhir isimnya, bukan kata gantinya.
+  assert.match(periksa((s) => { delete s.kata.bagian; delete s.kata.tandai; }), /tandai satu bagian/);
+  assert.match(periksa((s) => { s.kata.tandai = [0]; }), /bukan akhir isimnya/);
+  assert.match(periksa((s) => { s.kata.tandai = [2]; }, { n: 3 }), /كَ bukan akhir isimnya/);
+  assert.match(periksa((s) => { s.kata.bagian = [s.kata.teks]; s.kata.tandai = [0]; }), /harus memuat satu harakat/);
+  // ٱلْفَتْحُ ma'thuf, jadi tidak ada di hasil saringan.
+  assert.equal(r.irab.get('110:1:5'), undefined);
+  assert.match(periksa((s) => { s.kata = { lokasi: '110:1:5', teks: r.kata.get('110:1:5').teks }; }), /tidak lolos saringan/);
+  assert.deepEqual(DITANYA.kenapa(contoh.soal[0]), ['110:1:3']);
+});
+
+test('syarat kedudukan dan kaidahnya', () => {
+  const ubah = (f) => {
+    const x = { ...r, syarat: salin(r.syarat) };
+    f(x.syarat.syarat['kedudukan=fail']);
+    return periksaMateri(x).join('\n');
+  };
+  assert.equal(ubah(() => {}), '');
+  assert.match(ubah((s) => { s.kedudukan = 'hal'; }), /hal tidak ada di data/);
+  assert.match(ubah((s) => { s.kaidah.teks = 'ٱلْفَاعِلُ'; }), /tanpa harakat/);
+  assert.match(ubah((s) => { delete s.kaidah.rujukan; }), /rujukan belum diisi/);
+});
+
 test('pengecoh yang artinya juga benar ditolak', () => {
   const soal = (p) => p.latihan[0].soal[1];
   ditolak('penutup', (p) => { soal(p).pilihan[0] = { teks: 'Maha Penyayang', alasan: 'x' }; }, /juga arti yang benar/);

@@ -44,6 +44,9 @@ class Materi {
   /// Nama syarat di tengah kalimat, misalnya "tanwin".
   String sebutanSyarat(String id) => _syarat[id]?['sebutan'] ?? syarat(id);
 
+  /// Kutipan kitab untuk syarat kedudukan, kalau ada.
+  String? kaidah(String id) => _syarat[id]?['kaidah']?['teks'];
+
   /// Sebutan yang lebih umum untuk jenis kata, misalnya "kata benda".
   String padanan(String id) =>
       _syarat[id]?['padanan'] ??

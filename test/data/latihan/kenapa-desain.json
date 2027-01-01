@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "id": "kenapa-desain",
+  "latihan": [
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id": "kenapa-1", "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ", "bagian": ["نَصْ", "رُ"], "tandai": [1]}, "ayat": {"lokasi": "110:1", "kata": ["إِذَا", "جَآءَ", "نَصْرُ", "ٱللَّهِ", "وَٱلْفَتْحُ"]}, "pilihan": ["kedudukan=mubtada", "kedudukan=fail", "kedudukan=naibul-fail"], "jawab": 1, "petunjuk": "Lihat kata tepat sebelum {kata}.", "alasan": "Sebelumnya ada fi'il جَآءَ, jadi {kata} fa'ilnya."}
+      ]
+    }
+  ]
+}

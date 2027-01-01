@@ -40,4 +40,4 @@ Gaya baru didaftarkan di `GayaPilihan`, digambar di `_Contoh`, dan ditambahkan k
 
 Pemeriksa di `alat/pelajaran` menolak latihan pelajaran yang tidak masuk tepat satu pilihan. Jenis `arti-ayat` dikecualikan, karena tidak ada di desain layar ini.
 
-Kembar beda dan Kenapa harakatnya belum punya `jenis`, jadi tetap terkunci sampai latihannya dibuat. Kartunya sudah siap.
+Kembar beda belum punya `jenis`, jadi tetap terkunci sampai latihannya dibuat. Kartunya sudah siap. Latihan Kenapa harakatnya sudah ada, dan terbuka begitu ada pelajaran yang memakainya. Kalau pertama dipakai di Tahap 5, `tahap`-nya diganti menjadi 5.

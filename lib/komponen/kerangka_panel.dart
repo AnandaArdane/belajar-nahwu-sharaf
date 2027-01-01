@@ -7,6 +7,7 @@ import '../gaya/huruf.dart';
 import '../gaya/warna.dart';
 import 'ikon.dart';
 import 'kalimat.dart';
+import 'teks_arab.dart';
 import 'tombol.dart';
 import 'umpan_balik.dart';
 
@@ -149,6 +150,7 @@ class PanelHasil extends StatelessWidget {
     required this.isi,
     this.gayaArab,
     this.benar = true,
+    this.kaidah,
     this.tambahan,
     this.tandai,
     required this.ulang,
@@ -167,6 +169,9 @@ class PanelHasil extends StatelessWidget {
 
   /// Panelnya kuning kalau benar, dan pudar kalau keliru.
   final bool benar;
+
+  /// Kutipan kitab berbahasa Arab di bawah [isi].
+  final String? kaidah;
 
   /// Tulisan lebih kecil di bawah [isi], misalnya arti ayatnya.
   final String? tambahan;
@@ -240,6 +245,16 @@ class PanelHasil extends StatelessWidget {
                 gaya: Huruf.keterangan,
                 tautkan: true,
               ),
+              if (kaidah case final teks?)
+                DefaultTextStyle.merge(
+                  textAlign: TextAlign.center,
+                  child: TeksArab(
+                    [PotonganArab(teks)],
+                    ukuran: 16,
+                    tinggi: 1.8,
+                    tebal: FontWeight.w500,
+                  ),
+                ),
               if (tambahan case final teks?)
                 Padding(
                   padding: const EdgeInsets.only(top: 6),
