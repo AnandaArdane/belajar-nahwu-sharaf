@@ -412,6 +412,16 @@
         {"kata": {"lokasi": "1:4:3", "teks": "ٱلدِّينِ"}, "label": "hari pembalasan"}
       ]
     },
+    "asmakhamsah": {
+      "nama": "Asma' khamsah",
+      "pelajaran": "5.9",
+      "arti": "Lima isim yang tandanya huruf: ayah, saudara, ipar, mulut, dan yang mempunyai.",
+      "contoh": [
+        {"kata": {"lokasi": "12:94:5", "teks": "أَبُوهُمْ"}, "label": "rafa'"},
+        {"kata": {"lokasi": "12:16:2", "teks": "أَبَاهُمْ"}, "label": "nashab"},
+        {"kata": {"lokasi": "12:63:4", "teks": "أَبِيهِمْ"}, "label": "jar"}
+      ]
+    },
     "ghairumunsharif": {"nama": "Ghairu munsharif", "pelajaran": "5.10"},
     "naat": {"nama": "Na'at", "pelajaran": "5.12"},
     "manut": {"nama": "Man'ut", "pelajaran": "5.12"},

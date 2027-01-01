@@ -1,0 +1,503 @@
+{
+  "format": 1,
+  "id": "5.7",
+  "judul": "Tanda mutsanna dan jamak mudzakkar salim",
+  "pendek": "Tanda dua dan jamak salim",
+  "gambaran": "Akhiran untuk dua dan untuk banyak sudah penuh, jadi tanda i'rabnya bukan harakat. Hurufnya yang berganti.",
+  "poin": ["Alif dan wawu saat rafa'", "Ya' saat nashab dan jar", "Nun di akhir kata"],
+  "warna": "netral",
+  "kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "bagian": ["رَجُلَ", "انِ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Tanda pengganti",
+          "kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "bagian": ["رَجُلَ", "انِ"], "tandai": [1]},
+          "arti": "Huruf yang menggantikan harakat sebagai tanda i'rab.",
+          "isi": "Kata ini {rafa|rafa'}, tetapi tandanya bukan {dhammah|dhammah}. Tandanya alif."
+        }
+      ],
+      "catatan": "Karena ini jawaban dari Tahap 2: kapan -ani, kapan -aini, kapan -una, dan kapan -ina."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Mutsanna, untuk dua",
+          "baris": [
+            {
+              "teks": "Rafa': alif",
+              "ket": "Dua orang laki-laki",
+              "kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "bagian": ["رَجُلَ", "انِ"], "tandai": [1]}
+            },
+            {
+              "teks": "Nashab dan jar: ya'",
+              "ket": "Dua mata",
+              "kata": {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ", "bagian": ["عَيْنَ", "يْنِ"], "tandai": [1]}
+            }
+          ]
+        },
+        {
+          "judul": "Jamak mudzakkar salim",
+          "baris": [
+            {
+              "teks": "Rafa': wawu",
+              "ket": "Orang-orang beriman",
+              "kata": {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ", "bagian": ["ٱلْمُؤْمِنُ", "ونَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Nashab dan jar: ya'",
+              "ket": "Orang-orang yang sesat",
+              "kata": {"lokasi": "1:7:9", "teks": "ٱلضَّآلِّينَ", "bagian": ["ٱلضَّآلِّ", "ينَ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "{nashab|nashab} dan {jar|jar} tampak sama. Cari 'amilnya: kalau ada {hurufjar|huruf jar} atau {mudhaf|mudhaf} di depannya, berarti jar."
+    },
+    "dalam": {
+      "judul": "Nun di akhir itu apa?",
+      "isi": "Nun itu pengganti {tanwin|tanwin}. Karena itu nun hilang saat katanya menjadi {mudhaf|mudhaf}.",
+      "baris": [
+        {
+          "teks": "Dua tangan Abu Lahab",
+          "ket": "Nun hilang, alif tetap",
+          "kata": {"lokasi": "111:1:2", "teks": "يَدَآ", "bagian": ["يَدَ", "آ"], "tandai": [1]}
+        },
+        {
+          "teks": "Ikut aturan ini: semesta alam",
+          "ket": "Bukan jamak salim yang sebenarnya",
+          "kata": {"lokasi": "1:2:4", "teks": "ٱلْعَـٰلَمِينَ", "bagian": ["ٱلْعَـٰلَمِ", "ينَ"], "tandai": [1]}
+        },
+        {
+          "teks": "Ikut aturan ini: yang mempunyai",
+          "ket": "Bentuk banyak dari “yang punya”",
+          "kata": {"lokasi": "2:269:15", "teks": "أُو۟لُوا۟"}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab tanda i'rab. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Sebagian kata akhirannya sudah penuh. “Dua orang” akhirannya -ani, “orang-orang” akhirannya -una. Tidak ada tempat lagi untuk {harakat|harakat} {irab|i'rab}.",
+          "Jadi huruf di akhiran itu sendiri yang berganti: alif, wawu, atau ya'."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Huruf yang menjadi tanda",
+        "isi": [
+          "{mutsanna|Mutsanna} adalah bentuk dua, dan jamak {mudzakkar|mudzakkar} salim adalah bentuk banyak dengan -una. Kedua bentuk ini punya akhiran, jadi tandanya tidak di {harakat|harakat}.",
+          "Tandanya adalah huruf di dalam akhiran itu. Kalau tugasnya berganti, hurufnya yang berganti."
+        ],
+        "baris": [
+          {"teks": "Mutsanna, rafa'", "ket": "Alif: -ani", "kata": [{"bentuk": "ـَانِ"}]},
+          {"teks": "Jamak, rafa'", "ket": "Wawu: -una", "kata": [{"bentuk": "ـُونَ"}]},
+          {
+            "teks": "Mutsanna, nashab dan jar",
+            "ket": "Ya', sebelumnya berbunyi a: -aini",
+            "kata": [{"bentuk": "ـَيْنِ"}]
+          },
+          {
+            "teks": "Jamak, nashab dan jar",
+            "ket": "Ya', sebelumnya berbunyi i: -ina",
+            "kata": [{"bentuk": "ـِينَ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Akhirannya berganti",
+        "isi": "Contohnya kata “orang beriman”. Bandingkan akhiran saat {rafa|rafa'} dengan akhiran saat {nashab|nashab} dan {jar|jar}.",
+        "grup": [
+          {
+            "nama": "Dua orang beriman",
+            "baris": [
+              {
+                "nama": "Rafa'",
+                "arti": "Tandanya alif",
+                "kata": {"bentuk": "مُؤْمِنَانِ", "bagian": ["مُؤْمِنَ", "انِ"], "tandai": [1]},
+                "baca": "mu'minaani"
+              },
+              {
+                "nama": "Nashab dan jar",
+                "arti": "Tandanya ya'",
+                "kata": {"lokasi": "18:80:5", "teks": "مُؤْمِنَيْنِ", "bagian": ["مُؤْمِنَ", "يْنِ"], "tandai": [1]},
+                "baca": "mu'minaini"
+              }
+            ]
+          },
+          {
+            "nama": "Orang-orang beriman",
+            "baris": [
+              {
+                "nama": "Rafa'",
+                "arti": "Tandanya wawu",
+                "kata": {"lokasi": "5:88:12", "teks": "مُؤْمِنُونَ", "bagian": ["مُؤْمِنُ", "ونَ"], "tandai": [1]},
+                "baca": "mu'minuuna"
+              },
+              {
+                "nama": "Nashab dan jar",
+                "arti": "Tandanya ya'",
+                "kata": {"lokasi": "6:118:10", "teks": "مُؤْمِنِينَ", "bagian": ["مُؤْمِنِ", "ينَ"], "tandai": [1]},
+                "baca": "mu'miniina"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Nashab atau jar?",
+        "isi": "Akhirannya sama, jadi cari sebabnya.",
+        "baris": [
+          {
+            "teks": "Ada huruf jar atau mudhaf di depannya?",
+            "ket": "Jar. Tuhan semesta alam",
+            "kata": [{"lokasi": "1:2:3-4", "teks": "رَبِّ ٱلْعَـٰلَمِينَ"}]
+          },
+          {
+            "teks": "Dikenai perbuatan?",
+            "ket": "Nashab. Membuatkan dua mata",
+            "kata": [{"lokasi": "90:8:2-4", "teks": "نَجْعَل لَّهُۥ عَيْنَيْنِ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Ma'un ayat 4",
+        "isi": "Jamak, tetapi akhirannya -ina. Kenapa?",
+        "ayat": {"lokasi": "107:4", "teks": "فَوَيْلٌ لِّلْمُصَلِّينَ"},
+        "baris": [
+          {"arti": "maka celakalah", "baca": "fa-wailun", "kata": {"lokasi": "107:4:1", "teks": "فَوَيْلٌ"}},
+          {
+            "arti": "orang-orang yang shalat",
+            "baca": "lil-mushalliina",
+            "kata": {"lokasi": "107:4:2", "teks": "لِّلْمُصَلِّينَ", "bagian": ["لِّلْمُصَلِّ", "ينَ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Ada لِـ di depannya, jadi {jar|jar}. Tandanya ya', bukan {kasrah|kasrah}. Ayat berikutnya menjelaskan: yang lalai dari shalatnya."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Nun di ujung adalah tandanya",
+            "benar": "Tandanya alif, wawu, atau ya'. Nun cuma pengganti {tanwin|tanwin}."
+          },
+          {
+            "salah": "Akhiran -ina selalu {nashab|nashab}",
+            "benar": "Bisa {nashab|nashab}, bisa {jar|jar}. Cari 'amilnya."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba baca tandanya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata yang rafa'.",
+          "ajak": "Lihat akhirannya.",
+          "ubin": [
+            {"kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ"}},
+            {"kata": {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ"}},
+            {"kata": {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ"}},
+            {"kata": {"lokasi": "1:7:9", "teks": "ٱلضَّآلِّينَ"}},
+            {"kata": {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ"}},
+            {"kata": {"lokasi": "18:82:4", "teks": "لِغُلَـٰمَيْنِ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari akhiran -ani atau -una.",
+          "nama": "Rafa'",
+          "isi": "Benar. Tandanya alif untuk dua, dan wawu untuk banyak."
+        },
+        {
+          "minta": "Pada لِغُلَـٰمَيْنِ, milik dua anak laki-laki, apa i'rabnya?",
+          "ajak": "Cari sebabnya di depan kata.",
+          "ubin": [{"teks": "rafa'"}, {"teks": "nashab"}, {"teks": "jar"}],
+          "benar": [2],
+          "salah": "Belum. Lihat huruf paling depannya.",
+          "nama": "Jar",
+          "kata": {"lokasi": "18:82:4", "teks": "لِغُلَـٰمَيْنِ"},
+          "isi": "Benar. Ada لِـ di depannya, dan tandanya ya'."
+        },
+        {
+          "minta": "ٱلْكَـٰفِرُونَ, orang-orang kafir, akhirannya -una. I'rabnya apa?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "rafa'"}, {"teks": "nashab"}, {"teks": "jar"}],
+          "benar": [0],
+          "salah": "Belum. Akhiran -una memakai wawu.",
+          "nama": "Rafa'",
+          "kata": {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ", "bagian": ["ٱلْكَـٰفِرُ", "ونَ"], "tandai": [1]},
+          "isi": "Benar. Tandanya wawu."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Tandanya huruf, bukan harakat",
+      "isi": "Kata dua orang laki-laki ini {rafa|rafa'}. Akhirannya -ani, dan tandanya alif. Nun di ujungnya cuma pengganti {tanwin|tanwin}.",
+      "visual": {
+        "jenis": "kata",
+        "kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "bagian": ["رَجُلَ", "انِ"], "tandai": [1], "dari": []}
+      }
+    },
+    {
+      "judul": "Untuk banyak: wawu atau ya'",
+      "isi": "Orang-orang beriman berakhiran -una saat {rafa|rafa'}, tandanya wawu. Saat {nashab|nashab} atau {jar|jar}, akhirannya -ina, tandanya ya'.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "rafa'",
+            "kata": {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ", "bagian": ["ٱلْمُؤْمِنُ", "ونَ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "jar",
+            "kata": {"lokasi": "85:7:5", "teks": "بِٱلْمُؤْمِنِينَ", "bagian": ["بِٱلْمُؤْمِنِ", "ينَ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Nashab atau jar? Cari sebabnya",
+      "isi": "Akhiran -aini dan -ina dipakai untuk {nashab|nashab} dan {jar|jar}. Kalau sebelumnya {hurufjar|huruf jar} atau {mudhaf|mudhaf}, berarti jar. Kalau dikenai perbuatan, berarti nashab.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "dikenai: nashab",
+            "kata": {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ", "bagian": ["عَيْنَ", "يْنِ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "huruf jar: jar",
+            "kata": {"lokasi": "18:82:4", "teks": "لِغُلَـٰمَيْنِ", "bagian": ["لِغُلَـٰمَ", "يْنِ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "mudhaf ilaih: jar",
+            "kata": {"lokasi": "83:6:5", "teks": "ٱلْعَـٰلَمِينَ", "bagian": ["ٱلْعَـٰلَمِ", "ينَ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang sedang rafa'?",
+    "syarat": "irab=rafa",
+    "benar": "Kata {kunci} rafa'.",
+    "salah": "Kata {pilihan} tidak rafa'.",
+    "lulus": "Kamu sudah mengenali tanda yang berupa huruf. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ", "alasan": "Akhirannya -aini, tandanya ya'."},
+          {"lokasi": "5:23:2", "teks": "رَجُلَانِ"},
+          {"lokasi": "18:82:4", "teks": "لِغُلَـٰمَيْنِ", "alasan": "Akhirannya -aini, tandanya ya'."},
+          {"lokasi": "1:7:9", "teks": "ٱلضَّآلِّينَ", "alasan": "Akhirannya -ina, tandanya ya'."}
+        ],
+        "jawab": 1,
+        "alasan": "Akhirannya -ani untuk dua, tandanya alif."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "85:7:5", "teks": "بِٱلْمُؤْمِنِينَ", "alasan": "Akhirannya -ina, tandanya ya'."},
+          {"lokasi": "83:6:5", "teks": "ٱلْعَـٰلَمِينَ", "alasan": "Akhirannya -ina, tandanya ya'."},
+          {"lokasi": "90:9:2", "teks": "وَشَفَتَيْنِ", "alasan": "Akhirannya -aini, tandanya ya'."},
+          {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Akhirannya -una untuk banyak, tandanya wawu."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ"},
+          {"lokasi": "69:50:4", "teks": "ٱلْكَـٰفِرِينَ", "alasan": "Akhirannya -ina, tandanya ya'."},
+          {"lokasi": "107:4:2", "teks": "لِّلْمُصَلِّينَ", "alasan": "Jar karena ada huruf لِ."},
+          {"lokasi": "95:5:4", "teks": "سَـٰفِلِينَ", "alasan": "Akhirannya -ina, tandanya ya'."}
+        ],
+        "jawab": 0,
+        "alasan": "Akhirannya -una, tandanya wawu."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "90:10:2", "teks": "ٱلنَّجْدَيْنِ", "alasan": "Akhirannya -aini, tandanya ya'."},
+          {"lokasi": "83:10:3", "teks": "لِّلْمُكَذِّبِينَ", "alasan": "Jar karena ada huruf لِ."},
+          {"lokasi": "111:1:2", "teks": "يَدَآ"},
+          {"lokasi": "82:10:3", "teks": "لَحَـٰفِظِينَ", "alasan": "Akhirannya -ina, tandanya ya'."}
+        ],
+        "jawab": 2,
+        "alasan": "Ini dua tangan. Nunnya lepas karena menjadi mudhaf, alifnya tetap."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "95:8:4", "teks": "ٱلْحَـٰكِمِينَ", "alasan": "Akhirannya -ina, tandanya ya'."},
+          {"lokasi": "107:5:5", "teks": "سَاهُونَ"},
+          {"lokasi": "77:16:3", "teks": "ٱلْأَوَّلِينَ", "alasan": "Akhirannya -ina, tandanya ya'."},
+          {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ", "alasan": "Akhirannya -aini, tandanya ya'."}
+        ],
+        "jawab": 1,
+        "alasan": "Akhirannya -una, tandanya wawu."
+      },
+      {
+        "id": "cek-6",
+        "pilihan": [
+          {"lokasi": "81:27:5", "teks": "لِّلْعَـٰلَمِينَ", "alasan": "Jar karena ada huruf لِ."},
+          {"lokasi": "77:44:4", "teks": "ٱلْمُحْسِنِينَ", "alasan": "Akhirannya -ina, tandanya ya'."},
+          {"lokasi": "18:82:4", "teks": "لِغُلَـٰمَيْنِ", "alasan": "Jar karena ada huruf لِ."},
+          {"lokasi": "109:3:3", "teks": "عَـٰبِدُونَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Akhirannya -una, tandanya wawu."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Huruf yang menjadi tanda",
+    "baris": [
+      {
+        "kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "bagian": ["رَجُلَ", "انِ"], "tandai": [1], "dari": []},
+        "teks": "Dua, rafa': alif"
+      },
+      {
+        "kata": {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ", "bagian": ["عَيْنَ", "يْنِ"], "tandai": [1], "dari": []},
+        "teks": "Dua, nashab dan jar: ya'"
+      },
+      {
+        "kata": {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ", "bagian": ["ٱلْمُؤْمِنُ", "ونَ"], "tandai": [1], "dari": []},
+        "teks": "Banyak, rafa': wawu"
+      },
+      {
+        "kata": {"lokasi": "85:7:5", "teks": "بِٱلْمُؤْمِنِينَ", "bagian": ["بِٱلْمُؤْمِنِ", "ينَ"], "tandai": [1], "dari": []},
+        "teks": "Banyak, nashab dan jar: ya'"
+      }
+    ],
+    "isi": "Akhiran -ani dan -una berarti {rafa|rafa'}. Akhiran -aini dan -ina bisa {nashab|nashab}, bisa {jar|jar}, jadi cari sebabnya.",
+    "selain": {
+      "kata": {"lokasi": "111:1:2", "teks": "يَدَآ"},
+      "teks": "Nunnya lepas karena mudhaf. Tandanya tetap alif."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["syafatayn", "sahun", "muttaqin", "awwalin", "ayn"],
+          "kata": ["awwalin", "ayn", "sahun", "syafatayn", "muttaqin"],
+          "ingat": {
+            "syafatayn": "Ada di al-Balad ayat 9, sesudah lidah.",
+            "sahun": "Ada di al-Ma'un ayat 5, tentang orang yang shalat.",
+            "muttaqin": "Ada di an-Naba' ayat 31, mereka mendapat kemenangan.",
+            "awwalin": "Ada di al-Mursalat ayat 16, mereka telah dibinasakan.",
+            "ayn": "Ada di al-Balad ayat 8, disebut untuk dua: عَيْنَيْنِ."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru isim yang tandanya huruf",
+      "syarat": ["tanda=huruf"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "90:8", "kata": ["أَلَمْ", "نَجْعَل", "لَّهُۥ", "عَيْنَيْنِ"]}],
+          "petunjuk": "Ketuk isim yang tandanya huruf. Ada satu.",
+          "jawab": ["90:8:4"],
+          "umpan": {
+            "90:8:1": "Artinya bukankah. Itu huruf.",
+            "90:8:2": "Artinya Kami menjadikan. Itu fi'il mudhari'.",
+            "90:8:3": "Artinya baginya. Itu huruf dan kata ganti.",
+            "90:8:4": "Benar, artinya dua mata. Tandanya ya', dan i'rabnya nashab."
+          },
+          "alasan": "Dua mata itulah yang dijadikan, jadi nashab. Tandanya ya'.",
+          "arti": {"ayat": "90:8", "teks": "Bukankah Kami telah memberikan kepadanya dua buah mata,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "107:5", "kata": ["ٱلَّذِينَ", "هُمْ", "عَن", "صَلَاتِهِمْ", "سَاهُونَ"]}],
+          "petunjuk": "Ketuk isim yang tandanya huruf. Ada satu.",
+          "jawab": ["107:5:5"],
+          "umpan": {
+            "107:5:1": "Artinya orang-orang yang. Akhirnya mirip, tetapi isim ini mabni.",
+            "107:5:2": "Artinya mereka. Ini kata ganti, jadi mabni.",
+            "107:5:3": "Artinya dari. Itu huruf jar.",
+            "107:5:4": "Artinya shalat mereka. Akhir isimnya kasrah, tanda asli.",
+            "107:5:5": "Benar, artinya orang-orang yang lalai. Tandanya wawu, jadi rafa'."
+          },
+          "alasan": "Akhirannya -una, jadi rafa' dengan wawu.",
+          "arti": {"ayat": "107:5", "teks": "(yaitu) orang-orang yang lalai dari salatnya,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "83:6", "kata": ["يَوْمَ", "يَقُومُ", "ٱلنَّاسُ", "لِرَبِّ", "ٱلْعَـٰلَمِينَ"]}],
+          "petunjuk": "Ketuk isim yang tandanya huruf. Ada satu.",
+          "jawab": ["83:6:5"],
+          "umpan": {
+            "83:6:1": "Artinya hari. Akhirnya fathah, tanda asli.",
+            "83:6:2": "Artinya berdiri. Itu fi'il mudhari'.",
+            "83:6:3": "Artinya manusia. Akhirnya dhammah, tanda asli.",
+            "83:6:4": "Artinya kepada Tuhan. Akhirnya kasrah, tanda asli.",
+            "83:6:5": "Benar, artinya semesta alam. Tandanya ya', dan i'rabnya jar."
+          },
+          "alasan": "Di depannya ada mudhaf, yaitu kata Tuhan. Jadi jar, dan tandanya ya'.",
+          "arti": {"ayat": "83:6", "teks": "(yaitu) hari (ketika) manusia berdiri menghadap Tuhan semesta alam?"}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "90:9", "kata": ["وَلِسَانًا", "وَشَفَتَيْنِ"]},
+        {"lokasi": "107:5", "kata": ["ٱلَّذِينَ", "هُمْ", "عَن", "صَلَاتِهِمْ", "سَاهُونَ"]},
+        {"lokasi": "78:31", "kata": ["إِنَّ", "لِلْمُتَّقِينَ", "مَفَازًا"]},
+        {"lokasi": "77:16", "kata": ["أَلَمْ", "نُهْلِكِ", "ٱلْأَوَّلِينَ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "90:9:2",
+          "pilihan": ["awwalin", "syafatayn", "muttaqin", "jibal"],
+          "jawab": 1,
+          "alasan": "Akhirannya -aini, jadi jumlahnya dua."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "107:5:5",
+          "pilihan": ["kafirun", "muttaqin", "sahun", "muminun"],
+          "jawab": 2,
+          "alasan": "Mereka lalai dari shalatnya. Tandanya wawu."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "78:31:2",
+          "pilihan": ["muttaqin", "sahun", "awwalin", "kafirun"],
+          "jawab": 0,
+          "alasan": "Merekalah yang mendapat kemenangan. Tandanya ya', karena ada huruf لِ."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "77:16:3",
+          "pilihan": ["muminun", "sahun", "syafatayn", "awwalin"],
+          "jawab": 3,
+          "alasan": "Mereka yang dibinasakan, jadi nashab. Tandanya ya'."
+        }
+      ]
+    }
+  ]
+}

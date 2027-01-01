@@ -804,6 +804,48 @@ test('syarat akhir=fathah, isim=majrur, dan susunan=idhafah hanya memakai kata y
   assert.equal(penuhi('susunan=idhafah', r.kata.get('110:1:3'), r), null);
 });
 
+test('syarat tanda=huruf, nashab=kasrah, dan isim=khamsah hanya memakai kata yang jelas', () => {
+  const uji = (syarat, hasil, ...lokasi) => {
+    for (const l of lokasi) assert.equal(penuhi(syarat, r.kata.get(l), r), hasil, `${syarat} ${l}`);
+  };
+  // رَجُلَانِ, عَيْنَيْنِ, يَدَآ, سَاهُونَ, ٱلْعَـٰلَمِينَ, أَبَاهُمْ
+  uji('tanda=huruf', true, '5:23:2', '90:8:4', '111:1:2', '107:5:5', '1:2:4', '12:16:2');
+  // ٱلَّذِينَ mabni, ٱلنَّاسُ, نَجْعَل
+  uji('tanda=huruf', false, '107:5:1', '83:6:3', '90:8:2');
+  // هَـٰذَانِ diperselisihkan
+  uji('tanda=huruf', null, '22:19:1');
+  // Jamak taksir yang berakhiran mirip
+  for (const k of r.kata.values()) {
+    if (/شَّيَـٰطِينَ$|مَسَـٰكِينَ$/u.test(k.teks)) assert.notEqual(penuhi('tanda=huruf', k, r), true, `${k.teks} ${k.lokasi}`);
+  }
+
+  // Alif untuk dua berarti rafa', sedangkan di asma' khamsah berarti nashab.
+  uji('irab=rafa', true, '5:23:2', '111:1:2', '107:5:5', '12:94:5');
+  uji('irab=rafa', false, '12:16:2', '90:8:4', '1:7:9', '103:3:5');
+  uji('irab=nashab', true, '12:16:2', '90:8:4', '103:3:5');
+  uji('irab=jar', true, '111:1:3', '18:82:4', '12:63:4', '113:4:3');
+
+  // جَنَّـٰتُ, ٱلصَّـٰلِحَـٰتِ, ٱلسَّمَـٰوَٰتِ
+  uji('isim=muannats-salim', true, '98:8:4', '103:3:5', '29:44:3');
+  // وَٱلْأَرْضَ, ٱلْعُقَدِ
+  uji('isim=muannats-salim', false, '29:44:4', '113:4:5');
+  // أَصْوَٰتَكُمْ dan أَمْوَٰتٌۢ jamak taksir
+  for (const l of ['49:2:6', '2:154:8']) assert.notEqual(penuhi('isim=muannats-salim', r.kata.get(l), r), true, l);
+
+  const frasa = (...l) => penuhiPilihan('nashab=kasrah', l.map((x) => r.kata.get(x)), r);
+  assert.equal(frasa('103:3:4', '103:3:5'), true); // وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ
+  assert.equal(frasa('113:4:2', '113:4:3'), false); // شَرِّ ٱلنَّفَّـٰثَـٰتِ
+  // Sumber mencatat ٱلسَّمَـٰوَٰتِ di 16:3 jar, padahal yang diciptakan.
+  assert.equal(frasa('16:3:1', '16:3:2'), null);
+
+  // أَبِى لَهَبٍ, أَخُوهُمْ, ذُو
+  uji('isim=khamsah', true, '111:1:3', '26:106:4', '85:15:1');
+  // أَبًا tidak digabung, أَبِى “ayahku”
+  uji('isim=khamsah', null, '12:78:6', '28:25:8');
+  // أَبَوَاهُ untuk dua, وَأُمِّهِۦ
+  uji('isim=khamsah', false, '4:11:40', '80:35:1');
+});
+
 test('kata yang menyala harus di potongan pertama ayatnya', () => {
   const p = salin(pelajaran['4.11.json']);
   const b = p.latihan.find((l) => l.jenis === 'arti-ayat');

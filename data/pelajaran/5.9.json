@@ -1,0 +1,503 @@
+{
+  "format": 1,
+  "id": "5.9",
+  "judul": "Asma' khamsah",
+  "gambaran": "Ada lima isim yang tandanya huruf: wawu, alif, atau ya'. Yang paling sering adalah ayah dan “yang punya”.",
+  "poin": ["Wawu, alif, dan ya' sebagai tanda", "Kelima isimnya", "Syarat memakai huruf"],
+  "warna": "netral",
+  "kata": {"lokasi": "18:82:13", "teks": "أَبُوهُمَا", "bagian": ["أَبُ", "و", "هُمَا"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Asma' khamsah",
+          "kata": {"lokasi": "18:82:13", "teks": "أَبُوهُمَا", "bagian": ["أَبُ", "و", "هُمَا"], "tandai": [1]},
+          "arti": "Lima isim yang tandanya huruf, bukan harakat.",
+          "isi": "Kata ini artinya ayah mereka berdua. Wawunya adalah tanda {rafa|rafa'}."
+        }
+      ],
+      "catatan": "Karena cuma ada lima, tetapi dua di antaranya sangat sering: ayah, dan “yang punya”."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Satu kata, tiga bentuk: ayah",
+          "baris": [
+            {
+              "teks": "Rafa': wawu",
+              "ket": "Ayah mereka berdua",
+              "kata": {"lokasi": "18:82:13", "teks": "أَبُوهُمَا", "bagian": ["أَبُ", "و", "هُمَا"], "tandai": [1]}
+            },
+            {
+              "teks": "Nashab: alif",
+              "ket": "Ayah kami",
+              "kata": {"lokasi": "12:8:12", "teks": "أَبَانَا", "bagian": ["أَبَ", "ا", "نَا"], "tandai": [1]}
+            },
+            {
+              "teks": "Jar: ya'",
+              "ket": "Ayah kami, setelah “kepada”",
+              "kata": {"lokasi": "12:8:7", "teks": "أَبِينَا", "bagian": ["أَبِ", "ي", "نَا"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "aturan ini berlaku kalau katanya digabung dengan kata lain, dan bukan dengan “-ku”."
+    },
+    "dalam": {
+      "judul": "Kelima katanya",
+      "isi": "Hafalkan bersama bentuk wawunya.",
+      "baris": [
+        {"teks": "Ayah", "ket": "Ayah mereka berdua", "kata": {"lokasi": "18:82:13", "teks": "أَبُوهُمَا"}},
+        {"teks": "Saudara", "ket": "Saudara mereka", "kata": {"lokasi": "26:106:4", "teks": "أَخُوهُمْ"}},
+        {"teks": "Yang punya", "ket": "Yang punya karunia", "kata": {"lokasi": "2:105:23", "teks": "ذُو"}},
+        {"teks": "Ipar dan mulut", "ket": "Dua ini jarang muncul"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab tanda i'rab. an-Nahw al-Wadhih"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Ada lima kata yang seperti keluarga kecil dengan aturan rumah sendiri: ayah, saudara, ipar, mulut, dan “yang punya”.",
+          "Bunyinya tetap u, a, i seperti biasa, cuma dipanjangkan sampai jadi huruf: uu, aa, ii."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kenapa tandanya huruf?",
+        "isi": [
+          "Ada lima {isim|isim} yang bunyi akhirnya dibaca panjang kalau digabung dengan kata lain. Bunyi u yang panjang ditulis dengan wawu, a dengan alif, dan i dengan ya'.",
+          "Jadi polanya tetap u, a, i. Cuma kali ini ditulis dengan huruf, bukan {harakat|harakat}."
+        ],
+        "baris": [
+          {"teks": "Rafa'", "ket": "Wawu, dibaca uu", "kata": [{"bentuk": "ـُو"}]},
+          {"teks": "Nashab", "ket": "Alif, dibaca aa", "kata": [{"bentuk": "ـَا"}]},
+          {"teks": "Jar", "ket": "Ya', dibaca ii", "kata": [{"bentuk": "ـِي"}]}
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Keluarga lima dalam tiga keadaan",
+        "isi": "Contohnya “ayahmu” dan “yang punya ilmu”. Bagian berwarna adalah huruf yang menjadi tandanya.",
+        "grup": [
+          {
+            "nama": "Ayahmu",
+            "baris": [
+              {
+                "nama": "Rafa'",
+                "arti": "Wawu",
+                "kata": {"bentuk": "أَبُوكَ", "bagian": ["أَبُ", "و", "كَ"], "tandai": [1]},
+                "baca": "abuuka"
+              },
+              {
+                "nama": "Nashab",
+                "arti": "Alif",
+                "kata": {"bentuk": "أَبَاكَ", "bagian": ["أَبَ", "ا", "كَ"], "tandai": [1]},
+                "baca": "abaaka"
+              },
+              {
+                "nama": "Jar",
+                "arti": "Ya'",
+                "kata": {"bentuk": "أَبِيكَ", "bagian": ["أَبِ", "ي", "كَ"], "tandai": [1]},
+                "baca": "abiika"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Keluarga lima dalam tiga keadaan",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Yang punya ilmu",
+            "baris": [
+              {
+                "nama": "Rafa'",
+                "arti": "Wawu",
+                "kata": {"bentuk": "ذُو عِلْمٍ", "bagian": ["ذُ", "و", " عِلْمٍ"], "tandai": [1]},
+                "baca": "dzuu 'ilmin"
+              },
+              {
+                "nama": "Nashab",
+                "arti": "Alif",
+                "kata": {"bentuk": "ذَا عِلْمٍ", "bagian": ["ذَ", "ا", " عِلْمٍ"], "tandai": [1]},
+                "baca": "dzaa 'ilmin"
+              },
+              {
+                "nama": "Jar",
+                "arti": "Ya'",
+                "kata": {"bentuk": "ذِي عِلْمٍ", "bagian": ["ذِ", "ي", " عِلْمٍ"], "tandai": [1]},
+                "baca": "dzii 'ilmin"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Syaratnya supaya memakai huruf",
+        "isi": "Kalau tidak terpenuhi, pakai {harakat|harakat} biasa.",
+        "baris": [
+          {"teks": "Bentuk satu", "ket": "Bukan dua dan bukan banyak"},
+          {
+            "teks": "Digabung dengan kata lain",
+            "ket": "Ayahmu, bukan “seorang ayah”",
+            "kata": [{"bentuk": "أَبُوكَ"}]
+          },
+          {
+            "teks": "Bukan digabung dengan “-ku”",
+            "ket": "“Ayahku” tandanya tersembunyi",
+            "kata": [{"bentuk": "أَبِي"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Masad ayat 1",
+        "isi": "Di sini ada “bapak”, dalam nama Abu Lahab.",
+        "ayat": {"lokasi": "111:1", "teks": "تَبَّتْ يَدَآ أَبِى لَهَبٍ وَتَبَّ"},
+        "baris": [
+          {"arti": "binasalah", "baca": "tabbat", "kata": {"lokasi": "111:1:1", "teks": "تَبَّتْ"}},
+          {"arti": "kedua tangan", "baca": "yadaa", "kata": {"lokasi": "111:1:2", "teks": "يَدَآ"}},
+          {
+            "arti": "bapak, yaitu Abu",
+            "baca": "abii",
+            "kata": {"lokasi": "111:1:3", "teks": "أَبِى", "bagian": ["أَبِ", "ى"], "tandai": [1]}
+          },
+          {"arti": "Lahab", "baca": "lahabin", "kata": {"lokasi": "111:1:4", "teks": "لَهَبٍ"}},
+          {"arti": "dan binasalah dia", "baca": "wa tabba", "kata": {"lokasi": "111:1:5", "teks": "وَتَبَّ"}}
+        ],
+        "penutup": "Kenapa Abii, bukan Abuu? Karena menjadi pemilik dua tangan itu, jadi {jar|jar}, dan tandanya ya'."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Nama Abu Lahab selalu dibaca “Abu”",
+            "benar": "Di kalimat Arab bisa Abuu, Abaa, atau Abii, ikut tugasnya."
+          },
+          {
+            "salah": "Semua kata “ayah” memakai huruf",
+            "benar": "“Seorang ayah”, أَبٌ, memakai {harakat|harakat} biasa."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari bentuknya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu yang sedang rafa'.",
+          "ajak": "Lihat huruf yang menjadi tandanya.",
+          "ubin": [
+            {"kata": {"lokasi": "18:82:13", "teks": "أَبُوهُمَا"}},
+            {"kata": {"lokasi": "12:8:12", "teks": "أَبَانَا"}},
+            {"kata": {"lokasi": "26:106:4", "teks": "أَخُوهُمْ"}},
+            {"kata": {"lokasi": "12:8:7", "teks": "أَبِينَا"}},
+            {"kata": {"lokasi": "2:105:23", "teks": "ذُو"}},
+            {"kata": {"lokasi": "19:53:5", "teks": "أَخَاهُ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang hurufnya wawu.",
+          "nama": "Rafa'",
+          "isi": "Benar. Tandanya wawu."
+        },
+        {
+          "minta": "Setelah إِلَىٰٓ, kepada, bentuk mana yang dipakai?",
+          "ajak": "Ingat bunyi untuk jar.",
+          "ubin": [
+            {"kata": {"lokasi": "18:82:13", "teks": "أَبُوهُمَا"}},
+            {"kata": {"lokasi": "12:8:12", "teks": "أَبَانَا"}},
+            {"kata": {"lokasi": "12:8:7", "teks": "أَبِينَا"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. Sesudah huruf jar, cari ya'.",
+          "nama": "Jar",
+          "kata": {"lokasi": "12:8:7", "teks": "أَبِينَا"},
+          "isi": "Benar. Sesudah huruf jar, tandanya ya'."
+        },
+        {
+          "minta": "“Ayahmu datang.” Pakai yang mana?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"kata": {"bentuk": "أَبَاكَ"}}, {"kata": {"bentuk": "أَبُوكَ"}}, {"kata": {"bentuk": "أَبِيكَ"}}],
+          "benar": [1],
+          "salah": "Belum. Ayahmu yang datang, jadi pelaku.",
+          "nama": "Rafa'",
+          "kata": {"bentuk": "أَبُوكَ", "bagian": ["أَبُ", "و", "كَ"], "tandai": [1]},
+          "isi": "Benar. Ayahmu pelakunya, jadi rafa' dengan wawu."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Satu kata, tiga huruf",
+      "isi": "Kata ayah memakai wawu saat {rafa|rafa'}, alif saat {nashab|nashab}, dan ya' saat {jar|jar}. Bunyinya tetap u, a, i, cuma dipanjangkan.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "rafa': wawu",
+            "kata": {"lokasi": "12:94:5", "teks": "أَبُوهُمْ", "bagian": ["أَبُ", "و", "هُمْ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "nashab: alif",
+            "kata": {"lokasi": "12:16:2", "teks": "أَبَاهُمْ", "bagian": ["أَبَ", "ا", "هُمْ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "jar: ya'",
+            "kata": {"lokasi": "12:63:4", "teks": "أَبِيهِمْ", "bagian": ["أَبِ", "ي", "هِمْ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Hanya lima isim",
+      "isi": "Kelimanya ayah, saudara, ipar, mulut, dan yang punya. Kelompok ini disebut {asmakhamsah|asma' khamsah}, artinya lima {isim|isim}.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "ayah mereka",
+            "kata": {"lokasi": "12:94:5", "teks": "أَبُوهُمْ", "bagian": ["أَبُ", "و", "هُمْ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "saudara mereka",
+            "kata": {"lokasi": "26:106:4", "teks": "أَخُوهُمْ", "bagian": ["أَخُ", "و", "هُمْ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "yang punya",
+            "kata": {"lokasi": "85:15:1", "teks": "ذُو", "bagian": ["ذُ", "و"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Syaratnya: digabung",
+      "isi": "Kata “seorang ayah” tidak digabung, jadi tandanya {harakat|harakat} biasa. Kalau digabung dengan “-ku”, tandanya tidak terlihat.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "seorang ayah", "kata": {"lokasi": "12:78:6", "teks": "أَبًا", "dari": []}},
+          {"label": "ayahku", "kata": {"lokasi": "28:25:8", "teks": "أَبِى", "dari": []}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang sedang nashab?",
+    "syarat": "irab=nashab",
+    "benar": "Kata {kunci} nashab, tandanya alif.",
+    "salah": "Kata {pilihan} tidak nashab.",
+    "lulus": "Kamu sudah mengenali asma' khamsah. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "12:94:5", "teks": "أَبُوهُمْ", "alasan": "Hurufnya wawu, jadi rafa'."},
+          {"lokasi": "12:63:4", "teks": "أَبِيهِمْ", "alasan": "Hurufnya ya', jadi jar."},
+          {"lokasi": "12:16:2", "teks": "أَبَاهُمْ"},
+          {"lokasi": "111:1:3", "teks": "أَبِى", "alasan": "Hurufnya ya', jadi jar."}
+        ],
+        "jawab": 2,
+        "alasan": "Ayah mereka itulah yang didatangi."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "19:53:5", "teks": "أَخَاهُ"},
+          {"lokasi": "26:106:4", "teks": "أَخُوهُمْ", "alasan": "Hurufnya wawu, jadi rafa'."},
+          {"lokasi": "80:34:5", "teks": "أَخِيهِ", "alasan": "Hurufnya ya', jadi jar."},
+          {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "alasan": "Ini untuk dua. Alifnya tanda rafa'."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya saudaranya."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "80:35:2", "teks": "وَأَبِيهِ", "alasan": "Hurufnya ya', jadi jar."},
+          {"lokasi": "85:15:1", "teks": "ذُو", "alasan": "Hurufnya wawu, jadi rafa'."},
+          {"lokasi": "12:68:6", "teks": "أَبُوهُم", "alasan": "Hurufnya wawu, jadi rafa'."},
+          {"lokasi": "12:61:4", "teks": "أَبَاهُ"}
+        ],
+        "jawab": 3,
+        "alasan": "Ayahnya itulah yang dibujuk."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "111:1:2", "teks": "يَدَآ", "alasan": "Ini untuk dua. Alifnya tanda rafa'."},
+          {"lokasi": "12:8:12", "teks": "أَبَانَا"},
+          {"lokasi": "12:8:7", "teks": "أَبِينَا", "alasan": "Hurufnya ya', jadi jar."},
+          {"lokasi": "28:23:25", "teks": "وَأَبُونَا", "alasan": "Hurufnya wawu, jadi rafa'."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya ayah kami."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "81:20:1", "teks": "ذِى", "alasan": "Hurufnya ya', jadi jar."},
+          {"lokasi": "12:69:11", "teks": "أَخُوكَ", "alasan": "Hurufnya wawu, jadi rafa'."},
+          {"lokasi": "46:21:2", "teks": "أَخَا"},
+          {"lokasi": "12:81:3", "teks": "أَبِيكُمْ", "alasan": "Hurufnya ya', jadi jar."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya saudara, digabung dengan kata 'Ad."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Lima isim dengan tanda huruf",
+    "baris": [
+      {
+        "kata": {"lokasi": "12:94:5", "teks": "أَبُوهُمْ", "bagian": ["أَبُ", "و", "هُمْ"], "tandai": [1], "dari": []},
+        "teks": "Rafa': wawu"
+      },
+      {
+        "kata": {"lokasi": "12:16:2", "teks": "أَبَاهُمْ", "bagian": ["أَبَ", "ا", "هُمْ"], "tandai": [1], "dari": []},
+        "teks": "Nashab: alif"
+      },
+      {
+        "kata": {"lokasi": "12:63:4", "teks": "أَبِيهِمْ", "bagian": ["أَبِ", "ي", "هِمْ"], "tandai": [1], "dari": []},
+        "teks": "Jar: ya'"
+      }
+    ],
+    "isi": "{asmakhamsah|Asma' khamsah} adalah ayah, saudara, ipar, mulut, dan yang punya. Tandanya huruf kalau digabung dengan kata lain, selain “-ku”.",
+    "selain": {"kata": {"lokasi": "12:78:6", "teks": "أَبًا"}, "teks": "Seorang ayah, tidak digabung: pakai harakat."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["ab", "akh", "dzu", "arsy", "quwwah"],
+          "kata": ["quwwah", "ab", "arsy", "dzu", "akh"],
+          "ingat": {
+            "ab": "Ada di Yusuf ayat 16, mereka datang kepadanya.",
+            "akh": "Ada di 'Abasa ayat 34, pada hari manusia lari darinya.",
+            "dzu": "Ada di al-Buruj ayat 15, sebelum kata arasy.",
+            "arsy": "Ada di al-Buruj ayat 15, yang mempunyai ini adalah Allah.",
+            "quwwah": "Ada di at-Takwir ayat 20, tentang malaikat Jibril."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru asma' khamsah",
+      "syarat": ["isim=khamsah"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "85:15", "kata": ["ذُو", "ٱلْعَرْشِ", "ٱلْمَجِيدُ"]}],
+          "petunjuk": "Ketuk asma' khamsah. Ada satu.",
+          "jawab": ["85:15:1"],
+          "umpan": {
+            "85:15:1": "Benar, artinya yang mempunyai. Tandanya wawu, jadi rafa'.",
+            "85:15:2": "Artinya arasy. Akhirnya kasrah, karena mudhaf ilaih.",
+            "85:15:3": "Artinya Maha Mulia. Akhirnya dhammah, tanda asli."
+          },
+          "alasan": "Yang mempunyai apa? Arasy. Katanya digabung, jadi tandanya huruf.",
+          "arti": {"ayat": "85:15", "teks": "yang mempunyai arasy, lagi Maha Mulia,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "12:16", "kata": ["وَجَآءُوٓ", "أَبَاهُمْ", "عِشَآءً", "يَبْكُونَ"]}],
+          "petunjuk": "Ketuk asma' khamsah. Ada satu.",
+          "jawab": ["12:16:2"],
+          "umpan": {
+            "12:16:1": "Artinya mereka datang. Itu fi'il madhi.",
+            "12:16:2": "Benar, artinya ayah mereka. Tandanya alif, jadi nashab.",
+            "12:16:3": "Artinya pada sore hari. Akhirnya fathah tanwin, tanda asli.",
+            "12:16:4": "Artinya mereka menangis. Itu fi'il mudhari'."
+          },
+          "alasan": "Ayah mereka itulah yang didatangi, jadi nashab. Tandanya alif.",
+          "arti": {
+            "ayat": "12:16",
+            "teks": "Kemudian, mereka datang kepada ayah mereka pada sore hari sambil menangis."
+          }
+        },
+        {
+          "id": "buru-3",
+          "ayat": [
+            {"lokasi": "80:34", "kata": ["يَوْمَ", "يَفِرُّ", "ٱلْمَرْءُ", "مِنْ", "أَخِيهِ"]},
+            {"lokasi": "80:35", "kata": ["وَأُمِّهِۦ", "وَأَبِيهِ"]}
+          ],
+          "petunjuk": "Ketuk asma' khamsah. Ada dua.",
+          "jawab": ["80:34:5", "80:35:2"],
+          "umpan": {
+            "80:34:1": "Artinya hari. Akhirnya fathah, tanda asli.",
+            "80:34:2": "Artinya lari. Itu fi'il mudhari'.",
+            "80:34:3": "Artinya manusia. Akhirnya dhammah, tanda asli.",
+            "80:34:4": "Artinya dari. Itu huruf jar.",
+            "80:34:5": "Benar, artinya saudaranya. Tandanya ya', jadi jar.",
+            "80:35:1": "Artinya dan ibunya. Ibu tidak termasuk lima isim itu, jadi tandanya kasrah.",
+            "80:35:2": "Benar, artinya dan ayahnya. Tandanya ya', jadi jar."
+          },
+          "alasan": "Saudara, ibu, dan ayah sama-sama jar. Saudara dan ayah memakai ya', ibu memakai kasrah."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "12:16", "kata": ["وَجَآءُوٓ", "أَبَاهُمْ", "عِشَآءً", "يَبْكُونَ"]},
+        {"lokasi": "80:34", "kata": ["يَوْمَ", "يَفِرُّ", "ٱلْمَرْءُ", "مِنْ", "أَخِيهِ"]},
+        {"lokasi": "85:15", "kata": ["ذُو", "ٱلْعَرْشِ", "ٱلْمَجِيدُ"]},
+        {"lokasi": "81:20", "kata": ["ذِى", "قُوَّةٍ", "عِندَ", "ذِى", "ٱلْعَرْشِ", "مَكِينٍ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "12:16:2",
+          "pilihan": [
+            {"teks": "saudara mereka", "dari": ["akh"]},
+            {"teks": "rumah mereka", "dari": ["bayt"]},
+            {"teks": "ayah mereka", "dari": ["ab"], "kutipan": "ayah mereka"},
+            {"teks": "kaum mereka", "dari": ["qawm"]}
+          ],
+          "jawab": 2,
+          "alasan": "Alif di tengahnya tanda nashab."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "80:34:5",
+          "pilihan": [
+            {"teks": "saudaranya", "dari": ["akh"], "kutipan": "saudaranya"},
+            {"teks": "ayahnya", "dari": ["ab"]},
+            {"teks": "kaumnya", "dari": ["qawm"]},
+            {"teks": "anaknya", "dari": ["awlad"]}
+          ],
+          "jawab": 0,
+          "alasan": "Dari dialah manusia lari. Ya' di tengahnya tanda jar."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "85:15:1",
+          "pilihan": ["dzu", "arsy", "akh", "ab"],
+          "jawab": 0,
+          "alasan": "Kata sesudahnya menjawab: mempunyai apa? Arasy."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "81:20:2",
+          "pilihan": ["ilm", "quwwah", "khawf", "mal"],
+          "jawab": 1,
+          "alasan": "Ini tentang malaikat Jibril. Di depannya ada kata yang mempunyai."
+        }
+      ]
+    }
+  ]
+}

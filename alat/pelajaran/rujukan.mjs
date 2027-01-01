@@ -181,6 +181,7 @@ const FRASA = {
   // مَا saja belum jelas artinya. Kata sesudahnya yang membedakan مَا وَدَّعَكَ dari مَا تَعْبُدُونَ.
   'huruf=nafi': (kata, r) => gabung(kata.map((k) => penuhi('huruf=nafi', k, r))),
   'susunan=idhafah': ([a, b], r) => idhafah(a, b, r),
+  'nashab=kasrah': ([, b], r) => nashabKasrah(b, r),
   'fiil=tanda': ([a, b], r) => (penandaFiil(a, r) && b.jenis === 'fiil' ? true : gabung([a, b].map((k) => bertandaFiil(k, r)))),
 };
 
@@ -287,13 +288,108 @@ function berakar(syarat, k, r) {
 const TANDA_ASLI = ['dhammah', 'fathah', 'kasrah', 'sukun'];
 const HARAKAT_ASLI = { fathah: '\u064E', kasrah: '\u0650' };
 
+/** Tulisan tanpa tatweel, alif yang tidak dibaca, dan tanda mad, supaya akhirannya mudah dicocokkan. */
+const polos = (s) => s.normalize('NFC').replace(/آ/g, 'ا').replace(/[\u0640\u0653\u06DF]/gu, '').replace(/ى/g, 'ي');
+const pokokKata = (s) => kerangka(polos(s)).replace(/ا/g, '').replace(/[ةه]$/, '');
+
+/** Isim mu'rab satu-satunya di tulisan itu, beserta label i'rab, jumlah, dan akhiran sesudahnya. null kalau tidak ada. */
+function isimTunggal(k, r) {
+  const potongan = r.potongan.get(k.lokasi);
+  const [p, ...lain] = inti(potongan);
+  if (lain.length || p?.jenis !== 'isim' || !MURAB.includes(p.kelas)) return null;
+  const bentuk = (nama) => new RegExp(`${nama}=(\\w+)`).exec(p.bentuk)?.[1];
+  return { ...p, irab: bentuk('irab'), jumlah: bentuk('jumlah'), jins: bentuk('jins'), akhiran: akhiranDhamir(potongan) };
+}
+
 /**
- * I'rab satu kata, misalnya `irab=rafa`, dari isim dan mudhari' yang lolos saringan dan bertanda asli. null untuk kata
- * lain, termasuk yang mabni.
+ * Asma' khamsah yang memakai huruf: أَب, أَخ, dan ذُو untuk satu, digabung dengan kata lain selain “-ku”. Mengembalikan
+ * huruf tandanya. null kalau bukan. Mulut, فَاهُ, tidak dikenali, jadi tidak dipakai di soal.
+ */
+function hurufKhamsah(p, k, r) {
+  if (p.jumlah !== 'satu' || p.jins !== 'lk' || !/^(أَبٌ|أَخ|ذُو)$/u.test(p.lema)) return null;
+  const m = /^(?:أَ[بخ]|ذ)(?:\u064F(و)|\u064E(ا)|\u0650(ي))$/u.exec(polos(p.teks));
+  if (!m) return null;
+  if (p.akhiran.length) return /orang=1;jumlah=satu/.test(p.akhiran[0].bentuk) ? null : (m[1] ?? m[2] ?? m[3]);
+  // Tanpa kata ganti, kata sesudahnya harus mudhaf ilaih, misalnya أَبِى لَهَبٍ.
+  const [surah, ayat, nomor] = k.lokasi.split(':');
+  const sesudah = r.kata.get(`${surah}:${ayat}:${Number(nomor) + 1}`);
+  return sesudah && /irab=jar/.test(inti(r.potongan.get(sesudah.lokasi))[0].bentuk) ? (m[1] ?? m[2] ?? m[3]) : null;
+}
+
+/** Huruf yang menjadi tanda mutsanna atau jamak mudzakkar salim. null kalau bukan, misalnya شَيَـٰطِينَ dan كِلَا. */
+function hurufSalim(p) {
+  const teks = polos(p.teks);
+  if (p.jumlah === 'dua') return /^كِل/u.test(teks) ? null : (/(ا)(?:نِ)?$/u.exec(teks) ?? /\u0670()نِ$/u.exec(teks) ?? /(ي)[\u0652\u0650]?(?:نِ)?$/u.exec(teks))?.[1]?.replace(/^$/, 'ا') ?? null;
+  // مَسَـٰكِين jamak taksir, tetapi sumber mencatatnya seperti jamak salim.
+  if (p.jumlah !== 'banyak' || p.jins !== 'lk' || teks.startsWith('مَسَٰك')) return null;
+  const m = /^(.+?)(?:\u064F\u0651?(و)|\u0650\u0651?(ي))(?:نَ|ا)?$/u.exec(teks);
+  // Pokok katanya sama dengan bentuk satunya. ٱلْعَـٰلَمِينَ dan أُو۟لُوا۟ dicatat sumber dengan akhirannya.
+  return m && pokokKata(m[1]) === pokokKata(polos(p.lema).replace(/(\u0650\u0651?ين?|\u064F\u0651?ونَ?)$/u, '')) ? (m[2] ?? m[3]) : null;
+}
+
+const IRAB_HURUF = {
+  // Alif di mutsanna untuk rafa', sedangkan di asma' khamsah untuk nashab.
+  salim: { ا: ['rafa'], و: ['rafa'], ي: ['nashab', 'jar'] },
+  khamsah: { ا: ['nashab'], و: ['rafa'], ي: ['jar'] },
+};
+
+/** Isim yang tandanya huruf: { boleh: i'rab menurut hurufnya, irab: label sumber kalau cocok }. null kalau bukan. */
+function bertandaHuruf(k, r) {
+  const p = isimTunggal(k, r);
+  if (!p) return null;
+  const khamsah = hurufKhamsah(p, k, r);
+  const huruf = khamsah ?? hurufSalim(p);
+  if (!huruf) return null;
+  const boleh = IRAB_HURUF[khamsah ? 'khamsah' : 'salim'][huruf];
+  return { khamsah: khamsah !== null, boleh, irab: boleh.includes(p.irab) ? p.irab : null };
+}
+
+/** Jamak muannats salim: akhiran -at-nya tambahan, jadi أَصْوَٰت dan أَمْوَٰت bukan. */
+function muannatsSalim(k, r) {
+  const p = isimTunggal(k, r);
+  if (!p) return r.potongan.get(k.lokasi).some((x) => x.peran === 'inti' && x.jenis === 'isim' && MURAB.includes(x.kelas)) ? null : false;
+  const m = /^(.+)[\u0670ا]ت([\u064B-\u0650])$/u.exec(polos(p.teks));
+  if (!m || p.jins !== 'pr' || p.jumlah !== 'banyak') return m && p.jumlah !== 'satu' && p.jumlah !== 'dua' ? null : false;
+  return pokokKata(m[1]) === pokokKata(polos(p.lema).replace(/[\u0670ا]ت$/u, '')) || polos(p.lema) === polos('سَمَآء') ? true : null;
+}
+
+/** Jamak muannats salim yang nashab, misalnya وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ. Selain itu false kalau i'rabnya jelas. */
+function nashabKasrah(k, r) {
+  const i = r.irab.get(k.lokasi);
+  if (i) return false;
+  const p = isimTunggal(k, r);
+  return muannatsSalim(k, r) && p.irab === 'nashab' && /[\u0650\u064D]$/u.test(p.teks) ? true : null;
+}
+
+/**
+ * I'rab satu kata, misalnya `irab=rafa`: isim dan mudhari' yang lolos saringan dan bertanda asli, isim yang tandanya
+ * huruf, dan jamak muannats salim yang nashab. null untuk kata lain, termasuk yang mabni.
  */
 function berirab(nilai, k, r) {
   const i = r.irab.get(k.lokasi) ?? r.irabFiil.get(k.lokasi);
-  return i && TANDA_ASLI.includes(i.tanda) ? i.irab === nilai : null;
+  if (i) return TANDA_ASLI.includes(i.tanda) ? i.irab === nilai : null;
+  const h = bertandaHuruf(k, r);
+  if (h) return !h.boleh.includes(nilai) ? false : h.boleh.length === 1 || h.irab ? h.irab === nilai || (h.irab === null ? null : false) : null;
+  return nashabKasrah(k, r) ? nilai === 'nashab' : null;
+}
+
+/** Isim yang tandanya huruf. Kata ganti dan isim mabni tidak bertanda. null kalau tandanya tidak jelas. */
+function tandaHuruf(k, r) {
+  const h = bertandaHuruf(k, r);
+  if (h) return h.irab ? true : null;
+  const isim = inti(r.potongan.get(k.lokasi)).filter((p) => p.jenis === 'isim');
+  // هَـٰذَانِ dan ٱلَّذَيْنِ diperselisihkan, jadi tidak dipakai.
+  if (!isim.some((p) => MURAB.includes(p.kelas))) return isim.some((p) => p.kelas !== 'PRON' && /jumlah=dua/.test(p.bentuk)) ? null : false;
+  if (r.irab.has(k.lokasi) || muannatsSalim(k, r)) return false;
+  // Harakat di akhirnya jelas, kecuali sesudah nun, wawu, dan ya', yang bisa jadi bagian dari tanda huruf.
+  return isim.length === 1 && !/jumlah=dua/.test(isim[0].bentuk) && /[^نويى][\u0651]?[\u064B-\u0650][\u0651]?ا?$/u.test(polos(isim[0].teks)) ? false : null;
+}
+
+/** Asma' khamsah yang memakai huruf. null untuk أَب, أَخ, dan ذُو yang bentuknya lain, kecuali untuk dua dan banyak. */
+function asmaKhamsah(k, r) {
+  const p = isimTunggal(k, r);
+  if (bertandaHuruf(k, r)?.khamsah) return bertandaHuruf(k, r).irab ? true : null;
+  return p?.jumlah === 'satu' && p.jins === 'lk' && /^(أَب|أَخ|ذُو|فُوه)/u.test(p.lema) && /^(ء ب و|ء خ و|\?|ف و ه)$/.test(p.akar) ? null : false;
 }
 
 /**
@@ -381,6 +477,10 @@ export function penuhi(syarat, k, r) {
   if (syarat === 'isim=majrur') return isimMajrur(k, r);
   // Idhafah selalu dua kata, lihat FRASA.
   if (syarat === 'susunan=idhafah') return null;
+  if (syarat === 'nashab=kasrah') return nashabKasrah(k, r);
+  if (syarat === 'tanda=huruf') return tandaHuruf(k, r);
+  if (syarat === 'isim=muannats-salim') return muannatsSalim(k, r);
+  if (syarat === 'isim=khamsah') return asmaKhamsah(k, r);
   if (syarat === 'isim=mabni') return isimMabni(r.potongan.get(k.lokasi));
   if (syarat.startsWith('bina=')) return berbina(syarat.slice(5), k, r);
   const { kelas } = r;
