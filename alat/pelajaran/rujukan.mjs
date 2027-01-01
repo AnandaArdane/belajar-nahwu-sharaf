@@ -1,5 +1,6 @@
 // Membaca semua data yang dirujuk berkas pelajaran, dan menjawab pertanyaan tentangnya.
 import { readdirSync, readFileSync } from 'node:fs';
+import { KOLOM_LOLOS as KOLOM_FIIL } from '../irab-fiil/saring.mjs';
 import { KOLOM_LOLOS } from '../irab-isim/saring.mjs';
 import { bacaTabel } from '../kata/periksa.mjs';
 import { bacaTsv } from '../kata/tabel.mjs';
@@ -57,6 +58,10 @@ export function bacaRujukan() {
     // Kedudukan isim yang lolos saringan, menurut lokasi katanya. Lihat alat/irab-isim/README.md.
     irab: new Map(
       bacaTsv(readFileSync(new URL('data/olahan/irab-isim.tsv', akar), 'utf8'), KOLOM_LOLOS).map((i) => [i.lokasi.slice(0, i.lokasi.lastIndexOf(':')), i]),
+    ),
+    // Mudhari' yang lolos saringan. Lihat alat/irab-fiil/README.md.
+    irabFiil: new Map(
+      bacaTsv(readFileSync(new URL('data/olahan/irab-fiil.tsv', akar), 'utf8'), KOLOM_FIIL).map((i) => [i.lokasi.slice(0, i.lokasi.lastIndexOf(':')), i]),
     ),
     // Banyaknya kata untuk setiap akar.
     seakar,
@@ -127,6 +132,29 @@ const ISIM = {
   // Kata tanya yang termasuk isim. هَلْ dan أَ adalah huruf, lihat `huruf=istifham`.
   istifham: (p) => adaKelas(p, 'INTG'),
 };
+
+// Isim yang mu'rab atau mabni menurut kelasnya. `ragu` untuk kelas yang sebagian mabni, misalnya إِذَا dan حَيْثُ.
+const MABNI = ['PRON', 'DEM', 'REL', 'INTG'];
+const MURAB = ['N', 'PN', 'ADJ'];
+
+/**
+ * Isim mabni: kata ganti yang berdiri sendiri, kata tunjuk, “yang”, dan kata tanya. null untuk tulisan yang juga
+ * berisi kata ganti menempel, bentuk untuk dua (هَـٰذَانِ), أَيّ, dan kelas yang meragukan.
+ */
+function isimMabni(potongan) {
+  const pokok = inti(potongan);
+  const akhiran = akhiranDhamir(potongan);
+  if (pokok.length !== 1) return null;
+  const [p] = pokok;
+  // Akhiran pelaku, misalnya ـُونَ, sudah diajarkan sebagai bentuk fi'ilnya.
+  if (akhiran.length && !(p.jenis === 'fiil' && akhiran.length === 1 && letakPelaku(p, akhiran) === 0)) return null;
+  if (p.jenis !== 'isim') return false;
+  if (MURAB.includes(p.kelas)) return p.bentuk.includes('irab=') ? false : null;
+  if (!MABNI.includes(p.kelas) || /jumlah=dua/.test(p.bentuk) || potongan.some(hurufJarMenempel)) return null;
+  // أَيّ mu'rab, dan هُنَا tidak dipakai di soal kata tunjuk.
+  if (/^[أا]َىّ|^أَي/u.test(p.teks) && p.kelas === 'INTG') return null;
+  return p.kelas === 'DEM' && p.bentuk === '-' ? null : true;
+}
 const adaKelas = (potongan, kelas) => inti(potongan).some((p) => p.jenis === 'isim' && p.kelas === kelas);
 
 const potonganLema = (k, r, lema) => inti(r.potongan.get(k.lokasi)).some((p) => p.jenis === 'huruf' && p.lema === lema);
@@ -243,6 +271,28 @@ function berakar(syarat, k, r) {
   return syarat === 'akar=illat' ? /[وي]/.test(k.akar) : k.akar === r.syarat.syarat[syarat].akar;
 }
 
+const TANDA_ASLI = ['dhammah', 'fathah', 'kasrah', 'sukun'];
+
+/**
+ * I'rab satu kata, misalnya `irab=rafa`, dari isim dan mudhari' yang lolos saringan dan bertanda asli. null untuk kata
+ * lain, termasuk yang mabni.
+ */
+function berirab(nilai, k, r) {
+  const i = r.irab.get(k.lokasi) ?? r.irabFiil.get(k.lokasi);
+  return i && TANDA_ASLI.includes(i.tanda) ? i.irab === nilai : null;
+}
+
+/**
+ * Harakat akhir isim yang lolos saringan, misalnya `akhir=kasrah`. Selain isim tidak memenuhinya. null kalau isimnya
+ * tidak lolos, atau diikuti kata ganti seperti رَبِّكَ, karena akhir isimnya bukan akhir tulisannya.
+ */
+function berakhir(tanda, k, r) {
+  const potongan = r.potongan.get(k.lokasi);
+  if (!potongan.some((p) => p.jenis === 'isim')) return false;
+  const i = r.irab.get(k.lokasi);
+  return i && potongan.at(-1).lokasi === i.lokasi ? i.tanda === tanda : null;
+}
+
 /**
  * Apakah satu kata memenuhi syarat soal? true, false, atau null kalau datanya
  * tidak cukup jelas. Kata yang null tidak boleh dipakai di soal itu.
@@ -260,6 +310,9 @@ export function penuhi(syarat, k, r) {
     const irab = r.irab.get(k.lokasi);
     return irab ? irab.kedudukan === r.syarat.syarat[syarat].kedudukan : null;
   }
+  if (syarat.startsWith('irab=')) return berirab(syarat.slice(5), k, r);
+  if (syarat.startsWith('akhir=')) return berakhir(syarat.slice(6), k, r);
+  if (syarat === 'isim=mabni') return isimMabni(r.potongan.get(k.lokasi));
   const { kelas } = r;
   if (syarat === 'fiil=tanda') return bertandaFiil(k, r);
   if (syarat === 'fiil=objek') return berobjek(k, r);

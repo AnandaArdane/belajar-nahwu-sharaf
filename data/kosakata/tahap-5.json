@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "tahap": 5,
+  "kata": [
+    {"id": "sama", "ar": "سَمَآء", "pelajaran": "5.1", "arti": [
+      {"arti": "langit", "lokasi": "82:1:2", "kutipan": "Apabila langit terbelah"}
+    ]},
+    {"id": "alaq", "ar": "عَلَق", "pelajaran": "5.1", "arti": [
+      {"arti": "segumpal darah", "lokasi": "96:2:4", "kutipan": "dari segumpal darah"}
+    ]},
+    {"id": "miskin", "ar": "مِسْكِين", "pelajaran": "5.1", "arti": [
+      {"arti": "orang miskin", "lokasi": "107:3:5", "kutipan": "memberi makan orang miskin"}
+    ]},
+    {"id": "qiyamah", "ar": "قِيَـٰمَة", "pelajaran": "5.1", "arti": [
+      {"arti": "kiamat", "lokasi": "75:1:4", "kutipan": "demi hari kiamat"}
+    ]},
+    {"id": "audzu", "ar": "أَعُوذُ", "pelajaran": "5.2", "arti": [
+      {"arti": "berlindung", "lokasi": "113:1:2", "kutipan": "Aku berlindung"}
+    ]},
+    {"id": "falaq", "ar": "فَلَق", "pelajaran": "5.2", "arti": [
+      {"arti": "subuh", "lokasi": "113:1:4", "kutipan": "yang menguasai subuh"}
+    ]},
+    {"id": "syarr", "ar": "شَرّ", "pelajaran": "5.2", "arti": [
+      {"arti": "kejahatan", "lokasi": "113:2:2", "kutipan": "dari kejahatan makhluk-Nya"}
+    ]},
+    {"id": "khusr", "ar": "خُسْر", "pelajaran": "5.3", "arti": [
+      {"arti": "kerugian", "lokasi": "103:2:4", "kutipan": "benar-benar dalam kerugian"}
+    ]},
+    {"id": "ju", "ar": "جُوع", "pelajaran": "5.3", "arti": [
+      {"arti": "lapar", "lokasi": "106:4:4", "kutipan": "menghilangkan lapar"}
+    ]},
+    {"id": "nimah", "ar": "نِعْمَة", "pelajaran": "5.3", "arti": [
+      {"arti": "nikmat", "lokasi": "93:11:2", "kutipan": "terhadap nikmat Tuhan-mu"}
+    ]}
+  ]
+}

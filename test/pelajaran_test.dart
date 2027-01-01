@@ -23,7 +23,7 @@ import 'ketuk_teori.dart';
 import 'materi_uji.dart';
 import 'muat_huruf.dart';
 
-/// Memainkan setiap sesi di Tahap 1 sampai 4, dari halaman awal sampai selesai,
+/// Memainkan setiap sesi di Tahap 1 sampai 5, dari halaman awal sampai selesai,
 /// lalu penutup setiap tahap, langsung dari berkasnya. Berkas baru ikut
 /// dimainkan tanpa mengubah tes ini. Sesi 2.2 dan 2.3 dimainkan di
 /// `sesi_test.dart`.
@@ -42,7 +42,7 @@ void main() {
   };
   final sesiSemua = [
     for (final Json t in bacaJson('data/materi/jalur.json')['tahap'])
-      if (t['nomor'] <= 4)
+      if (t['nomor'] <= 5)
         for (final Json s in t['sesi'])
           if (List<String>.from(s['pelajaran']) case final id
               when !id.contains('2.2') && id.every(berkas.containsKey))
@@ -81,6 +81,12 @@ void main() {
       }
     },
     'arti-ayat': jawab,
+    'kenapa': (tester, soal) => ketuk(
+      tester,
+      find.text(
+        'Karena ${materi.sebutanSyarat(soal['pilihan'][soal['jawab']])}',
+      ),
+    ),
     'buru': (tester, soal) async {
       // Umpannya satu per kata dan urut, juga kalau ayatnya dipotong.
       final kata = Map<String, String>.fromIterables(

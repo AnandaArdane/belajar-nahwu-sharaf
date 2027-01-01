@@ -1,0 +1,470 @@
+{
+  "format": 1,
+  "id": "5.1",
+  "judul": "Apa itu i'rab",
+  "gambaran": "Nama Allah bisa dibaca Allahu, Allaha, atau Allahi. Bunyi akhirnya ikut tugas kata itu di kalimat.",
+  "poin": ["Kenapa bunyi akhir berganti", "Kata yang membuatnya berganti", "Bagian kata yang dilihat"],
+  "warna": "netral",
+  "kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ", "bagian": ["ٱللَّ", "هُ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "I'rab",
+          "kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ", "bagian": ["ٱللَّ", "هُ"], "tandai": [1]},
+          "arti": "Berubahnya akhir kata karena pengaruh kata lain di kalimat.",
+          "isi": "Kadang dibaca Allahu, kadang Allaha, kadang Allahi. Katanya sama, tempatnya berbeda."
+        },
+        {
+          "nama": "'Amil",
+          "kata": {"lokasi": "98:5:4", "teks": "لِيَعْبُدُوا۟"},
+          "arti": "Kata yang membuat akhir kata lain berubah.",
+          "isi": "Kata ini artinya “supaya mereka menyembah”. Karena kata ini, sesudahnya dibaca Allaha."
+        }
+      ],
+      "catatan": "Karena dari {irab|i'rab} kamu tahu siapa pelakunya dan siapa yang dikenai, tanpa melihat urutan kata."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Satu nama, tiga bunyi akhir",
+          "baris": [
+            {
+              "teks": "Dibaca Allahu",
+              "ket": "Allah yang dibicarakan",
+              "kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ", "bagian": ["ٱللَّ", "هُ"], "tandai": [1]}
+            },
+            {
+              "teks": "Dibaca Allaha",
+              "ket": "Allah yang disembah",
+              "kata": {"lokasi": "98:5:5", "teks": "ٱللَّهَ", "bagian": ["ٱللَّ", "هَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Dibaca Allahi",
+              "ket": "Pertolongan milik Allah",
+              "kata": {"lokasi": "110:1:4", "teks": "ٱللَّهِ", "bagian": ["ٱللَّ", "هِ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "yang dilihat hanya akhir kata. {harakat|Harakat} di depan dan tengah bukan urusan {irab|i'rab}."
+    },
+    "dalam": {
+      "judul": "Seperti baju seragam",
+      "isi": "Orangnya sama, tetapi bajunya berganti sesuai tugasnya. Akhir kata juga begitu.",
+      "baris": [
+        {"teks": "Katanya", "ket": "Tetap sama", "kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ"}},
+        {
+          "teks": "Tugasnya",
+          "ket": "Dibicarakan, dikenai, atau pemilik",
+          "kata": {"lokasi": "98:5:5", "teks": "ٱللَّهَ"}
+        },
+        {
+          "teks": "Bajunya",
+          "ket": "Bunyi akhirnya: u, a, atau i",
+          "kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ", "bagian": ["ٱللَّ", "هُ"], "tandai": [1]}
+        },
+        {"teks": "Tidak semua kata berganti baju", "ket": "Pelajaran 5.2"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab i'rab"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Ingat kata “aku” di bahasa Inggris: “I” kalau melakukan, “me” kalau dikenai, “my” kalau memiliki. Orangnya sama, bentuknya ikut tugasnya.",
+          "Di bahasa Arab, hampir semua {isim|isim} begitu. Yang berubah cuma bunyi akhirnya."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa hubungan tugas dan bunyi akhir?",
+        "isi": [
+          "Setiap kata di kalimat punya tugas. Ada yang menjadi pelaku, ada yang dikenai perbuatan, ada yang disebut sesudah {hurufjar|huruf jar}.",
+          "Di bahasa Indonesia, tugas itu dilihat dari urutan kata. Di bahasa Arab, tugas itu ditunjukkan oleh bunyi akhir. Pelaku biasanya berakhir u, yang dikenai berakhir a, dan sesudah {hurufjar|huruf jar} berakhir i.",
+          "Perubahan bunyi akhir inilah yang disebut {irab|i'rab}."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Satu kata, tiga tugas",
+        "isi": "Contohnya kata “manusia”. Artinya sama di ketiga baris. Lihat huruf terakhir yang berwarna.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Sebagai pelaku",
+                "arti": "Manusia berkata",
+                "kata": {"lokasi": "99:3:2", "teks": "ٱلْإِنسَـٰنُ", "bagian": ["ٱلْإِنسَـٰ", "نُ"], "tandai": [1]},
+                "baca": "al-insaanu"
+              },
+              {
+                "nama": "Sebagai yang dikenai",
+                "arti": "Dia menciptakan manusia",
+                "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْإِنسَـٰ", "نَ"], "tandai": [1]},
+                "baca": "al-insaana"
+              },
+              {
+                "nama": "Sesudah huruf jar",
+                "arti": "Untuk manusia",
+                "kata": {"lokasi": "12:5:13", "teks": "لِلْإِنسَـٰنِ", "bagian": ["لِلْإِنسَـٰ", "نِ"], "tandai": [1]},
+                "baca": "lil-insaani"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara berpikirnya",
+        "isi": "Cari sebabnya dulu, baru lihat akibatnya.",
+        "baris": [
+          {
+            "teks": "Cari 'amilnya",
+            "ket": "Kata apa yang memengaruhi?",
+            "kata": [{"lokasi": "96:2:1", "teks": "خَلَقَ"}]
+          },
+          {
+            "teks": "Tentukan tugasnya",
+            "ket": "Yang diciptakan, jadi yang dikenai",
+            "kata": [{"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"}]
+          },
+          {
+            "teks": "Lihat akibatnya",
+            "ket": "Akhirnya berbunyi a",
+            "kata": [{"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْإِنسَـٰ", "نَ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: potongan al-Fajr ayat 15",
+        "isi": "Kata “manusia” muncul lagi, kali ini dengan bunyi u.",
+        "ayat": {"lokasi": "89:15:1-2", "teks": "فَأَمَّا ٱلْإِنسَـٰنُ"},
+        "baris": [
+          {"arti": "adapun", "baca": "fa-ammaa", "kata": {"lokasi": "89:15:1", "teks": "فَأَمَّا"}},
+          {
+            "arti": "manusia",
+            "baca": "al-insaanu",
+            "kata": {"lokasi": "89:15:2", "teks": "ٱلْإِنسَـٰنُ", "bagian": ["ٱلْإِنسَـٰ", "نُ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Di sini manusia yang dibicarakan, jadi akhirnya u. Di al-'Alaq ayat 2, manusia yang diciptakan, jadi akhirnya a."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "{irab|I'rab} berarti menerjemahkan",
+            "benar": "Bukan. {irab|I'rab} adalah perubahan bunyi akhir, dan menjelaskan sebabnya."
+          },
+          {
+            "salah": "Perubahan akhir mengubah arti kata",
+            "benar": "Arti katanya sama. Yang berubah adalah tugasnya di kalimat."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba lihat akhirnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu yang akhirnya berbunyi i.",
+          "ajak": "Lihat harakat huruf terakhir.",
+          "ubin": [
+            {"kata": {"lokasi": "110:1:4", "teks": "ٱللَّهِ"}},
+            {"kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ"}},
+            {"kata": {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ"}},
+            {"kata": {"lokasi": "98:5:5", "teks": "ٱللَّهَ"}},
+            {"kata": {"lokasi": "1:4:2", "teks": "يَوْمِ"}},
+            {"kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Dengarkan bunyi terakhirnya.",
+          "nama": "Berbunyi i",
+          "isi": "Benar. Bunyi akhirnya i karena ada kata lain yang memengaruhinya."
+        },
+        {
+          "minta": "Pada لِيَعْبُدُوا۟ ٱللَّهَ, mana 'amilnya?",
+          "ajak": "Cari kata yang datang lebih dulu.",
+          "ubin": [
+            {"kata": {"lokasi": "98:5:4", "teks": "لِيَعْبُدُوا۟"}},
+            {"kata": {"lokasi": "98:5:5", "teks": "ٱللَّهَ"}}
+          ],
+          "benar": [0],
+          "salah": "Belum. Itu kata yang berubah. Cari yang membuatnya berubah.",
+          "nama": "'Amil",
+          "kata": {"lokasi": "98:5:4", "teks": "لِيَعْبُدُوا۟"},
+          "isi": "Benar. Fi'il itu membuat kata sesudahnya dibaca Allaha."
+        },
+        {
+          "minta": "Kenapa “manusia” di خَلَقَ ٱلْإِنسَـٰنَ dibaca al-insaana?",
+          "ajak": "Ingat arti ayatnya.",
+          "ubin": [{"teks": "karena di akhir ayat"}, {"teks": "karena yang diciptakan"}, {"teks": "karena pelakunya"}],
+          "benar": [1],
+          "salah": "Belum. Pelakunya Allah. Manusia yang apa?",
+          "nama": "Yang dikenai",
+          "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْإِنسَـٰ", "نَ"], "tandai": [1]},
+          "isi": "Benar. 'Amilnya adalah fi'il “menciptakan”."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Katanya sama, bunyi akhirnya berganti",
+      "isi": "Ketiganya nama Allah. Yang berganti cuma {harakat|harakat} huruf terakhirnya, karena tugasnya di kalimat berbeda.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "yang dibicarakan",
+            "kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ", "bagian": ["ٱللَّ", "هُ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "yang disembah",
+            "kata": {"lokasi": "98:5:5", "teks": "ٱللَّهَ", "bagian": ["ٱللَّ", "هَ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "pemilik pertolongan",
+            "kata": {"lokasi": "110:1:4", "teks": "ٱللَّهِ", "bagian": ["ٱللَّ", "هِ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Ada kata yang membuatnya berganti",
+      "isi": "Di kalimat kedua ada kata menciptakan, dan manusia yang diciptakan. Karena itu akhirnya a. Kata yang memengaruhi disebut {amil|'amil}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "manusia berkata",
+            "kata": {"lokasi": "99:3:2", "teks": "ٱلْإِنسَـٰنُ", "bagian": ["ٱلْإِنسَـٰ", "نُ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "menciptakan manusia",
+            "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْإِنسَـٰ", "نَ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Yang dilihat cuma akhirnya",
+      "isi": "Kata gunung punya {kasrah|kasrah} di depan dan {dhammah|dhammah} di akhir. Kasrah di depan tidak pernah berganti. I'rabnya dilihat dari huruf terakhir.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "akhirnya u",
+            "kata": {"lokasi": "101:5:2", "teks": "ٱلْجِبَالُ", "bagian": ["ٱلْجِبَا", "لُ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "akhirnya i",
+            "kata": {"lokasi": "88:19:2", "teks": "ٱلْجِبَالِ", "bagian": ["ٱلْجِبَا", "لِ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang akhirnya kasrah?",
+    "syarat": "akhir=kasrah",
+    "benar": "Huruf terakhir {kunci} berharakat kasrah.",
+    "salah": "Huruf terakhir {pilihan} bukan kasrah.",
+    "lulus": "Kamu bisa melihat i'rab dari huruf terakhir. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "99:3:2", "teks": "ٱلْإِنسَـٰنُ", "alasan": "Kasrahnya di depan. Akhirnya dhammah."},
+          {"lokasi": "1:4:2", "teks": "يَوْمِ"},
+          {"lokasi": "107:2:4", "teks": "ٱلْيَتِيمَ", "alasan": "Kasrahnya di tengah. Akhirnya fathah."},
+          {"lokasi": "101:5:2", "teks": "ٱلْجِبَالُ", "alasan": "Kasrahnya di depan. Akhirnya dhammah."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya hari."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "99:6:3", "teks": "ٱلنَّاسُ", "alasan": "Akhirnya dhammah, dibaca an-naasu."},
+          {"lokasi": "110:2:2", "teks": "ٱلنَّاسَ", "alasan": "Akhirnya fathah, dibaca an-naasa."},
+          {"lokasi": "68:37:3", "teks": "كِتَـٰبٌ", "alasan": "Akhirnya dhammah tanwin."},
+          {"lokasi": "114:1:4", "teks": "ٱلنَّاسِ"}
+        ],
+        "jawab": 3,
+        "alasan": "Di ayatnya, sebelumnya ada kata Tuhan."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "110:1:4", "teks": "ٱللَّهِ"},
+          {"lokasi": "112:2:1", "teks": "ٱللَّهُ", "alasan": "Akhirnya dhammah, dibaca Allahu."},
+          {"lokasi": "98:5:5", "teks": "ٱللَّهَ", "alasan": "Akhirnya fathah, dibaca Allaha."},
+          {"lokasi": "106:3:2", "teks": "رَبَّ", "alasan": "Akhirnya fathah."}
+        ],
+        "jawab": 0,
+        "alasan": "Di ayatnya, sebelumnya ada kata pertolongan."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "alasan": "Kasrahnya di depan. Akhirnya fathah."},
+          {"lokasi": "104:2:3", "teks": "مَالًا", "alasan": "Akhirnya fathah tanwin."},
+          {"lokasi": "76:1:4", "teks": "ٱلْإِنسَـٰنِ"},
+          {"lokasi": "99:3:2", "teks": "ٱلْإِنسَـٰنُ", "alasan": "Kasrahnya di depan. Akhirnya dhammah."}
+        ],
+        "jawab": 2,
+        "alasan": "Di ayatnya, sebelumnya ada huruf jar."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "73:18:1", "teks": "ٱلسَّمَآءُ", "alasan": "Akhirnya dhammah."},
+          {"lokasi": "88:18:2", "teks": "ٱلسَّمَآءِ"},
+          {"lokasi": "80:26:3", "teks": "ٱلْأَرْضَ", "alasan": "Akhirnya fathah."},
+          {"lokasi": "78:20:2", "teks": "ٱلْجِبَالُ", "alasan": "Kasrahnya di depan. Akhirnya dhammah."}
+        ],
+        "jawab": 1,
+        "alasan": "Di ayatnya, sebelumnya ada huruf jar."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Bunyi akhir ikut tugas katanya",
+    "baris": [
+      {
+        "kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ", "bagian": ["ٱللَّ", "هُ"], "tandai": [1], "dari": []},
+        "teks": "Yang dibicarakan: Allahu"
+      },
+      {
+        "kata": {"lokasi": "98:5:5", "teks": "ٱللَّهَ", "bagian": ["ٱللَّ", "هَ"], "tandai": [1], "dari": []},
+        "teks": "Yang disembah: Allaha"
+      },
+      {
+        "kata": {"lokasi": "110:1:4", "teks": "ٱللَّهِ", "bagian": ["ٱللَّ", "هِ"], "tandai": [1], "dari": []},
+        "teks": "Pemilik: Allahi"
+      }
+    ],
+    "isi": "Bunyi akhir yang berganti karena kata lain disebut {irab|i'rab}. Kata yang memengaruhinya disebut {amil|'amil}.",
+    "selain": {"kata": {"lokasi": "96:2:3", "teks": "مِنْ"}, "teks": "Dari. Akhirnya tetap, tidak ikut berganti."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["sama", "alaq", "miskin", "qiyamah", "insan"],
+          "kata": ["qiyamah", "insan", "sama", "miskin", "alaq"],
+          "ingat": {
+            "sama": "Ada di al-Infitar ayat 1. Langit yang terbelah.",
+            "alaq": "Ada di al-'Alaq ayat 2, asal manusia diciptakan.",
+            "miskin": "Ingat kata miskin di bahasa Indonesia.",
+            "qiyamah": "Ingat kata kiamat di bahasa Indonesia.",
+            "insan": "Ada di al-'Alaq ayat 2, yang diciptakan."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru isim yang akhirnya kasrah",
+      "syarat": ["akhir=kasrah"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "107:3", "kata": ["وَلَا", "يَحُضُّ", "عَلَىٰ", "طَعَامِ", "ٱلْمِسْكِينِ"]}],
+          "petunjuk": "Ketuk isim yang huruf terakhirnya kasrah. Ada dua.",
+          "jawab": ["107:3:4", "107:3:5"],
+          "umpan": {
+            "107:3:1": "Kata ini berarti dan tidak. Itu huruf.",
+            "107:3:2": "Kata ini berarti menganjurkan. Itu fi'il, diawali ya' mudhara'ah.",
+            "107:3:3": "Kata ini berarti atas. Itu huruf jar.",
+            "107:3:4": "Benar, akhirnya kasrah karena ada huruf jar di depannya.",
+            "107:3:5": "Benar, akhirnya kasrah. Kata ini menjelaskan makan siapa."
+          },
+          "alasan": "Huruf jar membuat akhir isim sesudahnya kasrah. Jadi huruf jar itu 'amilnya.",
+          "arti": {"ayat": "107:3", "teks": "dan tidak menganjurkan memberi makan orang miskin."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "55:15", "kata": ["وَخَلَقَ", "ٱلْجَآنَّ", "مِن", "مَّارِجٍ", "مِّن", "نَّارٍ"]}],
+          "petunjuk": "Ketuk isim yang huruf terakhirnya kasrah. Ada dua.",
+          "jawab": ["55:15:4", "55:15:6"],
+          "umpan": {
+            "55:15:1": "Kata ini berarti dan Dia menciptakan. Itu fi'il, didahului huruf.",
+            "55:15:2": "Kata ini berarti jin. Akhirnya fathah, karena jin yang diciptakan.",
+            "55:15:3": "Kata ini berarti dari. Itu huruf jar.",
+            "55:15:4": "Benar, akhirnya kasrah tanwin karena ada kata dari.",
+            "55:15:5": "Kata ini berarti dari. Itu huruf jar.",
+            "55:15:6": "Benar, akhirnya kasrah tanwin karena ada kata dari."
+          },
+          "alasan": "Dua-duanya sesudah kata dari. Kata jin dikenai perbuatan, jadi akhirnya fathah.",
+          "arti": {"ayat": "55:15", "teks": "dan Dia menciptakan jin dari nyala api."}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "75:1", "kata": ["لَآ", "أُقْسِمُ", "بِيَوْمِ", "ٱلْقِيَـٰمَةِ"]}],
+          "petunjuk": "Ketuk isim yang huruf terakhirnya kasrah. Ada dua.",
+          "jawab": ["75:1:3", "75:1:4"],
+          "umpan": {
+            "75:1:1": "Kata ini berarti tidak. Itu huruf.",
+            "75:1:2": "Kata ini berarti Aku bersumpah. Itu fi'il.",
+            "75:1:3": "Benar, huruf بِ di depannya membuat akhirnya kasrah.",
+            "75:1:4": "Benar, akhirnya kasrah. Kata ini menjelaskan hari apa."
+          },
+          "alasan": "Di depan kata hari ada huruf jar yang menempel. Itu 'amilnya.",
+          "arti": {"ayat": "75:1", "teks": "Aku bersumpah demi hari kiamat,"}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "96:2", "kata": ["خَلَقَ", "ٱلْإِنسَـٰنَ", "مِنْ", "عَلَقٍ"]},
+        {"lokasi": "82:1", "kata": ["إِذَا", "ٱلسَّمَآءُ", "ٱنفَطَرَتْ"]},
+        {"lokasi": "75:1", "kata": ["لَآ", "أُقْسِمُ", "بِيَوْمِ", "ٱلْقِيَـٰمَةِ"]},
+        {"lokasi": "107:3", "kata": ["وَلَا", "يَحُضُّ", "عَلَىٰ", "طَعَامِ", "ٱلْمِسْكِينِ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "96:2:4",
+          "pilihan": ["hijarah", "alaq", "nar", "syams"],
+          "jawab": 1,
+          "alasan": "Huruf jar di depannya berarti dari. Akhirnya kasrah."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "82:1:2",
+          "pilihan": ["ard", "jibal", "syams", "sama"],
+          "jawab": 3,
+          "alasan": "Apa yang terbelah? Akhirnya dhammah."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "75:1:4",
+          "pilihan": ["din", "qiyamah", "ard", "balad"],
+          "jawab": 1,
+          "alasan": "Hari apa? Akhirnya kasrah."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "107:3:5",
+          "pilihan": ["yatim", "kafirun", "miskin", "muminun"],
+          "jawab": 2,
+          "alasan": "Makan siapa? Kata ini menjelaskannya."
+        }
+      ]
+    }
+  ]
+}
