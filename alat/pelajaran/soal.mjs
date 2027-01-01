@@ -2,7 +2,7 @@
 // dan pelajaran memakainya lewat bidang `jenis`.
 import { akar } from './akar.mjs';
 import { kenalDi, mirip, terjemahan, tolakCari } from './balik.mjs';
-import { kerangka, penuhi } from './rujukan.mjs';
+import { bolehFrasa, kerangka, penuhi } from './rujukan.mjs';
 import { BATAS, panjang } from './konteks.mjs';
 import { bacaBentuk, pecahBentuk, tolakTashrif, tulisanPelaku } from './tashrif.mjs';
 
@@ -32,10 +32,11 @@ function pilihKata(c, b, di) {
       const kata = c.kata(p, dp, { boleh: ['alasan'] });
       if (p?.alasan !== undefined) c.teks(p.alasan, `${dp}.alasan`);
       if (!kata) return;
-      // Gabungan dua kata, misalnya benda dan sifatnya, tidak bisa dicocokkan dengan syarat untuk satu kata.
-      if (kata.length > (syarat ? 1 : 2)) return c.catat(dp, syarat ? 'harus satu kata dari ayat' : 'paling banyak dua kata dari ayat');
+      // Gabungan dua kata, misalnya benda dan sifatnya, hanya bisa dicocokkan dengan syarat yang melihat keduanya.
+      const satu = syarat && !bolehFrasa(syarat);
+      if (kata.length > (satu ? 1 : 2)) return c.catat(dp, satu ? 'harus satu kata dari ayat' : 'paling banyak dua kata dari ayat');
       if (syarat) {
-        const ya = c.uji(syarat, kata[0], dp);
+        const ya = c.ujiPilihan(syarat, kata, dp);
         if (ya !== null && ya !== (i === s.jawab)) {
           c.catat(dp, `${p.teks} ${ya ? 'juga memenuhi' : 'tidak memenuhi'} ${syarat} menurut data`);
         }

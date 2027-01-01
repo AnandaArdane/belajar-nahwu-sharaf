@@ -1,0 +1,609 @@
+{
+  "format": 1,
+  "id": "3.5",
+  "judul": "Fi'il madhi: mereka berdua dan mereka (perempuan)",
+  "pendek": "Madhi: berdua, perempuan",
+  "gambaran": "Fi'il madhi punya bentuk sendiri untuk dua orang, dan untuk banyak perempuan.",
+  "poin": ["Alif panjang untuk berdua", "Nun untuk para perempuan", "Bedanya dengan kami"],
+  "warna": "fiil",
+  "kata": {"lokasi": "7:23:1", "teks": "قَالَا", "bagian": ["قَالَ", "ا"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Berdua",
+          "kata": {"lokasi": "7:23:1", "teks": "قَالَا", "bagian": ["قَالَ", "ا"], "tandai": [1]},
+          "arti": "Alif di belakang madhi, artinya mereka berdua.",
+          "isi": "Dibaca qaalaa, artinya mereka berdua berkata."
+        },
+        {
+          "nama": "Para perempuan",
+          "kata": {"lokasi": "2:234:18", "teks": "فَعَلْنَ", "bagian": ["فَعَلْ", "نَ"], "tandai": [1]},
+          "arti": "Nun di belakang madhi, artinya mereka, para perempuan.",
+          "isi": "Dibaca fa'alna, artinya para perempuan itu berbuat."
+        }
+      ],
+      "catatan": "Karena bentuk ini jarang muncul, tetapi mudah tertukar dengan “kami”."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Tiga ujung baru",
+          "baris": [
+            {
+              "teks": "Berdua, laki-laki",
+              "ket": "Ujungnya -aa, dibaca panjang",
+              "kata": {"lokasi": "7:23:1", "teks": "قَالَا", "bagian": ["قَالَ", "ا"], "tandai": [1]}
+            },
+            {
+              "teks": "Berdua, perempuan",
+              "ket": "Ujungnya -ataa, dibaca panjang",
+              "kata": {"lokasi": "28:23:19", "teks": "قَالَتَا", "bagian": ["قَالَ", "تَا"], "tandai": [1]}
+            },
+            {
+              "teks": "Para perempuan",
+              "ket": "Ujungnya -na, dibaca pendek",
+              "kata": {"lokasi": "2:234:18", "teks": "فَعَلْنَ", "bagian": ["فَعَلْ", "نَ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "قُلْنَ artinya para perempuan itu berkata, na-nya pendek. قُلْنَا artinya kami berkata, naa-nya panjang."
+    },
+    "dalam": {
+      "judul": "Dari mana bentuknya?",
+      "isi": "Semuanya masih dibuat dari bentuk yang sudah kamu kenal.",
+      "baris": [
+        {
+          "teks": "“Dia”, ditambah alif",
+          "ket": "Dia laki-laki menjadi berdua",
+          "kata": {"lokasi": "7:23:1", "teks": "قَالَا", "bagian": ["قَالَ", "ا"], "tandai": [1]}
+        },
+        {
+          "teks": "“Dia perempuan”, ditambah alif",
+          "ket": "Dia perempuan menjadi berdua",
+          "kata": {"lokasi": "28:23:19", "teks": "قَالَتَا", "bagian": ["قَالَ", "تَا"], "tandai": [1]}
+        },
+        {
+          "teks": "Huruf terakhir mati, ditambah nun",
+          "ket": "Seperti cara membuat “aku”",
+          "kata": {"lokasi": "2:234:18", "teks": "فَعَلْنَ", "bagian": ["فَعَلْ", "نَ"], "tandai": [1]}
+        }
+      ],
+      "rujukan": "an-Nahw al-Wadhih, bab fi'il madhi. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Di bahasa Indonesia, dua orang sudah disebut “mereka”. Di bahasa Arab, dua orang punya bentuk sendiri, dan tiga orang ke atas punya bentuk lain.",
+          "Kamu sudah melihat hal yang sama pada {isim|isim} di pelajaran 2.6. Sekarang giliran fi'ilnya."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kenapa jumlahnya 14?",
+        "isi": [
+          "Bentuk {fiil|fi'il} dipilih dari tiga hal: siapa pelakunya, laki-laki atau perempuan, dan berapa orang.",
+          "Yang dibicarakan ada 6 bentuk: laki-laki satu, dua, banyak, dan perempuan juga begitu. Yang diajak bicara juga 6 bentuk. Yang berbicara cuma 2, yaitu aku dan kami. Jumlahnya 14.",
+          "Dua yang baru di pelajaran ini adalah akhiran untuk berdua dan akhiran untuk para perempuan."
+        ],
+        "baris": [
+          {"teks": "Berdua", "ket": "Alif panjang di ujung", "kata": [{"bentuk": "ـَا"}]},
+          {"teks": "Para perempuan", "ket": "Nun berbunyi na, dibaca pendek", "kata": [{"bentuk": "ـْنَ"}]}
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Semua bentuk madhi: makan",
+        "isi": "Cari kelompok orangnya dulu, baru jumlahnya. Tidak perlu dihafal sekarang. Pakai tabel ini kalau lupa.",
+        "grup": [
+          {
+            "nama": "Yang dibicarakan: dia dan mereka",
+            "baris": [
+              {
+                "nama": "Dia, laki-laki",
+                "arti": "Dia sudah makan",
+                "kata": {"lokasi": "5:3:17", "teks": "أَكَلَ"},
+                "baca": "akala"
+              },
+              {
+                "nama": "Mereka berdua, laki-laki/campuran",
+                "arti": "Mereka berdua sudah makan",
+                "kata": {"bentuk": "أَكَلَا", "bagian": ["أَكَلَ", "ا"], "tandai": [1]},
+                "baca": "akalaa"
+              },
+              {
+                "nama": "Mereka, laki-laki/campuran",
+                "arti": "Mereka sudah makan",
+                "kata": {"bentuk": "أَكَلُوا", "bagian": ["أَكَلُ", "وا"], "tandai": [1]},
+                "baca": "akaluu"
+              },
+              {
+                "nama": "Dia, perempuan",
+                "arti": "Dia sudah makan",
+                "kata": {"bentuk": "أَكَلَتْ", "bagian": ["أَكَلَ", "تْ"], "tandai": [1]},
+                "baca": "akalat"
+              },
+              {
+                "nama": "Mereka berdua, perempuan",
+                "arti": "Mereka berdua sudah makan",
+                "kata": {"bentuk": "أَكَلَتَا", "bagian": ["أَكَلَ", "تَا"], "tandai": [1]},
+                "baca": "akalataa"
+              },
+              {
+                "nama": "Mereka, perempuan",
+                "arti": "Mereka sudah makan",
+                "kata": {"bentuk": "أَكَلْنَ", "bagian": ["أَكَلْ", "نَ"], "tandai": [1]},
+                "baca": "akalna"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Semua bentuk madhi: makan",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Yang diajak bicara: kamu dan kalian",
+            "baris": [
+              {
+                "nama": "Kamu, laki-laki",
+                "arti": "Kamu sudah makan",
+                "kata": {"bentuk": "أَكَلْتَ", "bagian": ["أَكَلْ", "تَ"], "tandai": [1]},
+                "baca": "akalta"
+              },
+              {
+                "nama": "Kalian berdua, laki-laki",
+                "arti": "Kalian berdua sudah makan",
+                "kata": {"bentuk": "أَكَلْتُمَا", "bagian": ["أَكَلْ", "تُمَا"], "tandai": [1]},
+                "baca": "akaltumaa"
+              },
+              {
+                "nama": "Kalian, laki-laki/campuran",
+                "arti": "Kalian sudah makan",
+                "kata": {"bentuk": "أَكَلْتُمْ", "bagian": ["أَكَلْ", "تُمْ"], "tandai": [1]},
+                "baca": "akaltum"
+              },
+              {
+                "nama": "Kamu, perempuan",
+                "arti": "Kamu sudah makan",
+                "kata": {"bentuk": "أَكَلْتِ", "bagian": ["أَكَلْ", "تِ"], "tandai": [1]},
+                "baca": "akalti"
+              },
+              {
+                "nama": "Kalian berdua, perempuan",
+                "arti": "Kalian berdua sudah makan",
+                "kata": {"bentuk": "أَكَلْتُمَا", "bagian": ["أَكَلْ", "تُمَا"], "tandai": [1]},
+                "baca": "akaltumaa"
+              },
+              {
+                "nama": "Kalian, perempuan",
+                "arti": "Kalian sudah makan",
+                "kata": {"bentuk": "أَكَلْتُنَّ", "bagian": ["أَكَلْ", "تُنَّ"], "tandai": [1]},
+                "baca": "akaltunna"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Semua bentuk madhi: makan",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Yang berbicara: aku dan kami",
+            "baris": [
+              {
+                "nama": "Aku, laki-laki atau perempuan",
+                "arti": "Aku sudah makan",
+                "kata": {"bentuk": "أَكَلْتُ", "bagian": ["أَكَلْ", "تُ"], "tandai": [1]},
+                "baca": "akaltu"
+              },
+              {
+                "nama": "Kami, berdua atau lebih",
+                "arti": "Kami sudah makan",
+                "kata": {"bentuk": "أَكَلْنَا", "bagian": ["أَكَلْ", "نَا"], "tandai": [1]},
+                "baca": "akalnaa"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara menghafal tabelnya",
+        "isi": "Tidak perlu menghafal 14 sekaligus.",
+        "baris": [
+          {
+            "teks": "Mulai dari yang sering",
+            "ket": "Dia, mereka, kamu, kalian, aku, kami",
+            "kata": [{"lokasi": "5:3:17", "teks": "أَكَلَ"}, {"bentuk": "أَكَلْتَ"}, {"bentuk": "أَكَلْتُ"}]
+          },
+          {
+            "teks": "Lalu tambah yang berdua",
+            "ket": "Cirinya selalu alif panjang di ujung",
+            "kata": [{"bentuk": "أَكَلَا", "bagian": ["أَكَلَ", "ا"], "tandai": [1]}]
+          },
+          {
+            "teks": "Terakhir, para perempuan",
+            "ket": "Cirinya selalu nun di ujung",
+            "kata": [{"bentuk": "أَكَلْنَ", "bagian": ["أَكَلْ", "نَ"], "tandai": [1]}]
+          },
+          {
+            "teks": "Yang boleh ditunda",
+            "ket": "Kalian berdua, dan kalian para perempuan. Jarang muncul dan tidak diujikan",
+            "kata": [{"bentuk": "أَكَلْتُمَا"}, {"bentuk": "أَكَلْتُنَّ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: awal Thaha ayat 121",
+        "isi": "Ayat ini tentang Nabi Adam dan istrinya.",
+        "ayat": {"lokasi": "20:121:1-2", "teks": "فَأَكَلَا مِنْهَا"},
+        "baris": [
+          {
+            "arti": "lalu mereka berdua makan",
+            "baca": "fa-akalaa",
+            "kata": {"lokasi": "20:121:1", "teks": "فَأَكَلَا", "bagian": ["فَأَكَلَ", "ا"], "tandai": [1]}
+          },
+          {"arti": "darinya", "baca": "minhaa", "kata": {"lokasi": "20:121:2", "teks": "مِنْهَا"}}
+        ],
+        "penutup": "Huruf فَـ di depan artinya lalu. Ujungnya alif, jadi yang makan berdua, bukan satu dan bukan banyak."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Menyamakan -na dan -naa",
+            "benar": "Pendek berarti para perempuan, panjang berarti kami. Bandingkan قُلْنَ dan قُلْنَا."
+          },
+          {
+            "salah": "Mengira alif di ujung selalu berarti berdua",
+            "benar": "Pada أَكَلُوا, alifnya tidak dibaca. Alif “berdua” dibaca panjang."
+          },
+          {
+            "salah": "Memakai bentuk perempuan kalau ada satu perempuan di kelompok itu",
+            "benar": "Kalau ada laki-lakinya, walaupun cuma satu, dipakai bentuk laki-laki."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba dengarkan panjangnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu yang pelakunya berdua.",
+          "ajak": "Dengarkan ujungnya, lalu hitung orangnya.",
+          "ubin": [
+            {"kata": {"lokasi": "7:23:1", "teks": "قَالَا"}, "teks": "berkata"},
+            {"kata": {"lokasi": "12:51:9", "teks": "قُلْنَ"}, "teks": "berkata"},
+            {"kata": {"lokasi": "28:23:19", "teks": "قَالَتَا"}, "teks": "berkata"},
+            {"kata": {"lokasi": "2:34:2", "teks": "قُلْنَا"}, "teks": "berkata"}
+          ],
+          "benar": [0, 2],
+          "salah": "Belum. Cari yang ujungnya alif panjang untuk dua orang.",
+          "nama": "Berdua",
+          "isi": "Benar. Ada alif panjang di ujungnya, tanda pelakunya berdua."
+        },
+        {
+          "minta": "Sekarang tunjukkan “para perempuan itu berkata”.",
+          "ajak": "Perhatikan panjang pendeknya.",
+          "ubin": [
+            {"kata": {"lokasi": "7:23:1", "teks": "قَالَا"}},
+            {"kata": {"lokasi": "12:51:9", "teks": "قُلْنَ"}},
+            {"kata": {"lokasi": "2:34:2", "teks": "قُلْنَا"}},
+            {"kata": {"lokasi": "28:23:19", "teks": "قَالَتَا"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Cari yang ujungnya -na pendek.",
+          "nama": "Para perempuan",
+          "kata": {"lokasi": "12:51:9", "teks": "قُلْنَ", "bagian": ["قُلْ", "نَ"], "tandai": [1]},
+          "isi": "Benar. Ujungnya -na pendek. Kalau panjang, artinya kami."
+        },
+        {
+          "minta": "Ali dan Umar sudah makan. Pilih bentuk yang mana?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [
+            {"kata": {"bentuk": "أَكَلُوا"}},
+            {"kata": {"bentuk": "أَكَلَا"}},
+            {"kata": {"lokasi": "5:3:17", "teks": "أَكَلَ"}},
+            {"kata": {"bentuk": "أَكَلْنَ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Ali dan Umar itu dua orang.",
+          "nama": "Mereka berdua",
+          "kata": {"bentuk": "أَكَلَا", "bagian": ["أَكَلَ", "ا"], "tandai": [1]},
+          "isi": "Benar. Dua orang laki-laki, jadi akalaa."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Berdua: ditambah alif",
+      "isi": "Alif panjang di ujung berarti mereka berdua. Kalau keduanya perempuan, sebelum alif ada ta'.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "berdua berkata",
+            "kata": {"lokasi": "7:23:1", "teks": "قَالَا", "bagian": ["قَالَ", "ا"], "tandai": [1]}
+          },
+          {
+            "label": "dua perempuan berkata",
+            "kata": {"lokasi": "28:23:19", "teks": "قَالَتَا", "bagian": ["قَالَ", "تَا"], "tandai": [1]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Sampai dan memakan",
+      "isi": "Alif yang sama dipakai di kata lain. Yang pertama artinya mereka berdua sampai, yang kedua lalu mereka berdua memakan.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "berdua sampai",
+            "kata": {"lokasi": "18:61:2", "teks": "بَلَغَا", "bagian": ["بَلَغَ", "ا"], "tandai": [1], "dari": ["balagha"]}
+          },
+          {
+            "label": "lalu berdua memakan",
+            "kata": {"lokasi": "20:121:1", "teks": "فَأَكَلَا", "bagian": ["فَأَكَلَ", "ا"], "tandai": [1], "dari": ["akala"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Para perempuan: ditambah nun",
+      "isi": "Ujungnya -na pendek, dan huruf sebelumnya mati. Jangan tertukar dengan قُلْنَا, kami berkata, yang dibaca panjang.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "para perempuan berkata",
+            "kata": {"lokasi": "12:51:9", "teks": "قُلْنَ", "bagian": ["قُلْ", "نَ"], "tandai": [1]}
+          },
+          {
+            "label": "para perempuan berbuat",
+            "kata": {"lokasi": "2:234:18", "teks": "فَعَلْنَ", "bagian": ["فَعَلْ", "نَ"], "tandai": [1], "dari": ["faala"]}
+          },
+          {
+            "label": "kami berkata",
+            "kata": {"lokasi": "2:34:2", "teks": "قُلْنَا", "bagian": ["قُلْ", "نَا"], "tandai": [1]}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana untuk para perempuan?",
+    "syarat": "madhi=mereka-pr",
+    "benar": "{kunci} untuk para perempuan.",
+    "salah": "{pilihan} bukan untuk para perempuan.",
+    "lulus": "Kamu bisa membedakan berdua, para perempuan, dan kami. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "2:34:2", "teks": "قُلْنَا", "alasan": "Ujungnya -naa panjang, untuk kami."},
+          {"lokasi": "7:23:1", "teks": "قَالَا", "alasan": "Ujungnya alif, untuk berdua."},
+          {"lokasi": "12:51:9", "teks": "قُلْنَ"},
+          {"lokasi": "11:79:1", "teks": "قَالُوا۟", "alasan": "Ujungnya wawu, untuk mereka."}
+        ],
+        "jawab": 2,
+        "alasan": "Ujungnya -na pendek."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "2:234:18", "teks": "فَعَلْنَ"},
+          {"lokasi": "14:45:10", "teks": "فَعَلْنَا", "alasan": "Ujungnya -naa panjang, untuk kami."},
+          {"lokasi": "3:135:3", "teks": "فَعَلُوا۟", "alasan": "Ujungnya wawu, untuk mereka."},
+          {"lokasi": "49:6:16", "teks": "فَعَلْتُمْ", "alasan": "Ujungnya -tum, untuk kalian."}
+        ],
+        "jawab": 0,
+        "alasan": "Ujungnya -na pendek."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "18:61:2", "teks": "بَلَغَا", "alasan": "Ujungnya alif, untuk berdua."},
+          {"lokasi": "19:8:11", "teks": "بَلَغْتُ", "alasan": "Ujungnya -tu, untuk aku."},
+          {"lokasi": "4:6:5", "teks": "بَلَغُوا۟", "alasan": "Ujungnya wawu, untuk mereka."},
+          {"lokasi": "2:234:12", "teks": "بَلَغْنَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Ujungnya -na pendek."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "2:149:3", "teks": "خَرَجْتَ", "alasan": "Ujungnya -ta, untuk kamu."},
+          {"lokasi": "2:240:14", "teks": "خَرَجْنَ"},
+          {"lokasi": "2:243:5", "teks": "خَرَجُوا۟", "alasan": "Ujungnya wawu, untuk mereka."},
+          {"lokasi": "60:1:27", "teks": "خَرَجْتُمْ", "alasan": "Ujungnya -tum, untuk kalian."}
+        ],
+        "jawab": 1,
+        "alasan": "Ujungnya -na pendek."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "12:51:13", "teks": "عَلِمْنَا", "alasan": "Ujungnya -naa panjang, untuk kami."},
+          {"lokasi": "2:180:8", "teks": "تَرَكَ", "alasan": "Tanpa tambahan, untuk dia."},
+          {"lokasi": "4:12:18", "teks": "تَرَكْنَ"},
+          {"lokasi": "4:9:4", "teks": "تَرَكُوا۟", "alasan": "Ujungnya wawu, untuk mereka."}
+        ],
+        "jawab": 2,
+        "alasan": "Ujungnya -na pendek."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Berdua dan para perempuan",
+    "baris": [
+      {
+        "kata": {"lokasi": "7:23:1", "teks": "قَالَا", "bagian": ["قَالَ", "ا"], "tandai": [1]},
+        "teks": "Berdua, ujungnya alif panjang"
+      },
+      {
+        "kata": {"lokasi": "28:23:19", "teks": "قَالَتَا", "bagian": ["قَالَ", "تَا"], "tandai": [1]},
+        "teks": "Dua perempuan, ujungnya -taa"
+      },
+      {
+        "kata": {"lokasi": "2:234:18", "teks": "فَعَلْنَ", "bagian": ["فَعَلْ", "نَ"], "tandai": [1], "dari": ["faala"]},
+        "teks": "Para perempuan, ujungnya -na"
+      }
+    ],
+    "isi": "Hitung orangnya dulu: satu, dua, atau banyak. Nun pendek di ujung {fiil|fi'il} {madhi|madhi} berarti para perempuan.",
+    "selain": {
+      "kata": {"lokasi": "2:34:2", "teks": "قُلْنَا", "bagian": ["قُلْ", "نَا"], "tandai": [1]},
+      "teks": "Ujungnya -naa panjang, jadi untuk kami."
+    },
+    "nanti": "Bentuk untuk kalian berdua dan kalian para perempuan jarang muncul, jadi belum perlu dihafal."
+  },
+  "latihan": [
+    {
+      "jenis": "tashrif",
+      "judul": "Pasang bentuk untuk",
+      "petunjuk": "Coba tiap bentuk dan lihat bagian mana yang berubah.",
+      "soal": [
+        {
+          "id": "tashrif-1",
+          "akar": "ف ع ل",
+          "syarat": "madhi=mereka-pr",
+          "pilihan": [
+            {"lokasi": "3:135:3", "teks": "فَعَلُوا۟"},
+            {"lokasi": "14:45:10", "teks": "فَعَلْنَا"},
+            {"lokasi": "2:234:18", "teks": "فَعَلْنَ"},
+            {"lokasi": "7:155:20", "teks": "فَعَلَ"}
+          ],
+          "jawab": 2,
+          "alasan": "Akhiran {akhiran} menandai pelaku “{pelaku}”."
+        },
+        {
+          "id": "tashrif-2",
+          "akar": "ب ل غ",
+          "syarat": "madhi=mereka-dua",
+          "pilihan": [
+            {"lokasi": "18:61:2", "teks": "بَلَغَا"},
+            {"lokasi": "2:234:12", "teks": "بَلَغْنَ"},
+            {"lokasi": "6:19:18", "teks": "بَلَغَ"},
+            {"lokasi": "4:6:5", "teks": "بَلَغُوا۟"}
+          ],
+          "jawab": 0,
+          "alasan": "Akhiran {akhiran} menandai pelaku “{pelaku}”."
+        },
+        {
+          "id": "tashrif-3",
+          "akar": "ك س ب",
+          "syarat": "madhi=mereka-dua",
+          "pilihan": [
+            {"lokasi": "2:81:3", "teks": "كَسَبَ"},
+            {"lokasi": "2:134:7", "teks": "كَسَبَتْ"},
+            {"lokasi": "2:202:5", "teks": "كَسَبُوا۟"},
+            {"lokasi": "5:38:7", "teks": "كَسَبَا"}
+          ],
+          "jawab": 3,
+          "alasan": "Akhiran {akhiran} menandai pelaku “{pelaku}”."
+        },
+        {
+          "id": "tashrif-4",
+          "akar": "ت ر ك",
+          "syarat": "madhi=mereka-pr",
+          "pilihan": [
+            {"lokasi": "4:12:29", "teks": "تَرَكْتُمْ"},
+            {"lokasi": "4:12:18", "teks": "تَرَكْنَ"},
+            {"lokasi": "12:37:17", "teks": "تَرَكْتُ"},
+            {"lokasi": "4:9:4", "teks": "تَرَكُوا۟"}
+          ],
+          "jawab": 1,
+          "alasan": "Akhiran {akhiran} menandai pelaku “{pelaku}”."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "7:23:1-4", "kata": ["قَالَا", "رَبَّنَا", "ظَلَمْنَآ", "أَنفُسَنَا"]},
+        {"lokasi": "2:234:17-21", "kata": ["فِيمَا", "فَعَلْنَ", "فِىٓ", "أَنفُسِهِنَّ", "بِٱلْمَعْرُوفِ ۗ"]},
+        {"lokasi": "20:121:1-2", "kata": ["فَأَكَلَا", "مِنْهَا"]},
+        {"lokasi": "18:61:1-4", "kata": ["فَلَمَّا", "بَلَغَا", "مَجْمَعَ", "بَيْنِهِمَا"]},
+        {"lokasi": "28:23:19-21", "kata": ["قَالَتَا", "لَا", "نَسْقِى"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "7:23:1",
+          "pilihan": [
+            {"teks": "dia berkata", "dari": ["qala"]},
+            {"teks": "mereka berdua berkata", "dari": ["qala"], "kutipan": "Keduanya berkata"},
+            {"teks": "kami berkata", "dari": ["qala"]},
+            {"teks": "mereka berdua sampai", "dari": ["balagha"]}
+          ],
+          "jawab": 1,
+          "alasan": "Ujungnya alif panjang, jadi pelakunya berdua."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "2:234:18",
+          "pilihan": [
+            {"teks": "kami berbuat", "dari": ["faala"]},
+            {"teks": "mereka berdua berbuat", "dari": ["faala"]},
+            {"teks": "para perempuan berkata", "dari": ["qala"]},
+            {"teks": "para perempuan berbuat", "dari": ["faala"], "kutipan": "mereka berbuat"}
+          ],
+          "jawab": 3,
+          "alasan": "Ujungnya -na pendek, jadi pelakunya para perempuan."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "20:121:1",
+          "pilihan": [
+            {"teks": "lalu keduanya memakan", "dari": ["akala"], "kutipan": "keduanya memakan"},
+            {"teks": "lalu keduanya berkata", "dari": ["qala"]},
+            {"teks": "lalu kami memakan", "dari": ["akala"]},
+            {"teks": "lalu keduanya sampai", "dari": ["balagha"]}
+          ],
+          "jawab": 0,
+          "alasan": "Ujungnya alif panjang. Ayat ini tentang Nabi Adam dan istrinya."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "18:61:2",
+          "pilihan": [
+            {"teks": "kami sampai", "dari": ["balagha"]},
+            {"teks": "mereka berdua memakan", "dari": ["akala"]},
+            {"teks": "mereka berdua sampai", "dari": ["balagha"], "kutipan": "mereka sampai"},
+            {"teks": "dia sampai", "dari": ["balagha"]}
+          ],
+          "jawab": 2,
+          "alasan": "Ujungnya alif panjang, jadi pelakunya berdua."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "28:23:19",
+          "pilihan": [
+            {"teks": "kami berkata", "dari": ["qala"]},
+            {"teks": "dua perempuan berkata", "dari": ["qala"], "kutipan": "Kedua wanita itu menjawab"},
+            {"teks": "dua lelaki berkata", "dari": ["qala"]},
+            {"teks": "dia berkata", "dari": ["qala"]}
+          ],
+          "jawab": 1,
+          "alasan": "Sebelum alif panjang ada ta', jadi keduanya perempuan."
+        }
+      ]
+    }
+  ]
+}

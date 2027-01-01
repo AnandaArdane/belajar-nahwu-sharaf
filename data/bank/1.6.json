@@ -1413,7 +1413,7 @@
         {"id":"bank-cari-96-8-2","ayat":{"lokasi":"96:8","kata":["إِنَّ","إِلَىٰ","رَبِّكَ","ٱلرُّجْعَىٰٓ"]},"cari":"96:8:2","kosakata":"ila","arti":"kepada","terjemahan":"Sesungguhnya hanya kepada Tuhan-mulah kembali(mu).","kenal":{"96:8:1":{"dari":["inna"],"teks":"sesungguhnya"}}},
         {"id":"bank-cari-100-9-6","ayat":{"lokasi":"100:9","kata":["أَفَلَا","يَعْلَمُ","إِذَا","بُعْثِرَ","مَا","فِى","ٱلْقُبُورِ"]},"cari":"100:9:6","kosakata":"fi","arti":"di","terjemahan":"Maka apakah dia tidak mengetahui apabila dibangkitkan apa yang ada di dalam kubur,","kenal":{"100:9:2":{"dari":["yalamu"],"teks":"mengetahui"}}},
         {"id":"bank-cari-100-10-3","ayat":{"lokasi":"100:10","kata":["وَحُصِّلَ","مَا","فِى","ٱلصُّدُورِ"]},"cari":"100:10:3","kosakata":"fi","arti":"di","terjemahan":"dan dilahirkan apa yang ada di dalam dada,","kenal":{}},
-        {"id":"bank-cari-109-2-1","ayat":{"lokasi":"109:2","kata":["لَآ","أَعْبُدُ","مَا","تَعْبُدُونَ"]},"cari":"109:2:1","kosakata":"la","arti":"tidak","terjemahan":"Aku tidak akan menyembah apa yang kamu sembah.","kenal":{}},
+        {"id":"bank-cari-109-2-1","ayat":{"lokasi":"109:2","kata":["لَآ","أَعْبُدُ","مَا","تَعْبُدُونَ"]},"cari":"109:2:1","kosakata":"la","arti":"tidak","terjemahan":"Aku tidak akan menyembah apa yang kamu sembah.","kenal":{"109:2:2":{"dari":["abudu"],"teks":"menyembah"}}},
         {"id":"bank-cari-114-6-2","ayat":{"lokasi":"114:6","kata":["مِنَ","ٱلْجِنَّةِ","وَٱلنَّاسِ"]},"cari":"114:6:2","kosakata":"jinnah","arti":"jin","terjemahan":"dari (golongan) jin dan manusia\".","kenal":{"114:6:1":{"dari":["min"],"teks":"dari"},"114:6:3":{"dari":["wa","nas"],"teks":"dan manusia"}}}
       ]
     }

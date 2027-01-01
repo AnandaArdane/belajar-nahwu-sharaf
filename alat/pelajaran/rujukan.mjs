@@ -69,6 +69,8 @@ export function bacaRujukan() {
       ...kata.map((k) => k.teks),
       ...potongan.filter((p) => p.peran !== 'inti' || p.jenis !== 'fiil').map((p) => p.teks),
       ...[...kosakata.values()].map((k) => k.ar),
+      // Ta' sukun di akhir fi'il, misalnya تَبَّتْ. Di data ia menyatu dengan fi'ilnya, jadi tidak punya potongan sendiri.
+      'تْ',
     ]),
     arti: bacaJson('data/arti/arti-ayat.json').ayat,
     bentuk: bacaJson('data/materi/bentuk.json'),
@@ -116,6 +118,35 @@ const ISIM = {
   },
 };
 
+const potonganLema = (k, r, lema) => inti(r.potongan.get(k.lokasi)).some((p) => p.jenis === 'huruf' && p.lema === lema);
+/** قَدْ atau سَوْفَ, yang membuat kata sesudahnya pasti fi'il. */
+const penandaFiil = (k, r) => potonganLema(k, r, 'قَد') || potonganLema(k, r, 'سَوْف');
+
+/**
+ * Tanda fi'il yang terlihat di kata itu sendiri: سَـ yang berarti akan, atau ta' sukun di akhirnya. null kalau
+ * tandanya cuma ada di kata sebelumnya, atau ta'-nya tidak lagi sukun di akhir kata.
+ */
+function bertandaFiil(k, r) {
+  const potongan = r.potongan.get(k.lokasi);
+  const fiil = inti(potongan).filter((p) => p.jenis === 'fiil');
+  if (!fiil.length) return penandaFiil(k, r) ? null : false;
+  if (potongan.some((p) => p.peran === 'awalan' && p.kelas === 'FUT')) return true;
+  if (/waktu=madhi;.*orang=3;jins=pr;jumlah=satu/.test(fiil[0].bentuk)) return /ت\u0652$/u.test(k.teks) ? true : null;
+  const [surah, ayat, nomor] = k.lokasi.split(':');
+  const sebelum = r.kata.get(`${surah}:${ayat}:${nomor - 1}`);
+  return sebelum && penandaFiil(sebelum, r) ? null : false;
+}
+
+/** Syarat yang tandanya boleh berada di kata sebelumnya, jadi pilihannya boleh dua kata: قَدْ أَفْلَحَ. */
+const FRASA = {
+  'fiil=tanda': ([a, b], r) => (penandaFiil(a, r) && b.jenis === 'fiil' ? true : gabung([a, b].map((k) => bertandaFiil(k, r)))),
+};
+const gabung = (hasil) => (hasil.includes(true) ? true : hasil.includes(null) ? null : false);
+export const bolehFrasa = (syarat) => Object.hasOwn(FRASA, syarat);
+
+/** Seperti `penuhi`, untuk pilihan yang berisi satu atau dua kata. */
+export const penuhiPilihan = (syarat, kata, r) => (kata.length === 1 ? penuhi(syarat, kata[0], r) : FRASA[syarat](kata, r));
+
 /**
  * Apakah satu kata memenuhi syarat soal? true, false, atau null kalau datanya
  * tidak cukup jelas. Kata yang null tidak boleh dipakai di soal itu.
@@ -128,6 +159,7 @@ export function penuhi(syarat, k, r) {
     return hasil.includes(false) ? false : hasil.includes(null) ? null : true;
   }
   const { kelas } = r;
+  if (syarat === 'fiil=tanda') return bertandaFiil(k, r);
   if (syarat === 'al') {
     if (kelas.get(k.lokasi).includes('DET')) return true;
     // ٱللَّه, ٱلَّذِينَ, dan sejenisnya: tampak berawalan ال, tetapi sumber tidak menandainya.

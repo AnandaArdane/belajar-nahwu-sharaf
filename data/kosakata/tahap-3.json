@@ -1,0 +1,58 @@
+{
+  "format": 1,
+  "tahap": 3,
+  "kata": [
+    {"id": "abudu", "ar": "أَعْبُدُ", "pelajaran": "3.1", "arti": [
+      {"arti": "menyembah", "lokasi": "109:2:2", "kutipan": "Aku tidak akan menyembah"}
+    ]},
+    {"id": "iqra", "ar": "ٱقْرَأْ", "pelajaran": "3.1", "arti": [
+      {"arti": "bacalah", "lokasi": "96:1:1", "kutipan": "Bacalah dengan"}
+    ]},
+    {"id": "qul", "ar": "قُلْ", "pelajaran": "3.1", "arti": [
+      {"arti": "katakanlah", "lokasi": "112:1:1", "kutipan": "Katakanlah"}
+    ]},
+    {"id": "jaa", "ar": "جَآءَ", "pelajaran": "3.1", "arti": [
+      {"arti": "datang", "lokasi": "110:1:2", "kutipan": "telah datang pertolongan Allah"}
+    ]},
+    {"id": "qad", "ar": "قَدْ", "pelajaran": "3.2", "arti": [
+      {"arti": "sungguh", "lokasi": "39:50:1", "kutipan": "Sungguh orang-orang yang sebelum mereka"},
+      {"arti": "sesungguhnya", "lokasi": "91:9:1", "kutipan": "sesungguhnya beruntunglah"}
+    ]},
+    {"id": "sawfa", "ar": "سَوْفَ", "pelajaran": "3.2", "arti": [
+      {"arti": "kelak", "lokasi": "102:3:2", "kutipan": "kelak kamu akan mengetahui"}
+    ]},
+    {"id": "aflaha", "ar": "أَفْلَحَ", "pelajaran": "3.2", "arti": [
+      {"arti": "beruntung", "lokasi": "91:9:2", "kutipan": "beruntunglah orang yang menyucikan jiwa itu"}
+    ]},
+    {"id": "tabbat", "ar": "تَبَّتْ", "pelajaran": "3.2", "arti": [
+      {"arti": "binasa", "lokasi": "111:1:1", "kutipan": "Binasalah kedua tangan Abu Lahab"}
+    ]},
+    {"id": "dakhala", "ar": "دَخَلَ", "pelajaran": "3.3", "arti": [
+      {"arti": "masuk", "lokasi": "3:37:11", "kutipan": "masuk untuk menemui Maryam"}
+    ]},
+    {"id": "amanu", "ar": "ءَامَنُوا۟", "pelajaran": "3.3", "arti": [
+      {"arti": "beriman", "lokasi": "103:3:3", "kutipan": "orang-orang yang beriman"}
+    ]},
+    {"id": "amilu", "ar": "عَمِلُوا۟", "pelajaran": "3.3", "arti": [
+      {"arti": "mengerjakan", "lokasi": "103:3:4", "kutipan": "mengerjakan amal saleh"}
+    ]},
+    {"id": "tsaqulat", "ar": "ثَقُلَتْ", "pelajaran": "3.3", "arti": [
+      {"arti": "berat", "lokasi": "101:6:3", "kutipan": "orang-orang yang berat timbangan"}
+    ]},
+    {"id": "alima", "ar": "عَلِمَ", "pelajaran": "3.4", "arti": [
+      {"arti": "mengetahui", "lokasi": "2:60:15", "kutipan": "telah mengetahui tempat minumnya"}
+    ]},
+    {"id": "anamta", "ar": "أَنْعَمْتَ", "pelajaran": "3.4", "arti": [
+      {"arti": "Engkau anugerahkan nikmat", "lokasi": "1:7:3", "kutipan": "telah Engkau anugerahkan nikmat kepada mereka"}
+    ]},
+    {"id": "faala", "ar": "فَعَلَ", "pelajaran": "3.5", "arti": [
+      {"arti": "berbuat", "lokasi": "2:234:18", "kutipan": "membiarkan mereka berbuat"}
+    ]},
+    {"id": "akala", "ar": "أَكَلَ", "pelajaran": "3.5", "arti": [
+      {"arti": "memakan", "lokasi": "20:121:1", "kutipan": "keduanya memakan dari buah pohon itu"}
+    ]},
+    {"id": "balagha", "ar": "بَلَغَ", "pelajaran": "3.5", "arti": [
+      {"arti": "sampai", "lokasi": "18:61:2", "kutipan": "mereka sampai ke pertemuan dua buah laut itu"}
+    ]}
+  ]
+}

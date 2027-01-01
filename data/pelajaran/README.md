@@ -24,7 +24,7 @@ npm run periksa
 npm test
 ```
 
-Pelajaran Tahap 1 dan 2 yang menjadi satu sesi sendiri juga dimainkan dari awal sampai selesai oleh `flutter test test/pelajaran_test.dart`, di layar biasa dan layar kecil.
+Pelajaran Tahap 1 sampai 3 yang menjadi satu sesi sendiri juga dimainkan dari awal sampai selesai oleh `flutter test test/pelajaran_test.dart`, di layar biasa dan layar kecil.
 
 Berkas ditolak kalau:
 
@@ -142,7 +142,7 @@ Jenis coba baru didaftarkan di `COBA` di `alat/pelajaran/teori.mjs` dan `_jenis`
 | `pilih-kata` | Pilihannya kata dari ayat | Benar: `benar`, lalu `alasan` soal. Keliru: `alasan` pilihan itu atau `salah`, lalu `benar` |
 | `pilih-arti` | `kata` adalah id kosakata, pilihannya arti | Benar: `benar`, lalu `alasan` soal. Keliru: `benar`, lalu `alasan` pilihan itu atau `salah` |
 
-Kunci `pilih-kata` berasal dari `syarat`, yang dihitung dari tabel kata, atau dari `rujukan` kalau dipilih sendiri. Pelajaran yang `kunci`-nya `Otomatis` di kurikulum wajib memakai `syarat`. Dengan `rujukan`, pilihannya boleh gabungan dua kata, misalnya benda dan sifatnya di 2.12.
+Kunci `pilih-kata` berasal dari `syarat`, yang dihitung dari tabel kata, atau dari `rujukan` kalau dipilih sendiri. Pelajaran yang `kunci`-nya `Otomatis` di kurikulum wajib memakai `syarat`. Dengan `rujukan`, pilihannya boleh gabungan dua kata, misalnya benda dan sifatnya di 2.12. Dengan `syarat`, gabungan dua kata hanya boleh untuk `fiil=tanda`, karena tandanya bisa berada di kata sebelumnya, misalnya قَدْ أَفْلَحَ di 3.2.
 
 Pilihan arti ditulis sebagai id kosakata. Gabungan kata ditulis `{ "teks": "dari Allah", "dari": ["min", "allah"] }`. Pengecoh khusus ditulis dengan `alasan`-nya sendiri.
 
@@ -177,7 +177,7 @@ Ulangan harian memakai soal dari pelajaran dan kosakata. “Tandai” menyimpan 
 
 ### Menambah yang baru
 
-- **Syarat:** tambahkan di `syarat.json`, misalnya `"jins=pr"`. Nilainya mengikuti kolom `bentuk` di [`data/olahan`](../olahan/README.md). `berarti` dipakai kalau semua kata yang memenuhinya harus berjenis itu, dan menentukan warnanya di latihan `buru`. Syarat `jenis=` juga punya `padanan`, misalnya “kata benda”, untuk latihan `pilah`. `bentuk` menggabungkan beberapa nilai untuk pelaku fi'il, misalnya `mudhari=kami`. `sebutan` boleh diisi kalau namanya berbeda di tengah kalimat, misalnya “ال” untuk “Tanda ال”. Syarat `isim=` dipakai di Tahap 2: `isim=muannats`, `isim=mutsanna`, dan `isim=jamak` menggabungkan kolom `bentuk`, sedangkan `isim=dhamir`, `isim=milik`, dan `isim=isyarah` dihitung dari potongan katanya di `alat/pelajaran/rujukan.mjs`. Jenis kata (`jins`) di sumber kadang mengikuti pemakaian di satu ayat, misalnya قَلْبٌ di 50:37:8 tercatat perempuan, jadi kunci muannats tetap dibaca satu per satu.
+- **Syarat:** tambahkan di `syarat.json`, misalnya `"jins=pr"`. Nilainya mengikuti kolom `bentuk` di [`data/olahan`](../olahan/README.md). `berarti` dipakai kalau semua kata yang memenuhinya harus berjenis itu, dan menentukan warnanya di latihan `buru`. Syarat `jenis=` juga punya `padanan`, misalnya “kata benda”, untuk latihan `pilah`. `bentuk` menggabungkan beberapa nilai untuk pelaku fi'il, misalnya `mudhari=kami`. `sebutan` boleh diisi kalau namanya berbeda di tengah kalimat, misalnya “ال” untuk “Tanda ال”. Syarat `isim=` dipakai di Tahap 2: `isim=muannats`, `isim=mutsanna`, dan `isim=jamak` menggabungkan kolom `bentuk`, sedangkan `isim=dhamir`, `isim=milik`, dan `isim=isyarah` dihitung dari potongan katanya di `alat/pelajaran/rujukan.mjs`. Syarat `fiil=tanda` di 3.2 juga dihitung di sana: سَـ, ta' sukun di akhir, atau قَدْ dan سَوْفَ di kata sebelumnya. Jenis kata (`jins`) di sumber kadang mengikuti pemakaian di satu ayat, misalnya قَلْبٌ di 50:37:8 tercatat perempuan, jadi kunci muannats tetap dibaca satu per satu.
 - **Istilah:** tambahkan di `istilah.json`. Tanpa `arti` dan `contoh`, istilahnya hanya dipakai untuk mencegahnya muncul terlalu awal. `umum` untuk kata yang juga punya arti sehari-hari, misalnya “huruf”. Kata seperti ini tidak wajib ditautkan. `dikenalkan` untuk istilah yang di pelajarannya baru dikenalkan sekilas, misalnya “tanwin” di 1.2. Contoh tanpa `label` tampil katanya saja.
 - **Jenis latihan:** daftarkan di `LATIHAN` di `alat/pelajaran/soal.mjs`, bersama layarnya di aplikasi. Kalau jenisnya bertanya tentang kata di ayat, daftarkan juga di `DITANYA`. Lihat [kerangka latihan](../../docs/kerangka-latihan.md).
 

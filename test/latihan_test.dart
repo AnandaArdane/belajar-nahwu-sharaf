@@ -270,11 +270,11 @@ void main() {
             selesai: (_) => selesai = true,
           );
           for (final Json soal in json['latihan'][i]['soal']) {
-            final kata = {
-              for (final a in soal['ayat'])
-                for (final (n, k) in (a['kata'] as List).indexed)
-                  '${a['lokasi']}:${n + 1}': k as String,
-            };
+            // Umpannya satu per kata dan urut, juga kalau ayatnya dipotong.
+            final kata = Map<String, String>.fromIterables(
+              (soal['umpan'] as Json).keys,
+              [for (final a in soal['ayat']) ...List<String>.from(a['kata'])],
+            );
             for (final lokasi in soal['jawab']) {
               final petunjuk = tester.getRect(find.byType(PanelPetunjuk));
               expect(petunjuk.bottom, 568);

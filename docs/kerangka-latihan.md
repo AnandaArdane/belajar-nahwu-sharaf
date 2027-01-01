@@ -71,7 +71,7 @@ Jenis yang belum terdaftar ditolak saat berkasnya dibaca.
 - Awalan dan akhirannya dipecah dari katanya dengan huruf akar, jadi tidak ditulis di berkas. Kotak awalan kosong untuk madhi, karena bentuknya langsung diawali akarnya.
 - Pemeriksa hanya menerima fi'il dari ayat yang berdiri sendiri: huruf akarnya tampak berurutan, tanpa huruf atau kata ganti objek yang menempel, bukan majhul, dan mudhari'-nya bukan nashab atau jazm. Keempat pilihannya seakar, sewaktu, dan sewazan.
 - Pilihan yang tulisannya juga bisa berarti pelaku yang ditanyakan ditolak, misalnya تَعْبُدُ untuk "dia perempuan".
-- Belum ada pelajaran yang memakainya. Soalnya ditulis di isi 3.3 sampai 3.8 (C6 dan C7). Contohnya `test/data/latihan/tashrif-desain.json`.
+- Dipakai sejak 3.4. Pelajaran 3.3 baru mengenal tiga pelaku, sedangkan satu soal butuh empat bentuk, jadi latihannya berburu akhiran. Contohnya `test/data/latihan/tashrif-desain.json`.
 
 ## Detektif akar
 
