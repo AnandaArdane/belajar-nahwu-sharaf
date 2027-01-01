@@ -1,0 +1,542 @@
+{
+  "format": 1,
+  "id": "5.2",
+  "judul": "Mu'rab dan mabni",
+  "gambaran": "Ada kata yang akhirnya bisa berganti, ada yang selalu tetap. Yang tetap tidak perlu dicari sebabnya.",
+  "poin": ["Kata yang akhirnya berganti", "Kata yang akhirnya tetap", "Cara membedakannya"],
+  "warna": "netral",
+  "kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ", "bagian": ["ٱلَّذِي", "نَ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Mu'rab",
+          "kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ", "bagian": ["ٱللَّ", "هُ"], "tandai": [1]},
+          "arti": "Kata yang akhirnya bisa berubah.",
+          "isi": "Bisa Allahu, Allaha, atau Allahi."
+        },
+        {
+          "nama": "Mabni",
+          "kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"},
+          "arti": "Kata yang akhirnya selalu sama.",
+          "isi": "Di kalimat apa pun, kata ini tetap berakhir -na."
+        }
+      ],
+      "catatan": "Karena kalau kata itu {mabni|mabni}, kamu tidak perlu mencari kenapa akhirnya begitu."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Yang mabni",
+          "baris": [
+            {"teks": "Semua huruf", "ket": "Di, dari, tidak", "kata": {"lokasi": "2:30:7", "teks": "فِى"}},
+            {
+              "teks": "Madhi dan amr",
+              "ket": "Menciptakan, bacalah",
+              "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}
+            },
+            {
+              "teks": "Kata ganti",
+              "ket": "Juga hampir semua kata tunjuk dan “yang”",
+              "kata": {"lokasi": "112:1:2", "teks": "هُوَ"}
+            }
+          ]
+        },
+        {
+          "judul": "Yang mu'rab",
+          "baris": [
+            {
+              "teks": "Kebanyakan isim dan mudhari'",
+              "ket": "Manusia, kami menyembah",
+              "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"}
+            }
+          ]
+        }
+      ],
+      "awas": "akhir {madhi|madhi} memang berbeda-beda, seperti خَلَقَ dan خَلَقْنَا. Itu karena pelakunya, bukan karena pengaruh kata lain."
+    },
+    "dalam": {
+      "judul": "Kenapa dinamai begitu?",
+      "isi": "{mabni|Mabni} artinya dibangun. Seperti tembok, ia tetap di tempatnya.",
+      "baris": [
+        {
+          "teks": "Isim: asalnya mu'rab",
+          "ket": "Yang mabni sedikit, jadi dihafal",
+          "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"}
+        },
+        {
+          "teks": "Fi'il: madhi dan amr mabni",
+          "ket": "Mudhari' yang mu'rab",
+          "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}
+        },
+        {
+          "teks": "Huruf: semuanya mabni",
+          "ket": "Tidak pernah berubah",
+          "kata": {"lokasi": "2:30:7", "teks": "فِى"}
+        },
+        {"teks": "Beda istilah ulama", "ket": "Amr: “majzum” di Kufah, “mabni” di Bashrah"}
+      ],
+      "rujukan": "an-Nahw al-Wadhih, bab mu'rab dan mabni"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Ada orang yang ganti baju sesuai acara, ada yang pakai kaus yang sama ke mana-mana. {murab|Mu'rab} itu yang ganti baju. {mabni|Mabni} itu yang kausnya sama terus.",
+          "Jadi sebelum bertanya “kenapa akhirnya begini?”, tanya dulu: “kata ini tipe yang mana?”"
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Yang berubah dan yang tetap",
+        "isi": [
+          "Tidak semua kata berganti bunyi akhir. Kata yang bisa berganti disebut {murab|mu'rab}. Kata yang selalu tetap disebut {mabni|mabni}.",
+          "Kata {mabni|mabni} tetap punya tugas di kalimat. Cuma bunyinya saja yang tidak menunjukkan tugas itu."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Daftar pembagiannya",
+        "isi": "Jenis kata yang {mabni|mabni} lebih gampang didaftar, jadi hafalkan bagian pertama. Bagian kedua adalah yang {murab|mu'rab}.",
+        "grup": [
+          {
+            "nama": "Mabni: akhirnya tetap",
+            "baris": [
+              {
+                "nama": "Semua huruf",
+                "arti": "Dari",
+                "kata": {"lokasi": "96:2:3", "teks": "مِنْ"},
+                "baca": "min"
+              },
+              {
+                "nama": "Fi'il madhi",
+                "arti": "Menciptakan",
+                "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"},
+                "baca": "khalaqa"
+              },
+              {
+                "nama": "Fi'il amr",
+                "arti": "Bacalah",
+                "kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ"},
+                "baca": "iqra'"
+              },
+              {
+                "nama": "Kata ganti",
+                "arti": "Dia",
+                "kata": {"lokasi": "112:1:2", "teks": "هُوَ"},
+                "baca": "huwa"
+              },
+              {
+                "nama": "Kebanyakan kata tunjuk",
+                "arti": "Itu",
+                "kata": {"lokasi": "2:2:1", "teks": "ذَٰلِكَ"},
+                "baca": "dzaalika"
+              },
+              {
+                "nama": "Kebanyakan kata “yang”",
+                "arti": "Orang-orang yang",
+                "kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"},
+                "baca": "alladziina"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Daftar pembagiannya",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Mu'rab: akhirnya berganti",
+            "baris": [
+              {
+                "nama": "Kebanyakan isim",
+                "arti": "Manusia",
+                "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"},
+                "baca": "al-insaana"
+              },
+              {
+                "nama": "Kebanyakan mudhari'",
+                "arti": "Kami menyembah",
+                "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"},
+                "baca": "na'budu"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara mengetesnya",
+        "isi": "Cari kata yang sama di tempat lain.",
+        "baris": [
+          {
+            "teks": "Bandingkan dua tempat",
+            "ket": "“Yang” di al-Fatihah dan di al-Ma'un",
+            "kata": [{"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"}, {"lokasi": "107:5:1", "teks": "ٱلَّذِينَ"}]
+          },
+          {
+            "teks": "Akhirnya sama?",
+            "ket": "Sama-sama -na. Berarti mabni",
+            "kata": [{"lokasi": "1:7:2", "teks": "ٱلَّذِينَ", "bagian": ["ٱلَّذِي", "نَ"], "tandai": [1]}]
+          },
+          {
+            "teks": "Akhirnya berbeda?",
+            "ket": "Allahu, Allahi. Berarti mu'rab",
+            "kata": [{"lokasi": "112:2:1", "teks": "ٱللَّهُ"}, {"lokasi": "110:1:4", "teks": "ٱللَّهِ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Kafirun ayat 3",
+        "isi": "Mana yang akhirnya bisa berganti?",
+        "ayat": {"lokasi": "109:3", "teks": "وَلَآ أَنتُمْ عَـٰبِدُونَ مَآ أَعْبُدُ"},
+        "baris": [
+          {
+            "arti": "dan tidak. Huruf, mabni",
+            "baca": "wa laa",
+            "kata": {"lokasi": "109:3:1", "teks": "وَلَآ"}
+          },
+          {
+            "arti": "kalian. Kata ganti, mabni",
+            "baca": "antum",
+            "kata": {"lokasi": "109:3:2", "teks": "أَنتُمْ"}
+          },
+          {
+            "arti": "penyembah. Isim biasa, mu'rab",
+            "baca": "'aabiduuna",
+            "kata": {"lokasi": "109:3:3", "teks": "عَـٰبِدُونَ"}
+          },
+          {"arti": "apa yang. Mabni", "baca": "maa", "kata": {"lokasi": "109:3:4", "teks": "مَآ"}},
+          {
+            "arti": "aku sembah. Mudhari', mu'rab",
+            "baca": "a'budu",
+            "kata": {"lokasi": "109:3:5", "teks": "أَعْبُدُ"}
+          }
+        ],
+        "penutup": "Dari lima tulisan, cuma dua yang perlu ditanya “kenapa akhirnya begitu?”"
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "{madhi|Madhi} {murab|mu'rab} karena akhirnya berbeda-beda",
+            "benar": "Yang mengubahnya pelaku, bukan kata lain. Jadi tetap {mabni|mabni}."
+          },
+          {
+            "salah": "Semua {mudhari|mudhari'} {murab|mu'rab}",
+            "benar": "Ada dua pengecualian: kalau bersambung nun para perempuan atau nun penguat. Pelajaran 7.5."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari yang tetap",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata yang mabni.",
+          "ajak": "Cari kata yang akhirnya selalu sama.",
+          "ubin": [
+            {"kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"}},
+            {"kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"}},
+            {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}},
+            {"kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ"}},
+            {"kata": {"lokasi": "2:30:7", "teks": "فِى"}},
+            {"kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Akhir kata itu bisa berganti di kalimat lain.",
+          "nama": "Mabni",
+          "isi": "Benar. Akhirnya selalu sama di kalimat mana pun."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang mu'rab.",
+          "ajak": "Cari isim biasa.",
+          "ubin": [
+            {"kata": {"lokasi": "112:1:2", "teks": "هُوَ"}},
+            {"kata": {"lokasi": "106:3:3", "teks": "هَـٰذَا"}},
+            {"kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ"}},
+            {"kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"}}
+          ],
+          "benar": [3],
+          "salah": "Belum. Akhir kata itu selalu sama.",
+          "nama": "Mu'rab",
+          "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"},
+          "isi": "Benar. Kata ini bisa dibaca al-insaanu, al-insaana, atau al-insaani."
+        },
+        {
+          "minta": "هُوَ, dia, termasuk apa?",
+          "ajak": "Ingat daftar yang tetap.",
+          "ubin": [{"teks": "mu'rab"}, {"teks": "mabni"}],
+          "benar": [1],
+          "salah": "Belum. Ingat, dia selalu dibaca huwa.",
+          "nama": "Mabni",
+          "kata": {"lokasi": "112:1:2", "teks": "هُوَ"},
+          "isi": "Benar. Semua kata ganti mabni."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Ada kata yang akhirnya selalu sama",
+      "isi": "Kata “yang” ini dibaca alladziina di al-Fatihah, dan di ayat lain juga begitu. Kata yang akhirnya tetap disebut {mabni|mabni}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "di al-Fatihah",
+            "kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ", "bagian": ["ٱلَّذِي", "نَ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "di al-Ma'un",
+            "kata": {"lokasi": "107:5:1", "teks": "ٱلَّذِينَ", "bagian": ["ٱلَّذِي", "نَ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Ada kata yang akhirnya berganti",
+      "isi": "Kata manusia bisa berakhir u, a, atau i. Kata seperti ini disebut {murab|mu'rab}. Kebanyakan {isim|isim} dan {mudhari|mudhari'} begitu.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "akhirnya u",
+            "kata": {"lokasi": "99:3:2", "teks": "ٱلْإِنسَـٰنُ", "bagian": ["ٱلْإِنسَـٰ", "نُ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "akhirnya a",
+            "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْإِنسَـٰ", "نَ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "akhirnya i",
+            "kata": {"lokasi": "76:1:4", "teks": "ٱلْإِنسَـٰنِ", "bagian": ["ٱلْإِنسَـٰ", "نِ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Hafalkan yang mabni",
+      "isi": "Yang {mabni|mabni} lebih gampang didaftar: semua huruf, {madhi|madhi}, {amr|amr}, kata ganti, serta kebanyakan kata tunjuk dan kata “yang”.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "huruf: dari", "kata": {"lokasi": "96:2:3", "teks": "مِنْ", "dari": []}},
+          {"label": "madhi: menciptakan", "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ", "dari": []}},
+          {"label": "kata ganti: dia", "kata": {"lokasi": "112:1:2", "teks": "هُوَ", "dari": []}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang mabni?",
+    "rujukan": "an-Nahw al-Wadhih, https://shamela.ws/book/10018/88 (huruf, madhi, amr), /108 (mudhari'), dan /597 (isim yang mabni)",
+    "benar": "Kata {kunci} mabni.",
+    "salah": "Kata {pilihan} mu'rab, akhirnya bisa berganti.",
+    "lulus": "Kamu bisa membedakan kata yang tetap dan yang berganti. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "alasan": "Ini isim biasa, jadi mu'rab."},
+          {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"},
+          {"lokasi": "114:1:4", "teks": "ٱلنَّاسِ", "alasan": "Ini isim biasa, jadi mu'rab."},
+          {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "alasan": "Ini mudhari', jadi mu'rab."}
+        ],
+        "jawab": 1,
+        "alasan": "Ini kata “yang”."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "96:2:1", "teks": "خَلَقَ"},
+          {"lokasi": "109:2:2", "teks": "أَعْبُدُ", "alasan": "Ini mudhari', jadi mu'rab."},
+          {"lokasi": "106:3:2", "teks": "رَبَّ", "alasan": "Ini isim biasa, jadi mu'rab."},
+          {"lokasi": "106:1:2", "teks": "قُرَيْشٍ", "alasan": "Ini isim, jadi mu'rab."}
+        ],
+        "jawab": 0,
+        "alasan": "Ini fi'il madhi."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "alasan": "Ini isim biasa, jadi mu'rab."},
+          {"lokasi": "110:1:3", "teks": "نَصْرُ", "alasan": "Ini isim biasa, jadi mu'rab."},
+          {"lokasi": "106:3:3", "teks": "هَـٰذَا"},
+          {"lokasi": "107:1:3", "teks": "يُكَذِّبُ", "alasan": "Ini mudhari', jadi mu'rab."}
+        ],
+        "jawab": 2,
+        "alasan": "Ini kata tunjuk."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "96:2:4", "teks": "عَلَقٍ", "alasan": "Ini isim biasa, jadi mu'rab."},
+          {"lokasi": "100:9:2", "teks": "يَعْلَمُ", "alasan": "Ini mudhari', jadi mu'rab."},
+          {"lokasi": "1:4:2", "teks": "يَوْمِ", "alasan": "Ini isim biasa, jadi mu'rab."},
+          {"lokasi": "96:2:3", "teks": "مِنْ"}
+        ],
+        "jawab": 3,
+        "alasan": "Ini huruf."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "112:2:1", "teks": "ٱللَّهُ", "alasan": "Nama Allah mu'rab: Allahu, Allaha, Allahi."},
+          {"lokasi": "112:1:2", "teks": "هُوَ"},
+          {"lokasi": "112:1:4", "teks": "أَحَدٌ", "alasan": "Ini isim biasa, jadi mu'rab."},
+          {"lokasi": "103:2:4", "teks": "خُسْرٍ", "alasan": "Ini isim biasa, jadi mu'rab."}
+        ],
+        "jawab": 1,
+        "alasan": "Ini kata ganti."
+      },
+      {
+        "id": "cek-6",
+        "pilihan": [
+          {"lokasi": "114:1:1", "teks": "قُلْ"},
+          {"lokasi": "114:1:2", "teks": "أَعُوذُ", "alasan": "Ini mudhari', jadi mu'rab."},
+          {"lokasi": "113:1:4", "teks": "ٱلْفَلَقِ", "alasan": "Ini isim biasa, jadi mu'rab."},
+          {"lokasi": "107:2:4", "teks": "ٱلْيَتِيمَ", "alasan": "Ini isim biasa, jadi mu'rab."}
+        ],
+        "jawab": 0,
+        "alasan": "Ini fi'il amr."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Yang tetap dan yang berganti",
+    "baris": [
+      {"kata": {"lokasi": "96:2:3", "teks": "مِنْ", "dari": []}, "teks": "Semua huruf: mabni"},
+      {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ", "dari": []}, "teks": "Madhi dan amr: mabni"},
+      {"kata": {"lokasi": "112:1:2", "teks": "هُوَ", "dari": []}, "teks": "Kata ganti: mabni"},
+      {
+        "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْإِنسَـٰ", "نَ"], "tandai": [1], "dari": []},
+        "teks": "Kebanyakan isim: mu'rab"
+      }
+    ],
+    "isi": "Kalau katanya {mabni|mabni}, tidak perlu bertanya kenapa akhirnya begitu. Kalau {murab|mu'rab}, cari sebabnya.",
+    "selain": {"kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}, "teks": "Mudhari' juga mu'rab, hampir semuanya."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["audzu", "falaq", "syarr", "alladzina", "khalaqa"],
+          "kata": ["khalaqa", "audzu", "alladzina", "syarr", "falaq"],
+          "ingat": {
+            "audzu": "Kata kedua di al-Falaq dan an-Nas. Ini mudhari'.",
+            "falaq": "Nama surah al-Falaq diambil dari kata ini.",
+            "syarr": "Ada di al-Falaq ayat 2, yang kita minta dijauhkan.",
+            "alladzina": "Ada di al-Fatihah ayat 7. Mabni, selalu berakhiran -na.",
+            "khalaqa": "Ada di al-'Alaq ayat 2. Madhi, jadi mabni."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru isim yang mabni",
+      "syarat": ["isim=mabni"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "107:2", "kata": ["فَذَٰلِكَ", "ٱلَّذِى", "يَدُعُّ", "ٱلْيَتِيمَ"]}],
+          "petunjuk": "Ketuk isim yang akhirnya selalu tetap. Ada dua.",
+          "jawab": ["107:2:1", "107:2:2"],
+          "umpan": {
+            "107:2:1": "Benar, ini kata tunjuk. Artinya maka itulah.",
+            "107:2:2": "Benar, ini kata “yang”. Akhirnya selalu tetap.",
+            "107:2:3": "Kata ini berarti menghardik. Itu fi'il mudhari'.",
+            "107:2:4": "Kata ini berarti anak yatim. Itu isim biasa, jadi mu'rab."
+          },
+          "alasan": "Kata tunjuk dan kata “yang” harus dihafal, karena akhirnya tidak menunjukkan tugasnya.",
+          "arti": {"ayat": "107:2", "teks": "Itulah orang yang menghardik anak yatim,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "109:4", "kata": ["وَلَآ", "أَنَا۠", "عَابِدٌ", "مَّا", "عَبَدتُّمْ"]}],
+          "petunjuk": "Ketuk isim yang akhirnya selalu tetap. Ada dua.",
+          "jawab": ["109:4:2", "109:4:4"],
+          "umpan": {
+            "109:4:1": "Kata ini berarti dan tidak. Ini juga mabni, tetapi huruf, bukan isim.",
+            "109:4:2": "Benar, ini kata ganti. Artinya aku.",
+            "109:4:3": "Kata ini berarti penyembah. Itu isim biasa, jadi mu'rab.",
+            "109:4:4": "Benar, di sini artinya apa yang.",
+            "109:4:5": "Kata ini berarti kamu sembah. Ini juga mabni, tetapi fi'il madhi, bukan isim."
+          },
+          "alasan": "Semua huruf dan madhi juga mabni. Di ayat ini cuma “penyembah” yang mu'rab.",
+          "arti": {"ayat": "109:4", "teks": "Dan aku tidak pernah menjadi penyembah apa yang kamu sembah,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "80:42", "kata": ["أُو۟لَـٰٓئِكَ", "هُمُ", "ٱلْكَفَرَةُ", "ٱلْفَجَرَةُ"]}],
+          "petunjuk": "Ketuk isim yang akhirnya selalu tetap. Ada dua.",
+          "jawab": ["80:42:1", "80:42:2"],
+          "umpan": {
+            "80:42:1": "Benar, ini kata tunjuk. Artinya mereka itu.",
+            "80:42:2": "Benar, ini kata ganti. Artinya mereka.",
+            "80:42:3": "Kata ini berarti orang-orang kafir. Itu isim ber-ال, jadi mu'rab.",
+            "80:42:4": "Kata ini berarti yang durhaka. Itu isim ber-ال, jadi mu'rab."
+          },
+          "alasan": "Dua kata terakhir berakhir dhammah. Di kalimat lain akhirnya bisa berganti.",
+          "arti": {"ayat": "80:42", "teks": "Mereka itulah orang-orang kafir lagi durhaka."}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "113:1", "kata": ["قُلْ", "أَعُوذُ", "بِرَبِّ", "ٱلْفَلَقِ"]},
+        {"lokasi": "113:2", "kata": ["مِن", "شَرِّ", "مَا", "خَلَقَ"]},
+        {"lokasi": "103:3:1-3", "kata": ["إِلَّا", "ٱلَّذِينَ", "ءَامَنُوا۟"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "113:1:2",
+          "pilihan": [
+            {"teks": "Aku menyembah", "dari": ["abudu"]},
+            {"teks": "Aku berlindung", "dari": ["audzu"], "kutipan": "Aku berlindung"},
+            {"teks": "Aku mengetahui", "dari": ["ana", "alima"]},
+            {"teks": "Aku masuk", "dari": ["ana", "dakhala"]}
+          ],
+          "jawab": 1,
+          "alasan": "Diawali hamzah, jadi pelakunya aku. Ini mudhari', mu'rab."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "113:1:4",
+          "pilihan": ["falaq", "nas", "sama", "qiyamah"],
+          "jawab": 0,
+          "alasan": "Tuhan yang menguasai apa? Akhirnya kasrah."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "113:2:2",
+          "pilihan": ["khawf", "fitnah", "syarr", "maghdhub"],
+          "jawab": 2,
+          "alasan": "Sesudah kata dari, akhirnya kasrah."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "103:3:2",
+          "pilihan": ["alladzi", "ulaika", "hum", "alladzina"],
+          "jawab": 3,
+          "alasan": "Akhirnya selalu -na, karena mabni."
+        }
+      ]
+    }
+  ]
+}

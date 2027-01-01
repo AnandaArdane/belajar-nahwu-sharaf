@@ -57,6 +57,10 @@ Arti yang diganti atau dirujuk ke ayat lain, karena terjemahan ayat contohnya be
 
 `tahap-4.json` berisi kata di pelajaran 4.1 sampai 4.11 yang belum ada di tahap sebelumnya. Huruf yang menempel ditulis dengan tatwil, misalnya كَـ. مَا punya tiga arti, “tidak”, “apa yang”, dan “apa”, jadi yang tampil mengikuti terjemahan ayatnya. ٱلَّذِى dan ٱلَّتِى sama-sama berarti “yang”, jadi keduanya tidak boleh berada dalam satu babak. غَيْر punya tiga arti, “bukan”, “tidak”, dan “kecuali”, menurut terjemahan ayatnya.
 
+## Kata Tahap 5
+
+`tahap-5.json` berisi kata di pelajaran 5.1 sampai 5.3 yang belum ada di tahap sebelumnya. Isim yang akhirnya dibahas di pelajaran ditulis tanpa harakat akhir, misalnya خُسْر, supaya kartunya tidak memberi tahu jawaban i'rabnya. Kata untuk pelajaran berikutnya ditambahkan bersama pelajarannya.
+
 ## Memeriksa
 
 ```

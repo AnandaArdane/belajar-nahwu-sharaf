@@ -751,6 +751,31 @@ test('syarat akar= dan fiil=illat dibaca dari akar katanya', () => {
   assert.match(periksaMateri(tanpaAkar).join('\n'), /akar ع ع ع tidak ada di data/);
 });
 
+test('syarat akhir=, isim=mabni, dan irab= hanya memakai kata yang jelas', () => {
+  const uji = (syarat, hasil, ...lokasi) => {
+    for (const l of lokasi) assert.equal(penuhi(syarat, r.kata.get(l), r), hasil, `${syarat} ${l}`);
+  };
+  // ٱلْمِسْكِينِ, يَوْمِ
+  uji('akhir=kasrah', true, '107:3:5', '1:4:2');
+  // ٱلْإِنسَـٰنَ, dan خَلَقَ yang bukan isim
+  uji('akhir=kasrah', false, '96:2:2', '96:2:1');
+  // رَبُّكَ: akhir isimnya bukan akhir tulisannya
+  uji('akhir=kasrah', null, '93:3:3');
+
+  // أَنَا۠, ٱلَّذِينَ, فَذَٰلِكَ, مَا untuk bertanya
+  uji('isim=mabni', true, '109:4:2', '1:7:2', '107:2:1', '101:2:1');
+  uji('isim=mabni', false, '96:2:2', '96:2:1', '109:3:3');
+  // هَـٰذَانِ dan هَـٰذَٰنِ berubah menurut kalimatnya, أَىُّ mu'rab, رَبُّكَ berisi isim mu'rab dan kata ganti
+  uji('isim=mabni', null, '22:19:1', '20:63:3', '6:19:2', '93:3:3');
+
+  // نَصْرُ isim, نَعْبُدُ mudhari'
+  uji('irab=rafa', true, '110:1:3', '1:5:2');
+  uji('irab=rafa', false, '96:2:2', '112:3:2');
+  uji('irab=jazm', true, '112:3:2');
+  // خَلَقَ dan ٱلَّذِينَ mabni, jadi i'rabnya tidak ditanyakan
+  uji('irab=rafa', null, '96:2:1', '1:7:2');
+});
+
 test('kata yang menyala harus di potongan pertama ayatnya', () => {
   const p = salin(pelajaran['4.11.json']);
   const b = p.latihan.find((l) => l.jenis === 'arti-ayat');

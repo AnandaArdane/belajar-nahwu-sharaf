@@ -90,7 +90,7 @@ Jenis yang belum terdaftar ditolak saat berkasnya dibaca.
 - `alasan` wajib menyebut kata yang menentukan i'rabnya, misalnya fi'il atau huruf jarnya.
 - Kutipan kitab di bawah penjelasannya ditulis sekali di `kaidah` di `syarat.json`, bersama rujukannya.
 - `kedudukan=pelaku` dan `kedudukan=dikenai` adalah sebutan sementara di 5.3, sebelum nama fa'il dan maf'ul bih diajarkan di Tahap 6. Keduanya tidak boleh menjadi pilihan bersama nama aslinya, dan pemeriksa menolaknya.
-- Contohnya di `alat/pelajaran/uji/kenapa.json`. Isi yang sebenarnya ditulis bersama pelajarannya.
+- Contohnya di `alat/pelajaran/uji/kenapa.json`. Isi yang sebenarnya mulai ada di [5.3](../data/pelajaran/5.3.json).
 
 ## Kembar beda
 

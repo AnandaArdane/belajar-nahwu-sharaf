@@ -225,7 +225,7 @@ void main() {
   });
 
   test('istilah tanpa ringkasan ditolak', () {
-    for (final id in ['mabni', 'tidakada']) {
+    for (final id in ['badal', 'tidakada']) {
       expect(() => materi.istilah(id, pelajaran: '2.3'), throwsFormatException);
     }
   });
