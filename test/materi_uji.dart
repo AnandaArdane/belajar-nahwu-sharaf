@@ -26,6 +26,14 @@ Materi materiUji() {
   );
 }
 
+/// Contoh 3.3 berwarna fi'il dan 4.2 berwarna huruf dari `test/data/teori`,
+/// untuk papan yang pelajarannya belum ada. Penjelasan dan cek pahamnya
+/// dipinjam dari contoh lain dengan warna yang sama.
+Pelajaran pelajaranTeori(String warna, Materi materi) => Pelajaran.baca({
+  ...bacaJson('test/data/pelajaran/$warna.json'),
+  ...bacaJson('test/data/teori/$warna.json'),
+}, materi);
+
 /// Isi aplikasi seandainya hanya sesi yang memuat [pelajaran] yang berkasnya
 /// ada, supaya tesnya tidak berubah saat pelajaran lain ditambah.
 Isi hanyaSesi(Isi isi, String pelajaran) => (

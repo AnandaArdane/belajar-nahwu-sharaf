@@ -22,8 +22,6 @@ void main() {
     await muatHuruf();
     isi = await Pemuat(rootBundle).isi();
   });
-  Pelajaran baca(String berkas) =>
-      Pelajaran.baca(bacaJson(berkas), materiUji());
 
   /// Pelajaran beserta letaknya, dari isi aplikasi.
   (Pelajaran, Posisi) dariIsi(String id) {
@@ -31,6 +29,34 @@ void main() {
     final ke = sesi.pelajaran.indexWhere((p) => p.id == id);
     return (sesi.pelajaran[ke], sesi.posisi[ke]);
   }
+
+  /// Contoh berwarna [warna], dengan letaknya menurut jalur belajar.
+  (Pelajaran, Posisi) contoh(
+    String warna, {
+    required int nomor,
+    required ({String id, String judul}) sebelum,
+  }) {
+    final pelajaran = pelajaranTeori(warna, isi.materi);
+    final tahap = isi.jalur.tahap.firstWhere((t) => t.nomor == nomor);
+    return (
+      pelajaran,
+      Posisi(
+        id: pelajaran.id,
+        tahap: nomor,
+        namaTahap: tahap.nama,
+        setahap: [for (var i = 1; i <= tahap.sesi.length; i++) '$nomor.$i'],
+        sebelum: sebelum,
+      ),
+    );
+  }
+
+  (Pelajaran, Posisi) contohFiil() =>
+      contoh('fiil', nomor: 3, sebelum: (id: '3.2', judul: "Tanda fi'il"));
+  (Pelajaran, Posisi) contohHuruf() => contoh(
+    'huruf',
+    nomor: 4,
+    sebelum: (id: '4.1', judul: 'Huruf (partikel)'),
+  );
 
   Future<void> pasang(
     WidgetTester tester,
@@ -86,14 +112,16 @@ void main() {
   }
 
   group('sama dengan desain', () {
-    for (final (id, papan) in [
-      ('2.2', ''),
-      ('2.3', '3'),
-      ('1.1', 'Awal'),
-      ('1.5', 'Panjang'),
+    for (final (nama, papan, ambil) in [
+      ('2.2', '', () => dariIsi('2.2')),
+      ('2.3', '3', () => dariIsi('2.3')),
+      ('1.1', 'Awal', () => dariIsi('1.1')),
+      ('1.5', 'Panjang', () => dariIsi('1.5')),
+      ("fi'il", 'Fiil', contohFiil),
+      ('huruf', 'Huruf', contohHuruf),
     ]) {
-      testWidgets('pelajaran $id', (tester) async {
-        final isi = dariIsi(id);
+      testWidgets('pelajaran $nama', (tester) async {
+        final isi = ambil();
         await pasang(tester, judul(isi));
         await expectLater(
           find.byType(LayarJudul),
@@ -139,8 +167,8 @@ void main() {
   List<(Pelajaran, Posisi)> semua() => [
     for (final s in isi.jalur.sesi)
       for (final (i, p) in s.pelajaran.indexed) (p, s.posisi[i]),
-    for (final warna in ['fiil', 'huruf'])
-      (baca('test/data/pelajaran/$warna.json'), dariIsi('2.2').$2),
+    contohFiil(),
+    contohHuruf(),
   ];
 
   /// Tanpa penanda arah yang ditambahkan `Kalimat`.

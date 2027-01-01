@@ -29,16 +29,16 @@ Satu sesi adalah satu pelajaran atau lebih yang dikerjakan sekali jalan, lalu di
 
 Setiap pelajaran diawali dua halaman: judul besar dengan tombol Masuk, lalu penjelasan singkat dengan tombol Mulai belajar. Setelah itu teori, baru penjelasan pertama. Tombol tutup di keduanya kembali ke Beranda.
 
-- Latar halaman judul kuning untuk pelajaran `netral`, dengan tombol ungu. Pelajaran `isim` memakai latar biru dengan tombol kuning. Dipilih Nan pada 28 Desember 2026, supaya pelajaran yang belum membahas jenis kata tidak tampak seperti layar lain yang ungu.
+- Latar halaman judul kuning untuk pelajaran `netral`, dengan tombol ungu. Pelajaran `isim` memakai latar biru dengan tombol kuning, `fiil` latar jingga dan `huruf` latar hijau dengan tombol ungu. Dipilih Nan pada 28 Desember 2026, supaya pelajaran yang belum membahas jenis kata tidak tampak seperti layar lain yang ungu.
 - Judul berukuran 56 kalau paling panjang 18 huruf, selain itu 46. Kalau kata terpanjangnya tetap tidak muat, misalnya di layar kecil, judulnya mengecil supaya tidak terpotong di tengah kata.
 - `gambaran` dan `poin` berasal dari berkas pelajaran, tahapnya dari `jalur.json`, dan judul pelajaran sebelumnya dari `kurikulum/kurikulum.json`.
 - Kata di kartunya kata pertama di `langkah`, atau `kata` di berkas pelajaran kalau diisi.
 - "Sudah dipelajari" hanya tampil kalau pelajaran sebelumnya sudah lulus dan berkasnya ada.
 - Ruas di atas penjelasan singkat berwarna kuning untuk pelajaran yang sudah lulus, bukan untuk semua yang letaknya lebih awal.
 - Kedua halaman ini tidak masuk hitungan bagian. Penjelasan pertama tetap bagian 1 dari 5.
-- Halaman judul untuk fi'il dan huruf belum digambar di desain, dan belum dipakai pelajaran mana pun. Desainnya perlu dibuat sebelum Tahap 3.
+- Di kartu fi'il dan huruf, katanya selalu di atas panel muda, karena bagian yang ditandai tidak terbaca langsung di atas jingga atau hijau.
 
-`test/judul_pelajaran_test.dart` membandingkan delapan papan desainnya.
+`test/judul_pelajaran_test.dart` membandingkan dua belas papan desainnya.
 
 ## Teori sebelum penjelasan
 
@@ -48,9 +48,10 @@ Empat halaman di setiap pelajaran: Arti, Ciri-ciri, Lebih dalam, dan Coba. Dipil
 - Uraian tidak menambah penanda di kepala. Yang di Lebih dalam ditulis "Penjelasan 1 dari 5".
 - Halaman Coba tidak dinilai dan tidak dicatat di kemajuan. Pilihan yang keliru boleh diganti sampai benar, dan tombol Lanjut menyala setelah benar.
 - Semua halamannya tidak masuk hitungan bagian. "Baca lagi" di cek paham kembali ke penjelasan, bukan ke teori.
-- Warna kartunya mengikuti `warna` pelajaran. Teori untuk fi'il dan huruf belum digambar di desain. Desainnya perlu dibuat sebelum Tahap 3.
+- Warna kartunya mengikuti `warna` pelajaran. Untuk fi'il dan huruf, kata di Arti dan Ciri-ciri ada di atas panel muda, dan bagian yang ditandai berwarna jingga tua atau hijau tua. Teks yang menyebut warnanya harus ikut, misalnya “bagian jingga tua”, bukan “bagian biru”.
+- Papan fi'il dan huruf memakai contoh 3.3 dan 4.2 di `test/data/teori`. Setelah berkas pelajarannya ada, tesnya boleh memakai berkas itu, dan papannya disesuaikan kalau isinya berbeda.
 
-`test/teori_test.dart` membandingkan 31 papan desainnya, memastikan semua pelajaran muat tanpa digulir di 390 × 844, dan memainkannya di 320 × 568 dengan huruf sampai dua kali lipat.
+`test/teori_test.dart` membandingkan 59 papan desainnya, memastikan semua pelajaran muat tanpa digulir di 390 × 844, dan memainkannya di 320 × 568 dengan huruf sampai dua kali lipat.
 
 ## Nama materi
 

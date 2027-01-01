@@ -1,0 +1,266 @@
+{
+  "id": "3.3",
+  "judul": "Fi'il madhi: dia dan mereka",
+  "pendek": "Madhi: dia dan mereka",
+  "gambaran": "Fi'il madhi adalah kata kerja untuk yang sudah terjadi. Akhirannya memberi tahu siapa pelakunya.",
+  "poin": ["Bentuk dasar untuk dia, laki-laki", "Akhiran untuk dia, perempuan", "Akhiran untuk mereka"],
+  "warna": "fiil",
+  "kata": {"lokasi": "7:38:15", "teks": "دَخَلَتْ", "bagian": ["دَخَلَ", "تْ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Akhiran",
+          "kata": {"lokasi": "7:38:15", "teks": "دَخَلَتْ", "bagian": ["دَخَلَ", "تْ"], "tandai": [1]},
+          "arti": "Bagian belakang kata kerja yang memberi tahu siapa pelakunya.",
+          "isi": "Kata ini dibaca dakhalat, artinya dia sudah masuk. Bagian jingga tua memberi tahu “dia” di sini perempuan."
+        }
+      ],
+      "catatan": "Karena dengan melihat ujungnya saja, kamu tahu yang masuk itu dia laki-laki, dia perempuan, atau mereka."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Tiga bentuk kata “masuk”",
+          "baris": [
+            {
+              "teks": "Dia, laki-laki",
+              "ket": "Tidak ada tambahan",
+              "kata": {"lokasi": "3:37:11", "teks": "دَخَلَ"}
+            },
+            {
+              "teks": "Dia, perempuan",
+              "ket": "Ditambah تْ",
+              "kata": {"lokasi": "7:38:15", "teks": "دَخَلَتْ", "bagian": ["دَخَلَ", "تْ"], "tandai": [1]}
+            },
+            {
+              "teks": "Mereka",
+              "ket": "Ditambah wawu, jadi berbunyi uu",
+              "kata": {"lokasi": "12:68:2", "teks": "دَخَلُوا۟", "bagian": ["دَخَلُ", "وا۟"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "alif di ujung دَخَلُوا۟ tidak dibaca. Alif itu cuma penanda tulisan untuk “mereka”."
+    },
+    "dalam": {
+      "judul": "Mulai dari bentuk “dia”",
+      "isi": "Bentuk “dia, laki-laki” paling pendek. Semua bentuk lain dibuat dari sini, jadi inilah yang pertama dihafal.",
+      "baris": [
+        {
+          "teks": "Dia, laki-laki: bentuk dasar",
+          "ket": "Yang terakhir berbunyi a",
+          "kata": {"lokasi": "3:37:11", "teks": "دَخَلَ"}
+        },
+        {
+          "teks": "Dia, perempuan",
+          "ket": "Bentuk dasar ditambah تْ",
+          "kata": {"lokasi": "7:38:15", "teks": "دَخَلَتْ", "bagian": ["دَخَلَ", "تْ"], "tandai": [1]}
+        },
+        {
+          "teks": "Mereka",
+          "ket": "Huruf terakhirnya berbunyi u, lalu ditambah wawu dan alif",
+          "kata": {"lokasi": "12:68:2", "teks": "دَخَلُوا۟", "bagian": ["دَخَلُ", "وا۟"], "tandai": [1]}
+        },
+        {
+          "teks": "Kata contoh para ulama",
+          "ket": "Artinya melakukan, mewakili semua {fiil|fi'il}",
+          "kata": {"lokasi": "7:155:20", "teks": "فَعَلَ"}
+        }
+      ],
+      "rujukan": "an-Nahw al-Wadhih, bab fi'il madhi. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Di bahasa Indonesia, kata “makan” tidak pernah berubah: aku makan, kamu makan, dia makan. Yang berganti cuma kata di depannya.",
+          "Di bahasa Arab, kata kerjanya sendiri yang berganti ujung. Jadi “aku”, “kamu”, dan “dia” tidak perlu ditulis lagi, karena sudah ada di dalam kata kerjanya."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Di mana letak pelakunya?",
+        "isi": [
+          "Di bahasa Indonesia, pelaku disebut di depan: “dia makan”, “mereka makan”. Di bahasa Arab, pelakunya sudah termasuk di dalam kata kerja. Untuk yang sudah terjadi, tandanya ada di belakang.",
+          "Tanpa tambahan apa pun artinya “dia, laki-laki”. Tambahan lain memberi tahu pelaku yang lain."
+        ],
+        "baris": [
+          {
+            "teks": "Tanpa tambahan",
+            "ket": "Dia, laki-laki",
+            "kata": [{"lokasi": "5:3:17", "teks": "أَكَلَ"}]
+          },
+          {"teks": "Ditambah -at", "ket": "Dia, perempuan. Ta'-nya mati", "kata": [{"bentuk": "ـَتْ"}]},
+          {
+            "teks": "Ditambah -uu",
+            "ket": "Mereka. Alif di ujungnya tidak dibaca",
+            "kata": [{"bentuk": "ـُوا"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Ganti katanya, ujungnya tetap",
+        "isi": "Akhiran tadi dipasang ke dua kata, yaitu makan dan masuk. Bagian jingga tua adalah tambahannya. Huruf dobel seperti uu dibaca panjang.",
+        "grup": [
+          {
+            "nama": "Makan",
+            "baris": [
+              {
+                "nama": "Dia, laki-laki",
+                "arti": "Dia sudah makan",
+                "kata": {"lokasi": "5:3:17", "teks": "أَكَلَ"},
+                "baca": "akala"
+              },
+              {
+                "nama": "Dia, perempuan",
+                "arti": "Dia sudah makan",
+                "kata": {"bentuk": "أَكَلَتْ", "bagian": ["أَكَلَ", "تْ"], "tandai": [1]},
+                "baca": "akalat"
+              },
+              {
+                "nama": "Mereka",
+                "arti": "Mereka sudah makan",
+                "kata": {"bentuk": "أَكَلُوا", "bagian": ["أَكَلُ", "وا"], "tandai": [1]},
+                "baca": "akaluu"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Ganti katanya, ujungnya tetap",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Masuk",
+            "baris": [
+              {
+                "nama": "Dia, laki-laki",
+                "arti": "Dia sudah masuk",
+                "kata": {"lokasi": "3:37:11", "teks": "دَخَلَ"},
+                "baca": "dakhala"
+              },
+              {
+                "nama": "Dia, perempuan",
+                "arti": "Dia sudah masuk",
+                "kata": {"lokasi": "7:38:15", "teks": "دَخَلَتْ", "bagian": ["دَخَلَ", "تْ"], "tandai": [1]},
+                "baca": "dakhalat"
+              },
+              {
+                "nama": "Mereka",
+                "arti": "Mereka sudah masuk",
+                "kata": {"lokasi": "12:68:2", "teks": "دَخَلُوا۟", "bagian": ["دَخَلُ", "وا۟"], "tandai": [1]},
+                "baca": "dakhaluu"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara membacanya di ayat",
+        "isi": "Pakai tiga langkah ini setiap kali bertemu {fiil|fi'il} {madhi|madhi}.",
+        "baris": [
+          {
+            "teks": "Lihat huruf terakhirnya",
+            "ket": "Ada tambahan atau tidak?",
+            "kata": [{"lokasi": "7:38:15", "teks": "دَخَلَتْ"}]
+          },
+          {
+            "teks": "Kenali tambahannya",
+            "ket": "تْ artinya dia, perempuan",
+            "kata": [{"lokasi": "7:38:15", "teks": "دَخَلَتْ", "bagian": ["دَخَلَ", "تْ"], "tandai": [1]}]
+          },
+          {
+            "teks": "Gabungkan artinya",
+            "ket": "Masuk, ditambah dia: dia sudah masuk",
+            "kata": [{"lokasi": "7:38:15", "teks": "دَخَلَتْ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: potongan al-'Ashr ayat 3",
+        "isi": "Dua {fiil|fi'il} ini pelakunya sama, yaitu mereka.",
+        "ayat": {"lokasi": "103:3:3-5", "teks": "ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ"},
+        "baris": [
+          {
+            "arti": "mereka beriman",
+            "baca": "aamanuu",
+            "kata": {"lokasi": "103:3:3", "teks": "ءَامَنُوا۟", "bagian": ["ءَامَنُ", "وا۟"], "tandai": [1]}
+          },
+          {
+            "arti": "dan mereka mengerjakan",
+            "baca": "wa 'amiluu",
+            "kata": {"lokasi": "103:3:4", "teks": "وَعَمِلُوا۟", "bagian": ["وَعَمِلُ", "وا۟"], "tandai": [1]}
+          },
+          {
+            "arti": "kebaikan-kebaikan",
+            "baca": "ash-shaalihaati",
+            "kata": {"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ"}
+          }
+        ],
+        "penutup": "Dua-duanya berujung wawu dan alif. Karena itu artinya “mereka”, walaupun tidak ada kata هُمْ."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Mengira alif di ujung dibaca panjang “-uua”",
+            "benar": "Bunyinya cukup uu. Alifnya diam."
+          },
+          {
+            "salah": "Mengira تْ selalu untuk orang perempuan",
+            "benar": "Benda yang banyak juga memakai تْ. ثَقُلَتْ مَوَٰزِينُهُۥ artinya timbangan-timbangannya berat."
+          },
+          {
+            "salah": "Selalu mencari kata “dia”",
+            "benar": "Pelakunya sudah ada di dalam {fiil|fi'il}. Satu kata أَكَلَ sudah berarti “dia makan”."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari pelakunya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu yang pelakunya “mereka”.",
+          "ajak": "Lihat ujung katanya.",
+          "ubin": [
+            {"kata": {"lokasi": "12:68:2", "teks": "دَخَلُوا۟"}, "teks": "masuk"},
+            {"kata": {"lokasi": "3:37:11", "teks": "دَخَلَ"}, "teks": "masuk"},
+            {"kata": {"lokasi": "103:3:3", "teks": "ءَامَنُوا۟"}, "teks": "beriman"},
+            {"kata": {"lokasi": "7:38:15", "teks": "دَخَلَتْ"}, "teks": "masuk"},
+            {"kata": {"lokasi": "2:102:58", "teks": "عَلِمُوا۟"}, "teks": "mengetahui"},
+            {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}, "teks": "menciptakan"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang ujungnya wawu dan alif.",
+          "nama": "Mereka",
+          "isi": "Benar. Ujungnya berbunyi uu, dan ada alif yang tidak dibaca."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang pelakunya perempuan.",
+          "ajak": "Lihat ujung katanya lagi.",
+          "ubin": [
+            {"kata": {"lokasi": "3:37:11", "teks": "دَخَلَ"}, "teks": "masuk"},
+            {"kata": {"lokasi": "12:68:2", "teks": "دَخَلُوا۟"}, "teks": "masuk"},
+            {"kata": {"lokasi": "7:38:15", "teks": "دَخَلَتْ"}, "teks": "masuk"},
+            {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}, "teks": "menciptakan"}
+          ],
+          "benar": [2],
+          "salah": "Belum. Cari yang ujungnya تْ.",
+          "nama": "Dia, perempuan",
+          "kata": {"lokasi": "7:38:15", "teks": "دَخَلَتْ", "bagian": ["دَخَلَ", "تْ"], "tandai": [1]},
+          "isi": "Benar. Ujungnya تْ, jadi pelakunya dia, perempuan."
+        }
+      ]
+    }
+  }
+}
