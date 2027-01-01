@@ -776,6 +776,34 @@ test('syarat akhir=, isim=mabni, dan irab= hanya memakai kata yang jelas', () =>
   uji('irab=rafa', null, '96:2:1', '1:7:2');
 });
 
+test('syarat akhir=fathah, isim=majrur, dan susunan=idhafah hanya memakai kata yang jelas', () => {
+  const uji = (syarat, hasil, ...lokasi) => {
+    for (const l of lokasi) assert.equal(penuhi(syarat, r.kata.get(l), r), hasil, `${syarat} ${l}`);
+  };
+  // مِيقَـٰتًا, حِجَارَةً
+  uji('akhir=fathah', true, '78:17:5', '51:33:3');
+  // كَانَ dan لِنُرْسِلَ bukan isim, وَأَقِيمُوا۟ dan عَلَيْهِمْ tidak berakhir fathah
+  uji('akhir=fathah', false, '78:17:4', '51:33:1', '55:9:1', '51:33:2');
+  // خَلَقَكَ diakhiri kata ganti berfathah, عَلَيْهِ kata ganti berkasrah
+  uji('akhir=fathah', null, '82:7:2');
+  uji('akhir=kasrah', null, '90:5:5');
+
+  // عَلَقٍ, وَٱلتِّينِ, بِعَزِيزٍ
+  uji('isim=majrur', true, '96:2:4', '95:1:1', '35:17:5');
+  // نَصْرُ, خَلَقَ, أَنَا۠, dan ذَٰلِكَ yang tidak didahului huruf jar
+  uji('isim=majrur', false, '110:1:3', '96:2:1', '109:4:2', '35:17:2');
+  // ٱللَّهِ mudhaf ilaih, رَّاضِيَةٍ sifat, ٱلْأُولَىٰ dan ذَٰلِكَ setelah huruf jar, عَلَيْهِمْ
+  uji('isim=majrur', null, '110:1:4', '101:7:4', '93:4:5', '100:7:3', '1:7:4');
+
+  const frasa = (...l) => penuhiPilihan('susunan=idhafah', l.map((x) => r.kata.get(x)), r);
+  assert.equal(frasa('110:1:3', '110:1:4'), true); // نَصْرُ ٱللَّهِ
+  assert.equal(frasa('101:11:1', '101:11:2'), false); // نَارٌ حَامِيَةٌۢ
+  assert.equal(frasa('1:6:2', '1:6:3'), false); // ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ
+  assert.equal(frasa('96:2:3', '96:2:4'), false); // مِنْ عَلَقٍ
+  assert.equal(frasa('95:3:2', '95:3:3'), null); // ٱلْبَلَدِ ٱلْأَمِينِ: sama-sama jar, tetapi sifat
+  assert.equal(penuhi('susunan=idhafah', r.kata.get('110:1:3'), r), null);
+});
+
 test('kata yang menyala harus di potongan pertama ayatnya', () => {
   const p = salin(pelajaran['4.11.json']);
   const b = p.latihan.find((l) => l.jenis === 'arti-ayat');

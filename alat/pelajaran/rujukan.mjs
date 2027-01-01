@@ -180,8 +180,21 @@ function bertandaFiil(k, r) {
 const FRASA = {
   // مَا saja belum jelas artinya. Kata sesudahnya yang membedakan مَا وَدَّعَكَ dari مَا تَعْبُدُونَ.
   'huruf=nafi': (kata, r) => gabung(kata.map((k) => penuhi('huruf=nafi', k, r))),
+  'susunan=idhafah': ([a, b], r) => idhafah(a, b, r),
   'fiil=tanda': ([a, b], r) => (penandaFiil(a, r) && b.jenis === 'fiil' ? true : gabung([a, b].map((k) => bertandaFiil(k, r)))),
 };
+
+/**
+ * Dua kata berurutan yang menjadi mudhaf dan mudhaf ilaih, dari isim yang lolos saringan. false kalau kata pertamanya
+ * bukan isim atau bertanwin, atau kata keduanya jelas bukan mudhaf ilaih. Selain itu null.
+ */
+function idhafah(a, b, r) {
+  const i = r.irab.get(b.lokasi);
+  if (i?.kedudukan === 'mudhaf-ilaih') return i.pasangan.startsWith(`${a.lokasi}:`) ? true : null;
+  const irab = inti(r.potongan.get(b.lokasi)).map((p) => /irab=(\w+)/.exec(p.bentuk)?.[1]);
+  const bukan = i || a.jenis !== 'isim' || /[\u064B-\u064D]/.test(a.teks) || (irab.length === 1 && ['rafa', 'nashab'].includes(irab[0]));
+  return bukan ? false : null;
+}
 
 const pelaku = (p) => ['orang', 'jins', 'jumlah'].map((x) => new RegExp(`${x}=(\\w+)`).exec(p.bentuk)?.[1]).join();
 
@@ -272,6 +285,7 @@ function berakar(syarat, k, r) {
 }
 
 const TANDA_ASLI = ['dhammah', 'fathah', 'kasrah', 'sukun'];
+const HARAKAT_ASLI = { fathah: '\u064E', kasrah: '\u0650' };
 
 /**
  * I'rab satu kata, misalnya `irab=rafa`, dari isim dan mudhari' yang lolos saringan dan bertanda asli. null untuk kata
@@ -288,9 +302,32 @@ function berirab(nilai, k, r) {
  */
 function berakhir(tanda, k, r) {
   const potongan = r.potongan.get(k.lokasi);
-  if (!potongan.some((p) => p.jenis === 'isim')) return false;
+  if (!inti(potongan).some((p) => p.jenis === 'isim')) {
+    // Kata ganti di belakang fi'il atau huruf juga isim, jadi عَلَيْهِ tidak dipakai kalau yang dicari kasrah.
+    return potongan.some((p) => p.jenis === 'isim') && k.teks.endsWith(HARAKAT_ASLI[tanda]) ? null : false;
+  }
   const i = r.irab.get(k.lokasi);
   return i && potongan.at(-1).lokasi === i.lokasi ? i.tanda === tanda : null;
+}
+
+/**
+ * Isim yang jar karena huruf jar. null untuk isim lain yang juga jar (mudhaf ilaih, sifat, atau yang mengikuti majrur),
+ * yang i'rabnya tidak jelas, dan yang mabni tepat setelah huruf jar atau memuatnya.
+ */
+function isimMajrur(k, r) {
+  const potongan = r.potongan.get(k.lokasi);
+  const i = r.irab.get(k.lokasi);
+  if (i) return i.kedudukan === 'majrur' ? true : i.irab === 'jar' ? null : false;
+  if (potongan.some(hurufJarMenempel)) return null;
+  if (!potongan.some((p) => p.jenis === 'isim' && p.peran === 'inti')) {
+    // Kata ganti di belakang huruf jar, misalnya عَلَيْهِمْ, adalah majrurnya, tetapi i'rabnya tidak terlihat.
+    return potongan.some((p) => p.jenis === 'isim') && potongan.some((p) => hurufBertugas('jar', p) !== false) ? null : false;
+  }
+  const irab = /irab=(\w+)/.exec(inti(potongan)[0].bentuk)?.[1];
+  if (irab) return irab === 'jar' ? null : false;
+  const [surah, ayat, nomor] = k.lokasi.split(':');
+  const sebelum = r.potongan.get(`${surah}:${ayat}:${nomor - 1}`) ?? [];
+  return isimMabni(potongan) && !sebelum.some((p) => hurufBertugas('jar', p) !== false) ? false : null;
 }
 
 /**
@@ -341,6 +378,9 @@ export function penuhi(syarat, k, r) {
   }
   if (syarat.startsWith('irab=')) return berirab(syarat.slice(5), k, r);
   if (syarat.startsWith('akhir=')) return berakhir(syarat.slice(6), k, r);
+  if (syarat === 'isim=majrur') return isimMajrur(k, r);
+  // Idhafah selalu dua kata, lihat FRASA.
+  if (syarat === 'susunan=idhafah') return null;
   if (syarat === 'isim=mabni') return isimMabni(r.potongan.get(k.lokasi));
   if (syarat.startsWith('bina=')) return berbina(syarat.slice(5), k, r);
   const { kelas } = r;

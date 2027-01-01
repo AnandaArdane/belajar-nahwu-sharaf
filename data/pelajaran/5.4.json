@@ -1,0 +1,515 @@
+{
+  "format": 1,
+  "id": "5.4",
+  "judul": "Tanda asli",
+  "gambaran": "Setiap i'rab punya satu tanda asli. Kalau hafal empat pasangannya, kamu cukup melihat ujung katanya.",
+  "poin": ["Empat pasang i'rab dan tandanya", "Tanda yang bertanwin", "Alif di akhir nashab"],
+  "warna": "netral",
+  "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ", "bagian": ["نَصْ", "رُ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Tanda asli",
+          "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ", "bagian": ["نَصْ", "رُ"], "tandai": [1]},
+          "arti": "Tanda i'rab yang paling dasar: dhammah, fathah, kasrah, dan sukun.",
+          "isi": "Tanda di akhir kata ini {dhammah|dhammah}, jadi kata ini {rafa|rafa'}."
+        }
+      ],
+      "catatan": "Karena empat pasangan ini dipakai di kebanyakan kata. Hafal ini dulu, sisanya cuma pengecualian."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Empat pasangan",
+          "baris": [
+            {
+              "teks": "Rafa' tandanya dhammah",
+              "ket": "Bunyi u",
+              "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ", "bagian": ["نَصْ", "رُ"], "tandai": [1]}
+            },
+            {
+              "teks": "Nashab tandanya fathah",
+              "ket": "Bunyi a",
+              "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْإِنسَـٰ", "نَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Jar tandanya kasrah",
+              "ket": "Bunyi i",
+              "kata": {"lokasi": "103:2:4", "teks": "خُسْرٍ", "bagian": ["خُسْ", "رٍ"], "tandai": [1]}
+            },
+            {
+              "teks": "Jazm tandanya sukun",
+              "ket": "Huruf mati",
+              "kata": {"lokasi": "112:3:2", "teks": "يَلِدْ", "bagian": ["يَلِ", "دْ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "alif di akhir نَارًا bukan tandanya. Tandanya tetap {fathah|fathah}, dan alif itu cuma teman {tanwin|tanwin}."
+    },
+    "dalam": {
+      "judul": "Yang memakai tanda asli",
+      "isi": "Kalau katanya ada di daftar ini, pakai tanda asli.",
+      "baris": [
+        {
+          "teks": "Isim untuk satu",
+          "ket": "Manusia",
+          "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْإِنسَـٰ", "نَ"], "tandai": [1]}
+        },
+        {
+          "teks": "Jamak taksir",
+          "ket": "Kitab-kitab",
+          "kata": {"lokasi": "98:3:2", "teks": "كُتُبٌ", "bagian": ["كُتُ", "بٌ"], "tandai": [1]}
+        },
+        {
+          "teks": "Mudhari' tanpa tambahan di akhir",
+          "ket": "Kami menyembah",
+          "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "bagian": ["نَعْبُ", "دُ"], "tandai": [1]}
+        },
+        {"teks": "Selain itu ada tanda pengganti", "ket": "Pelajaran 5.7 sampai 5.10"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab tanda i'rab"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Lampu lalu lintas punya tiga warna, dan setiap warna punya arti. Tanda {irab|i'rab} juga begitu: bunyi u, a, i, dan mati, masing-masing punya arti.",
+          "Kalau sudah hafal, kamu cukup melihat ujung kata dan langsung tahu keadaannya."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Beda keadaan dan tandanya",
+        "isi": [
+          "{rafa|Rafa'}, {nashab|nashab}, {jar|jar}, dan {jazm|jazm} adalah nama keadaan. {dhammah|Dhammah}, {fathah|fathah}, {kasrah|kasrah}, dan {sukun|sukun} adalah tanda yang kamu lihat di tulisan.",
+          "Setiap keadaan punya satu tanda asli. Disebut asli karena inilah tanda yang dipakai lebih dulu. Ada kelompok kata yang memakai tanda lain, dan itu dibahas mulai pelajaran 5.7."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Pasangan i'rab dan tandanya",
+        "isi": "Sebelah kiri adalah keadaan dan tandanya. Sebelah kanan contohnya, dan bagian tandanya berwarna.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Rafa': dhammah",
+                "arti": "Bunyi akhirnya u",
+                "kata": {"lokasi": "99:3:2", "teks": "ٱلْإِنسَـٰنُ", "bagian": ["ٱلْإِنسَـٰ", "نُ"], "tandai": [1]},
+                "baca": "al-insaanu"
+              },
+              {
+                "nama": "Nashab: fathah",
+                "arti": "Bunyi akhirnya a",
+                "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْإِنسَـٰ", "نَ"], "tandai": [1]},
+                "baca": "al-insaana"
+              },
+              {
+                "nama": "Jar: kasrah",
+                "arti": "Bunyi akhirnya i",
+                "kata": {"lokasi": "1:4:2", "teks": "يَوْمِ", "bagian": ["يَوْ", "مِ"], "tandai": [1]},
+                "baca": "yaumi"
+              },
+              {
+                "nama": "Jazm: sukun",
+                "arti": "Akhirnya mati",
+                "kata": {"lokasi": "112:3:2", "teks": "يَلِدْ", "bagian": ["يَلِ", "دْ"], "tandai": [1]},
+                "baca": "yalid"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Kalau bertanwin",
+        "isi": "Tandanya sama, cuma digandakan.",
+        "baris": [
+          {
+            "teks": "-un",
+            "ket": "Rafa'",
+            "kata": [{"lokasi": "112:1:4", "teks": "أَحَدٌ", "bagian": ["أَحَ", "دٌ"], "tandai": [1]}]
+          },
+          {
+            "teks": "-an",
+            "ket": "Nashab. Alifnya cuma teman tulisan",
+            "kata": [{"lokasi": "110:2:7", "teks": "أَفْوَاجًا", "bagian": ["أَفْوَا", "جًا"], "tandai": [1]}]
+          },
+          {
+            "teks": "-in",
+            "ket": "Jar",
+            "kata": [{"lokasi": "96:2:4", "teks": "عَلَقٍ", "bagian": ["عَلَ", "قٍ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-'Alaq ayat 2",
+        "isi": "Baca tandanya satu per satu.",
+        "ayat": {"lokasi": "96:2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ مِنْ عَلَقٍ"},
+        "baris": [
+          {
+            "arti": "Dia menciptakan. Mabni, tidak perlu ditanya",
+            "baca": "khalaqa",
+            "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}
+          },
+          {
+            "arti": "manusia. Fathah: nashab",
+            "baca": "al-insaana",
+            "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْإِنسَـٰ", "نَ"], "tandai": [1]}
+          },
+          {"arti": "dari. Huruf, mabni", "baca": "min", "kata": {"lokasi": "96:2:3", "teks": "مِنْ"}},
+          {
+            "arti": "segumpal darah. Kasrah: jar",
+            "baca": "'alaqin",
+            "kata": {"lokasi": "96:2:4", "teks": "عَلَقٍ", "bagian": ["عَلَ", "قٍ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Dari empat kata, dua {murab|mu'rab}. Tandanya memberi tahu: manusia yang diciptakan, dan darah asalnya."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Setiap akhir a berarti {nashab|nashab}",
+            "benar": "خَلَقَ berakhir a, tetapi {mabni|mabni}. Cek dulu {murab|mu'rab} atau mabni."
+          },
+          {
+            "salah": "Tanda dilihat dari {harakat|harakat} mana saja",
+            "benar": "Cuma {harakat|harakat} di huruf terakhir."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba baca tandanya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata yang rafa'.",
+          "ajak": "Lihat harakat huruf terakhir.",
+          "ubin": [
+            {"kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}},
+            {"kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"}},
+            {"kata": {"lokasi": "98:3:2", "teks": "كُتُبٌ"}},
+            {"kata": {"lokasi": "103:2:4", "teks": "خُسْرٍ"}},
+            {"kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}},
+            {"kata": {"lokasi": "112:3:2", "teks": "يَلِدْ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang akhirnya berbunyi u atau un.",
+          "nama": "Rafa'",
+          "isi": "Benar. Tandanya dhammah, dibaca u atau un."
+        },
+        {
+          "minta": "Kata نَارًا dibaca naaran. Apa i'rabnya?",
+          "ajak": "Ingat pasangan bunyi a.",
+          "ubin": [{"teks": "rafa'"}, {"teks": "nashab"}, {"teks": "jar"}, {"teks": "jazm"}],
+          "benar": [1],
+          "salah": "Belum. Akhirnya berbunyi an. Itu tanda apa?",
+          "nama": "Nashab",
+          "kata": {"lokasi": "111:3:2", "teks": "نَارًا"},
+          "isi": "Benar. Tandanya fathah, yang di sini ditulis dobel."
+        },
+        {
+          "minta": "أَحَدٌ dibaca ahadun. Apa tandanya?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "dhammah"}, {"teks": "fathah"}, {"teks": "kasrah"}],
+          "benar": [0],
+          "salah": "Belum. Dengarkan akhirnya: un.",
+          "nama": "Dhammah",
+          "kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ", "bagian": ["أَحَ", "دٌ"], "tandai": [1]},
+          "isi": "Benar. Bunyinya u, jadi rafa'."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Satu keadaan, satu tanda asli",
+      "isi": "{rafa|Rafa'} tandanya {dhammah|dhammah}, {nashab|nashab} {fathah|fathah}, dan {jar|jar} {kasrah|kasrah}. Di {mudhari|mudhari'}, {jazm|jazm} tandanya {sukun|sukun}, misalnya يَلِدْ.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "rafa': dhammah",
+            "kata": {"lokasi": "99:3:2", "teks": "ٱلْإِنسَـٰنُ", "bagian": ["ٱلْإِنسَـٰ", "نُ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "nashab: fathah",
+            "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْإِنسَـٰ", "نَ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "jar: kasrah",
+            "kata": {"lokasi": "76:1:4", "teks": "ٱلْإِنسَـٰنِ", "bagian": ["ٱلْإِنسَـٰ", "نِ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Tanwin cuma menggandakan tandanya",
+      "isi": "Akhir -un tetap {dhammah|dhammah}, jadi {rafa|rafa'}. Akhir -an tetap {fathah|fathah}, jadi {nashab|nashab}. Akhir -in tetap {kasrah|kasrah}, jadi {jar|jar}.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "akhir -un",
+            "kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ", "bagian": ["أَحَ", "دٌ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "akhir -an",
+            "kata": {"lokasi": "104:2:3", "teks": "مَالًا", "bagian": ["مَا", "لًا"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "akhir -in",
+            "kata": {"lokasi": "96:2:4", "teks": "عَلَقٍ", "bagian": ["عَلَ", "قٍ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Alif bukan tandanya",
+      "isi": "{tanwin|Tanwin} {fathah|fathah} umumnya ditulis dengan alif. Sesudah ة dan اء, alifnya tidak ditulis. Tanda nashabnya tetap fathah.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "dengan alif",
+            "kata": {"lokasi": "111:3:2", "teks": "نَارًا", "bagian": ["نَا", "رًا"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "sesudah ة",
+            "kata": {"lokasi": "51:33:3", "teks": "حِجَارَةً", "bagian": ["حِجَارَ", "ةً"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "sesudah اء",
+            "kata": {"lokasi": "78:14:4", "teks": "مَآءً", "bagian": ["مَآ", "ءً"], "tandai": [1], "dari": ["maa"]}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang nashab?",
+    "syarat": "irab=nashab",
+    "benar": "Kata {kunci} nashab, tandanya fathah.",
+    "salah": "Kata {pilihan} tidak nashab.",
+    "lulus": "Kamu sudah bisa membaca empat tanda asli. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "110:1:3", "teks": "نَصْرُ", "alasan": "Dhammah, jadi rafa'."},
+          {"lokasi": "103:2:4", "teks": "خُسْرٍ", "alasan": "Kasrah tanwin, jadi jar."},
+          {"lokasi": "111:3:2", "teks": "نَارًا"},
+          {"lokasi": "112:3:2", "teks": "يَلِدْ", "alasan": "Sukun, jadi jazm."}
+        ],
+        "jawab": 2,
+        "alasan": "Alif di belakangnya cuma teman tanwin."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "78:14:4", "teks": "مَآءً"},
+          {"lokasi": "86:6:3", "teks": "مَّآءٍ", "alasan": "Kasrah tanwin, jadi jar."},
+          {"lokasi": "69:16:2", "teks": "ٱلسَّمَآءُ", "alasan": "Dhammah, jadi rafa'."},
+          {"lokasi": "96:5:5", "teks": "يَعْلَمْ", "alasan": "Sukun, jadi jazm."}
+        ],
+        "jawab": 0,
+        "alasan": "Sesudah اء, tanwin fathah ditulis tanpa alif."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "105:4:2", "teks": "بِحِجَارَةٍ", "alasan": "Kasrah tanwin, jadi jar."},
+          {"lokasi": "37:64:2", "teks": "شَجَرَةٌ", "alasan": "Dhammah tanwin, jadi rafa'."},
+          {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "alasan": "Dhammah, jadi rafa'."},
+          {"lokasi": "51:33:3", "teks": "حِجَارَةً"}
+        ],
+        "jawab": 3,
+        "alasan": "Sesudah ة, tanwin fathah ditulis tanpa alif."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "26:88:4", "teks": "مَالٌ", "alasan": "Dhammah tanwin, jadi rafa'."},
+          {"lokasi": "104:2:3", "teks": "مَالًا"},
+          {"lokasi": "106:4:4", "teks": "جُوعٍ", "alasan": "Kasrah tanwin, jadi jar."},
+          {"lokasi": "94:1:2", "teks": "نَشْرَحْ", "alasan": "Sukun, jadi jazm."}
+        ],
+        "jawab": 1,
+        "alasan": "Harta itulah yang dikumpulkan."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "99:3:2", "teks": "ٱلْإِنسَـٰنُ", "alasan": "Dhammah, jadi rafa'."},
+          {"lokasi": "76:1:4", "teks": "ٱلْإِنسَـٰنِ", "alasan": "Kasrah, jadi jar."},
+          {"lokasi": "90:4:3", "teks": "ٱلْإِنسَـٰنَ"},
+          {"lokasi": "112:3:4", "teks": "يُولَدْ", "alasan": "Sukun, jadi jazm."}
+        ],
+        "jawab": 2,
+        "alasan": "Manusia itulah yang diciptakan."
+      },
+      {
+        "id": "cek-6",
+        "pilihan": [
+          {"lokasi": "2:55:5", "teks": "نُّؤْمِنَ"},
+          {"lokasi": "99:4:2", "teks": "تُحَدِّثُ", "alasan": "Dhammah, jadi rafa'."},
+          {"lokasi": "112:3:2", "teks": "يَلِدْ", "alasan": "Sukun, jadi jazm."},
+          {"lokasi": "105:2:2", "teks": "يَجْعَلْ", "alasan": "Sukun, jadi jazm."}
+        ],
+        "jawab": 0,
+        "alasan": "Ini mudhari'. Sesudah لَن, akhirnya fathah."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Empat tanda asli",
+    "baris": [
+      {
+        "kata": {"lokasi": "99:3:2", "teks": "ٱلْإِنسَـٰنُ", "bagian": ["ٱلْإِنسَـٰ", "نُ"], "tandai": [1], "dari": []},
+        "teks": "Dhammah: rafa'"
+      },
+      {
+        "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْإِنسَـٰ", "نَ"], "tandai": [1], "dari": []},
+        "teks": "Fathah: nashab"
+      },
+      {
+        "kata": {"lokasi": "76:1:4", "teks": "ٱلْإِنسَـٰنِ", "bagian": ["ٱلْإِنسَـٰ", "نِ"], "tandai": [1], "dari": []},
+        "teks": "Kasrah: jar"
+      },
+      {
+        "kata": {"lokasi": "112:3:2", "teks": "يَلِدْ", "bagian": ["يَلِ", "دْ"], "tandai": [1], "dari": []},
+        "teks": "Sukun: jazm"
+      }
+    ],
+    "isi": "Lihat huruf terakhirnya, lalu sebut keadaannya. Kalau bertanwin, tandanya sama.",
+    "selain": {"kata": {"lokasi": "78:14:4", "teks": "مَآءً"}, "teks": "Tanpa alif, tetapi tetap nashab."},
+    "nanti": "Sebagian kata memakai tanda lain. Itu dipelajari mulai 5.7."
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["maa", "hathab", "afwaj", "hijarah", "mal"],
+          "kata": ["hijarah", "afwaj", "mal", "maa", "hathab"],
+          "ingat": {
+            "maa": "Ada di an-Naba' ayat 14, yang tercurah dari awan.",
+            "hathab": "Ada di al-Masad ayat 4, yang dibawa istri Abu Lahab.",
+            "afwaj": "Ada di an-Nasr ayat 2, cara manusia masuk agama Allah.",
+            "hijarah": "Ada di al-Fil ayat 4, yang dilemparkan.",
+            "mal": "Ada di al-Humazah ayat 2, yang dikumpulkan."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru isim yang akhirnya fathah",
+      "syarat": ["akhir=fathah"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [
+            {"lokasi": "55:9", "kata": ["وَأَقِيمُوا۟", "ٱلْوَزْنَ", "بِٱلْقِسْطِ", "وَلَا", "تُخْسِرُوا۟", "ٱلْمِيزَانَ"]}
+          ],
+          "petunjuk": "Ketuk isim yang huruf terakhirnya fathah. Ada dua.",
+          "jawab": ["55:9:2", "55:9:6"],
+          "umpan": {
+            "55:9:1": "Kata ini berarti dan tegakkanlah. Itu fi'il amr.",
+            "55:9:2": "Benar, akhirnya fathah. Timbangan itulah yang ditegakkan.",
+            "55:9:3": "Kata ini berarti dengan adil. Akhirnya kasrah, karena ada huruf jar.",
+            "55:9:4": "Kata ini berarti dan jangan. Itu huruf.",
+            "55:9:5": "Kata ini berarti kamu mengurangi. Itu fi'il.",
+            "55:9:6": "Benar, akhirnya fathah. Neraca itulah yang dikurangi."
+          },
+          "alasan": "Dua-duanya dikenai perbuatan, jadi nashab. Tandanya fathah.",
+          "arti": {
+            "ayat": "55:9",
+            "teks": "Dan tegakkanlah timbangan itu dengan adil dan janganlah kamu mengurangi neraca itu."
+          }
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "78:17", "kata": ["إِنَّ", "يَوْمَ", "ٱلْفَصْلِ", "كَانَ", "مِيقَـٰتًا"]}],
+          "petunjuk": "Ketuk isim yang huruf terakhirnya fathah. Ada dua.",
+          "jawab": ["78:17:2", "78:17:5"],
+          "umpan": {
+            "78:17:1": "Kata ini berarti sesungguhnya. Itu huruf, jadi mabni.",
+            "78:17:2": "Benar, akhirnya fathah. Artinya hari.",
+            "78:17:3": "Kata ini berarti keputusan. Akhirnya kasrah.",
+            "78:17:4": "Kata ini berarti adalah. Akhirnya fathah, tetapi fi'il madhi, jadi mabni.",
+            "78:17:5": "Benar, akhirnya fathah tanwin. Alifnya cuma teman tulisan."
+          },
+          "alasan": "Kata adalah berakhir fathah juga, tetapi bukan isim. Jadi cek dulu jenis katanya.",
+          "arti": {"ayat": "78:17", "teks": "Sesungguhnya hari keputusan adalah suatu waktu yang ditetapkan,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "51:33", "kata": ["لِنُرْسِلَ", "عَلَيْهِمْ", "حِجَارَةً", "مِّن", "طِينٍ"]}],
+          "petunjuk": "Ketuk isim yang huruf terakhirnya fathah. Ada satu.",
+          "jawab": ["51:33:3"],
+          "umpan": {
+            "51:33:1": "Kata ini berarti agar Kami timpakan. Akhirnya fathah, tetapi fi'il mudhari'.",
+            "51:33:2": "Kata ini berarti kepada mereka. Itu huruf dan kata ganti.",
+            "51:33:3": "Benar, fathah tanwin. Sesudah ة, alifnya tidak ditulis.",
+            "51:33:4": "Kata ini berarti dari. Itu huruf jar.",
+            "51:33:5": "Kata ini berarti tanah. Akhirnya kasrah tanwin, karena ada kata dari."
+          },
+          "alasan": "Batu itulah yang ditimpakan, jadi nashab. Tandanya tetap fathah walaupun tanpa alif.",
+          "arti": {"ayat": "51:33", "teks": "agar kami timpakan kepada mereka batu-batu dari tanah (yang keras),"}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "78:14", "kata": ["وَأَنزَلْنَا", "مِنَ", "ٱلْمُعْصِرَٰتِ", "مَآءً", "ثَجَّاجًا"]},
+        {"lokasi": "111:4", "kata": ["وَٱمْرَأَتُهُۥ", "حَمَّالَةَ", "ٱلْحَطَبِ"]},
+        {"lokasi": "110:2", "kata": ["وَرَأَيْتَ", "ٱلنَّاسَ", "يَدْخُلُونَ", "فِى", "دِينِ", "ٱللَّهِ", "أَفْوَاجًا"]},
+        {"lokasi": "104:2", "kata": ["ٱلَّذِى", "جَمَعَ", "مَالًا", "وَعَدَّدَهُۥ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "78:14:4",
+          "pilihan": ["hijarah", "maa", "nar", "sama"],
+          "jawab": 1,
+          "alasan": "Apa yang tercurah dari awan? Akhirnya fathah tanwin."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "111:4:3",
+          "pilihan": ["hathab", "mal", "syajarah", "jibal"],
+          "jawab": 0,
+          "alasan": "Apa yang dibawa istri Abu Lahab?"
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "110:2:7",
+          "pilihan": ["mal", "khawf", "amal", "afwaj"],
+          "jawab": 3,
+          "alasan": "Cara manusia masuk agama Allah. Tanwinnya ditulis dengan alif."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "104:2:3",
+          "pilihan": ["ilm", "hijarah", "mal", "hathab"],
+          "jawab": 2,
+          "alasan": "Apa yang dikumpulkan dan dihitung-hitung?"
+        }
+      ]
+    }
+  ]
+}

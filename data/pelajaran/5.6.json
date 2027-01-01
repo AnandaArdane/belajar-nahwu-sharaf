@@ -1,0 +1,482 @@
+{
+  "format": 1,
+  "id": "5.6",
+  "judul": "Idhafah",
+  "gambaran": "“Pertolongan Allah” adalah dua isim yang digabung. Kata kedua selalu jar, dan kata pertama ikut tugasnya.",
+  "poin": ["Kata pertama dan kata kedua", "Tanwin dan nun yang dilepas", "Yang pasti jar hanya kata kedua"],
+  "warna": "netral",
+  "kata": {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ", "bagian": ["نَصْرُ ٱللَّ", "هِ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Mudhaf",
+          "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"},
+          "arti": "Kata pertama dalam gabungan “milik”.",
+          "isi": "Artinya pertolongan. Pertolongan siapa? Kata kedua menjawabnya."
+        },
+        {
+          "nama": "Mudhaf ilaih",
+          "kata": {"lokasi": "110:1:4", "teks": "ٱللَّهِ", "bagian": ["ٱللَّ", "هِ"], "tandai": [1]},
+          "arti": "Kata kedua, pemiliknya. Selalu jar.",
+          "isi": "Pertolongan Allah. Karena menjadi pemilik, dibaca Allahi."
+        }
+      ],
+      "catatan": "Karena gabungan ini, namanya {idhafah|idhafah}, sangat sering muncul di al-Quran."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Cirinya",
+          "baris": [
+            {
+              "teks": "Kata pertama tanpa ال",
+              "ket": "Umumnya begitu",
+              "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}
+            },
+            {
+              "teks": "Kata pertama tanpa tanwin",
+              "ket": "Hari, bukan “suatu hari”",
+              "kata": {"lokasi": "1:4:2", "teks": "يَوْمِ"}
+            },
+            {
+              "teks": "Kata kedua selalu jar",
+              "ket": "Hari pembalasan",
+              "kata": {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ", "bagian": ["يَوْمِ ٱلدِّي", "نِ"], "tandai": [1]}
+            },
+            {
+              "teks": "Nun di akhir dibuang",
+              "ket": "Dua tangan, asalnya yadaani",
+              "kata": {"lokasi": "111:1:2", "teks": "يَدَآ"}
+            }
+          ]
+        }
+      ],
+      "awas": "hanya kata kedua yang pasti {jar|jar}. Kata pertama ikut tugasnya sendiri di kalimat."
+    },
+    "dalam": {
+      "judul": "Tiga kata bisa bergandengan",
+      "isi": "Kata di tengah punya dua tugas: pemilik kata di depannya, dan dimiliki kata di belakangnya.",
+      "baris": [
+        {
+          "teks": "Pemilik hari pembalasan",
+          "ket": "Kata “hari” di tengah",
+          "kata": {"lokasi": "1:4:1-3", "teks": "مَـٰلِكِ يَوْمِ ٱلدِّينِ"}
+        },
+        {
+          "teks": "Artinya “milik”",
+          "ket": "Pertolongan milik Allah",
+          "kata": {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ"}
+        },
+        {
+          "teks": "Artinya “terbuat dari”",
+          "ket": "Pakaian dari sutra halus",
+          "kata": {"lokasi": "76:21:2-3", "teks": "ثِيَابُ سُندُسٍ"}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab makhfudhat. an-Nahw al-Wadhih"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "“Kunci mobil”, “pintu rumah”, “anak tetangga”. Kata pertama barangnya, kata kedua pemiliknya. Urutannya sama dengan bahasa Arab.",
+          "Bedanya, bahasa Arab memberi cap pada pemiliknya, yaitu selalu {jar|jar}."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Bagaimana “milik” dibuat?",
+        "isi": [
+          "Di bahasa Indonesia kita menjejerkan dua kata: “rumah Ali”. Tidak ada kata “milik” di antaranya. Bahasa Arab juga begitu, dan gabungan ini disebut {idhafah|idhafah}.",
+          "Kata pertama adalah bendanya, namanya {mudhaf|mudhaf}. Kata kedua adalah pemiliknya, namanya {mudhafilaih|mudhaf ilaih}.",
+          "Ada dua tandanya. {mudhaf|Mudhaf} tidak bertanwin dan umumnya tidak memakai ال. {mudhafilaih|Mudhaf ilaih} selalu {jar|jar}."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Barang dan pemiliknya",
+        "isi": "Di setiap baris, kata kanan adalah {mudhaf|mudhaf} dan kata kiri {mudhafilaih|mudhaf ilaih}. Bagian berwarna adalah tanda jarnya.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Pertolongan Allah",
+                "arti": "Pertolongan siapa? Allah",
+                "kata": {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ", "bagian": ["نَصْرُ ٱللَّ", "هِ"], "tandai": [1]},
+                "baca": "nashrullaahi"
+              },
+              {
+                "nama": "Hari pembalasan",
+                "arti": "Hari apa? Pembalasan",
+                "kata": {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ", "bagian": ["يَوْمِ ٱلدِّي", "نِ"], "tandai": [1]},
+                "baca": "yaumid-diini"
+              },
+              {
+                "nama": "Malam kemuliaan",
+                "arti": "Malam apa? Kemuliaan",
+                "kata": {"lokasi": "97:3:1-2", "teks": "لَيْلَةُ ٱلْقَدْرِ", "bagian": ["لَيْلَةُ ٱلْقَدْ", "رِ"], "tandai": [1]},
+                "baca": "lailatul qadri"
+              },
+              {
+                "nama": "Api Allah",
+                "arti": "Api siapa? Allah",
+                "kata": {"lokasi": "104:6:1-2", "teks": "نَارُ ٱللَّهِ", "bagian": ["نَارُ ٱللَّ", "هِ"], "tandai": [1]},
+                "baca": "naarullaahi"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara membuatnya",
+        "isi": "Contohnya “kitab Ali”.",
+        "baris": [
+          {
+            "teks": "Ambil kata pertama",
+            "ket": "Kitaabun",
+            "kata": [{"lokasi": "13:38:21", "teks": "كِتَابٌ"}]
+          },
+          {"teks": "Buang tanwin atau ال-nya", "ket": "Jadi kitaabu", "kata": [{"bentuk": "كِتَابُ"}]},
+          {
+            "teks": "Tambah pemiliknya, dibuat jar",
+            "ket": "Kitaabu 'Aliyyin",
+            "kata": [{"bentuk": "كِتَابُ عَلِيٍّ", "bagian": ["كِتَابُ عَلِ", "يٍّ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Falaq ayat 1",
+        "isi": "Ada {idhafah|idhafah} di ujung ayat.",
+        "ayat": {"lokasi": "113:1", "teks": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ"},
+        "baris": [
+          {"arti": "katakanlah", "baca": "qul", "kata": {"lokasi": "113:1:1", "teks": "قُلْ"}},
+          {"arti": "aku berlindung", "baca": "a'uudzu", "kata": {"lokasi": "113:1:2", "teks": "أَعُوذُ"}},
+          {"arti": "kepada Tuhan", "baca": "bi-rabbi", "kata": {"lokasi": "113:1:3", "teks": "بِرَبِّ"}},
+          {
+            "arti": "waktu subuh",
+            "baca": "al-falaqi",
+            "kata": {"lokasi": "113:1:4", "teks": "ٱلْفَلَقِ", "bagian": ["ٱلْفَلَ", "قِ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Tuhan siapa? Tuhan waktu subuh. “Tuhan” menjadi {mudhaf|mudhaf}, dan “waktu subuh” {mudhafilaih|mudhaf ilaih}."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "{mudhaf|Mudhaf} selalu {rafa|rafa'}",
+            "benar": "Ikut tugasnya. Di بِرَبِّ, mudhafnya {jar|jar} karena ada huruf بِـ."
+          },
+          {
+            "salah": "{mudhaf|Mudhaf} boleh diberi ال supaya jelas",
+            "benar": "Umumnya tidak. Kejelasannya datang dari kata kedua."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari pemiliknya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu idhafah.",
+          "ajak": "Tanyakan: milik siapa, atau apa?",
+          "ubin": [
+            {"kata": {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ"}},
+            {"kata": {"lokasi": "88:12:2-3", "teks": "عَيْنٌ جَارِيَةٌ"}},
+            {"kata": {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ"}},
+            {"kata": {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ"}},
+            {"kata": {"lokasi": "97:3:1-2", "teks": "لَيْلَةُ ٱلْقَدْرِ"}},
+            {"kata": {"lokasi": "88:10:2-3", "teks": "جَنَّةٍ عَالِيَةٍ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Kata keduanya sifat, bukan pemilik.",
+          "nama": "Idhafah",
+          "isi": "Benar. Kata kedua menjawab “milik siapa?” atau “apa?”, dan akhirnya jar."
+        },
+        {
+          "minta": "Pada نَصْرُ ٱللَّهِ, mana mudhaf ilaihnya?",
+          "ajak": "Cari kata yang kedua.",
+          "ubin": [
+            {"kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}},
+            {"kata": {"lokasi": "110:1:4", "teks": "ٱللَّهِ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Pemiliknya siapa?",
+          "nama": "Mudhaf ilaih",
+          "kata": {"lokasi": "110:1:4", "teks": "ٱللَّهِ"},
+          "isi": "Benar. Letaknya di belakang, dan akhirnya berbunyi i."
+        },
+        {
+          "minta": "“Malam kemuliaan”, لَيْلَةُ ٱلْقَدْرِ. Mana mudhafnya?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [
+            {"kata": {"lokasi": "97:3:1", "teks": "لَيْلَةُ"}},
+            {"kata": {"lokasi": "97:3:2", "teks": "ٱلْقَدْرِ"}}
+          ],
+          "benar": [0],
+          "salah": "Belum. Cari kata yang pertama.",
+          "nama": "Mudhaf",
+          "kata": {"lokasi": "97:3:1", "teks": "لَيْلَةُ"},
+          "isi": "Benar. Malam adalah kata pertama, tanpa ال dan tanpa tanwin."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Kata kedua menjawab kata pertama",
+      "isi": "Pertolongan siapa? Kata kedua menjawabnya: Allah. Gabungan ini disebut {idhafah|idhafah}. Kata pertamanya {mudhaf|mudhaf}, kata keduanya {mudhafilaih|mudhaf ilaih}.",
+      "visual": {
+        "jenis": "kata",
+        "kata": {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ", "bagian": ["نَصْرُ ٱللَّ", "هِ"], "tandai": [1], "dari": []}
+      }
+    },
+    {
+      "judul": "Kata pertama melepas tanwinnya",
+      "isi": "Kata hari bertanwin kalau sendirian. Di “hari pembalasan”, tanwinnya lepas. Nun di akhir kata untuk dua atau banyak juga lepas.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "suatu hari",
+            "kata": {"lokasi": "90:14:4", "teks": "يَوْمٍ", "bagian": ["يَوْ", "مٍ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "hari (pembalasan)",
+            "kata": {"lokasi": "1:4:2", "teks": "يَوْمِ", "bagian": ["يَوْ", "مِ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Yang pasti jar cuma kata kedua",
+      "isi": "Di “malam kemuliaan”, kata malam bisa berakhir u atau i, menurut tugasnya. Di “bepergian musim dingin”, kata bepergian berakhir a. Kata keduanya selalu {jar|jar}.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "akhir -u",
+            "kata": {"lokasi": "97:3:1-2", "teks": "لَيْلَةُ ٱلْقَدْرِ", "bagian": ["لَيْلَةُ ٱلْقَدْ", "رِ"], "tandai": [1], "dari": ["laylah", "qadr"]}
+          },
+          {
+            "label": "akhir -i",
+            "kata": {"lokasi": "97:1:4-5", "teks": "لَيْلَةِ ٱلْقَدْرِ", "bagian": ["لَيْلَةِ ٱلْقَدْ", "رِ"], "tandai": [1], "dari": ["laylah", "qadr"]}
+          },
+          {
+            "label": "akhir -a",
+            "kata": {"lokasi": "106:2:2-3", "teks": "رِحْلَةَ ٱلشِّتَآءِ", "bagian": ["رِحْلَةَ ٱلشِّتَآ", "ءِ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang idhafah?",
+    "syarat": "susunan=idhafah",
+    "benar": "{kunci} adalah idhafah.",
+    "salah": "{pilihan} bukan idhafah.",
+    "lulus": "Kamu sudah mengenali idhafah. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ", "alasan": "Kata keduanya sifat. Kata pertamanya bertanwin."},
+          {"lokasi": "104:6:1-2", "teks": "نَارُ ٱللَّهِ"},
+          {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "alasan": "Kata pertamanya fi'il."},
+          {"lokasi": "105:4:3-4", "teks": "مِّن سِجِّيلٍ", "alasan": "Kata pertamanya huruf jar."}
+        ],
+        "jawab": 1,
+        "alasan": "Api siapa? Allah."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "97:3:1-2", "teks": "لَيْلَةُ ٱلْقَدْرِ"},
+          {"lokasi": "101:7:3-4", "teks": "عِيشَةٍ رَّاضِيَةٍ", "alasan": "Kata keduanya sifat. Kata pertamanya bertanwin."},
+          {"lokasi": "104:2:2-3", "teks": "جَمَعَ مَالًا", "alasan": "Kata pertamanya fi'il."},
+          {"lokasi": "103:2:3-4", "teks": "لَفِى خُسْرٍ", "alasan": "Kata pertamanya huruf."}
+        ],
+        "jawab": 0,
+        "alasan": "Malam apa? Kemuliaan."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ", "alasan": "Kata keduanya sifat."},
+          {"lokasi": "99:2:1-2", "teks": "وَأَخْرَجَتِ ٱلْأَرْضُ", "alasan": "Kata pertamanya fi'il."},
+          {"lokasi": "98:3:2-3", "teks": "كُتُبٌ قَيِّمَةٌ", "alasan": "Kata keduanya sifat. Kata pertamanya bertanwin."},
+          {"lokasi": "88:1:3-4", "teks": "حَدِيثُ ٱلْغَـٰشِيَةِ"}
+        ],
+        "jawab": 3,
+        "alasan": "Berita apa? Kata kedua menjawabnya."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ", "alasan": "Kata pertamanya huruf jar."},
+          {"lokasi": "88:12:2-3", "teks": "عَيْنٌ جَارِيَةٌ", "alasan": "Kata keduanya sifat."},
+          {"lokasi": "102:5:4-5", "teks": "عِلْمَ ٱلْيَقِينِ"},
+          {"lokasi": "110:1:2-3", "teks": "جَآءَ نَصْرُ", "alasan": "Kata pertamanya fi'il."}
+        ],
+        "jawab": 2,
+        "alasan": "Pengetahuan yang bagaimana? Kata kedua menjawabnya."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "100:9:6-7", "teks": "فِى ٱلْقُبُورِ", "alasan": "Kata pertamanya huruf jar."},
+          {"lokasi": "106:2:2-3", "teks": "رِحْلَةَ ٱلشِّتَآءِ"},
+          {"lokasi": "99:3:1-2", "teks": "وَقَالَ ٱلْإِنسَـٰنُ", "alasan": "Kata pertamanya fi'il."},
+          {"lokasi": "88:10:2-3", "teks": "جَنَّةٍ عَالِيَةٍ", "alasan": "Kata keduanya sifat. Kata pertamanya bertanwin."}
+        ],
+        "jawab": 1,
+        "alasan": "Bepergian kapan? Musim dingin."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Mudhaf dan mudhaf ilaih",
+    "baris": [
+      {"kata": {"lokasi": "110:1:3", "teks": "نَصْرُ", "dari": []}, "teks": "Mudhaf: tanpa tanwin"},
+      {
+        "kata": {"lokasi": "110:1:4", "teks": "ٱللَّهِ", "bagian": ["ٱللَّ", "هِ"], "tandai": [1], "dari": []},
+        "teks": "Mudhaf ilaih: selalu jar"
+      },
+      {
+        "kata": {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ", "bagian": ["يَوْمِ ٱلدِّي", "نِ"], "tandai": [1], "dari": []},
+        "teks": "Hari pembalasan"
+      }
+    ],
+    "isi": "Kalau kata kedua menjawab “milik siapa?” atau “apa?”, itu {idhafah|idhafah}. {mudhaf|Mudhaf} ikut tugasnya sendiri.",
+    "selain": {
+      "kata": {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ"},
+      "teks": "Api yang panas. Kata kedua sifat, bukan idhafah."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["laylah", "qadr", "syahr", "yawm", "syita"],
+          "kata": ["syahr", "syita", "laylah", "yawm", "qadr"],
+          "ingat": {
+            "laylah": "Ada di al-Qadr ayat 3, lebih baik dari seribu bulan.",
+            "qadr": "Nama surah al-Qadr diambil dari kata ini.",
+            "syahr": "Ada di al-Qadr ayat 3, jumlahnya seribu.",
+            "yawm": "Ada di al-Fatihah ayat 4, sebelum kata pembalasan.",
+            "syita": "Ada di Quraisy ayat 2, lawannya musim panas."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {
+          "id": "kenapa-1",
+          "kata": {"lokasi": "110:1:4", "teks": "ٱللَّهِ", "bagian": ["ٱللَّ", "هِ"], "tandai": [1]},
+          "ayat": {"lokasi": "110:1", "kata": ["إِذَا", "جَآءَ", "نَصْرُ", "ٱللَّهِ", "وَٱلْفَتْحُ"]},
+          "pilihan": ["kedudukan=pelaku", "kedudukan=mudhaf-ilaih", "kedudukan=majrur"],
+          "jawab": 1,
+          "petunjuk": "Pertolongan siapa?",
+          "alasan": "Pertolongan milik Allah, jadi {kata} mudhaf ilaih dari نَصْرُ. I'rabnya jar."
+        },
+        {
+          "id": "kenapa-2",
+          "kata": {"lokasi": "97:1:4", "teks": "لَيْلَةِ", "bagian": ["لَيْلَ", "ةِ"], "tandai": [1]},
+          "ayat": {"lokasi": "97:1", "kata": ["إِنَّآ", "أَنزَلْنَـٰهُ", "فِى", "لَيْلَةِ", "ٱلْقَدْرِ"]},
+          "pilihan": ["kedudukan=majrur", "kedudukan=mudhaf-ilaih", "kedudukan=dikenai"],
+          "jawab": 0,
+          "petunjuk": "Lihat huruf tepat sebelum {kata}.",
+          "alasan": "Ini mudhaf. Tugasnya sendiri setelah huruf jar فِى, jadi i'rabnya jar."
+        },
+        {
+          "id": "kenapa-3",
+          "kata": {"lokasi": "91:13:3", "teks": "رَسُولُ", "bagian": ["رَسُو", "لُ"], "tandai": [1]},
+          "ayat": {"lokasi": "91:13:1-4", "kata": ["فَقَالَ", "لَهُمْ", "رَسُولُ", "ٱللَّهِ"]},
+          "pilihan": ["kedudukan=mudhaf-ilaih", "kedudukan=dikenai", "kedudukan=pelaku"],
+          "jawab": 2,
+          "petunjuk": "Siapa yang berkata?",
+          "alasan": "Rasul Allah yang berkata, jadi {kata} pelaku dari قَالَ. Mudhaf di sini rafa'."
+        },
+        {
+          "id": "kenapa-4",
+          "kata": {"lokasi": "113:1:4", "teks": "ٱلْفَلَقِ", "bagian": ["ٱلْفَلَ", "قِ"], "tandai": [1]},
+          "ayat": {"lokasi": "113:1", "kata": ["قُلْ", "أَعُوذُ", "بِرَبِّ", "ٱلْفَلَقِ"]},
+          "pilihan": ["kedudukan=majrur", "kedudukan=mudhaf-ilaih", "kedudukan=pelaku"],
+          "jawab": 1,
+          "petunjuk": "Tuhan yang menguasai apa?",
+          "alasan": "Kata kedua sesudah بِرَبِّ, jadi {kata} mudhaf ilaih. I'rabnya jar."
+        },
+        {
+          "id": "kenapa-5",
+          "kata": {"lokasi": "89:13:4", "teks": "سَوْطَ", "bagian": ["سَوْ", "طَ"], "tandai": [1]},
+          "ayat": {"lokasi": "89:13", "kata": ["فَصَبَّ", "عَلَيْهِمْ", "رَبُّكَ", "سَوْطَ", "عَذَابٍ"]},
+          "pilihan": ["kedudukan=dikenai", "kedudukan=pelaku", "kedudukan=mudhaf-ilaih"],
+          "jawab": 0,
+          "petunjuk": "Apa yang ditimpakan?",
+          "alasan": "Cemeti itulah yang ditimpakan, jadi {kata} dikenai perbuatan فَصَبَّ. Mudhaf di sini nashab."
+        },
+        {
+          "id": "kenapa-6",
+          "kata": {"lokasi": "105:1:7", "teks": "ٱلْفِيلِ", "bagian": ["ٱلْفِي", "لِ"], "tandai": [1]},
+          "ayat": {"lokasi": "105:1", "kata": ["أَلَمْ", "تَرَ", "كَيْفَ", "فَعَلَ", "رَبُّكَ", "بِأَصْحَـٰبِ", "ٱلْفِيلِ"]},
+          "pilihan": ["kedudukan=dikenai", "kedudukan=majrur", "kedudukan=mudhaf-ilaih"],
+          "jawab": 2,
+          "petunjuk": "Tentara apa?",
+          "alasan": "Kata kedua sesudah أَصْحَـٰبِ, jadi {kata} mudhaf ilaih. I'rabnya jar."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "97:3", "kata": ["لَيْلَةُ", "ٱلْقَدْرِ", "خَيْرٌ", "مِّنْ", "أَلْفِ", "شَهْرٍ"]},
+        {"lokasi": "91:13", "kata": ["فَقَالَ", "لَهُمْ", "رَسُولُ", "ٱللَّهِ", "نَاقَةَ", "ٱللَّهِ", "وَسُقْيَـٰهَا"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "97:3:1",
+          "pilihan": ["yawm", "laylah", "ashr", "syams"],
+          "jawab": 1,
+          "alasan": "Kata pertama di idhafah ini. Apa yang lebih baik dari seribu bulan?"
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "97:3:2",
+          "pilihan": ["nimah", "khusr", "qadr", "ilm"],
+          "jawab": 2,
+          "alasan": "Malam apa? Kata kedua menjawabnya."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "97:3:6",
+          "pilihan": ["yawm", "ashr", "syahr", "syams"],
+          "jawab": 2,
+          "alasan": "Seribu apa? Kata kedua menjawabnya."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "91:13:3",
+          "pilihan": ["abd", "rasul", "qawm", "rajul"],
+          "jawab": 1,
+          "alasan": "Kata pertama di “rasul Allah”. Dia yang berkata kepada kaumnya."
+        }
+      ]
+    }
+  ]
+}

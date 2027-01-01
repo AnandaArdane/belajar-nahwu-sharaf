@@ -31,6 +31,36 @@
     ]},
     {"id": "nimah", "ar": "نِعْمَة", "pelajaran": "5.3", "arti": [
       {"arti": "nikmat", "lokasi": "93:11:2", "kutipan": "terhadap nikmat Tuhan-mu"}
+    ]},
+    {"id": "maa", "ar": "مَآء", "pelajaran": "5.4", "arti": [
+      {"arti": "air", "lokasi": "78:14:4", "kutipan": "dari awan air yang banyak tercurah"}
+    ]},
+    {"id": "hathab", "ar": "حَطَب", "pelajaran": "5.4", "arti": [
+      {"arti": "kayu bakar", "lokasi": "111:4:3", "kutipan": "pembawa kayu bakar"}
+    ]},
+    {"id": "afwaj", "ar": "أَفْوَاج", "pelajaran": "5.4", "arti": [
+      {"arti": "berbondong-bondong", "lokasi": "110:2:7", "kutipan": "dengan berbondong-bondong"}
+    ]},
+    {"id": "tin", "ar": "تِين", "pelajaran": "5.5", "arti": [
+      {"arti": "tin", "lokasi": "95:1:1", "kutipan": "Demi (buah) tin"}
+    ]},
+    {"id": "sijjil", "ar": "سِجِّيل", "pelajaran": "5.5", "arti": [
+      {"arti": "tanah yang terbakar", "lokasi": "105:4:4", "kutipan": "dari tanah yang terbakar"}
+    ]},
+    {"id": "ihn", "ar": "عِهْن", "pelajaran": "5.5", "arti": [
+      {"arti": "bulu", "lokasi": "101:5:3", "kutipan": "seperti bulu yang dihambur-hamburkan"}
+    ]},
+    {"id": "hatta", "ar": "حَتَّىٰ", "pelajaran": "5.5", "arti": [
+      {"arti": "sampai", "lokasi": "97:5:3", "kutipan": "sampai terbit fajar"}
+    ]},
+    {"id": "laylah", "ar": "لَيْلَة", "pelajaran": "5.6", "arti": [
+      {"arti": "malam", "lokasi": "97:3:1", "kutipan": "Malam kemuliaan itu"}
+    ]},
+    {"id": "qadr", "ar": "قَدْر", "pelajaran": "5.6", "arti": [
+      {"arti": "kemuliaan", "lokasi": "97:3:2", "kutipan": "Malam kemuliaan"}
+    ]},
+    {"id": "syahr", "ar": "شَهْر", "pelajaran": "5.6", "arti": [
+      {"arti": "bulan", "lokasi": "97:3:6", "kutipan": "lebih baik dari seribu bulan"}
     ]}
   ]
 }
