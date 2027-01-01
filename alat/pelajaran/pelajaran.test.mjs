@@ -108,6 +108,23 @@ test('teori berisi arti, ciri-ciri, lebih dalam, dan coba sendiri', () => {
   uji('2.3', (t) => { t.coba.ronde[0].benar.pop(); }, /tidak cocok dengan \S+ menurut data/);
 });
 
+test('uraian menjelaskan dulu sebelum tabel, dan contohnya dari ayat atau bentuk yang terdaftar', () => {
+  const uji = (ubah, pesan) => {
+    const p = salin(pelajaran['2.10.json']);
+    ubah(p.teori.uraian, p.teori);
+    assert.match(periksaPelajaran(p, r).join('\n'), pesan);
+  };
+  const nomor = (jenis) => pelajaran['2.10.json'].teori.uraian.findIndex((u) => u.jenis === jenis);
+  uji((_, t) => { delete t.uraian; }, /uraian belum diisi/);
+  uji((u) => { u[0].jenis = 'cerita'; }, /cerita tidak dikenal/);
+  uji((u) => { u.splice(nomor('dasar'), 2); }, /tabel harus didahului penjelasannya/);
+  uji((u) => { u.pop(); }, /keliru belum ada/);
+  uji((u) => { u[nomor('tabel')].grup[0].baris[0].kata = { bentuk: 'كِتَابُهَ' }; }, /belum ada di bentuk\.json/);
+  uji((u) => { u[nomor('bedah')].baris[0].kata = { lokasi: '1:1:1', teks: 'بِسْمِ' }; }, /bukan bagian dari 109:6/);
+  // Bentuk contoh tidak boleh dipakai sebagai kata dari ayat.
+  uji((_, t) => { t.arti.kartu[0].kata = { bentuk: 'كِتَابِي' }; }, /cuma boleh di uraian/);
+});
+
 test('contoh kurikulum yang ejaannya berbeda ditolak', () => {
   const k = salin(r.kurikulum);
   k.pelajaran[0].contoh[0].teks = 'ٱلْكِتَٰبُ';
@@ -330,6 +347,7 @@ test('istilah dan syarat dicocokkan dengan kurikulum', () => {
   };
   assert.match(ubah('istilah', (i) => { i.isim.pelajaran = '3.1'; }), /di kurikulum diajarkan di 2\.1/);
   assert.match(ubah('istilah', (i) => { delete i.isim.contoh; }), /contoh belum diisi/);
+  assert.match(ubah('bentuk', (b) => { b['كِتَابِي'] = ''; }), /rujukannya belum diisi/);
   assert.match(ubah('syarat', (s) => { s.al.pelajaran = '12.1'; }), /tidak ada di kurikulum/);
 });
 

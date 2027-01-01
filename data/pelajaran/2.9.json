@@ -16,7 +16,12 @@
           "arti": "Kata ganti, seperti aku, kamu, dan dia.",
           "isi": "Kata ini artinya dia, untuk laki-laki. Di ayat ini, yang dimaksud adalah Allah."
         },
-        {"nama": "Munfashil", "kata": {"lokasi": "109:4:2", "teks": "أَنَا۠"}, "arti": "Kata ganti yang ditulis sendiri.", "isi": "Munfashil artinya terpisah. Kata ini artinya aku."}
+        {
+          "nama": "Munfashil",
+          "kata": {"lokasi": "109:4:2", "teks": "أَنَا۠"},
+          "arti": "Kata ganti yang ditulis sendiri.",
+          "isi": "Munfashil artinya terpisah. Kata ini artinya aku."
+        }
       ],
       "catatan": "Karena al-Quran sering memakai “Dia”, “kami”, dan “kamu”. Kamu perlu tahu siapa yang dimaksud."
     },
@@ -43,13 +48,196 @@
       "judul": "Dia, mereka, dan iyyaka",
       "isi": "Iyyaka artinya Engkau juga, tetapi dipakai untuk yang dikenai perbuatan: Engkau yang kami sembah.",
       "baris": [
-        {"teks": "Dia laki-laki", "ket": "Untuk isim yang mudzakkar", "kata": {"lokasi": "112:1:2", "teks": "هُوَ"}},
-        {"teks": "Dia perempuan", "ket": "Untuk isim yang muannats", "kata": {"lokasi": "97:5:2", "teks": "هِىَ"}},
+        {
+          "teks": "Dia laki-laki",
+          "ket": "Untuk isim yang mudzakkar",
+          "kata": {"lokasi": "112:1:2", "teks": "هُوَ"}
+        },
+        {
+          "teks": "Dia perempuan",
+          "ket": "Untuk isim yang muannats",
+          "kata": {"lokasi": "97:5:2", "teks": "هِىَ"}
+        },
         {"teks": "Mereka", "ket": "Untuk banyak orang", "kata": {"lokasi": "70:23:2", "teks": "هُمْ"}},
-        {"teks": "Engkau, yang dikenai perbuatan", "ket": "Di depan, jadi artinya hanya kepada Engkau", "kata": {"lokasi": "1:5:1", "teks": "إِيَّاكَ"}}
+        {
+          "teks": "Engkau, yang dikenai perbuatan",
+          "ket": "Di depan, jadi artinya hanya kepada Engkau",
+          "kata": {"lokasi": "1:5:1", "teks": "إِيَّاكَ"}
+        }
       ],
-      "rujukan": "al-Ajurrumiyyah, bab mubtada dan bab maf'ul bih"
+      "rujukan": "an-Nahw al-Wadhih, bab dhamir munfashil"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "“Ali datang. Ali duduk. Ali makan.” Capek, kan? Lebih enak “Ali datang. Dia duduk.” Kata ganti membuat kita tidak mengulang nama.",
+          "Bedanya, bahasa Arab membedakan dia laki-laki dan dia perempuan, kamu laki-laki dan kamu perempuan, serta berdua dan banyak."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa yang membedakan kata ganti?",
+        "isi": [
+          "Di bahasa Indonesia, “dia” bisa untuk siapa saja. Di bahasa Arab, kata gantinya dipilih dari tiga pertanyaan.",
+          "Pertama, siapa dia: yang berbicara, yang diajak bicara, atau yang dibicarakan. Kedua, laki-laki atau perempuan. Ketiga, berapa orang: satu, dua, atau banyak.",
+          "Tabelnya dibagi menurut pertanyaan pertama. Untuk “aku” dan “kami”, laki-laki dan perempuan memakai kata yang sama."
+        ],
+        "baris": [
+          {"teks": "Yang dibicarakan", "ket": "Dia, mereka", "kata": [{"lokasi": "2:29:1", "teks": "هُوَ"}]},
+          {"teks": "Yang diajak bicara", "ket": "Kamu, kalian", "kata": [{"bentuk": "أَنْتَ"}]},
+          {"teks": "Yang berbicara", "ket": "Aku, kami", "kata": [{"lokasi": "15:49:4", "teks": "أَنَا"}]}
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Semua kata ganti yang berdiri sendiri",
+        "isi": "Yang sering muncul di al-Quran: dia, mereka, kamu, kalian, aku, kami.",
+        "grup": [
+          {
+            "nama": "Yang dibicarakan",
+            "baris": [
+              {
+                "nama": "Dia, laki-laki",
+                "arti": "Satu orang atau benda",
+                "kata": {"lokasi": "2:29:1", "teks": "هُوَ"},
+                "baca": "huwa"
+              },
+              {
+                "nama": "Dia, perempuan",
+                "arti": "Satu orang atau benda",
+                "kata": {"bentuk": "هِيَ"},
+                "baca": "hiya"
+              },
+              {
+                "nama": "Mereka berdua",
+                "arti": "Laki-laki atau perempuan",
+                "kata": {"lokasi": "9:40:13", "teks": "هُمَا"},
+                "baca": "humaa"
+              },
+              {
+                "nama": "Mereka",
+                "arti": "Laki-laki, atau campuran",
+                "kata": {"lokasi": "2:4:11", "teks": "هُمْ"},
+                "baca": "hum"
+              },
+              {
+                "nama": "Mereka, perempuan",
+                "arti": "Semuanya perempuan",
+                "kata": {"bentuk": "هُنَّ"},
+                "baca": "hunna"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Semua kata ganti yang berdiri sendiri",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Yang diajak bicara",
+            "baris": [
+              {"nama": "Kamu, laki-laki", "arti": "Satu orang", "kata": {"bentuk": "أَنْتَ"}, "baca": "anta"},
+              {"nama": "Kamu, perempuan", "arti": "Satu orang", "kata": {"bentuk": "أَنْتِ"}, "baca": "anti"},
+              {
+                "nama": "Kalian berdua",
+                "arti": "Laki-laki atau perempuan",
+                "kata": {"bentuk": "أَنْتُمَا"},
+                "baca": "antumaa"
+              },
+              {
+                "nama": "Kalian",
+                "arti": "Laki-laki, atau campuran",
+                "kata": {"bentuk": "أَنْتُمْ"},
+                "baca": "antum"
+              },
+              {
+                "nama": "Kalian, perempuan",
+                "arti": "Semuanya perempuan",
+                "kata": {"bentuk": "أَنْتُنَّ"},
+                "baca": "antunna"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Semua kata ganti yang berdiri sendiri",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Yang berbicara",
+            "baris": [
+              {
+                "nama": "Aku",
+                "arti": "Laki-laki atau perempuan",
+                "kata": {"lokasi": "15:49:4", "teks": "أَنَا"},
+                "baca": "ana"
+              },
+              {
+                "nama": "Kami",
+                "arti": "Dua orang atau lebih",
+                "kata": {"lokasi": "2:11:10", "teks": "نَحْنُ"},
+                "baca": "nahnu"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara menghafalnya",
+        "isi": "Lihat awal dan akhirnya.",
+        "baris": [
+          {
+            "teks": "Diawali أَنْـ",
+            "ket": "Yang diajak bicara: kamu, kalian",
+            "kata": [{"bentuk": "أَنْتَ"}, {"bentuk": "أَنْتُمْ"}]
+          },
+          {
+            "teks": "Diawali هـ",
+            "ket": "Yang dibicarakan: dia, mereka",
+            "kata": [{"lokasi": "2:29:1", "teks": "هُوَ"}, {"lokasi": "2:4:11", "teks": "هُمْ"}]
+          },
+          {
+            "teks": "Diakhiri ـُمْ",
+            "ket": "Banyak",
+            "kata": [{"lokasi": "2:4:11", "teks": "هُمْ"}, {"bentuk": "أَنْتُمْ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Ikhlas ayat 1",
+        "isi": "Ada satu kata ganti di sini.",
+        "ayat": {"lokasi": "112:1", "teks": "قُلْ هُوَ ٱللَّهُ أَحَدٌ"},
+        "baris": [
+          {"arti": "katakanlah", "baca": "qul", "kata": {"lokasi": "112:1:1", "teks": "قُلْ"}},
+          {"arti": "Dia", "baca": "huwa", "kata": {"lokasi": "112:1:2", "teks": "هُوَ"}},
+          {"arti": "Allah", "baca": "allaahu", "kata": {"lokasi": "112:1:3", "teks": "ٱللَّهُ"}},
+          {"arti": "Maha Esa", "baca": "ahadun", "kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ"}}
+        ],
+        "penutup": "هُوَ dipakai untuk laki-laki, dan juga untuk Allah. Ini aturan bahasa, bukan berarti Allah punya jenis kelamin."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "“Mereka” cuma untuk laki-laki",
+            "benar": "هُمْ dipakai untuk laki-laki, dan juga untuk kelompok campuran."
+          },
+          {
+            "salah": "“Kami” selalu berarti banyak",
+            "benar": "Allah menyebut diri-Nya “Kami” untuk menunjukkan keagungan, bukan jumlah."
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "ubin",
       "judul": "Coba cari kata gantinya",
@@ -85,10 +273,31 @@
           "nama": "Mereka",
           "kata": {"lokasi": "70:23:2", "teks": "هُمْ"},
           "isi": "Benar. Kata ini dibaca hum, artinya mereka."
+        },
+        {
+          "minta": "Kamu berbicara kepada sekelompok teman. Kata gantinya apa?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [
+            {"kata": {"lokasi": "2:4:11", "teks": "هُمْ"}},
+            {"kata": {"bentuk": "أَنْتُمْ"}},
+            {"kata": {"bentuk": "أَنْتَ"}},
+            {"kata": {"lokasi": "2:11:10", "teks": "نَحْنُ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Mereka sedang diajak bicara, dan banyak.",
+          "nama": "Kalian",
+          "kata": {"bentuk": "أَنْتُمْ"},
+          "isi": "Benar. Mereka diajak bicara, dan jumlahnya banyak."
         }
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Yang berbicara dan yang diajak bicara",

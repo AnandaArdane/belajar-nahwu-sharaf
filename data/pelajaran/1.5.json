@@ -28,7 +28,11 @@
           "judul": "Kata kerja di bahasa Arab",
           "baris": [
             {"teks": "Menyebut perbuatan", "ket": "Artinya berkata", "kata": {"kosakata": "qala"}},
-            {"teks": "Sering sudah ada pelakunya", "ket": "Artinya “Dia menciptakan”", "kata": {"kosakata": "khalaqa"}}
+            {
+              "teks": "Sering sudah ada pelakunya",
+              "ket": "Artinya “Dia menciptakan”",
+              "kata": {"kosakata": "khalaqa"}
+            }
           ]
         },
         {
@@ -46,8 +50,62 @@
         {"teks": "Kata kerja", "ket": "Pelajaran ini", "kata": {"kosakata": "khalaqa"}},
         {"teks": "Kata seperti “di” dan “dan”", "ket": "Dibahas di pelajaran 1.6"}
       ],
-      "rujukan": "al-Ajurrumiyyah, bab kalam. an-Nahw al-Wadhih"
+      "rujukan": "al-Ajurrumiyyah, bab kalam. Syadza al-'Arf"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Bayangkan video pendek. Ada sesuatu yang bergerak atau terjadi: menulis, masuk, menciptakan. Itulah kata kerja. Kata benda lebih mirip foto: diam, cuma menunjukkan “ini pena”.",
+          "Kalau sebuah kata bisa dibayangkan sebagai video, biasanya itu kata kerja."
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Kenali dari pertanyaannya",
+        "isi": "Coba tanyakan dua hal ini.",
+        "baris": [
+          {
+            "teks": "“Apa yang dilakukan?”",
+            "ket": "Menciptakan. Berarti kata kerja",
+            "kata": [{"lokasi": "96:2:1", "teks": "خَلَقَ"}]
+          },
+          {
+            "teks": "“Siapa yang melakukannya?”",
+            "ket": "“Dia”, sudah ada di dalam kata itu",
+            "kata": [{"lokasi": "96:2:1", "teks": "خَلَقَ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-'Alaq ayat 2",
+        "isi": "Cari satu kata kerjanya.",
+        "ayat": {"lokasi": "96:2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ مِنْ عَلَقٍ"},
+        "baris": [
+          {"arti": "Dia menciptakan", "baca": "khalaqa", "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}},
+          {"arti": "manusia", "baca": "al-insaana", "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"}},
+          {"arti": "dari", "baca": "min", "kata": {"lokasi": "96:2:3", "teks": "مِنْ"}},
+          {"arti": "segumpal darah", "baca": "'alaqin", "kata": {"lokasi": "96:2:4", "teks": "عَلَقٍ"}}
+        ],
+        "penutup": "Cuma kata pertama yang berupa perbuatan. Di dalamnya sudah ada “Dia”, yaitu Allah."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Harus ada kata “dia” di depan kata kerja",
+            "benar": "Di bahasa Arab tidak perlu. خَلَقَ sudah berarti “Dia menciptakan”."
+          },
+          {
+            "salah": "Kata kerja selalu gerakan badan",
+            "benar": "Mengetahui dan mengira juga kata kerja, walaupun tidak kelihatan."
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "ubin",
       "judul": "Coba cari perbuatannya",
@@ -55,7 +113,14 @@
         {
           "minta": "Tunjukkan satu perbuatan.",
           "ajak": "Pilih kata yang bisa dilakukan.",
-          "ubin": [{"teks": "menulis"}, {"teks": "pena"}, {"teks": "berjalan"}, {"teks": "bumi"}, {"teks": "berkata"}, {"teks": "manusia"}],
+          "ubin": [
+            {"teks": "menulis"},
+            {"teks": "pena"},
+            {"teks": "berjalan"},
+            {"teks": "bumi"},
+            {"teks": "berkata"},
+            {"teks": "manusia"}
+          ],
           "benar": [0, 2, 4],
           "salah": "Itu nama, bukan perbuatan. Cari kata yang bisa dilakukan.",
           "nama": "Kata kerja",
@@ -75,10 +140,31 @@
           "nama": "Kata kerja",
           "kata": {"kosakata": "khalaqa"},
           "isi": "Benar. خَلَقَ berarti menciptakan, dan menciptakan adalah perbuatan."
+        },
+        {
+          "minta": "Mana yang seperti “video”, bukan “foto”?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [
+            {"kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"}, "teks": "manusia"},
+            {"kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ"}, "teks": "dengan pena"},
+            {"kata": {"lokasi": "110:1:2", "teks": "جَآءَ"}, "teks": "telah datang"},
+            {"kata": {"lokasi": "1:4:2", "teks": "يَوْمِ"}, "teks": "hari"}
+          ],
+          "benar": [2],
+          "salah": "Belum. Itu seperti foto. Cari yang bercerita.",
+          "nama": "Kata kerja",
+          "kata": {"lokasi": "110:1:2", "teks": "جَآءَ"},
+          "isi": "Benar. Datang adalah perbuatan."
         }
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Kata kerja",

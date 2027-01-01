@@ -52,7 +52,11 @@
               "ket": "Tanwinnya hilang",
               "kata": {"lokasi": "73:16:3", "teks": "ٱلرَّسُولَ", "bagian": ["ٱل", "رَّسُولَ"], "tandai": [0]}
             },
-            {"teks": "Nama", "ket": "Nama orang, suku, atau tempat", "kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ"}}
+            {
+              "teks": "Nama",
+              "ket": "Nama orang, suku, atau tempat",
+              "kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ"}
+            }
           ]
         }
       ],
@@ -62,7 +66,11 @@
       "judul": "Ada lima macam ma'rifah",
       "isi": "Kesamaannya satu: semuanya sudah jelas yang mana. Hari ini cukup kenal dua dulu.",
       "baris": [
-        {"teks": "Nama", "ket": "Orang, suku, atau tempat", "kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ"}},
+        {
+          "teks": "Nama",
+          "ket": "Orang, suku, atau tempat",
+          "kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ"}
+        },
         {
           "teks": "Isim yang ada ال",
           "ket": "Misalnya “rasul itu”",
@@ -72,8 +80,68 @@
         {"teks": "Isim yang digabung dengan ma'rifah", "ket": "Misalnya “Tuhanmu”. Pelajaran 2.10"},
         {"teks": "Kata tunjuk", "ket": "Misalnya “ini”. Pelajaran 2.11"}
       ],
-      "rujukan": "al-Ajurrumiyyah, bab na'at. an-Nahw al-Wadhih"
+      "rujukan": "al-Ajurrumiyyah, bab na'at. Mutammimah"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Kamu bercerita, “Kemarin ada tamu datang.” Tamu siapa? Belum jelas. Lalu kamu lanjutkan, “Tamu itu membawa kue.” Sekarang sudah jelas, yaitu tamu yang tadi.",
+          "Yang pertama {nakirah|nakirah}, yang kedua {marifah|ma'rifah}. Al-Quran juga bercerita begitu."
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara memutuskan",
+        "isi": "Tanyakan satu hal: yang mana?",
+        "baris": [
+          {
+            "teks": "“Yang mana?” Tidak ada jawabannya",
+            "ket": "Seorang rasul, jadi nakirah",
+            "kata": [{"lokasi": "73:15:11", "teks": "رَسُولًا"}]
+          },
+          {
+            "teks": "“Yang mana?” Sudah ada jawabannya",
+            "ket": "Rasul yang tadi itu, jadi ma'rifah",
+            "kata": [{"lokasi": "73:16:3", "teks": "ٱلرَّسُولَ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: an-Nur ayat 35",
+        "isi": "Kata yang sama disebut dua kali berturut-turut.",
+        "ayat": {"lokasi": "24:35:9-10", "teks": "مِصْبَاحٌ ٱلْمِصْبَاحُ"},
+        "baris": [
+          {
+            "arti": "sebuah pelita",
+            "baca": "mishbaahun",
+            "kata": {"lokasi": "24:35:9", "teks": "مِصْبَاحٌ", "bagian": ["مِصْبَا", "حٌ"], "tandai": [1]}
+          },
+          {
+            "arti": "pelita itu",
+            "baca": "al-mishbaahu",
+            "kata": {"lokasi": "24:35:10", "teks": "ٱلْمِصْبَاحُ", "bagian": ["ٱلْ", "مِصْبَاحُ"], "tandai": [0]}
+          }
+        ],
+        "penutup": "Pertama kali disebut, belum jelas pelita yang mana. Kedua kali, yang dimaksud adalah pelita yang tadi, jadi memakai ال."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Semua kata bertanwin pasti {nakirah|nakirah}",
+            "benar": "Nama orang bisa bertanwin, seperti مُّحَمَّدٌ, tetapi tetap {marifah|ma'rifah}."
+          },
+          {
+            "salah": "{marifah|Ma'rifah} harus ada ال",
+            "benar": "Nama, kata ganti, dan kata tunjuk tidak memakai ال, tetapi sudah jelas."
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "kitab",
       "judul": "Coba ambilkan kitabnya",
@@ -96,6 +164,12 @@
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Nakirah dan ma'rifah",

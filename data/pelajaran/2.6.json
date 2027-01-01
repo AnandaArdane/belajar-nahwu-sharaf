@@ -8,7 +8,12 @@
   "teori": {
     "arti": {
       "kartu": [
-        {"nama": "Mufrad", "kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ"}, "arti": "Isim untuk satu.", "isi": "Artinya seorang laki-laki. Orangnya cuma satu."},
+        {
+          "nama": "Mufrad",
+          "kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ"},
+          "arti": "Isim untuk satu.",
+          "isi": "Artinya seorang laki-laki. Orangnya cuma satu."
+        },
         {
           "nama": "Mutsanna",
           "kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "bagian": ["رَجُلَ", "انِ"], "tandai": [1]},
@@ -23,9 +28,21 @@
         {
           "judul": "Lihat akhirannya",
           "baris": [
-            {"teks": "Akhirannya -ani", "ket": "Dua orang laki-laki", "kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "bagian": ["رَجُلَ", "انِ"], "tandai": [1]}},
-            {"teks": "Atau akhirannya -aini", "ket": "Dua mata", "kata": {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ", "bagian": ["عَيْنَ", "يْنِ"], "tandai": [1]}},
-            {"teks": "Bentuk satunya masih utuh", "ket": "Laki-laki, sebelum ditambah akhiran", "kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ"}}
+            {
+              "teks": "Akhirannya -ani",
+              "ket": "Dua orang laki-laki",
+              "kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "bagian": ["رَجُلَ", "انِ"], "tandai": [1]}
+            },
+            {
+              "teks": "Atau akhirannya -aini",
+              "ket": "Dua mata",
+              "kata": {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ", "bagian": ["عَيْنَ", "يْنِ"], "tandai": [1]}
+            },
+            {
+              "teks": "Bentuk satunya masih utuh",
+              "ket": "Laki-laki, sebelum ditambah akhiran",
+              "kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ"}
+            }
           ]
         }
       ],
@@ -36,12 +53,84 @@
       "isi": "Bahasa Indonesia cukup dengan satu dan banyak. Bahasa Arab punya tiga hitungan.",
       "baris": [
         {"teks": "Satu: mufrad", "ket": "Seorang laki-laki", "kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ"}},
-        {"teks": "Dua: mutsanna", "ket": "Dua orang laki-laki", "kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "bagian": ["رَجُلَ", "انِ"], "tandai": [1]}},
-        {"teks": "Tiga atau lebih: jamak", "ket": "Beberapa laki-laki. Pelajaran 2.7 dan 2.8", "kata": {"lokasi": "24:37:1", "teks": "رِجَالٌ"}},
+        {
+          "teks": "Dua: mutsanna",
+          "ket": "Dua orang laki-laki",
+          "kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "bagian": ["رَجُلَ", "انِ"], "tandai": [1]}
+        },
+        {
+          "teks": "Tiga atau lebih: jamak",
+          "ket": "Beberapa laki-laki. Pelajaran 2.7 dan 2.8",
+          "kata": {"lokasi": "24:37:1", "teks": "رِجَالٌ"}
+        },
         {"teks": "Kapan -ani, kapan -aini", "ket": "Pelajaran 5.7"}
       ],
-      "rujukan": "al-Ajurrumiyyah, bab tanda i'rab. an-Nahw al-Wadhih"
+      "rujukan": "an-Nahw al-Wadhih, bab mufrad, mutsanna, dan jamak"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Di bahasa Indonesia, kamu perlu kata “dua”: dua mata, dua orang. Di bahasa Arab, katanya cukup diberi tambahan di belakang, yaitu akhiran.",
+          "Jadi satu kata saja sudah berisi bendanya dan jumlahnya."
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara membuat bentuk dua",
+        "isi": "Contohnya “laki-laki”.",
+        "baris": [
+          {
+            "teks": "Ambil bentuk satunya",
+            "ket": "Seorang laki-laki",
+            "kata": [{"lokasi": "28:20:2", "teks": "رَجُلٌ"}]
+          },
+          {"teks": "Lepas tanwinnya", "ket": "Jadi rajul", "kata": [{"bentuk": "رَجُل"}]},
+          {
+            "teks": "Tambah -ani atau -aini",
+            "ket": "Dua orang laki-laki",
+            "kata": [{"lokasi": "5:23:2", "teks": "رَجُلَانِ", "bagian": ["رَجُلَ", "انِ"], "tandai": [1]}]
+          },
+          {
+            "teks": "Kalau ada ة, berubah jadi ت",
+            "ket": "Surga menjadi dua surga",
+            "kata": [{"bentuk": "جَنَّة"}, {"bentuk": "جَنَّتَانِ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Balad ayat 8 dan 9",
+        "isi": "Ayat ini menyebut nikmat yang jumlahnya dua.",
+        "ayat": {"lokasi": "90:8", "teks": "أَلَمْ نَجْعَل لَّهُۥ عَيْنَيْنِ"},
+        "baris": [
+          {"arti": "bukankah", "baca": "alam", "kata": {"lokasi": "90:8:1", "teks": "أَلَمْ"}},
+          {"arti": "Kami menjadikan", "baca": "naj'al", "kata": {"lokasi": "90:8:2", "teks": "نَجْعَل"}},
+          {"arti": "untuknya", "baca": "lahuu", "kata": {"lokasi": "90:8:3", "teks": "لَّهُۥ"}},
+          {
+            "arti": "dua mata",
+            "baca": "'ainaini",
+            "kata": {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ", "bagian": ["عَيْنَ", "يْنِ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Tidak ada kata “dua” di ayat ini. Artinya datang dari akhiran -aini. Ayat berikutnya menyebut وَشَفَتَيْنِ, dua bibir."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Dua termasuk banyak",
+            "benar": "Di bahasa Arab, banyak dimulai dari tiga. Dua punya bentuk sendiri."
+          },
+          {
+            "salah": "Semua akhiran -an berarti dua",
+            "benar": "Lepas akhirannya. ٱلْإِنسَـٰنَ bukan dua, karena -an di situ bagian dari katanya."
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "ubin",
       "judul": "Coba cari yang dua",
@@ -77,10 +166,26 @@
           "nama": "Dua mata",
           "kata": {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ", "bagian": ["عَيْنَ", "يْنِ"], "tandai": [1]},
           "isi": "Benar. Mata dibaca 'ain. Ditambah -aini, jadi dua mata."
+        },
+        {
+          "minta": "رَجُلَانِ dua orang laki-laki. Apa tanda “dua”-nya?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "huruf ra' di depan"}, {"teks": "-ani di belakang"}],
+          "benar": [1],
+          "salah": "Belum. Bandingkan dengan rajul, seorang laki-laki.",
+          "nama": "Tanda dua",
+          "kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "bagian": ["رَجُلَ", "انِ"], "tandai": [1]},
+          "isi": "Benar. Dibaca rajulaani."
         }
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Dua cukup dengan akhiran",

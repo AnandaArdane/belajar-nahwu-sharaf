@@ -31,13 +31,27 @@
       "grup": [
         {
           "judul": "Subjek",
-          "baris": [{"teks": "Yang dibicarakan", "ket": "Biasanya di depan", "kata": {"lokasi": "42:15:19", "teks": "ٱللَّهُ"}}]
+          "baris": [
+            {
+              "teks": "Yang dibicarakan",
+              "ket": "Biasanya di depan",
+              "kata": {"lokasi": "42:15:19", "teks": "ٱللَّهُ"}
+            }
+          ]
         },
         {
           "judul": "Predikat",
           "baris": [
-            {"teks": "Yang dikatakan tentang subjek", "ket": "Biasanya di belakang", "kata": {"kosakata": "rabbuna"}},
-            {"teks": "Bisa cuma satu kata", "ket": "Artinya cobaan", "kata": {"lokasi": "8:28:5", "teks": "فِتْنَةٌ"}}
+            {
+              "teks": "Yang dikatakan tentang subjek",
+              "ket": "Biasanya di belakang",
+              "kata": {"kosakata": "rabbuna"}
+            },
+            {
+              "teks": "Bisa cuma satu kata",
+              "ket": "Artinya cobaan",
+              "kata": {"lokasi": "8:28:5", "teks": "فِتْنَةٌ"}
+            }
           ]
         }
       ],
@@ -59,8 +73,69 @@
         },
         {"teks": "Nama Arab keduanya", "ket": "Dibahas di Tahap 6"}
       ],
-      "rujukan": "an-Nahw al-Wadhih. al-Ajurrumiyyah, bab mubtada"
+      "rujukan": "an-Nahw al-Wadhih, bab kalimat dan bab mubtada"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Setiap kalimat seperti gosip kecil: ada yang dibicarakan, dan ada ceritanya. “Harta itu cobaan.” Yang dibicarakan: harta. Ceritanya: cobaan.",
+          "Yang dibicarakan namanya subjek. Ceritanya namanya predikat."
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara membelah kalimat",
+        "isi": "Dua pertanyaan saja.",
+        "baris": [
+          {
+            "teks": "“Kita bicara tentang siapa atau apa?”",
+            "ket": "Allah. Ini subjeknya",
+            "kata": [{"lokasi": "42:15:19", "teks": "ٱللَّهُ"}]
+          },
+          {
+            "teks": "“Kenapa dengan dia?”",
+            "ket": "Tuhan kami. Ini predikatnya",
+            "kata": [{"lokasi": "42:15:20", "teks": "رَبُّنَا"}]
+          },
+          {
+            "teks": "Tambahkan “adalah” kalau perlu",
+            "ket": "Allah adalah Tuhan kami",
+            "kata": [{"lokasi": "42:15:19-20", "teks": "ٱللَّهُ رَبُّنَا"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Ikhlas ayat 2",
+        "isi": "Ayat ini cuma dua kata, tetapi sudah kalimat lengkap.",
+        "ayat": {"lokasi": "112:2", "teks": "ٱللَّهُ ٱلصَّمَدُ"},
+        "baris": [
+          {"arti": "Allah", "baca": "allaahu", "kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ"}},
+          {
+            "arti": "tempat meminta segala sesuatu",
+            "baca": "ash-shamadu",
+            "kata": {"lokasi": "112:2:2", "teks": "ٱلصَّمَدُ"}
+          }
+        ],
+        "penutup": "Kata “adalah” tidak ditulis. Kamu yang menambahkannya saat mengartikan: Allah adalah tempat meminta segala sesuatu."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Kalimat harus panjang",
+            "benar": "Dua kata sudah cukup, asal orang paham dan tidak menunggu lanjutannya."
+          },
+          {
+            "salah": "Mencari kata “adalah” di ayat",
+            "benar": "Bahasa Arab tidak menuliskannya di kalimat seperti ini."
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "ubin",
       "judul": "Coba cari bagiannya",
@@ -89,10 +164,29 @@
           "nama": "Predikat",
           "kata": {"kosakata": "fitnah"},
           "isi": "Benar. Yang dikatakan tentang harta adalah “cobaan”, jadi itulah predikatnya."
+        },
+        {
+          "minta": "Pada al-Ikhlas ayat 2, siapa yang dibicarakan?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [
+            {"kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ"}, "teks": "Allah"},
+            {"kata": {"lokasi": "112:2:2", "teks": "ٱلصَّمَدُ"}, "teks": "tempat meminta"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Itu beritanya. Yang ditanya siapa.",
+          "nama": "Subjek",
+          "kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ"},
+          "isi": "Benar. Kata kedua adalah beritanya."
         }
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Kalimat tanpa “adalah”",

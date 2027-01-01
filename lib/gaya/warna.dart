@@ -91,6 +91,9 @@ enum JenisKartu {
   /// atas [panel], tidak langsung di atas [latar].
   final Color tanda;
 
+  /// [tanda] di atas latar putih.
+  Color get tandaPutih => terang ? tanda : Warna.isimTanda;
+
   /// Kartu berwarna terang dengan tulisan gelap.
   bool get terang => tulisan == Warna.tinta;
 

@@ -164,7 +164,7 @@ export function periksaPenutup(p, r) {
 
 /** Istilah, syarat, dan nama surah. */
 export function periksaMateri(r) {
-  const salah = Object.entries({ istilah: r.istilah, syarat: r.syarat, surah: r.surah })
+  const salah = Object.entries({ istilah: r.istilah, syarat: r.syarat, surah: r.surah, bentuk: r.bentuk })
     .filter(([, isi]) => isi.format !== FORMAT)
     .map(([nama, isi]) => `${nama}: format ${isi.format} tidak dikenal, seharusnya ${FORMAT}`);
   if (salah.length) return salah;
@@ -187,6 +187,11 @@ export function periksaMateri(r) {
       c.kata(x.kata, `${di}.contoh[${n}].kata`, { maks: BATAS.arabDaftar });
       if (x.label !== undefined) c.teks(x.label, `${di}.contoh[${n}].label`, { maks: BATAS.pilihan });
     });
+  }
+  for (const [teks, rujukan] of Object.entries(r.bentuk.bentuk)) {
+    const di = `bentuk.${teks}`;
+    if (typeof rujukan !== 'string' || !rujukan.trim()) c.catat(di, 'rujukannya belum diisi');
+    if (!/\p{Script=Arabic}/u.test(teks)) c.catat(di, 'bukan tulisan Arab');
   }
   for (const [id, s] of Object.entries(r.syarat.syarat)) {
     const di = `syarat.${id}`;

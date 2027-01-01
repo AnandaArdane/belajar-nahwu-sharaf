@@ -27,6 +27,10 @@ export const BATAS = {
   teoriKet: 48,
   teoriMinta: 60, // 2 baris
   rujukan: 60, // 2 baris
+  uraiJudul: 48, // 2 baris
+  uraiIsi: 200, // 5 sampai 6 baris
+  uraiAyat: 60, // 3 baris
+  uraiBaca: 28,
 };
 
 export const panjang = (s) => s.replace(/\{[^|{}]*\|([^{}]*)\}/g, '$1').replace(/[\p{M}\u0640]/gu, '').length;
@@ -87,7 +91,7 @@ export class Konteks {
    * `tautan` mengizinkan istilah {id|teks} yang bisa diketuk, hanya di penjelasan.
    * `wajib` mengharuskan sebutan pertama setiap istilah ditautkan.
    */
-  teks(s, di, { maks, isian = [], tautan = false, wajib = tautan } = {}) {
+  teks(s, di, { maks, isian = [], tautan = false, wajib = tautan, bentuk = false } = {}) {
     if (typeof s !== 'string' || !s.trim()) {
       this.catat(di, 'teksnya kosong');
       return;
@@ -102,7 +106,7 @@ export class Konteks {
     });
     if (/[{}]/.test(polos)) this.catat(di, 'kurung kurawalnya tidak berpasangan');
     if (maks && panjang(s) > maks) this.catat(di, `${panjang(s)} huruf, batasnya ${maks}`);
-    this.arab(polos, di);
+    this.arab(polos, di, bentuk);
     const rapi = rapikanIstilah(polos);
     for (const i of this.istilahNanti) {
       if (i.pola.test(rapi)) this.catat(di, `“${i.nama}” baru diajarkan di ${i.pelajaran}`);
@@ -126,10 +130,11 @@ export class Konteks {
   }
 
   /** Kata berharakat di dalam kalimat harus sama persis dengan data. Huruf lepas dan ال boleh. */
-  arab(s, di) {
+  arab(s, di, bentuk = false) {
     for (const [k] of s.matchAll(/[\p{Script=Arabic}\p{M}\u0640]+/gu)) {
       const kata = k.replace(/[،؟؛]/g, '');
       if (!/\p{M}/u.test(kata)) continue;
+      if (bentuk && Object.hasOwn(this.r.bentuk.bentuk, kata)) continue;
       if (!this.r.tulisan.has(kata) && !this.r.tulisan.has(kata.replace(/\u0640$/, ''))) {
         this.catat(di, `${kata} tidak ada di data al-Quran atau kosakata`);
       }
@@ -187,19 +192,26 @@ export class Konteks {
 
   /**
    * Kata Arab di layar: { lokasi, teks } dari ayat, atau { kosakata }.
+   * Di uraian teori boleh juga { bentuk }, yaitu bentuk contoh yang terdaftar di bentuk.json dengan rujukannya.
    * `bagian` memotong tulisannya, dan `tandai` menyebut nomor bagian yang diwarnai.
    */
-  kata(w, di, { maks, boleh = [], bebas = false } = {}) {
+  kata(w, di, { maks, boleh = [], bebas = false, contohBentuk = false } = {}) {
     if (!objek(w)) {
       this.catat(di, 'harus berupa objek');
       return null;
     }
     const dariKosakata = w.kosakata !== undefined;
-    const lengkap = this.bidang(w, di, dariKosakata ? ['kosakata'] : ['lokasi', 'teks'], ['bagian', 'tandai', ...boleh]);
+    const contoh = w.bentuk !== undefined;
+    const lengkap = this.bidang(w, di, contoh ? ['bentuk'] : dariKosakata ? ['kosakata'] : ['lokasi', 'teks'], ['bagian', 'tandai', ...boleh]);
     if (!lengkap) return null;
     let hasil;
     let teks;
-    if (dariKosakata) {
+    if (contoh) {
+      if (!contohBentuk) this.catat(di, 'bentuk contoh cuma boleh di uraian');
+      else if (!Object.hasOwn(this.r.bentuk.bentuk, w.bentuk)) this.catat(di, `bentuk ${w.bentuk} belum ada di bentuk.json`);
+      teks = w.bentuk;
+      hasil = [];
+    } else if (dariKosakata) {
       const k = bebas ? this.r.kosakata.get(w.kosakata) : this.kosakata(w.kosakata, di);
       if (!k) {
         if (bebas) this.catat(di, `kosakata ${w.kosakata} tidak ada`);

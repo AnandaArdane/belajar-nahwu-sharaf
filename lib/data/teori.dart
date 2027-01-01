@@ -26,6 +26,7 @@ class Teori {
     required this.ciri,
     required this.awas,
     required this.dalam,
+    required this.uraian,
     required this.coba,
   });
 
@@ -68,6 +69,15 @@ class Teori {
         baris: baris(dalam['baris']),
         rujukan: dalam['rujukan'],
       ),
+      uraian: [
+        for (final Json u in json['uraian'])
+          (_uraian[u['jenis']] ??
+              (throw FormatException('Uraian ${u['jenis']} belum terdaftar')))(
+            u,
+            kalimat,
+            materi,
+          ),
+      ],
       coba: CobaSendiri.baca(coba, materi),
     );
   }
@@ -87,8 +97,143 @@ class Teori {
     String rujukan,
   })
   dalam;
+
+  /// Penjelasan dari dasar sampai contoh, satu halaman masing-masing.
+  final List<Uraian> uraian;
   final CobaSendiri coba;
 }
+
+/// Satu halaman penjelasan yang panjang. Jenis baru didaftarkan di [_uraian],
+/// dan tampilannya di `IsiUraian`.
+sealed class Uraian {
+  const Uraian(this.judul);
+
+  final String judul;
+}
+
+typedef Paragraf = List<PotonganKalimat>;
+
+/// Perbandingan dengan kebiasaan sehari-hari. Tampil sesudah arti.
+class UraianBayangan extends Uraian {
+  const UraianBayangan(super.judul, this.isi);
+
+  final List<Paragraf> isi;
+}
+
+/// Satu baris dengan keterangannya. Katanya boleh lebih dari satu.
+typedef BarisUraian = ({Paragraf teks, Paragraf? ket, List<KataArab> kata});
+
+/// Penjelasan dasar sebelum contoh.
+class UraianDasar extends Uraian {
+  const UraianDasar(super.judul, this.isi, this.baris);
+
+  final List<Paragraf> isi;
+  final List<BarisUraian> baris;
+}
+
+/// Cara mengerjakannya, satu per satu.
+class UraianLangkah extends Uraian {
+  const UraianLangkah(super.judul, this.isi, this.baris);
+
+  final Paragraf isi;
+  final List<BarisUraian> baris;
+}
+
+typedef BarisTabel = ({String nama, String arti, KataArab kata, String baca});
+
+class UraianTabel extends Uraian {
+  const UraianTabel(super.judul, this.isi, this.grup);
+
+  final Paragraf isi;
+  final List<({String? nama, List<BarisTabel> baris})> grup;
+}
+
+/// Satu potongan ayat yang diartikan kata per kata.
+class UraianBedah extends Uraian {
+  const UraianBedah(
+    super.judul,
+    this.isi, {
+    required this.ayat,
+    required this.baris,
+    required this.penutup,
+  });
+
+  final Paragraf isi;
+  final KataArab? ayat;
+  final List<({String arti, String baca, KataArab kata})> baris;
+  final Paragraf penutup;
+}
+
+/// Salah paham yang sering terjadi, dan yang benar.
+class UraianKeliru extends Uraian {
+  const UraianKeliru(super.judul, this.baris);
+
+  final List<({Paragraf salah, Paragraf benar})> baris;
+}
+
+typedef _BacaKalimat = Paragraf Function(String teks);
+
+List<BarisUraian> _barisUraian(
+  List daftar,
+  _BacaKalimat kalimat,
+  Materi materi,
+) => [
+  for (final b in daftar)
+    (
+      teks: kalimat(b['teks']),
+      ket: switch (b['ket']) {
+        final String ket => kalimat(ket),
+        _ => null,
+      },
+      kata: [for (final k in b['kata'] ?? const []) KataArab.baca(k, materi)],
+    ),
+];
+
+final _uraian = <String, Uraian Function(Json, _BacaKalimat, Materi)>{
+  'bayangan': (u, kalimat, _) =>
+      UraianBayangan(u['judul'], [for (final p in u['isi']) kalimat(p)]),
+  'dasar': (u, kalimat, materi) => UraianDasar(u['judul'], [
+    for (final p in u['isi']) kalimat(p),
+  ], _barisUraian(u['baris'] ?? const [], kalimat, materi)),
+  'langkah': (u, kalimat, materi) => UraianLangkah(
+    u['judul'],
+    kalimat(u['isi']),
+    _barisUraian(u['baris'], kalimat, materi),
+  ),
+  'tabel': (u, kalimat, materi) => UraianTabel(u['judul'], kalimat(u['isi']), [
+    for (final g in u['grup'])
+      (
+        nama: g['nama'],
+        baris: [
+          for (final b in g['baris'])
+            (
+              nama: b['nama'],
+              arti: b['arti'],
+              kata: KataArab.baca(b['kata'], materi),
+              baca: b['baca'],
+            ),
+        ],
+      ),
+  ]),
+  'bedah': (u, kalimat, materi) => UraianBedah(
+    u['judul'],
+    kalimat(u['isi']),
+    ayat: _kata(u['ayat'], materi),
+    baris: [
+      for (final b in u['baris'])
+        (
+          arti: b['arti'],
+          baca: b['baca'],
+          kata: KataArab.baca(b['kata'], materi),
+        ),
+    ],
+    penutup: kalimat(u['penutup']),
+  ),
+  'keliru': (u, kalimat, _) => UraianKeliru(u['judul'], [
+    for (final b in u['baris'])
+      (salah: kalimat(b['salah']), benar: kalimat(b['benar'])),
+  ]),
+};
 
 KataArab? _kata(Object? json, Materi materi) => switch (json) {
   final Json k => KataArab.baca(k, materi),

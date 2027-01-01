@@ -73,10 +73,12 @@ void main() {
         final pelajaran = baca(id);
         final coba = pelajaran.teori!.coba;
         await pasang(tester, pelajaran);
-        for (final nama in ['Arti', 'Ciri', 'Dalam']) {
-          await cocok('Teori$nama$akhiran');
-          await lanjut(tester);
-        }
+        await cocok('TeoriArti$akhiran');
+        await sampaiTeori(tester, 'Apa ciri-cirinya?');
+        await cocok('TeoriCiri$akhiran');
+        await lanjut(tester);
+        await cocok('TeoriDalam$akhiran');
+        await sampaiTeori(tester, coba.judul);
         await cocok(papan);
         if (salah.$1 case final i?) {
           await ketukTeori(tester, pilihanCoba(coba, i));
@@ -94,6 +96,28 @@ void main() {
         await cocok('${papan}Selesai');
       });
     }
+
+    testWidgets('2.10, uraian', (tester) async {
+      final pelajaran = baca('2.10');
+      await pasang(tester, pelajaran);
+      for (final papan in [
+        null,
+        'UraianBayangan',
+        null,
+        null,
+        'UraianDasar',
+        'UraianBaris',
+        'UraianTabel',
+        null,
+        'UraianLangkah',
+        'UraianBedah',
+        'UraianKeliru',
+      ]) {
+        if (papan != null) await cocok(papan);
+        await lanjut(tester);
+      }
+      expect(find.text(pelajaran.teori!.coba.judul), findsOneWidget);
+    });
   });
 
   final pemuat = Pemuat(rootBundle);
@@ -153,13 +177,12 @@ void main() {
     await pasang(tester, p, keluar: () => keluar++);
     final mundur = find.bySemanticsLabel('Halaman sebelumnya');
     expect(mundur, findsNothing);
-    for (var i = 0; i < 3; i++) {
-      await lanjut(tester);
-    }
-    expect(find.text(p.teori!.coba.judul), findsOneWidget);
+    await sampaiTeori(tester, p.teori!.coba.judul);
     for (final judul in [
+      for (final u in p.teori!.uraian.skip(1).toList().reversed) u.judul,
       p.teori!.dalam.judul,
       'Apa ciri-cirinya?',
+      p.teori!.uraian.first.judul,
       'Apa artinya?',
     ]) {
       await tester.tap(mundur);
@@ -179,9 +202,7 @@ void main() {
     for (var pilih = 0; pilih < 6; pilih++) {
       selesai = false;
       await pasang(tester, p, selesai: () => selesai = true);
-      for (var i = 0; i < 3; i++) {
-        await lanjut(tester);
-      }
+      await sampaiTeori(tester, coba.judul);
       await ketukTeori(tester, pilihanCoba(coba, pilih));
       expect(find.text(coba.ronde[0].nama), findsOneWidget);
       await lanjut(tester);

@@ -6,6 +6,7 @@ Satu pelajaran satu berkas, namanya sama dengan id di kurikulum. Menambah pelaja
 | --- | --- |
 | `data/pelajaran/2.2.json` | Penjelasan, cek paham, ringkasan, dan latihan satu pelajaran |
 | `data/penutup/tahap-1.json` | Ujian penutup satu tahap |
+| `data/materi/bentuk.json` | Bentuk contoh yang bukan kutipan ayat, dan rujukan polanya |
 | `data/materi/istilah.json` | Ringkasan istilah yang bisa diketuk, dan pelajaran yang mengajarkannya |
 | `data/materi/syarat.json` | Syarat yang bisa ditanyakan di soal, dan pelajaran yang mengajarkannya |
 | `data/materi/jalur.json` | Nama tahap dan pembagian pelajaran menjadi sesi, untuk jalur belajar |
@@ -48,7 +49,7 @@ Yang tetap perlu dibaca manusia: kebenaran penjelasan kaidah, `rujukan`, dan art
 | `poin` | Tiga hal yang akan dipelajari, masing-masing paling panjang 35 huruf. Tidak boleh lebih tegas dari penjelasannya |
 | `kata` | Boleh tidak ada. Kata di kartu penjelasan singkat. Kalau kosong, dipakai kata pertama di `langkah` |
 | `warna` | `netral`, `isim`, `fiil`, atau `huruf` |
-| `teori` | Empat halaman sebelum penjelasan: arti, ciri-ciri, lebih dalam, dan coba sendiri. Lihat [Teori](#teori) |
+| `teori` | Halaman sebelum penjelasan: arti, ciri-ciri, lebih dalam, uraian, dan coba sendiri. Lihat [Teori](#teori) |
 | `langkah` | Tiga penjelasan, masing-masing `judul`, `isi`, dan `visual` |
 | `cek` | Cek paham, minimal 5 soal |
 | `ringkasan` | Boleh tidak ada. `judul`, `baris`, `isi`, lalu `selain` dan `nanti` kalau perlu |
@@ -61,10 +62,12 @@ Yang tetap perlu dibaca manusia: kebenaran penjelasan kaidah, `rujukan`, dan art
 ```json
 { "lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "bagian": ["ٱلْ", "بَيْتِ"], "tandai": [0] }
 { "kosakata": "kitab" }
+{ "bentuk": "كِتَابُكُمْ" }
 ```
 
 - `lokasi` adalah `surah:ayat:kata`, atau `surah:ayat:kata-kata` untuk frasa. `teks` disalin dari `data/olahan/kata.tsv`, bukan diketik, karena urutan harakatnya harus sama.
 - `kosakata` adalah id di [`data/kosakata`](../kosakata/README.md). Tulisan, arti, dan letaknya diambil dari sana.
+- `bentuk` hanya untuk `teori.uraian` dan `teori.coba`: bentuk contoh yang bukan kutipan ayat, misalnya satu kata dengan semua akhirannya. Wajib terdaftar di `data/materi/bentuk.json` dengan rujukan polanya. Kalau katanya ada di al-Quran dengan arti yang sama, pakai `lokasi`.
 - `dari` hanya untuk kata dengan `lokasi`, di `langkah.visual` dan `ringkasan.baris`: daftar id kosakata yang membentuknya, misalnya `["nas"]` untuk ٱلنَّاسِ. Kalau salah satunya baru diajarkan di pelajaran itu, katanya diberi label “Baru”. Wajib diisi kalau pemeriksa menemukan kosakata baru di dalamnya. Isi `[]` kalau yang ditemukan bukan kosakata baru, misalnya رَبُّنَا di 1.8, yang sudah diajarkan utuh di 1.7.
 - `bagian` memotong tulisannya, dan `tandai` menyebut nomor bagian yang diwarnai, mulai dari 0.
 - `ayat` di latihan ditulis per kata: `{ "lokasi": "1:2", "kata": [...] }`. Tanda waqaf ikut di kata sebelumnya, dipisah spasi.
@@ -107,14 +110,28 @@ Tampil di setiap pelajaran sebelum `langkah`. Bahasanya untuk pemula: kalimat pe
 | `ciri.grup` | Satu atau dua kelompok berisi `judul` dan `baris`, semuanya paling banyak empat baris. Setiap baris punya `teks`, `ket`, dan `kata` |
 | `ciri.awas` | Yang sering keliru, setelah tulisan "Awas:" |
 | `dalam` | `judul`, `isi`, dua sampai lima `baris`, dan `rujukan`. Baris tanpa `kata` berarti baru dipelajari nanti |
-| `coba` | `jenis`, `judul`, dan dua `ronde` yang dijawab dengan mengetuk. Tidak dinilai |
+| `uraian` | Penjelasan panjang, satu halaman masing-masing. Lihat di bawah |
+| `coba` | `jenis`, `judul`, dan dua atau tiga `ronde` yang dijawab dengan mengetuk. Tidak dinilai |
 
 Setiap ronde berisi `minta`, `ajak` (petunjuk sebelum diketuk), `salah` (petunjuk kalau keliru), lalu `nama`, `kata`, dan `isi` yang tampil setelah benar. Jenisnya:
 
-- `ubin`: tiga, empat, atau enam `ubin` berisi `teks`, `kata`, atau keduanya, dan `benar` berisi nomor semua yang benar. Ronde kedua tanpa `ubin` memakai ubin ronde pertama. Kalau `syarat` diisi, `benar` dicocokkan dengan data ayat.
+- `ubin`: dua, tiga, empat, atau enam `ubin` berisi `teks`, `kata`, atau keduanya, dan `benar` berisi nomor semua yang benar. Ronde kedua tanpa `ubin` memakai ubin ronde pertama. Kalau `syarat` diisi, `benar` dicocokkan dengan data ayat.
 - `kitab`: enam gambar kitab. Di ronde pertama semuanya benar, dan di ronde kedua hanya kitab yang tadi dipilih.
 
-Jenis baru didaftarkan di `COBA` di `alat/pelajaran/teori.mjs` dan `_jenis` di `lib/data/teori.dart`.
+Jenis `uraian`:
+
+| `jenis` | Isi |
+| --- | --- |
+| `bayangan` | Perbandingan dengan kebiasaan sehari-hari. `isi` berupa daftar paragraf. Wajib ada |
+| `dasar` | Penjelasan sebelum contoh. `isi` berupa daftar paragraf, dan `baris` kalau ada yang perlu dikenalkan satu per satu |
+| `tabel` | `isi`, lalu `grup` berisi `nama` (boleh tidak ada) dan `baris`. Setiap baris punya `nama`, `arti`, `kata`, dan `baca`. Sebelumnya harus ada `dasar` |
+| `langkah` | `isi`, dan `baris` yang dinomori aplikasi |
+| `bedah` | `isi`, `ayat`, `baris` berisi `arti`, `baca`, dan `kata`, lalu `penutup`. Wajib ada, dan katanya harus dari `ayat` itu |
+| `keliru` | `baris` berisi `salah` dan `benar`. Wajib ada |
+
+Setiap halaman harus muat tanpa digulir di 390 × 844. Tabel yang panjang dibagi menjadi beberapa halaman. Kaidahnya dicocokkan dengan kitab yang disebut di `dalam.rujukan`. Jenis baru didaftarkan di `URAIAN` di `alat/pelajaran/teori.mjs`, `_uraian` di `lib/data/teori.dart`, dan `IsiUraian`.
+
+Jenis coba baru didaftarkan di `COBA` di `alat/pelajaran/teori.mjs` dan `_jenis` di `lib/data/teori.dart`.
 
 ## Cek paham
 

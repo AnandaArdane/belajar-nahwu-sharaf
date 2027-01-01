@@ -26,8 +26,16 @@
         {
           "judul": "Ciri dari artinya",
           "baris": [
-            {"teks": "Menyebut nama", "ket": "Pelita, nama benda", "kata": {"lokasi": "24:35:9", "teks": "مِصْبَاحٌ"}},
-            {"teks": "Menyebut sifat", "ket": "Maha Penyayang", "kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ"}},
+            {
+              "teks": "Menyebut nama",
+              "ket": "Pelita, nama benda",
+              "kata": {"lokasi": "24:35:9", "teks": "مِصْبَاحٌ"}
+            },
+            {
+              "teks": "Menyebut sifat",
+              "ket": "Maha Penyayang",
+              "kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ"}
+            },
             {
               "teks": "Tidak ada keterangan kapan",
               "ket": "Bumi, tanpa “sudah” atau “sedang”",
@@ -42,12 +50,82 @@
       "judul": "Tiga jenis kata, tiga nama Arab",
       "isi": "Kamu sudah kenal ketiganya di Tahap 1. Sekarang tinggal tahu nama Arabnya.",
       "baris": [
-        {"teks": "Isim", "ket": "Kata benda dan kata sifat", "kata": {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"}},
+        {
+          "teks": "Isim",
+          "ket": "Kata benda dan kata sifat",
+          "kata": {"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"}
+        },
         {"teks": "{fiil|Fi'il}", "ket": "Kata kerja. Tahap 3"},
         {"teks": "Huruf", "ket": "Kata seperti “di” dan “dan”. Tahap 4"}
       ],
-      "rujukan": "al-Ajurrumiyyah, bab kalam. an-Nahw al-Wadhih"
+      "rujukan": "al-Ajurrumiyyah, bab kalam"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Kamu kenal “kata benda”. Orang Arab menyebutnya {isim|isim}. Maksudnya hampir sama, cuma kelompoknya lebih luas.",
+          "Semua yang bisa dipakai untuk menamai masuk ke sini: orang, benda, tempat, hari, sifat, bahkan “ini” dan “dia”."
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara memutuskan: isim atau bukan?",
+        "isi": "Tanyakan berurutan.",
+        "baris": [
+          {
+            "teks": "Apakah menyebut nama atau sifat?",
+            "ket": "Pelita: ya",
+            "kata": [{"lokasi": "24:35:9", "teks": "مِصْبَاحٌ"}]
+          },
+          {
+            "teks": "Apakah ada “sudah” atau “sedang” di dalamnya?",
+            "ket": "Pelita: tidak ada",
+            "kata": [{"lokasi": "24:35:9", "teks": "مِصْبَاحٌ"}]
+          },
+          {
+            "teks": "Kalau ya lalu tidak: isim",
+            "ket": "Pelita adalah isim",
+            "kata": [{"lokasi": "24:35:9", "teks": "مِصْبَاحٌ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-'Alaq ayat 4",
+        "isi": "Cari {isim|isim} yang menyebut nama benda.",
+        "ayat": {"lokasi": "96:4", "teks": "ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ"},
+        "baris": [
+          {"arti": "yang", "baca": "alladzii", "kata": {"lokasi": "96:4:1", "teks": "ٱلَّذِى"}},
+          {
+            "arti": "mengajar. Ini perbuatan",
+            "baca": "'allama",
+            "kata": {"lokasi": "96:4:2", "teks": "عَلَّمَ"}
+          },
+          {
+            "arti": "dengan pena. Pena adalah isim",
+            "baca": "bil-qalami",
+            "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ"}
+          }
+        ],
+        "penutup": "Pena menyebut nama benda, jadi {isim|isim}. Kata “yang” ternyata juga isim, dan kamu akan tahu alasannya di pelajaran 4.7."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "{isim|Isim} cuma untuk benda",
+            "benar": "Nama orang, tempat, waktu, dan sifat juga {isim|isim}."
+          },
+          {
+            "salah": "Kata tentang waktu berarti kata kerja",
+            "benar": "“Hari” cuma nama waktu, jadi {isim|isim}. Kata kerja menceritakan perbuatan."
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "ubin",
       "judul": "Coba cari isimnya",
@@ -83,10 +161,31 @@
           "nama": "Bukan isim",
           "kata": {"lokasi": "26:117:1", "teks": "قَالَ"},
           "isi": "Benar. Kata ini berarti berkata, dan itu perbuatan."
+        },
+        {
+          "minta": "Mana yang isim?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [
+            {"kata": {"lokasi": "96:4:2", "teks": "عَلَّمَ"}, "teks": "mengajar"},
+            {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}, "teks": "menciptakan"},
+            {"kata": {"lokasi": "1:4:2", "teks": "يَوْمِ"}, "teks": "hari"},
+            {"kata": {"lokasi": "110:1:2", "teks": "جَآءَ"}, "teks": "datang"}
+          ],
+          "benar": [2],
+          "salah": "Belum. Itu perbuatan. Cari yang berupa nama.",
+          "nama": "Isim",
+          "kata": {"lokasi": "1:4:2", "teks": "يَوْمِ"},
+          "isi": "Benar. Hari cuma nama waktu, tidak menceritakan perbuatan."
         }
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Isim (kata benda)",

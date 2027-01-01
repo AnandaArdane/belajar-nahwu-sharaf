@@ -66,6 +66,107 @@
       ],
       "rujukan": "al-Ajurrumiyyah, bab kalam"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "{tanwin|Tanwin} itu seperti huruf n yang malu-malu. Suaranya terdengar, tetapi hurufnya tidak ditulis. Tandanya cuma {harakat|harakat} yang digandakan.",
+          "Jadi kalau melihat {harakat|harakat} dobel di ujung kata, tambahkan bunyi n."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Dari mana bunyi n-nya?",
+        "isi": [
+          "{tanwin|Tanwin} adalah bunyi n di akhir {isim|isim}. Huruf nun-nya tidak ditulis. Sebagai gantinya, {harakat|harakat} di huruf terakhir ditulis dua kali.",
+          "Jadi cara membacanya: baca dulu harakatnya, lalu tambah n. Bunyi u menjadi un, a menjadi an, dan i menjadi in.",
+          "Karena {harakat|harakat} ada tiga, {tanwin|tanwin} juga ada tiga. Di tabel ini, bagian biru adalah tanwinnya."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Tiga bunyi tanwin",
+        "isi": "Yang dobel selalu {harakat|harakat} di huruf terakhir.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Dhammah dobel",
+                "arti": "Bunyi akhirnya -un",
+                "kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ", "bagian": ["أَحَ", "دٌ"], "tandai": [1]},
+                "baca": "ahadun"
+              },
+              {
+                "nama": "Fathah dobel",
+                "arti": "Bunyi akhirnya -an, ada tambahan alif",
+                "kata": {"lokasi": "110:2:7", "teks": "أَفْوَاجًا", "bagian": ["أَفْوَا", "جًا"], "tandai": [1]},
+                "baca": "afwaajan"
+              },
+              {
+                "nama": "Kasrah dobel",
+                "arti": "Bunyi akhirnya -in",
+                "kata": {"lokasi": "96:2:4", "teks": "عَلَقٍ", "bagian": ["عَلَ", "قٍ"], "tandai": [1]},
+                "baca": "'alaqin"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "ال atau tanwin?",
+        "isi": "Satu kata cuma boleh memilih satu.",
+        "baris": [
+          {"teks": "Ada ال", "ket": "Tanwinnya hilang", "kata": [{"lokasi": "2:2:2", "teks": "ٱلْكِتَـٰبُ"}]},
+          {
+            "teks": "Tanpa ال",
+            "ket": "Tanwinnya boleh muncul",
+            "kata": [{"lokasi": "68:37:3", "teks": "كِتَـٰبٌ"}]
+          },
+          {"teks": "Dua-duanya sekaligus", "ket": "Tidak pernah ada"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Masad ayat 3",
+        "isi": "Cari yang {harakat|harakat} akhirnya dobel.",
+        "ayat": {"lokasi": "111:3", "teks": "سَيَصْلَىٰ نَارًا ذَاتَ لَهَبٍ"},
+        "baris": [
+          {
+            "arti": "kelak dia akan masuk",
+            "baca": "sa-yashlaa",
+            "kata": {"lokasi": "111:3:1", "teks": "سَيَصْلَىٰ"}
+          },
+          {
+            "arti": "api",
+            "baca": "naaran",
+            "kata": {"lokasi": "111:3:2", "teks": "نَارًا", "bagian": ["نَا", "رًا"], "tandai": [1]}
+          },
+          {"arti": "yang punya", "baca": "dzaata", "kata": {"lokasi": "111:3:3", "teks": "ذَاتَ"}},
+          {
+            "arti": "gejolak, nyala",
+            "baca": "lahabin",
+            "kata": {"lokasi": "111:3:4", "teks": "لَهَبٍ", "bagian": ["لَهَ", "بٍ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Ada dua kata yang bertanwin, jadi dua-duanya {isim|isim}. “Dia akan masuk” tidak bertanwin, karena itu kata kerja."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Alif sesudah {fathah|fathah} dobel dibaca panjang",
+            "benar": "Tetap dibaca -an pendek. Panjang cuma kalau berhenti di situ."
+          },
+          {
+            "salah": "Tidak bertanwin berarti bukan {isim|isim}",
+            "benar": "{isim|Isim} yang memakai ال tidak bertanwin, tetapi tetap isim."
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "ubin",
       "judul": "Coba cari tanwinnya",
@@ -95,10 +196,26 @@
           "nama": "Kasrah dobel",
           "kata": {"lokasi": "106:4:4", "teks": "جُوعٍ", "bagian": ["جُو", "عٍ"], "tandai": [1]},
           "isi": "Benar. Harakat dobelnya di bawah huruf, jadi dibaca -in."
+        },
+        {
+          "minta": "شَهْرٍ, seribu bulan, kata “bulan” dibaca apa?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "syahrun"}, {"teks": "syahran"}, {"teks": "syahrin"}],
+          "benar": [2],
+          "salah": "Belum. Garis dobelnya ada di bawah huruf.",
+          "nama": "Syahrin",
+          "kata": {"lokasi": "97:3:6", "teks": "شَهْرٍ", "bagian": ["شَهْ", "رٍ"], "tandai": [1]},
+          "isi": "Benar. Kasrah dobel dibaca -in."
         }
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Tanda kedua: tanwin",

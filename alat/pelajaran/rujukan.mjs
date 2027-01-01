@@ -71,6 +71,7 @@ export function bacaRujukan() {
       ...[...kosakata.values()].map((k) => k.ar),
     ]),
     arti: bacaJson('data/arti/arti-ayat.json').ayat,
+    bentuk: bacaJson('data/materi/bentuk.json'),
     istilah: bacaJson('data/materi/istilah.json'),
     syarat: bacaJson('data/materi/syarat.json'),
     surah: bacaJson('data/materi/surah.json'),

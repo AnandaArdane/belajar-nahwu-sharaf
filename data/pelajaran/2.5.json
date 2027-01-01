@@ -14,7 +14,12 @@
           "arti": "Isim yang dianggap laki-laki.",
           "isi": "Bukan hanya orang, benda juga dibagi begitu. Kata yang artinya kitab ini termasuk laki-laki."
         },
-        {"nama": "Muannats", "kata": {"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ"}, "arti": "Isim yang dianggap perempuan.", "isi": "Kata ini artinya bumi. Di bahasa Arab, bumi termasuk perempuan."}
+        {
+          "nama": "Muannats",
+          "kata": {"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ"},
+          "arti": "Isim yang dianggap perempuan.",
+          "isi": "Kata ini artinya bumi. Di bahasa Arab, bumi termasuk perempuan."
+        }
       ],
       "catatan": "Karena kata lain ikut menyesuaikan. “Ini” untuk kitab berbeda dengan “ini” untuk pohon."
     },
@@ -23,12 +28,33 @@
         {
           "judul": "Ciri muannats",
           "baris": [
-            {"teks": "Ada ة di akhirnya", "ket": "Tanda yang paling sering. Artinya pohon", "kata": {"lokasi": "24:35:19", "teks": "شَجَرَةٍ", "bagian": ["شَجَرَ", "ةٍ"], "tandai": [1]}},
-            {"teks": "Memang perempuan", "ket": "Maryam, nama orang", "kata": {"lokasi": "3:36:17", "teks": "مَرْيَمَ"}},
-            {"teks": "Tanpa tanda, dihafal", "ket": "Misalnya api, bumi, dan matahari", "kata": {"lokasi": "101:11:1", "teks": "نَارٌ"}}
+            {
+              "teks": "Ada ة di akhirnya",
+              "ket": "Tanda yang paling sering. Artinya pohon",
+              "kata": {"lokasi": "24:35:19", "teks": "شَجَرَةٍ", "bagian": ["شَجَرَ", "ةٍ"], "tandai": [1]}
+            },
+            {
+              "teks": "Memang perempuan",
+              "ket": "Maryam, nama orang",
+              "kata": {"lokasi": "3:36:17", "teks": "مَرْيَمَ"}
+            },
+            {
+              "teks": "Tanpa tanda, dihafal",
+              "ket": "Misalnya api, bumi, dan matahari",
+              "kata": {"lokasi": "101:11:1", "teks": "نَارٌ"}
+            }
           ]
         },
-        {"judul": "Ciri mudzakkar", "baris": [{"teks": "Biasanya tanpa tanda", "ket": "Artinya seorang laki-laki", "kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ"}}]}
+        {
+          "judul": "Ciri mudzakkar",
+          "baris": [
+            {
+              "teks": "Biasanya tanpa tanda",
+              "ket": "Artinya seorang laki-laki",
+              "kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ"}
+            }
+          ]
+        }
       ],
       "awas": "tidak semua kata yang ada ة-nya untuk perempuan. خَلِيفَةً artinya khalifah, dan bisa dipakai untuk laki-laki."
     },
@@ -36,12 +62,90 @@
       "judul": "Tiga tanda muannats",
       "isi": "Kalau ada, tandanya selalu di akhir kata. Yang pertama paling sering kamu temui.",
       "baris": [
-        {"teks": "Huruf ة", "ket": "Artinya pohon", "kata": {"lokasi": "24:35:19", "teks": "شَجَرَةٍ", "bagian": ["شَجَرَ", "ةٍ"], "tandai": [1]}},
-        {"teks": "Alif yang ditulis seperti ya'", "ket": "Artinya yang terbaik", "kata": {"lokasi": "7:180:3", "teks": "ٱلْحُسْنَىٰ", "bagian": ["ٱلْحُسْنَ", "ىٰ"], "tandai": [1]}},
-        {"teks": "Alif dan hamzah", "ket": "Artinya putih", "kata": {"lokasi": "37:46:1", "teks": "بَيْضَآءَ", "bagian": ["بَيْضَ", "آءَ"], "tandai": [1]}}
+        {
+          "teks": "Huruf ة",
+          "ket": "Artinya pohon",
+          "kata": {"lokasi": "24:35:19", "teks": "شَجَرَةٍ", "bagian": ["شَجَرَ", "ةٍ"], "tandai": [1]}
+        },
+        {
+          "teks": "Alif yang ditulis seperti ya'",
+          "ket": "Artinya yang terbaik",
+          "kata": {"lokasi": "7:180:3", "teks": "ٱلْحُسْنَىٰ", "bagian": ["ٱلْحُسْنَ", "ىٰ"], "tandai": [1]}
+        },
+        {
+          "teks": "Alif dan hamzah",
+          "ket": "Artinya putih",
+          "kata": {"lokasi": "37:46:1", "teks": "بَيْضَآءَ", "bagian": ["بَيْضَ", "آءَ"], "tandai": [1]}
+        }
       ],
-      "rujukan": "an-Nahw al-Wadhih"
+      "rujukan": "an-Nahw al-Wadhih, bab mudzakkar dan muannats"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Di bahasa Indonesia, meja ya meja. Di bahasa Arab, setiap benda “dianggap” laki-laki atau perempuan. Bukan karena bendanya punya jenis kelamin, tetapi supaya kata-kata di sekitarnya bisa dicocokkan.",
+          "Seperti memilih pasangan sepatu. Kata “ini” punya dua bentuk, dan harus dipasangkan dengan jenis yang benar."
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara menentukan jenisnya",
+        "isi": "Tanyakan berurutan. Berhenti kalau sudah ketemu.",
+        "baris": [
+          {
+            "teks": "Memang orang atau hewan perempuan?",
+            "ket": "Maryam: muannats",
+            "kata": [{"lokasi": "3:36:17", "teks": "مَرْيَمَ"}]
+          },
+          {
+            "teks": "Ada ة di akhirnya?",
+            "ket": "Pohon: muannats",
+            "kata": [{"lokasi": "24:35:19", "teks": "شَجَرَةٍ", "bagian": ["شَجَرَ", "ةٍ"], "tandai": [1]}]
+          },
+          {
+            "teks": "Ada di daftar hafalan?",
+            "ket": "Bumi, api, matahari: muannats",
+            "kata": [{"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ"}]
+          },
+          {
+            "teks": "Selain itu",
+            "ket": "Anggap mudzakkar",
+            "kata": [{"lokasi": "68:37:3", "teks": "كِتَـٰبٌ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Qari'ah ayat 11",
+        "isi": "Kata pertama tidak punya tanda. Dari mana kita tahu jenisnya?",
+        "ayat": {"lokasi": "101:11", "teks": "نَارٌ حَامِيَةٌۢ"},
+        "baris": [
+          {"arti": "api", "baca": "naarun", "kata": {"lokasi": "101:11:1", "teks": "نَارٌ"}},
+          {
+            "arti": "yang sangat panas. Ada ة",
+            "baca": "haamiyatun",
+            "kata": {"lokasi": "101:11:2", "teks": "حَامِيَةٌۢ"}
+          }
+        ],
+        "penutup": "Sifatnya memakai ة, berarti api dianggap perempuan. Kata di sebelahnya sering memberi petunjuk."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Semua yang ada ة pasti perempuan",
+            "benar": "خَلِيفَةً, khalifah, bisa dipakai untuk laki-laki."
+          },
+          {
+            "salah": "Tanpa ة pasti laki-laki",
+            "benar": "Bumi dan api tidak ada tandanya, tetapi {muannats|muannats}. Ini dihafal."
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "ubin",
       "judul": "Coba bedakan jenisnya",
@@ -77,10 +181,26 @@
           "nama": "Ada ة",
           "kata": {"lokasi": "24:35:19", "teks": "شَجَرَةٍ", "bagian": ["شَجَرَ", "ةٍ"], "tandai": [1]},
           "isi": "Benar. Huruf ة di akhirnya adalah tanda muannats."
+        },
+        {
+          "minta": "“Malam” di لَيْلَةِ itu apa?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "mudzakkar"}, {"teks": "muannats"}],
+          "benar": [1],
+          "salah": "Belum. Lihat huruf terakhirnya.",
+          "nama": "Muannats",
+          "kata": {"lokasi": "97:1:4", "teks": "لَيْلَةِ", "bagian": ["لَيْلَ", "ةِ"], "tandai": [1]},
+          "isi": "Benar. Ada ة di akhirnya."
         }
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Benda juga ada jenisnya",

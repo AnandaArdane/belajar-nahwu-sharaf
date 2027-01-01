@@ -102,7 +102,7 @@ class _LayarCobaState extends State<LayarCoba> {
 
   Widget _pilihan(BuildContext context) {
     final pilihan = _ronde.pilihan;
-    final biasa = pilihan.length == 4 ? 2 : 3;
+    final biasa = pilihan.length.isOdd || pilihan.length > 4 ? 3 : 2;
     final kolom = hurufBesar(context) && pilihan.first is Ubin
         ? biasa - 1
         : biasa;

@@ -31,24 +31,162 @@
         {
           "judul": "Itu, untuk yang jauh",
           "baris": [
-            {"teks": "Mudzakkar", "ket": "Menunjuk pengembalian", "kata": {"lokasi": "50:3:5", "teks": "ذَٰلِكَ"}},
+            {
+              "teks": "Mudzakkar",
+              "ket": "Menunjuk pengembalian",
+              "kata": {"lokasi": "50:3:5", "teks": "ذَٰلِكَ"}
+            },
             {"teks": "Muannats", "ket": "Menunjuk ayat-ayat", "kata": {"lokasi": "2:252:1", "teks": "تِلْكَ"}}
           ]
         }
       ],
-      "awas": "benda yang banyak dianggap seperti satu perempuan. Karena itu ayat-ayat ditunjuk dengan تِلْكَ."
+      "awas": "benda yang banyak biasanya dianggap seperti satu perempuan. Karena itu ayat-ayat ditunjuk dengan تِلْكَ."
     },
     "dalam": {
       "judul": "Untuk banyak orang",
       "isi": "Kalau yang ditunjuk banyak orang, bentuknya sama untuk laki-laki dan perempuan. Yang dibedakan hanya dekat dan jauhnya.",
       "baris": [
-        {"teks": "Mereka ini, dekat", "ket": "Dibaca ha'ula'i", "kata": {"lokasi": "2:31:12", "teks": "هَـٰٓؤُلَآءِ"}},
-        {"teks": "Mereka itu, jauh", "ket": "Dibaca ula'ika", "kata": {"lokasi": "98:7:6", "teks": "أُو۟لَـٰٓئِكَ"}},
-        {"teks": "Selalu ma'rifah", "ket": "Yang ditunjuk pasti sudah jelas", "kata": {"lokasi": "106:3:3", "teks": "هَـٰذَا"}},
+        {
+          "teks": "Mereka ini, dekat",
+          "ket": "Dibaca ha'ula'i",
+          "kata": {"lokasi": "2:31:12", "teks": "هَـٰٓؤُلَآءِ"}
+        },
+        {
+          "teks": "Mereka itu, jauh",
+          "ket": "Dibaca ula'ika",
+          "kata": {"lokasi": "98:7:6", "teks": "أُو۟لَـٰٓئِكَ"}
+        },
+        {
+          "teks": "Selalu ma'rifah",
+          "ket": "Yang ditunjuk pasti sudah jelas",
+          "kata": {"lokasi": "106:3:3", "teks": "هَـٰذَا"}
+        },
         {"teks": "Akhirnya tidak berganti", "ket": "Pelajaran 5.2"}
       ],
-      "rujukan": "al-Ajurrumiyyah, bab na'at. an-Nahw al-Wadhih"
+      "rujukan": "an-Nahw al-Wadhih, bab isim isyarah. dorar.net"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Coba tunjuk pintu sambil bilang “itu”, lalu tunjuk ponselmu sambil bilang “ini”. Di bahasa Arab caranya sama, cuma kamu juga perlu tahu jenis bendanya.",
+          "Jadi ada dua pertanyaan: dekat atau jauh, dan {mudzakkar|mudzakkar} atau {muannats|muannats}."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kenapa kata tunjuknya banyak?",
+        "isi": [
+          "Bahasa Indonesia cuma punya “ini” dan “itu”. Bahasa Arab juga membedakan dekat dan jauh, tetapi kata tunjuknya harus cocok dengan jenis bendanya.",
+          "Jadi untuk “ini” ada yang {mudzakkar|mudzakkar} dan ada yang {muannats|muannats}. Begitu juga untuk “itu”.",
+          "Kalau yang ditunjuk banyak orang, ada kata khusus lagi, dan dipakai untuk laki-laki maupun perempuan. Di tabel ini, cari dulu dekat atau jauh, baru cari jenisnya."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Pilih berdasarkan dua pertanyaan",
+        "isi": "Dekat atau jauh, lalu {mudzakkar|mudzakkar} atau {muannats|muannats}.",
+        "grup": [
+          {
+            "nama": "Dekat: ini",
+            "baris": [
+              {
+                "nama": "Mudzakkar",
+                "arti": "Ini, untuk kitab",
+                "kata": {"bentuk": "هَذَا"},
+                "baca": "haadzaa"
+              },
+              {
+                "nama": "Muannats",
+                "arti": "Ini, untuk pohon",
+                "kata": {"bentuk": "هَذِهِ"},
+                "baca": "haadzihii"
+              },
+              {
+                "nama": "Banyak orang",
+                "arti": "Mereka ini",
+                "kata": {"bentuk": "هَؤُلَاءِ"},
+                "baca": "haa-ulaa-i"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Pilih berdasarkan dua pertanyaan",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Jauh: itu",
+            "baris": [
+              {
+                "nama": "Mudzakkar",
+                "arti": "Itu, untuk kitab",
+                "kata": {"bentuk": "ذَلِكَ"},
+                "baca": "dzaalika"
+              },
+              {
+                "nama": "Muannats",
+                "arti": "Itu, untuk pohon",
+                "kata": {"lokasi": "2:111:11", "teks": "تِلْكَ"},
+                "baca": "tilka"
+              },
+              {
+                "nama": "Banyak orang",
+                "arti": "Mereka itu",
+                "kata": {"bentuk": "أُولَئِكَ"},
+                "baca": "ulaa-ika"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara memilihnya",
+        "isi": "Contohnya menunjuk pohon yang jauh.",
+        "baris": [
+          {"teks": "Dekat atau jauh?", "ket": "Jauh, jadi “itu”"},
+          {
+            "teks": "Apa jenis bendanya?",
+            "ket": "Ada ة, jadi muannats",
+            "kata": [{"lokasi": "24:35:19", "teks": "شَجَرَةٍ", "bagian": ["شَجَرَ", "ةٍ"], "tandai": [1]}]
+          },
+          {
+            "teks": "Ambil dari tabel",
+            "ket": "Itu, muannats",
+            "kata": [{"lokasi": "2:252:1", "teks": "تِلْكَ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: awal al-Baqarah ayat 2",
+        "isi": "Kata tunjuk sering langsung diikuti bendanya.",
+        "ayat": {"lokasi": "2:2:1-2", "teks": "ذَٰلِكَ ٱلْكِتَـٰبُ"},
+        "baris": [
+          {"arti": "itu", "baca": "dzaalika", "kata": {"lokasi": "2:2:1", "teks": "ذَٰلِكَ"}},
+          {"arti": "kitab", "baca": "al-kitaabu", "kata": {"lokasi": "2:2:2", "teks": "ٱلْكِتَـٰبُ"}}
+        ],
+        "penutup": "“Kitab itu”. Katanya memakai “itu” walaupun kitabnya dekat, untuk menunjukkan kedudukannya yang tinggi."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Alif panjangnya selalu ditulis",
+            "benar": "Di ذَٰلِكَ, bunyi dzaa panjang, tetapi alifnya cuma garis kecil di atas."
+          },
+          {
+            "salah": "“Mereka itu” untuk benda yang banyak",
+            "benar": "Untuk benda yang banyak, pakai تِلْكَ, seperti satu perempuan."
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "ubin",
       "judul": "Coba tunjuk",
@@ -83,10 +221,31 @@
           "nama": "Ini, mudzakkar",
           "kata": {"lokasi": "106:3:3", "teks": "هَـٰذَا"},
           "isi": "Benar. Kitab mudzakkar, jadi memakai هَـٰذَا."
+        },
+        {
+          "minta": "Kamu memegang sebuah kitab. “Ini kitab” memakai yang mana?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [
+            {"kata": {"bentuk": "ذَلِكَ"}},
+            {"kata": {"bentuk": "هَذَا"}},
+            {"kata": {"bentuk": "هَذِهِ"}},
+            {"kata": {"lokasi": "2:111:11", "teks": "تِلْكَ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Kitabnya dekat, dan kitab itu mudzakkar.",
+          "nama": "Ini",
+          "kata": {"bentuk": "هَذَا"},
+          "isi": "Benar. Dekat, dan kitab itu mudzakkar."
         }
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Ini: hadza dan hadzihi",
