@@ -118,13 +118,53 @@ void main() {
       }
       expect(find.text(pelajaran.teori!.coba.judul), findsOneWidget);
     });
+
+    for (final (warna, akhiran, uraian, benar) in [
+      (
+        'fiil',
+        'Fiil',
+        ['Baris', 'Tabel', null, 'Langkah', 'Bedah', 'Keliru'],
+        2,
+      ),
+      ('huruf', 'Huruf', ['Dasar', 'Tabel', 'Langkah', 'Bedah', 'Keliru'], 1),
+    ]) {
+      testWidgets('warna $warna', (tester) async {
+        final pelajaran = pelajaranTeori(warna, materi);
+        final coba = pelajaran.teori!.coba;
+        await pasang(tester, pelajaran);
+        for (final papan in [
+          'TeoriArti',
+          'UraianBayangan',
+          'TeoriCiri',
+          'TeoriDalam',
+          for (final u in uraian) u == null ? null : 'Uraian$u',
+        ]) {
+          if (papan != null) await cocok('$papan$akhiran');
+          await lanjut(tester);
+        }
+        await cocok('Coba$akhiran');
+        await ketukTeori(tester, pilihanCoba(coba, 1));
+        await cocok('Coba${akhiran}Salah');
+        await ketukTeori(tester, pilihanCoba(coba, 0));
+        await cocok('Coba${akhiran}Benar');
+        await lanjut(tester);
+        await cocok('Coba${akhiran}Lagi');
+        await ketukTeori(tester, pilihanCoba(coba, benar));
+        await cocok('Coba${akhiran}Selesai');
+      });
+    }
   });
 
   final pemuat = Pemuat(rootBundle);
+
+  /// Semua pelajaran di aplikasi, ditambah warna yang pelajarannya belum ada.
   Future<List<Pelajaran>> semua(WidgetTester tester) async =>
       (await tester.runAsync(() async {
         final id = await pemuat.daftarPelajaran();
-        return [for (final i in id) await pemuat.pelajaran(i)];
+        return [
+          for (final i in id) await pemuat.pelajaran(i),
+          for (final warna in ['fiil', 'huruf']) pelajaranTeori(warna, materi),
+        ];
       }))!;
 
   testWidgets('semua pelajaran muat tanpa digulir di 390 × 844', (

@@ -91,7 +91,7 @@ class _LayarCobaState extends State<LayarCoba> {
             child: Semantics(
               liveRegion: true,
               child: _selesai
-                  ? _Hasil(_ronde)
+                  ? _Hasil(_ronde, tanda: widget.jenis.tandaPutih)
                   : _tulisan(_pilih == null ? _ronde.ajak : _ronde.salah!),
             ),
           ),
@@ -252,9 +252,12 @@ class _GambarUbin extends StatelessWidget {
 }
 
 class _Hasil extends StatelessWidget {
-  const _Hasil(this.ronde);
+  const _Hasil(this.ronde, {required this.tanda});
 
   final RondeCoba ronde;
+
+  /// Warna bagian kata yang ditandai.
+  final Color tanda;
 
   @override
   Widget build(BuildContext context) {
@@ -267,7 +270,7 @@ class _Hasil extends StatelessWidget {
             style: Huruf.judulLayar.copyWith(fontSize: 24, height: 30 / 24),
           ),
           kata: switch (ronde.kata) {
-            final kata? => KataPolos(kata, ukuran: 36, tanda: Warna.isimTanda),
+            final kata? => KataPolos(kata, ukuran: 36, tanda: tanda),
             null => null,
           },
         ),

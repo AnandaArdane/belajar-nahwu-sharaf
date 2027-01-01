@@ -188,13 +188,17 @@ class _Contoh extends StatelessWidget {
       child: Container(
         constraints: const BoxConstraints(minHeight: 148),
         // Di desain tepat di tengah. Flutter membulatkan tinggi baris ke atas.
-        padding: const EdgeInsets.fromLTRB(14, 4, 14, 6),
+        padding: jenis.terang
+            ? const EdgeInsets.all(12)
+            : const EdgeInsets.fromLTRB(14, 4, 14, 6),
         alignment: Alignment.center,
         // Di kartu terang, bagian yang ditandai hanya terbaca di atas panel.
         child: jenis.terang
             ? PanelKartu(
                 jenis: jenis,
-                child: Center(child: isi),
+                tinggi: 124,
+                jarak: const EdgeInsets.fromLTRB(14, 4, 14, 6),
+                child: Center(heightFactor: 1, child: isi),
               )
             : isi,
       ),

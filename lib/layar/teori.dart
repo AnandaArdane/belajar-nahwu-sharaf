@@ -395,27 +395,25 @@ class _Arti extends StatelessWidget {
     // Kartu kedua dibedakan warnanya: ungu, atau ungu muda kalau sudah ungu.
     final panel = kedua && jenis == JenisKartu.netral;
     final warna = kedua ? JenisKartu.netral : jenis;
-    const jarak = EdgeInsets.fromLTRB(20, 12, 20, 16);
-    final isi = Column(
+    final kepala = NamaDanKata(
+      nama: Text(
+        kartu.nama,
+        style: Huruf.judulLayar.copyWith(
+          height: 32 / 26,
+          color: warna.terang ? warna.tulisan : warna.tanda,
+        ),
+      ),
+      kata: KataTeori(
+        kartu.kata,
+        jenis: warna,
+        ukuran: teori.arti.length > 1 || kartu.kata.teks.contains(' ')
+            ? 44
+            : 64,
+      ),
+    );
+    final tulisan = Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        NamaDanKata(
-          nama: Text(
-            kartu.nama,
-            style: Huruf.judulLayar.copyWith(
-              height: 32 / 26,
-              color: warna.terang ? warna.tulisan : warna.tanda,
-            ),
-          ),
-          kata: KataTeori(
-            kartu.kata,
-            jenis: warna,
-            ukuran: teori.arti.length > 1 || kartu.kata.teks.contains(' ')
-                ? 44
-                : 64,
-          ),
-        ),
-        const SizedBox(height: 2),
         Text(
           kartu.arti,
           style: Huruf.pilihan.copyWith(
@@ -430,6 +428,34 @@ class _Arti extends StatelessWidget {
           gaya: Huruf.isi.copyWith(height: 22 / 16, color: warna.tulisan),
         ),
       ],
+    );
+    // Di kartu terang, bagian yang ditandai hanya terbaca di atas panel.
+    if (warna.terang) {
+      return KartuKata(
+        jenis: warna,
+        jarak: const EdgeInsets.fromLTRB(12, 12, 12, 16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          spacing: 10,
+          children: [
+            PanelKartu(
+              jenis: warna,
+              jarak: const EdgeInsets.symmetric(horizontal: 16),
+              child: kepala,
+            ),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 8),
+              child: tulisan,
+            ),
+          ],
+        ),
+      );
+    }
+    const jarak = EdgeInsets.fromLTRB(20, 12, 20, 16);
+    final isi = Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      spacing: 2,
+      children: [kepala, tulisan],
     );
     return panel
         ? PanelKartu(jenis: warna, lengkung: 28, jarak: jarak, child: isi)
@@ -512,18 +538,28 @@ class _Ciri extends StatelessWidget {
         Kalimat(baris.ket, gaya: Huruf.keterangan.copyWith(height: 20 / 15)),
       ],
     );
+    const jarakKata = EdgeInsets.fromLTRB(12, 2, 12, 8);
+    final isiKata = Center(
+      widthFactor: 1,
+      heightFactor: 1,
+      child: KataTeori(baris.kata!, jenis: jenis, ukuran: 28, tinggi: 2),
+    );
     final kata = ConstrainedBox(
       constraints: const BoxConstraints(minWidth: 112, maxWidth: 164),
-      child: KartuKata(
-        jenis: jenis,
-        lengkung: 14,
-        jarak: const EdgeInsets.fromLTRB(12, 2, 12, 8),
-        child: Center(
-          widthFactor: 1,
-          heightFactor: 1,
-          child: KataTeori(baris.kata!, jenis: jenis, ukuran: 28, tinggi: 2),
-        ),
-      ),
+      // Warna terang memakai panelnya, supaya bagian yang ditandai terbaca.
+      child: jenis.terang
+          ? PanelKartu(
+              jenis: jenis,
+              lengkung: 14,
+              jarak: jarakKata,
+              child: isiKata,
+            )
+          : KartuKata(
+              jenis: jenis,
+              lengkung: 14,
+              jarak: jarakKata,
+              child: isiKata,
+            ),
     );
     return KartuKeterangan(
       lengkung: 20,

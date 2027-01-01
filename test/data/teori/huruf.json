@@ -1,0 +1,245 @@
+{
+  "id": "4.2",
+  "judul": "Huruf jar, dan tanda isim ketiga",
+  "pendek": "Huruf jar",
+  "gambaran": "Huruf jar adalah kata depan, misalnya dari, di, dan dengan. Bunyi akhir isim sesudahnya ikut berubah, umumnya menjadi i.",
+  "poin": ["Huruf jar yang ditulis terpisah", "Huruf jar yang menempel", "Dua tanda isim yang baru"],
+  "warna": "huruf",
+  "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Huruf jar",
+          "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]},
+          "arti": "Huruf yang membuat akhir isim sesudahnya menjadi jar.",
+          "isi": "Kata ini artinya dengan pena. Bagian hijau tua adalah huruf jarnya, yaitu “dengan”."
+        },
+        {
+          "nama": "Jar",
+          "kata": {"lokasi": "106:4:4", "teks": "جُوعٍ", "bagian": ["جُو", "عٍ"], "tandai": [1]},
+          "arti": "Keadaan akhir isim, biasanya berbunyi i.",
+          "isi": "Kata ini artinya lapar. Karena ada “dari” di depannya, akhirnya jadi -in."
+        }
+      ],
+      "catatan": "Karena begitu melihat {hurufjar|huruf jar}, kamu tahu kata sesudahnya pasti {isim|isim}."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Yang ditulis terpisah",
+          "baris": [
+            {"teks": "Dari", "ket": "Asal", "kata": {"lokasi": "2:74:30", "teks": "مِنْ"}},
+            {
+              "teks": "Di, atau di dalam",
+              "ket": "Tempat atau waktu",
+              "kata": {"lokasi": "2:30:7", "teks": "فِى"}
+            }
+          ]
+        },
+        {
+          "judul": "Yang menempel",
+          "baris": [
+            {
+              "teks": "Dengan",
+              "ket": "Dengan pena",
+              "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]}
+            },
+            {
+              "teks": "Untuk, atau milik",
+              "ket": "Untuk Tuhanmu",
+              "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِ", "رَبِّكَ"], "tandai": [0]}
+            }
+          ]
+        }
+      ],
+      "awas": "tidak semua {isim|isim} sesudahnya berbunyi i. إِلَىٰ فِرْعَوْنَ artinya kepada Fir'aun. Alasannya di pelajaran 5.10."
+    },
+    "dalam": {
+      "judul": "Tanda isim, sekarang lengkap",
+      "isi": "Kamu sudah kenal ال dan {tanwin|tanwin}. Ini dua tanda {isim|isim} sisanya.",
+      "baris": [
+        {
+          "teks": "Ada ال di depannya",
+          "ket": "Pelajaran 2.2",
+          "kata": {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "bagian": ["ٱلْ", "بَيْتِ"], "tandai": [0]}
+        },
+        {
+          "teks": "Ada tanwin di akhirnya",
+          "ket": "Pelajaran 2.3",
+          "kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ"}
+        },
+        {
+          "teks": "Ada {hurufjar|huruf jar} di depannya",
+          "ket": "Dengan pena",
+          "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]}
+        },
+        {
+          "teks": "Akhirnya {jar|jar}",
+          "ket": "Lapar, sesudah “dari”",
+          "kata": {"lokasi": "106:4:4", "teks": "جُوعٍ", "bagian": ["جُو", "عٍ"], "tandai": [1]}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab kalam. an-Nahw al-Wadhih"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "{hurufjar|Huruf jar} itu seperti magnet kecil. {isim|Isim} yang ada tepat di belakangnya ikut tertarik, dan bunyi akhirnya jadi i.",
+          "Jadi kamu dapat dua petunjuk sekaligus: kata berikutnya pasti {isim|isim}, dan akhirnya biasanya i."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa yang dilakukan huruf jar?",
+        "isi": [
+          "{hurufjar|Huruf jar} adalah nama Arab untuk kata depan yang kamu kenal di pelajaran 1.6. Selain punya arti, ia juga mengubah bunyi akhir {isim|isim} sesudahnya.",
+          "Umumnya {isim|isim} itu menjadi berakhir i, atau in kalau bertanwin. Keadaan inilah yang disebut {jar|jar}.",
+          "Jadi baca setiap baris dari kanan: huruf jarnya dulu, lalu isimnya. Perhatikan {harakat|harakat} di ujung {isim|isim}. Pada “Tuhanmu”, yang dilihat adalah huruf ba', karena -ka di ujungnya cuma tempelan."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Huruf jar yang paling sering",
+        "isi": "Lihat bunyi akhir {isim|isim} sesudahnya.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Dari",
+                "arti": "Dari segumpal darah",
+                "kata": {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ"},
+                "baca": "min 'alaqin"
+              },
+              {
+                "nama": "Ke, kepada",
+                "arti": "Dan kepada Tuhanmu",
+                "kata": {"lokasi": "94:8:1-2", "teks": "وَإِلَىٰ رَبِّكَ"},
+                "baca": "wa ilaa rabbika"
+              },
+              {
+                "nama": "Di",
+                "arti": "Di bumi",
+                "kata": {"lokasi": "2:30:7-8", "teks": "فِى ٱلْأَرْضِ"},
+                "baca": "fil ardhi"
+              },
+              {
+                "nama": "Dengan",
+                "arti": "Dengan pena",
+                "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]},
+                "baca": "bil-qalami"
+              },
+              {
+                "nama": "Untuk",
+                "arti": "Untuk Tuhanmu",
+                "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِ", "رَبِّكَ"], "tandai": [0]},
+                "baca": "li-rabbika"
+              },
+              {
+                "nama": "Seperti",
+                "arti": "Seperti laron",
+                "kata": {"lokasi": "101:4:4", "teks": "كَٱلْفَرَاشِ", "bagian": ["كَ", "ٱلْفَرَاشِ"], "tandai": [0]},
+                "baca": "kal-faraasyi"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Dua tanda isim yang baru",
+        "isi": "Lengkap sudah empat tandanya.",
+        "baris": [
+          {
+            "teks": "Tanda ketiga: ada huruf jar di depannya",
+            "ket": "Dari, di, dengan, dan temannya",
+            "kata": [{"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]}]
+          },
+          {
+            "teks": "Tanda keempat: akhirnya jar",
+            "ket": "Biasanya bunyi i",
+            "kata": [{"lokasi": "2:30:8", "teks": "ٱلْأَرْضِ", "bagian": ["ٱلْأَرْ", "ضِ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Fil ayat 4",
+        "isi": "Ada dua {hurufjar|huruf jar} di ayat ini.",
+        "ayat": {"lokasi": "105:4", "teks": "تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ"},
+        "baris": [
+          {
+            "arti": "melempari mereka",
+            "baca": "tarmiihim",
+            "kata": {"lokasi": "105:4:1", "teks": "تَرْمِيهِم"}
+          },
+          {
+            "arti": "dengan batu",
+            "baca": "bi-hijaaratin",
+            "kata": {"lokasi": "105:4:2", "teks": "بِحِجَارَةٍ", "bagian": ["بِ", "حِجَارَةٍ"], "tandai": [0]}
+          },
+          {"arti": "dari", "baca": "min", "kata": {"lokasi": "105:4:3", "teks": "مِّن"}},
+          {
+            "arti": "tanah yang dibakar",
+            "baca": "sijjiilin",
+            "kata": {"lokasi": "105:4:4", "teks": "سِجِّيلٍ", "bagian": ["سِجِّي", "لٍ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Dua {isim|isim} sesudah {hurufjar|huruf jar} sama-sama berakhir -in."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "{hurufjar|Huruf jar} mengubah semua kata sesudahnya",
+            "benar": "Cuma {isim|isim} tepat sesudahnya, dan kata yang mengikutinya."
+          },
+          {
+            "salah": "Sesudah {hurufjar|huruf jar} pasti terdengar i",
+            "benar": "Umumnya begitu, tetapi ada yang berakhir a. Alasannya di pelajaran 5.10."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari huruf jarnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu yang ada huruf jarnya.",
+          "ajak": "Lihat bagian depan katanya.",
+          "ubin": [
+            {"kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ"}},
+            {"kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ"}},
+            {"kata": {"lokasi": "2:30:7", "teks": "فِى"}},
+            {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}},
+            {"kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ"}},
+            {"kata": {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Tidak ada huruf jar di kata itu.",
+          "nama": "Huruf jar",
+          "isi": "Benar. Di kata itu ada kata depan, yaitu dengan, di, atau untuk."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang berarti “dengan pena”.",
+          "ajak": "“Dengan” ditulis menempel di depan.",
+          "ubin": [
+            {"kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ"}},
+            {"kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ"}},
+            {"kata": {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ"}},
+            {"kata": {"lokasi": "101:4:4", "teks": "كَٱلْفَرَاشِ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. “Dengan” adalah huruf ba' di depan kata.",
+          "nama": "Dengan pena",
+          "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]},
+          "isi": "Benar. بِ artinya dengan, dan akhir katanya jadi berbunyi i."
+        }
+      ]
+    }
+  }
+}

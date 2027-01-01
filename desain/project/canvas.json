@@ -18,6 +18,10 @@
    "name": "Teori sebelum contoh"
   },
   {
+   "id": "teoriwarna",
+   "name": "Judul dan teori fi'il dan huruf"
+  },
+  {
    "id": "katabaru",
    "name": "Tanda kosakata baru"
   },
@@ -1875,6 +1879,294 @@
    "title": "Yang sering keliru",
    "is_interactive": true,
    "page": "teori"
+  },
+  "JudulBesarFiil.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Halaman judul",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "JudulRingkasFiil.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Setelah Masuk",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "TeoriArtiFiil.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Arti",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "UraianBayanganFiil.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Bayangkan begini",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "TeoriCiriFiil.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Ciri-ciri",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "TeoriDalamFiil.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Lebih dalam",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "UraianBarisFiil.dc.html": {
+   "x": 2820,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Penjelasan dasar",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "UraianTabelFiil.dc.html": {
+   "x": 3290,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Tabel",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "UraianLangkahFiil.dc.html": {
+   "x": 3760,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Langkah demi langkah",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "UraianBedahFiil.dc.html": {
+   "x": 4230,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Bedah contoh",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "UraianKeliruFiil.dc.html": {
+   "x": 4700,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Yang sering keliru",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "CobaFiil.dc.html": {
+   "x": 5170,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Coba, bagian 1",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "CobaFiilSalah.dc.html": {
+   "x": 5640,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Kalau keliru",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "CobaFiilBenar.dc.html": {
+   "x": 6110,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Benar",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "CobaFiilLagi.dc.html": {
+   "x": 6580,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Coba, bagian 2",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "CobaFiilSelesai.dc.html": {
+   "x": 7050,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Selesai mencoba",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "JudulBesarHuruf.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Halaman judul",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "JudulRingkasHuruf.dc.html": {
+   "x": 470,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Setelah Masuk",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "TeoriArtiHuruf.dc.html": {
+   "x": 940,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Arti",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "UraianBayanganHuruf.dc.html": {
+   "x": 1410,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Bayangkan begini",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "TeoriCiriHuruf.dc.html": {
+   "x": 1880,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Ciri-ciri",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "TeoriDalamHuruf.dc.html": {
+   "x": 2350,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Lebih dalam",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "UraianDasarHuruf.dc.html": {
+   "x": 2820,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Penjelasan dasar",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "UraianTabelHuruf.dc.html": {
+   "x": 3290,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Tabel",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "UraianLangkahHuruf.dc.html": {
+   "x": 3760,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Langkah demi langkah",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "UraianBedahHuruf.dc.html": {
+   "x": 4230,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Bedah contoh",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "UraianKeliruHuruf.dc.html": {
+   "x": 4700,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Yang sering keliru",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "CobaHuruf.dc.html": {
+   "x": 5170,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Coba, bagian 1",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "CobaHurufSalah.dc.html": {
+   "x": 5640,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Kalau keliru",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "CobaHurufBenar.dc.html": {
+   "x": 6110,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Benar",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "CobaHurufLagi.dc.html": {
+   "x": 6580,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Coba, bagian 2",
+   "is_interactive": true,
+   "page": "teoriwarna"
+  },
+  "CobaHurufSelesai.dc.html": {
+   "x": 7050,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Selesai mencoba",
+   "is_interactive": true,
+   "page": "teoriwarna"
   }
  },
  "order": [
@@ -2079,7 +2371,39 @@
   "UraianTabel.dc.html",
   "UraianLangkah.dc.html",
   "UraianBedah.dc.html",
-  "UraianKeliru.dc.html"
+  "UraianKeliru.dc.html",
+  "JudulBesarFiil.dc.html",
+  "JudulRingkasFiil.dc.html",
+  "TeoriArtiFiil.dc.html",
+  "UraianBayanganFiil.dc.html",
+  "TeoriCiriFiil.dc.html",
+  "TeoriDalamFiil.dc.html",
+  "UraianBarisFiil.dc.html",
+  "UraianTabelFiil.dc.html",
+  "UraianLangkahFiil.dc.html",
+  "UraianBedahFiil.dc.html",
+  "UraianKeliruFiil.dc.html",
+  "CobaFiil.dc.html",
+  "CobaFiilSalah.dc.html",
+  "CobaFiilBenar.dc.html",
+  "CobaFiilLagi.dc.html",
+  "CobaFiilSelesai.dc.html",
+  "JudulBesarHuruf.dc.html",
+  "JudulRingkasHuruf.dc.html",
+  "TeoriArtiHuruf.dc.html",
+  "UraianBayanganHuruf.dc.html",
+  "TeoriCiriHuruf.dc.html",
+  "TeoriDalamHuruf.dc.html",
+  "UraianDasarHuruf.dc.html",
+  "UraianTabelHuruf.dc.html",
+  "UraianLangkahHuruf.dc.html",
+  "UraianBedahHuruf.dc.html",
+  "UraianKeliruHuruf.dc.html",
+  "CobaHuruf.dc.html",
+  "CobaHurufSalah.dc.html",
+  "CobaHurufBenar.dc.html",
+  "CobaHurufLagi.dc.html",
+  "CobaHurufSelesai.dc.html"
  ],
  "notes": {
   "t1": {
@@ -2437,6 +2761,22 @@
    "kind": "title1",
    "maxW": 3700,
    "page": "teori"
+  },
+  "teoriwarna-fiil": {
+   "x": 0,
+   "y": -230,
+   "text": "3.3 Fi'il madhi: dia dan mereka",
+   "kind": "title1",
+   "maxW": 3700,
+   "page": "teoriwarna"
+  },
+  "teoriwarna-huruf": {
+   "x": 0,
+   "y": 970,
+   "text": "4.2 Huruf jar, dan tanda isim ketiga",
+   "kind": "title1",
+   "maxW": 3700,
+   "page": "teoriwarna"
   }
  },
  "designSystems": []

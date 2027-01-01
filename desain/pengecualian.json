@@ -78,5 +78,9 @@
   "JelasTanwin": [{ "x": 200, "y": 485, "lebar": 62, "tinggi": 9, "alasan": "Garis titik istilah turun kurang dari 1 px karena tinggi baris Flutter dibulatkan, jadi titiknya tidak jatuh di tempat yang sama" }],
   "JalurBesokKetuk": [
     { "x": 0, "y": 0, "lebar": 390, "tinggi": 627, "alasan": "Jalur di bawah tirai berselisih 1 tingkat warna dari 255 karena mesin gambarnya berbeda. Isinya sudah dibandingkan di JalurBesok" }
+  ],
+  "UraianTabelHuruf": [
+    { "x": 248, "y": 321, "lebar": 11, "tinggi": 2, "alasan": "Isi tabel di aplikasi 1 piksel lebih rendah daripada desain, masih dalam batas 1 piksel. Di tempat ini tepi hurufnya dihaluskan berbeda" },
+    { "x": 283, "y": 552, "lebar": 23, "tinggi": 2, "alasan": "Isi tabel di aplikasi 1 piksel lebih rendah daripada desain, masih dalam batas 1 piksel. Di tempat ini tepi hurufnya dihaluskan berbeda" }
   ]
 }
