@@ -151,7 +151,7 @@ test('istilah yang belum sampai hanya boleh muncul sebagai tautan di penjelasan'
   const p = salin(berkas['2.3']);
   p.latihan[0].soal[0].alasan = 'Diawali ال, seperti isim setelah {hurufjar|huruf jar}.';
   assert.deepEqual(periksaPelajaran(p, r), []);
-  ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {naibulfail|na\'ibul fa\'il}.'; }, /belum punya ringkasan/);
+  ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {wazan|wazan}.'; }, /belum punya ringkasan/);
   ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {isim|isim.'; }, /tidak berpasangan/);
 });
 
@@ -953,6 +953,37 @@ test("syarat susunan=fail, isim=fail, susunan=maful-bih, dan isim=maful-bih hany
   uji('isim=maful-bih', true, '96:2:2', '103:3:5', '1:5:1', '35:28:10');
   uji('isim=maful-bih', false, '110:1:3', '2:124:4', '96:2:4', '96:2:1');
   uji('isim=maful-bih', null, '64:2:3', '2:124:3', '90:8:4');
+});
+
+test("syarat susunan=naibul-fail, susunan=khabar-kana, dan isim=khabar-kana hanya memakai kata yang jelas", () => {
+  const uji = (syarat, hasil, ...lokasi) => {
+    for (const l of lokasi) {
+      const kata = kataDi(l, r);
+      assert.equal(penuhiPilihan(syarat, kata, r), hasil, `${syarat} ${kata.map((k) => k.teks).join(' ')} ${l}`);
+    }
+  };
+  uji('susunan=naibul-fail', true, '4:28:6-7', '99:1:2-3', '75:9:1-2', '89:8:3-4');
+  uji('susunan=naibul-fail', false, '96:2:1-2', '99:2:1-2', '4:96:5-6', '87:17:1-2', '97:3:1-2', '96:2:3-4');
+  // Na'ibul fa'ilnya tidak tepat sesudahnya, atau fi'ilnya ditempeli kata ganti
+  uji('susunan=naibul-fail', null, '2:183:4-5', '102:2:2-3');
+  // Na'ibul fa'il bukan fa'il
+  uji('susunan=fail', false, '99:1:2-3', '4:28:6-7');
+  // Isim kana bisa juga disebut fa'il, jadi tidak dipakai
+  uji('susunan=fail', null, '4:96:5-6');
+
+  uji('susunan=khabar-kana', true, '71:10:5-6', '78:20:3-4', '11:8:14-15');
+  uji('susunan=khabar-kana', false, '4:96:5-6', '101:4:2-3', '99:1:2-3', '96:2:1-2', '87:17:1-2');
+  uji('isim=khabar-kana', true, '112:4:4', '73:14:7', '78:20:4');
+  uji('isim=khabar-kana', false, '112:4:5', '73:14:6', '78:20:2', '96:2:2', '112:4:2');
+  uji('isim=khabar-kana', null, '12:31:27', '110:3:5');
+
+  // Setiap na'ibul fa'il yang dipakai fi'ilnya terbukti majhul
+  for (const i of r.irab.values()) {
+    if (i.kedudukan !== 'naibul-fail') continue;
+    const fiil = r.kata.get(i.pasangan.slice(0, i.pasangan.lastIndexOf(':')));
+    const isim = r.kata.get(i.lokasi.slice(0, i.lokasi.lastIndexOf(':')));
+    if (penuhi('bina=majhul', fiil, r) !== true) assert.equal(penuhiPilihan('susunan=naibul-fail', [fiil, isim], r), null, i.lokasi);
+  }
 });
 
 test("syarat fiil=mutaaddi memakai objek yang disebut, dan lazim tidak pernah punya objek di data", () => {

@@ -192,6 +192,8 @@ const FRASA = {
   'susunan=khabar-dulu': ([a, b], r) => khabarDulu(a, b, r),
   'susunan=fail': ([a, b], r) => fiilBersama('fail', a, b, r),
   'susunan=maful-bih': ([a, b], r) => (objekDulu(a, b, r) ? true : fiilBersama('maful-bih', a, b, r)),
+  'susunan=naibul-fail': ([a, b], r) => fiilBersama('naibul-fail', a, b, r),
+  'susunan=khabar-kana': ([a, b], r) => fiilBersama('khabar-kana', a, b, r),
   'nashab=kasrah': ([, b], r) => nashabKasrah(b, r),
   'fiil=tanda': ([a, b], r) => (penandaFiil(a, r) && b.jenis === 'fiil' ? true : gabung([a, b].map((k) => bertandaFiil(k, r)))),
 };
@@ -338,24 +340,32 @@ const objekDulu = (a, b, r) => b?.jenis === 'fiil' && inti(r.potongan.get(a.loka
 /** Jamak muannats salim yang nashab karena dikenai. Tandanya kasrah, jadi sumber menyisihkannya. */
 const dikenaiKasrah = (k, r) => r.label.get(k.lokasi) === 'Obj' && nashabKasrah(k, r) === true;
 
+// Kedudukan isim yang ditentukan fi'il sebelumnya. كَانَ dan saudaranya juga fi'il.
+const DARI_FIIL = ['fail', 'maful-bih', 'naibul-fail', 'isim-kana', 'khabar-kana'];
+/** Na'ibul fa'il yang fi'ilnya tidak terbukti majhul dari harakatnya, karena label majhul di sumber kadang keliru. */
+const naibRagu = (i, r) => i.kedudukan === 'naibul-fail' && berbina('majhul', r.kata.get(i.pasangan.slice(0, i.pasangan.lastIndexOf(':'))), r) !== true;
+
 /**
- * Fi'il dan isim tepat sesudahnya, yang menjadi `fail` atau `maful-bih`-nya. false untuk frasa yang kata keduanya jelas
- * berkedudukan lain. null kalau fi'ilnya juga ditempeli kata ganti, karena fa'il atau maf'ul bihnya bisa di sana.
+ * Fi'il dan isim tepat sesudahnya, yang berkedudukan `nilai`, misalnya `fail` atau `maful-bih`. false untuk frasa yang
+ * kata keduanya jelas berkedudukan lain. null kalau fi'ilnya juga ditempeli kata ganti, karena fa'il atau maf'ul bihnya
+ * bisa di sana, dan untuk isim كَانَ kalau yang ditanya fa'il, karena sebagian kitab menyebutnya begitu juga.
  */
 function fiilBersama(nilai, a, b, r) {
   const i = r.irab.get(b.lokasi);
   const fiil = inti(r.potongan.get(a.lokasi)).every((p) => p.jenis === 'fiil');
+  if (i && naibRagu(i, r)) return null;
   if (fiil && i?.kedudukan === nilai && i.pasangan.startsWith(`${a.lokasi}:`)) return true;
   if (fiil && nilai === 'maful-bih' && dikenaiKasrah(b, r)) return true;
   if ([a, b].some((k) => fiilBertempelan(k, r))) return null;
-  if (fiil) return ['fail', 'maful-bih'].includes(i?.kedudukan) && i.pasangan.startsWith(`${a.lokasi}:`) ? false : null;
+  if (nilai === 'fail' && i?.kedudukan === 'isim-kana') return null;
+  if (fiil) return DARI_FIIL.includes(i?.kedudukan) && i.pasangan.startsWith(`${a.lokasi}:`) ? false : null;
   return ismiyyah(a, b, r) || jarMajrur(a, b, r) || mudhafAtauNaat(a, b, r) ? false : null;
 }
 
-/** Isim yang menjadi `fail` atau `maful-bih`. null untuk kata ganti, isim mabni, dan isim yang labelnya tidak jelas. */
+/** Isim yang berkedudukan `nilai`, salah satu dari `DARI_FIIL`. null untuk kata ganti, isim mabni, dan isim yang labelnya tidak jelas. */
 function isimBerkedudukan(nilai, k, r) {
   const i = r.irab.get(k.lokasi);
-  if (i) return i.kedudukan === nilai;
+  if (i) return naibRagu(i, r) ? null : i.kedudukan === nilai;
   if (fiilBertempelan(k, r)) return null;
   const potongan = r.potongan.get(k.lokasi);
   const isim = potongan.filter((p) => p.jenis === 'isim');
@@ -365,7 +375,7 @@ function isimBerkedudukan(nilai, k, r) {
   const [surah, ayat, nomor] = k.lokasi.split(':');
   if (objekDulu(k, r.kata.get(`${surah}:${ayat}:${Number(nomor) + 1}`), r)) return nilai === 'maful-bih';
   if (inti(potongan).some((p) => !MURAB.includes(p.kelas))) return null;
-  // Sifat, mudhaf ilaih, dan isim yang jar jelas bukan keduanya.
+  // Sifat, mudhaf ilaih, dan isim yang jar jelas bukan salah satunya.
   return ['Adj', 'gen', 'Poss'].includes(r.label.get(k.lokasi)) || /irab=jar/.test(inti(potongan)[0].bentuk) ? false : null;
 }
 
@@ -768,7 +778,7 @@ export function penuhi(syarat, k, r) {
   // Susunan selalu dua kata, lihat FRASA.
   if (syarat.startsWith('susunan=')) return null;
   if (syarat === 'isim=mubtada') return isimMubtada(k, r);
-  if (syarat === 'isim=fail' || syarat === 'isim=maful-bih') return isimBerkedudukan(syarat.slice(5), k, r);
+  if (syarat.startsWith('isim=') && DARI_FIIL.includes(syarat.slice(5))) return isimBerkedudukan(syarat.slice(5), k, r);
   if (syarat === 'fiil=mutaaddi') return mutaaddi(k, r);
   if (syarat === 'isim=naat') return isimNaat(k, r);
   if (syarat === 'tempat=jar') return tempatJar(k, r);

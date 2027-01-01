@@ -1,0 +1,456 @@
+{
+  "format": 1,
+  "id": "6.9",
+  "judul": "Kana dan saudaranya",
+  "gambaran": "Ada fi'il yang masuk ke kalimat mubtada dan khabar. Mubtadanya tetap rafa', khabarnya menjadi nashab.",
+  "poin": ["Apa yang dilakukan كَانَ", "Mencari khabar yang nashab", "Saudara-saudaranya"],
+  "warna": "netral",
+  "kata": {"lokasi": "4:96:5-7", "teks": "وَكَانَ ٱللَّهُ غَفُورًا"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "كَانَ",
+          "kata": {"lokasi": "110:3:6", "teks": "كَانَ"},
+          "arti": "Kata yang masuk ke mubtada dan khabar, lalu membuat khabarnya nashab.",
+          "isi": "Artinya adalah, atau dulu adalah. Saudaranya bekerja dengan cara yang sama."
+        }
+      ],
+      "catatan": "Karena kata ini sangat sering muncul, misalnya di akhir ayat tentang sifat Allah."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Ciri kalimat dengan كَانَ",
+          "baris": [
+            {
+              "teks": "Yang dibicarakan tetap rafa'",
+              "ket": "Namanya isim كَانَ",
+              "kata": {"lokasi": "4:96:6", "teks": "ٱللَّهُ", "bagian": ["ٱللَّ", "هُ"], "tandai": [1]}
+            },
+            {
+              "teks": "Beritanya jadi nashab",
+              "ket": "Namanya khabar كَانَ",
+              "kata": {"lokasi": "4:96:7", "teks": "غَفُورًا", "bagian": ["غَفُو", "رًا"], "tandai": [1]}
+            },
+            {
+              "teks": "Tidak selalu berarti “dulu”",
+              "ket": "Untuk Allah, artinya selalu begitu",
+              "kata": {"lokasi": "4:96:5-6", "teks": "وَكَانَ ٱللَّهُ"}
+            }
+          ]
+        }
+      ],
+      "awas": "Beritanya bisa ada di depan: وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ. “Setara” adalah khabarnya, dan “seorang pun” isimnya."
+    },
+    "dalam": {
+      "judul": "Siapa saja saudaranya?",
+      "isi": "Artinya beda-beda, tetapi cara kerjanya sama.",
+      "baris": [
+        {"teks": "Bukan", "ket": "Untuk menolak", "kata": {"lokasi": "2:198:1", "teks": "لَيْسَ"}},
+        {
+          "teks": "Menjadi",
+          "ket": "Asalnya “di waktu pagi menjadi”",
+          "kata": {"lokasi": "67:30:4", "teks": "أَصْبَحَ"}
+        },
+        {
+          "teks": "مَا yang berarti bukan",
+          "ket": "Kadang begitu: ini bukan manusia",
+          "kata": {"lokasi": "12:31:25-27", "teks": "مَا هَـٰذَا بَشَرًا"}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab 'awamil. Syarah Ibnu 'Aqil"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "{mubtada|Mubtada} dan {khabar|khabar} hidup tenang, sama-sama {rafa|rafa'}. Lalu datang tamu bernama كَانَ. Mubtada tidak terganggu, tetapi khabarnya jadi {nashab|nashab}.",
+          "Ingat saja: كَانَ mengubah beritanya."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa yang dilakukan كَانَ?",
+        "isi": [
+          "Kata ini masuk ke kalimat yang isinya {mubtada|mubtada} dan {khabar|khabar}. Mubtadanya tetap {rafa|rafa'}, dan sekarang disebut isimnya. Khabarnya berubah menjadi {nashab|nashab}, dan disebut khabarnya.",
+          "Artinya juga bertambah. كَانَ memberi arti “dulu” atau “adalah”. Saudaranya, لَيْسَ, memberi arti “bukan” atau “tidak”."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Sebelum dan sesudah",
+        "isi": "Baris pertama adalah kalimat asalnya. Bandingkan kata terakhir di baris berikutnya: dari u menjadi a.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Ali sakit",
+                "arti": "Sama-sama rafa'",
+                "kata": {"bentuk": "عَلِيٌّ مَرِيضٌ", "bagian": ["عَلِيٌّ مَرِي", "ضٌ"], "tandai": [1]},
+                "baca": "'aliyyun mariidhun"
+              },
+              {
+                "nama": "Ali tadinya sakit",
+                "arti": "Khabarnya jadi nashab",
+                "kata": {"bentuk": "كَانَ عَلِيٌّ مَرِيضًا", "bagian": ["كَانَ عَلِيٌّ مَرِي", "ضًا"], "tandai": [1]},
+                "baca": "kaana 'aliyyun mariidhan"
+              },
+              {
+                "nama": "Ali tidak sakit",
+                "arti": "Sama, khabarnya nashab",
+                "kata": {"bentuk": "لَيْسَ عَلِيٌّ مَرِيضًا", "bagian": ["لَيْسَ عَلِيٌّ مَرِي", "ضًا"], "tandai": [1]},
+                "baca": "laisa 'aliyyun mariidhan"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara membacanya di ayat",
+        "isi": "Kata ini sering ada di akhir ayat.",
+        "baris": [
+          {
+            "teks": "Temukan كَانَ",
+            "ket": "Di sini diawali “dan”",
+            "kata": [{"lokasi": "4:96:5", "teks": "وَكَانَ", "bagian": ["وَ", "كَانَ"], "tandai": [1]}]
+          },
+          {
+            "teks": "Cari isimnya, rafa'",
+            "ket": "Allah",
+            "kata": [{"lokasi": "4:96:6", "teks": "ٱللَّهُ", "bagian": ["ٱللَّ", "هُ"], "tandai": [1]}]
+          },
+          {
+            "teks": "Cari khabarnya, nashab",
+            "ket": "Maha Pengampun",
+            "kata": [{"lokasi": "4:96:7", "teks": "غَفُورًا", "bagian": ["غَفُو", "رًا"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: potongan an-Nasr ayat 3",
+        "isi": "{isim|Isim} كَانَ-nya tidak ditulis.",
+        "ayat": {"lokasi": "110:3:5-7", "teks": "إِنَّهُۥ كَانَ تَوَّابًۢا"},
+        "baris": [
+          {"arti": "sungguh, Dia", "baca": "innahuu", "kata": {"lokasi": "110:3:5", "teks": "إِنَّهُۥ"}},
+          {"arti": "adalah", "baca": "kaana", "kata": {"lokasi": "110:3:6", "teks": "كَانَ"}},
+          {
+            "arti": "Maha Penerima tobat",
+            "baca": "tawwaaban",
+            "kata": {"lokasi": "110:3:7", "teks": "تَوَّابًۢا", "bagian": ["تَوَّا", "بًۢا"], "tandai": [1]}
+          }
+        ],
+        "penutup": "{isim|Isim} كَانَ-nya “Dia”, tersembunyi. Khabarnya berakhir -an, jadi {nashab|nashab}."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "كَانَ selalu berarti “dulu, sekarang tidak”",
+            "benar": "Untuk sifat Allah, artinya selalu dan seterusnya."
+          },
+          {
+            "salah": "كَانَ mengubah {mubtada|mubtada}",
+            "benar": "Mubtadanya tetap {rafa|rafa'}. Yang berubah akhir khabarnya."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba lihat yang berubah",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu khabar dari كَانَ atau saudaranya.",
+          "ajak": "Cari beritanya, bukan yang dibicarakan.",
+          "ubin": [
+            {"kata": {"lokasi": "4:96:7", "teks": "غَفُورًا"}},
+            {"kata": {"lokasi": "4:96:6", "teks": "ٱللَّهُ"}},
+            {"kata": {"lokasi": "112:4:4", "teks": "كُفُوًا"}},
+            {"kata": {"lokasi": "112:4:5", "teks": "أَحَدٌۢ"}},
+            {"kata": {"lokasi": "12:31:27", "teks": "بَشَرًا"}},
+            {"kata": {"lokasi": "12:31:26", "teks": "هَـٰذَا"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari beritanya, yang akhirnya nashab.",
+          "nama": "Khabar كَانَ",
+          "isi": "Benar. Kata ini beritanya, dan menjadi nashab."
+        },
+        {
+          "minta": "Pada وَكَانَ ٱللَّهُ غَفُورًا, apa i'rab lafal Allah?",
+          "ajak": "Artinya: Allah Maha Pengampun.",
+          "ubin": [{"teks": "rafa'"}, {"teks": "nashab"}, {"teks": "jar"}],
+          "benar": [0],
+          "salah": "Belum. Lihat akhir lafal Allah di sana.",
+          "nama": "Rafa'",
+          "kata": {"lokasi": "4:96:6", "teks": "ٱللَّهُ"},
+          "isi": "Benar. Isim كَانَ tetap rafa'. Yang berubah cuma khabarnya."
+        },
+        {
+          "minta": "“Rumah itu dulu besar”, كَانَ ٱلْبَيْتُ ... Apa lanjutannya?",
+          "ajak": "Lihat akhir katanya.",
+          "ubin": [
+            {"kata": {"lokasi": "2:217:10", "teks": "كَبِيرٌ"}},
+            {"kata": {"lokasi": "2:282:84", "teks": "كَبِيرًا"}},
+            {"kata": {"lokasi": "11:3:25", "teks": "كَبِيرٍ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Khabar كَانَ tidak rafa' dan tidak jar.",
+          "nama": "Khabar nashab",
+          "kata": {"lokasi": "2:282:84", "teks": "كَبِيرًا", "bagian": ["كَبِي", "رًا"], "tandai": [1]},
+          "isi": "Benar. Khabar كَانَ selalu nashab."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Khabarnya berubah",
+      "isi": "Tanpa كَانَ, {khabar|khabar} {rafa|rafa'}. Dengan كَانَ, khabarnya {nashab|nashab}. Mubtadanya tetap rafa' dan disebut {isim|isim} كَانَ.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "khabar, rafa'",
+            "kata": {"lokasi": "49:5:11", "teks": "غَفُورٌ", "bagian": ["غَفُو", "رٌ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "khabar كَانَ, nashab",
+            "kata": {"lokasi": "4:96:7", "teks": "غَفُورًا", "bagian": ["غَفُو", "رًا"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Isimnya bisa tidak ditulis",
+      "isi": "Seperti {fail|fa'il}, {isim|isim} كَانَ bisa tersembunyi. Di sini isimnya “dia”, jadi yang terlihat hanya khabarnya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "dia Maha Pengampun",
+            "kata": {"lokasi": "71:10:5-6", "teks": "كَانَ غَفَّارًا", "dari": []}
+          },
+          {
+            "label": "lalu menjadi fatamorgana",
+            "kata": {"lokasi": "78:20:3-4", "teks": "فَكَانَتْ سَرَابًا", "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Khabarnya bisa di depan",
+      "isi": "“Setara” khabarnya, karena {nashab|nashab}. “Seorang pun” isimnya, karena {rafa|rafa'}. Jadi lihat akhir katanya, bukan letaknya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "khabar, nashab", "kata": {"lokasi": "112:4:4", "teks": "كُفُوًا", "dari": []}},
+          {"label": "isim, rafa'", "kata": {"lokasi": "112:4:5", "teks": "أَحَدٌۢ", "dari": []}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana khabar kana?",
+    "syarat": "susunan=khabar-kana",
+    "benar": "Di {kunci} ada khabar kana.",
+    "salah": "Di {pilihan} tidak ada khabar kana.",
+    "lulus": "Kamu sudah bisa menemukan khabar kana. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "110:1:2-3", "teks": "جَآءَ نَصْرُ", "alasan": "Pertolongan itu fa'il."},
+          {"lokasi": "71:10:5-6", "teks": "كَانَ غَفَّارًا"},
+          {"lokasi": "104:2:2-3", "teks": "جَمَعَ مَالًا", "alasan": "Harta itu maf'ul bih."},
+          {"lokasi": "112:1:2-3", "teks": "هُوَ ٱللَّهُ", "alasan": "Mubtada dan khabar."}
+        ],
+        "jawab": 1,
+        "alasan": "Dia Maha Pengampun. Khabarnya nashab."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "4:96:5-6", "teks": "وَكَانَ ٱللَّهُ", "alasan": "Kana dan isimnya."},
+          {"lokasi": "88:4:1-2", "teks": "تَصْلَىٰ نَارًا", "alasan": "Api itu maf'ul bih."},
+          {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ", "alasan": "Man'ut dan na'at."},
+          {"lokasi": "78:20:3-4", "teks": "فَكَانَتْ سَرَابًا"}
+        ],
+        "jawab": 3,
+        "alasan": "Lalu menjadi fatamorgana. Khabarnya nashab."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "75:38:2-3", "teks": "كَانَ عَلَقَةً"},
+          {"lokasi": "101:4:2-3", "teks": "يَكُونُ ٱلنَّاسُ", "alasan": "Kana dan isimnya."},
+          {"lokasi": "97:4:1-2", "teks": "تَنَزَّلُ ٱلْمَلَـٰٓئِكَةُ", "alasan": "Malaikat itu fa'il."},
+          {"lokasi": "107:2:3-4", "teks": "يَدُعُّ ٱلْيَتِيمَ", "alasan": "Anak yatim itu maf'ul bih."}
+        ],
+        "jawab": 0,
+        "alasan": "Dia adalah segumpal darah. Khabarnya nashab."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "99:1:2-3", "teks": "زُلْزِلَتِ ٱلْأَرْضُ", "alasan": "Bumi itu na'ibul fa'il."},
+          {"lokasi": "97:3:1-2", "teks": "لَيْلَةُ ٱلْقَدْرِ", "alasan": "Idhafah."},
+          {"lokasi": "36:70:3-4", "teks": "كَانَ حَيًّا"},
+          {"lokasi": "55:2:1-2", "teks": "عَلَّمَ ٱلْقُرْءَانَ", "alasan": "Al-Quran itu maf'ul bih."}
+        ],
+        "jawab": 2,
+        "alasan": "Dia adalah orang yang hidup. Khabarnya nashab."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "87:17:1-2", "teks": "وَٱلْـَٔاخِرَةُ خَيْرٌ", "alasan": "Mubtada dan khabar."},
+          {"lokasi": "78:40:14-15", "teks": "كُنتُ تُرَٰبًۢا"},
+          {"lokasi": "89:22:1-2", "teks": "وَجَآءَ رَبُّكَ", "alasan": "Tuhanmu itu fa'il."},
+          {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ", "alasan": "Huruf jar dan isimnya."}
+        ],
+        "jawab": 1,
+        "alasan": "Kata “tanah” di sini nashab, karena menjadi khabar kana."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Kana dan saudaranya",
+    "baris": [
+      {
+        "kata": {"lokasi": "49:5:10-11", "teks": "وَٱللَّهُ غَفُورٌ", "dari": []},
+        "teks": "Tanpa kana: sama-sama rafa'"
+      },
+      {
+        "kata": {"lokasi": "71:10:5-6", "teks": "كَانَ غَفَّارًا", "dari": []},
+        "teks": "Dengan kana: khabarnya nashab"
+      }
+    ],
+    "isi": "Kalau ada كَانَ, لَيْسَ, atau saudaranya, cari berita yang {nashab|nashab}. Yang dibicarakan tetap {rafa|rafa'}.",
+    "selain": {
+      "kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ"},
+      "teks": "Nashab juga, tetapi ini maf'ul bih."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["abwab", "sarab", "kufuw", "ahad", "tawwab"],
+          "kata": ["kufuw", "tawwab", "abwab", "ahad", "sarab"],
+          "ingat": {
+            "abwab": "Ada di an-Naba' ayat 19, saat langit dibuka.",
+            "sarab": "Ada di an-Naba' ayat 20, tentang gunung.",
+            "kufuw": "Ada di al-Ikhlas ayat 4. Ingat kata sekufu.",
+            "ahad": "Kata terakhir surah al-Ikhlas.",
+            "tawwab": "Kata terakhir surah an-Nasr. Ingat kata tobat."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru khabar kana",
+      "syarat": ["isim=khabar-kana"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "73:14:5-7", "kata": ["وَكَانَتِ", "ٱلْجِبَالُ", "كَثِيبًا"]}],
+          "petunjuk": "Ketuk khabar kana. Ada satu.",
+          "jawab": ["73:14:7"],
+          "umpan": {
+            "73:14:5": "Artinya dan menjadi. Itu kana, fi'ilnya.",
+            "73:14:6": "Artinya gunung-gunung. Itu isim kana, rafa'.",
+            "73:14:7": "Benar, artinya tumpukan pasir. Khabar kana, nashab."
+          },
+          "alasan": "Gunung-gunung menjadi apa? Tumpukan pasir."
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "78:20", "kata": ["وَسُيِّرَتِ", "ٱلْجِبَالُ", "فَكَانَتْ", "سَرَابًا"]}],
+          "petunjuk": "Ketuk khabar kana. Ada satu.",
+          "jawab": ["78:20:4"],
+          "umpan": {
+            "78:20:1": "Artinya dan dijalankan. Itu fi'il majhul.",
+            "78:20:2": "Artinya gunung-gunung. Itu na'ibul fa'il.",
+            "78:20:3": "Artinya lalu menjadi. Itu kana, fi'ilnya.",
+            "78:20:4": "Benar, artinya fatamorgana. Khabar kana, nashab."
+          },
+          "alasan": "Isim kana di sini tidak ditulis: “ia”, yaitu gunung-gunung tadi.",
+          "arti": {"ayat": "78:20", "teks": "dan dijalankanlah gunung-gunung maka menjadi fatamorganalah ia."}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "112:4", "kata": ["وَلَمْ", "يَكُن", "لَّهُۥ", "كُفُوًا", "أَحَدٌۢ"]}],
+          "petunjuk": "Ketuk khabar kana. Ada satu.",
+          "jawab": ["112:4:4"],
+          "umpan": {
+            "112:4:1": "Artinya dan tidak. Itu huruf.",
+            "112:4:2": "Artinya ada. Itu kana, fi'ilnya.",
+            "112:4:3": "Artinya bagi-Nya. Itu huruf jar dan kata ganti.",
+            "112:4:4": "Benar, artinya setara. Khabar kana, nashab.",
+            "112:4:5": "Artinya seorang pun. Itu isim kana, rafa'."
+          },
+          "alasan": "Khabarnya di depan isimnya. Yang menentukan akhir katanya, bukan letaknya.",
+          "arti": {"ayat": "112:4", "teks": "dan tidak ada seorang pun yang setara dengan Dia\"."}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "78:19", "kata": ["وَفُتِحَتِ", "ٱلسَّمَآءُ", "فَكَانَتْ", "أَبْوَٰبًا"]},
+        {"lokasi": "78:20", "kata": ["وَسُيِّرَتِ", "ٱلْجِبَالُ", "فَكَانَتْ", "سَرَابًا"]},
+        {"lokasi": "112:4", "kata": ["وَلَمْ", "يَكُن", "لَّهُۥ", "كُفُوًا", "أَحَدٌۢ"]},
+        {"lokasi": "110:3", "kata": ["فَسَبِّحْ", "بِحَمْدِ", "رَبِّكَ", "وَٱسْتَغْفِرْهُ ۚ", "إِنَّهُۥ", "كَانَ", "تَوَّابًۢا"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "78:19:4",
+          "pilihan": ["jibal", "abwab", "nar", "jannah"],
+          "jawab": 1,
+          "alasan": "Langit menjadi pintu-pintu. Ini khabar kana, jadi nashab."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "78:20:4",
+          "pilihan": ["hijarah", "ihn", "maa", "sarab"],
+          "jawab": 3,
+          "alasan": "Gunung-gunung menjadi fatamorgana. Ini khabar kana, jadi nashab."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "112:4:4",
+          "pilihan": ["kufuw", "khayr", "ghafur", "muhith"],
+          "jawab": 0,
+          "alasan": "Ini khabar kana yang maju ke depan isimnya."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "112:4:5",
+          "pilihan": ["rabb", "abd", "ahad", "rasul"],
+          "jawab": 2,
+          "alasan": "Ini isim kana. Letaknya di belakang, tetapi tetap rafa'."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "110:3:7",
+          "pilihan": ["majid", "tawwab", "wadud", "azhim"],
+          "jawab": 1,
+          "alasan": "Ini khabar kana. Isimnya tidak ditulis: Dia."
+        }
+      ]
+    }
+  ]
+}

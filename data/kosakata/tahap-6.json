@@ -91,6 +91,52 @@
     ]},
     {"id": "maqabir", "ar": "مَقَابِر", "pelajaran": "6.6", "arti": [
       {"arti": "kubur", "lokasi": "102:2:3", "kutipan": "masuk ke dalam kubur"}
+    ]},
+    {"id": "khuliqa", "ar": "خُلِقَ", "pelajaran": "6.7", "arti": [
+      {"arti": "diciptakan", "lokasi": "88:17:6", "kutipan": "bagaimana dia diciptakan"}
+    ]},
+    {"id": "rufiat", "ar": "رُفِعَتْ", "pelajaran": "6.7", "arti": [
+      {"arti": "ditinggikan", "lokasi": "88:18:4", "kutipan": "bagaimana ia ditinggikan"}
+    ]},
+    {"id": "nushibat", "ar": "نُصِبَتْ", "pelajaran": "6.7", "arti": [
+      {"arti": "ditegakkan", "lokasi": "88:19:4", "kutipan": "bagaimana ia ditegakkan"}
+    ]},
+    {"id": "suthihat", "ar": "سُطِحَتْ", "pelajaran": "6.7", "arti": [
+      {"arti": "dihamparkan", "lokasi": "88:20:4", "kutipan": "bagaimana ia dihamparkan"}
+    ]},
+    {"id": "zulzilat", "ar": "زُلْزِلَتْ", "pelajaran": "6.7", "arti": [
+      {"arti": "diguncangkan", "lokasi": "99:1:2", "kutipan": "bumi diguncangkan"}
+    ]},
+    {"id": "kutiba", "ar": "كُتِبَ", "pelajaran": "6.8", "arti": [
+      {"arti": "diwajibkan", "lokasi": "2:183:4", "kutipan": "diwajibkan atas kamu"}
+    ]},
+    {"id": "shiyam", "ar": "صِيَام", "pelajaran": "6.8", "arti": [
+      {"arti": "berpuasa", "lokasi": "2:183:6", "kutipan": "atas kamu berpuasa"}
+    ]},
+    {"id": "butsirat", "ar": "بُعْثِرَتْ", "pelajaran": "6.8", "arti": [
+      {"arti": "dibongkar", "lokasi": "82:4:3", "kutipan": "kuburan-kuburan dibongkar"}
+    ]},
+    {"id": "futihat", "ar": "فُتِحَتْ", "pelajaran": "6.8", "arti": [
+      {"arti": "dibuka", "lokasi": "78:19:1", "kutipan": "dibukalah langit"}
+    ]},
+    {"id": "suyyirat", "ar": "سُيِّرَتْ", "pelajaran": "6.8", "arti": [
+      {"arti": "dijalankan", "lokasi": "78:20:1", "kutipan": "dijalankanlah gunung-gunung"}
+    ]},
+    {"id": "abwab", "ar": "أَبْوَٰب", "pelajaran": "6.9", "arti": [
+      {"arti": "pintu", "lokasi": "78:19:4", "kutipan": "beberapa pintu"}
+    ]},
+    {"id": "sarab", "ar": "سَرَاب", "pelajaran": "6.9", "arti": [
+      {"arti": "fatamorgana", "lokasi": "78:20:4", "kutipan": "fatamorganalah"}
+    ]},
+    {"id": "kufuw", "ar": "كُفُو", "pelajaran": "6.9", "arti": [
+      {"arti": "setara", "lokasi": "112:4:4", "kutipan": "yang setara dengan Dia"}
+    ]},
+    {"id": "ahad", "ar": "أَحَد", "pelajaran": "6.9", "arti": [
+      {"arti": "seorang pun", "lokasi": "112:4:5", "kutipan": "tidak ada seorang pun"},
+      {"arti": "Maha Esa", "lokasi": "112:1:4", "kutipan": "Yang Maha Esa"}
+    ]},
+    {"id": "tawwab", "ar": "تَوَّاب", "pelajaran": "6.9", "arti": [
+      {"arti": "Maha Penerima tobat", "lokasi": "110:3:7", "kutipan": "adalah Maha Penerima tobat"}
     ]}
   ]
 }

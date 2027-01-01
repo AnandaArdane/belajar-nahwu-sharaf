@@ -87,6 +87,11 @@ void main() {
         'Karena ${materi.sebutanSyarat(soal['pilihan'][soal['jawab']])}',
       ),
     ),
+    'kembar': (tester, soal) => ketuk(
+      tester,
+      // Di layar kecil, pilihan kedua bisa berada di bawah layar.
+      find.text(soal['pilihan'][soal['jawab']]['teks'], skipOffstage: false),
+    ),
     'buru': (tester, soal) async {
       // Umpannya satu per kata dan urut, juga kalau ayatnya dipotong.
       final kata = Map<String, String>.fromIterables(
