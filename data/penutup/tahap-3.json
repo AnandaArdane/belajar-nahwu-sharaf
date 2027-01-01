@@ -1,0 +1,150 @@
+{
+  "format": 1,
+  "tahap": 3,
+  "judul": "al-Kafirun ayat 1–6",
+  "hasil": {
+    "isi": "Kamu sudah mengenali semua fi'il di surah ini, lengkap dengan pelakunya.",
+    "ayat": [
+      {"lokasi": "109:1", "kata": ["قُلْ", "يَـٰٓأَيُّهَا", "ٱلْكَـٰفِرُونَ"], "tandai": [0], "arti": "Katakanlah, \"Hai orang-orang kafir,"},
+      {"lokasi": "109:2", "kata": ["لَآ", "أَعْبُدُ", "مَا", "تَعْبُدُونَ"], "tandai": [1, 3], "arti": "Aku tidak akan menyembah apa yang kamu sembah."},
+      {"lokasi": "109:3", "kata": ["وَلَآ", "أَنتُمْ", "عَـٰبِدُونَ", "مَآ", "أَعْبُدُ"], "tandai": [4], "arti": "Dan kamu bukan penyembah Tuhan yang aku sembah."},
+      {"lokasi": "109:4", "kata": ["وَلَآ", "أَنَا۠", "عَابِدٌ", "مَّا", "عَبَدتُّمْ"], "tandai": [4], "arti": "Dan aku tidak pernah menjadi penyembah apa yang kamu sembah,"},
+      {"lokasi": "109:5", "kata": ["وَلَآ", "أَنتُمْ", "عَـٰبِدُونَ", "مَآ", "أَعْبُدُ"], "tandai": [4], "arti": "dan kamu tidak pernah (pula) menjadi penyembah Tuhan yang aku sembah."},
+      {"lokasi": "109:6", "kata": ["لَكُمْ", "دِينُكُمْ", "وَلِىَ", "دِينِ"], "tandai": [1], "arti": "Untukmulah agamamu dan untukkulah agamaku\"."}
+    ]
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua fi'il",
+      "syarat": ["jenis=fiil"],
+      "soal": [
+        {
+          "id": "tutup-1",
+          "ayat": [
+            {"lokasi": "109:1", "kata": ["قُلْ", "يَـٰٓأَيُّهَا", "ٱلْكَـٰفِرُونَ"]},
+            {"lokasi": "109:2", "kata": ["لَآ", "أَعْبُدُ", "مَا", "تَعْبُدُونَ"]}
+          ],
+          "petunjuk": "Ketuk fi'ilnya. Ada tiga.",
+          "jawab": ["109:1:1", "109:2:2", "109:2:4"],
+          "umpan": {
+            "109:1:1": "Benar, amr, artinya katakanlah. Cari lagi.",
+            "109:1:2": "Kata ini berarti wahai. Itu bukan perbuatan.",
+            "109:1:3": "Kata ini berarti orang-orang kafir. Itu isim, karena diawali ال.",
+            "109:2:1": "Kata ini berarti tidak. Itu huruf.",
+            "109:2:2": "Benar, mudhari', artinya aku menyembah. Cari lagi.",
+            "109:2:3": "Kata ini berarti apa yang. Itu bukan perbuatan.",
+            "109:2:4": "Benar, mudhari', artinya kalian menyembah. Cari lagi."
+          },
+          "alasan": "Satu amr dan dua mudhari'."
+        },
+        {
+          "id": "tutup-2",
+          "ayat": [{"lokasi": "109:3", "kata": ["وَلَآ", "أَنتُمْ", "عَـٰبِدُونَ", "مَآ", "أَعْبُدُ"]}],
+          "petunjuk": "Ketuk fi'ilnya. Ada satu.",
+          "jawab": ["109:3:5"],
+          "umpan": {
+            "109:3:1": "Kata ini berarti dan tidak. Itu huruf.",
+            "109:3:2": "Kata ini berarti kalian. Itu kata ganti, jadi isim.",
+            "109:3:3": "Kata ini berarti para penyembah. Depannya bukan huruf mudhara'ah, jadi isim.",
+            "109:3:4": "Kata ini berarti apa yang. Itu bukan perbuatan.",
+            "109:3:5": "Benar, diawali hamzah, artinya aku menyembah."
+          },
+          "alasan": "Hamzah di depannya untuk aku.",
+          "arti": {"ayat": "109:3", "teks": "Dan kamu bukan penyembah Tuhan yang aku sembah."}
+        },
+        {
+          "id": "tutup-3",
+          "ayat": [{"lokasi": "109:4", "kata": ["وَلَآ", "أَنَا۠", "عَابِدٌ", "مَّا", "عَبَدتُّمْ"]}],
+          "petunjuk": "Ketuk fi'ilnya. Ada satu.",
+          "jawab": ["109:4:5"],
+          "umpan": {
+            "109:4:1": "Kata ini berarti dan tidak. Itu huruf.",
+            "109:4:2": "Kata ini berarti aku. Itu kata ganti, jadi isim.",
+            "109:4:3": "Kata ini berarti penyembah. Itu isim, karena bertanwin.",
+            "109:4:4": "Kata ini berarti apa yang. Itu bukan perbuatan.",
+            "109:4:5": "Benar, madhi, artinya kalian sudah menyembah."
+          },
+          "alasan": "Ujungnya -tum, jadi pelakunya kalian.",
+          "arti": {"ayat": "109:4", "teks": "Dan aku tidak pernah menjadi penyembah apa yang kamu sembah,"}
+        }
+      ]
+    },
+    {
+      "jenis": "tashrif",
+      "judul": "Pasang bentuk untuk",
+      "petunjuk": "Coba tiap bentuk dan lihat bagian mana yang berubah.",
+      "soal": [
+        {
+          "id": "tutup-4",
+          "akar": "ع ب د",
+          "syarat": "mudhari=aku",
+          "pilihan": [
+            {"lokasi": "1:5:2", "teks": "نَعْبُدُ"},
+            {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ"},
+            {"lokasi": "109:2:2", "teks": "أَعْبُدُ"},
+            {"lokasi": "7:70:9", "teks": "يَعْبُدُ"}
+          ],
+          "jawab": 2,
+          "alasan": "Awalan {awalan} menandai pelaku “{pelaku}”."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "109:1", "kata": ["قُلْ", "يَـٰٓأَيُّهَا", "ٱلْكَـٰفِرُونَ"]},
+        {"lokasi": "109:2", "kata": ["لَآ", "أَعْبُدُ", "مَا", "تَعْبُدُونَ"]},
+        {"lokasi": "109:3", "kata": ["وَلَآ", "أَنتُمْ", "عَـٰبِدُونَ", "مَآ", "أَعْبُدُ"]},
+        {"lokasi": "109:6", "kata": ["لَكُمْ", "دِينُكُمْ", "وَلِىَ", "دِينِ"]}
+      ],
+      "soal": [
+        {
+          "id": "tutup-5",
+          "nyala": "109:1:1",
+          "pilihan": ["ubudu", "qul", "udzkur", "iqra"],
+          "jawab": 1,
+          "alasan": "Huruf terakhirnya mati, jadi perintah untuk satu orang."
+        },
+        {
+          "id": "tutup-6",
+          "nyala": "109:2:4",
+          "pilihan": [
+            {"teks": "aku sembah", "dari": ["tabudun"]},
+            {"teks": "mereka sembah", "dari": ["tabudun"]},
+            {"teks": "kami sembah", "dari": ["tabudun"]},
+            {"teks": "kalian sembah", "dari": ["tabudun"], "kutipan": "kamu sembah"}
+          ],
+          "jawab": 3,
+          "alasan": "Depannya ta', belakangnya -uuna."
+        },
+        {
+          "id": "tutup-7",
+          "nyala": "109:3:5",
+          "pilihan": [
+            {"teks": "aku menyembah", "dari": ["abudu"], "kutipan": "aku sembah"},
+            {"teks": "kami menyembah", "dari": ["nabudu"]},
+            {"teks": "mereka menyembah", "dari": ["abudu"]},
+            {"teks": "aku mengetahui", "dari": ["yalamu"]}
+          ],
+          "jawab": 0,
+          "alasan": "Diawali hamzah, jadi pelakunya aku."
+        },
+        {
+          "id": "tutup-8",
+          "nyala": "109:6:2",
+          "pilihan": [
+            {"teks": "agamaku", "dari": ["din"]},
+            {"teks": "agama mereka", "dari": ["din"]},
+            {"teks": "agama kalian", "dari": ["din"], "kutipan": "agamamu"},
+            {"teks": "agama kami", "dari": ["din"]}
+          ],
+          "jawab": 2,
+          "alasan": "Ini isim, jadi -kum artinya milik kalian."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,591 @@
+{
+  "format": 1,
+  "id": "3.8",
+  "judul": "Fi'il amr (kata perintah)",
+  "gambaran": "Fi'il amr adalah kata perintah. Bentuknya dibuat dari mudhari', dan akhirannya memberi tahu siapa yang disuruh.",
+  "poin": ["Cara membuatnya dari mudhari'", "Akhiran untuk yang disuruh", "Alif yang kadang tidak dibaca"],
+  "warna": "fiil",
+  "kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Fi'il amr",
+          "kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ"},
+          "arti": "Kata kerja untuk menyuruh atau meminta.",
+          "isi": "Dibaca iqra', artinya bacalah. Yang disuruh selalu “kamu” atau “kalian”."
+        }
+      ],
+      "catatan": "Karena {amr|amr} dipakai untuk perintah Allah, dan juga untuk doa kita, seperti “tunjukilah kami”."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Siapa yang disuruh?",
+          "baris": [
+            {
+              "teks": "Kamu, laki-laki",
+              "ket": "Huruf terakhirnya mati",
+              "kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ", "bagian": ["ٱقْرَ", "أْ"], "tandai": [1]}
+            },
+            {
+              "teks": "Kamu, perempuan",
+              "ket": "Ujungnya -ii",
+              "kata": {"lokasi": "27:44:3", "teks": "ٱدْخُلِى", "bagian": ["ٱدْخُلِ", "ى"], "tandai": [1]}
+            },
+            {
+              "teks": "Kalian berdua",
+              "ket": "Ujungnya -aa",
+              "kata": {"lokasi": "66:10:24", "teks": "ٱدْخُلَا", "bagian": ["ٱدْخُلَ", "ا"], "tandai": [1]}
+            },
+            {
+              "teks": "Kalian",
+              "ket": "Ujungnya -uu, alifnya tidak dibaca",
+              "kata": {"lokasi": "5:23:9", "teks": "ٱدْخُلُوا۟", "bagian": ["ٱدْخُلُ", "وا۟"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "alif di depannya tidak dibaca kalau disambung dengan kata sebelumnya. وَٱسْجُدْ dibaca wasjud."
+    },
+    "dalam": {
+      "judul": "Cara membuatnya",
+      "isi": "Mulai dari {mudhari|mudhari'} untuk “kamu”, lalu potong satu per satu. Contohnya “ingatlah”.",
+      "baris": [
+        {
+          "teks": "1. Mulai dari “kamu mengingat”",
+          "ket": "Dibaca tadzkuru",
+          "kata": {"lokasi": "12:85:4", "teks": "تَذْكُرُ"}
+        },
+        {
+          "teks": "2. Buang huruf depannya",
+          "ket": "Ta' dibuang. Sisanya ذ ك ر",
+          "kata": {"lokasi": "12:85:4", "teks": "تَذْكُرُ", "bagian": ["تَ", "ذْكُرُ"], "tandai": [0]}
+        },
+        {
+          "teks": "3. Matikan huruf terakhir",
+          "ket": "Awalnya juga mati, jadi sulit diucapkan",
+          "kata": {"lokasi": "5:110:7", "teks": "ٱذْكُرْ", "bagian": ["ٱذْكُ", "رْ"], "tandai": [1]}
+        },
+        {
+          "teks": "4. Tambah alif di depan",
+          "ket": "Sekarang bisa dibaca: udzkur",
+          "kata": {"lokasi": "5:110:7", "teks": "ٱذْكُرْ", "bagian": ["ٱ", "ذْكُرْ"], "tandai": [0]}
+        }
+      ],
+      "rujukan": "Syadza al-'Arf, bab pembentukan amr"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Di bahasa Indonesia, kamu menambah “-lah”: makanlah, bacalah, masuklah. Di bahasa Arab, perintah dibuat dengan memotong bagian depan {mudhari|mudhari'}.",
+          "Jadi kalau sudah bisa bilang “kamu membaca”, kamu tinggal memotong sedikit untuk bilang “bacalah”."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Akhiran untuk yang disuruh",
+        "isi": [
+          "Yang disuruh selalu orang di depan kita: kamu atau kalian. Karena itu bentuk perintah cuma lima, bukan 14.",
+          "Ujungnya memberi tahu siapa yang disuruh. Akhirannya kamu kenal dari {mudhari|mudhari'}, tetapi nun di ujungnya dibuang. Cuma nun untuk para perempuan yang tetap."
+        ],
+        "baris": [
+          {
+            "teks": "Kamu, laki-laki",
+            "ket": "Huruf terakhir mati, tanpa akhiran",
+            "kata": [{"bentuk": "كُلْ"}]
+          },
+          {"teks": "Kamu, perempuan", "ket": "Ditambah -ii", "kata": [{"bentuk": "ـِي"}]},
+          {"teks": "Kalian berdua", "ket": "Ditambah -aa", "kata": [{"bentuk": "ـَا"}]},
+          {"teks": "Kalian", "ket": "Ditambah -uu. Alifnya tidak dibaca", "kata": [{"bentuk": "ـُوا"}]},
+          {"teks": "Kalian, perempuan", "ket": "Ditambah -na", "kata": [{"bentuk": "ـْنَ"}]}
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Menyuruh siapa?",
+        "isi": "Lihat akhiran itu di dua perintah, yaitu makanlah dan masuklah.",
+        "grup": [
+          {
+            "nama": "Makanlah",
+            "baris": [
+              {"nama": "Kamu, laki-laki", "arti": "Makanlah", "kata": {"bentuk": "كُلْ"}, "baca": "kul"},
+              {
+                "nama": "Kamu, perempuan",
+                "arti": "Makanlah",
+                "kata": {"lokasi": "16:69:2", "teks": "كُلِى", "bagian": ["كُلِ", "ى"], "tandai": [1]},
+                "baca": "kulii"
+              },
+              {
+                "nama": "Kalian berdua",
+                "arti": "Makanlah kalian berdua",
+                "kata": {"bentuk": "كُلَا", "bagian": ["كُلَ", "ا"], "tandai": [1]},
+                "baca": "kulaa"
+              },
+              {
+                "nama": "Kalian, laki-laki/campuran",
+                "arti": "Makanlah kalian",
+                "kata": {"lokasi": "2:57:8", "teks": "كُلُوا۟", "bagian": ["كُلُ", "وا۟"], "tandai": [1]},
+                "baca": "kuluu"
+              },
+              {
+                "nama": "Kalian, perempuan",
+                "arti": "Makanlah kalian",
+                "kata": {"bentuk": "كُلْنَ", "bagian": ["كُلْ", "نَ"], "tandai": [1]},
+                "baca": "kulna"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Menyuruh siapa?",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Masuklah",
+            "baris": [
+              {"nama": "Kamu, laki-laki", "arti": "Masuklah", "kata": {"bentuk": "ٱدْخُلْ"}, "baca": "udkhul"},
+              {
+                "nama": "Kamu, perempuan",
+                "arti": "Masuklah",
+                "kata": {"lokasi": "27:44:3", "teks": "ٱدْخُلِى", "bagian": ["ٱدْخُلِ", "ى"], "tandai": [1]},
+                "baca": "udkhulii"
+              },
+              {
+                "nama": "Kalian berdua",
+                "arti": "Masuklah kalian berdua",
+                "kata": {"lokasi": "66:10:24", "teks": "ٱدْخُلَا", "bagian": ["ٱدْخُلَ", "ا"], "tandai": [1]},
+                "baca": "udkhulaa"
+              },
+              {
+                "nama": "Kalian, laki-laki/campuran",
+                "arti": "Masuklah kalian",
+                "kata": {"lokasi": "5:23:9", "teks": "ٱدْخُلُوا۟", "bagian": ["ٱدْخُلُ", "وا۟"], "tandai": [1]},
+                "baca": "udkhuluu"
+              },
+              {
+                "nama": "Kalian, perempuan",
+                "arti": "Masuklah kalian",
+                "kata": {"bentuk": "ٱدْخُلْنَ", "bagian": ["ٱدْخُلْ", "نَ"], "tandai": [1]},
+                "baca": "udkhulna"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Alifnya dibaca apa?",
+        "isi": "Lihat bunyi huruf sebelum huruf terakhir, di {mudhari|mudhari'}-nya.",
+        "baris": [
+          {
+            "teks": "Berbunyi u: alif dibaca u",
+            "ket": "تَدْخُلُ menjadi udkhul, masuklah",
+            "kata": [{"bentuk": "ٱدْخُلْ", "bagian": ["ٱ", "دْخُلْ"], "tandai": [0]}]
+          },
+          {
+            "teks": "Berbunyi a: alif dibaca i",
+            "ket": "تَقْرَأُ menjadi iqra', bacalah",
+            "kata": [{"lokasi": "96:1:1", "teks": "ٱقْرَأْ", "bagian": ["ٱ", "قْرَأْ"], "tandai": [0]}]
+          },
+          {
+            "teks": "Berbunyi i: alif dibaca i",
+            "ket": "تَضْرِبُ menjadi idhrib, pukullah",
+            "kata": [{"lokasi": "2:60:6", "teks": "ٱضْرِب", "bagian": ["ٱ", "ضْرِب"], "tandai": [0]}]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Tiga perintah yang lebih pendek",
+        "isi": "Kata yang sangat sering dipakai kehilangan huruf depannya. Cukup dihafal.",
+        "baris": [
+          {
+            "teks": "Makanlah",
+            "ket": "Dari تَأْكُلُ. Hamzahnya ikut hilang, jadi tidak perlu alif",
+            "kata": [{"bentuk": "كُلْ"}]
+          },
+          {"teks": "Ambillah", "ket": "Dari تَأْخُذُ", "kata": [{"lokasi": "9:103:1", "teks": "خُذْ"}]},
+          {
+            "teks": "Katakanlah",
+            "ket": "Huruf tengahnya hilang. Alasannya di Tahap 9",
+            "kata": [{"lokasi": "112:1:1", "teks": "قُلْ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: awal Maryam ayat 26",
+        "isi": "Yang disuruh adalah Maryam, satu perempuan.",
+        "ayat": {"lokasi": "19:26:1-2", "teks": "فَكُلِى وَٱشْرَبِى"},
+        "baris": [
+          {
+            "arti": "maka makanlah",
+            "baca": "fa-kulii",
+            "kata": {"lokasi": "19:26:1", "teks": "فَكُلِى", "bagian": ["فَكُلِ", "ى"], "tandai": [1]}
+          },
+          {
+            "arti": "dan minumlah",
+            "baca": "wa-syrabii",
+            "kata": {"lokasi": "19:26:2", "teks": "وَٱشْرَبِى", "bagian": ["وَٱشْرَبِ", "ى"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Dua-duanya berujung -ii, karena yang disuruh satu perempuan. Alif di depan “minumlah” tidak dibaca, karena sudah disambung dengan وَ."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Memakai {amr|amr} untuk “aku” atau “dia”",
+            "benar": "{amr|Amr} cuma untuk yang diajak bicara. “Hendaklah dia...” memakai cara lain, di pelajaran 7.3."
+          },
+          {
+            "salah": "Mengira semua {amr|amr} diawali alif",
+            "benar": "Alif cuma penolong, kalau awalnya mati. كُلْ tidak butuh alif."
+          },
+          {
+            "salah": "Membaca alifnya di tengah kalimat",
+            "benar": "وَٱشْرَبِى dibaca wa-syrabii, bukan wa-isyrabii."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari perintahnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu perintah.",
+          "ajak": "Baca artinya.",
+          "ubin": [
+            {"kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ"}, "teks": "bacalah"},
+            {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}, "teks": "menciptakan"},
+            {"kata": {"lokasi": "112:1:1", "teks": "قُلْ"}, "teks": "katakanlah"},
+            {"kata": {"lokasi": "109:2:2", "teks": "أَعْبُدُ"}, "teks": "aku menyembah"},
+            {"kata": {"lokasi": "5:23:9", "teks": "ٱدْخُلُوا۟"}, "teks": "masuklah kalian"},
+            {"kata": {"lokasi": "3:37:11", "teks": "دَخَلَ"}, "teks": "masuk"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang artinya menyuruh.",
+          "nama": "Amr",
+          "isi": "Benar. Kata itu menyuruh, jadi disebut fi'il amr."
+        },
+        {
+          "minta": "Sekarang tunjukkan perintah untuk banyak orang.",
+          "ajak": "Lihat ujung katanya.",
+          "ubin": [
+            {"kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ"}},
+            {"kata": {"lokasi": "16:69:2", "teks": "كُلِى"}},
+            {"kata": {"lokasi": "2:60:6", "teks": "ٱضْرِب"}},
+            {"kata": {"lokasi": "2:57:8", "teks": "كُلُوا۟"}}
+          ],
+          "benar": [3],
+          "salah": "Belum. Cari yang ujungnya -uu.",
+          "nama": "Kalian",
+          "kata": {"lokasi": "2:57:8", "teks": "كُلُوا۟", "bagian": ["كُلُ", "وا۟"], "tandai": [1]},
+          "isi": "Benar. Ujungnya -uu, dengan alif yang tidak dibaca. Artinya makanlah kalian."
+        },
+        {
+          "minta": "Kamu menyuruh adik perempuanmu makan. Pilih yang mana?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [
+            {"kata": {"bentuk": "كُلْ"}},
+            {"kata": {"bentuk": "كُلِي"}},
+            {"kata": {"bentuk": "كُلُوا"}},
+            {"kata": {"bentuk": "تَأْكُلِينَ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Untuk satu perempuan, ujungnya -ii.",
+          "nama": "Makanlah",
+          "kata": {"bentuk": "كُلِي", "bagian": ["كُلِ", "ي"], "tandai": [1]},
+          "isi": "Benar. Untuk satu perempuan, ujungnya -ii. تَأْكُلِينَ artinya kamu sedang makan, bukan perintah."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Dari mudhari' menjadi perintah",
+      "isi": "Buang huruf depannya dan matikan akhirnya. Karena awalnya jadi mati, tambahkan alif supaya bisa diucapkan: udzkur.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "kamu mengingat",
+            "kata": {"lokasi": "12:85:4", "teks": "تَذْكُرُ", "bagian": ["تَ", "ذْكُرُ"], "tandai": [0]}
+          },
+          {
+            "label": "ingatlah",
+            "kata": {"lokasi": "5:110:7", "teks": "ٱذْكُرْ", "bagian": ["ٱ", "ذْكُرْ"], "tandai": [0], "dari": ["udzkur"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Siapa yang disuruh?",
+      "isi": "Tanpa akhiran untuk satu laki-laki, -ii untuk satu perempuan, dan -uu untuk banyak orang. Alif di ujung -uu tidak dibaca.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "bacalah, kamu", "kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ"}},
+          {
+            "label": "masuklah, perempuan",
+            "kata": {"lokasi": "27:44:3", "teks": "ٱدْخُلِى", "bagian": ["ٱدْخُلِ", "ى"], "tandai": [1], "dari": ["udkhuli"]}
+          },
+          {
+            "label": "sembahlah, kalian",
+            "kata": {"lokasi": "2:21:3", "teks": "ٱعْبُدُوا۟", "bagian": ["ٱعْبُدُ", "وا۟"], "tandai": [1], "dari": ["ubudu"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Alif depan, dan amr yang pendek",
+      "isi": "Alif di depan tidak dibaca kalau disambung, jadi wasjud. Sebagian {amr|amr} tidak memakai alif, seperti قُلْ. Hafalkan dulu apa adanya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "dan sujudlah", "kata": {"lokasi": "96:19:4", "teks": "وَٱسْجُدْ", "dari": ["usjud"]}},
+          {"label": "katakanlah", "kata": {"lokasi": "112:1:1", "teks": "قُلْ"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana fi'il amr?",
+    "syarat": "waktu=amr",
+    "benar": "{kunci} fi'il amr.",
+    "salah": "{pilihan} bukan fi'il amr.",
+    "lulus": "Kamu bisa mengenali perintah dan siapa yang disuruh. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ", "alasan": "Depannya ta', artinya kalian menyembah."},
+          {"lokasi": "2:21:3", "teks": "ٱعْبُدُوا۟"},
+          {"lokasi": "109:4:5", "teks": "عَبَدتُّمْ", "alasan": "Ini madhi, artinya kalian sudah menyembah."},
+          {"lokasi": "109:3:3", "teks": "عَـٰبِدُونَ", "alasan": "Artinya para penyembah, jadi isim."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya sembahlah, untuk banyak orang."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "12:85:4", "teks": "تَذْكُرُ", "alasan": "Depannya ta', artinya kamu mengingat."},
+          {"lokasi": "96:2:1", "teks": "خَلَقَ", "alasan": "Ini madhi, artinya menciptakan."},
+          {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "alasan": "Artinya rumah, jadi isim."},
+          {"lokasi": "5:110:7", "teks": "ٱذْكُرْ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya ingatlah, untuk satu laki-laki."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "27:44:3", "teks": "ٱدْخُلِى"},
+          {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ", "alasan": "Depannya ya', artinya mereka masuk."},
+          {"lokasi": "12:68:2", "teks": "دَخَلُوا۟", "alasan": "Ini madhi, artinya mereka masuk."},
+          {"lokasi": "3:37:11", "teks": "دَخَلَ", "alasan": "Ini madhi, artinya dia masuk."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya masuklah, untuk satu perempuan."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "2:174:15", "teks": "يَأْكُلُونَ", "alasan": "Depannya ya', artinya mereka makan."},
+          {"lokasi": "5:3:17", "teks": "أَكَلَ", "alasan": "Ini madhi, artinya dia makan."},
+          {"lokasi": "2:57:8", "teks": "كُلُوا۟"},
+          {"lokasi": "3:49:33", "teks": "تَأْكُلُونَ", "alasan": "Depannya ta', artinya kalian makan."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya makanlah, untuk banyak orang."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "26:218:4", "teks": "تَقُومُ", "alasan": "Depannya ta', artinya kamu berdiri."},
+          {"lokasi": "1:6:2", "teks": "ٱلصِّرَٰطَ", "alasan": "Artinya jalan, jadi isim."},
+          {"lokasi": "26:117:1", "teks": "قَالَ", "alasan": "Ini madhi, artinya dia berkata."},
+          {"lokasi": "74:2:1", "teks": "قُمْ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya bangunlah. Bentuknya pendek, tanpa alif."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Empat bentuk perintah",
+    "baris": [
+      {
+        "kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ", "bagian": ["ٱقْرَ", "أْ"], "tandai": [1]},
+        "teks": "Kamu laki-laki, huruf terakhirnya mati"
+      },
+      {
+        "kata": {"lokasi": "27:44:3", "teks": "ٱدْخُلِى", "bagian": ["ٱدْخُلِ", "ى"], "tandai": [1], "dari": ["udkhuli"]},
+        "teks": "Kamu perempuan, ujungnya -ii"
+      },
+      {
+        "kata": {"lokasi": "66:10:24", "teks": "ٱدْخُلَا", "bagian": ["ٱدْخُلَ", "ا"], "tandai": [1]},
+        "teks": "Kalian berdua, ujungnya -aa"
+      },
+      {
+        "kata": {"lokasi": "2:21:3", "teks": "ٱعْبُدُوا۟", "bagian": ["ٱعْبُدُ", "وا۟"], "tandai": [1], "dari": ["ubudu"]},
+        "teks": "Kalian, ujungnya -uu"
+      }
+    ],
+    "isi": "Buang huruf depan {mudhari|mudhari'}, matikan akhirnya, lalu tambahkan alif kalau awalnya mati. Akhirannya menunjukkan siapa yang disuruh.",
+    "selain": {"kata": {"lokasi": "96:19:4", "teks": "وَٱسْجُدْ"}, "teks": "Alifnya tidak dibaca, karena disambung."},
+    "nanti": "Kenapa قُلْ lebih pendek dijelaskan di Tahap 9."
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["usjud", "kulu", "udzkur", "ubudu", "udkhuli"],
+          "kata": ["ubudu", "udkhuli", "kulu", "usjud", "udzkur"],
+          "ingat": {
+            "usjud": "Ada di ayat terakhir surah al-'Alaq.",
+            "kulu": "Ujungnya -uu, jadi untuk banyak orang.",
+            "udzkur": "Huruf terakhirnya mati, jadi untuk satu orang.",
+            "ubudu": "Di al-Baqarah 21, ditujukan kepada semua manusia.",
+            "udkhuli": "Ujungnya -ii, jadi untuk satu perempuan."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru semua fi'il amr",
+      "syarat": ["waktu=amr"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "108:2", "kata": ["فَصَلِّ", "لِرَبِّكَ", "وَٱنْحَرْ"]}],
+          "petunjuk": "Ketuk fi'il amr-nya. Ada dua.",
+          "jawab": ["108:2:1", "108:2:3"],
+          "umpan": {
+            "108:2:1": "Benar, artinya maka dirikanlah salat. Cari lagi.",
+            "108:2:2": "Kata ini berarti untuk Tuhanmu. Itu isim yang ditempeli لِ.",
+            "108:2:3": "Benar, artinya dan berkurbanlah. Cari lagi."
+          },
+          "alasan": "Huruf terakhir kata kedua mati, jadi yang disuruh satu orang.",
+          "arti": {"ayat": "108:2", "teks": "Maka dirikanlah salat karena Tuhan-mu dan berkurbanlah."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [
+            {"lokasi": "3:43", "kata": ["يَـٰمَرْيَمُ", "ٱقْنُتِى", "لِرَبِّكِ", "وَٱسْجُدِى", "وَٱرْكَعِى", "مَعَ", "ٱلرَّٰكِعِينَ"]}
+          ],
+          "petunjuk": "Ketuk fi'il amr-nya. Ada tiga.",
+          "jawab": ["3:43:2", "3:43:4", "3:43:5"],
+          "umpan": {
+            "3:43:1": "Kata ini berarti wahai Maryam. Itu nama orang, jadi isim.",
+            "3:43:2": "Benar, artinya taatlah. Cari lagi.",
+            "3:43:3": "Kata ini berarti kepada Tuhanmu. Itu isim yang ditempeli لِ.",
+            "3:43:4": "Benar, artinya dan sujudlah. Cari lagi.",
+            "3:43:5": "Benar, artinya dan rukuklah. Cari lagi.",
+            "3:43:6": "Kata ini berarti bersama. Itu bukan perbuatan.",
+            "3:43:7": "Kata ini berarti orang-orang yang rukuk. Itu isim, karena diawali ال."
+          },
+          "alasan": "Ketiganya berujung -ii, karena yang disuruh Maryam.",
+          "arti": {
+            "ayat": "3:43",
+            "teks": "Hai Maryam, taatlah kepada Tuhan-mu, sujud dan rukuklah bersama orang-orang yang rukuk."
+          }
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "53:62", "kata": ["فَٱسْجُدُوا۟", "لِلَّهِ", "وَٱعْبُدُوا۟ ۩"]}],
+          "petunjuk": "Ketuk fi'il amr-nya. Ada dua.",
+          "jawab": ["53:62:1", "53:62:3"],
+          "umpan": {
+            "53:62:1": "Benar, artinya maka bersujudlah. Cari lagi.",
+            "53:62:2": "Kata ini berarti kepada Allah. Itu bukan perbuatan.",
+            "53:62:3": "Benar, artinya dan sembahlah. Cari lagi."
+          },
+          "alasan": "Keduanya berujung -uu, jadi yang disuruh banyak orang.",
+          "arti": {"ayat": "53:62", "teks": "Maka bersujudlah kepada Allah dan sembahlah (Dia)."}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "2:21:1-4", "kata": ["يَـٰٓأَيُّهَا", "ٱلنَّاسُ", "ٱعْبُدُوا۟", "رَبَّكُمُ"]},
+        {"lokasi": "77:43:1-3", "kata": ["كُلُوا۟", "وَٱشْرَبُوا۟", "هَنِيٓـًٔۢا"]},
+        {"lokasi": "89:30", "kata": ["وَٱدْخُلِى", "جَنَّتِى"]},
+        {"lokasi": "96:19", "kata": ["كَلَّا", "لَا", "تُطِعْهُ", "وَٱسْجُدْ", "وَٱقْتَرِب ۩"]},
+        {"lokasi": "5:110:7-9", "kata": ["ٱذْكُرْ", "نِعْمَتِى", "عَلَيْكَ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "2:21:3",
+          "pilihan": ["udzkur", "kulu", "ubudu", "usjud"],
+          "jawab": 2,
+          "alasan": "Ujungnya -uu, karena yang dipanggil semua manusia."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "77:43:1-2",
+          "pilihan": [
+            {
+              "teks": "makanlah dan minumlah",
+              "dari": ["kulu", "wa", "isyrabu"],
+              "kutipan": "Makan dan minumlah"
+            },
+            {"teks": "makanlah dan sujudlah", "dari": ["kulu", "wa", "usjud"]},
+            {"teks": "sujudlah dan minumlah", "dari": ["usjud", "wa", "isyrabu"]},
+            {"teks": "masuklah dan makanlah", "dari": ["udkhuli", "wa", "kulu"]}
+          ],
+          "jawab": 0,
+          "alasan": "Keduanya berujung -uu, jadi untuk banyak orang."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "89:30:1",
+          "pilihan": [
+            {"teks": "dan sujudlah", "dari": ["wa", "usjud"]},
+            {"teks": "dan masuklah", "dari": ["wa", "udkhuli"], "kutipan": "masuklah ke dalam surga-Ku"},
+            {"teks": "dan ingatlah", "dari": ["wa", "udzkur"]},
+            {"teks": "dan minumlah", "dari": ["wa", "isyrabu"]}
+          ],
+          "jawab": 1,
+          "alasan": "Ujungnya -ii, karena jiwa itu muannats."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "96:19:4",
+          "pilihan": [
+            {"teks": "dan makanlah", "dari": ["wa", "kulu"]},
+            {"teks": "dan masuklah", "dari": ["wa", "udkhuli"]},
+            {"teks": "dan sembahlah", "dari": ["wa", "ubudu"]},
+            {"teks": "dan sujudlah", "dari": ["wa", "usjud"], "kutipan": "dan sujudlah"}
+          ],
+          "jawab": 3,
+          "alasan": "Diawali وَ, jadi alifnya tidak dibaca."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "5:110:7",
+          "pilihan": ["udzkur", "isyrabu", "udkhuli", "usjud"],
+          "jawab": 0,
+          "alasan": "Huruf terakhirnya mati, jadi untuk satu orang. Di ayat ini, Nabi Isa."
+        }
+      ]
+    }
+  ]
+}

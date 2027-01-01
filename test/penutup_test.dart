@@ -276,7 +276,7 @@ void main() {
         ],
       },
     }, bacaLatihan({...json, 'tahap': 2}, materiUji()));
-    final j = jalur(penutupLain: {...penutup, 2: lain});
+    final j = jalur(penutupLain: {1: penutup[1]!, 2: lain});
     expect(j.tahap[1].sesi.last.judul, "Penutup: al-'Ashr");
     expect(j.tahap[1].sesi.last.sesi, lain);
     expect(j.tahap[2].sesi.any((s) => s.sesi is Penutup), isFalse);

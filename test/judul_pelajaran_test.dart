@@ -2,6 +2,7 @@ import 'package:belajar_nahwu_sharaf/data/kemajuan.dart';
 import 'package:belajar_nahwu_sharaf/data/pelajaran.dart';
 import 'package:belajar_nahwu_sharaf/data/pemuat.dart';
 import 'package:belajar_nahwu_sharaf/data/posisi.dart';
+import 'package:belajar_nahwu_sharaf/data/sesi.dart';
 import 'package:belajar_nahwu_sharaf/gaya/tema.dart';
 import 'package:belajar_nahwu_sharaf/layar/judul_pelajaran.dart';
 import 'package:belajar_nahwu_sharaf/layar/pengantar.dart';
@@ -44,7 +45,11 @@ void main() {
         id: pelajaran.id,
         tahap: nomor,
         namaTahap: tahap.nama,
-        setahap: [for (var i = 1; i <= tahap.sesi.length; i++) '$nomor.$i'],
+        // Penutup tahap bukan pelajaran, jadi tidak ikut dihitung.
+        setahap: [
+          for (final (i, s) in tahap.sesi.indexed)
+            if (s.sesi is! Penutup) '$nomor.${i + 1}',
+        ],
         sebelum: sebelum,
       ),
     );

@@ -38,6 +38,7 @@
     "mudhari=kamu-pr": {"nama": "kamu perempuan", "pelajaran": "3.7", "berarti": "fiil", "bentuk": "waktu=mudhari;orang=2;jins=pr;jumlah=satu"},
     "mudhari=mereka-pr": {"nama": "mereka (perempuan)", "pelajaran": "3.7", "berarti": "fiil", "bentuk": "waktu=mudhari;orang=3;jins=pr;jumlah=banyak"},
     "amr=kamu": {"nama": "kamu laki-laki", "pelajaran": "3.8", "berarti": "fiil", "bentuk": "waktu=amr;orang=2;jins=lk;jumlah=satu"},
-    "amr=kalian": {"nama": "kalian", "pelajaran": "3.8", "berarti": "fiil", "bentuk": "waktu=amr;orang=2;jins=lk;jumlah=banyak"}
+    "amr=kalian": {"nama": "kalian", "pelajaran": "3.8", "berarti": "fiil", "bentuk": "waktu=amr;orang=2;jins=lk;jumlah=banyak"},
+    "fiil=objek": {"nama": "Fi'il dengan objek", "pelajaran": "3.9", "berarti": "fiil"}
   }
 }
