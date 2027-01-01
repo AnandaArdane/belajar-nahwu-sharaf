@@ -1,0 +1,460 @@
+{
+  "format": 1,
+  "id": "6.8",
+  "judul": "Na'ibul fa'il",
+  "gambaran": "Kalau pelakunya tidak disebut, yang dikenai mengisi tempatnya dan menjadi rafa'.",
+  "poin": ["Siapa yang menggantikan pelaku", "Dari nashab menjadi rafa'", "Bedanya dengan fa'il"],
+  "warna": "netral",
+  "kata": {"lokasi": "4:28:6-7", "teks": "وَخُلِقَ ٱلْإِنسَـٰنُ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Na'ibul fa'il",
+          "kata": {"lokasi": "4:28:7", "teks": "ٱلْإِنسَـٰنُ"},
+          "arti": "Pengganti pelaku, pada fi'il majhul.",
+          "isi": "Manusia diciptakan. Manusia bukan pelaku, tetapi menempati tempat pelaku."
+        }
+      ],
+      "catatan": "Karena kata ini {rafa|rafa'} seperti pelaku, padahal ia yang dikenai. Jangan sampai artinya terbalik."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Ciri na'ibul fa'il",
+          "baris": [
+            {
+              "teks": "Fi'ilnya majhul",
+              "ket": "Dan diciptakan",
+              "kata": {"lokasi": "4:28:6", "teks": "وَخُلِقَ"}
+            },
+            {
+              "teks": "Selalu rafa'",
+              "ket": "Manusia",
+              "kata": {"lokasi": "4:28:7", "teks": "ٱلْإِنسَـٰنُ", "bagian": ["ٱلْإِنسَـٰ", "نُ"], "tandai": [1]}
+            },
+            {
+              "teks": "Asalnya maf'ul bih",
+              "ket": "Dulu nashab: menciptakan manusia",
+              "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْإِنسَـٰ", "نَ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "{rafa|Rafa'} belum tentu pelaku. Cek dulu fi'ilnya: {malum|ma'lum} atau {majhul|majhul}?"
+    },
+    "dalam": {
+      "judul": "Naik pangkat",
+      "isi": "Seperti wakil yang naik saat ketuanya tidak ada.",
+      "baris": [
+        {
+          "teks": "Ketuanya ada",
+          "ket": "Manusia nashab",
+          "kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ"}
+        },
+        {
+          "teks": "Tanpa ketua",
+          "ket": "Manusia naik, jadi rafa'",
+          "kata": {"lokasi": "4:28:6-7", "teks": "وَخُلِقَ ٱلْإِنسَـٰنُ"}
+        },
+        {
+          "teks": "Bisa huruf jar",
+          "ket": "Ditiuplah sangkakala",
+          "kata": {"lokasi": "39:68:1-3", "teks": "وَنُفِخَ فِى ٱلصُّورِ"}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab na'ibul fa'il"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Ketua kelas tidak masuk. Wakilnya duduk di kursi ketua dan memakai tanda ketua. Apakah ia ketua? Bukan, tetapi kursinya kursi ketua.",
+          "Begitu juga {naibulfail|na'ibul fa'il}. Ia yang dikenai, tetapi duduk di kursi pelaku dan memakai {rafa|rafa'}."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa yang naik?",
+        "isi": [
+          "Di kalimat biasa ada pelaku dan ada yang dikenai. Kalau fi'ilnya dijadikan {majhul|majhul}, pelakunya dihilangkan. Tempatnya jadi kosong.",
+          "Yang dikenai lalu mengisi tempat itu. Karena menempati tempat pelaku, ia ikut {rafa|rafa'}. Namanya {naibulfail|na'ibul fa'il}, artinya pengganti pelaku.",
+          "Artinya tidak berubah: ia tetap yang dikenai perbuatan."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Sebelum dan sesudah naik",
+        "isi": "Kata “kitab” di sini berarti surat. Lihat {harakat|harakat} fi'ilnya, lalu lihat ujung kata keduanya.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Dia menulis surat itu",
+                "arti": "Kitab: nashab",
+                "kata": {"bentuk": "كَتَبَ ٱلْكِتَابَ", "bagian": ["كَتَبَ ٱلْكِتَا", "بَ"], "tandai": [1]},
+                "baca": "katabal kitaaba"
+              },
+              {
+                "nama": "Surat itu ditulis",
+                "arti": "Kitab: rafa'",
+                "kata": {"bentuk": "كُتِبَ ٱلْكِتَابُ", "bagian": ["كُتِبَ ٱلْكِتَا", "بُ"], "tandai": [1]},
+                "baca": "kutibal kitaabu"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara mengubahnya",
+        "isi": "Tiga langkah.",
+        "baris": [
+          {
+            "teks": "Buang pelakunya",
+            "ket": "“Ali menolong Umar” jadi “menolong Umar”",
+            "kata": [{"bentuk": "نَصَرَ عُمَرَ"}]
+          },
+          {"teks": "Ubah fi'ilnya jadi majhul", "ket": "Nushira", "kata": [{"bentuk": "نُصِرَ"}]},
+          {
+            "teks": "Naikkan yang dikenai",
+            "ket": "Umaru, rafa'",
+            "kata": [{"bentuk": "نُصِرَ عُمَرُ", "bagian": ["نُصِرَ عُمَ", "رُ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-'Adiyat ayat 9",
+        "isi": "Ada satu {fiil|fi'il} {majhul|majhul} di sini.",
+        "ayat": {"lokasi": "100:9", "teks": "أَفَلَا يَعْلَمُ إِذَا بُعْثِرَ مَا فِى ٱلْقُبُورِ"},
+        "baris": [
+          {"arti": "dikeluarkan", "baca": "bu'tsira", "kata": {"lokasi": "100:9:4", "teks": "بُعْثِرَ"}},
+          {"arti": "apa yang", "baca": "maa", "kata": {"lokasi": "100:9:5", "teks": "مَا"}},
+          {
+            "arti": "di dalam kubur",
+            "baca": "fil qubuuri",
+            "kata": {"lokasi": "100:9:6-7", "teks": "فِى ٱلْقُبُورِ"}
+          }
+        ],
+        "penutup": "Apa yang dikeluarkan? “Apa yang di dalam kubur”. Kata مَا itulah na'ibul fa'ilnya, di tempat {rafa|rafa'}."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Kata {rafa|rafa'} sesudah {fiil|fi'il} selalu pelaku",
+            "benar": "Kalau fi'ilnya {majhul|majhul}, kata itu penggantinya: yang dikenai."
+          },
+          {
+            "salah": "{naibulfail|Na'ibul fa'il} boleh tetap {nashab|nashab}",
+            "benar": "Harus {rafa|rafa'}, karena menempati kursi pelaku."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari penggantinya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu na'ibul fa'il.",
+          "ajak": "Cari yang rafa', tetapi bukan pelakunya.",
+          "ubin": [
+            {"kata": {"lokasi": "4:28:7", "teks": "ٱلْإِنسَـٰنُ"}},
+            {"kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"}},
+            {"kata": {"lokasi": "99:1:3", "teks": "ٱلْأَرْضُ"}},
+            {"kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}},
+            {"kata": {"lokasi": "2:183:6", "teks": "ٱلصِّيَامُ"}},
+            {"kata": {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang rafa', lalu ingat fi'ilnya: majhul atau ma'lum?",
+          "nama": "Na'ibul fa'il",
+          "isi": "Benar. Fi'il di depannya majhul, dan kata ini rafa'."
+        },
+        {
+          "minta": "Pada كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ, apa yang diwajibkan?",
+          "ajak": "Artinya: puasa diwajibkan atas kalian.",
+          "ubin": [{"teks": "kalian"}, {"teks": "puasa"}],
+          "benar": [1],
+          "salah": "Belum. Kalian yang diberi kewajiban. Cari kata yang rafa'.",
+          "nama": "Puasa",
+          "kata": {"lokasi": "2:183:6", "teks": "ٱلصِّيَامُ"},
+          "isi": "Benar. Puasa rafa' sebagai na'ibul fa'il dari “diwajibkan”."
+        },
+        {
+          "minta": "“Kitab itu dibaca”, قُرِئَ ٱلْكِتَابُ. “Kitab” itu apa?",
+          "ajak": "Lihat fi'ilnya, lalu akhir katanya.",
+          "ubin": [{"teks": "fa'il"}, {"teks": "na'ibul fa'il"}, {"teks": "maf'ul bih"}],
+          "benar": [1],
+          "salah": "Belum. Kitab itu tidak membaca, dan akhirnya rafa'.",
+          "nama": "Na'ibul fa'il",
+          "kata": {"bentuk": "ٱلْكِتَابُ", "bagian": ["ٱلْكِتَا", "بُ"], "tandai": [1]},
+          "isi": "Benar. Kitab yang dibaca, bukan yang membaca."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Manusia naik ke tempat pelaku",
+      "isi": "Di kata pertama manusia {nashab|nashab}, sebagai {mafulbih|maf'ul bih}. Saat fi'ilnya {majhul|majhul}, ia menggantikan pelaku dan menjadi {rafa|rafa'}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "menciptakan manusia",
+            "kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "bagian": ["خَلَقَ ٱلْإِنسَـٰ", "نَ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "diciptakan manusia",
+            "kata": {"lokasi": "4:28:6-7", "teks": "وَخُلِقَ ٱلْإِنسَـٰنُ", "bagian": ["وَخُلِقَ ٱلْإِنسَـٰ", "نُ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Rafa' belum tentu pelaku",
+      "isi": "Bumi di sini sama-sama {rafa|rafa'}. Yang pertama diguncangkan, yang kedua mengeluarkan isinya. Lihat fi'ilnya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "na'ibul fa'il",
+            "kata": {"lokasi": "99:1:2-3", "teks": "زُلْزِلَتِ ٱلْأَرْضُ", "dari": []}
+          },
+          {"label": "fa'il", "kata": {"lokasi": "99:2:1-2", "teks": "وَأَخْرَجَتِ ٱلْأَرْضُ", "dari": []}}
+        ]
+      }
+    },
+    {
+      "judul": "Letaknya boleh agak jauh",
+      "isi": "“Diwajibkan atas kalian puasa”. Yang diwajibkan puasa, jadi puasa na'ibul fa'ilnya, walaupun ada kata di antaranya.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "2:183:4-6", "teks": "كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ", "dari": []}}
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Di mana na'ibul fa'ilnya?",
+    "syarat": "susunan=naibul-fail",
+    "benar": "Di {kunci} ada na'ibul fa'il.",
+    "salah": "Di {pilihan} tidak ada na'ibul fa'il.",
+    "lulus": "Kamu sudah bisa menemukan pengganti pelaku. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "alasan": "Manusia itu maf'ul bih."},
+          {"lokasi": "110:1:2-3", "teks": "جَآءَ نَصْرُ", "alasan": "Pertolongan itu fa'il."},
+          {"lokasi": "4:28:6-7", "teks": "وَخُلِقَ ٱلْإِنسَـٰنُ"},
+          {"lokasi": "97:3:1-2", "teks": "لَيْلَةُ ٱلْقَدْرِ", "alasan": "Idhafah."}
+        ],
+        "jawab": 2,
+        "alasan": "Siapa yang diciptakan? Manusia."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "99:1:2-3", "teks": "زُلْزِلَتِ ٱلْأَرْضُ"},
+          {"lokasi": "99:2:1-2", "teks": "وَأَخْرَجَتِ ٱلْأَرْضُ", "alasan": "Bumi itu fa'il."},
+          {"lokasi": "104:2:2-3", "teks": "جَمَعَ مَالًا", "alasan": "Harta itu maf'ul bih."},
+          {"lokasi": "87:17:1-2", "teks": "وَٱلْـَٔاخِرَةُ خَيْرٌ", "alasan": "Mubtada dan khabar."}
+        ],
+        "jawab": 0,
+        "alasan": "Apa yang diguncangkan? Bumi."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "97:4:1-2", "teks": "تَنَزَّلُ ٱلْمَلَـٰٓئِكَةُ", "alasan": "Malaikat itu fa'il."},
+          {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ", "alasan": "Huruf jar dan isimnya."},
+          {"lokasi": "95:3:2-3", "teks": "ٱلْبَلَدِ ٱلْأَمِينِ", "alasan": "Man'ut dan na'at."},
+          {"lokasi": "75:9:1-2", "teks": "وَجُمِعَ ٱلشَّمْسُ"}
+        ],
+        "jawab": 3,
+        "alasan": "Apa yang dikumpulkan? Matahari."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "89:22:1-2", "teks": "وَجَآءَ رَبُّكَ", "alasan": "Tuhanmu itu fa'il."},
+          {"lokasi": "50:31:1-2", "teks": "وَأُزْلِفَتِ ٱلْجَنَّةُ"},
+          {"lokasi": "88:4:1-2", "teks": "تَصْلَىٰ نَارًا", "alasan": "Api itu maf'ul bih."},
+          {"lokasi": "112:1:2-3", "teks": "هُوَ ٱللَّهُ", "alasan": "Mubtada dan khabar."}
+        ],
+        "jawab": 1,
+        "alasan": "Apa yang didekatkan? Surga."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "91:11:1-2", "teks": "كَذَّبَتْ ثَمُودُ", "alasan": "Tsamud itu fa'il."},
+          {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ", "alasan": "Idhafah."},
+          {"lokasi": "89:8:3-4", "teks": "يُخْلَقْ مِثْلُهَا"},
+          {"lokasi": "107:2:3-4", "teks": "يَدُعُّ ٱلْيَتِيمَ", "alasan": "Anak yatim itu maf'ul bih."}
+        ],
+        "jawab": 2,
+        "alasan": "Apa yang diciptakan? Yang serupa dengannya."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Na'ibul fa'il",
+    "baris": [
+      {
+        "kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "dari": []},
+        "teks": "Ma'lum: manusia nashab, yang dikenai"
+      },
+      {
+        "kata": {"lokasi": "4:28:6-7", "teks": "وَخُلِقَ ٱلْإِنسَـٰنُ", "dari": []},
+        "teks": "Majhul: manusia rafa', pengganti pelaku"
+      }
+    ],
+    "isi": "Kalau fi'ilnya {majhul|majhul}, {isim|isim} {rafa|rafa'} sesudahnya adalah yang dikenai, bukan pelakunya.",
+    "selain": {
+      "kata": {"lokasi": "99:2:1-2", "teks": "وَأَخْرَجَتِ ٱلْأَرْضُ"},
+      "teks": "Fi'ilnya ma'lum, jadi bumi di sini fa'il."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["kutiba", "shiyam", "butsirat", "futihat", "suyyirat"],
+          "kata": ["suyyirat", "shiyam", "futihat", "kutiba", "butsirat"],
+          "ingat": {
+            "kutiba": "Ada di al-Baqarah ayat 183, tentang puasa.",
+            "shiyam": "Ada di al-Baqarah ayat 183, yang diwajibkan.",
+            "butsirat": "Ada di al-Infitar ayat 4, tentang kuburan.",
+            "futihat": "Ada di an-Naba' ayat 19, tentang langit.",
+            "suyyirat": "Ada di an-Naba' ayat 20, tentang gunung."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {
+          "id": "kenapa-1",
+          "kata": {"lokasi": "99:1:3", "teks": "ٱلْأَرْضُ", "bagian": ["ٱلْأَرْ", "ضُ"], "tandai": [1]},
+          "ayat": {"lokasi": "99:1:1-3", "kata": ["إِذَا", "زُلْزِلَتِ", "ٱلْأَرْضُ"]},
+          "pilihan": ["kedudukan=fail", "kedudukan=naibul-fail", "kedudukan=maful-bih"],
+          "jawab": 1,
+          "petunjuk": "Bumi mengguncangkan, atau diguncangkan?",
+          "alasan": "زُلْزِلَتِ berarti diguncangkan. Bumi yang dikenai, jadi {kata} na'ibul fa'il."
+        },
+        {
+          "id": "kenapa-2",
+          "kata": {"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ", "bagian": ["ٱلْأَرْ", "ضُ"], "tandai": [1]},
+          "ayat": {"lokasi": "99:2", "kata": ["وَأَخْرَجَتِ", "ٱلْأَرْضُ", "أَثْقَالَهَا"]},
+          "pilihan": ["kedudukan=fail", "kedudukan=naibul-fail", "kedudukan=maful-bih"],
+          "jawab": 0,
+          "petunjuk": "Bumi mengeluarkan, atau dikeluarkan?",
+          "alasan": "وَأَخْرَجَتِ berarti dan mengeluarkan. Bumi pelakunya, jadi {kata} fa'il."
+        },
+        {
+          "id": "kenapa-3",
+          "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْإِنسَـٰ", "نَ"], "tandai": [1]},
+          "ayat": {"lokasi": "96:2", "kata": ["خَلَقَ", "ٱلْإِنسَـٰنَ", "مِنْ", "عَلَقٍ"]},
+          "pilihan": ["kedudukan=fail", "kedudukan=naibul-fail", "kedudukan=maful-bih"],
+          "jawab": 2,
+          "petunjuk": "Fi'ilnya menciptakan, atau diciptakan?",
+          "alasan": "خَلَقَ berarti menciptakan, dan pelakunya Dia. Manusia yang dikenai, jadi {kata} maf'ul bih."
+        },
+        {
+          "id": "kenapa-4",
+          "kata": {"lokasi": "4:28:7", "teks": "ٱلْإِنسَـٰنُ", "bagian": ["ٱلْإِنسَـٰ", "نُ"], "tandai": [1]},
+          "ayat": {"lokasi": "4:28:6-8", "kata": ["وَخُلِقَ", "ٱلْإِنسَـٰنُ", "ضَعِيفًا"]},
+          "pilihan": ["kedudukan=mubtada", "kedudukan=fail", "kedudukan=naibul-fail"],
+          "jawab": 2,
+          "petunjuk": "Fi'ilnya menciptakan, atau diciptakan?",
+          "alasan": "وَخُلِقَ berarti dan diciptakan. Pelakunya tidak disebut, jadi {kata} na'ibul fa'il."
+        },
+        {
+          "id": "kenapa-5",
+          "kata": {"lokasi": "84:21:4", "teks": "ٱلْقُرْءَانُ", "bagian": ["ٱلْقُرْءَا", "نُ"], "tandai": [1]},
+          "ayat": {"lokasi": "84:21:1-4", "kata": ["وَإِذَا", "قُرِئَ", "عَلَيْهِمُ", "ٱلْقُرْءَانُ"]},
+          "pilihan": ["kedudukan=naibul-fail", "kedudukan=khabar", "kedudukan=fail"],
+          "jawab": 0,
+          "petunjuk": "Al-Quran membaca, atau dibacakan?",
+          "alasan": "قُرِئَ berarti dibacakan. Yang dibacakan al-Quran, jadi {kata} na'ibul fa'il."
+        },
+        {
+          "id": "kenapa-6",
+          "kata": {"lokasi": "78:19:2", "teks": "ٱلسَّمَآءُ", "bagian": ["ٱلسَّمَآ", "ءُ"], "tandai": [1]},
+          "ayat": {"lokasi": "78:19", "kata": ["وَفُتِحَتِ", "ٱلسَّمَآءُ", "فَكَانَتْ", "أَبْوَٰبًا"]},
+          "pilihan": ["kedudukan=fail", "kedudukan=naibul-fail", "kedudukan=mubtada"],
+          "jawab": 1,
+          "petunjuk": "Langit membuka, atau dibuka?",
+          "alasan": "وَفُتِحَتِ berarti dan dibuka. Yang dibuka langit, jadi {kata} na'ibul fa'il."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "2:183:4-6", "kata": ["كُتِبَ", "عَلَيْكُمُ", "ٱلصِّيَامُ"]},
+        {"lokasi": "82:4", "kata": ["وَإِذَا", "ٱلْقُبُورُ", "بُعْثِرَتْ"]},
+        {"lokasi": "78:19", "kata": ["وَفُتِحَتِ", "ٱلسَّمَآءُ", "فَكَانَتْ", "أَبْوَٰبًا"]},
+        {"lokasi": "78:20", "kata": ["وَسُيِّرَتِ", "ٱلْجِبَالُ", "فَكَانَتْ", "سَرَابًا"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "2:183:4",
+          "pilihan": ["khuliqa", "kutiba", "futihat", "rufiat"],
+          "jawab": 1,
+          "alasan": "Majhul. Yang diwajibkan disebut sesudahnya: puasa."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "2:183:6",
+          "pilihan": ["shiyam", "kitab", "din", "amal"],
+          "jawab": 0,
+          "alasan": "Ini na'ibul fa'il dari “diwajibkan”, jadi rafa'."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "82:4:3",
+          "pilihan": ["suyyirat", "futihat", "suthihat", "butsirat"],
+          "jawab": 3,
+          "alasan": "Majhul. Yang dibongkar kuburan-kuburan."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "78:19:1",
+          "pilihan": [
+            {"teks": "dan ditegakkan", "dari": ["wa", "nushibat"]},
+            {"teks": "dan diciptakan", "dari": ["wa", "khuliqa"]},
+            {"teks": "dan dibukalah", "dari": ["wa", "futihat"], "kutipan": "dan dibukalah"},
+            {"teks": "dan dihamparkan", "dari": ["wa", "suthihat"]}
+          ],
+          "jawab": 2,
+          "alasan": "Majhul. Na'ibul fa'ilnya langit."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "78:20:1",
+          "pilihan": [
+            {"teks": "dan dijalankanlah", "dari": ["wa", "suyyirat"], "kutipan": "dan dijalankanlah"},
+            {"teks": "dan dibongkar", "dari": ["wa", "butsirat"]},
+            {"teks": "dan diguncangkan", "dari": ["wa", "zulzilat"]},
+            {"teks": "dan ditinggikan", "dari": ["wa", "rufiat"]}
+          ],
+          "jawab": 0,
+          "alasan": "Majhul. Na'ibul fa'ilnya gunung-gunung."
+        }
+      ]
+    }
+  ]
+}

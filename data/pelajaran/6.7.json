@@ -1,0 +1,486 @@
+{
+  "format": 1,
+  "id": "6.7",
+  "judul": "Ma'lum dan majhul",
+  "gambaran": "Di bahasa Arab, “menciptakan” dan “diciptakan” hurufnya sama. Yang berbeda harakatnya, di dua tempat.",
+  "poin": ["Fi'il yang pelakunya diketahui", "Fi'il yang pelakunya tidak disebut", "Dua harakat yang berubah"],
+  "warna": "fiil",
+  "kata": {"lokasi": "86:6:1", "teks": "خُلِقَ", "bagian": ["خُ", "لِقَ"], "tandai": [0]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Ma'lum",
+          "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"},
+          "arti": "Fi'il yang pelakunya diketahui.",
+          "isi": "Artinya menciptakan."
+        },
+        {
+          "nama": "Majhul",
+          "kata": {"lokasi": "86:6:1", "teks": "خُلِقَ"},
+          "arti": "Fi'il yang pelakunya tidak disebut.",
+          "isi": "Artinya diciptakan. Mirip awalan “di-” di bahasa Indonesia."
+        }
+      ],
+      "catatan": "Karena cuma dengan mengganti {harakat|harakat}, menciptakan bisa menjadi diciptakan."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Madhi majhul",
+          "baris": [
+            {
+              "teks": "Awal u, sebelum akhir i",
+              "ket": "Diciptakan",
+              "kata": {"lokasi": "86:6:1", "teks": "خُلِقَ"}
+            }
+          ]
+        },
+        {
+          "judul": "Mudhari' majhul",
+          "baris": [
+            {
+              "teks": "Awal u, sebelum akhir a",
+              "ket": "Dikenal",
+              "kata": {"lokasi": "55:41:1", "teks": "يُعْرَفُ"}
+            }
+          ]
+        }
+      ],
+      "awas": "Awal u saja belum cukup. يُكَذِّبُ artinya mendustakan, bukan didustakan, karena sebelum akhirnya i."
+    },
+    "dalam": {
+      "judul": "Kenapa pelakunya tidak disebut?",
+      "isi": "Ada beberapa alasan.",
+      "baris": [
+        {
+          "teks": "Pelakunya jelas",
+          "ket": "Manusia diciptakan",
+          "kata": {"lokasi": "4:28:6-7", "teks": "وَخُلِقَ ٱلْإِنسَـٰنُ"}
+        },
+        {
+          "teks": "Kejadiannya penting",
+          "ket": "Bumi diguncangkan",
+          "kata": {"lokasi": "99:1:2-3", "teks": "زُلْزِلَتِ ٱلْأَرْضُ"}
+        },
+        {
+          "teks": "Ada yang bentuknya khusus",
+          "ket": "Dikatakan. Awalnya i",
+          "kata": {"lokasi": "2:170:2", "teks": "قِيلَ"}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab na'ibul fa'il. Syadza al-'Arf"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "“Adik memecahkan gelas” dan “Gelasnya dipecahkan”. Yang kedua tidak menyebut siapa pelakunya. Mungkin tidak tahu, mungkin sengaja.",
+          "Bahasa Indonesia memakai awalan “di-”. Bahasa Arab cukup mengganti {harakat|harakat}."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Bagaimana “me-” menjadi “di-”?",
+        "isi": [
+          "{malum|Ma'lum} artinya pelakunya disebut, seperti “menulis”. {majhul|Majhul} artinya pelakunya tidak disebut, seperti “ditulis”.",
+          "Bahasa Arab tidak menambah awalan. Yang diganti cuma harakatnya, di dua tempat."
+        ],
+        "baris": [
+          {
+            "teks": "Huruf pertama",
+            "ket": "Menjadi u, untuk madhi dan mudhari'",
+            "kata": [{"lokasi": "2:178:4", "teks": "كُتِبَ", "bagian": ["كُ", "تِبَ"], "tandai": [0]}]
+          },
+          {
+            "teks": "Sebelum akhir, madhi",
+            "ket": "Menjadi i",
+            "kata": [{"lokasi": "2:178:4", "teks": "كُتِبَ", "bagian": ["كُ", "تِ", "بَ"], "tandai": [1]}]
+          },
+          {
+            "teks": "Sebelum akhir, mudhari'",
+            "ket": "Menjadi a",
+            "kata": [{"bentuk": "يُكْتَبُ", "bagian": ["يُكْ", "تَ", "بُ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Me- menjadi di-",
+        "isi": "Setiap baris berisi dua kata. Kanan {malum|ma'lum}, kiri {majhul|majhul}.",
+        "grup": [
+          {
+            "nama": "Madhi: u di awal, i sebelum akhir",
+            "baris": [
+              {
+                "nama": "Menulis, ditulis",
+                "arti": "Ma'lum, lalu majhul",
+                "kata": {"bentuk": "كَتَبَ كُتِبَ"},
+                "baca": "kataba, kutiba"
+              },
+              {
+                "nama": "Makan, dimakan",
+                "arti": "Ma'lum, lalu majhul",
+                "kata": {"bentuk": "أَكَلَ أُكِلَ"},
+                "baca": "akala, ukila"
+              },
+              {
+                "nama": "Menolong, ditolong",
+                "arti": "Ma'lum, lalu majhul",
+                "kata": {"bentuk": "نَصَرَ نُصِرَ"},
+                "baca": "nashara, nushira"
+              }
+            ]
+          },
+          {
+            "nama": "Mudhari': u di awal, a sebelum akhir",
+            "baris": [
+              {
+                "nama": "Menulis, ditulis",
+                "arti": "Ma'lum, lalu majhul",
+                "kata": {"bentuk": "يَكْتُبُ يُكْتَبُ"},
+                "baca": "yaktubu, yuktabu"
+              },
+              {
+                "nama": "Makan, dimakan",
+                "arti": "Hamzahnya pindah kursi ke wawu",
+                "kata": {"bentuk": "يَأْكُلُ يُؤْكَلُ"},
+                "baca": "ya'kulu, yu'kalu"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara memeriksanya",
+        "isi": "Dua titik saja.",
+        "baris": [
+          {
+            "teks": "Huruf pertama berbunyi u?",
+            "ket": "Kalau tidak, biasanya bukan majhul",
+            "kata": [{"lokasi": "2:183:4", "teks": "كُتِبَ", "bagian": ["كُ", "تِبَ"], "tandai": [0]}]
+          },
+          {
+            "teks": "Huruf sebelum akhir",
+            "ket": "Madhi harus i, mudhari' harus a",
+            "kata": [{"lokasi": "2:183:4", "teks": "كُتِبَ", "bagian": ["كُ", "تِ", "بَ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: at-Tariq ayat 5",
+        "isi": "Perhatikan kata terakhirnya.",
+        "ayat": {"lokasi": "86:5", "teks": "فَلْيَنظُرِ ٱلْإِنسَـٰنُ مِمَّ خُلِقَ"},
+        "baris": [
+          {
+            "arti": "hendaklah manusia memperhatikan",
+            "baca": "fal-yanzhuril insaanu",
+            "kata": {"lokasi": "86:5:1-2", "teks": "فَلْيَنظُرِ ٱلْإِنسَـٰنُ"}
+          },
+          {"arti": "dari apa", "baca": "mimma", "kata": {"lokasi": "86:5:3", "teks": "مِمَّ"}},
+          {
+            "arti": "dia diciptakan",
+            "baca": "khuliqa",
+            "kata": {"lokasi": "86:5:4", "teks": "خُلِقَ", "bagian": ["خُ", "لِقَ"], "tandai": [0]}
+          }
+        ],
+        "penutup": "Dibaca khuliqa, bukan khalaqa. Pelakunya tidak disebut, karena semua sudah tahu: Allah."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Semua yang diawali u berarti {majhul|majhul}",
+            "benar": "{mudhari|Mudhari'} dari {fiil|fi'il} empat huruf juga diawali u. Cek huruf sebelum akhirnya."
+          },
+          {
+            "salah": "{majhul|Majhul} berarti pelakunya tidak ada",
+            "benar": "Pelakunya ada, cuma tidak disebut."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari yang “di-”",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu fi'il majhul.",
+          "ajak": "Cari yang berarti “di-”.",
+          "ubin": [
+            {"kata": {"lokasi": "86:6:1", "teks": "خُلِقَ"}},
+            {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}},
+            {"kata": {"lokasi": "55:41:1", "teks": "يُعْرَفُ"}},
+            {"kata": {"lokasi": "107:1:3", "teks": "يُكَذِّبُ"}},
+            {"kata": {"lokasi": "2:183:4", "teks": "كُتِبَ"}},
+            {"kata": {"lokasi": "100:9:2", "teks": "يَعْلَمُ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang berawal u, lalu lihat huruf sebelum akhirnya.",
+          "nama": "Majhul",
+          "isi": "Benar. Awalnya u, dan pelakunya tidak disebut."
+        },
+        {
+          "minta": "Pada لَمْ يَلِدْ وَلَمْ يُولَدْ, mana yang majhul?",
+          "ajak": "Artinya: tidak beranak dan tidak diperanakkan.",
+          "ubin": [
+            {"kata": {"lokasi": "112:3:2", "teks": "يَلِدْ"}},
+            {"kata": {"lokasi": "112:3:4", "teks": "يُولَدْ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Cari yang awalnya u dan sebelum akhirnya a.",
+          "nama": "Majhul",
+          "kata": {"lokasi": "112:3:4", "teks": "يُولَدْ"},
+          "isi": "Benar. Artinya diperanakkan. Awalnya u, dan huruf sebelum akhirnya berbunyi a."
+        },
+        {
+          "minta": "نُصِرَ artinya apa?",
+          "ajak": "Lihat huruf pertama dan huruf sebelum akhirnya.",
+          "ubin": [{"teks": "dia menolong"}, {"teks": "dia ditolong"}, {"teks": "tolonglah"}],
+          "benar": [1],
+          "salah": "Belum. Awalnya u, jadi pelakunya tidak disebut.",
+          "nama": "Majhul",
+          "kata": {"bentuk": "نُصِرَ", "bagian": ["نُ", "صِرَ"], "tandai": [0]},
+          "isi": "Benar. Awalnya u, dan huruf sebelum akhirnya berbunyi i."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Menciptakan, atau diciptakan?",
+      "isi": "{malum|Ma'lum} menyebut perbuatan dengan pelakunya. {majhul|Majhul} tidak menyebut siapa pelakunya, mirip awalan “di-”.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "ma'lum", "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ", "dari": []}},
+          {
+            "label": "majhul",
+            "kata": {"lokasi": "86:6:1", "teks": "خُلِقَ", "bagian": ["خُ", "لِقَ"], "tandai": [0], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Periksa dua tempat",
+      "isi": "Huruf pertamanya berbunyi u. Huruf sebelum akhirnya berbunyi i kalau {madhi|madhi}, dan a kalau {mudhari|mudhari'}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "madhi: i",
+            "kata": {"lokasi": "86:6:1", "teks": "خُلِقَ", "bagian": ["خُ", "لِ", "قَ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "mudhari': a",
+            "kata": {"lokasi": "55:41:1", "teks": "يُعْرَفُ", "bagian": ["يُعْ", "رَ", "فُ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Awal u saja belum cukup",
+      "isi": "Kata pertama berawal u, tetapi sebelum akhirnya i, jadi {malum|ma'lum}. Kata kedua berawal i, tetapi {majhul|majhul}: dikatakan.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "ma'lum",
+            "kata": {"lokasi": "107:1:3", "teks": "يُكَذِّبُ", "bagian": ["يُكَ", "ذِّ", "بُ"], "tandai": [1], "dari": []}
+          },
+          {"label": "majhul, bentuk khusus", "kata": {"lokasi": "77:48:2", "teks": "قِيلَ", "dari": []}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana fi'il majhul?",
+    "syarat": "bina=majhul",
+    "benar": "{kunci} majhul.",
+    "salah": "{pilihan} ma'lum.",
+    "lulus": "Kamu sudah bisa membedakan ma'lum dan majhul. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "96:2:1", "teks": "خَلَقَ"},
+          {"lokasi": "86:6:1", "teks": "خُلِقَ"},
+          {"lokasi": "104:2:2", "teks": "جَمَعَ"},
+          {"lokasi": "99:2:1", "teks": "وَأَخْرَجَتِ"}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya diciptakan. Awalnya u, sebelum akhirnya i."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "107:1:3", "teks": "يُكَذِّبُ", "alasan": "Awalnya u, tetapi sebelum akhirnya i."},
+          {"lokasi": "112:3:2", "teks": "يَلِدْ"},
+          {"lokasi": "100:9:2", "teks": "يَعْلَمُ"},
+          {"lokasi": "112:3:4", "teks": "يُولَدْ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya diperanakkan. Awalnya u, sebelum akhirnya a."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "77:48:2", "teks": "قِيلَ"},
+          {"lokasi": "96:13:3", "teks": "كَذَّبَ"},
+          {"lokasi": "110:1:2", "teks": "جَآءَ"},
+          {"lokasi": "91:9:2", "teks": "أَفْلَحَ"}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya dikatakan. Bentuk khusus, awalnya i."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "109:2:2", "teks": "أَعْبُدُ"},
+          {"lokasi": "89:25:3", "teks": "يُعَذِّبُ", "alasan": "Awalnya u, tetapi sebelum akhirnya i."},
+          {"lokasi": "89:8:3", "teks": "يُخْلَقْ"},
+          {"lokasi": "114:5:2", "teks": "يُوَسْوِسُ", "alasan": "Awalnya u, tetapi sebelum akhirnya i."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya diciptakan. Awalnya u, sebelum akhirnya a."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "91:11:1", "teks": "كَذَّبَتْ"},
+          {"lokasi": "99:1:2", "teks": "زُلْزِلَتِ"},
+          {"lokasi": "101:6:3", "teks": "ثَقُلَتْ"},
+          {"lokasi": "111:1:1", "teks": "تَبَّتْ"}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya diguncangkan. Awalnya u, sebelum akhirnya i."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Ma'lum dan majhul",
+    "baris": [
+      {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ", "dari": []}, "teks": "Ma'lum: pelakunya diketahui"},
+      {"kata": {"lokasi": "86:6:1", "teks": "خُلِقَ", "dari": []}, "teks": "Madhi majhul: u, lalu i"},
+      {"kata": {"lokasi": "112:3:4", "teks": "يُولَدْ", "dari": []}, "teks": "Mudhari' majhul: u, lalu a"}
+    ],
+    "isi": "Lihat huruf pertamanya, lalu huruf sebelum akhirnya. Kalau {majhul|majhul}, artinya biasanya memakai “di-”.",
+    "selain": {"kata": {"lokasi": "107:1:3", "teks": "يُكَذِّبُ"}, "teks": "Ma'lum, karena sebelum akhirnya i."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["khuliqa", "rufiat", "nushibat", "suthihat", "zulzilat"],
+          "kata": ["nushibat", "zulzilat", "khuliqa", "suthihat", "rufiat"],
+          "ingat": {
+            "khuliqa": "Ada di al-Gasyiyah ayat 17, tentang unta.",
+            "rufiat": "Ada di al-Gasyiyah ayat 18, tentang langit.",
+            "nushibat": "Ada di al-Gasyiyah ayat 19, tentang gunung.",
+            "suthihat": "Ada di al-Gasyiyah ayat 20, tentang bumi.",
+            "zulzilat": "Ada di awal surah az-Zalzalah. Ingat kata gempa."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "kembar",
+      "judul": "Mana yang {syarat}?",
+      "syarat": "bina=majhul",
+      "soal": [
+        {
+          "id": "kembar-1",
+          "pilihan": [{"lokasi": "112:3:2", "teks": "يَلِدْ"}, {"lokasi": "112:3:4", "teks": "يُولَدْ"}],
+          "jawab": 1,
+          "petunjuk": "Salah satunya berarti “diperanakkan”.",
+          "alasan": "{kata} berarti diperanakkan: u di awal, a sebelum akhir. {lain} berarti beranak."
+        },
+        {
+          "id": "kembar-2",
+          "pilihan": [{"lokasi": "86:6:1", "teks": "خُلِقَ"}, {"lokasi": "96:2:1", "teks": "خَلَقَ"}],
+          "jawab": 0,
+          "petunjuk": "Salah satunya berarti “diciptakan”.",
+          "alasan": "{kata} berarti diciptakan: u di awal, i sebelum akhir. {lain} berarti menciptakan."
+        },
+        {
+          "id": "kembar-3",
+          "pilihan": [{"lokasi": "75:9:1", "teks": "وَجُمِعَ"}, {"lokasi": "70:18:1", "teks": "وَجَمَعَ"}],
+          "jawab": 0,
+          "petunjuk": "Lewati “dan”, lalu lihat huruf berikutnya.",
+          "alasan": "Sesudah “dan”, {kata} berbunyi u lalu i, artinya dikumpulkan. {lain} berarti mengumpulkan."
+        },
+        {
+          "id": "kembar-4",
+          "pilihan": [{"lokasi": "43:16:4", "teks": "يَخْلُقُ"}, {"lokasi": "89:8:3", "teks": "يُخْلَقْ"}],
+          "jawab": 1,
+          "petunjuk": "Lihat huruf pertamanya, lalu huruf sebelum akhirnya.",
+          "alasan": "{kata} berarti diciptakan: u di awal, a sebelum akhir. {lain} berawal a."
+        },
+        {
+          "id": "kembar-5",
+          "pilihan": [{"lokasi": "73:20:45", "teks": "يُقَـٰتِلُونَ"}, {"lokasi": "22:39:3", "teks": "يُقَـٰتَلُونَ"}],
+          "jawab": 1,
+          "petunjuk": "Keduanya berawal u. Lihat harakat huruf ت di tengahnya.",
+          "alasan": "Di {kata}, huruf ت berbunyi a, artinya diperangi. Di {lain}, ia berbunyi i, jadi ma'lum."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "88:17", "kata": ["أَفَلَا", "يَنظُرُونَ", "إِلَى", "ٱلْإِبِلِ", "كَيْفَ", "خُلِقَتْ"]},
+        {"lokasi": "88:18", "kata": ["وَإِلَى", "ٱلسَّمَآءِ", "كَيْفَ", "رُفِعَتْ"]},
+        {"lokasi": "88:19", "kata": ["وَإِلَى", "ٱلْجِبَالِ", "كَيْفَ", "نُصِبَتْ"]},
+        {"lokasi": "88:20", "kata": ["وَإِلَى", "ٱلْأَرْضِ", "كَيْفَ", "سُطِحَتْ"]},
+        {"lokasi": "99:1", "kata": ["إِذَا", "زُلْزِلَتِ", "ٱلْأَرْضُ", "زِلْزَالَهَا"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "88:17:6",
+          "pilihan": ["khuliqa", "rafaa", "hada", "zulzilat"],
+          "jawab": 0,
+          "alasan": "Awalnya u, jadi majhul. Yang diciptakan unta."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "88:18:4",
+          "pilihan": ["suthihat", "rufiat", "khuliqa", "rafaa"],
+          "jawab": 1,
+          "alasan": "Majhul dari kata yang berarti meninggikan. Yang ditinggikan langit."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "88:19:4",
+          "pilihan": ["zulzilat", "rufiat", "suthihat", "nushibat"],
+          "jawab": 3,
+          "alasan": "Majhul. Yang ditegakkan gunung-gunung."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "88:20:4",
+          "pilihan": ["nushibat", "khuliqa", "suthihat", "akhraja"],
+          "jawab": 2,
+          "alasan": "Majhul. Yang dihamparkan bumi."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "99:1:2",
+          "pilihan": ["rufiat", "zulzilat", "nushibat", "tsaqulat"],
+          "jawab": 1,
+          "alasan": "Majhul. Yang diguncangkan bumi."
+        }
+      ]
+    }
+  ]
+}

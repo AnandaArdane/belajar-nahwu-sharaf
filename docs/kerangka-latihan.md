@@ -98,7 +98,7 @@ Jenis yang belum terdaftar ditolak saat berkasnya dibaca.
 - Kuncinya dari `syarat`, sekarang `bina=majhul` atau `bina=malum`. Judulnya menyebut syarat itu lewat `{syarat}`.
 - Kedua katanya harus seakar, sebentuk, dan sama tempelannya, jadi yang berbeda hanya hal yang ditanyakan. I'rabnya boleh berbeda, misalnya يَخْلُقُ dan يُخْلَقْ. Syarat lain bisa dipakai setelah yang boleh berbeda ditulis di `BEDA` di `alat/pelajaran/kembar.mjs`.
 - Kata yang label majhulnya tidak cocok dengan harakatnya ditolak, lihat `berbina` di `alat/pelajaran/rujukan.mjs`.
-- Contohnya di `alat/pelajaran/uji/kembar.json`. Isi yang sebenarnya ditulis bersama pelajaran 6.7.
+- Contohnya di `alat/pelajaran/uji/kembar.json`. Isi yang sebenarnya ada di pelajaran 6.7.
 
 ## Mencobanya di ponsel
 

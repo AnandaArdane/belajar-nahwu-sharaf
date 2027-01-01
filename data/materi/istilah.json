@@ -540,9 +540,33 @@
         {"kata": {"lokasi": "104:2:3", "teks": "مَالًا"}, "label": "harta, yang dikumpulkan"}
       ]
     },
-    "malum": {"nama": "Ma'lum", "pelajaran": "6.7"},
-    "majhul": {"nama": "Majhul", "pelajaran": "6.7"},
-    "naibulfail": {"nama": "Na'ibul fa'il", "pelajaran": "6.8"},
+    "malum": {
+      "nama": "Ma'lum",
+      "pelajaran": "6.7",
+      "arti": "Fi'il yang pelakunya diketahui, seperti “menulis”.",
+      "contoh": [
+        {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}, "label": "menciptakan"},
+        {"kata": {"lokasi": "104:2:2", "teks": "جَمَعَ"}, "label": "mengumpulkan"}
+      ]
+    },
+    "majhul": {
+      "nama": "Majhul",
+      "pelajaran": "6.7",
+      "arti": "Fi'il yang pelakunya tidak disebut, seperti “ditulis”.",
+      "contoh": [
+        {"kata": {"lokasi": "86:6:1", "teks": "خُلِقَ"}, "label": "diciptakan"},
+        {"kata": {"lokasi": "112:3:4", "teks": "يُولَدْ"}, "label": "diperanakkan"}
+      ]
+    },
+    "naibulfail": {
+      "nama": "Na'ibul fa'il",
+      "pelajaran": "6.8",
+      "arti": "Pengganti pelaku pada fi'il majhul. I'rabnya rafa'.",
+      "contoh": [
+        {"kata": {"lokasi": "4:28:7", "teks": "ٱلْإِنسَـٰنُ"}, "label": "manusia, yang diciptakan"},
+        {"kata": {"lokasi": "99:1:3", "teks": "ٱلْأَرْضُ"}, "label": "bumi, yang diguncangkan"}
+      ]
+    },
     "wazan": {"nama": "Wazan", "pelajaran": "8.1"},
     "mashdar": {"nama": "Mashdar", "pelajaran": "8.10"},
     "tamyiz": {"nama": "Tamyiz", "pelajaran": "10.4"},
