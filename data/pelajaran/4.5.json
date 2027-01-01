@@ -1,0 +1,517 @@
+{
+  "format": 1,
+  "id": "4.5",
+  "judul": "Membelah kata yang menempel",
+  "pendek": "Membelah kata",
+  "gambaran": "Satu tulisan Arab bisa berisi beberapa kata. Belah dulu, lalu artikan satu per satu.",
+  "poin": ["Huruf yang menempel di depan", "Kata ganti yang menempel di akhir", "Huruf depan yang bukan tempelan"],
+  "warna": "netral",
+  "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Menempel",
+          "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ"},
+          "arti": "Satu tulisan yang isinya beberapa kata.",
+          "isi": "Isinya tiga: untuk, Tuhan, dan -mu. Artinya untuk Tuhanmu."
+        }
+      ],
+      "catatan": "Karena satu tulisan bisa berisi satu kalimat. Kalau tahu cara membelahnya, tulisan panjang jadi mudah."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Tiga tempat di satu tulisan",
+          "baris": [
+            {
+              "teks": "Di depan: huruf",
+              "ket": "Dan, lalu, dengan, untuk, akan",
+              "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِ", "رَبِّكَ"], "tandai": [0]}
+            },
+            {
+              "teks": "Di tengah: kata inti",
+              "ket": "Biasanya isim atau fi'il",
+              "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِ", "رَبِّ", "كَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Di belakang: kata ganti",
+              "ket": "-mu, -nya, mereka",
+              "kata": {"lokasi": "93:3:3", "teks": "رَبُّكَ", "bagian": ["رَبُّ", "كَ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "huruf depan belum tentu tempelan. Pada وَجَدَ, wawu adalah huruf asli katanya. Artinya mendapati."
+    },
+    "dalam": {
+      "judul": "Cara membelah",
+      "isi": "Lakukan dari luar ke dalam, seperti mengupas bawang.",
+      "baris": [
+        {
+          "teks": "Lepas huruf depan",
+          "ket": "“Untuk”",
+          "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِ", "رَبِّكَ"], "tandai": [0]}
+        },
+        {
+          "teks": "Lepas kata ganti belakang",
+          "ket": "“-mu”",
+          "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِرَبِّ", "كَ"], "tandai": [1]}
+        },
+        {"teks": "Sisanya kata inti", "ket": "“Tuhan”", "kata": {"lokasi": "1:2:3", "teks": "رَبِّ"}},
+        {
+          "teks": "Ada yang lima",
+          "ket": "Lepas maka, akan, kamu, mereka",
+          "kata": {"lokasi": "2:137:15", "teks": "فَسَيَكْفِيكَهُمُ"}
+        }
+      ],
+      "rujukan": "Kaidah imla. Quranic Arabic Corpus"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Pernah lihat kereta mainan? Ada lokomotif, gerbong, dan ekornya. Tulisan Arab yang panjang sering begitu: huruf kecil di depan, kata inti di tengah, kata ganti di belakang.",
+          "Tugasmu cuma melepas sambungannya."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Siapa saja yang bisa menempel?",
+        "isi": [
+          "Kata Arab yang cuma satu huruf tidak bisa berdiri sendiri, jadi ditulis menyambung dengan kata sesudahnya. Kata ganti yang pendek juga begitu, tetapi menyambung ke kata sebelumnya.",
+          "Karena itu satu tulisan punya tiga tempat: depan untuk huruf, tengah untuk kata inti, belakang untuk kata ganti. Tempat depan dan belakang boleh kosong."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Apa yang biasa menempel",
+        "isi": "Ini daftar tempelan yang paling sering. Bagian berwarna adalah tempelannya, sisanya kata inti.",
+        "grup": [
+          {
+            "nama": "Di depan",
+            "baris": [
+              {
+                "nama": "Dan",
+                "arti": "Dan kemenangan",
+                "kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ", "bagian": ["وَ", "ٱلْفَتْحُ"], "tandai": [0]},
+                "baca": "wal-fathu"
+              },
+              {
+                "nama": "Maka, lalu",
+                "arti": "Maka shalatlah",
+                "kata": {"lokasi": "108:2:1", "teks": "فَصَلِّ", "bagian": ["فَ", "صَلِّ"], "tandai": [0]},
+                "baca": "fa-shalli"
+              },
+              {
+                "nama": "Dengan",
+                "arti": "Dengan pena",
+                "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]},
+                "baca": "bil-qalami"
+              },
+              {
+                "nama": "Untuk",
+                "arti": "Untuk Tuhanmu",
+                "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِ", "رَبِّكَ"], "tandai": [0]},
+                "baca": "li-rabbika"
+              },
+              {
+                "nama": "Akan",
+                "arti": "Dia akan masuk",
+                "kata": {"lokasi": "111:3:1", "teks": "سَيَصْلَىٰ", "bagian": ["سَ", "يَصْلَىٰ"], "tandai": [0]},
+                "baca": "sa-yashlaa"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Apa yang biasa menempel",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Di belakang",
+            "baris": [
+              {
+                "nama": "-mu",
+                "arti": "Tuhanmu",
+                "kata": {"lokasi": "2:30:3", "teks": "رَبُّكَ", "bagian": ["رَبُّ", "كَ"], "tandai": [1]},
+                "baca": "rabbuka"
+              },
+              {
+                "nama": "-nya",
+                "arti": "Hartanya",
+                "kata": {"lokasi": "111:2:4", "teks": "مَالُهُۥ", "bagian": ["مَالُ", "هُۥ"], "tandai": [1]},
+                "baca": "maaluhuu"
+              },
+              {
+                "nama": "Mereka",
+                "arti": "Amal mereka",
+                "kata": {"lokasi": "99:6:6", "teks": "أَعْمَـٰلَهُمْ", "bagian": ["أَعْمَـٰلَ", "هُمْ"], "tandai": [1]},
+                "baca": "a'maalahum"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Urutan tempelannya",
+        "isi": "Kalau ada lebih dari satu, biasanya begini.",
+        "baris": [
+          {"teks": "Paling depan", "ket": "“Dan” atau “maka”"},
+          {"teks": "Sesudahnya", "ket": "“Dengan”, “untuk”, atau “akan”"},
+          {"teks": "Lalu kata intinya", "ket": "Isim atau fi'il"},
+          {"teks": "Paling belakang", "ket": "Kata ganti"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: adh-Dhuha ayat 7",
+        "isi": "Kata pertama berisi tiga bagian.",
+        "ayat": {"lokasi": "93:7", "teks": "وَوَجَدَكَ ضَآلًّا فَهَدَىٰ"},
+        "baris": [
+          {
+            "arti": "dan Dia mendapatimu",
+            "baca": "wa wajadaka",
+            "kata": {"lokasi": "93:7:1", "teks": "وَوَجَدَكَ"}
+          },
+          {"arti": "tidak tahu jalan", "baca": "dhaallan", "kata": {"lokasi": "93:7:2", "teks": "ضَآلًّا"}},
+          {
+            "arti": "lalu Dia memberi petunjuk",
+            "baca": "fa-hadaa",
+            "kata": {"lokasi": "93:7:3", "teks": "فَهَدَىٰ", "bagian": ["فَ", "هَدَىٰ"], "tandai": [0]}
+          }
+        ],
+        "penutup": "Kata pertama: wa (dan), wajada (Dia mendapati), ka (-mu). Wawu kedua adalah huruf aslinya."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Semua wawu di depan dilepas",
+            "benar": "Lepas satu, lalu lihat sisanya. Kalau tidak jadi kata, kembalikan."
+          },
+          {
+            "salah": "Kata inti boleh tidak ada",
+            "benar": "Selalu ada yang dipegang. Bahkan di لَكَ, huruf “untuk” digabung dengan “-mu”."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba belah katanya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu tulisan yang isinya tiga kata.",
+          "ajak": "Periksa depan dan belakangnya.",
+          "ubin": [
+            {"kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ"}},
+            {"kata": {"lokasi": "2:30:3", "teks": "رَبُّكَ"}},
+            {"kata": {"lokasi": "93:7:1", "teks": "وَوَجَدَكَ"}},
+            {"kata": {"lokasi": "2:2:5", "teks": "فِيهِ"}},
+            {"kata": {"lokasi": "2:10:4", "teks": "فَزَادَهُمُ"}},
+            {"kata": {"lokasi": "28:23:5", "teks": "وَجَدَ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang punya tempelan di depan dan di belakang.",
+          "nama": "Tiga kata",
+          "isi": "Benar. Ada huruf di depan, kata inti di tengah, dan kata ganti di belakang."
+        },
+        {
+          "minta": "Pada وَٱلْفَتْحُ, dan kemenangan, mana kata intinya?",
+          "ajak": "Lepas dulu huruf depannya.",
+          "ubin": [{"teks": "“dan”"}, {"teks": "“kemenangan”"}, {"teks": "“-mu”"}, {"teks": "“untuk”"}],
+          "benar": [1],
+          "salah": "Belum. Itu tempelannya. Yang dicari sisanya.",
+          "nama": "Kata inti",
+          "kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ"},
+          "isi": "Benar. Setelah “dan” dilepas, sisanya kemenangan."
+        },
+        {
+          "minta": "لِرَبِّكَ, untuk Tuhanmu. Apa kata intinya?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "untuk"}, {"teks": "Tuhan"}, {"teks": "-mu"}],
+          "benar": [1],
+          "salah": "Belum. Lepas dulu yang di depan dan di belakang.",
+          "nama": "Tuhan",
+          "kata": {"lokasi": "1:2:3", "teks": "رَبِّ"},
+          "isi": "Benar. “Untuk” di depan dan “-mu” di belakang adalah tempelan."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Mulai dari dua bagian",
+      "isi": "Tempelan bisa di depan, bisa juga di belakang. Setelah dilepas, sisanya adalah kata inti.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "lalu memberi petunjuk",
+            "kata": {"lokasi": "93:7:3", "teks": "فَهَدَىٰ", "bagian": ["فَ", "هَدَىٰ"], "tandai": [0], "dari": []}
+          },
+          {
+            "label": "Tuhanmu",
+            "kata": {"lokasi": "93:3:3", "teks": "رَبُّكَ", "bagian": ["رَبُّ", "كَ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Lalu tiga bagian",
+      "isi": "Depan dan belakangnya sama-sama ditempeli. Lepas satu per satu, lalu artikan berurutan dari depan.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "untuk Tuhanmu",
+            "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِ", "رَبِّ", "كَ"], "tandai": [0, 2], "dari": []}
+          },
+          {
+            "label": "lalu menjadikan mereka",
+            "kata": {"lokasi": "105:5:1", "teks": "فَجَعَلَهُمْ", "bagian": ["فَ", "جَعَلَ", "هُمْ"], "tandai": [0, 2], "dari": []}
+          },
+          {
+            "label": "lalu menambah mereka",
+            "kata": {"lokasi": "2:10:4", "teks": "فَزَادَهُمُ", "bagian": ["فَ", "زَادَ", "هُمُ"], "tandai": [0, 2], "dari": ["zada"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Huruf depan belum tentu tempelan",
+      "isi": "Coba lepas huruf depannya. Kalau sisanya bukan kata, berarti itu huruf asli. Wawu pada وَجَدَ adalah huruf asli.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "dan meletakkan",
+            "kata": {"lokasi": "55:7:3", "teks": "وَوَضَعَ", "bagian": ["وَ", "وَضَعَ"], "tandai": [0], "dari": ["wadhaa"]}
+          },
+          {"label": "mendapati", "kata": {"lokasi": "28:23:5", "teks": "وَجَدَ", "dari": []}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang isinya 3 kata?",
+    "syarat": "belah=tiga",
+    "benar": "{kunci} berisi tiga kata.",
+    "salah": "{pilihan} tidak berisi tiga kata.",
+    "lulus": "Kamu bisa membelah tulisan yang isinya tiga kata. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "93:3:3", "teks": "رَبُّكَ", "alasan": "Isinya dua: Tuhan dan -mu."},
+          {"lokasi": "108:2:2", "teks": "لِرَبِّكَ"},
+          {"lokasi": "28:23:5", "teks": "وَجَدَ", "alasan": "Isinya satu. Wawunya huruf asli."},
+          {"lokasi": "93:7:3", "teks": "فَهَدَىٰ", "alasan": "Isinya dua: lalu dan memberi petunjuk."}
+        ],
+        "jawab": 1,
+        "alasan": "Untuk, Tuhan, dan -mu."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "93:7:1", "teks": "وَوَجَدَكَ"},
+          {"lokasi": "93:3:2", "teks": "وَدَّعَكَ", "alasan": "Wawunya huruf asli, jadi isinya dua: meninggalkan dan -mu."},
+          {"lokasi": "2:2:5", "teks": "فِيهِ", "alasan": "Isinya dua: di dalam dan -nya."},
+          {"lokasi": "112:1:2", "teks": "هُوَ", "alasan": "Isinya satu: Dia."}
+        ],
+        "jawab": 0,
+        "alasan": "Dan, mendapati, dan -mu."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "114:1:3", "teks": "بِرَبِّ", "alasan": "Isinya dua: kepada dan Tuhan."},
+          {"lokasi": "104:3:4", "teks": "أَخْلَدَهُۥ", "alasan": "Isinya dua: mengekalkan dan -nya."},
+          {"lokasi": "68:37:3", "teks": "كِتَـٰبٌ", "alasan": "Isinya satu. Kafnya huruf asli."},
+          {"lokasi": "105:5:1", "teks": "فَجَعَلَهُمْ"}
+        ],
+        "jawab": 3,
+        "alasan": "Lalu, menjadikan, dan mereka."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "82:7:2", "teks": "خَلَقَكَ", "alasan": "Isinya dua: menciptakan dan -mu."},
+          {"lokasi": "94:1:3", "teks": "لَكَ", "alasan": "Isinya dua: untuk dan -mu."},
+          {"lokasi": "82:7:4", "teks": "فَعَدَلَكَ"},
+          {"lokasi": "96:2:1", "teks": "خَلَقَ", "alasan": "Isinya satu: menciptakan."}
+        ],
+        "jawab": 2,
+        "alasan": "Lalu, menjadikan seimbang, dan -mu."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "111:2:4", "teks": "مَالُهُۥ", "alasan": "Isinya dua: harta dan -nya."},
+          {"lokasi": "106:4:5", "teks": "وَءَامَنَهُم"},
+          {"lokasi": "106:4:2", "teks": "أَطْعَمَهُم", "alasan": "Isinya dua: memberi makan dan mereka."},
+          {"lokasi": "111:3:1", "teks": "سَيَصْلَىٰ", "alasan": "Isinya dua: akan dan masuk."}
+        ],
+        "jawab": 1,
+        "alasan": "Dan, mengamankan, dan mereka."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Belah dari luar ke dalam",
+    "baris": [
+      {
+        "kata": {"lokasi": "93:7:3", "teks": "فَهَدَىٰ", "bagian": ["فَ", "هَدَىٰ"], "tandai": [0], "dari": []},
+        "teks": "Tempelan di depan: lalu"
+      },
+      {
+        "kata": {"lokasi": "93:3:3", "teks": "رَبُّكَ", "bagian": ["رَبُّ", "كَ"], "tandai": [1], "dari": []},
+        "teks": "Tempelan di belakang: -mu"
+      },
+      {
+        "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِ", "رَبِّ", "كَ"], "tandai": [0, 2], "dari": []},
+        "teks": "Keduanya: untuk, -mu"
+      }
+    ],
+    "isi": "Lepas huruf di depan, lalu kata ganti di belakang. Kalau sisanya bukan kata, kembalikan huruf yang tadi dilepas.",
+    "selain": {"kata": {"lokasi": "28:23:5", "teks": "وَجَدَ"}, "teks": "Wawu di sini huruf asli, artinya mendapati."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["rafaa", "wajada", "zada", "wadhaa", "hada"],
+          "kata": ["zada", "hada", "rafaa", "wajada", "wadhaa"],
+          "ingat": {
+            "rafaa": "Di ar-Rahman ayat 7, dipakai untuk langit.",
+            "wajada": "Di adh-Dhuha ayat 7, kata ini ditempeli -ka.",
+            "zada": "Di al-Baqarah ayat 10, kata ini ditempeli -hum.",
+            "wadhaa": "Di ar-Rahman ayat 7, dipakai untuk neraca. Wawunya huruf asli.",
+            "hada": "Kata terakhir di adh-Dhuha ayat 7."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "ketuk-tanda",
+      "judul": "Ketuk semua tempelannya",
+      "syarat": ["tempel=depan", "tempel=belakang"],
+      "petunjuk": "Ketuk huruf di depan dan kata ganti di belakang, kalau ada.",
+      "bukan": "Itu kata intinya. Tempelan ada di depan atau di belakangnya.",
+      "terlewat": "Lihat lagi huruf paling depan dan paling belakang.",
+      "soal": [
+        {
+          "id": "ketuk-1",
+          "kata": {"lokasi": "93:7:3", "teks": "فَهَدَىٰ", "bagian": ["فَ", "هَدَىٰ"]},
+          "jawab": {"0": "tempel=depan"},
+          "alasan": "Isinya dua kata: lalu dan memberi petunjuk."
+        },
+        {
+          "id": "ketuk-2",
+          "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِ", "رَبِّ", "كَ"]},
+          "jawab": {"0": "tempel=depan", "2": "tempel=belakang"},
+          "alasan": "Isinya tiga kata: untuk, Tuhan, dan -mu."
+        },
+        {
+          "id": "ketuk-3",
+          "kata": {"lokasi": "28:23:5", "teks": "وَجَدَ", "bagian": ["وَ", "جَدَ"]},
+          "jawab": {},
+          "alasan": "Wawunya huruf asli. Kalau dilepas, sisanya bukan kata."
+        },
+        {
+          "id": "ketuk-4",
+          "kata": {"lokasi": "55:10:2", "teks": "وَضَعَهَا", "bagian": ["وَ", "ضَعَ", "هَا"]},
+          "jawab": {"2": "tempel=belakang"},
+          "alasan": "Wawunya huruf asli. Isinya dua kata: meletakkan dan -nya."
+        },
+        {
+          "id": "ketuk-5",
+          "kata": {"lokasi": "105:5:1", "teks": "فَجَعَلَهُمْ", "bagian": ["فَ", "جَعَلَ", "هُمْ"]},
+          "jawab": {"0": "tempel=depan", "2": "tempel=belakang"},
+          "alasan": "Isinya tiga kata: lalu, menjadikan, dan mereka."
+        },
+        {
+          "id": "ketuk-6",
+          "kata": {"lokasi": "2:137:15", "teks": "فَسَيَكْفِيكَهُمُ", "bagian": ["فَسَ", "يَكْفِي", "كَهُمُ"]},
+          "jawab": {"0": "tempel=depan", "2": "tempel=belakang"},
+          "alasan": "Isinya lima kata: maka, akan, melindungi, kamu, dan mereka."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "93:7", "kata": ["وَوَجَدَكَ", "ضَآلًّا", "فَهَدَىٰ"]},
+        {"lokasi": "105:5", "kata": ["فَجَعَلَهُمْ", "كَعَصْفٍ", "مَّأْكُولٍۭ"]},
+        {"lokasi": "55:7", "kata": ["وَٱلسَّمَآءَ", "رَفَعَهَا", "وَوَضَعَ", "ٱلْمِيزَانَ"]},
+        {"lokasi": "106:4", "kata": ["ٱلَّذِىٓ", "أَطْعَمَهُم", "مِّن", "جُوعٍ", "وَءَامَنَهُم", "مِّنْ", "خَوْفٍۭ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "93:7:1",
+          "pilihan": [
+            {"teks": "lalu mendapatimu", "dari": ["fa", "wajada"]},
+            {"teks": "dan mendapati mereka", "dari": ["wa", "wajada"]},
+            {"teks": "dan mendapatimu", "dari": ["wa", "wajada"], "kutipan": "Dan Dia mendapatimu"},
+            {"teks": "mendapatimu", "dari": ["wajada"]}
+          ],
+          "jawab": 2,
+          "alasan": "Wawu pertama berarti dan. Wawu kedua huruf asli. Ujungnya -ka."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "105:5:1",
+          "pilihan": [
+            {
+              "teks": "lalu menjadikan mereka",
+              "dari": ["fa", "jaala"],
+              "kutipan": "lalu Dia menjadikan mereka"
+            },
+            {"teks": "dan menjadikan mereka", "dari": ["wa", "jaala"]},
+            {"teks": "lalu menjadikanmu", "dari": ["fa", "jaala"]},
+            {"teks": "lalu mendapati mereka", "dari": ["fa", "wajada"]}
+          ],
+          "jawab": 0,
+          "alasan": "Depannya fa', belakangnya -hum."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "55:7:3",
+          "pilihan": [
+            {"teks": "lalu meletakkan", "dari": ["fa", "wadhaa"]},
+            {"teks": "dan meninggikan", "dari": ["wa", "rafaa"]},
+            {"teks": "dan mendapati", "dari": ["wa", "wajada"]},
+            {"teks": "dan meletakkan", "dari": ["wa", "wadhaa"], "kutipan": "dan Dia meletakkan"}
+          ],
+          "jawab": 3,
+          "alasan": "Ada dua wawu. Yang pertama berarti dan, yang kedua huruf asli."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "106:4:2",
+          "pilihan": [
+            {"teks": "memberimu makanan", "dari": ["athama"]},
+            {"teks": "memberi mereka makanan", "dari": ["athama"], "kutipan": "memberi makanan kepada mereka"},
+            {"teks": "dan memberi makanan", "dari": ["wa", "athama"]},
+            {"teks": "mendapati mereka", "dari": ["wajada"]}
+          ],
+          "jawab": 1,
+          "alasan": "Tempelannya cuma di belakang: -hum, mereka."
+        }
+      ]
+    }
+  ]
+}

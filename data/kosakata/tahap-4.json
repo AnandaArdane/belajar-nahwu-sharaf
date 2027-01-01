@@ -52,7 +52,8 @@
     {"id": "ma", "ar": "مَا", "pelajaran": "4.4", "arti": [
       {"arti": "tidak", "lokasi": "53:2:1", "kutipan": "tidak sesat"},
       {"arti": "tiada", "lokasi": "93:3:1", "kutipan": "tiada meninggalkan kamu"},
-      {"arti": "apa yang", "lokasi": "109:2:3", "kutipan": "apa yang kamu sembah"}
+      {"arti": "apa yang", "lokasi": "109:2:3", "kutipan": "apa yang kamu sembah"},
+      {"arti": "apa", "lokasi": "104:5:3", "kutipan": "tahukah kamu apa"}
     ]},
     {"id": "lan", "ar": "لَن", "pelajaran": "4.4", "arti": [
       {"arti": "tidak akan", "lokasi": "2:55:4", "kutipan": "kami tidak akan beriman"}
@@ -65,6 +66,48 @@
     ]},
     {"id": "yulad", "ar": "يُولَدْ", "pelajaran": "4.4", "arti": [
       {"arti": "diperanakkan", "lokasi": "112:3:4", "kutipan": "tiada pula diperanakkan"}
+    ]},
+    {"id": "rafaa", "ar": "رَفَعَ", "pelajaran": "4.5", "arti": [
+      {"arti": "meninggikan", "lokasi": "55:7:2", "kutipan": "Allah telah meninggikan langit"}
+    ]},
+    {"id": "wadhaa", "ar": "وَضَعَ", "pelajaran": "4.5", "arti": [
+      {"arti": "meletakkan", "lokasi": "55:7:3", "kutipan": "Dia meletakkan neraca"}
+    ]},
+    {"id": "zada", "ar": "زَادَ", "pelajaran": "4.5", "arti": [
+      {"arti": "menambah", "lokasi": "9:124:15", "kutipan": "surah ini menambah imannya"}
+    ]},
+    {"id": "mal", "ar": "مَال", "pelajaran": "4.6", "arti": [
+      {"arti": "harta", "lokasi": "104:2:3", "kutipan": "yang mengumpulkan harta"}
+    ]},
+    {"id": "dzikr", "ar": "ذِكْر", "pelajaran": "4.6", "arti": [
+      {"arti": "sebutan", "lokasi": "94:4:3", "kutipan": "sebutan (nama)mu"}
+    ]},
+    {"id": "alladzi", "ar": "ٱلَّذِى", "pelajaran": "4.7", "arti": [
+      {"arti": "yang", "lokasi": "107:1:2", "kutipan": "yang mendustakan agama"}
+    ]},
+    {"id": "alladzina", "ar": "ٱلَّذِينَ", "pelajaran": "4.7", "arti": [
+      {"arti": "orang-orang yang", "lokasi": "103:3:2", "kutipan": "orang-orang yang beriman"}
+    ]},
+    {"id": "allati", "ar": "ٱلَّتِى", "pelajaran": "4.7", "arti": [
+      {"arti": "yang", "lokasi": "104:7:1", "kutipan": "yang (membakar) sampai ke hati"}
+    ]},
+    {"id": "yukadzdzibu", "ar": "يُكَذِّبُ", "pelajaran": "4.7", "arti": [
+      {"arti": "mendustakan", "lokasi": "107:1:3", "kutipan": "yang mendustakan agama"}
+    ]},
+    {"id": "yatim", "ar": "يَتِيم", "pelajaran": "4.7", "arti": [
+      {"arti": "anak yatim", "lokasi": "107:2:4", "kutipan": "menghardik anak yatim"}
+    ]},
+    {"id": "kayfa", "ar": "كَيْفَ", "pelajaran": "4.8", "arti": [
+      {"arti": "bagaimana", "lokasi": "105:1:3", "kutipan": "bagaimana Tuhan-mu telah bertindak"}
+    ]},
+    {"id": "ayna", "ar": "أَيْنَ", "pelajaran": "4.8", "arti": [
+      {"arti": "di mana", "lokasi": "6:22:8", "kutipan": "Di manakah sembahan-sembahan"}
+    ]},
+    {"id": "mata", "ar": "مَتَىٰ", "pelajaran": "4.8", "arti": [
+      {"arti": "kapan", "lokasi": "34:29:2", "kutipan": "Kapankah (datangnya) janji ini"}
+    ]},
+    {"id": "ayy", "ar": "أَىّ", "pelajaran": "4.8", "arti": [
+      {"arti": "yang mana", "lokasi": "55:25:1", "kutipan": "nikmat Tuhan kamu yang manakah"}
     ]}
   ]
 }

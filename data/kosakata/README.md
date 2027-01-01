@@ -55,7 +55,7 @@ Arti yang diganti atau dirujuk ke ayat lain, karena terjemahan ayat contohnya be
 
 ## Kata Tahap 4
 
-`tahap-4.json` berisi kata di pelajaran 4.1 sampai 4.4 yang belum ada di tahap sebelumnya. Huruf yang menempel ditulis dengan tatwil, misalnya كَـ. مَا punya dua arti, “tidak” dan “apa yang”, jadi yang tampil mengikuti terjemahan ayatnya.
+`tahap-4.json` berisi kata di pelajaran 4.1 sampai 4.8 yang belum ada di tahap sebelumnya. Huruf yang menempel ditulis dengan tatwil, misalnya كَـ. مَا punya tiga arti, “tidak”, “apa yang”, dan “apa”, jadi yang tampil mengikuti terjemahan ayatnya. ٱلَّذِى dan ٱلَّتِى sama-sama berarti “yang”, jadi keduanya tidak boleh berada dalam satu babak.
 
 ## Memeriksa
 

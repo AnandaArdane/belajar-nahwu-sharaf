@@ -1,0 +1,526 @@
+{
+  "format": 1,
+  "id": "4.6",
+  "judul": "Dhamir muttashil di isim, fi'il, dan huruf",
+  "pendek": "Kata ganti, tiga tempat",
+  "gambaran": "Tempelan seperti “-mu” bisa dipasang di isim, fi'il, dan huruf. Bentuknya sama, cara mengartikannya berbeda.",
+  "poin": ["Di isim: pemilik", "Di fi'il: yang dikenai", "Di huruf: untukmu, di dalamnya"],
+  "warna": "netral",
+  "kata": {"lokasi": "94:1:3", "teks": "لَكَ", "bagian": ["لَ", "كَ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Tiga tempat",
+          "kata": {"lokasi": "94:1:3", "teks": "لَكَ", "bagian": ["لَ", "كَ"], "tandai": [1]},
+          "arti": "Tempelan yang sama bisa ada di isim, fi'il, dan huruf.",
+          "isi": "Bagian berwarna artinya -mu. Kata ini artinya untukmu."
+        }
+      ],
+      "catatan": "Karena bentuknya sama, kamu cukup menghafal sekali. Yang berubah cuma cara mengartikannya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Lihat kata di depannya",
+          "baris": [
+            {
+              "teks": "Di isim: milik",
+              "ket": "Tuhanmu",
+              "kata": {"lokasi": "93:3:3", "teks": "رَبُّكَ", "bagian": ["رَبُّ", "كَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Di fi'il: yang dikenai",
+              "ket": "Meninggalkanmu",
+              "kata": {"lokasi": "93:3:2", "teks": "وَدَّعَكَ", "bagian": ["وَدَّعَ", "كَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Di huruf: melengkapi huruf",
+              "ket": "Untukmu",
+              "kata": {"lokasi": "94:1:3", "teks": "لَكَ", "bagian": ["لَ", "كَ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "-hu bisa dibaca -hi, seperti فِيهِ. Ini cuma supaya enak dibaca. Artinya tetap sama, yaitu -nya."
+    },
+    "dalam": {
+      "judul": "Kapan bunyinya berganti?",
+      "isi": "Lihat bunyi tepat sebelum kata gantinya.",
+      "baris": [
+        {
+          "teks": "Sesudah bunyi u atau a",
+          "ket": "Tetap -hu",
+          "kata": {"lokasi": "111:2:4", "teks": "مَالُهُۥ", "bagian": ["مَالُ", "هُۥ"], "tandai": [1]}
+        },
+        {
+          "teks": "Sesudah i atau ya' mati",
+          "ket": "Jadi -hi",
+          "kata": {"lokasi": "2:2:5", "teks": "فِيهِ", "bagian": ["فِي", "هِ"], "tandai": [1]}
+        },
+        {
+          "teks": "“Mereka” juga begitu",
+          "ket": "-hum menjadi -him",
+          "kata": {"lokasi": "1:7:4", "teks": "عَلَيْهِمْ", "bagian": ["عَلَيْ", "هِمْ"], "tandai": [1]}
+        },
+        {
+          "teks": "Huruf “untuk” menjadi la-",
+          "ket": "Laka, artinya untukmu",
+          "kata": {"lokasi": "94:1:3", "teks": "لَكَ", "bagian": ["لَ", "كَ"], "tandai": [0]}
+        }
+      ],
+      "rujukan": "Jami' ad-Durus al-'Arabiyyah, bab dhamir"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Satu kunci bisa membuka tiga pintu. Akhiran “-mu” juga begitu: dipasang di {isim|isim} artinya milikmu, di {fiil|fi'il} artinya kamu yang dikenai, di huruf artinya untukmu atau darimu.",
+          "Kuncinya sama. Yang perlu kamu lihat cuma pintunya."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Arti akhiran ikut kata di depannya",
+        "isi": [
+          "Akhiran -ka selalu berarti “kamu”. Tetapi kalau diartikan ke bahasa Indonesia, bentuknya bisa berbeda.",
+          "Sesudah {isim|isim}, ia menjadi pemilik: -mu. Sesudah {fiil|fi'il}, ia menjadi yang dikenai: “menciptakanmu”. Sesudah huruf, ia melengkapi huruf itu: “untukmu”.",
+          "Jadi tentukan dulu jenis kata di depannya, baru artikan akhirannya."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Satu akhiran, tiga tempat",
+        "isi": "Baca ke bawah. Akhiran berwarnanya sama, dan artinya menyesuaikan. Di kata yang berarti “atas mereka”, -hum dibaca -him karena didahului bunyi ya'.",
+        "grup": [
+          {
+            "nama": "-mu",
+            "baris": [
+              {
+                "nama": "Di isim",
+                "arti": "Tuhanmu",
+                "kata": {"lokasi": "2:30:3", "teks": "رَبُّكَ", "bagian": ["رَبُّ", "كَ"], "tandai": [1]},
+                "baca": "rabbuka"
+              },
+              {
+                "nama": "Di fi'il",
+                "arti": "Dia menciptakanmu",
+                "kata": {"lokasi": "82:7:2", "teks": "خَلَقَكَ", "bagian": ["خَلَقَ", "كَ"], "tandai": [1]},
+                "baca": "khalaqaka"
+              },
+              {
+                "nama": "Di huruf",
+                "arti": "Untukmu",
+                "kata": {"lokasi": "94:1:3", "teks": "لَكَ", "bagian": ["لَ", "كَ"], "tandai": [1]},
+                "baca": "laka"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Satu akhiran, tiga tempat",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Mereka",
+            "baris": [
+              {
+                "nama": "Di isim",
+                "arti": "Amal mereka",
+                "kata": {"lokasi": "99:6:6", "teks": "أَعْمَـٰلَهُمْ", "bagian": ["أَعْمَـٰلَ", "هُمْ"], "tandai": [1]},
+                "baca": "a'maalahum"
+              },
+              {
+                "nama": "Di fi'il",
+                "arti": "Memberi mereka makan",
+                "kata": {"lokasi": "106:4:2", "teks": "أَطْعَمَهُم", "bagian": ["أَطْعَمَ", "هُم"], "tandai": [1]},
+                "baca": "ath'amahum"
+              },
+              {
+                "nama": "Di huruf",
+                "arti": "Atas mereka",
+                "kata": {"lokasi": "1:7:4", "teks": "عَلَيْهِمْ", "bagian": ["عَلَيْ", "هِمْ"], "tandai": [1]},
+                "baca": "'alaihim"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara mengartikannya",
+        "isi": "Tentukan dulu kata di depannya.",
+        "baris": [
+          {
+            "teks": "Lepas akhirannya",
+            "ket": "Apa yang tersisa?",
+            "kata": [{"lokasi": "106:4:2", "teks": "أَطْعَمَهُم", "bagian": ["أَطْعَمَ", "هُم"], "tandai": [1]}]
+          },
+          {
+            "teks": "Isim, fi'il, atau huruf?",
+            "ket": "Memberi makan: fi'il",
+            "kata": [{"lokasi": "106:4:2", "teks": "أَطْعَمَهُم"}]
+          },
+          {
+            "teks": "Pilih artinya",
+            "ket": "Yang dikenai: mereka diberi makan",
+            "kata": [{"lokasi": "106:4:2", "teks": "أَطْعَمَهُم", "bagian": ["أَطْعَمَ", "هُم"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: asy-Syarh ayat 4",
+        "isi": "Ada dua akhiran “-mu” di ayat ini, di dua tempat berbeda.",
+        "ayat": {"lokasi": "94:4", "teks": "وَرَفَعْنَا لَكَ ذِكْرَكَ"},
+        "baris": [
+          {
+            "arti": "dan Kami tinggikan",
+            "baca": "wa rafa'naa",
+            "kata": {"lokasi": "94:4:1", "teks": "وَرَفَعْنَا"}
+          },
+          {
+            "arti": "untukmu",
+            "baca": "laka",
+            "kata": {"lokasi": "94:4:2", "teks": "لَكَ", "bagian": ["لَ", "كَ"], "tandai": [1]}
+          },
+          {
+            "arti": "sebutanmu",
+            "baca": "dzikraka",
+            "kata": {"lokasi": "94:4:3", "teks": "ذِكْرَكَ", "bagian": ["ذِكْرَ", "كَ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Yang pertama menempel di huruf, yang kedua di {isim|isim}. Bunyinya sama-sama -ka."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "“Mereka” ada dua kata berbeda: hum dan him",
+            "benar": "Satu kata. Bunyinya jadi -him sesudah bunyi i atau ya' mati."
+          },
+          {
+            "salah": "Akhiran di {fiil|fi'il} berarti pelaku",
+            "benar": "Akhiran seperti -ka dan -hum di {fiil|fi'il} selalu yang dikenai."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari tempatnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu yang berarti milik.",
+          "ajak": "Lihat dulu kata intinya.",
+          "ubin": [
+            {"kata": {"lokasi": "2:30:3", "teks": "رَبُّكَ"}},
+            {"kata": {"lokasi": "93:3:2", "teks": "وَدَّعَكَ"}},
+            {"kata": {"lokasi": "111:2:4", "teks": "مَالُهُۥ"}},
+            {"kata": {"lokasi": "94:1:3", "teks": "لَكَ"}},
+            {"kata": {"lokasi": "99:6:6", "teks": "أَعْمَـٰلَهُمْ"}},
+            {"kata": {"lokasi": "2:2:5", "teks": "فِيهِ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang menempel di isim.",
+          "nama": "Milik",
+          "isi": "Benar. Kata gantinya menempel ke isim, jadi menunjukkan pemilik."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang kata gantinya dikenai perbuatan.",
+          "ajak": "Lihat kata intinya lagi.",
+          "ubin": [
+            {"kata": {"lokasi": "2:30:3", "teks": "رَبُّكَ"}},
+            {"kata": {"lokasi": "93:3:2", "teks": "وَدَّعَكَ"}},
+            {"kata": {"lokasi": "94:1:3", "teks": "لَكَ"}},
+            {"kata": {"lokasi": "111:2:4", "teks": "مَالُهُۥ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Cari yang menempel di fi'il.",
+          "nama": "Yang dikenai",
+          "kata": {"lokasi": "93:3:2", "teks": "وَدَّعَكَ"},
+          "isi": "Benar. Menempel ke fi'il. Artinya meninggalkanmu."
+        },
+        {
+          "minta": "أَطْعَمَهُم, memberi mereka makan. “Mereka” di sini sebagai apa?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "pemilik"}, {"teks": "yang diberi"}, {"teks": "yang memberi"}],
+          "benar": [1],
+          "salah": "Belum. Kata intinya perbuatan. Siapa yang dikenai?",
+          "nama": "Yang dikenai",
+          "kata": {"lokasi": "106:4:2", "teks": "أَطْعَمَهُم", "bagian": ["أَطْعَمَ", "هُم"], "tandai": [1]},
+          "isi": "Benar. Akhirannya menempel di fi'il, jadi mereka yang diberi makan."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Satu tempelan, tiga arti",
+      "isi": "Tentukan dulu kata intinya. Di {isim|isim} artinya pemilik, di {fiil|fi'il} artinya yang dikenai, di huruf melengkapi hurufnya.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "Tuhanmu",
+            "kata": {"lokasi": "93:3:3", "teks": "رَبُّكَ", "bagian": ["رَبُّ", "كَ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "meninggalkanmu",
+            "kata": {"lokasi": "93:3:2", "teks": "وَدَّعَكَ", "bagian": ["وَدَّعَ", "كَ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "untukmu",
+            "kata": {"lokasi": "94:1:3", "teks": "لَكَ", "bagian": ["لَ", "كَ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "“Untuk” dibaca la-",
+      "isi": "Sebelum kebanyakan kata ganti, huruf “untuk” tidak lagi dibaca li-. Artinya tetap sama.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "untuk Tuhanmu",
+            "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِ", "رَبِّكَ"], "tandai": [0], "dari": []}
+          },
+          {
+            "label": "untukmu",
+            "kata": {"lokasi": "94:1:3", "teks": "لَكَ", "bagian": ["لَ", "كَ"], "tandai": [0], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "-hu bisa menjadi -hi",
+      "isi": "Sesudah {kasrah|kasrah} atau ya' mati, -hu dibaca -hi dan -hum dibaca -him. Kata gantinya tetap sama.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "hartanya",
+            "kata": {"lokasi": "111:2:4", "teks": "مَالُهُۥ", "bagian": ["مَالُ", "هُۥ"], "tandai": [1], "dari": ["mal"]}
+          },
+          {
+            "label": "di dalamnya",
+            "kata": {"lokasi": "2:2:5", "teks": "فِيهِ", "bagian": ["فِي", "هِ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana huruf + kata ganti?",
+    "syarat": "dhamir=huruf",
+    "benar": "{kunci} adalah huruf dengan kata ganti.",
+    "salah": "{pilihan} bukan huruf dengan kata ganti.",
+    "lulus": "Kamu bisa membedakan kata ganti di tiga tempat. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "94:1:3", "teks": "لَكَ"},
+          {"lokasi": "93:3:3", "teks": "رَبُّكَ", "alasan": "Menempel di isim, artinya Tuhanmu."},
+          {"lokasi": "93:3:2", "teks": "وَدَّعَكَ", "alasan": "Menempel di fi'il, artinya meninggalkanmu."},
+          {"lokasi": "114:5:3", "teks": "فِى", "alasan": "Huruf, tetapi tanpa kata ganti."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya untukmu."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "111:2:4", "teks": "مَالُهُۥ", "alasan": "Menempel di isim, artinya hartanya."},
+          {"lokasi": "104:3:4", "teks": "أَخْلَدَهُۥ", "alasan": "Menempel di fi'il, artinya mengekalkannya."},
+          {"lokasi": "73:15:9", "teks": "إِلَىٰ", "alasan": "Huruf, tetapi tanpa kata ganti."},
+          {"lokasi": "2:2:5", "teks": "فِيهِ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya di dalamnya."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "106:4:2", "teks": "أَطْعَمَهُم", "alasan": "Menempel di fi'il, artinya memberi mereka makan."},
+          {"lokasi": "1:7:4", "teks": "عَلَيْهِمْ"},
+          {"lokasi": "99:6:6", "teks": "أَعْمَـٰلَهُمْ", "alasan": "Menempel di isim, artinya amal mereka."},
+          {"lokasi": "37:79:2", "teks": "عَلَىٰ", "alasan": "Huruf, tetapi tanpa kata ganti."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya atas mereka."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "94:4:3", "teks": "ذِكْرَكَ", "alasan": "Menempel di isim, artinya sebutanmu."},
+          {"lokasi": "78:2:1", "teks": "عَنِ", "alasan": "Huruf, tetapi tanpa kata ganti."},
+          {"lokasi": "94:2:2", "teks": "عَنكَ"},
+          {"lokasi": "82:7:2", "teks": "خَلَقَكَ", "alasan": "Menempel di fi'il, artinya menciptakanmu."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya darimu."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "64:2:3", "teks": "خَلَقَكُمْ", "alasan": "Menempel di fi'il, artinya menciptakan kalian."},
+          {"lokasi": "99:3:4", "teks": "لَهَا"},
+          {"lokasi": "112:3:1", "teks": "لَمْ", "alasan": "Huruf, tetapi tanpa kata ganti."},
+          {"lokasi": "109:6:2", "teks": "دِينُكُمْ", "alasan": "Menempel di isim, artinya agama kalian."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya untuknya."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Kata ganti di tiga tempat",
+    "baris": [
+      {
+        "kata": {"lokasi": "93:3:3", "teks": "رَبُّكَ", "bagian": ["رَبُّ", "كَ"], "tandai": [1], "dari": []},
+        "teks": "Di isim: pemilik, Tuhanmu"
+      },
+      {
+        "kata": {"lokasi": "93:3:2", "teks": "وَدَّعَكَ", "bagian": ["وَدَّعَ", "كَ"], "tandai": [1], "dari": []},
+        "teks": "Di fi'il: yang dikenai"
+      },
+      {
+        "kata": {"lokasi": "94:1:3", "teks": "لَكَ", "bagian": ["لَ", "كَ"], "tandai": [1], "dari": []},
+        "teks": "Di huruf: untukmu"
+      }
+    ],
+    "isi": "Lepas dulu kata gantinya, lalu lihat jenis kata yang tersisa. Dari situ kamu tahu cara mengartikannya.",
+    "selain": {
+      "kata": {"lokasi": "2:2:5", "teks": "فِيهِ", "bagian": ["فِي", "هِ"], "tandai": [1]},
+      "teks": "Dibaca -hi sesudah ya' mati. Artinya tetap -nya."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["mal", "khalaqa", "dzikr", "waddaa", "athama"],
+          "kata": ["athama", "dzikr", "waddaa", "mal", "khalaqa"],
+          "ingat": {
+            "mal": "Di al-Lahab ayat 2, kata ini ditempeli -hu.",
+            "khalaqa": "Di al-Infithar ayat 7, kata ini ditempeli -ka.",
+            "dzikr": "Di asy-Syarh ayat 4, kata ini ditempeli -ka.",
+            "waddaa": "Di adh-Dhuha ayat 3, kata ini ditempeli -ka.",
+            "athama": "Di surah Quraisy ayat 4, kata ini ditempeli -hum."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "ketuk-tanda",
+      "judul": "Ketuk kata gantinya",
+      "syarat": ["tempel=belakang"],
+      "petunjuk": "Ketuk kata ganti yang menempel di belakang, kalau ada.",
+      "bukan": "Itu kata intinya. Kata gantinya menempel di belakang.",
+      "terlewat": "Lihat lagi bagian paling belakang.",
+      "soal": [
+        {
+          "id": "ketuk-1",
+          "kata": {"lokasi": "94:4:3", "teks": "ذِكْرَكَ", "bagian": ["ذِكْرَ", "كَ"]},
+          "jawab": {"1": "tempel=belakang"},
+          "alasan": "Kata intinya isim: sebutan. Jadi -ka artinya pemilik."
+        },
+        {
+          "id": "ketuk-2",
+          "kata": {"lokasi": "82:7:2", "teks": "خَلَقَكَ", "bagian": ["خَلَقَ", "كَ"]},
+          "jawab": {"1": "tempel=belakang"},
+          "alasan": "Kata intinya fi'il: menciptakan. Jadi -ka artinya kamu yang diciptakan."
+        },
+        {
+          "id": "ketuk-3",
+          "kata": {"lokasi": "2:2:5", "teks": "فِيهِ", "bagian": ["فِي", "هِ"]},
+          "jawab": {"1": "tempel=belakang"},
+          "alasan": "Kata intinya huruf: di dalam. -hu menjadi -hi sesudah ya' mati."
+        },
+        {
+          "id": "ketuk-4",
+          "kata": {"lokasi": "2:2:1", "teks": "ذَٰلِكَ", "bagian": ["ذَٰلِ", "كَ"]},
+          "jawab": {},
+          "alasan": "Ini kata tunjuk, artinya itu. Kafnya di sini bukan kata ganti “-mu”."
+        },
+        {
+          "id": "ketuk-5",
+          "kata": {"lokasi": "1:7:4", "teks": "عَلَيْهِمْ", "bagian": ["عَلَيْ", "هِمْ"]},
+          "jawab": {"1": "tempel=belakang"},
+          "alasan": "Kata intinya huruf: atas. -hum menjadi -him sesudah ya' mati."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "94:4", "kata": ["وَرَفَعْنَا", "لَكَ", "ذِكْرَكَ"]},
+        {"lokasi": "94:4", "kata": ["وَرَفَعْنَا", "لَكَ", "ذِكْرَكَ"]},
+        {"lokasi": "82:7", "kata": ["ٱلَّذِى", "خَلَقَكَ", "فَسَوَّىٰكَ", "فَعَدَلَكَ"]},
+        {"lokasi": "111:2", "kata": ["مَآ", "أَغْنَىٰ", "عَنْهُ", "مَالُهُۥ", "وَمَا", "كَسَبَ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "94:4:3",
+          "pilihan": [
+            {"teks": "sebutannya", "dari": ["dzikr"]},
+            {"teks": "sebutanmu", "dari": ["dzikr"], "kutipan": "sebutan (nama)mu"},
+            {"teks": "sebutan mereka", "dari": ["dzikr"]},
+            {"teks": "untuk sebutan", "dari": ["li", "dzikr"]}
+          ],
+          "jawab": 1,
+          "alasan": "Menempel di isim, jadi -ka artinya pemilik."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "94:4:2",
+          "pilihan": [
+            {"teks": "bagimu", "dari": ["li"], "kutipan": "bagimu"},
+            {"teks": "baginya", "dari": ["li"]},
+            {"teks": "darimu", "dari": ["min"]},
+            {"teks": "atasmu", "dari": ["ala"]}
+          ],
+          "jawab": 0,
+          "alasan": "Hurufnya “untuk”, yang dibaca la- di depan -ka."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "82:7:2",
+          "pilihan": [
+            {"teks": "kamu menciptakan", "dari": ["khalaqa"]},
+            {"teks": "Tuhanmu", "dari": ["rabbuka"]},
+            {"teks": "bagimu", "dari": ["li"]},
+            {"teks": "menciptakanmu", "dari": ["khalaqa"], "kutipan": "menciptakan kamu"}
+          ],
+          "jawab": 3,
+          "alasan": "Menempel di fi'il, jadi kamu yang diciptakan."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "111:2:4",
+          "pilihan": [
+            {"teks": "hartamu", "dari": ["mal"]},
+            {"teks": "untuk hartanya", "dari": ["li", "mal"]},
+            {"teks": "hartanya", "dari": ["mal"], "kutipan": "harta bendanya"},
+            {"teks": "hartaku", "dari": ["mal"]}
+          ],
+          "jawab": 2,
+          "alasan": "Menempel di isim, dan -hu artinya -nya."
+        }
+      ]
+    }
+  ]
+}
