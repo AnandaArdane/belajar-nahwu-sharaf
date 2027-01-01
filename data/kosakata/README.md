@@ -59,7 +59,7 @@ Arti yang diganti atau dirujuk ke ayat lain, karena terjemahan ayat contohnya be
 
 ## Kata Tahap 5
 
-`tahap-5.json` berisi kata di pelajaran 5.1 sampai 5.3 yang belum ada di tahap sebelumnya. Isim yang akhirnya dibahas di pelajaran ditulis tanpa harakat akhir, misalnya خُسْر, supaya kartunya tidak memberi tahu jawaban i'rabnya. Kata untuk pelajaran berikutnya ditambahkan bersama pelajarannya.
+`tahap-5.json` berisi kata di pelajaran 5.1 sampai 5.6 yang belum ada di tahap sebelumnya. Isim yang akhirnya dibahas di pelajaran ditulis tanpa harakat akhir, misalnya خُسْر, supaya kartunya tidak memberi tahu jawaban i'rabnya. Kata untuk pelajaran berikutnya ditambahkan bersama pelajarannya.
 
 ## Memeriksa
 

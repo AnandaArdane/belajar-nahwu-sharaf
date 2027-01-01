@@ -19,7 +19,7 @@ const JENIS = { isim: 'Isim', fiil: "Fi'il", huruf: 'Huruf' };
 // “Isim” sendiri bukan tanda: isim baru dikenali dari ال, tanwin, atau pelajaran lain. Syarat `isim=` juga bukan,
 // karena jenis dan jumlah isim tidak selalu terlihat dari tulisannya, misalnya ٱلَّذِينَ yang baru diajarkan di Tahap 4.
 // Syarat tentang akar juga tidak, karena akarnya sering tidak terlihat.
-const BUKAN_TANDA = /^(jenis=isim$|isim=|akar=|fiil=illat$|akhir=|irab=|kedudukan=)/;
+const BUKAN_TANDA = /^(jenis=isim$|isim=|akar=|fiil=illat$|akhir=|irab=|kedudukan=|susunan=)/;
 
 /** Yang dibaca pengguna di layar Ayat setelah mengetuk katanya. */
 function keterangan(id, s) {

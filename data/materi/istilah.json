@@ -376,9 +376,42 @@
         {"kata": {"lokasi": "112:3:1-2", "teks": "لَمْ يَلِدْ"}, "label": "tidak beranak"}
       ]
     },
-    "majrur": {"nama": "Majrur", "pelajaran": "5.5"},
-    "idhafah": {"nama": "Idhafah", "pelajaran": "5.6"},
-    "mudhaf": {"nama": "Mudhaf", "pelajaran": "5.6"},
+    "majrur": {
+      "nama": "Majrur",
+      "pelajaran": "5.5",
+      "arti": "Isim yang menjadi jar karena huruf jar di depannya.",
+      "contoh": [
+        {"kata": {"lokasi": "96:2:4", "teks": "عَلَقٍ"}, "label": "setelah “dari”"},
+        {"kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ"}, "label": "setelah “dengan”"}
+      ]
+    },
+    "idhafah": {
+      "nama": "Idhafah",
+      "pelajaran": "5.6",
+      "arti": "Gabungan dua isim seperti “pertolongan Allah”. Kata kedua menjawab milik siapa atau apa.",
+      "contoh": [
+        {"kata": {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ"}, "label": "pertolongan Allah"},
+        {"kata": {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ"}, "label": "hari pembalasan"}
+      ]
+    },
+    "mudhaf": {
+      "nama": "Mudhaf",
+      "pelajaran": "5.6",
+      "arti": "Kata pertama di idhafah. Tidak bertanwin, dan umumnya tanpa ال.",
+      "contoh": [
+        {"kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}, "label": "pertolongan"},
+        {"kata": {"lokasi": "1:4:2", "teks": "يَوْمِ"}, "label": "hari"}
+      ]
+    },
+    "mudhafilaih": {
+      "nama": "Mudhaf ilaih",
+      "pelajaran": "5.6",
+      "arti": "Kata kedua di idhafah, misalnya pemiliknya. Selalu jar.",
+      "contoh": [
+        {"kata": {"lokasi": "110:1:4", "teks": "ٱللَّهِ"}, "label": "pertolongan Allah"},
+        {"kata": {"lokasi": "1:4:3", "teks": "ٱلدِّينِ"}, "label": "hari pembalasan"}
+      ]
+    },
     "ghairumunsharif": {"nama": "Ghairu munsharif", "pelajaran": "5.10"},
     "naat": {"nama": "Na'at", "pelajaran": "5.12"},
     "manut": {"nama": "Man'ut", "pelajaran": "5.12"},

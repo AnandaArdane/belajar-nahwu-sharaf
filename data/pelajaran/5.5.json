@@ -1,0 +1,503 @@
+{
+  "format": 1,
+  "id": "5.5",
+  "judul": "Huruf jar dan majrurnya",
+  "gambaran": "Sesudah huruf jar selalu ada isim, dan isim itu menjadi jar. Ini aturan yang paling mudah dikenali.",
+  "poin": ["Pasangan huruf jar dan isimnya", "Huruf jar yang menempel", "Kata ganti sesudah huruf jar"],
+  "warna": "netral",
+  "kata": {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Majrur",
+          "kata": {"lokasi": "96:2:4", "teks": "عَلَقٍ", "bagian": ["عَلَ", "قٍ"], "tandai": [1]},
+          "arti": "Isim yang menjadi jar karena huruf jar.",
+          "isi": "Artinya segumpal darah. Di depannya ada “dari”, jadi akhirnya -in."
+        }
+      ],
+      "catatan": "Karena ini aturan {irab|i'rab} yang paling mudah: ada {hurufjar|huruf jar}, {isim|isim} sesudahnya pasti {jar|jar}."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Cara mengenalinya",
+          "baris": [
+            {
+              "teks": "Huruf jar di depan",
+              "ket": "Dari segumpal darah",
+              "kata": {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ"}
+            },
+            {
+              "teks": "Isimnya langsung sesudahnya",
+              "ket": "Di bumi",
+              "kata": {"lokasi": "2:30:7-8", "teks": "فِى ٱلْأَرْضِ"}
+            },
+            {
+              "teks": "Huruf sumpah juga huruf jar",
+              "ket": "Demi buah tin",
+              "kata": {"lokasi": "95:1:1", "teks": "وَٱلتِّينِ", "bagian": ["وَٱلتِّي", "نِ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "kata ganti sesudah {hurufjar|huruf jar} tidak berganti tanda, karena {mabni|mabni}. عَلَيْهِمْ dibaca -him cuma supaya enak dibaca."
+    },
+    "dalam": {
+      "judul": "Daftar huruf jar",
+      "isi": "Ini yang sering kamu temui di al-Quran.",
+      "baris": [
+        {"teks": "Dari, ke", "ket": "Ditulis terpisah", "kata": {"lokasi": "2:14:9", "teks": "إِلَىٰ"}},
+        {"teks": "Tentang, di atas", "ket": "Ditulis terpisah", "kata": {"lokasi": "2:5:2", "teks": "عَلَىٰ"}},
+        {"teks": "Di, sampai", "ket": "Ditulis terpisah", "kata": {"lokasi": "97:5:3", "teks": "حَتَّىٰ"}},
+        {
+          "teks": "Dengan, untuk, seperti",
+          "ket": "Ditulis menempel",
+          "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]}
+        },
+        {
+          "teks": "Demi",
+          "ket": "Untuk bersumpah",
+          "kata": {"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ", "bagian": ["وَ", "ٱلْعَصْرِ"], "tandai": [0]}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab makhfudhat. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Ingat magnet di pelajaran 4.2? Sekarang magnet itu punya nama untuk korbannya: {majrur|majrur}, artinya yang dibuat {jar|jar}.",
+          "Hurufnya disebut {jar|jar}, yang menarik. Isimnya disebut {majrur|majrur}, yang ditarik."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Dua bagian yang selalu berpasangan",
+        "isi": [
+          "{hurufjar|Huruf jar} tidak pernah sendirian. Sesudahnya selalu ada {isim|isim}, dan isim itu disebut {majrur|majrur}, artinya yang dijadikan {jar|jar}.",
+          "{hurufjar|Huruf jar} adalah sebabnya, {majrur|majrur} adalah yang kena akibatnya. Tanda aslinya {kasrah|kasrah} di huruf terakhir."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Pasangan jar dan majrur",
+        "isi": "Baca dari kanan: huruf jarnya dulu, lalu majrurnya. Bagian berwarna adalah kasrahnya.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Dari",
+                "arti": "Dari tanah yang dibakar",
+                "kata": {"lokasi": "105:4:3-4", "teks": "مِّن سِجِّيلٍ", "bagian": ["مِّن سِجِّي", "لٍ"], "tandai": [1]},
+                "baca": "min sijjiilin"
+              },
+              {
+                "nama": "Di",
+                "arti": "Di bumi",
+                "kata": {"lokasi": "2:30:7-8", "teks": "فِى ٱلْأَرْضِ", "bagian": ["فِى ٱلْأَرْ", "ضِ"], "tandai": [1]},
+                "baca": "fil ardhi"
+              },
+              {
+                "nama": "Sampai",
+                "arti": "Sampai terbit",
+                "kata": {"lokasi": "97:5:3-4", "teks": "حَتَّىٰ مَطْلَعِ", "bagian": ["حَتَّىٰ مَطْلَ", "عِ"], "tandai": [1]},
+                "baca": "hattaa mathla'i"
+              },
+              {
+                "nama": "Dengan",
+                "arti": "Dengan pena",
+                "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِٱلْقَلَ", "مِ"], "tandai": [1]},
+                "baca": "bil-qalami"
+              },
+              {
+                "nama": "Seperti",
+                "arti": "Seperti bulu",
+                "kata": {"lokasi": "101:5:3", "teks": "كَٱلْعِهْنِ", "bagian": ["كَٱلْعِهْ", "نِ"], "tandai": [1]},
+                "baca": "kal-'ihni"
+              },
+              {
+                "nama": "Demi",
+                "arti": "Demi masa",
+                "kata": {"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ", "bagian": ["وَٱلْعَصْ", "رِ"], "tandai": [1]},
+                "baca": "wal-'ashri"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara menyebut i'rabnya",
+        "isi": "Hafalkan kalimat ini, lalu ganti katanya.",
+        "baris": [
+          {"teks": "“Dari”", "ket": "Huruf jar", "kata": [{"lokasi": "96:2:3", "teks": "مِنْ"}]},
+          {
+            "teks": "“Segumpal darah”",
+            "ket": "Majrur karena “dari”",
+            "kata": [{"lokasi": "96:2:4", "teks": "عَلَقٍ"}]
+          },
+          {
+            "teks": "Tandanya",
+            "ket": "Kasrah di akhirnya",
+            "kata": [{"lokasi": "96:2:4", "teks": "عَلَقٍ", "bagian": ["عَلَ", "قٍ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Qari'ah ayat 7",
+        "isi": "Cari {hurufjar|huruf jar} dan korbannya.",
+        "ayat": {"lokasi": "101:7", "teks": "فَهُوَ فِى عِيشَةٍ رَّاضِيَةٍ"},
+        "baris": [
+          {"arti": "maka dia", "baca": "fa-huwa", "kata": {"lokasi": "101:7:1", "teks": "فَهُوَ"}},
+          {"arti": "di dalam", "baca": "fii", "kata": {"lokasi": "101:7:2", "teks": "فِى"}},
+          {
+            "arti": "kehidupan",
+            "baca": "'iisyatin",
+            "kata": {"lokasi": "101:7:3", "teks": "عِيشَةٍ", "bagian": ["عِيشَ", "ةٍ"], "tandai": [1]}
+          },
+          {
+            "arti": "yang menyenangkan",
+            "baca": "raadhiyatin",
+            "kata": {"lokasi": "101:7:4", "teks": "رَّاضِيَةٍ", "bagian": ["رَّاضِيَ", "ةٍ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Majrurnya “kehidupan”. Kata “yang menyenangkan” ikut -in karena menjadi sifatnya."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "{hurufjar|Huruf jar} mengubah {fiil|fi'il} juga",
+            "benar": "Tidak. Sesudah {hurufjar|huruf jar} selalu {isim|isim}."
+          },
+          {
+            "salah": "Semua wawu sumpah ada di awal surah",
+            "benar": "Sering, tetapi bisa juga di tengah. Lihat apakah {isim|isim} sesudahnya {jar|jar} dan artinya sumpah."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari yang majrur",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu isim yang majrur karena huruf jar.",
+          "ajak": "Ingat ayatnya, lalu cari huruf jarnya.",
+          "ubin": [
+            {"kata": {"lokasi": "96:2:4", "teks": "عَلَقٍ"}},
+            {"kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"}},
+            {"kata": {"lokasi": "2:30:8", "teks": "ٱلْأَرْضِ"}},
+            {"kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}},
+            {"kata": {"lokasi": "95:1:1", "teks": "وَٱلتِّينِ"}},
+            {"kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari isim yang akhirnya berbunyi i atau in.",
+          "nama": "Majrur",
+          "isi": "Benar. Di ayatnya, ada huruf jar tepat di depan isim itu."
+        },
+        {
+          "minta": "Pada وَٱلْعَصْرِ, demi masa, mana huruf jarnya?",
+          "ajak": "Lihat bagian depannya.",
+          "ubin": [{"teks": "wawu di depan"}, {"teks": "ال"}, {"teks": "ra' di akhir"}],
+          "benar": [0],
+          "salah": "Belum. Mana yang berarti demi?",
+          "nama": "Wawu sumpah",
+          "kata": {"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ", "bagian": ["وَ", "ٱلْعَصْرِ"], "tandai": [0]},
+          "isi": "Benar. Wawu yang berarti demi termasuk huruf jar."
+        },
+        {
+          "minta": "وَٱلتِّينِ, demi buah tin. Kenapa berakhir i?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "karena ada wawu sumpah"}, {"teks": "karena di awal surah"}, {"teks": "karena nama buah"}],
+          "benar": [0],
+          "salah": "Belum. Lihat huruf paling depannya.",
+          "nama": "Huruf jar",
+          "kata": {"lokasi": "95:1:1", "teks": "وَٱلتِّينِ", "bagian": ["وَ", "ٱلتِّينِ"], "tandai": [0]},
+          "isi": "Benar. Wawu sumpah termasuk huruf jar."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Huruf jar dan majrurnya",
+      "isi": "{hurufjar|Huruf jar} membuat {isim|isim} sesudahnya menjadi {jar|jar}. Isim itu disebut {majrur|majrur}, dan tanda aslinya {kasrah|kasrah}.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "dari segumpal darah",
+            "kata": {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ", "bagian": ["مِنْ عَلَ", "قٍ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "dari lapar",
+            "kata": {"lokasi": "106:4:3-4", "teks": "مِّن جُوعٍ", "bagian": ["مِّن جُو", "عٍ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "di dalam kehidupan",
+            "kata": {"lokasi": "101:7:2-3", "teks": "فِى عِيشَةٍ", "bagian": ["فِى عِيشَ", "ةٍ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Huruf jar bisa menempel",
+      "isi": "Kata seperti بِ, لِ, dan كَ ditulis menyatu dengan isimnya. Wawu sumpah, yang berarti demi, juga begitu.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "dengan pena",
+            "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِٱلْقَلَ", "مِ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "seperti bulu",
+            "kata": {"lokasi": "101:5:3", "teks": "كَٱلْعِهْنِ", "bagian": ["كَٱلْعِهْ", "نِ"], "tandai": [1], "dari": ["ihn"]}
+          },
+          {
+            "label": "demi masa",
+            "kata": {"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ", "bagian": ["وَٱلْعَصْ", "رِ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Kata ganti tetap mabni",
+      "isi": "Kata ganti tidak punya tanda {jar|jar}. Akhiran -hum dan -him sama-sama berarti mereka. Sesudah bunyi i atau ya', -hum dibaca -him supaya ringan.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "bagi mereka",
+            "kata": {"lokasi": "95:6:6", "teks": "فَلَهُمْ", "bagian": ["فَلَ", "هُمْ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "kepada mereka",
+            "kata": {"lokasi": "1:7:4", "teks": "عَلَيْهِمْ", "bagian": ["عَلَيْ", "هِمْ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang majrur?",
+    "syarat": "isim=majrur",
+    "benar": "Kata {kunci} majrur karena huruf jar.",
+    "salah": "Kata {pilihan} bukan majrur.",
+    "lulus": "Kamu sudah mengenali pasangan huruf jar. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "alasan": "Fathah, karena yang diciptakan."},
+          {"lokasi": "89:1:1", "teks": "وَٱلْفَجْرِ"},
+          {"lokasi": "110:1:3", "teks": "نَصْرُ", "alasan": "Dhammah, karena yang datang."},
+          {"lokasi": "104:2:3", "teks": "مَالًا", "alasan": "Fathah tanwin, jadi nashab."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya demi fajar. Wawu sumpah termasuk huruf jar."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ", "alasan": "Dhammah. Bumi itulah pelakunya."},
+          {"lokasi": "111:3:2", "teks": "نَارًا", "alasan": "Fathah tanwin, jadi nashab."},
+          {"lokasi": "105:1:5", "teks": "رَبُّكَ", "alasan": "Akhir isimnya dhammah, jadi rafa'."},
+          {"lokasi": "105:4:4", "teks": "سِجِّيلٍ"}
+        ],
+        "jawab": 3,
+        "alasan": "Di ayatnya, sebelumnya ada kata dari."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "101:5:3", "teks": "كَٱلْعِهْنِ"},
+          {"lokasi": "101:5:2", "teks": "ٱلْجِبَالُ", "alasan": "Dhammah, jadi rafa'."},
+          {"lokasi": "90:4:3", "teks": "ٱلْإِنسَـٰنَ", "alasan": "Fathah, karena yang diciptakan."},
+          {"lokasi": "109:4:2", "teks": "أَنَا۠", "alasan": "Ini kata ganti, jadi mabni."}
+        ],
+        "jawab": 0,
+        "alasan": "Di depannya menempel كَ, artinya seperti."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "97:3:3", "teks": "خَيْرٌ", "alasan": "Dhammah tanwin, jadi rafa'."},
+          {"lokasi": "97:4:2", "teks": "ٱلْمَلَـٰٓئِكَةُ", "alasan": "Dhammah. Malaikat itulah yang turun."},
+          {"lokasi": "97:5:4", "teks": "مَطْلَعِ"},
+          {"lokasi": "80:26:3", "teks": "ٱلْأَرْضَ", "alasan": "Fathah, jadi nashab."}
+        ],
+        "jawab": 2,
+        "alasan": "Di ayatnya, sebelumnya ada kata sampai."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "105:3:3", "teks": "طَيْرًا", "alasan": "Fathah tanwin, karena yang dikirim."},
+          {"lokasi": "106:4:4", "teks": "جُوعٍ"},
+          {"lokasi": "107:2:4", "teks": "ٱلْيَتِيمَ", "alasan": "Fathah, karena yang dihardik."},
+          {"lokasi": "99:6:3", "teks": "ٱلنَّاسُ", "alasan": "Dhammah. Manusia itulah pelakunya."}
+        ],
+        "jawab": 1,
+        "alasan": "Di ayatnya, sebelumnya ada kata dari."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Huruf jar menarik isimnya",
+    "baris": [
+      {
+        "kata": {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ", "bagian": ["مِنْ عَلَ", "قٍ"], "tandai": [1], "dari": []},
+        "teks": "Terpisah: dari segumpal darah"
+      },
+      {
+        "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِٱلْقَلَ", "مِ"], "tandai": [1], "dari": []},
+        "teks": "Menempel: dengan pena"
+      },
+      {
+        "kata": {"lokasi": "95:1:1", "teks": "وَٱلتِّينِ", "bagian": ["وَٱلتِّي", "نِ"], "tandai": [1], "dari": ["tin"]},
+        "teks": "Sumpah: demi buah tin"
+      }
+    ],
+    "isi": "Sebutkan dua hal: huruf jarnya, lalu majrurnya. Tanda aslinya {kasrah|kasrah}.",
+    "selain": {
+      "kata": {"lokasi": "1:7:4", "teks": "عَلَيْهِمْ"},
+      "teks": "Kata gantinya mabni. Bunyi -him bukan tanda jar."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["tin", "sijjil", "ihn", "hatta", "farasy"],
+          "kata": ["hatta", "farasy", "tin", "ihn", "sijjil"],
+          "ingat": {
+            "tin": "Nama surah at-Tin diambil dari kata ini.",
+            "sijjil": "Ada di al-Fil ayat 4, asal batunya.",
+            "ihn": "Ada di al-Qari'ah ayat 5, gunung-gunung menjadi seperti ini.",
+            "hatta": "Ada di al-Qadr ayat 5, sebelum terbit fajar.",
+            "farasy": "Ada di al-Qari'ah ayat 4, manusia menjadi seperti ini."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru isim yang majrur",
+      "syarat": ["isim=majrur"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "75:29", "kata": ["وَٱلْتَفَّتِ", "ٱلسَّاقُ", "بِٱلسَّاقِ"]}],
+          "petunjuk": "Ketuk isim yang jar karena huruf jar. Ada satu.",
+          "jawab": ["75:29:3"],
+          "umpan": {
+            "75:29:1": "Kata ini berarti dan bertaut. Itu fi'il, didahului huruf.",
+            "75:29:2": "Kata ini berarti betis. Akhirnya dhammah, karena betis itu pelakunya.",
+            "75:29:3": "Benar, huruf بِ di depannya membuat akhirnya kasrah."
+          },
+          "alasan": "Katanya sama-sama betis. Yang satu rafa', yang satu jar karena huruf بِ.",
+          "arti": {"ayat": "75:29", "teks": "dan bertaut betis (kiri) dengan betis (kanan),"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "35:17", "kata": ["وَمَا", "ذَٰلِكَ", "عَلَى", "ٱللَّهِ", "بِعَزِيزٍ"]}],
+          "petunjuk": "Ketuk isim yang jar karena huruf jar. Ada dua.",
+          "jawab": ["35:17:4", "35:17:5"],
+          "umpan": {
+            "35:17:1": "Kata ini berarti dan tidak. Itu huruf.",
+            "35:17:2": "Kata ini berarti yang demikian itu. Ini kata tunjuk, dan tidak ada huruf jar di depannya.",
+            "35:17:3": "Kata ini berarti bagi. Itu huruf jarnya, bukan majrurnya.",
+            "35:17:4": "Benar, majrur karena عَلَى. Dibaca Allahi.",
+            "35:17:5": "Benar, majrur karena بِ yang menempel."
+          },
+          "alasan": "Yang satu huruf jarnya terpisah, yang satu menempel. Akhirnya sama-sama kasrah.",
+          "arti": {"ayat": "35:17", "teks": "Dan yang demikian itu sekali-kali tidak sulit bagi Allah."}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [
+            {"lokasi": "23:12", "kata": ["وَلَقَدْ", "خَلَقْنَا", "ٱلْإِنسَـٰنَ", "مِن", "سُلَـٰلَةٍ", "مِّن", "طِينٍ"]}
+          ],
+          "petunjuk": "Ketuk isim yang jar karena huruf jar. Ada dua.",
+          "jawab": ["23:12:5", "23:12:7"],
+          "umpan": {
+            "23:12:1": "Kata ini berarti dan sungguh. Itu huruf.",
+            "23:12:2": "Kata ini berarti Kami telah menciptakan. Itu fi'il madhi.",
+            "23:12:3": "Kata ini berarti manusia. Akhirnya fathah, karena yang diciptakan.",
+            "23:12:4": "Kata ini berarti dari. Itu huruf jarnya, bukan majrurnya.",
+            "23:12:5": "Benar, majrur karena مِن. Artinya sari pati.",
+            "23:12:6": "Kata ini berarti dari. Itu huruf jarnya, bukan majrurnya.",
+            "23:12:7": "Benar, majrur karena مِّن. Artinya tanah."
+          },
+          "alasan": "Ada dua kata dari, jadi ada dua majrur. Masing-masing tepat sesudahnya.",
+          "arti": {
+            "ayat": "23:12",
+            "teks": "Dan sesungguhnya, Kami telah menciptakan manusia dari suatu sari pati (berasal) dari tanah."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "97:5", "kata": ["سَلَـٰمٌ", "هِىَ", "حَتَّىٰ", "مَطْلَعِ", "ٱلْفَجْرِ"]},
+        {"lokasi": "101:5", "kata": ["وَتَكُونُ", "ٱلْجِبَالُ", "كَٱلْعِهْنِ", "ٱلْمَنفُوشِ"]},
+        {"lokasi": "95:1:1-1", "kata": ["وَٱلتِّينِ"]},
+        {"lokasi": "105:4", "kata": ["تَرْمِيهِم", "بِحِجَارَةٍ", "مِّن", "سِجِّيلٍ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "97:5:3",
+          "pilihan": ["ila", "hatta", "min", "fi"],
+          "jawab": 1,
+          "alasan": "Malam itu sejahtera, berakhir saat fajar terbit. Ini huruf jar."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "101:5:3",
+          "pilihan": [
+            {"teks": "seperti kupu-kupu", "dari": ["ka", "farasy"]},
+            {"teks": "seperti api", "dari": ["ka", "nar"]},
+            {"teks": "seperti bulu", "dari": ["ka", "ihn"], "kutipan": "seperti bulu"},
+            {"teks": "seperti batu", "dari": ["ka", "hijarah"]}
+          ],
+          "jawab": 2,
+          "alasan": "Huruf كَ di depannya berarti seperti. Gunung-gunung menjadi ringan."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "95:1:1",
+          "pilihan": [
+            {"teks": "Demi masa", "dari": ["ashr"]},
+            {"teks": "Demi (buah) tin", "dari": ["tin"], "kutipan": "Demi (buah) tin"},
+            {"teks": "Demi langit", "dari": ["sama"]},
+            {"teks": "Demi fajar", "dari": ["falaq"]}
+          ],
+          "jawab": 1,
+          "alasan": "Wawu di depannya untuk bersumpah, artinya demi."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "105:4:4",
+          "pilihan": ["sijjil", "nar", "sama", "jibal"],
+          "jawab": 0,
+          "alasan": "Asal batunya. Sesudah kata dari, akhirnya kasrah tanwin."
+        }
+      ]
+    }
+  ]
+}
