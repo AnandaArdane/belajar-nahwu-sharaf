@@ -61,6 +61,46 @@
     ]},
     {"id": "syahr", "ar": "شَهْر", "pelajaran": "5.6", "arti": [
       {"arti": "bulan", "lokasi": "97:3:6", "kutipan": "lebih baik dari seribu bulan"}
+    ]},
+    {"id": "syafatayn", "ar": "شَفَتَيْن", "pelajaran": "5.7", "arti": [
+      {"arti": "dua buah bibir", "lokasi": "90:9:2", "kutipan": "dua buah bibir"}
+    ]},
+    {"id": "sahun", "ar": "سَاهُون", "pelajaran": "5.7", "arti": [
+      {"arti": "orang-orang yang lalai", "lokasi": "107:5:5", "kutipan": "orang-orang yang lalai dari salatnya"}
+    ]},
+    {"id": "muttaqin", "ar": "مُتَّقِين", "pelajaran": "5.7", "arti": [
+      {"arti": "orang-orang yang bertakwa", "lokasi": "78:31:2", "kutipan": "orang-orang yang bertakwa mendapat kemenangan"}
+    ]},
+    {"id": "awwalin", "ar": "أَوَّلِين", "pelajaran": "5.7", "arti": [
+      {"arti": "orang-orang yang dahulu", "lokasi": "77:16:3", "kutipan": "membinasakan orang-orang yang dahulu"}
+    ]},
+    {"id": "uqad", "ar": "عُقَد", "pelajaran": "5.8", "arti": [
+      {"arti": "buhul-buhul", "lokasi": "113:4:5", "kutipan": "pada buhul-buhul"}
+    ]},
+    {"id": "mushirat", "ar": "مُعْصِرَٰت", "pelajaran": "5.8", "arti": [
+      {"arti": "awan", "lokasi": "78:14:3", "kutipan": "dari awan air yang banyak tercurah"}
+    ]},
+    {"id": "ayat", "ar": "ءَايَـٰت", "pelajaran": "5.8", "arti": [
+      {"arti": "ayat-ayat", "lokasi": "83:13:4", "kutipan": "ayat-ayat Kami"}
+    ]},
+    {"id": "zhulumat", "ar": "ظُلُمَـٰت", "pelajaran": "5.8", "arti": [
+      {"arti": "kegelapan", "lokasi": "57:9:10", "kutipan": "dari kegelapan kepada cahaya"}
+    ]},
+    {"id": "ab", "ar": "أَب", "pelajaran": "5.9", "arti": [
+      {"arti": "ayah", "lokasi": "12:16:2", "kutipan": "kepada ayah mereka"},
+      {"arti": "bapak", "lokasi": "80:35:2", "kutipan": "ibu dan bapaknya"}
+    ]},
+    {"id": "akh", "ar": "أَخ", "pelajaran": "5.9", "arti": [
+      {"arti": "saudara", "lokasi": "80:34:5", "kutipan": "lari dari saudaranya"}
+    ]},
+    {"id": "dzu", "ar": "ذُو", "pelajaran": "5.9", "arti": [
+      {"arti": "yang mempunyai", "lokasi": "85:15:1", "kutipan": "yang mempunyai arasy"}
+    ]},
+    {"id": "arsy", "ar": "عَرْش", "pelajaran": "5.9", "arti": [
+      {"arti": "arasy", "lokasi": "85:15:2", "kutipan": "yang mempunyai arasy"}
+    ]},
+    {"id": "quwwah", "ar": "قُوَّة", "pelajaran": "5.9", "arti": [
+      {"arti": "kekuatan", "lokasi": "81:20:2", "kutipan": "yang mempunyai kekuatan"}
     ]}
   ]
 }

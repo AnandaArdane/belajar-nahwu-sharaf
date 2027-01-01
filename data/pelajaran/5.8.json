@@ -1,0 +1,476 @@
+{
+  "format": 1,
+  "id": "5.8",
+  "judul": "Tanda jamak muannats salim",
+  "pendek": "Jamak muannats salim",
+  "gambaran": "Bentuk banyak dengan akhiran -at cuma punya dua bunyi akhir. Bunyi i dipakai untuk jar dan juga nashab.",
+  "poin": ["Rafa' dan jar seperti biasa", "Nashab dengan kasrah", "Cara membedakan nashab dan jar"],
+  "warna": "netral",
+  "kata": {"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ", "bagian": ["ٱلصَّـٰلِحَـٰ", "تِ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Muannats salim",
+          "kata": {"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ", "bagian": ["ٱلصَّـٰلِحَـٰ", "تِ"], "tandai": [1]},
+          "arti": "Kasrah dipakai untuk jar dan juga nashab.",
+          "isi": "Kata ini artinya kebaikan-kebaikan. Kata ini {nashab|nashab}, tetapi tandanya {kasrah|kasrah}."
+        }
+      ],
+      "catatan": "Karena bunyinya bisa mengecoh. Akhirnya i, padahal belum tentu {jar|jar}."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Dua bunyi, tiga keadaan",
+          "baris": [
+            {
+              "teks": "Rafa': dhammah",
+              "ket": "Surga-surga",
+              "kata": {"lokasi": "98:8:4", "teks": "جَنَّـٰتُ", "bagian": ["جَنَّـٰ", "تُ"], "tandai": [1]}
+            },
+            {
+              "teks": "Jar: kasrah",
+              "ket": "Wanita-wanita yang meniup",
+              "kata": {"lokasi": "113:4:3", "teks": "ٱلنَّفَّـٰثَـٰتِ", "bagian": ["ٱلنَّفَّـٰثَـٰ", "تِ"], "tandai": [1]}
+            },
+            {
+              "teks": "Nashab: kasrah juga",
+              "ket": "Kebaikan, yang dikerjakan",
+              "kata": {"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ", "bagian": ["ٱلصَّـٰلِحَـٰ", "تِ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "jamak ini tidak pernah berakhir {fathah|fathah}."
+    },
+    "dalam": {
+      "judul": "Bagaimana membedakannya?",
+      "isi": "Lihat kata di depannya.",
+      "baris": [
+        {
+          "teks": "Ada fi'il yang mengenainya",
+          "ket": "Nashab. Mengerjakan apa?",
+          "kata": {"lokasi": "103:3:4-5", "teks": "وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ", "bagian": ["وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰ", "تِ"], "tandai": [1]}
+        },
+        {
+          "teks": "Ada mudhaf di depannya",
+          "ket": "Jar. Kejahatan siapa?",
+          "kata": {"lokasi": "113:4:2-3", "teks": "شَرِّ ٱلنَّفَّـٰثَـٰتِ", "bagian": ["شَرِّ ٱلنَّفَّـٰثَـٰ", "تِ"], "tandai": [1]}
+        },
+        {
+          "teks": "Ada huruf jar di depannya",
+          "ket": "Jar. Di dalam surga",
+          "kata": {"lokasi": "74:40:1-2", "teks": "فِى جَنَّـٰتٍ", "bagian": ["فِى جَنَّـٰ", "تٍ"], "tandai": [1]}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab tanda i'rab. Syarah al-Makudi"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Kebanyakan kata punya tiga seragam. Jamak perempuan cuma punya dua: satu untuk {rafa|rafa'}, satu lagi dipakai bergantian untuk {nashab|nashab} dan {jar|jar}.",
+          "Jadi kalau ujungnya berbunyi i, jangan buru-buru bilang {jar|jar}. Lihat dulu sedang “acara” apa."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Jamak yang cuma punya dua bunyi",
+        "isi": [
+          "Jamak {muannats|muannats} salim adalah bentuk banyak dengan akhiran -at. Kata biasa punya tiga bunyi akhir: u, a, dan i. Jamak ini cuma punya dua: u dan i.",
+          "Saat {rafa|rafa'} ia memakai {dhammah|dhammah} seperti biasa. Saat {jar|jar} ia memakai {kasrah|kasrah} seperti biasa. Saat {nashab|nashab}, mestinya {fathah|fathah}, tetapi ia tetap memakai kasrah."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Dua seragam saja",
+        "isi": "Contohnya “perempuan-perempuan beriman”. Lihat baris {jar|jar} dan {nashab|nashab}: tulisannya sama persis.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Rafa'",
+                "arti": "Dhammah, seperti biasa",
+                "kata": {"bentuk": "مُؤْمِنَاتٌ", "bagian": ["مُؤْمِنَا", "تٌ"], "tandai": [1]},
+                "baca": "mu'minaatun"
+              },
+              {
+                "nama": "Jar",
+                "arti": "Kasrah, seperti biasa",
+                "kata": {"bentuk": "مُؤْمِنَاتٍ", "bagian": ["مُؤْمِنَا", "تٍ"], "tandai": [1]},
+                "baca": "mu'minaatin"
+              },
+              {
+                "nama": "Nashab",
+                "arti": "Kasrah juga, bukan fathah",
+                "kata": {"bentuk": "مُؤْمِنَاتٍ", "bagian": ["مُؤْمِنَا", "تٍ"], "tandai": [1]},
+                "baca": "mu'minaatin"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara memutuskan",
+        "isi": "Lihat kata di depannya.",
+        "baris": [
+          {
+            "teks": "Cari fi'ilnya",
+            "ket": "Mereka mengerjakan",
+            "kata": [{"lokasi": "103:3:4", "teks": "وَعَمِلُوا۟"}]
+          },
+          {
+            "teks": "Mengerjakan apa?",
+            "ket": "Kebaikan. Jadi yang dikenai",
+            "kata": [{"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ"}]
+          },
+          {
+            "teks": "Berarti nashab",
+            "ket": "Walaupun bunyinya i",
+            "kata": [
+              {"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ", "bagian": ["ٱلصَّـٰلِحَـٰ", "تِ"], "tandai": [1]}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Falaq ayat 4",
+        "isi": "Yang ini bunyinya juga i, tetapi sebabnya lain.",
+        "ayat": {"lokasi": "113:4:1-3", "teks": "وَمِن شَرِّ ٱلنَّفَّـٰثَـٰتِ"},
+        "baris": [
+          {"arti": "dan dari", "baca": "wa min", "kata": {"lokasi": "113:4:1", "teks": "وَمِن"}},
+          {"arti": "kejahatan", "baca": "syarri", "kata": {"lokasi": "113:4:2", "teks": "شَرِّ"}},
+          {
+            "arti": "wanita-wanita yang meniup",
+            "baca": "an-naffaatsaati",
+            "kata": {"lokasi": "113:4:3", "teks": "ٱلنَّفَّـٰثَـٰتِ", "bagian": ["ٱلنَّفَّـٰثَـٰ", "تِ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Kejahatan siapa? Wanita-wanita peniup. Jadi kata ini {mudhafilaih|mudhaf ilaih}, dan i'rabnya {jar|jar}."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Semua kata berakhiran -at ikut aturan ini",
+            "benar": "Cuma jamak {muannats|muannats} salim. أَصْوَات, suara-suara, adalah {jamaktaksir|jamak taksir}, jadi nashabnya tetap {fathah|fathah}."
+          },
+          {
+            "salah": "{kasrah|Kasrah} selalu berarti {jar|jar}",
+            "benar": "Untuk jamak ini, {kasrah|kasrah} juga tanda {nashab|nashab}."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari alasannya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu yang akhirnya berkasrah.",
+          "ajak": "Lihat harakat huruf terakhir.",
+          "ubin": [
+            {"kata": {"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ"}},
+            {"kata": {"lokasi": "98:8:4", "teks": "جَنَّـٰتُ"}},
+            {"kata": {"lokasi": "113:4:3", "teks": "ٱلنَّفَّـٰثَـٰتِ"}},
+            {"kata": {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ"}}
+          ],
+          "benar": [0, 2],
+          "salah": "Belum. Cari yang akhirnya berbunyi i.",
+          "nama": "Berkasrah",
+          "isi": "Benar. Untuk tahu nashab atau jar, lihat kata di depannya."
+        },
+        {
+          "minta": "Mana yang kasrahnya tanda nashab?",
+          "ajak": "Lihat kata di depannya.",
+          "ubin": [
+            {"kata": {"lokasi": "113:4:2-3", "teks": "شَرِّ ٱلنَّفَّـٰثَـٰتِ"}},
+            {"kata": {"lokasi": "103:3:4-5", "teks": "وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ"}},
+            {"kata": {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ"}},
+            {"kata": {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Cari yang dikenai perbuatan.",
+          "nama": "Nashab",
+          "kata": {"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ"},
+          "isi": "Benar. Kebaikan adalah yang dikerjakan, jadi nashab."
+        },
+        {
+          "minta": "خَلَقَ ٱللَّهُ ٱلسَّمَـٰوَٰتِ, Allah menciptakan langit. Apa i'rabnya?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "jar"}, {"teks": "nashab"}, {"teks": "rafa'"}],
+          "benar": [1],
+          "salah": "Belum. Langit itu yang diciptakan.",
+          "nama": "Nashab",
+          "kata": {"lokasi": "29:44:3", "teks": "ٱلسَّمَـٰوَٰتِ", "bagian": ["ٱلسَّمَـٰوَٰ", "تِ"], "tandai": [1]},
+          "isi": "Benar. Langit yang diciptakan, jadi nashab dengan kasrah."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Rafa' dan jar seperti biasa",
+      "isi": "Jamak {muannats|muannats} salim berakhiran -at. Saat {rafa|rafa'} akhirnya {dhammah|dhammah}, dan saat {jar|jar} akhirnya {kasrah|kasrah}. Sama seperti {isim|isim} lain.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "rafa'",
+            "kata": {"lokasi": "98:8:4", "teks": "جَنَّـٰتُ", "bagian": ["جَنَّـٰ", "تُ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "jar",
+            "kata": {"lokasi": "56:12:2", "teks": "جَنَّـٰتِ", "bagian": ["جَنَّـٰ", "تِ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Nashabnya juga kasrah",
+      "isi": "Mengerjakan apa? Kebaikan. Jadi kata kebaikan {nashab|nashab}, tetapi akhirnya {kasrah|kasrah}. Jamak ini tidak pernah berakhir {fathah|fathah}.",
+      "visual": {
+        "jenis": "kata",
+        "kata": {"lokasi": "103:3:4-5", "teks": "وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ", "bagian": ["وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰ", "تِ"], "tandai": [1], "dari": []}
+      }
+    },
+    {
+      "judul": "Buktinya ada di sebelahnya",
+      "isi": "Allah menciptakan langit dan bumi. Dua-duanya diciptakan, jadi sama-sama {nashab|nashab}. Bumi berakhir {fathah|fathah}, langit berakhir {kasrah|kasrah}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "langit",
+            "kata": {"lokasi": "29:44:3", "teks": "ٱلسَّمَـٰوَٰتِ", "bagian": ["ٱلسَّمَـٰوَٰ", "تِ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "dan bumi",
+            "kata": {"lokasi": "29:44:4", "teks": "وَٱلْأَرْضَ", "bagian": ["وَٱلْأَرْ", "ضَ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana kasrah tanda nashab?",
+    "syarat": "nashab=kasrah",
+    "benar": "Di {kunci}, kasrahnya tanda nashab.",
+    "salah": "Di {pilihan}, kasrahnya tanda jar.",
+    "lulus": "Kamu sudah bisa membedakan kasrahnya. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "113:4:2-3", "teks": "شَرِّ ٱلنَّفَّـٰثَـٰتِ", "alasan": "Mudhaf di depannya, jadi jar."},
+          {"lokasi": "3:113:8-9", "teks": "يَتْلُونَ ءَايَـٰتِ"},
+          {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ", "alasan": "Ada huruf jar, jadi jar."},
+          {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ", "alasan": "Mudhaf di depannya, jadi jar."}
+        ],
+        "jawab": 1,
+        "alasan": "Ayat-ayat itulah yang dibaca."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "78:37:1-2", "teks": "رَّبِّ ٱلسَّمَـٰوَٰتِ", "alasan": "Mudhaf di depannya, jadi jar."},
+          {"lokasi": "59:1:4-5", "teks": "فِى ٱلسَّمَـٰوَٰتِ", "alasan": "Ada huruf jar, jadi jar."},
+          {"lokasi": "74:40:1-2", "teks": "فِى جَنَّـٰتٍ", "alasan": "Ada huruf jar, jadi jar."},
+          {"lokasi": "6:141:3-4", "teks": "أَنشَأَ جَنَّـٰتٍ"}
+        ],
+        "jawab": 3,
+        "alasan": "Kebun-kebun itulah yang ditumbuhkan."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "57:9:9-10", "teks": "مِّنَ ٱلظُّلُمَـٰتِ", "alasan": "Ada huruf jar, jadi jar."},
+          {"lokasi": "106:4:3-4", "teks": "مِّن جُوعٍ", "alasan": "Ada huruf jar, jadi jar."},
+          {"lokasi": "40:9:4-5", "teks": "تَقِ ٱلسَّيِّـَٔاتِ"},
+          {"lokasi": "56:12:1-2", "teks": "فِى جَنَّـٰتِ", "alasan": "Ada huruf jar, jadi jar."}
+        ],
+        "jawab": 2,
+        "alasan": "Kejahatan itulah yang dijauhkan."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "24:46:2-3", "teks": "أَنزَلْنَآ ءَايَـٰتٍ"},
+          {"lokasi": "53:18:3-4", "teks": "مِنْ ءَايَـٰتِ", "alasan": "Ada huruf jar, jadi jar."},
+          {"lokasi": "47:15:30-31", "teks": "كُلِّ ٱلثَّمَرَٰتِ", "alasan": "Mudhaf di depannya, jadi jar."},
+          {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ", "alasan": "Mudhaf di depannya, jadi jar."}
+        ],
+        "jawab": 0,
+        "alasan": "Ayat-ayat itulah yang diturunkan."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "67:3:3-4", "teks": "سَبْعَ سَمَـٰوَٰتٍ", "alasan": "Mudhaf di depannya, jadi jar."},
+          {"lokasi": "7:62:1-2", "teks": "أُبَلِّغُكُمْ رِسَـٰلَـٰتِ"},
+          {"lokasi": "49:4:5-6", "teks": "وَرَآءِ ٱلْحُجُرَٰتِ", "alasan": "Mudhaf di depannya, jadi jar."},
+          {"lokasi": "53:18:3-4", "teks": "مِنْ ءَايَـٰتِ", "alasan": "Ada huruf jar, jadi jar."}
+        ],
+        "jawab": 1,
+        "alasan": "Pesan-pesan itulah yang disampaikan."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Satu kasrah, dua tugas",
+    "baris": [
+      {
+        "kata": {"lokasi": "98:8:4", "teks": "جَنَّـٰتُ", "bagian": ["جَنَّـٰ", "تُ"], "tandai": [1], "dari": []},
+        "teks": "Rafa': dhammah"
+      },
+      {
+        "kata": {"lokasi": "56:12:2", "teks": "جَنَّـٰتِ", "bagian": ["جَنَّـٰ", "تِ"], "tandai": [1], "dari": []},
+        "teks": "Jar: kasrah"
+      },
+      {
+        "kata": {"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ", "bagian": ["ٱلصَّـٰلِحَـٰ", "تِ"], "tandai": [1], "dari": []},
+        "teks": "Nashab: kasrah juga"
+      }
+    ],
+    "isi": "Kalau jamak -at berakhir {kasrah|kasrah}, lihat kata di depannya. {hurufjar|Huruf jar} atau {mudhaf|mudhaf} berarti {jar|jar}. Dikenai perbuatan berarti {nashab|nashab}.",
+    "selain": {
+      "kata": {"lokasi": "49:2:6", "teks": "أَصْوَٰتَكُمْ"},
+      "teks": "Jamak taksir, suara kamu. Nashabnya fathah."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["uqad", "mushirat", "ayat", "zhulumat", "shalihat"],
+          "kata": ["zhulumat", "shalihat", "uqad", "ayat", "mushirat"],
+          "ingat": {
+            "uqad": "Ada di al-Falaq ayat 4, ikatan tali yang ditiup.",
+            "mushirat": "Ada di an-Naba' ayat 14, tempat air tercurah.",
+            "ayat": "Ada di al-Mutaffifin ayat 13, yang dibacakan.",
+            "zhulumat": "Ada di al-Hadid ayat 9, lawannya cahaya.",
+            "shalihat": "Ada di al-'Ashr ayat 3, yang dikerjakan orang beriman."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru jamak muannats salim",
+      "syarat": ["isim=muannats-salim"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [
+            {"lokasi": "29:44:1-5", "kata": ["خَلَقَ", "ٱللَّهُ", "ٱلسَّمَـٰوَٰتِ", "وَٱلْأَرْضَ", "بِٱلْحَقِّ ۚ"]}
+          ],
+          "petunjuk": "Ketuk jamak muannats salim. Ada satu.",
+          "jawab": ["29:44:3"],
+          "umpan": {
+            "29:44:1": "Artinya menciptakan. Itu fi'il madhi.",
+            "29:44:2": "Artinya Allah. Akhirnya dhammah, karena Allah yang menciptakan.",
+            "29:44:3": "Benar, artinya langit. Kasrahnya tanda nashab.",
+            "29:44:4": "Artinya dan bumi. Ini bukan jamak -at. Nashabnya fathah.",
+            "29:44:5": "Artinya dengan hak. Akhirnya kasrah karena huruf بِ."
+          },
+          "alasan": "Langit dan bumi sama-sama diciptakan. Langit nashab dengan kasrah, bumi nashab dengan fathah."
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "113:4", "kata": ["وَمِن", "شَرِّ", "ٱلنَّفَّـٰثَـٰتِ", "فِى", "ٱلْعُقَدِ"]}],
+          "petunjuk": "Ketuk jamak muannats salim. Ada satu.",
+          "jawab": ["113:4:3"],
+          "umpan": {
+            "113:4:1": "Artinya dan dari. Itu huruf.",
+            "113:4:2": "Artinya kejahatan. Ini isim untuk satu.",
+            "113:4:3": "Benar, wanita-wanita yang meniup. Kasrahnya tanda jar.",
+            "113:4:4": "Artinya pada. Itu huruf jar.",
+            "113:4:5": "Artinya buhul-buhul. Ini jamak taksir."
+          },
+          "alasan": "Kejahatan siapa? Wanita-wanita itu. Jadi mudhaf ilaih, dan kasrahnya tanda jar.",
+          "arti": {
+            "ayat": "113:4",
+            "teks": "dan dari kejahatan wanita-wanita tukang sihir yang mengembus pada buhul-buhul,"
+          }
+        },
+        {
+          "id": "buru-3",
+          "ayat": [
+            {"lokasi": "83:13", "kata": ["إِذَا", "تُتْلَىٰ", "عَلَيْهِ", "ءَايَـٰتُنَا", "قَالَ", "أَسَـٰطِيرُ", "ٱلْأَوَّلِينَ"]}
+          ],
+          "petunjuk": "Ketuk jamak muannats salim. Ada satu.",
+          "jawab": ["83:13:4"],
+          "umpan": {
+            "83:13:1": "Artinya apabila.",
+            "83:13:2": "Artinya dibacakan. Itu fi'il mudhari'.",
+            "83:13:3": "Artinya kepadanya. Itu huruf dan kata ganti.",
+            "83:13:4": "Benar, artinya ayat-ayat Kami. Dhammahnya tanda rafa'.",
+            "83:13:5": "Artinya berkata. Itu fi'il madhi.",
+            "83:13:6": "Artinya dongengan. Ini jamak taksir.",
+            "83:13:7": "Artinya orang-orang yang dahulu. Ini jamak mudzakkar salim."
+          },
+          "alasan": "Harakat akhirnya ada sebelum kata ganti Kami. Dhammah berarti rafa', seperti biasa.",
+          "arti": {
+            "ayat": "83:13",
+            "teks": "yang apabila dibacakan kepadanya ayat-ayat Kami, ia berkata, \"Itu adalah dongengan orang-orang yang dahulu\","
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "113:4", "kata": ["وَمِن", "شَرِّ", "ٱلنَّفَّـٰثَـٰتِ", "فِى", "ٱلْعُقَدِ"]},
+        {"lokasi": "78:14", "kata": ["وَأَنزَلْنَا", "مِنَ", "ٱلْمُعْصِرَٰتِ", "مَآءً", "ثَجَّاجًا"]},
+        {"lokasi": "83:13", "kata": ["إِذَا", "تُتْلَىٰ", "عَلَيْهِ", "ءَايَـٰتُنَا", "قَالَ", "أَسَـٰطِيرُ", "ٱلْأَوَّلِينَ"]},
+        {"lokasi": "103:3:1-5", "kata": ["إِلَّا", "ٱلَّذِينَ", "ءَامَنُوا۟", "وَعَمِلُوا۟", "ٱلصَّـٰلِحَـٰتِ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "113:4:5",
+          "pilihan": ["uqad", "zhulumat", "ayat", "mushirat"],
+          "jawab": 0,
+          "alasan": "Yang ditiup adalah ikatan tali."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "78:14:3",
+          "pilihan": ["sama", "mushirat", "jibal", "zhulumat"],
+          "jawab": 1,
+          "alasan": "Dari sanalah air tercurah. Kasrahnya tanda jar, karena kata dari."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "83:13:4",
+          "pilihan": [
+            {"teks": "kegelapan Kami", "dari": ["zhulumat"]},
+            {"teks": "surga Kami", "dari": ["jannah"]},
+            {"teks": "kitab Kami", "dari": ["kitab"]},
+            {"teks": "ayat-ayat Kami", "dari": ["ayat"], "kutipan": "ayat-ayat Kami"}
+          ],
+          "jawab": 3,
+          "alasan": "Itulah yang dibacakan kepadanya."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "103:3:5",
+          "pilihan": ["zhulumat", "ayat", "shalihat", "ilm"],
+          "jawab": 2,
+          "alasan": "Itulah yang dikerjakan, jadi nashab. Tandanya kasrah."
+        }
+      ]
+    }
+  ]
+}
