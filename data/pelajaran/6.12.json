@@ -1,0 +1,464 @@
+{
+  "format": 1,
+  "id": "6.12",
+  "judul": "'Athaf",
+  "gambaran": "Kata sesudah “dan” ikut i'rab kata yang disambungnya. Jadi kalau tahu satu, kamu tahu dua-duanya.",
+  "poin": ["Kata yang ikut: ma'thuf", "Cara mencari yang diikuti", "Wawu yang bukan 'athaf"],
+  "warna": "netral",
+  "kata": {"lokasi": "110:1:3-5", "teks": "نَصْرُ ٱللَّهِ وَٱلْفَتْحُ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Ma'thuf",
+          "kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ"},
+          "arti": "Kata sesudah huruf 'athaf. Akhirnya ikut kata yang disambung.",
+          "isi": "Artinya kemenangan. Ia {rafa|rafa'}, karena disambung dengan “pertolongan” yang rafa'."
+        }
+      ],
+      "catatan": "Karena tanpa mencari {amil|'amil} baru, kamu langsung tahu i'rabnya: sama dengan temannya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Ciri ma'thuf",
+          "baris": [
+            {
+              "teks": "Ada huruf 'athaf",
+              "ket": "Dan",
+              "kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ", "bagian": ["وَ", "ٱلْفَتْحُ"], "tandai": [0]}
+            },
+            {
+              "teks": "I'rabnya ikut yang disambung",
+              "ket": "Sama-sama jar",
+              "kata": {"lokasi": "106:2:3-4", "teks": "ٱلشِّتَآءِ وَٱلصَّيْفِ"}
+            }
+          ]
+        }
+      ],
+      "awas": "Teman yang diikuti belum tentu kata tepat di depannya. وَٱلْفَتْحُ ikut نَصْرُ, bukan ٱللَّهِ."
+    },
+    "dalam": {
+      "judul": "Huruf 'athaf",
+      "isi": "al-Ajurrumiyyah menyebut sepuluh. Ini yang paling sering.",
+      "baris": [
+        {"teks": "Dan, lalu, kemudian", "ket": "Pelajaran 4.3", "kata": {"lokasi": "95:5:1", "teks": "ثُمَّ"}},
+        {
+          "teks": "Atau",
+          "ket": "Untuk pilihan, atau untuk pertanyaan",
+          "kata": {"lokasi": "2:19:1", "teks": "أَوْ"}
+        },
+        {
+          "teks": "Bahkan, atau tetapi",
+          "ket": "Meralat yang sebelumnya",
+          "kata": {"lokasi": "2:100:7", "teks": "بَلْ"}
+        },
+        {
+          "teks": "Wawu yang bukan 'athaf",
+          "ket": "Artinya demi",
+          "kata": {"lokasi": "95:1:1", "teks": "وَٱلتِّينِ", "bagian": ["وَ", "ٱلتِّينِ"], "tandai": [0]}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab 'athaf. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Dua orang berboncengan naik satu motor. Ke mana pun yang depan pergi, yang belakang ikut. Huruf {athaf|'athaf} adalah boncengannya.",
+          "Kalau kata pertama {rafa|rafa'}, kata kedua rafa'. Kalau {jar|jar}, ikut jar."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kenapa kata kedua ikut?",
+        "isi": [
+          "Huruf {athaf|'athaf} seperti “dan” menyambung dua kata yang tugasnya sama. Di “Ali dan Umar makan”, dua-duanya pelaku.",
+          "Karena tugasnya sama, i'rabnya juga sama. Kata sesudah “dan” disebut {mathuf|ma'thuf}. Kata yang diikutinya ada di depan huruf {athaf|'athaf}.",
+          "Jadi kalau kamu sudah tahu {irab|i'rab} kata pertama, kamu sudah tahu i'rab kata kedua."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Ikut ke mana pun",
+        "isi": "Cari wawu di tengah, lalu bandingkan kata di kanan dan kirinya. Umar tidak bertanwin karena {ghairumunsharif|ghairu munsharif}.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Rafa'",
+                "arti": "Ali dan Umar makan",
+                "kata": {"bentuk": "أَكَلَ عَلِيٌّ وَعُمَرُ", "bagian": ["أَكَلَ عَلِيٌّ وَعُمَ", "رُ"], "tandai": [1]},
+                "baca": "akala 'aliyyun wa 'umaru"
+              },
+              {
+                "nama": "Nashab",
+                "arti": "Aku menolong Ali dan Umar",
+                "kata": {"bentuk": "نَصَرْتُ عَلِيًّا وَعُمَرَ", "bagian": ["نَصَرْتُ عَلِيًّا وَعُمَ", "رَ"], "tandai": [1]},
+                "baca": "nashartu 'aliyyan wa 'umara"
+              },
+              {
+                "nama": "Jar",
+                "arti": "Demi buah tin dan zaitun",
+                "kata": {"lokasi": "95:1:1-2", "teks": "وَٱلتِّينِ وَٱلزَّيْتُونِ", "bagian": ["وَٱلتِّينِ وَٱلزَّيْتُو", "نِ"], "tandai": [1]},
+                "baca": "wat-tiini waz-zaituuni"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara mencari temannya",
+        "isi": "Cocokkan arti, lalu cocokkan akhirnya.",
+        "baris": [
+          {
+            "teks": "Apa yang disambung?",
+            "ket": "Kemenangan",
+            "kata": [{"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ"}]
+          },
+          {
+            "teks": "Siapa yang sejajar artinya?",
+            "ket": "Yang datang: pertolongan, dan kemenangan",
+            "kata": [{"lokasi": "110:1:3", "teks": "نَصْرُ"}]
+          },
+          {
+            "teks": "Cocokkan akhirnya",
+            "ket": "Sama-sama u",
+            "kata": [{"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ"}, {"lokasi": "110:1:3", "teks": "نَصْرُ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: potongan Quraisy ayat 2",
+        "isi": "Perjalanan apa saja?",
+        "ayat": {"lokasi": "106:2:2-4", "teks": "رِحْلَةَ ٱلشِّتَآءِ وَٱلصَّيْفِ"},
+        "baris": [
+          {"arti": "perjalanan", "baca": "rihlata", "kata": {"lokasi": "106:2:2", "teks": "رِحْلَةَ"}},
+          {
+            "arti": "musim dingin",
+            "baca": "asy-syitaa-i",
+            "kata": {"lokasi": "106:2:3", "teks": "ٱلشِّتَآءِ", "bagian": ["ٱلشِّتَآ", "ءِ"], "tandai": [1]}
+          },
+          {
+            "arti": "dan musim panas",
+            "baca": "wash-shaifi",
+            "kata": {"lokasi": "106:2:4", "teks": "وَٱلصَّيْفِ", "bagian": ["وَٱلصَّيْ", "فِ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Musim panas ikut {jar|jar}, karena disambung dengan musim dingin yang jar."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {"salah": "Yang diikuti selalu kata tepat di depannya", "benar": "Cari yang sejajar artinya."},
+          {
+            "salah": "Huruf {athaf|'athaf}-nya yang membuat {rafa|rafa'} atau {jar|jar}",
+            "benar": "Huruf {athaf|'athaf} cuma menyambung. I'rabnya ikut kata pertama."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari temannya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu ma'thuf.",
+          "ajak": "Cari wawu yang berarti “dan”.",
+          "ubin": [
+            {"kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ"}},
+            {"kata": {"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ"}},
+            {"kata": {"lokasi": "95:1:2", "teks": "وَٱلزَّيْتُونِ"}},
+            {"kata": {"lokasi": "95:1:1", "teks": "وَٱلتِّينِ"}},
+            {"kata": {"lokasi": "106:2:4", "teks": "وَٱلصَّيْفِ"}},
+            {"kata": {"lokasi": "110:1:4", "teks": "ٱللَّهِ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang disambung dengan “dan”, bukan “demi”.",
+          "nama": "Ma'thuf",
+          "isi": "Benar. Di depannya ada “dan”, dan akhirnya ikut kata yang disambung."
+        },
+        {
+          "minta": "Pada نَصْرُ ٱللَّهِ وَٱلْفَتْحُ, kemenangan ikut apa?",
+          "ajak": "Artinya: pertolongan Allah dan kemenangan.",
+          "ubin": [{"teks": "pertolongan"}, {"teks": "Allah"}],
+          "benar": [0],
+          "salah": "Belum. Cocokkan akhirnya. Kemenangan rafa', lafal Allah jar.",
+          "nama": "Pertolongan",
+          "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"},
+          "isi": "Benar. Dua-duanya rafa'. Yang datang adalah pertolongan dan kemenangan."
+        },
+        {
+          "minta": "“Aku menolong Ali dan Umar.” Kenapa “Umar” nashab?",
+          "ajak": "Ali itu yang ditolong.",
+          "ubin": [{"teks": "karena pelaku"}, {"teks": "karena ikut Ali"}, {"teks": "karena sesudah “dan”"}],
+          "benar": [1],
+          "salah": "Belum. Lihat kata sebelum “dan”.",
+          "nama": "Ikut temannya",
+          "kata": {"bentuk": "وَعُمَرَ", "bagian": ["وَعُمَ", "رَ"], "tandai": [1]},
+          "isi": "Benar. Ali nashab karena yang ditolong, dan Umar ikut."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Ikut i'rab temannya",
+      "isi": "Kata sesudah huruf {athaf|'athaf} disebut {mathuf|ma'thuf}. Kalau kata yang disambungnya {rafa|rafa'}, ia rafa'. Kalau {jar|jar}, ia ikut jar.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "sama-sama rafa'",
+            "kata": {"lokasi": "75:9:2-3", "teks": "ٱلشَّمْسُ وَٱلْقَمَرُ", "dari": []}
+          },
+          {
+            "label": "sama-sama jar",
+            "kata": {"lokasi": "106:2:3-4", "teks": "ٱلشِّتَآءِ وَٱلصَّيْفِ", "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Temannya belum tentu di depannya",
+      "isi": "Yang datang itu pertolongan dan kemenangan. Jadi kemenangan ikut pertolongan yang {rafa|rafa'}, bukan lafal Allah yang {jar|jar}.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "110:1:3-5", "teks": "نَصْرُ ٱللَّهِ وَٱلْفَتْحُ", "dari": []}}
+    },
+    {
+      "judul": "Wawu belum tentu 'athaf",
+      "isi": "Wawu juga bisa berarti demi, untuk bersumpah. Sesudahnya selalu {jar|jar}, dan tidak ikut siapa-siapa.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "demi masa",
+            "kata": {"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ", "bagian": ["وَ", "ٱلْعَصْرِ"], "tandai": [0], "dari": []}
+          },
+          {
+            "label": "dan zaitun",
+            "kata": {"lokasi": "95:1:2", "teks": "وَٱلزَّيْتُونِ", "bagian": ["وَ", "ٱلزَّيْتُونِ"], "tandai": [0], "dari": ["zaytun"]}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana ma'thuf dan temannya?",
+    "syarat": "susunan=athaf",
+    "benar": "Jawabannya {kunci}.",
+    "salah": "{pilihan} bukan ma'thuf dan temannya.",
+    "lulus": "Kamu sudah bisa menemukan ma'thuf dan temannya. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "97:3:1-2", "teks": "لَيْلَةُ ٱلْقَدْرِ", "alasan": "Ini idhafah: malam kemuliaan."},
+          {"lokasi": "106:2:3-4", "teks": "ٱلشِّتَآءِ وَٱلصَّيْفِ"},
+          {"lokasi": "104:2:2-3", "teks": "جَمَعَ مَالًا", "alasan": "Ini fi'il dan maf'ul bihnya."},
+          {"lokasi": "95:3:2-3", "teks": "ٱلْبَلَدِ ٱلْأَمِينِ", "alasan": "Ini man'ut dan na'at: kota yang aman."}
+        ],
+        "jawab": 1,
+        "alasan": "Musim dingin dan musim panas, sama-sama jar."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "110:1:4-5", "teks": "ٱللَّهِ وَٱلْفَتْحُ", "alasan": "Lafal Allah jar. Kemenangan ikut pertolongan."},
+          {"lokasi": "87:17:1-2", "teks": "وَٱلْـَٔاخِرَةُ خَيْرٌ", "alasan": "Ini mubtada dan khabar."},
+          {"lokasi": "97:4:2-3", "teks": "ٱلْمَلَـٰٓئِكَةُ وَٱلرُّوحُ"},
+          {"lokasi": "91:11:1-2", "teks": "كَذَّبَتْ ثَمُودُ", "alasan": "Ini fi'il dan fa'ilnya."}
+        ],
+        "jawab": 2,
+        "alasan": "Malaikat-malaikat dan Jibril, sama-sama rafa'."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "114:6:2-3", "teks": "ٱلْجِنَّةِ وَٱلنَّاسِ"},
+          {"lokasi": "114:2:1-2", "teks": "مَلِكِ ٱلنَّاسِ", "alasan": "Ini idhafah: raja manusia."},
+          {"lokasi": "112:1:2-3", "teks": "هُوَ ٱللَّهُ", "alasan": "Ini mubtada dan khabar."},
+          {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ", "alasan": "Ini huruf jar dan isimnya."}
+        ],
+        "jawab": 0,
+        "alasan": "Jin dan manusia, sama-sama jar."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "88:4:2-3", "teks": "نَارًا حَامِيَةً", "alasan": "Ini man'ut dan na'at: api yang sangat panas."},
+          {"lokasi": "73:13:3-4", "teks": "غُصَّةٍ وَعَذَابًا", "alasan": "Azab nashab, ikut “makanan”. Di depannya jar."},
+          {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ", "alasan": "Ini idhafah: pertolongan Allah."},
+          {"lokasi": "78:15:3-4", "teks": "حَبًّا وَنَبَاتًا"}
+        ],
+        "jawab": 3,
+        "alasan": "Biji-bijian dan tumbuh-tumbuhan, sama-sama nashab."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "89:22:1-2", "teks": "وَجَآءَ رَبُّكَ", "alasan": "Fi'il dan fa'ilnya."},
+          {"lokasi": "95:1:1-2", "teks": "وَٱلتِّينِ وَٱلزَّيْتُونِ"},
+          {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ", "alasan": "Man'ut dan na'at."},
+          {"lokasi": "99:1:2-3", "teks": "زُلْزِلَتِ ٱلْأَرْضُ", "alasan": "Bumi na'ibul fa'il."}
+        ],
+        "jawab": 1,
+        "alasan": "Wawu pertama artinya demi. Wawu kedua artinya dan, jadi zaitun ikut tin."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "'Athaf",
+    "baris": [
+      {"kata": {"lokasi": "75:9:2-3", "teks": "ٱلشَّمْسُ وَٱلْقَمَرُ", "dari": []}, "teks": "Ikut rafa'"},
+      {"kata": {"lokasi": "78:15:3-4", "teks": "حَبًّا وَنَبَاتًا", "dari": ["nabat"]}, "teks": "Ikut nashab"},
+      {"kata": {"lokasi": "106:2:3-4", "teks": "ٱلشِّتَآءِ وَٱلصَّيْفِ", "dari": []}, "teks": "Ikut jar"}
+    ],
+    "isi": "Cari kata yang sejajar artinya, lalu cocokkan akhirnya. Itulah kata yang diikuti {mathuf|ma'thuf}.",
+    "selain": {
+      "kata": {"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ"},
+      "teks": "Wawunya berarti demi, jadi bukan ma'thuf."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["ruh", "zaytun", "maghrib", "nabat", "fajr"],
+          "kata": ["maghrib", "ruh", "fajr", "zaytun", "nabat"],
+          "ingat": {
+            "ruh": "Ada di al-Qadr ayat 4, yang ikut turun.",
+            "zaytun": "Ada di at-Tin ayat 1, bersama buah tin.",
+            "maghrib": "Ada di asy-Syu'ara' ayat 28. Ingat kata magrib.",
+            "nabat": "Ada di an-Naba' ayat 15, yang tumbuh karena air hujan.",
+            "fajr": "Kata terakhir surah al-Qadr."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru ma'thuf",
+      "syarat": ["isim=mathuf"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "95:1", "kata": ["وَٱلتِّينِ", "وَٱلزَّيْتُونِ"]}],
+          "petunjuk": "Ketuk ma'thufnya. Ada satu.",
+          "jawab": ["95:1:2"],
+          "umpan": {
+            "95:1:1": "Artinya demi buah tin. Wawunya untuk bersumpah.",
+            "95:1:2": "Benar, artinya dan zaitun. Jar, ikut buah tin."
+          },
+          "alasan": "Dua-duanya berawalan wawu. Yang 'athaf cuma yang berarti “dan”.",
+          "arti": {"ayat": "95:1", "teks": "Demi (buah) tin dan (buah) zaitun,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "110:1", "kata": ["إِذَا", "جَآءَ", "نَصْرُ", "ٱللَّهِ", "وَٱلْفَتْحُ"]}],
+          "petunjuk": "Ketuk ma'thufnya. Ada satu.",
+          "jawab": ["110:1:5"],
+          "umpan": {
+            "110:1:1": "Artinya apabila. Itu keterangan waktu.",
+            "110:1:2": "Artinya datang. Itu fi'il.",
+            "110:1:3": "Artinya pertolongan. Itu fa'il, yang diikuti ma'thuf.",
+            "110:1:4": "Artinya Allah. Itu mudhaf ilaih, jar.",
+            "110:1:5": "Benar, artinya dan kemenangan. Rafa', ikut pertolongan."
+          },
+          "alasan": "Apa yang datang? Pertolongan Allah, dan kemenangan.",
+          "arti": {"ayat": "110:1", "teks": "Apabila telah datang pertolongan Allah dan kemenangan,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "106:2", "kata": ["إِۦلَـٰفِهِمْ", "رِحْلَةَ", "ٱلشِّتَآءِ", "وَٱلصَّيْفِ"]}],
+          "petunjuk": "Ketuk ma'thufnya. Ada satu.",
+          "jawab": ["106:2:4"],
+          "umpan": {
+            "106:2:1": "Artinya kebiasaan mereka. Itu isim dan kata ganti.",
+            "106:2:2": "Artinya bepergian. Yang disambung bukan ini, tetapi musimnya.",
+            "106:2:3": "Artinya musim dingin. Itu yang diikuti ma'thuf.",
+            "106:2:4": "Benar, artinya dan musim panas. Jar, ikut musim dingin."
+          },
+          "alasan": "Bepergian di musim apa saja? Musim dingin, dan musim panas.",
+          "arti": {"ayat": "106:2", "teks": "(yaitu) kebiasaan mereka bepergian pada musim dingin dan musim panas."}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "95:1", "kata": ["وَٱلتِّينِ", "وَٱلزَّيْتُونِ"]},
+        {"lokasi": "97:4:1-4", "kata": ["تَنَزَّلُ", "ٱلْمَلَـٰٓئِكَةُ", "وَٱلرُّوحُ", "فِيهَا"]},
+        {"lokasi": "26:28:2-4", "kata": ["رَبُّ", "ٱلْمَشْرِقِ", "وَٱلْمَغْرِبِ"]},
+        {"lokasi": "78:15", "kata": ["لِّنُخْرِجَ", "بِهِۦ", "حَبًّا", "وَنَبَاتًا"]},
+        {"lokasi": "97:5", "kata": ["سَلَـٰمٌ", "هِىَ", "حَتَّىٰ", "مَطْلَعِ", "ٱلْفَجْرِ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "95:1:2",
+          "pilihan": [
+            {"teks": "dan gunung-gunung", "dari": ["wa", "jibal"]},
+            {"teks": "dan pohon", "dari": ["wa", "syajarah"]},
+            {"teks": "dan buah zaitun", "dari": ["wa", "zaytun"], "kutipan": "dan (buah) zaitun"},
+            {"teks": "dan rumput-rumputan", "dari": ["wa", "mara"]}
+          ],
+          "jawab": 2,
+          "alasan": "Ma'thuf, ikut buah tin yang jar."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "97:4:3",
+          "pilihan": [
+            {"teks": "dan malaikat Jibril", "dari": ["wa", "ruh"], "kutipan": "dan malaikat Jibril"},
+            {"teks": "dan manusia", "dari": ["wa", "nas"]},
+            {"teks": "dan langit", "dari": ["wa", "sama"]},
+            {"teks": "dan kegelapan", "dari": ["wa", "zhulumat"]}
+          ],
+          "jawab": 0,
+          "alasan": "Ma'thuf, ikut malaikat-malaikat yang rafa'."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "26:28:4",
+          "pilihan": [
+            {"teks": "dan bumi", "dari": ["wa", "ard"]},
+            {"teks": "dan barat", "dari": ["wa", "maghrib"], "kutipan": "dan barat"},
+            {"teks": "dan rumah", "dari": ["wa", "bayt"]},
+            {"teks": "dan subuh", "dari": ["wa", "falaq"]}
+          ],
+          "jawab": 1,
+          "alasan": "Ma'thuf, ikut kata timur yang jar."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "78:15:4",
+          "pilihan": [
+            {"teks": "dan kayu bakar", "dari": ["wa", "hathab"]},
+            {"teks": "dan air", "dari": ["wa", "maa"]},
+            {"teks": "dan batu", "dari": ["wa", "hijarah"]},
+            {"teks": "dan tumbuh-tumbuhan", "dari": ["wa", "nabat"], "kutipan": "dan tumbuh-tumbuhan"}
+          ],
+          "jawab": 3,
+          "alasan": "Ma'thuf, ikut biji-bijian yang nashab."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "97:5:5",
+          "pilihan": ["laylah", "fajr", "yawm", "qiyamah"],
+          "jawab": 1,
+          "alasan": "Ini mudhaf ilaih: terbit fajar."
+        }
+      ]
+    }
+  ]
+}

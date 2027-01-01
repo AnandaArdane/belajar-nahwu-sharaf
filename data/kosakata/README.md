@@ -63,7 +63,7 @@ Arti yang diganti atau dirujuk ke ayat lain, karena terjemahan ayat contohnya be
 
 ## Kata Tahap 6
 
-`tahap-6.json` berisi kata di pelajaran 6.1 sampai 6.6 yang belum ada di tahap sebelumnya. ٱلْـَٔاخِرَة ditulis dengan ال, karena di al-Quran kata ini selalu ber-ال. وَيْل diartikan “kecelakaan” menurut terjemahannya, sedangkan pelajaran kadang memakai “celakalah”. يَمْنَعُ diartikan “enggan”, yaitu enggan memberi, menurut terjemahan 107:7.
+`tahap-6.json` berisi kata di pelajaran 6.1 sampai 6.12 yang belum ada di tahap sebelumnya. ٱلْـَٔاخِرَة ditulis dengan ال, karena di al-Quran kata ini selalu ber-ال. وَيْل diartikan “kecelakaan” menurut terjemahannya, sedangkan pelajaran kadang memakai “celakalah”. يَمْنَعُ diartikan “enggan”, yaitu enggan memberi, menurut terjemahan 107:7. رُوح diartikan “malaikat Jibril” menurut terjemahan 97:4.
 
 ## Memeriksa
 

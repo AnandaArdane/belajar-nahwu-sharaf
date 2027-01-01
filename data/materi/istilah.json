@@ -567,6 +567,15 @@
         {"kata": {"lokasi": "99:1:3", "teks": "ٱلْأَرْضُ"}, "label": "bumi, yang diguncangkan"}
       ]
     },
+    "mathuf": {
+      "nama": "Ma'thuf",
+      "pelajaran": "6.12",
+      "arti": "Kata sesudah huruf 'athaf. I'rabnya ikut kata yang disambung.",
+      "contoh": [
+        {"kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ"}, "label": "ikut “pertolongan”"},
+        {"kata": {"lokasi": "95:1:2", "teks": "وَٱلزَّيْتُونِ"}, "label": "ikut “buah tin”"}
+      ]
+    },
     "wazan": {"nama": "Wazan", "pelajaran": "8.1"},
     "mashdar": {"nama": "Mashdar", "pelajaran": "8.10"},
     "tamyiz": {"nama": "Tamyiz", "pelajaran": "10.4"},

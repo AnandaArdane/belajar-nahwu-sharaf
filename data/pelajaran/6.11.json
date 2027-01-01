@@ -1,0 +1,470 @@
+{
+  "format": 1,
+  "id": "6.11",
+  "judul": "Zhanna dan saudaranya",
+  "gambaran": "Ada fi'il yang membuat mubtada dan khabar sama-sama nashab, misalnya “mengira” dan “menjadikan”.",
+  "poin": ["Fi'il dengan dua maf'ul bih", "Cara memastikan asalnya", "Bedanya dengan na'at"],
+  "warna": "netral",
+  "kata": {"lokasi": "78:10:1-3", "teks": "وَجَعَلْنَا ٱلَّيْلَ لِبَاسًا"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "ظَنَّ",
+          "kata": {"lokasi": "18:36:2", "teks": "أَظُنُّ"},
+          "arti": "Fi'il yang membuat mubtada dan khabar dua-duanya nashab.",
+          "isi": "Kata ini artinya aku mengira. Mengira apa? Kiamat itu terjadi. Di ayat lengkapnya ada “tidak” di depannya."
+        }
+      ],
+      "catatan": "Karena kamu akan menemukan dua kata {nashab|nashab} berturut-turut, dan itu bukan benda dan sifatnya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Ciri kalimat dengan ظَنَّ",
+          "baris": [
+            {
+              "teks": "Yang pertama nashab",
+              "ket": "Hari kiamat. Asalnya mubtada",
+              "kata": {"lokasi": "18:36:3", "teks": "ٱلسَّاعَةَ", "bagian": ["ٱلسَّاعَ", "ةَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Yang kedua juga nashab",
+              "ket": "Terjadi. Asalnya khabar",
+              "kata": {"lokasi": "18:36:4", "teks": "قَآئِمَةً", "bagian": ["قَآئِمَ", "ةً"], "tandai": [1]}
+            },
+            {
+              "teks": "Sering tentang isi pikiran",
+              "ket": "Mengira, mengetahui, menganggap",
+              "kata": {"lokasi": "18:36:2", "teks": "أَظُنُّ"}
+            }
+          ]
+        }
+      ],
+      "awas": "جَعَلَ punya dua arti. Kalau “menjadikan”, yang dikenai dua. Kalau “menciptakan”, cukup satu."
+    },
+    "dalam": {
+      "judul": "Coba lepas fi'ilnya",
+      "isi": "Kalau sisanya masih menjadi kalimat, berarti asalnya {mubtada|mubtada} dan {khabar|khabar}.",
+      "baris": [
+        {
+          "teks": "Aku mengira kiamat itu terjadi",
+          "ket": "Sisanya: kiamat itu terjadi",
+          "kata": {"lokasi": "18:36:3-4", "teks": "ٱلسَّاعَةَ قَآئِمَةً"}
+        },
+        {
+          "teks": "Kami menjadikan malam pakaian",
+          "ket": "Sisanya: malam itu pakaian",
+          "kata": {"lokasi": "78:10:2-3", "teks": "ٱلَّيْلَ لِبَاسًا"}
+        },
+        {"teks": "Sekarang lengkap tiga", "ket": "كَانَ mengubah khabar, إِنَّ mubtada, ظَنَّ keduanya"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab 'awamil"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Tamu ketiga paling sibuk: ظَنَّ. Ia mengganggu dua-duanya, jadi {mubtada|mubtada} dan {khabar|khabar} sama-sama {nashab|nashab}.",
+          "Ini karena “mengira” selalu butuh dua hal: mengira siapa, dan mengira dia bagaimana."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa yang dilakukan ظَنَّ?",
+        "isi": [
+          "ظَنَّ adalah {fiil|fi'il}, artinya mengira. Ia punya pelaku sendiri, lalu butuh dua hal: siapa yang dikira, dan dikira bagaimana.",
+          "Dua hal itu asalnya {mubtada|mubtada} dan {khabar|khabar}. Karena sekarang dua-duanya dikenai perbuatan mengira, dua-duanya menjadi {nashab|nashab}."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Tiga tamu, tiga akibat",
+        "isi": "Kalimat asalnya “Ali sakit”. Tabel ini membandingkan ketiga tamunya. Hitung berapa kata yang menjadi {nashab|nashab} di setiap baris.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Dengan كَانَ",
+                "arti": "Yang belakang nashab",
+                "kata": {"bentuk": "كَانَ عَلِيٌّ مَرِيضًا"},
+                "baca": "kaana 'aliyyun mariidhan"
+              },
+              {
+                "nama": "Dengan إِنَّ",
+                "arti": "Yang depan nashab",
+                "kata": {"bentuk": "إِنَّ عَلِيًّا مَرِيضٌ"},
+                "baca": "inna 'aliyyan mariidhun"
+              },
+              {
+                "nama": "Dengan ظَنَّ",
+                "arti": "Dua-duanya nashab",
+                "kata": {"bentuk": "ظَنَنْتُ عَلِيًّا مَرِيضًا"},
+                "baca": "zhanantu 'aliyyan mariidhan"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara memastikan",
+        "isi": "Lepas fi'ilnya, lalu dengarkan.",
+        "baris": [
+          {
+            "teks": "“Kami menjadikan siang mencari nafkah”",
+            "ket": "Ada dua isim nashab",
+            "kata": [{"lokasi": "78:11", "teks": "وَجَعَلْنَا ٱلنَّهَارَ مَعَاشًا"}]
+          },
+          {"teks": "Lepas “Kami menjadikan”", "ket": "Siang itu waktu mencari nafkah"},
+          {"teks": "Jadi kalimat utuh?", "ket": "Ya. Berarti asalnya mubtada dan khabar"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: an-Naba ayat 10",
+        "isi": "Menjadikan apa? Menjadi apa?",
+        "ayat": {"lokasi": "78:10", "teks": "وَجَعَلْنَا ٱلَّيْلَ لِبَاسًا"},
+        "baris": [
+          {
+            "arti": "dan Kami menjadikan",
+            "baca": "wa ja'alnaa",
+            "kata": {"lokasi": "78:10:1", "teks": "وَجَعَلْنَا"}
+          },
+          {
+            "arti": "malam",
+            "baca": "al-laila",
+            "kata": {"lokasi": "78:10:2", "teks": "ٱلَّيْلَ", "bagian": ["ٱلَّيْ", "لَ"], "tandai": [1]}
+          },
+          {
+            "arti": "sebagai pakaian",
+            "baca": "libaasan",
+            "kata": {"lokasi": "78:10:3", "teks": "لِبَاسًا", "bagian": ["لِبَا", "سًا"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Malam adalah yang pertama, pakaian yang kedua. Pelakunya “Kami”, ada di ujung {fiil|fi'il}."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Dua {nashab|nashab} berturut-turut pasti benda dan sifatnya",
+            "benar": "Cek ال-nya. “Malam” ada ال, “pakaian” tidak, jadi bukan sifat."
+          },
+          {
+            "salah": "ظَنَّ menghapus pelaku",
+            "benar": "Pelakunya tetap ada. Yang {nashab|nashab} adalah {mubtada|mubtada} dan {khabar|khabar}."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari dua yang dikenai",
+      "ronde": [
+        {
+          "minta": "Ketuk satu yang berisi dua maf'ul bih.",
+          "ajak": "Hitung isim yang nashab.",
+          "ubin": [
+            {"kata": {"lokasi": "18:36:3-4", "teks": "ٱلسَّاعَةَ قَآئِمَةً"}},
+            {"kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ"}},
+            {"kata": {"lokasi": "78:10:2-3", "teks": "ٱلَّيْلَ لِبَاسًا"}},
+            {"kata": {"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ"}},
+            {"kata": {"lokasi": "78:11:2-3", "teks": "ٱلنَّهَارَ مَعَاشًا"}},
+            {"kata": {"lokasi": "110:1:2-3", "teks": "جَآءَ نَصْرُ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari dua isim nashab yang bisa menjadi kalimat.",
+          "nama": "Dua maf'ul bih",
+          "isi": "Benar. Dua-duanya nashab. Asalnya mubtada dan khabar."
+        },
+        {
+          "minta": "Pada وَجَعَلْنَا ٱلَّيْلَ لِبَاسًا, mana maf'ul bih kedua?",
+          "ajak": "Artinya: Kami menjadikan malam sebagai pakaian.",
+          "ubin": [
+            {"kata": {"lokasi": "78:10:1", "teks": "وَجَعَلْنَا"}},
+            {"kata": {"lokasi": "78:10:2", "teks": "ٱلَّيْلَ"}},
+            {"kata": {"lokasi": "78:10:3", "teks": "لِبَاسًا"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. Yang pertama malam. Menjadi apa malam itu?",
+          "nama": "Yang kedua",
+          "kata": {"lokasi": "78:10:3", "teks": "لِبَاسًا"},
+          "isi": "Benar. Asalnya khabar dari “malam itu pakaian”."
+        },
+        {
+          "minta": "ظَنَنْتُ ٱلْبَيْتَ كَبِيرًا: mana yang asalnya khabar?",
+          "ajak": "Artinya: aku mengira rumah itu besar.",
+          "ubin": [
+            {"kata": {"lokasi": "2:125:3", "teks": "ٱلْبَيْتَ"}},
+            {"kata": {"lokasi": "2:282:84", "teks": "كَبِيرًا"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Itu yang dibicarakan. Cari beritanya.",
+          "nama": "Asalnya khabar",
+          "kata": {"lokasi": "2:282:84", "teks": "كَبِيرًا", "bagian": ["كَبِي", "رًا"], "tandai": [1]},
+          "isi": "Benar. Asalnya “rumah itu besar”."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Dua-duanya nashab",
+      "isi": "Asalnya “malam itu pakaian”, {mubtada|mubtada} dan {khabar|khabar}. Dengan جَعَلَ yang berarti menjadikan, dua-duanya menjadi {mafulbih|maf'ul bih}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "maf'ul bih pertama",
+            "kata": {"lokasi": "78:10:2", "teks": "ٱلَّيْلَ", "bagian": ["ٱلَّيْ", "لَ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "maf'ul bih kedua",
+            "kata": {"lokasi": "78:10:3", "teks": "لِبَاسًا", "bagian": ["لِبَا", "سًا"], "tandai": [1], "dari": ["libas"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Bukan benda dan sifatnya",
+      "isi": "Coba jadikan kalimat. “Malam itu pakaian” sudah kalimat. “Pelita yang amat terang” belum, jadi itu {manut|man'ut} dan {naat|na'at}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "dua maf'ul bih",
+            "kata": {"lokasi": "78:10:2-3", "teks": "ٱلَّيْلَ لِبَاسًا", "dari": ["libas"]}
+          },
+          {
+            "label": "man'ut dan na'at",
+            "kata": {"lokasi": "78:13:2-3", "teks": "سِرَاجًا وَهَّاجًا", "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Yang pertama bisa menempel",
+      "isi": "{fiil|Fi'il} “mendapati” juga bersaudara. Yang pertama bisa berupa kata ganti. Di sini -ka, lalu keadaannya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "mendapatimu yatim",
+            "kata": {"lokasi": "93:6:2-3", "teks": "يَجِدْكَ يَتِيمًا", "dari": []}
+          },
+          {
+            "label": "mendapatimu kekurangan",
+            "kata": {"lokasi": "93:8:1-2", "teks": "وَوَجَدَكَ عَآئِلًا", "dari": []}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana dua maf'ul bihnya?",
+    "syarat": "susunan=dua-maful",
+    "benar": "Jawabannya {kunci}.",
+    "salah": "{pilihan} bukan dua maf'ul bih.",
+    "lulus": "Kamu sudah bisa menemukan dua maf'ul bih. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "78:13:2-3", "teks": "سِرَاجًا وَهَّاجًا", "alasan": "Ini man'ut dan na'at: pelita yang amat terang."},
+          {"lokasi": "78:10:2-3", "teks": "ٱلَّيْلَ لِبَاسًا"},
+          {"lokasi": "97:3:1-2", "teks": "لَيْلَةُ ٱلْقَدْرِ", "alasan": "Ini idhafah: malam kemuliaan."},
+          {"lokasi": "87:17:1-2", "teks": "وَٱلْـَٔاخِرَةُ خَيْرٌ", "alasan": "Ini mubtada dan khabar. Dua-duanya rafa'."}
+        ],
+        "jawab": 1,
+        "alasan": "Coba jadikan kalimat: malam itu pakaian."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "71:19:4-5", "teks": "ٱلْأَرْضَ بِسَاطًا"},
+          {"lokasi": "4:96:6-7", "teks": "ٱللَّهُ غَفُورًا", "alasan": "Ini isim kana dan khabarnya. Yang nashab cuma satu."},
+          {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ", "alasan": "Ini idhafah: pertolongan Allah."},
+          {"lokasi": "104:2:2-3", "teks": "جَمَعَ مَالًا", "alasan": "Yang dikenai cuma satu: harta."}
+        ],
+        "jawab": 0,
+        "alasan": "Coba jadikan kalimat: bumi itu hamparan."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "2:173:23-24", "teks": "ٱللَّهَ غَفُورٌ", "alasan": "Ini isim inna dan khabarnya."},
+          {"lokasi": "78:12:3-4", "teks": "سَبْعًا شِدَادًا", "alasan": "Ini man'ut dan na'at."},
+          {"lokasi": "89:22:1-2", "teks": "وَجَآءَ رَبُّكَ", "alasan": "Ini fi'il dan fa'ilnya."},
+          {"lokasi": "78:11:2-3", "teks": "ٱلنَّهَارَ مَعَاشًا"}
+        ],
+        "jawab": 3,
+        "alasan": "Coba jadikan kalimat: siang itu untuk mencari penghidupan."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "88:4:1-2", "teks": "تَصْلَىٰ نَارًا", "alasan": "Yang dikenai cuma satu: api."},
+          {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ", "alasan": "Ini man'ut dan na'at."},
+          {"lokasi": "41:50:14-15", "teks": "ٱلسَّاعَةَ قَآئِمَةً"},
+          {"lokasi": "112:1:2-3", "teks": "هُوَ ٱللَّهُ", "alasan": "Ini mubtada dan khabar."}
+        ],
+        "jawab": 2,
+        "alasan": "Coba jadikan kalimat: hari kiamat itu terjadi. Fi'ilnya “mengira”."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ", "alasan": "Ini man'ut dan na'at: api yang sangat panas."},
+          {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ", "alasan": "Ini huruf jar dan isimnya."},
+          {"lokasi": "91:11:1-2", "teks": "كَذَّبَتْ ثَمُودُ", "alasan": "Ini fi'il dan fa'ilnya."},
+          {"lokasi": "67:15:5-6", "teks": "ٱلْأَرْضَ ذَلُولًا"}
+        ],
+        "jawab": 3,
+        "alasan": "Coba jadikan kalimat: bumi itu mudah dijelajahi."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Tiga tamu, tiga akibat",
+    "baris": [
+      {
+        "kata": {"lokasi": "4:96:6-7", "teks": "ٱللَّهُ غَفُورًا", "dari": []},
+        "teks": "Dengan kana: khabar nashab"
+      },
+      {
+        "kata": {"lokasi": "2:173:23-24", "teks": "ٱللَّهَ غَفُورٌ", "dari": []},
+        "teks": "Dengan inna: mubtada nashab"
+      },
+      {
+        "kata": {"lokasi": "78:10:2-3", "teks": "ٱلَّيْلَ لِبَاسًا", "dari": ["libas"]},
+        "teks": "Dengan zhanna: dua-duanya nashab"
+      }
+    ],
+    "isi": "Lepas fi'ilnya. Kalau dua {isim|isim} {nashab|nashab} itu masih menjadi kalimat, asalnya {mubtada|mubtada} dan {khabar|khabar}.",
+    "selain": {
+      "kata": {"lokasi": "78:13:2-3", "teks": "سِرَاجًا وَهَّاجًا"},
+      "teks": "Nashab semua juga, tetapi man'ut dan na'at."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["libas", "nahar", "bisath", "subat", "kawtsar"],
+          "kata": ["bisath", "kawtsar", "libas", "nahar", "subat"],
+          "ingat": {
+            "libas": "Ada di an-Naba' ayat 10, tentang malam.",
+            "nahar": "Ada di an-Naba' ayat 11, kebalikan malam.",
+            "bisath": "Ada di Nuh ayat 19, tentang bumi.",
+            "subat": "Ada di an-Naba' ayat 9, tentang tidur.",
+            "kawtsar": "Nama surah ke-108, diberikan kepada Nabi."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru maf'ul bih kedua",
+      "syarat": ["isim=maful-kedua"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "78:9", "kata": ["وَجَعَلْنَا", "نَوْمَكُمْ", "سُبَاتًا"]}],
+          "petunjuk": "Ketuk maf'ul bih kedua. Ada satu.",
+          "jawab": ["78:9:3"],
+          "umpan": {
+            "78:9:1": "Artinya dan Kami jadikan. Itu fi'il dan pelakunya.",
+            "78:9:2": "Artinya tidurmu. Itu maf'ul bih pertama.",
+            "78:9:3": "Benar, artinya istirahat. Asalnya khabar: tidurmu itu istirahat."
+          },
+          "alasan": "Menjadikan apa? Tidurmu. Menjadi apa? Istirahat.",
+          "arti": {"ayat": "78:9", "teks": "dan Kami jadikan tidurmu untuk istirahat,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "78:11", "kata": ["وَجَعَلْنَا", "ٱلنَّهَارَ", "مَعَاشًا"]}],
+          "petunjuk": "Ketuk maf'ul bih kedua. Ada satu.",
+          "jawab": ["78:11:3"],
+          "umpan": {
+            "78:11:1": "Artinya dan Kami jadikan. Itu fi'il dan pelakunya.",
+            "78:11:2": "Artinya siang. Itu maf'ul bih pertama.",
+            "78:11:3": "Benar, artinya untuk mencari penghidupan. Nashab, sama seperti yang pertama."
+          },
+          "alasan": "Menjadikan apa? Siang. Menjadi apa? Waktu mencari penghidupan.",
+          "arti": {"ayat": "78:11", "teks": "dan Kami jadikan siang untuk mencari penghidupan,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "71:19", "kata": ["وَٱللَّهُ", "جَعَلَ", "لَكُمُ", "ٱلْأَرْضَ", "بِسَاطًا"]}],
+          "petunjuk": "Ketuk maf'ul bih kedua. Ada satu.",
+          "jawab": ["71:19:5"],
+          "umpan": {
+            "71:19:1": "Artinya dan Allah. Itu mubtada, rafa'.",
+            "71:19:2": "Artinya menjadikan. Itu fi'ilnya.",
+            "71:19:3": "Artinya untukmu. Itu huruf jar dan kata ganti.",
+            "71:19:4": "Artinya bumi. Itu maf'ul bih pertama.",
+            "71:19:5": "Benar, artinya hamparan. Asalnya khabar: bumi itu hamparan."
+          },
+          "alasan": "Menjadikan apa? Bumi. Menjadi apa? Hamparan.",
+          "arti": {"ayat": "71:19", "teks": "Dan Allah menjadikan bumi untukmu sebagai hamparan,"}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "78:9", "kata": ["وَجَعَلْنَا", "نَوْمَكُمْ", "سُبَاتًا"]},
+        {"lokasi": "78:10", "kata": ["وَجَعَلْنَا", "ٱلَّيْلَ", "لِبَاسًا"]},
+        {"lokasi": "78:11", "kata": ["وَجَعَلْنَا", "ٱلنَّهَارَ", "مَعَاشًا"]},
+        {"lokasi": "71:19", "kata": ["وَٱللَّهُ", "جَعَلَ", "لَكُمُ", "ٱلْأَرْضَ", "بِسَاطًا"]},
+        {"lokasi": "108:1", "kata": ["إِنَّآ", "أَعْطَيْنَـٰكَ", "ٱلْكَوْثَرَ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "78:9:3",
+          "pilihan": ["rihlah", "nimah", "subat", "zhahr"],
+          "jawab": 2,
+          "alasan": "Ini maf'ul bih kedua. Yang pertama tidurmu."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "78:10:3",
+          "pilihan": ["libas", "bayt", "bisath", "masad"],
+          "jawab": 0,
+          "alasan": "Ini maf'ul bih kedua. Yang pertama malam."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "78:11:2",
+          "pilihan": ["falaq", "syams", "sama", "nahar"],
+          "jawab": 3,
+          "alasan": "Ini maf'ul bih pertama. Asalnya mubtada."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "71:19:5",
+          "pilihan": ["libas", "bisath", "jibal", "bayt"],
+          "jawab": 1,
+          "alasan": "Ini maf'ul bih kedua. Yang pertama bumi."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "108:1:3",
+          "pilihan": ["ayn", "jannah", "maa", "kawtsar"],
+          "jawab": 3,
+          "alasan": "Diberikan kepada siapa? Kepadamu. Yang diberikan: sungai di surga."
+        }
+      ]
+    }
+  ]
+}
