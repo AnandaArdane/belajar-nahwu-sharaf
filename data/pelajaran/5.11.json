@@ -1,0 +1,472 @@
+{
+  "format": 1,
+  "id": "5.11",
+  "judul": "I'rab taqdiri",
+  "gambaran": "Ada kata mu'rab yang akhirnya terdengar sama terus. Tandanya ada, tetapi tidak bisa diucapkan.",
+  "poin": ["Kata yang berakhir alif", "Kata yang digabung dengan “-ku”", "Kata yang berakhir ya' asli"],
+  "warna": "netral",
+  "kata": {"lokasi": "2:54:3", "teks": "مُوسَىٰ", "bagian": ["مُوسَ", "ىٰ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "I'rab taqdiri",
+          "kata": {"lokasi": "2:54:3", "teks": "مُوسَىٰ", "bagian": ["مُوسَ", "ىٰ"], "tandai": [1]},
+          "arti": "I'rab yang tandanya tidak kelihatan.",
+          "isi": "Musa di sini pelaku, jadi {rafa|rafa'}. Tetapi {dhammah|dhammah}-nya tidak bisa diucapkan di atas alif."
+        }
+      ],
+      "catatan": "Karena kamu akan bertemu kata yang akhirnya tidak pernah berubah, padahal bukan {mabni|mabni}."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Tiga tempat persembunyian",
+          "baris": [
+            {
+              "teks": "Berakhir alif",
+              "ket": "Musa. Semuanya tersembunyi",
+              "kata": {"lokasi": "2:54:3", "teks": "مُوسَىٰ", "bagian": ["مُوسَ", "ىٰ"], "tandai": [1]}
+            },
+            {
+              "teks": "Digabung dengan “-ku”",
+              "ket": "Tuhanku. Semuanya tersembunyi",
+              "kata": {"lokasi": "89:15:10", "teks": "رَبِّىٓ", "bagian": ["رَبِّ", "ىٓ"], "tandai": [1]}
+            },
+            {
+              "teks": "Berakhir ya' asli",
+              "ket": "Yang dapat petunjuk. Nashabnya tampak",
+              "kata": {"lokasi": "7:178:5", "teks": "ٱلْمُهْتَدِى", "bagian": ["ٱلْمُهْتَدِ", "ى"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "bukan {mabni|mabni}. Kata mabni memang tidak punya tanda. Kata ini punya, tetapi tersembunyi."
+    },
+    "dalam": {
+      "judul": "Kenapa disembunyikan?",
+      "isi": "Ada dua alasan, dan dua-duanya soal lidah.",
+      "baris": [
+        {
+          "teks": "Tidak mungkin diucapkan",
+          "ket": "Alif tidak bisa diberi harakat",
+          "kata": {"lokasi": "92:21:2", "teks": "يَرْضَىٰ", "bagian": ["يَرْضَ", "ىٰ"], "tandai": [1]}
+        },
+        {
+          "teks": "Berat diucapkan",
+          "ket": "Ya' dengan dhammah atau kasrah",
+          "kata": {"lokasi": "7:178:5", "teks": "ٱلْمُهْتَدِى", "bagian": ["ٱلْمُهْتَدِ", "ى"], "tandai": [1]}
+        },
+        {
+          "teks": "Tempatnya sudah dipakai",
+          "ket": "Sebelum “-ku” harus berbunyi i",
+          "kata": {"lokasi": "3:51:3", "teks": "رَبِّى", "bagian": ["رَبِّ", "ى"], "tandai": [1]}
+        },
+        {"teks": "Taqdiri artinya diperkirakan", "ket": "Dilihat dari tugas katanya"}
+      ],
+      "rujukan": "Mutammimah al-Ajurrumiyyah, bab maqshur dan manqush"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Kadang seseorang hadir, tetapi tidak kelihatan karena berdiri di balik tirai. Tanda {irab|i'rab} juga bisa begitu: ada, tetapi tertutup.",
+          "Kita tahu ia ada dari tugas katanya di kalimat."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Tanda yang ada tetapi tidak terlihat",
+        "isi": [
+          "Setiap kata {murab|mu'rab} punya tanda. Tetapi kalau huruf terakhirnya tidak bisa menerima {harakat|harakat}, tandanya tidak muncul di tulisan dan bacaan. Ini disebut {taqdiri|taqdiri}.",
+          "Kalau berakhir alif atau digabung dengan “-ku”, semua tandanya tersembunyi. Kalau berakhir ya' asli, cuma nashabnya yang kelihatan, karena {fathah|fathah} ringan diucapkan."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Kelihatan atau tersembunyi?",
+        "isi": "Tulisan kecil di setiap baris memberi tahu tandanya kelihatan atau tersembunyi.",
+        "grup": [
+          {
+            "nama": "Berakhir alif: Musa",
+            "baris": [
+              {
+                "nama": "Rafa', nashab, jar",
+                "arti": "Semuanya tersembunyi",
+                "kata": {"lokasi": "2:53:3", "teks": "مُوسَى", "bagian": ["مُوسَ", "ى"], "tandai": [1]},
+                "baca": "muusaa"
+              }
+            ]
+          },
+          {
+            "nama": "Digabung dengan “-ku”: kitabku",
+            "baris": [
+              {
+                "nama": "Rafa', nashab, jar",
+                "arti": "Semuanya tersembunyi",
+                "kata": {"bentuk": "كِتَابِي", "bagian": ["كِتَابِ", "ي"], "tandai": [1]},
+                "baca": "kitaabii"
+              }
+            ]
+          },
+          {
+            "nama": "Berakhir ya': hakim",
+            "baris": [
+              {
+                "nama": "Rafa' dan jar",
+                "arti": "Tersembunyi, karena berat",
+                "kata": {"bentuk": "ٱلْقَاضِي", "bagian": ["ٱلْقَاضِ", "ي"], "tandai": [1]},
+                "baca": "al-qaadhii"
+              },
+              {
+                "nama": "Nashab",
+                "arti": "Kelihatan",
+                "kata": {"bentuk": "ٱلْقَاضِيَ", "bagian": ["ٱلْقَاضِ", "يَ"], "tandai": [1]},
+                "baca": "al-qaadhiya"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara menyebut i'rabnya",
+        "isi": "Contohnya “Musa berkata”.",
+        "baris": [
+          {
+            "teks": "Cari tugasnya",
+            "ket": "Yang berkata, jadi pelaku",
+            "kata": [{"lokasi": "2:54:2-3", "teks": "قَالَ مُوسَىٰ"}]
+          },
+          {"teks": "Pelaku berarti rafa'", "ket": "Tandanya mestinya dhammah"},
+          {
+            "teks": "Dhammah-nya tidak kelihatan",
+            "ket": "Karena huruf terakhirnya alif",
+            "kata": [{"lokasi": "2:54:3", "teks": "مُوسَىٰ", "bagian": ["مُوسَ", "ىٰ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Lail ayat 3",
+        "isi": "Dua yang diciptakan, satu tandanya tersembunyi.",
+        "ayat": {"lokasi": "92:3:2-4", "teks": "خَلَقَ ٱلذَّكَرَ وَٱلْأُنثَىٰٓ"},
+        "baris": [
+          {"arti": "menciptakan", "baca": "khalaqa", "kata": {"lokasi": "92:3:2", "teks": "خَلَقَ"}},
+          {
+            "arti": "laki-laki",
+            "baca": "adz-dzakara",
+            "kata": {"lokasi": "92:3:3", "teks": "ٱلذَّكَرَ", "bagian": ["ٱلذَّكَ", "رَ"], "tandai": [1]}
+          },
+          {
+            "arti": "dan perempuan",
+            "baca": "wal-untsaa",
+            "kata": {"lokasi": "92:3:4", "teks": "وَٱلْأُنثَىٰٓ", "bagian": ["وَٱلْأُنثَ", "ىٰٓ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Dua-duanya diciptakan, jadi {nashab|nashab}. Pada “laki-laki”, fathahnya kelihatan. Pada “perempuan”, tersembunyi di balik alif."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Akhirnya tidak berubah berarti {mabni|mabni}",
+            "benar": "Musa {murab|mu'rab}, tandanya saja yang tersembunyi."
+          },
+          {
+            "salah": "Semua kata berakhir ya' tandanya tersembunyi",
+            "benar": "Cuma kalau ya' itu asli dan sebelumnya berbunyi i, seperti hakim."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari yang tersembunyi",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu yang tandanya tersembunyi.",
+          "ajak": "Lihat huruf terakhirnya.",
+          "ubin": [
+            {"kata": {"lokasi": "2:54:3", "teks": "مُوسَىٰ"}},
+            {"kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"}},
+            {"kata": {"lokasi": "89:15:10", "teks": "رَبِّىٓ"}},
+            {"kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ"}},
+            {"kata": {"lokasi": "87:10:3", "teks": "يَخْشَىٰ"}},
+            {"kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Harakat akhirnya kelihatan.",
+          "nama": "I'rab taqdiri",
+          "isi": "Benar. Kata ini mu'rab, tetapi tandanya tidak kelihatan."
+        },
+        {
+          "minta": "Pada قَالَ مُوسَىٰ, Musa berkata, apa i'rab Musa?",
+          "ajak": "Cari tugasnya dulu.",
+          "ubin": [{"teks": "rafa'"}, {"teks": "nashab"}, {"teks": "jar"}],
+          "benar": [0],
+          "salah": "Belum. Siapa yang berkata?",
+          "nama": "Rafa'",
+          "kata": {"lokasi": "2:54:3", "teks": "مُوسَىٰ"},
+          "isi": "Benar. Musa pelakunya, jadi rafa', dengan dhammah yang tersembunyi."
+        },
+        {
+          "minta": "Pada “hakim”, tanda mana yang kelihatan?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "dhammah"}, {"teks": "fathah"}, {"teks": "kasrah"}],
+          "benar": [1],
+          "salah": "Belum. Itu berat diucapkan di atas ya'.",
+          "nama": "Fathah",
+          "kata": {"bentuk": "ٱلْقَاضِيَ", "bagian": ["ٱلْقَاضِ", "يَ"], "tandai": [1]},
+          "isi": "Benar. Fathah ringan diucapkan di atas ya'."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Alif menutupi tandanya",
+      "isi": "Orang buta itu yang datang, jadi pelaku dan {rafa|rafa'}. Mestinya berakhir {dhammah|dhammah}, tetapi alif tidak bisa diberi {harakat|harakat}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "tampak: rafa'",
+            "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ", "bagian": ["نَصْ", "رُ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "tersembunyi: rafa'",
+            "kata": {"lokasi": "80:2:3", "teks": "ٱلْأَعْمَىٰ", "bagian": ["ٱلْأَعْمَ", "ىٰ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "“-ku” juga menutupi tandanya",
+      "isi": "Huruf sebelum “-ku” harus berbunyi i. Jadi {rafa|rafa'}, {nashab|nashab}, dan jarnya terdengar sama. Ini disebut {irab|i'rab} {taqdiri|taqdiri}.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "Tuhanku",
+            "kata": {"lokasi": "89:15:10", "teks": "رَبِّىٓ", "bagian": ["رَبِّ", "ىٓ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "hamba-hamba-Ku",
+            "kata": {"lokasi": "89:29:3", "teks": "عِبَـٰدِى", "bagian": ["عِبَـٰدِ", "ى"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "azab-Ku",
+            "kata": {"lokasi": "54:16:3", "teks": "عَذَابِى", "bagian": ["عَذَابِ", "ى"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Ya' asli: fathahnya kelihatan",
+      "isi": "Kata penyeru berakhir ya'. {dhammah|Dhammah} dan {kasrah|kasrah} berat di atas ya', jadi disembunyikan. Fathahnya ringan, jadi kelihatan.",
+      "visual": {
+        "jenis": "kata",
+        "kata": {"lokasi": "20:108:3", "teks": "ٱلدَّاعِىَ", "bagian": ["ٱلدَّاعِ", "ىَ"], "tandai": [1], "dari": []}
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang taqdiri?",
+    "syarat": "tanda=taqdiri",
+    "benar": "Tanda di {kunci} tersembunyi.",
+    "salah": "Kata {pilihan} bukan taqdiri.",
+    "lulus": "Kamu sudah mengenali tanda yang tersembunyi. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "alasan": "Fathahnya kelihatan."},
+          {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ", "alasan": "Mabni, memang tidak punya tanda."},
+          {"lokasi": "80:2:3", "teks": "ٱلْأَعْمَىٰ"},
+          {"lokasi": "110:1:3", "teks": "نَصْرُ", "alasan": "Dhammahnya kelihatan."}
+        ],
+        "jawab": 2,
+        "alasan": "Dia pelakunya, jadi rafa'. Dhammahnya tertutup alif."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "89:29:3", "teks": "عِبَـٰدِى"},
+          {"lokasi": "114:1:4", "teks": "ٱلنَّاسِ", "alasan": "Kasrahnya kelihatan."},
+          {"lokasi": "112:1:2", "teks": "هُوَ", "alasan": "Mabni, memang tidak punya tanda."},
+          {"lokasi": "87:19:2", "teks": "إِبْرَٰهِيمَ", "alasan": "Fathahnya kelihatan, sebagai tanda jar."}
+        ],
+        "jawab": 0,
+        "alasan": "Digabung dengan “-ku”, jadi tandanya tersembunyi."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "53:2:5", "teks": "غَوَىٰ", "alasan": "Ini fi'il madhi, jadi mabni."},
+          {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "alasan": "Dhammahnya kelihatan."},
+          {"lokasi": "112:3:2", "teks": "يَلِدْ", "alasan": "Sukunnya kelihatan."},
+          {"lokasi": "92:21:2", "teks": "يَرْضَىٰ"}
+        ],
+        "jawab": 3,
+        "alasan": "Ini mudhari', jadi mu'rab. Dhammahnya tertutup alif."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "106:3:3", "teks": "هَـٰذَا", "alasan": "Mabni, memang tidak punya tanda."},
+          {"lokasi": "87:4:3", "teks": "ٱلْمَرْعَىٰ"},
+          {"lokasi": "107:2:4", "teks": "ٱلْيَتِيمَ", "alasan": "Fathahnya kelihatan."},
+          {"lokasi": "96:2:4", "teks": "عَلَقٍ", "alasan": "Kasrahnya kelihatan."}
+        ],
+        "jawab": 1,
+        "alasan": "Rumput itulah yang dikeluarkan. Fathahnya tertutup alif."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "20:108:3", "teks": "ٱلدَّاعِىَ", "alasan": "Fathahnya kelihatan di atas ya'."},
+          {"lokasi": "93:2:1", "teks": "وَٱلَّيْلِ", "alasan": "Kasrahnya kelihatan."},
+          {"lokasi": "7:178:5", "teks": "ٱلْمُهْتَدِى"},
+          {"lokasi": "87:2:3", "teks": "فَسَوَّىٰ", "alasan": "Ini fi'il madhi, jadi mabni."}
+        ],
+        "jawab": 2,
+        "alasan": "Berakhir ya' asli. Dhammahnya berat, jadi tersembunyi."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Tanda yang tersembunyi",
+    "baris": [
+      {
+        "kata": {"lokasi": "2:54:3", "teks": "مُوسَىٰ", "bagian": ["مُوسَ", "ىٰ"], "tandai": [1], "dari": []},
+        "teks": "Berakhir alif: semuanya"
+      },
+      {
+        "kata": {"lokasi": "89:15:10", "teks": "رَبِّىٓ", "bagian": ["رَبِّ", "ىٓ"], "tandai": [1], "dari": []},
+        "teks": "Dengan “-ku”: semuanya"
+      },
+      {
+        "kata": {"lokasi": "7:178:5", "teks": "ٱلْمُهْتَدِى", "bagian": ["ٱلْمُهْتَدِ", "ى"], "tandai": [1], "dari": []},
+        "teks": "Berakhir ya': rafa' dan jar"
+      }
+    ],
+    "isi": "Kalau tandanya tidak kelihatan, cari tugas katanya. Pelaku berarti {rafa|rafa'}, dikenai perbuatan berarti {nashab|nashab}, sesudah {hurufjar|huruf jar} berarti {jar|jar}.",
+    "selain": {"kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"}, "teks": "Mabni, jadi memang tidak punya tanda."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["dunya", "untsa", "mara", "hayah", "mawta"],
+          "kata": ["hayah", "mawta", "dunya", "mara", "untsa"],
+          "ingat": {
+            "dunya": "Ingat kata dunia di bahasa Indonesia.",
+            "untsa": "Ada di al-Lail ayat 3, pasangan laki-laki.",
+            "mara": "Ada di al-A'la ayat 4, yang ditumbuhkan Allah.",
+            "hayah": "Ada di an-Nazi'at ayat 38, sebelum kata dunia.",
+            "mawta": "Ada di al-Qiyamah ayat 40, yang dihidupkan lagi."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru isim yang tandanya tersembunyi",
+      "syarat": ["isim=taqdiri"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "80:2", "kata": ["أَن", "جَآءَهُ", "ٱلْأَعْمَىٰ"]}],
+          "petunjuk": "Ketuk isim yang tandanya tersembunyi. Ada satu.",
+          "jawab": ["80:2:3"],
+          "umpan": {
+            "80:2:1": "Artinya karena. Itu huruf.",
+            "80:2:2": "Artinya datang kepadanya. Itu fi'il madhi dan kata ganti.",
+            "80:2:3": "Benar, artinya orang buta. Dia yang datang, jadi rafa'."
+          },
+          "alasan": "Pelaku mestinya berakhir dhammah. Di sini dhammahnya tertutup alif.",
+          "arti": {"ayat": "80:2", "teks": "karena telah datang seorang buta kepadanya."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "87:4", "kata": ["وَٱلَّذِىٓ", "أَخْرَجَ", "ٱلْمَرْعَىٰ"]}],
+          "petunjuk": "Ketuk isim yang tandanya tersembunyi. Ada satu.",
+          "jawab": ["87:4:3"],
+          "umpan": {
+            "87:4:1": "Artinya dan yang. Akhirnya selalu tetap, jadi mabni.",
+            "87:4:2": "Artinya menumbuhkan. Itu fi'il madhi.",
+            "87:4:3": "Benar, artinya rumput-rumputan. Itu yang ditumbuhkan, jadi nashab."
+          },
+          "alasan": "Kata “yang” juga tidak berubah, tetapi mabni. Kata rumput mu'rab, tandanya saja yang tertutup.",
+          "arti": {"ayat": "87:4", "teks": "dan yang menumbuhkan rumput-rumputan,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "89:29", "kata": ["فَٱدْخُلِى", "فِى", "عِبَـٰدِى"]}],
+          "petunjuk": "Ketuk isim yang tandanya tersembunyi. Ada satu.",
+          "jawab": ["89:29:3"],
+          "umpan": {
+            "89:29:1": "Artinya maka masuklah. Itu fi'il amr.",
+            "89:29:2": "Artinya di dalam. Itu huruf jar.",
+            "89:29:3": "Benar, artinya hamba-hamba-Ku. Sesudah huruf jar, jadi jar."
+          },
+          "alasan": "Kasrah di huruf dal ada karena “-ku”, bukan tanda jar. Tanda jarnya tersembunyi.",
+          "arti": {"ayat": "89:29", "teks": "Maka masuklah ke dalam jemaah hamba-hamba-Ku,"}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "87:4", "kata": ["وَٱلَّذِىٓ", "أَخْرَجَ", "ٱلْمَرْعَىٰ"]},
+        {"lokasi": "79:38", "kata": ["وَءَاثَرَ", "ٱلْحَيَوٰةَ", "ٱلدُّنْيَا"]},
+        {"lokasi": "92:3", "kata": ["وَمَا", "خَلَقَ", "ٱلذَّكَرَ", "وَٱلْأُنثَىٰٓ"]},
+        {"lokasi": "75:40", "kata": ["أَلَيْسَ", "ذَٰلِكَ", "بِقَـٰدِرٍ", "عَلَىٰٓ", "أَن", "يُحْـِۧىَ", "ٱلْمَوْتَىٰ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "87:4:3",
+          "pilihan": ["syajarah", "maa", "mara", "jibal"],
+          "jawab": 2,
+          "alasan": "Itulah yang ditumbuhkan. Fathahnya tertutup alif."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "79:38:2",
+          "pilihan": ["hayah", "mawta", "ard", "nimah"],
+          "jawab": 0,
+          "alasan": "Kehidupan apa? Kata sesudahnya menjawab: dunia."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "92:3:4",
+          "pilihan": [
+            {"teks": "dan laki-laki", "dari": ["wa", "rajul"]},
+            {"teks": "dan manusia", "dari": ["wa", "insan"]},
+            {"teks": "dan orang mati", "dari": ["wa", "mawta"]},
+            {"teks": "dan perempuan", "dari": ["wa", "untsa"], "kutipan": "dan perempuan"}
+          ],
+          "jawab": 3,
+          "alasan": "Pasangannya disebut tepat sebelumnya."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "75:40:7",
+          "pilihan": ["untsa", "mawta", "kafirun", "muminun"],
+          "jawab": 1,
+          "alasan": "Merekalah yang dihidupkan lagi oleh Allah."
+        }
+      ]
+    }
+  ]
+}

@@ -422,7 +422,24 @@
         {"kata": {"lokasi": "12:63:4", "teks": "أَبِيهِمْ"}, "label": "jar"}
       ]
     },
-    "ghairumunsharif": {"nama": "Ghairu munsharif", "pelajaran": "5.10"},
+    "ghairumunsharif": {
+      "nama": "Ghairu munsharif",
+      "pelajaran": "5.10",
+      "arti": "Isim yang tidak bertanwin. Kalau jar, tandanya fathah, kecuali ber-ال atau menjadi mudhaf.",
+      "contoh": [
+        {"kata": {"lokasi": "79:17:2-3", "teks": "إِلَىٰ فِرْعَوْنَ"}, "label": "kepada Fir'aun"},
+        {"kata": {"lokasi": "87:19:1-2", "teks": "صُحُفِ إِبْرَٰهِيمَ"}, "label": "kitab-kitab Ibrahim"}
+      ]
+    },
+    "taqdiri": {
+      "nama": "Taqdiri",
+      "pelajaran": "5.11",
+      "arti": "I'rab yang tandanya ada, tetapi tidak kelihatan karena tidak bisa atau berat diucapkan.",
+      "contoh": [
+        {"kata": {"lokasi": "2:54:3", "teks": "مُوسَىٰ"}, "label": "Musa"},
+        {"kata": {"lokasi": "89:15:10", "teks": "رَبِّىٓ"}, "label": "Tuhanku"}
+      ]
+    },
     "naat": {"nama": "Na'at", "pelajaran": "5.12"},
     "manut": {"nama": "Man'ut", "pelajaran": "5.12"},
     "ismiyyah": {"nama": "Ismiyyah", "pelajaran": "6.1"},

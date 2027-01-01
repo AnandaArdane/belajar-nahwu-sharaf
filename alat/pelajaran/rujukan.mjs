@@ -392,6 +392,79 @@ function asmaKhamsah(k, r) {
   return p?.jumlah === 'satu' && p.jins === 'lk' && /^(أَب|أَخ|ذُو|فُوه)/u.test(p.lema) && /^(ء ب و|ء خ و|\?|ف و ه)$/.test(p.akar) ? null : false;
 }
 
+const panggilan = (x) => x.kelas === 'VOC';
+
+/** Selain jamak salim, angka belas dan أَشَدَّ di 2:200 tidak pasti jar. مِصْر, ثَمُود, dan سِينِين kadang munsharif atau diperselisihkan. */
+const RAGU_MUNSHARIF = /^(عَشْرَة|أَشَدّ|مِصْر|ثَمُود|سِينِين)$/u;
+// Pola yang umumnya ghairu munsharif: أَفْعَل, مَفَاعِل, فَعْلَاء, dan yang berakhir alif.
+const POLA_MUNSHARIF = [/^[أا]\u064E\P{M}\u0652\P{M}\u064E/u, /^\P{M}\u064E\P{M}\u064E(\u0670|ا)\P{M}\u0650/u, /اء\p{M}*$/u, /(^|[^\u064B])[اي]\u0670?$/u];
+
+/** Jar yang akhirnya fathah tanpa tanwin, misalnya إِلَىٰ فِرْعَوْنَ. Hanya isim ghairu munsharif yang begitu. */
+function jarFathah(p) {
+  return p.irab === 'jar' && !p.akhiran.length && /\u064E$/u.test(p.teks) && !/(\u0650[يى]|\u064Fو)نَ$/u.test(p.teks) && p.jumlah !== 'dua' && !RAGU_MUNSHARIF.test(p.lema);
+}
+
+const namaMunsharif = new WeakMap();
+/** Nama yang di salah satu ayat jar dengan fathah, misalnya إِبْرَاهِيم dan مَرْيَم. */
+function daftarNama(r) {
+  if (!namaMunsharif.has(r)) {
+    const nama = new Set();
+    for (const k of r.kata.values()) {
+      const p = isimTunggal(k, r);
+      if (p?.kelas === 'PN' && jarFathah(p)) nama.add(p.lema);
+    }
+    namaMunsharif.set(r, nama);
+  }
+  return namaMunsharif.get(r);
+}
+
+/**
+ * Isim ghairu munsharif: yang jar dengan fathah di ayat itu, atau nama yang terbukti begitu di ayat lain. null untuk
+ * yang polanya mirip tetapi tidak terbukti di ayatnya, juga yang ber-ال atau mudhaf, misalnya فِى ٱلْمَسَـٰجِدِ.
+ */
+function ghairuMunsharif(k, r) {
+  const potongan = r.potongan.get(k.lokasi);
+  const p = isimTunggal(k, r);
+  if (!p) return inti(potongan).some((x) => x.jenis === 'isim' && MURAB.includes(x.kelas)) ? null : false;
+  // Yang dipanggil, misalnya يَـٰمَرْيَمُ, mabni.
+  if (!p.irab || potongan.some(panggilan) || p.teks.includes(' ')) return null;
+  const al = potongan.some((x) => x.kelas === 'DET');
+  const nama = daftarNama(r).has(p.lema);
+  const tanwin = /[\u064B-\u064D]/u.test(p.teks);
+  if (!al && !tanwin && (jarFathah(p) || (nama && !p.akhiran.length))) return true;
+  if (nama || RAGU_MUNSHARIF.test(p.lema) || POLA_MUNSHARIF.some((x) => x.test(polos(p.teks)))) return null;
+  if (al || tanwin || p.akhiran.length) return false;
+  return p.irab === 'jar' && /\u0650$/u.test(p.teks) ? false : null;
+}
+
+/** Apakah isim mu'rab itu tandanya tersembunyi: berakhir alif, digabung dengan “-ku”, atau berakhir ya' asli. */
+function isimTersembunyi(k, r) {
+  const p = isimTunggal(k, r);
+  if (!p) return inti(r.potongan.get(k.lokasi)).some((x) => x.jenis === 'isim' && MURAB.includes(x.kelas)) || isimMabni(r.potongan.get(k.lokasi)) === null ? null : false;
+  if (!p.irab || r.potongan.get(k.lokasi).some(panggilan)) return null;
+  if (r.irab.has(k.lokasi) || bertandaHuruf(k, r)) return false;
+  const teks = p.teks.normalize('NFC').replace(/[\u0640\u0653]/gu, '');
+  const salim = p.jumlah === 'dua' || (p.jumlah === 'banyak' && p.jins === 'lk' && /[يىو]$/u.test(teks));
+  if (salim) return null;
+  if (p.akhiran.some((x) => /orang=1;jumlah=satu/.test(x.bentuk))) return p.akhiran[0].teks && /\u0650\u0651?$/u.test(teks) ? true : null;
+  // Alif biasa bisa juga teman tanwin atau tanda asma' khamsah, jadi akarnya harus berakhir wawu atau ya'.
+  if (/\u064E(ى|ى\u0670)$|\u064Bى$/u.test(teks) || (/\u064Eا$/u.test(teks) && /[وي]$/.test(p.akar))) return asmaKhamsah(k, r) === false ? true : null;
+  // ٱلْهَادِى: dhammah dan kasrahnya tersembunyi, sedangkan fathahnya tampak.
+  if (/\u0650[ىي]$/u.test(teks)) return p.irab !== 'nashab' && /[وي]$/.test(p.akar) ? true : null;
+  // ٱلدَّاعِ: ya'-nya tidak ditulis, jadi kasrahnya bukan tanda.
+  if (/[وي]$/.test(p.akar) && /[^ويىء][\u064D\u0650]\u0651?$/u.test(teks)) return null;
+  return /[\u064B-\u0650]\u0651?ا?$/u.test(teks) ? false : null;
+}
+
+/** I'rab taqdiri, di isim dan di mudhari' yang berakhir alif, wawu, atau ya', misalnya يَخْشَىٰ. Kata mabni tidak termasuk. */
+function taqdiri(k, r) {
+  const pokok = inti(r.potongan.get(k.lokasi));
+  if (pokok.length > 1) return null;
+  if (pokok[0]?.jenis !== 'fiil') return isimTersembunyi(k, r);
+  const i = r.irabFiil.get(k.lokasi);
+  return i ? i.tanda === 'taqdir' : pokok[0].bentuk.includes('waktu=mudhari') ? null : false;
+}
+
 /**
  * Harakat akhir isim yang lolos saringan, misalnya `akhir=kasrah`. Selain isim tidak memenuhinya. null kalau isimnya
  * tidak lolos, atau diikuti kata ganti seperti رَبِّكَ, karena akhir isimnya bukan akhir tulisannya.
@@ -481,6 +554,9 @@ export function penuhi(syarat, k, r) {
   if (syarat === 'tanda=huruf') return tandaHuruf(k, r);
   if (syarat === 'isim=muannats-salim') return muannatsSalim(k, r);
   if (syarat === 'isim=khamsah') return asmaKhamsah(k, r);
+  if (syarat === 'isim=ghairu-munsharif') return ghairuMunsharif(k, r);
+  if (syarat === 'isim=taqdiri') return inti(r.potongan.get(k.lokasi)).some((p) => p.jenis === 'isim') ? isimTersembunyi(k, r) : false;
+  if (syarat === 'tanda=taqdiri') return taqdiri(k, r);
   if (syarat === 'isim=mabni') return isimMabni(r.potongan.get(k.lokasi));
   if (syarat.startsWith('bina=')) return berbina(syarat.slice(5), k, r);
   const { kelas } = r;

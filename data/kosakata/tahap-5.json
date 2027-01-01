@@ -101,6 +101,37 @@
     ]},
     {"id": "quwwah", "ar": "قُوَّة", "pelajaran": "5.9", "arti": [
       {"arti": "kekuatan", "lokasi": "81:20:2", "kutipan": "yang mempunyai kekuatan"}
+    ]},
+    {"id": "jahannam", "ar": "جَهَنَّم", "pelajaran": "5.10", "arti": [
+      {"arti": "Jahanam", "lokasi": "36:63:2", "kutipan": "Inilah Jahanam"}
+    ]},
+    {"id": "dhayf", "ar": "ضَيْف", "pelajaran": "5.10", "arti": [
+      {"arti": "tamu-tamu", "lokasi": "15:51:3", "kutipan": "tentang tamu-tamu"}
+    ]},
+    {"id": "shuhuf", "ar": "صُحُف", "pelajaran": "5.10", "arti": [
+      {"arti": "kitab-kitab", "lokasi": "87:19:1", "kutipan": "Kitab-kitab Ibrāhīm"},
+      {"arti": "lembaran-lembaran", "lokasi": "53:36:6", "kutipan": "lembaran-lembaran Musa"}
+    ]},
+    {"id": "ahsan", "ar": "أَحْسَن", "pelajaran": "5.10", "arti": [
+      {"arti": "yang lebih baik", "lokasi": "4:86:5", "kutipan": "dengan yang lebih baik"}
+    ]},
+    {"id": "masajid", "ar": "مَسَـٰجِد", "pelajaran": "5.10", "arti": [
+      {"arti": "masjid-masjid", "lokasi": "2:114:5", "kutipan": "dalam masjid-masjid-Nya"}
+    ]},
+    {"id": "hayah", "ar": "حَيَوٰة", "pelajaran": "5.11", "arti": [
+      {"arti": "kehidupan", "lokasi": "79:38:2", "kutipan": "kehidupan dunia"}
+    ]},
+    {"id": "dunya", "ar": "دُنْيَا", "pelajaran": "5.11", "arti": [
+      {"arti": "dunia", "lokasi": "79:38:3", "kutipan": "kehidupan dunia"}
+    ]},
+    {"id": "untsa", "ar": "أُنثَىٰ", "pelajaran": "5.11", "arti": [
+      {"arti": "perempuan", "lokasi": "92:3:4", "kutipan": "laki-laki dan perempuan"}
+    ]},
+    {"id": "mara", "ar": "مَرْعَىٰ", "pelajaran": "5.11", "arti": [
+      {"arti": "rumput-rumputan", "lokasi": "87:4:3", "kutipan": "yang menumbuhkan rumput-rumputan"}
+    ]},
+    {"id": "mawta", "ar": "مَوْتَىٰ", "pelajaran": "5.11", "arti": [
+      {"arti": "orang mati", "lokasi": "75:40:7", "kutipan": "menghidupkan orang mati"}
     ]}
   ]
 }
