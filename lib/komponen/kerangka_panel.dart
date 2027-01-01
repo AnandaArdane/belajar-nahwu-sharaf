@@ -17,7 +17,7 @@ class KerangkaPanel extends StatelessWidget {
   const KerangkaPanel({
     super.key,
     required this.judul,
-    required this.samping,
+    this.samping,
     required this.keterangan,
     required this.isi,
     required this.panel,
@@ -27,7 +27,7 @@ class KerangkaPanel extends StatelessWidget {
   final String judul;
 
   /// Di kanan [judul], atau di bawahnya kalau tidak muat.
-  final Widget samping;
+  final Widget? samping;
 
   /// Tulisan kecil di bawah [judul].
   final String keterangan;
@@ -93,7 +93,7 @@ class KerangkaPanel extends StatelessWidget {
                 style: Huruf.judulLayar.copyWith(height: 1.45),
               ),
             ),
-            samping,
+            ?samping,
           ],
         ),
         Text(keterangan, style: Huruf.isi.copyWith(color: Warna.tintaRedup)),
