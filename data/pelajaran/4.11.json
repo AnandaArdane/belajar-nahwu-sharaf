@@ -1,0 +1,503 @@
+{
+  "format": 1,
+  "id": "4.11",
+  "judul": "Memilah setiap kata",
+  "gambaran": "Setiap kata pasti isim, fi'il, atau huruf. Belah dulu yang menempel, lalu cari tandanya.",
+  "poin": ["Belah tempelannya", "Cari tanda isim dan fi'il", "Isim yang perlu dihafal"],
+  "warna": "netral",
+  "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "bagian": ["نَ", "عْبُدُ"], "tandai": [0]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Memilah kata",
+          "kata": {"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ"},
+          "arti": "Menentukan setiap kata itu isim, fi'il, atau huruf.",
+          "isi": "Kata pertama artinya Engkau, {isim|isim}. Kata kedua artinya kami menyembah, {fiil|fi'il}."
+        }
+      ],
+      "catatan": "Karena ini langkah pertama sebelum memahami ayat. Setelah ini, kamu bisa memilah semua kata di al-Fatihah."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Tiga keranjang",
+          "baris": [
+            {
+              "teks": "Isim: ada tandanya",
+              "ket": "ال, tanwin, atau didahului huruf jar",
+              "kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ", "bagian": ["ٱلْ", "حَمْدُ"], "tandai": [0]}
+            },
+            {
+              "teks": "Fi'il: ada tanda atau bentuknya",
+              "ket": "Tanda depan, atau akhiran pelaku",
+              "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "bagian": ["نَ", "عْبُدُ"], "tandai": [0]}
+            },
+            {
+              "teks": "Huruf: tidak ada dua-duanya",
+              "ket": "Cocokkan dengan yang sudah dihafal",
+              "kata": {"lokasi": "96:2:3", "teks": "مِنْ"}
+            }
+          ]
+        }
+      ],
+      "awas": "kata tanpa tanda belum tentu huruf. Kata ganti, kata tunjuk, dan “yang” termasuk {isim|isim}."
+    },
+    "dalam": {
+      "judul": "Empat langkah memilah",
+      "isi": "Kerjakan berurutan, supaya tidak ada yang terlewat.",
+      "baris": [
+        {
+          "teks": "Belah yang menempel",
+          "ket": "Dan, lalu Engkau",
+          "kata": {"lokasi": "1:5:3", "teks": "وَإِيَّاكَ", "bagian": ["وَ", "إِيَّاكَ"], "tandai": [0]}
+        },
+        {
+          "teks": "Cari tanda isim",
+          "ket": "Ada ال, jadi isim",
+          "kata": {"lokasi": "1:6:2", "teks": "ٱلصِّرَٰطَ", "bagian": ["ٱل", "صِّرَٰطَ"], "tandai": [0]}
+        },
+        {
+          "teks": "Cari tanda fi'il",
+          "ket": "Ada huruf mudhara'ah, jadi fi'il",
+          "kata": {"lokasi": "1:5:4", "teks": "نَسْتَعِينُ", "bagian": ["نَ", "سْتَعِينُ"], "tandai": [0]}
+        },
+        {
+          "teks": "Cocokkan dengan hafalan",
+          "ket": "Kata “yang”, jadi isim",
+          "kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab kalam"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Seperti memilah cucian: putih, berwarna, dan yang harus dicuci tangan. Setiap kata cuma masuk satu keranjang: {isim|isim}, {fiil|fi'il}, atau huruf.",
+          "Kamu sudah punya semua alatnya. Sekarang tinggal latihan memakainya bersamaan."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Mencari tanda, bukan menebak arti",
+        "isi": [
+          "Kamu bisa menentukan jenis kata walaupun belum tahu artinya. Caranya dengan mencari tanda di tulisannya.",
+          "Tanda {isim|isim} ada di awal atau akhir kata, misalnya ال dan {tanwin|tanwin}. Tanda {fiil|fi'il} adalah {hurufmudharaah|huruf mudhara'ah} atau akhiran pelaku. Kalau tidak ada tanda, cek dulu isim yang dihafal. Sisanya huruf."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Kartu contekan",
+        "isi": "Tabel ini merangkum tandanya. Bagian berwarna adalah tanda yang dicari.",
+        "grup": [
+          {
+            "nama": "Keranjang isim",
+            "baris": [
+              {
+                "nama": "Ada ال",
+                "arti": "Segala puji",
+                "kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ", "bagian": ["ٱلْ", "حَمْدُ"], "tandai": [0]},
+                "baca": "al-hamdu"
+              },
+              {
+                "nama": "Ada tanwin",
+                "arti": "Maha Esa",
+                "kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ", "bagian": ["أَحَ", "دٌ"], "tandai": [1]},
+                "baca": "ahadun"
+              },
+              {
+                "nama": "Ada huruf jar di depannya",
+                "arti": "Dengan pena",
+                "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]},
+                "baca": "bil-qalami"
+              },
+              {
+                "nama": "Kata ganti, kata tunjuk, “yang”",
+                "arti": "Dihafal",
+                "kata": {"lokasi": "112:1:2", "teks": "هُوَ"},
+                "baca": "huwa"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Kartu contekan",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Keranjang fi'il",
+            "baris": [
+              {
+                "nama": "Ada huruf mudhara'ah",
+                "arti": "Kami menyembah",
+                "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "bagian": ["نَ", "عْبُدُ"], "tandai": [0]},
+                "baca": "na'budu"
+              },
+              {
+                "nama": "Ada akhiran pelaku",
+                "arti": "Engkau beri nikmat",
+                "kata": {"lokasi": "1:7:3", "teks": "أَنْعَمْتَ", "bagian": ["أَنْعَمْ", "تَ"], "tandai": [1]},
+                "baca": "an'amta"
+              },
+              {
+                "nama": "Perintah",
+                "arti": "Bacalah",
+                "kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ"},
+                "baca": "iqra'"
+              }
+            ]
+          },
+          {
+            "nama": "Keranjang huruf",
+            "baris": [
+              {
+                "nama": "Tidak punya semua tanda itu",
+                "arti": "Dari",
+                "kata": {"lokasi": "96:2:3", "teks": "مِنْ"},
+                "baca": "min"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Ma'un ayat 1",
+        "isi": "Pilah semua katanya.",
+        "ayat": {"lokasi": "107:1", "teks": "أَرَءَيْتَ ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ"},
+        "baris": [
+          {
+            "arti": "tahukah kamu. Huruf dan fi'il",
+            "baca": "ara-aita",
+            "kata": {"lokasi": "107:1:1", "teks": "أَرَءَيْتَ"}
+          },
+          {
+            "arti": "yang. Isim, dihafal",
+            "baca": "alladzii",
+            "kata": {"lokasi": "107:1:2", "teks": "ٱلَّذِى"}
+          },
+          {
+            "arti": "mendustakan. Fi'il, diawali ya'",
+            "baca": "yukadzdzibu",
+            "kata": {"lokasi": "107:1:3", "teks": "يُكَذِّبُ"}
+          },
+          {
+            "arti": "agama. Huruf dan isim",
+            "baca": "bid-diin",
+            "kata": {"lokasi": "107:1:4", "teks": "بِٱلدِّينِ"}
+          }
+        ],
+        "penutup": "Kata terakhir isinya dua: “dengan” masuk keranjang huruf, “agama” masuk keranjang {isim|isim}."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Satu tulisan berarti satu jenis",
+            "benar": "Belah dulu. وَٱلْفَتْحُ berisi huruf dan {isim|isim}."
+          },
+          {
+            "salah": "Kalau tidak ada tanda, tebak saja",
+            "benar": "Cocokkan dulu dengan daftar hafalan: kata ganti, kata tunjuk, “yang”, dan kata tanya."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba pilah al-Fatihah",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu fi'il.",
+          "ajak": "Lihat depan dan belakangnya.",
+          "ubin": [
+            {"kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}},
+            {"kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ"}},
+            {"kata": {"lokasi": "1:7:3", "teks": "أَنْعَمْتَ"}},
+            {"kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"}},
+            {"kata": {"lokasi": "1:5:4", "teks": "نَسْتَعِينُ"}},
+            {"kata": {"lokasi": "1:4:2", "teks": "يَوْمِ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang menyebut perbuatan.",
+          "nama": "Fi'il",
+          "isi": "Benar. Bentuknya memberi tahu perbuatan dan pelakunya."
+        },
+        {
+          "minta": "Sekarang tunjukkan isim yang tandanya tidak kelihatan.",
+          "ajak": "Ingat daftar yang dihafal.",
+          "ubin": [
+            {"kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ"}},
+            {"kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}},
+            {"kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"}},
+            {"kata": {"lokasi": "1:6:2", "teks": "ٱلصِّرَٰطَ"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. Tandanya kelihatan di depan kata itu.",
+          "nama": "Isim",
+          "kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"},
+          "isi": "Benar. ٱلَّذِينَ artinya orang-orang yang, dan itu isim maushul."
+        },
+        {
+          "minta": "سَوْفَ تَعْلَمُونَ, kelak kalian tahu. Kata kedua termasuk apa?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "isim"}, {"teks": "fi'il"}, {"teks": "huruf"}],
+          "benar": [1],
+          "salah": "Belum. Ada ta' di depannya, dan “kelak” sebelumnya.",
+          "nama": "Fi'il",
+          "kata": {"lokasi": "102:3:3", "teks": "تَعْلَمُونَ", "bagian": ["تَ", "عْلَمُ", "ونَ"], "tandai": [0, 2]},
+          "isi": "Benar. Ada ta' di depan, -uuna di belakang, dan didahului “kelak”."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Belah dulu yang menempel",
+      "isi": "Satu tulisan bisa berisi dua jenis kata. Tulisan “dan Engkau” berisi huruf dan kata ganti. Pilah setelah dibelah.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "satu tulisan, dua kata",
+            "kata": {"lokasi": "1:5:3", "teks": "وَإِيَّاكَ", "bagian": ["وَ", "إِيَّاكَ"], "tandai": [0], "dari": []}
+          },
+          {"label": "sisanya: Engkau", "kata": {"lokasi": "1:5:1", "teks": "إِيَّاكَ", "dari": []}}
+        ]
+      }
+    },
+    {
+      "judul": "Lalu cari tandanya",
+      "isi": "Kalau ada ال atau {tanwin|tanwin}, itu {isim|isim}. Kalau ada {hurufmudharaah|huruf mudhara'ah} atau akhiran pelaku, itu {fiil|fi'il}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "Isim: segala puji",
+            "kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ", "bagian": ["ٱلْ", "حَمْدُ"], "tandai": [0], "dari": []}
+          },
+          {
+            "label": "Fi'il: kami menyembah",
+            "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "bagian": ["نَ", "عْبُدُ"], "tandai": [0], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Tanpa tanda belum tentu huruf",
+      "isi": "Kata ganti, kata tunjuk, kata “yang”, dan kata tanya adalah {isim|isim}. Tandanya tidak tampak, jadi dihafal.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "kata ganti", "kata": {"lokasi": "112:1:2", "teks": "هُوَ", "dari": []}},
+          {"label": "kata tunjuk", "kata": {"lokasi": "2:2:1", "teks": "ذَٰلِكَ", "dari": []}},
+          {"label": "kata “yang”", "kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ", "dari": []}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang termasuk isim?",
+    "syarat": "jenis=isim",
+    "benar": "{kunci} termasuk isim.",
+    "salah": "{pilihan} bukan isim.",
+    "lulus": "Kamu bisa memilah kata tanpa menebak. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"},
+          {"lokasi": "1:7:8", "teks": "وَلَا", "alasan": "Isinya dua huruf: dan, tidak."},
+          {"lokasi": "96:2:3", "teks": "مِنْ", "alasan": "Artinya dari, huruf jar."},
+          {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "alasan": "Fi'il, diawali nun mudhara'ah."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya orang-orang yang. Tandanya tidak tampak, jadi dihafal."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "112:3:1", "teks": "لَمْ", "alasan": "Artinya tidak, huruf nafi."},
+          {"lokasi": "1:7:3", "teks": "أَنْعَمْتَ", "alasan": "Fi'il, akhirannya -ta."},
+          {"lokasi": "2:2:1", "teks": "ذَٰلِكَ"},
+          {"lokasi": "95:5:1", "teks": "ثُمَّ", "alasan": "Artinya kemudian, huruf 'athaf."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya itu. Ini kata tunjuk."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "110:2:4", "teks": "فِى", "alasan": "Artinya di dalam, huruf jar."},
+          {"lokasi": "105:1:3", "teks": "كَيْفَ"},
+          {"lokasi": "112:1:1", "teks": "قُلْ", "alasan": "Artinya katakanlah, fi'il amr."},
+          {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ", "alasan": "Fi'il, diawali ya' mudhara'ah."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya bagaimana. Ini kata tanya yang termasuk isim."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "37:79:2", "teks": "عَلَىٰ", "alasan": "Artinya atas, huruf jar."},
+          {"lokasi": "26:203:2", "teks": "هَلْ", "alasan": "Artinya apakah, huruf istifham."},
+          {"lokasi": "96:1:1", "teks": "ٱقْرَأْ", "alasan": "Artinya bacalah, fi'il amr."},
+          {"lokasi": "112:1:2", "teks": "هُوَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya Dia. Ini kata ganti."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "110:1:2", "teks": "جَآءَ", "alasan": "Artinya telah datang, fi'il madhi."},
+          {"lokasi": "112:1:4", "teks": "أَحَدٌ"},
+          {"lokasi": "103:2:1", "teks": "إِنَّ", "alasan": "Artinya sesungguhnya, termasuk huruf."},
+          {"lokasi": "109:2:1", "teks": "لَآ", "alasan": "Artinya tidak, huruf nafi."}
+        ],
+        "jawab": 1,
+        "alasan": "Tandanya tanwin di akhir kata."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Urutan memilah",
+    "baris": [
+      {
+        "kata": {"lokasi": "1:5:3", "teks": "وَإِيَّاكَ", "bagian": ["وَ", "إِيَّاكَ"], "tandai": [0], "dari": []},
+        "teks": "Belah dulu: dan, Engkau"
+      },
+      {
+        "kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ", "bagian": ["ٱلْ", "حَمْدُ"], "tandai": [0], "dari": []},
+        "teks": "Ada ال: isim"
+      },
+      {
+        "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "bagian": ["نَ", "عْبُدُ"], "tandai": [0], "dari": []},
+        "teks": "Huruf mudhara'ah: fi'il"
+      },
+      {"kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ", "dari": []}, "teks": "Dihafal: kata “yang”, isim"}
+    ],
+    "isi": "Belah, cari tanda {isim|isim}, cari tanda {fiil|fi'il}, lalu cocokkan dengan isim yang dihafal. Kalau semuanya tidak cocok, periksa daftar huruf.",
+    "selain": {"kata": {"lokasi": "96:2:3", "teks": "مِنْ"}, "teks": "Dari. Ada di daftar huruf."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["malik", "ghayr", "dhallin", "mustaqim", "nastain"],
+          "kata": ["mustaqim", "nastain", "malik", "dhallin", "ghayr"],
+          "ingat": {
+            "malik": "Di al-Fatihah ayat 4, sebelum kata hari.",
+            "ghayr": "Di al-Fatihah ayat 7. Ini isim, walaupun artinya bukan.",
+            "dhallin": "Kata terakhir di al-Fatihah.",
+            "mustaqim": "Di al-Fatihah ayat 6, menerangkan jalan.",
+            "nastain": "Kata terakhir di al-Fatihah ayat 5."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "pilah",
+      "judul": "Jenis kata apa yang menyala?",
+      "soal": [
+        {
+          "id": "pilah-1",
+          "kata": {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ"},
+          "jawab": "isim",
+          "alasan": "Tandanya ال di depan."
+        },
+        {
+          "id": "pilah-2",
+          "kata": {"lokasi": "107:1:3", "teks": "يُكَذِّبُ"},
+          "jawab": "fiil",
+          "alasan": "Diawali ya' mudhara'ah. Artinya mendustakan."
+        },
+        {
+          "id": "pilah-3",
+          "kata": {"lokasi": "107:1:4", "teks": "بِٱلدِّينِ", "bagian": ["بِ", "ٱلدِّينِ"], "tandai": [0]},
+          "jawab": "huruf",
+          "alasan": "Ini huruf jar, menempel di depan isim."
+        },
+        {
+          "id": "pilah-4",
+          "kata": {"lokasi": "106:3:3", "teks": "هَـٰذَا"},
+          "jawab": "isim",
+          "alasan": "Ini kata tunjuk. Tandanya tidak tampak, jadi dihafal."
+        },
+        {
+          "id": "pilah-5",
+          "kata": {"lokasi": "93:7:3", "teks": "فَهَدَىٰ", "bagian": ["فَ", "هَدَىٰ"], "tandai": [1]},
+          "jawab": "fiil",
+          "alasan": "Setelah huruf di depannya dilepas, sisanya memberi petunjuk."
+        },
+        {
+          "id": "pilah-6",
+          "kata": {"lokasi": "55:60:1", "teks": "هَلْ"},
+          "jawab": "huruf",
+          "alasan": "Artinya apakah. Kata tanya ini termasuk huruf."
+        },
+        {
+          "id": "pilah-7",
+          "kata": {"lokasi": "109:6:2", "teks": "دِينُكُمْ", "bagian": ["دِينُ", "كُمْ"], "tandai": [1]},
+          "jawab": "isim",
+          "alasan": "Ini kata ganti yang menempel. Kata ganti termasuk isim."
+        },
+        {
+          "id": "pilah-8",
+          "kata": {"lokasi": "112:3:1", "teks": "لَمْ"},
+          "jawab": "huruf",
+          "alasan": "Ini huruf nafi. Artinya tidak."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "1:4", "kata": ["مَـٰلِكِ", "يَوْمِ", "ٱلدِّينِ"]},
+        {"lokasi": "1:7:3-7", "kata": ["أَنْعَمْتَ", "عَلَيْهِمْ", "غَيْرِ", "ٱلْمَغْضُوبِ", "عَلَيْهِمْ"]},
+        {"lokasi": "56:92:5-6", "kata": ["ٱلْمُكَذِّبِينَ", "ٱلضَّآلِّينَ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "1:4:1",
+          "pilihan": ["alim", "kafirun", "malik", "rahim"],
+          "jawab": 2,
+          "alasan": "Siapa yang menguasai? Allah, yang disebut di ayat sebelumnya."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "1:7:5",
+          "pilihan": ["ghayr", "hadza", "min", "hal"],
+          "jawab": 0,
+          "alasan": "Kata ini isim. Jalan siapa yang bukan? Kata sesudahnya menjawab."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "56:92:6",
+          "pilihan": ["muminun", "dhallin", "shalihat", "maghdhub"],
+          "jawab": 1,
+          "alasan": "Disebut bersama orang yang mendustakan."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "1:7:3",
+          "pilihan": ["nabudu", "nastain", "amanu", "anamta"],
+          "jawab": 3,
+          "alasan": "Akhirannya -ta, jadi pelakunya Engkau."
+        }
+      ]
+    }
+  ]
+}

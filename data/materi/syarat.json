@@ -49,6 +49,9 @@
     "tempel=belakang": {"nama": "Di belakang", "sebutan": "tempelan belakang", "pelajaran": "4.5"},
     "dhamir=huruf": {"nama": "Huruf dengan dhamir muttashil", "pelajaran": "4.6"},
     "isim=maushul": {"nama": "Isim maushul", "pelajaran": "4.7", "berarti": "isim"},
-    "isim=istifham": {"nama": "Isim istifham", "pelajaran": "4.8", "berarti": "isim"}
+    "isim=istifham": {"nama": "Isim istifham", "pelajaran": "4.8", "berarti": "isim"},
+    "akar=abd": {"nama": "Akar ع ب د", "pelajaran": "4.9", "akar": "ع ب د"},
+    "akar=illat": {"nama": "Akar dengan huruf 'illat", "pelajaran": "4.10"},
+    "fiil=illat": {"nama": "Fi'il dengan huruf 'illat", "pelajaran": "4.10", "berarti": "fiil", "bentuk": "jenis=fiil;akar=illat"}
   }
 }

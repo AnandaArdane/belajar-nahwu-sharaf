@@ -1,0 +1,147 @@
+{
+  "format": 1,
+  "tahap": 4,
+  "judul": "al-Fatihah ayat 1–7",
+  "hasil": {
+    "isi": "Kamu sudah memilah kata al-Fatihah, mencari akarnya, dan mengartikannya.",
+    "ayat": [
+      {"lokasi": "1:1", "kata": ["بِسْمِ", "ٱللَّهِ", "ٱلرَّحْمَـٰنِ", "ٱلرَّحِيمِ"], "tandai": [0], "arti": "Dengan menyebut nama Allah Yang Maha Pemurah lagi Maha Penyayang."},
+      {"lokasi": "1:2", "kata": ["ٱلْحَمْدُ", "لِلَّهِ", "رَبِّ", "ٱلْعَـٰلَمِينَ"], "tandai": [0], "arti": "Segala puji bagi Allah, Tuhan semesta alam."},
+      {"lokasi": "1:3", "kata": ["ٱلرَّحْمَـٰنِ", "ٱلرَّحِيمِ"], "tandai": [], "arti": "Maha Pemurah lagi Maha Penyayang."},
+      {"lokasi": "1:4", "kata": ["مَـٰلِكِ", "يَوْمِ", "ٱلدِّينِ"], "tandai": [0], "arti": "Yang menguasai hari pembalasan."},
+      {"lokasi": "1:5", "kata": ["إِيَّاكَ", "نَعْبُدُ", "وَإِيَّاكَ", "نَسْتَعِينُ"], "tandai": [0, 1, 3], "arti": "Hanya kepada Engkau-lah kami menyembah dan hanya kepada Engkau-lah kami memohon pertolongan."},
+      {"lokasi": "1:6", "kata": ["ٱهْدِنَا", "ٱلصِّرَٰطَ", "ٱلْمُسْتَقِيمَ"], "tandai": [0, 1, 2], "arti": "Tunjukilah kami jalan yang lurus,"},
+      {"lokasi": "1:7", "kata": ["صِرَٰطَ", "ٱلَّذِينَ", "أَنْعَمْتَ", "عَلَيْهِمْ", "غَيْرِ", "ٱلْمَغْضُوبِ", "عَلَيْهِمْ", "وَلَا", "ٱلضَّآلِّينَ"], "tandai": [1, 2, 5, 7, 8], "arti": "(yaitu) jalan orang-orang yang telah Engkau anugerahkan nikmat kepada mereka; bukan (jalan) mereka yang dimurkai dan bukan (pula jalan) mereka yang sesat."}
+    ]
+  },
+  "latihan": [
+    {
+      "jenis": "pilah",
+      "judul": "Jenis kata apa yang menyala?",
+      "soal": [
+        {
+          "id": "tutup-1",
+          "kata": {"lokasi": "1:1:1", "teks": "بِسْمِ", "bagian": ["بِ", "سْمِ"], "tandai": [0]},
+          "jawab": "huruf",
+          "alasan": "Ini huruf jar, menempel di depan isim."
+        },
+        {
+          "id": "tutup-2",
+          "kata": {"lokasi": "1:5:1", "teks": "إِيَّاكَ"},
+          "jawab": "isim",
+          "alasan": "Ini kata ganti. Tandanya tidak tampak, jadi dihafal."
+        },
+        {
+          "id": "tutup-3",
+          "kata": {"lokasi": "1:6:1", "teks": "ٱهْدِنَا", "bagian": ["ٱهْدِ", "نَا"], "tandai": [0]},
+          "jawab": "fiil",
+          "alasan": "Ini fi'il amr. Akhiran -naa adalah kata ganti yang menempel."
+        },
+        {
+          "id": "tutup-4",
+          "kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"},
+          "jawab": "isim",
+          "alasan": "Artinya orang-orang yang. Kata “yang” termasuk isim."
+        },
+        {
+          "id": "tutup-5",
+          "kata": {"lokasi": "1:7:8", "teks": "وَلَا", "bagian": ["وَ", "لَا"], "tandai": [1]},
+          "jawab": "huruf",
+          "alasan": "Ini huruf nafi, didahului kata “dan”."
+        }
+      ]
+    },
+    {
+      "jenis": "akar",
+      "judul": "Temukan tiga huruf akarnya",
+      "petunjuk": "Mulai dari kanan. Sisanya huruf tambahan.",
+      "penjelasan": "Akarnya {akar}. Kata seakar muncul {seakar} kali di al-Quran. Huruf lainnya tambahan.",
+      "soal": [
+        {
+          "id": "tutup-6",
+          "kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ"},
+          "huruf": ["ا", "ل", "ح", "م", "د"],
+          "akar": "ح م د",
+          "seakar": 63
+        },
+        {
+          "id": "tutup-7",
+          "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"},
+          "huruf": ["ن", "ع", "ب", "د"],
+          "akar": "ع ب د",
+          "seakar": 275
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "1:4", "kata": ["مَـٰلِكِ", "يَوْمِ", "ٱلدِّينِ"]},
+        {"lokasi": "1:5", "kata": ["إِيَّاكَ", "نَعْبُدُ", "وَإِيَّاكَ", "نَسْتَعِينُ"]},
+        {"lokasi": "1:6", "kata": ["ٱهْدِنَا", "ٱلصِّرَٰطَ", "ٱلْمُسْتَقِيمَ"]},
+        {"lokasi": "1:7", "kata": ["صِرَٰطَ", "ٱلَّذِينَ", "أَنْعَمْتَ", "عَلَيْهِمْ", "غَيْرِ", "ٱلْمَغْضُوبِ", "عَلَيْهِمْ", "وَلَا", "ٱلضَّآلِّينَ"]}
+      ],
+      "soal": [
+        {
+          "id": "tutup-8",
+          "nyala": "1:4:1",
+          "pilihan": ["rabb", "malik", "rahman", "alim"],
+          "jawab": 1,
+          "alasan": "Yang dikuasai disebut sesudahnya: hari pembalasan."
+        },
+        {
+          "id": "tutup-9",
+          "nyala": "1:5:4",
+          "pilihan": [
+            {"teks": "kami mengetahui", "dari": ["nahnu", "yalamu"]},
+            {"teks": "kami menyembah", "dari": ["nabudu"]},
+            {"teks": "kami masuk", "dari": ["nahnu", "dakhala"]},
+            {"teks": "kami memohon pertolongan", "dari": ["nastain"], "kutipan": "kami memohon pertolongan"}
+          ],
+          "jawab": 3,
+          "alasan": "Diawali nun, jadi pelakunya kami."
+        },
+        {
+          "id": "tutup-10",
+          "nyala": "1:6:2-3",
+          "pilihan": [
+            {"teks": "jalan yang lurus", "dari": ["shirath", "mustaqim"], "kutipan": "jalan yang lurus"},
+            {"teks": "kota yang aman", "dari": ["balad", "amin"]},
+            {"teks": "hari yang besar", "dari": ["yawm", "azhim"]},
+            {"teks": "rumah yang aman", "dari": ["bayt", "amin"]}
+          ],
+          "jawab": 0,
+          "alasan": "Yang kedua menerangkan sifat jalannya."
+        },
+        {
+          "id": "tutup-11",
+          "nyala": "1:7:3",
+          "pilihan": [
+            {"teks": "Engkau mengetahui", "dari": ["alima"]},
+            {"teks": "Engkau menciptakan", "dari": ["khalaqa"]},
+            {"teks": "Engkau anugerahkan nikmat", "dari": ["anamta"], "kutipan": "Engkau anugerahkan nikmat"},
+            {"teks": "Engkau mendapati", "dari": ["wajada"]}
+          ],
+          "jawab": 2,
+          "alasan": "Akhirannya -ta, jadi pelakunya Engkau."
+        },
+        {
+          "id": "tutup-12",
+          "nyala": "1:7:6",
+          "pilihan": ["dhallin", "maghdhub", "muminun", "kafirun"],
+          "jawab": 1,
+          "alasan": "Akarnya غ ض ب."
+        },
+        {
+          "id": "tutup-13",
+          "nyala": "1:7:9",
+          "pilihan": ["maghdhub", "kafirun", "muminun", "dhallin"],
+          "jawab": 3,
+          "alasan": "Akarnya ض ل ل."
+        }
+      ]
+    }
+  ]
+}

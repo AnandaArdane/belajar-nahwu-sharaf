@@ -108,6 +108,44 @@
     ]},
     {"id": "ayy", "ar": "أَىّ", "pelajaran": "4.8", "arti": [
       {"arti": "yang mana", "lokasi": "55:25:1", "kutipan": "nikmat Tuhan kamu yang manakah"}
+    ]},
+    {"id": "nashr", "ar": "نَصْر", "pelajaran": "4.9", "arti": [
+      {"arti": "pertolongan", "lokasi": "110:1:3", "kutipan": "telah datang pertolongan Allah"}
+    ]},
+    {"id": "hasada", "ar": "حَسَدَ", "pelajaran": "4.9", "arti": [
+      {"arti": "dengki", "lokasi": "113:5:5", "kutipan": "apabila ia dengki"}
+    ]},
+    {"id": "masjid", "ar": "مَسْجِد", "pelajaran": "4.9", "arti": [
+      {"arti": "masjid", "lokasi": "9:108:5", "kutipan": "masjid yang didirikan"}
+    ]},
+    {"id": "abd", "ar": "عَبْد", "pelajaran": "4.9", "arti": [
+      {"arti": "hamba", "lokasi": "96:10:1", "kutipan": "seorang hamba"}
+    ]},
+    {"id": "maghdhub", "ar": "مَغْضُوب", "pelajaran": "4.9", "arti": [
+      {"arti": "yang dimurkai", "lokasi": "1:7:6", "kutipan": "mereka yang dimurkai"}
+    ]},
+    {"id": "kana", "ar": "كَانَ", "pelajaran": "4.10", "arti": [
+      {"arti": "adalah", "lokasi": "110:3:6", "kutipan": "Sesungguhnya Dia adalah Maha Penerima tobat"}
+    ]},
+    {"id": "huda", "ar": "هُدًى", "pelajaran": "4.10", "arti": [
+      {"arti": "petunjuk", "lokasi": "2:2:6", "kutipan": "petunjuk bagi mereka yang bertakwa"}
+    ]},
+    {"id": "ihdi", "ar": "ٱهْدِ", "pelajaran": "4.10", "arti": [
+      {"arti": "tunjukilah", "lokasi": "1:6:1", "kutipan": "Tunjukilah kami"}
+    ]},
+    {"id": "ghawa", "ar": "غَوَىٰ", "pelajaran": "4.10", "arti": [
+      {"arti": "keliru", "lokasi": "53:2:5", "kutipan": "tidak pula keliru"}
+    ]},
+    {"id": "malik", "ar": "مَـٰلِك", "pelajaran": "4.11", "arti": [
+      {"arti": "yang menguasai", "lokasi": "1:4:1", "kutipan": "Yang menguasai"}
+    ]},
+    {"id": "ghayr", "ar": "غَيْر", "pelajaran": "4.11", "arti": [
+      {"arti": "bukan", "lokasi": "1:7:5", "kutipan": "bukan (jalan) mereka"},
+      {"arti": "tidak", "lokasi": "70:28:4", "kutipan": "tidak dapat orang merasa aman"},
+      {"arti": "kecuali", "lokasi": "51:36:4", "kutipan": "kecuali sebuah rumah"}
+    ]},
+    {"id": "dhallin", "ar": "ضَآلِّين", "pelajaran": "4.11", "arti": [
+      {"arti": "yang sesat", "lokasi": "1:7:9", "kutipan": "mereka yang sesat"}
     ]}
   ]
 }

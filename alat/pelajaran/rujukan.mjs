@@ -229,6 +229,15 @@ export const bolehFrasa = (syarat) => Object.hasOwn(FRASA, syarat);
 export const penuhiPilihan = (syarat, kata, r) => (kata.length === 1 ? penuhi(syarat, kata[0], r) : FRASA[syarat](kata, r));
 
 /**
+ * Syarat tentang huruf akar: akar tertentu yang ditulis di `akar` di syarat.json, atau `akar=illat` untuk akar yang
+ * memuat و atau ي. null kalau sumbernya tidak menyebut akarnya, atau satu tulisan berisi dua kata inti.
+ */
+function berakar(syarat, k, r) {
+  if (k.akar.includes('?') || k.akar.includes('+')) return null;
+  return syarat === 'akar=illat' ? /[وي]/.test(k.akar) : k.akar === r.syarat.syarat[syarat].akar;
+}
+
+/**
  * Apakah satu kata memenuhi syarat soal? true, false, atau null kalau datanya
  * tidak cukup jelas. Kata yang null tidak boleh dipakai di soal itu.
  */
@@ -239,6 +248,7 @@ export function penuhi(syarat, k, r) {
     const hasil = gabungan.split(';').map((s) => penuhi(s, k, r));
     return hasil.includes(false) ? false : hasil.includes(null) ? null : true;
   }
+  if (syarat.startsWith('akar=')) return berakar(syarat, k, r);
   const { kelas } = r;
   if (syarat === 'fiil=tanda') return bertandaFiil(k, r);
   if (syarat === 'fiil=objek') return berobjek(k, r);

@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import { periksaJalur, periksaKurikulum, periksaMateri, periksaPelajaran, periksaPenutup, periksaPilihan, periksaSemua } from './periksa.mjs';
 import { tolakAkar } from './akar.mjs';
 import { Konteks } from './konteks.mjs';
-import { LATIHAN, periksaBabak } from './soal.mjs';
+import { DITANYA, LATIHAN, periksaBabak } from './soal.mjs';
 import { bacaFolder, bacaJson, bacaRujukan, penuhi, penuhiPilihan } from './rujukan.mjs';
 import { pecahBentuk } from './tashrif.mjs';
 
@@ -647,4 +647,42 @@ test('tempelan yang diketuk harus dipotong tepat di batasnya', () => {
   assert.match(masalah((s) => { s.kata.bagian = ['فَ', 'سَيَكْفِي', 'كَهُمُ']; }), /bagian 0 tidak memuat tempel=depan/);
   assert.match(masalah((s) => { s.kata.bagian = ['فَسَ', 'يَكْفِيكَ', 'هُمُ']; }), /bagian 2 tidak memuat tempel=belakang/);
   assert.match(masalah((s) => { delete s.jawab[2]; }), /tandanya menurut data: tempel=depan, tempel=belakang/);
+});
+
+test('syarat akar= dan fiil=illat dibaca dari akar katanya', () => {
+  const uji = (syarat, hasil, ...lokasi) => {
+    for (const l of lokasi) assert.equal(penuhi(syarat, r.kata.get(l), r), hasil, `${syarat} ${l}`);
+  };
+  // نَعْبُدُ, عَـٰبِدُونَ
+  uji('akar=abd', true, '1:5:2', '109:3:3');
+  // بَعْدُ: hurufnya sama, urutannya berbeda
+  uji('akar=abd', false, '95:7:3', '1:7:3');
+  // قَالَ, يَلِدْ, ٱهْدِنَا, هُدًى: huruf 'illatnya berubah atau hilang
+  uji('akar=illat', true, '2:30:2', '112:3:2', '1:6:1', '2:2:6');
+  // يَعْلَمُ, ٱلْمَغْضُوبِ: ya' dan wawunya tambahan
+  uji('akar=illat', false, '100:9:2', '1:7:6');
+  // وَوَضَعَ fi'il, هُدًى isim
+  uji('fiil=illat', true, '55:7:3', '53:2:5');
+  uji('fiil=illat', false, '2:2:6', '55:7:2');
+
+  const tanpaAkar = { ...r, syarat: salin(r.syarat) };
+  delete tanpaAkar.syarat.syarat['akar=abd'].akar;
+  assert.match(periksaMateri(tanpaAkar).join('\n'), /akar=abd.*akar/);
+  tanpaAkar.syarat.syarat['akar=abd'].akar = 'ع ع ع';
+  assert.match(periksaMateri(tanpaAkar).join('\n'), /akar ع ع ع tidak ada di data/);
+});
+
+test('kata yang menyala harus di potongan pertama ayatnya', () => {
+  const p = salin(pelajaran['4.11.json']);
+  const b = p.latihan.find((l) => l.jenis === 'arti-ayat');
+  assert.deepEqual(periksaPelajaran(p, r), []);
+  // Aplikasi hanya menampilkan potongan pertama, jadi ٱلضَّآلِّينَ di potongan kedua tidak tampak.
+  b.ayat.push({ ...bacaFolder('data/penutup/')['tahap-4.json'].latihan.find((l) => l.jenis === 'arti-ayat').ayat.find((a) => a.lokasi === '1:7') });
+  b.soal.at(-1).nyala = '1:7:9';
+  assert.match(periksaPelajaran(p, r).join('\n'), /nyala 1:7:9 tidak ada di potongan pertama ayatnya/);
+});
+
+test('kata yang ditanyakan latihan pilah dan akar ikut dihitung', () => {
+  const kata = { lokasi: '1:5:2' };
+  for (const jenis of ['pilah', 'akar']) assert.deepEqual(DITANYA[jenis]({ kata }), ['1:5:2']);
 });
