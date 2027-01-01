@@ -18,6 +18,7 @@
 | `lib/latihan/pilah.dart` | Jenis `pilah`: memilih isim, fi'il, atau huruf untuk kata yang menyala |
 | `lib/latihan/tashrif.dart` | Jenis `tashrif`: memilih bentuk fi'il untuk satu pelaku |
 | `lib/latihan/akar.dart` | Jenis `akar`: detektif akar, memilih tiga huruf akar satu kata |
+| `lib/latihan/kenapa.dart` | Jenis `kenapa`: memilih alasan harakat akhir satu isim di ayatnya |
 | `lib/latihan/ketuk_tanda.dart` | Jenis `ketuk-tanda`. Tampilannya di [`KetukTanda`](latihan-ketuk.md) |
 | `lib/komponen/kerangka_soal.dart` | Judul, isi, penjelasan, dan tombol. Bergulir sendiri ke penjelasannya di layar kecil |
 | `lib/komponen/umpan_balik.dart` | Penjelasan jawaban |
@@ -80,10 +81,20 @@ Jenis yang belum terdaftar ditolak saat berkasnya dibaca.
 - Yang ditolak: isim tanpa akar di sumbernya, nama, akar yang memuat و, ي, atau hamzah, dan kata yang asalnya diperselisihkan, misalnya شَيْطَـٰن. Akar yang hurufnya berubah menunggu Tahap 9.
 - Contohnya ada di `alat/pelajaran/uji/akar.json`. Isi yang sebenarnya ditulis di pelajaran 4.9.
 
+## Kenapa harakatnya begitu?
+
+- Tiga pilihan alasan, dijawab sekali. Alasannya syarat `kedudukan=` di `data/materi/syarat.json`, jadi kedudukan yang belum diajarkan tidak bisa muncul, juga sebagai pengecoh.
+- Kuncinya dari `data/olahan/irab-isim.tsv`. Isim yang tidak lolos [saringan i'rab](../alat/irab-isim/README.md) ditolak pemeriksa, misalnya وَٱلْفَتْحُ yang ma'thuf.
+- Harakat di judul dan di lingkaran diambil dari bagian kata yang ditandai. Di رَبُّكَ yang ditandai بُّ, bukan كَ.
+- `alasan` wajib menyebut kata yang menentukan i'rabnya, misalnya fi'il atau huruf jarnya.
+- Kutipan kitab di bawah penjelasannya ditulis sekali di `kaidah` di `syarat.json`, bersama rujukannya.
+- `kedudukan=pelaku` dan `kedudukan=dikenai` adalah sebutan sementara di 5.3, sebelum nama fa'il dan maf'ul bih diajarkan di Tahap 6. Keduanya tidak boleh menjadi pilihan bersama nama aslinya, dan pemeriksa menolaknya.
+- Contohnya di `alat/pelajaran/uji/kenapa.json`. Isi yang sebenarnya ditulis bersama pelajarannya.
+
 ## Mencobanya di ponsel
 
 ```sh
 flutter run -t test/uji_latihan.dart --dart-define=berkas=$(base64 -w0 alat/pelajaran/uji/tahap-1.json)
 ```
 
-`test/pilah_test.dart` membandingkan papan Pilah, JawabBenar, dan JawabKeliru. `test/tashrif_test.dart` membandingkan papan Tashrif dan JawabTashrif. `test/akar_test.dart` membandingkan papan Akar dan JawabAkar. `test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, dan semua papan berburu di ayat. `test/pasang_arti_test.dart` membandingkan keempat papan pasangkan arti, lalu memainkan ke-40 kata Tahap 1. Isi papan lain disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.
+`test/pilah_test.dart` membandingkan papan Pilah, JawabBenar, dan JawabKeliru. `test/tashrif_test.dart` membandingkan papan Tashrif dan JawabTashrif. `test/akar_test.dart` membandingkan papan Akar dan JawabAkar. `test/kenapa_test.dart` membandingkan papan Kenapa dan JawabKenapa. `test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, dan semua papan berburu di ayat. `test/pasang_arti_test.dart` membandingkan keempat papan pasangkan arti, lalu memainkan ke-40 kata Tahap 1. Isi papan lain disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.

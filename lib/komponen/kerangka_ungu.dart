@@ -76,9 +76,10 @@ class KerangkaUngu extends StatelessWidget {
               ),
               ConstrainedBox(
                 constraints: BoxConstraints(
-                  minHeight: min(
-                    tinggiPanel,
-                    tinggi * KerangkaPanel.panelTerkecil,
+                  // Setinggi di desain kalau layarnya juga.
+                  minHeight: max(
+                    min(tinggiPanel, tinggi * KerangkaPanel.panelTerkecil),
+                    tinggiPanel * skala,
                   ),
                   maxHeight: tinggi * KerangkaPanel.panelTerbesar,
                 ),
@@ -149,9 +150,12 @@ class _DiAtasPutih extends StatelessWidget {
 /// Petunjuk tanpa kotak selama soal dikerjakan, dengan [tombol] di bawahnya
 /// kalau ada.
 class PetunjukPolos extends StatelessWidget {
-  const PetunjukPolos(this.teks, {super.key, this.tombol});
+  const PetunjukPolos(this.teks, {super.key, this.gayaArab, this.tombol});
 
   final String teks;
+
+  /// Lihat [Kalimat.gayaArab].
+  final TextStyle? gayaArab;
   final Widget? tombol;
 
   @override
@@ -175,9 +179,11 @@ class PetunjukPolos extends StatelessWidget {
                 liveRegion: true,
                 child: DefaultTextStyle.merge(
                   textAlign: TextAlign.center,
-                  child: Kalimat([
-                    (teks: teks, istilah: null),
-                  ], gaya: Huruf.keterangan.copyWith(color: Warna.tintaRedup)),
+                  child: Kalimat(
+                    [(teks: teks, istilah: null)],
+                    gayaArab: gayaArab,
+                    gaya: Huruf.keterangan.copyWith(color: Warna.tintaRedup),
+                  ),
                 ),
               ),
             ),

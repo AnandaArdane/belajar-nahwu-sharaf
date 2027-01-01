@@ -1,6 +1,8 @@
 // Membaca semua data yang dirujuk berkas pelajaran, dan menjawab pertanyaan tentangnya.
 import { readdirSync, readFileSync } from 'node:fs';
+import { KOLOM_LOLOS } from '../irab-isim/saring.mjs';
 import { bacaTabel } from '../kata/periksa.mjs';
+import { bacaTsv } from '../kata/tabel.mjs';
 
 const akar = new URL('../../', import.meta.url);
 export const bacaJson = (jalur) => JSON.parse(readFileSync(new URL(jalur, akar), 'utf8'));
@@ -52,6 +54,10 @@ export function bacaRujukan() {
     kata: petaKata,
     kelas,
     potongan: potonganKata,
+    // Kedudukan isim yang lolos saringan, menurut lokasi katanya. Lihat alat/irab-isim/README.md.
+    irab: new Map(
+      bacaTsv(readFileSync(new URL('data/olahan/irab-isim.tsv', akar), 'utf8'), KOLOM_LOLOS).map((i) => [i.lokasi.slice(0, i.lokasi.lastIndexOf(':')), i]),
+    ),
     // Banyaknya kata untuk setiap akar.
     seakar,
     // Kata yang diawali huruf seperti بِـ atau وَ. ال tidak dihitung.
@@ -249,6 +255,11 @@ export function penuhi(syarat, k, r) {
     return hasil.includes(false) ? false : hasil.includes(null) ? null : true;
   }
   if (syarat.startsWith('akar=')) return berakar(syarat, k, r);
+  // Kata yang tidak lolos saringan i'rab tidak boleh ditanyakan kedudukannya.
+  if (syarat.startsWith('kedudukan=')) {
+    const irab = r.irab.get(k.lokasi);
+    return irab ? irab.kedudukan === r.syarat.syarat[syarat].kedudukan : null;
+  }
   const { kelas } = r;
   if (syarat === 'fiil=tanda') return bertandaFiil(k, r);
   if (syarat === 'fiil=objek') return berobjek(k, r);

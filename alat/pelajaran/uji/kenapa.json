@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "id": "6.10",
+  "latihan": [
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id": "kenapa-1", "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ", "bagian": ["نَصْ", "رُ"], "tandai": [1]}, "ayat": {"lokasi": "110:1", "kata": ["إِذَا", "جَآءَ", "نَصْرُ", "ٱللَّهِ", "وَٱلْفَتْحُ"]}, "pilihan": ["kedudukan=mubtada", "kedudukan=fail", "kedudukan=naibul-fail"], "jawab": 1, "petunjuk": "Lihat kata tepat sebelum {kata}.", "alasan": "Sebelumnya ada fi'il جَآءَ, jadi {kata} fa'ilnya."},
+        {"id": "kenapa-2", "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْإِنسَـٰ", "نَ"], "tandai": [1]}, "ayat": {"lokasi": "96:2", "kata": ["خَلَقَ", "ٱلْإِنسَـٰنَ", "مِنْ", "عَلَقٍ"]}, "pilihan": ["kedudukan=mubtada", "kedudukan=fail", "kedudukan=maful-bih"], "jawab": 2, "petunjuk": "Cari yang menciptakan dan yang diciptakan.", "alasan": "Yang diciptakan adalah manusia, jadi {kata} maf'ul bih dari خَلَقَ."},
+        {"id": "kenapa-3", "kata": {"lokasi": "103:2:4", "teks": "خُسْرٍ", "bagian": ["خُسْ", "رٍ"], "tandai": [1]}, "ayat": {"lokasi": "103:2", "kata": ["إِنَّ", "ٱلْإِنسَـٰنَ", "لَفِى", "خُسْرٍ"]}, "pilihan": ["kedudukan=mudhaf-ilaih", "kedudukan=majrur", "kedudukan=khabar"], "jawab": 1, "petunjuk": "Lihat huruf tepat sebelum {kata}.", "alasan": "Sebelumnya ada huruf jar فِى."},
+        {"id": "kenapa-4", "kata": {"lokasi": "105:1:5", "teks": "رَبُّكَ", "bagian": ["رَ", "بُّ", "كَ"], "tandai": [1]}, "ayat": {"lokasi": "105:1", "kata": ["أَلَمْ", "تَرَ", "كَيْفَ", "فَعَلَ", "رَبُّكَ", "بِأَصْحَـٰبِ", "ٱلْفِيلِ"]}, "pilihan": ["kedudukan=fail", "kedudukan=naibul-fail", "kedudukan=mubtada"], "jawab": 0, "petunjuk": "Siapa yang bertindak?", "alasan": "Yang bertindak adalah Tuhanmu, jadi {kata} fa'il dari فَعَلَ."},
+        {"id": "kenapa-5", "kata": {"lokasi": "110:3:7", "teks": "تَوَّابًۢا", "bagian": ["تَوَّا", "بًۢا"], "tandai": [1]}, "ayat": {"lokasi": "110:3:5-7", "kata": ["إِنَّهُۥ", "كَانَ", "تَوَّابًۢا"]}, "pilihan": ["kedudukan=khabar-kana", "kedudukan=maful-bih", "kedudukan=isim-inna"], "jawab": 0, "petunjuk": "Cari kata kana di depannya.", "alasan": "Kata كَانَ menashabkan khabarnya, yaitu {kata}."}
+      ]
+    }
+  ]
+}

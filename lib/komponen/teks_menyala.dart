@@ -10,6 +10,7 @@ class TeksMenyala extends StatelessWidget {
     super.key,
     required this.menyala,
     this.baru = const {},
+    this.redup = Warna.garisPudar,
     this.ukuran = 24,
     this.tinggi = 1.95,
     this.tebal = FontWeight.w500,
@@ -23,6 +24,9 @@ class TeksMenyala extends StatelessWidget {
 
   /// Yang baru menyala, ditandai dengan latar kuning.
   final Set<int> baru;
+
+  /// Warna kata yang tidak menyala.
+  final Color redup;
 
   final double ukuran;
 
@@ -44,7 +48,7 @@ class TeksMenyala extends StatelessWidget {
     );
     return Text.rich(
       TextSpan(
-        style: tulisan('', tinggi, Warna.garisPudar).style,
+        style: tulisan('', tinggi, redup).style,
         children: [
           for (final (i, teks) in kata.indexed) ...[
             if (i > 0) const TextSpan(text: ' '),
@@ -69,11 +73,7 @@ class TeksMenyala extends StatelessWidget {
                 ),
               )
             else
-              tulisan(
-                teks,
-                tinggi,
-                menyala.contains(i) ? Warna.kuning : Warna.garisPudar,
-              ),
+              tulisan(teks, tinggi, menyala.contains(i) ? Warna.kuning : redup),
           ],
         ],
       ),

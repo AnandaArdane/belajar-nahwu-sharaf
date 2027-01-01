@@ -52,6 +52,19 @@
     "isim=istifham": {"nama": "Isim istifham", "pelajaran": "4.8", "berarti": "isim"},
     "akar=abd": {"nama": "Akar ع ب د", "pelajaran": "4.9", "akar": "ع ب د"},
     "akar=illat": {"nama": "Akar dengan huruf 'illat", "pelajaran": "4.10"},
-    "fiil=illat": {"nama": "Fi'il dengan huruf 'illat", "pelajaran": "4.10", "berarti": "fiil", "bentuk": "jenis=fiil;akar=illat"}
+    "fiil=illat": {"nama": "Fi'il dengan huruf 'illat", "pelajaran": "4.10", "berarti": "fiil", "bentuk": "jenis=fiil;akar=illat"},
+    "kedudukan=pelaku": {"nama": "Pelaku", "sebutan": "pelaku", "pelajaran": "5.3", "berarti": "isim", "kedudukan": "fail"},
+    "kedudukan=dikenai": {"nama": "Yang dikenai perbuatan", "sebutan": "yang dikenai perbuatan", "pelajaran": "5.3", "berarti": "isim", "kedudukan": "maful-bih"},
+    "kedudukan=majrur": {"nama": "Setelah huruf jar", "sebutan": "setelah huruf jar", "pelajaran": "5.3", "berarti": "isim", "kedudukan": "majrur", "kaidah": {"teks": "مخفوض بالحرف", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/30"}},
+    "kedudukan=mudhaf-ilaih": {"nama": "Mudhaf ilaih", "sebutan": "mudhaf ilaih", "pelajaran": "5.6", "berarti": "isim", "kedudukan": "mudhaf-ilaih", "kaidah": {"teks": "مخفوض بالإضافة", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/30"}},
+    "kedudukan=mubtada": {"nama": "Mubtada", "sebutan": "mubtada", "pelajaran": "6.2", "berarti": "isim", "kedudukan": "mubtada", "kaidah": {"teks": "المبتدأ هو الاسم المرفوع العاري عن العوامل اللفظية", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/11"}},
+    "kedudukan=khabar": {"nama": "Khabar", "sebutan": "khabar", "pelajaran": "6.2", "berarti": "isim", "kedudukan": "khabar", "kaidah": {"teks": "الخبر هو الاسم المرفوع المسند إليه", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/11"}},
+    "kedudukan=fail": {"nama": "Fa'il", "sebutan": "fa'il", "pelajaran": "6.4", "berarti": "isim", "kedudukan": "fail", "kaidah": {"teks": "الفاعل هو الاسم المرفوع المذكور قبله فعله", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/9"}},
+    "kedudukan=maful-bih": {"nama": "Maf'ul bih", "sebutan": "maf'ul bih", "pelajaran": "6.6", "berarti": "isim", "kedudukan": "maful-bih", "kaidah": {"teks": "الاسم المنصوب الذي يقع به الفعل", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/20"}},
+    "kedudukan=naibul-fail": {"nama": "Na'ibul fa'il", "sebutan": "na'ibul fa'il", "pelajaran": "6.8", "berarti": "isim", "kedudukan": "naibul-fail", "kaidah": {"teks": "الاسم المرفوع الذي لم يذكر معه فاعله", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/10"}},
+    "kedudukan=isim-kana": {"nama": "Isim kana", "sebutan": "isim kana", "pelajaran": "6.9", "berarti": "isim", "kedudukan": "isim-kana", "kaidah": {"teks": "كان وأخواتها فإنها ترفع الاسم وتنصب الخبر", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/13"}},
+    "kedudukan=khabar-kana": {"nama": "Khabar kana", "sebutan": "khabar kana", "pelajaran": "6.9", "berarti": "isim", "kedudukan": "khabar-kana", "kaidah": {"teks": "كان وأخواتها فإنها ترفع الاسم وتنصب الخبر", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/13"}},
+    "kedudukan=isim-inna": {"nama": "Isim inna", "sebutan": "isim inna", "pelajaran": "6.10", "berarti": "isim", "kedudukan": "isim-inna", "kaidah": {"teks": "إن وأخواتها فإنها تنصب الاسم وترفع الخبر", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/14"}},
+    "kedudukan=khabar-inna": {"nama": "Khabar inna", "sebutan": "khabar inna", "pelajaran": "6.10", "berarti": "isim", "kedudukan": "khabar-inna", "kaidah": {"teks": "إن وأخواتها فإنها تنصب الاسم وترفع الخبر", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/14"}}
   }
 }

@@ -4,6 +4,7 @@ import { akar } from './akar.mjs';
 import { kenalDi, mirip, terjemahan, tolakCari } from './balik.mjs';
 import { bolehFrasa, hurufBertugas, kataDi, kerangka, penuhi, tempelan } from './rujukan.mjs';
 import { BATAS, panjang } from './konteks.mjs';
+import { kenapa } from './kenapa.mjs';
 import { bacaBentuk, pecahBentuk, tolakTashrif, tulisanPelaku } from './tashrif.mjs';
 
 const isi = (pola, nilai) => (pola ?? '').replace(/\{(\w+)\}/g, (_, k) => nilai[k] ?? '');
@@ -364,7 +365,7 @@ function tashrif(c, b, di) {
 }
 
 export const CEK = { 'pilih-kata': pilihKata, 'pilih-arti': pilihArti };
-export const LATIHAN = { 'ketuk-tanda': ketukTanda, buru, pilah, 'pasang-arti': pasangArti, 'arti-ayat': artiAyat, tashrif, akar, 'pilih-arab': pilihArab, 'cari-arti': cariArti };
+export const LATIHAN = { 'ketuk-tanda': ketukTanda, buru, pilah, 'pasang-arti': pasangArti, 'arti-ayat': artiAyat, tashrif, akar, 'pilih-arab': pilihArab, 'cari-arti': cariArti, kenapa };
 
 /** Lokasi kata yang ditanyakan, untuk hasil penutup. Jenis yang tidak menunjuk ayat tidak perlu didaftarkan. */
 export const DITANYA = {
@@ -372,9 +373,13 @@ export const DITANYA = {
   buru: (s) => s.jawab,
   pilah: (s) => [s.kata.lokasi],
   akar: (s) => [s.kata.lokasi],
+  kenapa: (s) => [s.kata.lokasi],
   'arti-ayat': (s) => [s.nyala],
   'cari-arti': (s) => [s.cari],
 };
+
+/** Isian yang boleh ada di judul latihan, diisi dari soalnya. */
+const ISIAN_JUDUL = { 'cari-arti': ['arti'], kenapa: ['harakat'] };
 
 /** Memeriksa satu cek paham atau satu latihan, lalu semua soalnya. */
 export function periksaBabak(c, b, di, jenis, minimal = 1) {
@@ -382,7 +387,7 @@ export function periksaBabak(c, b, di, jenis, minimal = 1) {
   if (jenis === CEK) {
     c.teks(b.tanya, `${di}.tanya`, { maks: BATAS.tanya });
     c.teks(b.lulus, `${di}.lulus`, { maks: BATAS.umpan });
-  } else c.teks(b.judul, `${di}.judul`, { maks: BATAS.judul, isian: b.jenis === 'cari-arti' ? ['arti'] : [] });
+  } else c.teks(b.judul, `${di}.judul`, { maks: BATAS.judul, isian: ISIAN_JUDUL[b.jenis] ?? [] });
   const periksaSoal = jenis[b.jenis](c, b, di);
   if (!c.daftar(b.soal, `${di}.soal`, minimal)) return;
   b.soal.forEach((s, i) => {

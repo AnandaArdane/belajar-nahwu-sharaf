@@ -3,7 +3,7 @@
 import { fileURLToPath } from 'node:url';
 import { memuatKata } from '../kosakata/periksa.mjs';
 import { hurufKata } from './akar.mjs';
-import { BATAS, FORMAT, Konteks } from './konteks.mjs';
+import { BATAS, FORMAT, Konteks, panjang } from './konteks.mjs';
 import { bacaFolder, bacaRujukan, kataDi, rapikanIstilah } from './rujukan.mjs';
 import { CEK, DITANYA, LATIHAN, periksaBabak } from './soal.mjs';
 import { periksaTeori } from './teori.mjs';
@@ -196,7 +196,14 @@ export function periksaMateri(r) {
   for (const [id, s] of Object.entries(r.syarat.syarat)) {
     const di = `syarat.${id}`;
     if (!/^(al|tanwin|[a-z]+=[a-z0-9-]+)$/.test(id)) c.catat(di, 'syarat tidak dikenal');
-    if (!c.bidang(s, di, ['nama', 'pelajaran', ...(id.startsWith('jenis=') ? ['padanan'] : []), ...(id.startsWith('akar=') && id !== 'akar=illat' ? ['akar'] : [])], ['berarti', 'bentuk', 'sebutan', 'menempel'])) continue;
+    if (!c.bidang(s, di, ['nama', 'pelajaran', ...(id.startsWith('jenis=') ? ['padanan'] : []), ...(id.startsWith('akar=') && id !== 'akar=illat' ? ['akar'] : []), ...(id.startsWith('kedudukan=') ? ['kedudukan'] : [])], ['berarti', 'bentuk', 'sebutan', 'menempel', ...(id.startsWith('kedudukan=') ? ['kaidah'] : [])])) continue;
+    if (s.kedudukan !== undefined && ![...r.irab.values()].some((x) => x.kedudukan === s.kedudukan)) c.catat(di, `kedudukan ${s.kedudukan} tidak ada di data`);
+    if (s.kaidah !== undefined && c.bidang(s.kaidah, `${di}.kaidah`, ['teks', 'rujukan'])) {
+      // Dikutip dari kitabnya tanpa harakat.
+      if (!/^[\p{Script=Arabic} ]+$/u.test(s.kaidah.teks) || /\p{M}/u.test(s.kaidah.teks)) c.catat(`${di}.kaidah`, 'harus tulisan Arab tanpa harakat');
+      if (panjang(s.kaidah.teks) > BATAS.kaidah) c.catat(`${di}.kaidah`, `${panjang(s.kaidah.teks)} huruf, batasnya ${BATAS.kaidah}`);
+      if (!String(s.kaidah.rujukan).trim()) c.catat(`${di}.kaidah`, 'rujukannya belum diisi');
+    }
     if (s.bentuk !== undefined && !/^[a-z]+=[a-z0-9-]+(;[a-z]+=[a-z0-9-]+)+$/.test(s.bentuk)) c.catat(di, `bentuk ${s.bentuk} salah tulis`);
     if (s.akar !== undefined && !r.seakar.has(s.akar)) c.catat(di, `akar ${s.akar} tidak ada di data`);
     if (s.menempel !== undefined && s.menempel !== true) c.catat(di, 'menempel hanya boleh true');
