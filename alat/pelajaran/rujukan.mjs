@@ -197,6 +197,8 @@ const FRASA = {
   'susunan=isim-inna': ([a, b], r) => innaBersama(a, b, r),
   'susunan=dua-maful': ([a, b], r) => duaMaful(a, b, r),
   'susunan=athaf': ([a, b], r) => mathufBersama(a, b, r),
+  'fiil=nashab': (kata, r) => amilBersama('nashab', kata, r),
+  'fiil=jazm': (kata, r) => amilBersama('jazm', kata, r),
   'nashab=kasrah': ([, b], r) => nashabKasrah(b, r),
   'fiil=tanda': ([a, b], r) => (penandaFiil(a, r) && b.jenis === 'fiil' ? true : gabung([a, b].map((k) => bertandaFiil(k, r)))),
 };
@@ -479,6 +481,43 @@ function mathufBersama(a, b, r) {
     return harakatJelas(a, x) && harakatJelas(b, y) ? false : null;
   }
   return mudhafAtauNaat(a, b, r) || jarMajrur(a, b, r) || bukaFiil(a, b, r) || ismiyyah(a, b, r) ? false : null;
+}
+
+/**
+ * Mudhari' yang nashab atau jazm, hanya dari yang lolos saringan. Madhi, amr, isim, dan huruf tidak pernah nashab sebagai
+ * mudhari'. null untuk amr kalau yang dicari jazm, karena al-Ajurrumiyyah menyebut amr selalu jazm.
+ */
+function mudhariBerirab(nilai, k, r) {
+  const fiil = inti(r.potongan.get(k.lokasi)).filter((p) => p.jenis === 'fiil');
+  if (!fiil.length) return false;
+  if (fiil.length > 1) return null;
+  if (!fiil[0].bentuk.includes('waktu=mudhari')) return nilai === 'jazm' && fiil[0].bentuk.includes('waktu=amr') ? null : false;
+  const i = r.irabFiil.get(k.lokasi);
+  return i ? i.irab === nilai : null;
+}
+
+/** Seperti `mudhariBerirab` untuk dua kata: لَن نُّؤْمِنَ. Kata yang membuatnya nashab atau jazm harus ikut terlihat. */
+function amilBersama(nilai, kata, r) {
+  const hasil = gabung(kata.map((k) => mudhariBerirab(nilai, k, r)));
+  if (!hasil) return hasil;
+  const { lokasi_amil: amil } = r.irabFiil.get(kata.find((k) => mudhariBerirab(nilai, k, r)).lokasi);
+  return kata.some((k) => amil.startsWith(`${k.lokasi}:`)) ? true : null;
+}
+
+/**
+ * Af'al khamsah: mudhari' dengan alif, wawu, atau ya' untuk pelakunya, dari yang lolos saringan. false untuk mudhari' lain,
+ * termasuk yang bersambung nun para perempuan, dan untuk madhi serta amr, misalnya دَخَلُوا۟.
+ */
+function afalKhamsah(k, r) {
+  const fiil = inti(r.potongan.get(k.lokasi)).filter((p) => p.jenis === 'fiil');
+  if (!fiil.length) return false;
+  if (fiil.length > 1) return null;
+  const [{ bentuk }] = fiil;
+  if (!bentuk.includes('waktu=mudhari')) return false;
+  const i = r.irabFiil.get(k.lokasi);
+  if (i) return i.khamsah === 'ya';
+  if (/jins=pr;jumlah=banyak|orang=1|orang=3;jins=\w+;jumlah=satu|orang=2;jins=lk;jumlah=satu/.test(bentuk)) return false;
+  return null;
 }
 
 const fiilDikenai = new WeakMap();
@@ -885,6 +924,8 @@ export function penuhi(syarat, k, r) {
   if (syarat === 'isim=maful-kedua') return mafulKedua(k, r);
   if (syarat === 'isim=mathuf') return isimMathuf(k, r);
   if (syarat === 'fiil=mutaaddi') return mutaaddi(k, r);
+  if (syarat === 'fiil=nashab' || syarat === 'fiil=jazm') return mudhariBerirab(syarat.slice(5), k, r);
+  if (syarat === 'fiil=khamsah') return afalKhamsah(k, r);
   if (syarat === 'isim=naat') return isimNaat(k, r);
   if (syarat === 'tempat=jar') return tempatJar(k, r);
   if (syarat === 'nashab=kasrah') return nashabKasrah(k, r);

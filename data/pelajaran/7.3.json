@@ -1,0 +1,483 @@
+{
+  "format": 1,
+  "id": "7.3",
+  "judul": "Mudhari' jazm",
+  "gambaran": "Kalau di depan mudhari' ada “tidak”, “belum”, “hendaklah”, atau “jangan” tertentu, ia menjadi jazm.",
+  "poin": ["Empat kata yang membuat jazm", "Tiga tanda jazm", "“Jangan” atau “tidak”?"],
+  "warna": "fiil",
+  "kata": {"lokasi": "112:3:1-2", "teks": "لَمْ يَلِدْ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Jawazim",
+          "kata": {"lokasi": "112:3:1", "teks": "لَمْ"},
+          "arti": "Kata yang membuat mudhari' menjadi jazm.",
+          "isi": "Kata ini artinya tidak, untuk yang sudah lewat. {mudhari|Mudhari'} sesudahnya berakhir mati."
+        }
+      ],
+      "catatan": "Karena “tidak pernah”, “jangan”, dan “hendaklah” semuanya memakai {jazm|jazm}."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Tandanya ada tiga",
+          "baris": [
+            {
+              "teks": "Akhirnya sukun",
+              "ket": "Tidak beranak",
+              "kata": {"lokasi": "112:3:2", "teks": "يَلِدْ", "bagian": ["يَلِ", "دْ"], "tandai": [1]}
+            },
+            {
+              "teks": "Nun dibuang",
+              "ket": "Kalian tidak melakukan",
+              "kata": {"lokasi": "2:24:3", "teks": "تَفْعَلُوا۟"}
+            },
+            {
+              "teks": "Huruf 'illat di akhir dibuang",
+              "ket": "Belum melaksanakan. Ya' di akhirnya dibuang",
+              "kata": {"lokasi": "80:23:3", "teks": "يَقْضِ"}
+            }
+          ]
+        }
+      ],
+      "awas": "لَا ada dua. Yang berarti jangan membuat {jazm|jazm}, seperti فَلَا تَقْهَرْ. Yang berarti tidak, tidak mengubah, seperti لَآ أَعْبُدُ."
+    },
+    "dalam": {
+      "judul": "Yang membuat satu fi'il jazm",
+      "isi": "Ada empat yang perlu dihafal.",
+      "baris": [
+        {"teks": "Tidak", "ket": "Untuk yang sudah lewat", "kata": {"lokasi": "112:3:1", "teks": "لَمْ"}},
+        {"teks": "Belum", "ket": "Sampai sekarang", "kata": {"lokasi": "80:23:2-3", "teks": "لَمَّا يَقْضِ"}},
+        {
+          "teks": "Hendaklah",
+          "ket": "Hendaklah mereka menyembah",
+          "kata": {"lokasi": "106:3:1", "teks": "فَلْيَعْبُدُوا۟"}
+        },
+        {
+          "teks": "Jangan",
+          "ket": "Maka jangan sewenang-wenang",
+          "kata": {"lokasi": "93:9:3-4", "teks": "فَلَا تَقْهَرْ"}
+        },
+        {"teks": "لَمَّا di depan madhi", "ket": "Artinya ketika, dan tidak membuat jazm"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab af'al dan bab tanda i'rab"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Kalau {nashib|nashib} membuat ujung {mudhari|mudhari'} berbunyi a, {jazim|jazim} membuatnya diam. Seperti menekan tombol bisu.",
+          "“Tidak”, “belum”, “hendaklah”, dan “jangan” adalah empat tombol bisunya."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa itu jazm?",
+        "isi": [
+          "{jazm|Jazm} adalah keadaan {mudhari|mudhari'} yang akhirnya dimatikan. Jadi bunyi u di ujungnya hilang.",
+          "Ini terjadi kalau di depannya ada {jazim|jazim}, misalnya empat kata di daftar tadi. Dua di antaranya ditulis mirip dengan kata lain, jadi lihat juga ujung fi'ilnya."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Empat tombol bisu",
+        "isi": "Semua contoh memakai kata makan. Bagian berwarna adalah huruf yang dimatikan.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Tidak, tadi",
+                "arti": "Dia tidak makan",
+                "kata": {"bentuk": "لَمْ يَأْكُلْ", "bagian": ["لَمْ يَأْكُ", "لْ"], "tandai": [1]},
+                "baca": "lam ya'kul"
+              },
+              {
+                "nama": "Belum",
+                "arti": "Dia belum makan",
+                "kata": {"bentuk": "لَمَّا يَأْكُلْ", "bagian": ["لَمَّا يَأْكُ", "لْ"], "tandai": [1]},
+                "baca": "lammaa ya'kul"
+              },
+              {
+                "nama": "Hendaklah",
+                "arti": "Hendaklah dia makan",
+                "kata": {"bentuk": "لِيَأْكُلْ", "bagian": ["لِيَأْكُ", "لْ"], "tandai": [1]},
+                "baca": "li-ya'kul"
+              },
+              {
+                "nama": "Jangan",
+                "arti": "Jangan makan",
+                "kata": {"bentuk": "لَا تَأْكُلْ", "bagian": ["لَا تَأْكُ", "لْ"], "tandai": [1]},
+                "baca": "laa ta'kul"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "“Tidak makan” atau “jangan makan”?",
+        "isi": "Tulisan depannya sama-sama لَا.",
+        "baris": [
+          {
+            "teks": "Ujungnya u",
+            "ket": "Tidak. Cuma memberi kabar",
+            "kata": [{"bentuk": "لَا تَأْكُلُ", "bagian": ["لَا تَأْكُ", "لُ"], "tandai": [1]}]
+          },
+          {
+            "teks": "Ujungnya mati",
+            "ket": "Jangan. Melarang",
+            "kata": [{"bentuk": "لَا تَأْكُلْ", "bagian": ["لَا تَأْكُ", "لْ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Ikhlas ayat 4",
+        "isi": "Ada {jazim|jazim} di ayat ini.",
+        "ayat": {"lokasi": "112:4", "teks": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ"},
+        "baris": [
+          {"arti": "dan tidak", "baca": "wa lam", "kata": {"lokasi": "112:4:1", "teks": "وَلَمْ"}},
+          {
+            "arti": "ada",
+            "baca": "yakun",
+            "kata": {"lokasi": "112:4:2", "teks": "يَكُن", "bagian": ["يَكُ", "ن"], "tandai": [1]}
+          },
+          {"arti": "bagi-Nya", "baca": "lahuu", "kata": {"lokasi": "112:4:3", "teks": "لَّهُۥ"}},
+          {"arti": "setara", "baca": "kufuwan", "kata": {"lokasi": "112:4:4", "teks": "كُفُوًا"}},
+          {"arti": "seorang pun", "baca": "ahadun", "kata": {"lokasi": "112:4:5", "teks": "أَحَدٌۢ"}}
+        ],
+        "penutup": "Asalnya يَكُونُ. Karena لَمْ, ujungnya mati. Wawunya ikut hilang, supaya tidak ada dua huruf mati bertemu."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "{jazm|Jazm} selalu {sukun|sukun}",
+            "benar": "Ada tiga tanda: {sukun|sukun}, buang nun, atau buang {hurufillat|huruf 'illat}."
+          },
+          {
+            "salah": "لِـ yang berarti hendaklah sama dengan yang berarti supaya",
+            "benar": "“Supaya” membuat {nashab|nashab}, “hendaklah” membuat {jazm|jazm}. Lihat ujungnya."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari yang jazm",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu mudhari' yang jazm.",
+          "ajak": "Lihat ujung fi'ilnya.",
+          "ubin": [
+            {"kata": {"lokasi": "112:3:2", "teks": "يَلِدْ"}},
+            {"kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}},
+            {"kata": {"lokasi": "93:9:4", "teks": "تَقْهَرْ"}},
+            {"kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ"}},
+            {"kata": {"lokasi": "80:23:3", "teks": "يَقْضِ"}},
+            {"kata": {"lokasi": "2:55:5", "teks": "نُّؤْمِنَ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang akhirnya mati, atau yang huruf akhirnya dibuang.",
+          "nama": "Jazm",
+          "isi": "Benar. Akhirnya mati, atau huruf akhirnya dibuang."
+        },
+        {
+          "minta": "Tunjukkan “jangan” yang membuat jazm.",
+          "ajak": "Cari yang artinya jangan.",
+          "ubin": [
+            {"kata": {"lokasi": "109:2:1-2", "teks": "لَآ أَعْبُدُ"}},
+            {"kata": {"lokasi": "93:9:3-4", "teks": "فَلَا تَقْهَرْ"}},
+            {"kata": {"lokasi": "112:3:1-2", "teks": "لَمْ يَلِدْ"}},
+            {"kata": {"lokasi": "2:55:4-5", "teks": "لَن نُّؤْمِنَ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Cari yang melarang, bukan yang mengabarkan.",
+          "nama": "Jangan",
+          "kata": {"lokasi": "93:9:3-4", "teks": "فَلَا تَقْهَرْ"},
+          "isi": "Benar. Ini larangan, jadi fi'ilnya berakhir sukun."
+        },
+        {
+          "minta": "لَا تَكْتُبْ artinya apa?",
+          "ajak": "Lihat harakat huruf terakhirnya.",
+          "ubin": [{"teks": "kamu tidak menulis"}, {"teks": "jangan menulis"}, {"teks": "kamu tidak akan menulis"}],
+          "benar": [1],
+          "salah": "Belum. Ujungnya mati. Itu kabar, atau larangan?",
+          "nama": "Jangan",
+          "kata": {"bentuk": "لَا تَكْتُبْ", "bagian": ["لَا تَكْتُ", "بْ"], "tandai": [1]},
+          "isi": "Benar. Ujungnya mati, jadi ini larangan."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Empat kata yang mematikan akhirnya",
+      "isi": "لَمْ berarti tidak, لَمَّا belum. Dua lagi “hendaklah” dan “jangan”. {mudhari|Mudhari'} sesudahnya {jazm|jazm}, dan keempatnya disebut {jazim|jazim}.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "belum melaksanakan",
+            "kata": {"lokasi": "80:23:2-3", "teks": "لَمَّا يَقْضِ", "dari": ["yaqdhi"]}
+          },
+          {
+            "label": "hendaklah menyembah",
+            "kata": {"lokasi": "106:3:1", "teks": "فَلْيَعْبُدُوا۟", "dari": []}
+          },
+          {
+            "label": "jangan sewenang-wenang",
+            "kata": {"lokasi": "93:9:3-4", "teks": "فَلَا تَقْهَرْ", "dari": ["taqhar"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Tiga cara menandainya",
+      "isi": "Biasanya {sukun|sukun}. {afalkhamsah|Af'al khamsah} membuang nunnya. Kalau huruf akhirnya 'illat, huruf itu yang dibuang.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "sukun",
+            "kata": {"lokasi": "112:3:2", "teks": "يَلِدْ", "bagian": ["يَلِ", "دْ"], "tandai": [1], "dari": []}
+          },
+          {"label": "nun dibuang", "kata": {"lokasi": "2:24:3", "teks": "تَفْعَلُوا۟", "dari": []}},
+          {
+            "label": "huruf 'illat dibuang",
+            "kata": {"lokasi": "80:23:3", "teks": "يَقْضِ", "dari": ["yaqdhi"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "“Jangan”, atau “tidak”?",
+      "isi": "لَا ada dua. Yang berarti jangan membuat {jazm|jazm}. Yang berarti tidak cuma mengabarkan, jadi {mudhari|mudhari'}-nya tetap {rafa|rafa'}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "jangan: jazm",
+            "kata": {"lokasi": "93:9:3-4", "teks": "فَلَا تَقْهَرْ", "dari": ["taqhar"]}
+          },
+          {
+            "label": "tidak: tetap rafa'",
+            "kata": {"lokasi": "109:2:1-2", "teks": "لَآ أَعْبُدُ", "dari": []}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana mudhari' yang jazm?",
+    "syarat": "fiil=jazm",
+    "benar": "{kunci} jazm.",
+    "salah": "{pilihan} tidak jazm.",
+    "lulus": "Kamu sudah bisa menemukan mudhari' jazm. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "109:2:1-2", "teks": "لَآ أَعْبُدُ", "alasan": "Ini tidak, bukan jangan. Jadi rafa'."},
+          {"lokasi": "112:3:1-2", "teks": "لَمْ يَلِدْ"},
+          {"lokasi": "2:55:4-5", "teks": "لَن نُّؤْمِنَ", "alasan": "Sesudah “tidak akan” nashab."},
+          {"lokasi": "110:1:2-3", "teks": "جَآءَ نَصْرُ", "alasan": "Fi'ilnya madhi."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya tidak beranak. Tandanya sukun."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ", "alasan": "Tidak ada yang mengubahnya, jadi rafa'."},
+          {"lokasi": "20:33:1-2", "teks": "كَىْ نُسَبِّحَكَ", "alasan": "Sesudah “supaya” nashab."},
+          {"lokasi": "107:3:1-2", "teks": "وَلَا يَحُضُّ", "alasan": "Ini tidak, bukan jangan. Jadi rafa'."},
+          {"lokasi": "93:10:3-4", "teks": "فَلَا تَنْهَرْ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya maka jangan menghardik. Tandanya sukun."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "80:23:2-3", "teks": "لَمَّا يَقْضِ"},
+          {"lokasi": "90:5:3-4", "teks": "لَّن يَقْدِرَ", "alasan": "Sesudah “tidak akan” nashab."},
+          {"lokasi": "105:1:4-5", "teks": "فَعَلَ رَبُّكَ", "alasan": "Fi'ilnya madhi."},
+          {"lokasi": "100:9:1-2", "teks": "أَفَلَا يَعْلَمُ", "alasan": "Ini tidak biasa, jadi tetap rafa'."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya belum melaksanakan. Huruf 'illat di akhirnya dibuang."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ", "alasan": "Nunnya masih ada, jadi rafa'."},
+          {"lokasi": "106:3:1", "teks": "فَلْيَعْبُدُوا۟"},
+          {"lokasi": "78:15:1", "teks": "لِّنُخْرِجَ", "alasan": "Lamnya berarti supaya, jadi nashab."},
+          {"lokasi": "12:68:2", "teks": "دَخَلُوا۟", "alasan": "Ini madhi."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya hendaklah mereka menyembah. Nunnya dibuang."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "2:24:4-5", "teks": "وَلَن تَفْعَلُوا۟", "alasan": "Nunnya dibuang, tetapi karena “tidak akan”. Jadi nashab."},
+          {"lokasi": "4:28:3-4", "teks": "أَن يُخَفِّفَ", "alasan": "Di depannya ada nashib."},
+          {"lokasi": "2:24:2-3", "teks": "لَّمْ تَفْعَلُوا۟"},
+          {"lokasi": "91:9:1-2", "teks": "قَدْ أَفْلَحَ", "alasan": "Fi'ilnya madhi."}
+        ],
+        "jawab": 2,
+        "alasan": "Di depannya لَمْ. Nunnya dibuang, jadi jazm."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Mudhari' jazm",
+    "baris": [
+      {"kata": {"lokasi": "112:3:1-2", "teks": "لَمْ يَلِدْ", "dari": []}, "teks": "Tidak: jazm dengan sukun"},
+      {"kata": {"lokasi": "106:3:1", "teks": "فَلْيَعْبُدُوا۟", "dari": []}, "teks": "Hendaklah: nun dibuang"},
+      {
+        "kata": {"lokasi": "80:23:2-3", "teks": "لَمَّا يَقْضِ", "dari": ["yaqdhi"]},
+        "teks": "Belum: huruf 'illat dibuang"
+      },
+      {
+        "kata": {"lokasi": "93:9:3-4", "teks": "فَلَا تَقْهَرْ", "dari": ["taqhar"]},
+        "teks": "Jangan: jazm dengan sukun"
+      }
+    ],
+    "isi": "Lihat {jazim|jazim} di depannya, lalu lihat ujung fi'ilnya: {sukun|sukun}, nun dibuang, atau {hurufillat|huruf 'illat} dibuang.",
+    "selain": {"kata": {"lokasi": "109:2:1-2", "teks": "لَآ أَعْبُدُ"}, "teks": "Artinya tidak, jadi tetap rafa'."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["taqhar", "sail", "yaqdhi", "yanzhur", "thaam"],
+          "kata": ["yanzhur", "thaam", "taqhar", "sail", "yaqdhi"],
+          "ingat": {
+            "taqhar": "Ada di adh-Dhuha ayat 9, yang dilarang terhadap anak yatim.",
+            "sail": "Ada di adh-Dhuha ayat 10, yang tidak boleh dihardik.",
+            "yaqdhi": "Ada di 'Abasa ayat 23, yang belum dilakukan manusia.",
+            "yanzhur": "Ada di at-Tariq ayat 5, yang hendaknya dilakukan manusia.",
+            "thaam": "Ada di 'Abasa ayat 24, yang dimakan manusia."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru mudhari' jazm",
+      "syarat": ["fiil=jazm"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "112:3", "kata": ["لَمْ", "يَلِدْ", "وَلَمْ", "يُولَدْ"]}],
+          "petunjuk": "Ketuk mudhari' yang jazm. Ada dua.",
+          "jawab": ["112:3:2", "112:3:4"],
+          "umpan": {
+            "112:3:1": "Artinya tidak. Itu jazimnya.",
+            "112:3:2": "Benar, artinya beranak. Akhirnya sukun.",
+            "112:3:3": "Artinya dan tidak. Itu jazimnya.",
+            "112:3:4": "Benar, artinya diperanakkan. Akhirnya sukun."
+          },
+          "alasan": "Setiap mudhari' di ayat ini punya jazimnya sendiri.",
+          "arti": {"ayat": "112:3", "teks": "Dia tiada beranak dan tiada pula diperanakkan,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "75:16", "kata": ["لَا", "تُحَرِّكْ", "بِهِۦ", "لِسَانَكَ", "لِتَعْجَلَ", "بِهِۦٓ"]}],
+          "petunjuk": "Ketuk mudhari' yang jazm. Ada satu.",
+          "jawab": ["75:16:2"],
+          "umpan": {
+            "75:16:1": "Artinya jangan. Itu jazimnya.",
+            "75:16:2": "Benar, artinya menggerakkan. Akhirnya sukun, karena dilarang.",
+            "75:16:3": "Artinya dengannya. Itu huruf jar dan kata ganti.",
+            "75:16:4": "Artinya lidahmu. Itu isim dan kata ganti.",
+            "75:16:5": "Artinya karena hendak cepat-cepat. Lamnya nashib, jadi nashab.",
+            "75:16:6": "Artinya dengannya. Itu huruf jar dan kata ganti."
+          },
+          "alasan": "Ada dua mudhari'. Yang pertama jazm karena jangan, yang kedua nashab karena lam.",
+          "arti": {
+            "ayat": "75:16",
+            "teks": "Janganlah kamu gerakkan lidahmu untuk (membaca) Al-Qur`ān karena hendak cepat-cepat (menguasai)nya."
+          }
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "80:23", "kata": ["كَلَّا", "لَمَّا", "يَقْضِ", "مَآ", "أَمَرَهُۥ"]}],
+          "petunjuk": "Ketuk mudhari' yang jazm. Ada satu.",
+          "jawab": ["80:23:3"],
+          "umpan": {
+            "80:23:1": "Artinya sekali-kali jangan. Itu huruf, bukan jazim.",
+            "80:23:2": "Artinya belum. Itu jazimnya.",
+            "80:23:3": "Benar, artinya melaksanakan. Huruf 'illat di akhirnya dibuang.",
+            "80:23:4": "Artinya apa yang. Itu isim.",
+            "80:23:5": "Artinya Dia memerintahnya. Itu fi'il madhi."
+          },
+          "alasan": "Akhirnya kasrah, bukan sukun. Yang dibuang ya' di ujungnya.",
+          "arti": {
+            "ayat": "80:23",
+            "teks": "Sekali-kali jangan; manusia itu belum melaksanakan apa yang diperintahkan Allah kepadanya,"
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "93:9", "kata": ["فَأَمَّا", "ٱلْيَتِيمَ", "فَلَا", "تَقْهَرْ"]},
+        {"lokasi": "93:10", "kata": ["وَأَمَّا", "ٱلسَّآئِلَ", "فَلَا", "تَنْهَرْ"]},
+        {"lokasi": "80:23", "kata": ["كَلَّا", "لَمَّا", "يَقْضِ", "مَآ", "أَمَرَهُۥ"]},
+        {"lokasi": "86:5", "kata": ["فَلْيَنظُرِ", "ٱلْإِنسَـٰنُ", "مِمَّ", "خُلِقَ"]},
+        {"lokasi": "80:24", "kata": ["فَلْيَنظُرِ", "ٱلْإِنسَـٰنُ", "إِلَىٰ", "طَعَامِهِۦٓ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "93:9:4",
+          "pilihan": ["yaduu", "yamnau", "hasada", "taqhar"],
+          "jawab": 3,
+          "alasan": "Jazm dengan sukun, karena ada jangan."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "93:10:2",
+          "pilihan": ["yatim", "sail", "miskin", "dhayf"],
+          "jawab": 1,
+          "alasan": "Ini yang tidak boleh dihardik."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "80:23:3",
+          "pilihan": ["yaqdhi", "yalamu", "zada", "yadkhulun"],
+          "jawab": 0,
+          "alasan": "Jazm karena ada “belum”. Ya' di akhirnya dibuang."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "86:5:1",
+          "pilihan": ["yalamu", "yasalu", "yanzhur", "khalaqa"],
+          "jawab": 2,
+          "alasan": "Jazm karena lam yang berarti hendaklah. Dibaca -ril supaya tersambung."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "80:24:4",
+          "pilihan": ["nimah", "maa", "habb", "thaam"],
+          "jawab": 3,
+          "alasan": "Ini majrur. Yang hendaknya diperhatikan manusia."
+        }
+      ]
+    }
+  ]
+}

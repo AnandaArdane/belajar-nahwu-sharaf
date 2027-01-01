@@ -1018,6 +1018,33 @@ test("syarat inna, dua maf'ul bih, dan ma'thuf hanya memakai kata yang jelas", (
   uji('isim=mathuf', false, '95:1:1', '103:1:1', '110:1:4');
 });
 
+test("syarat mudhari' nashab, jazm, dan af'al khamsah hanya memakai kata yang lolos saringan", () => {
+  const uji = (syarat, hasil, ...lokasi) => {
+    for (const l of lokasi) {
+      const kata = kataDi(l, r);
+      assert.equal(penuhiPilihan(syarat, kata, r), hasil, `${syarat} ${kata.map((k) => k.teks).join(' ')} ${l}`);
+    }
+  };
+  uji('fiil=nashab', true, '2:55:4-5', '20:33:1-2', '4:28:3-4', '51:33:1', '75:5:4', '2:24:5');
+  // Rafa', jazm, madhi, amr, dan حَتَّىٰ sebelum isim
+  uji('fiil=nashab', false, '1:5:1-2', '112:3:1-2', '110:1:2-3', '96:1:1', '97:5:3-4', '78:15:3');
+  uji('fiil=jazm', true, '112:3:1-2', '93:9:3-4', '80:23:2-3', '106:3:1', '2:24:2-3');
+  uji('fiil=jazm', false, '109:2:1-2', '100:9:1-2', '2:24:4-5', '78:15:1', '12:68:2');
+  // Amr disebut jazm di al-Ajurrumiyyah
+  uji('fiil=jazm', null, '96:1:1');
+  // Kata yang membuatnya nashab atau jazm tidak ikut terlihat
+  uji('fiil=nashab', null, '2:55:5-6');
+  uji('fiil=jazm', null, '112:4:2-3');
+  // Tidak lolos saringan, misalnya karena 'athaf
+  uji('fiil=nashab', null, '20:118:7');
+
+  uji('fiil=khamsah', true, '109:2:4', '55:6:3', '27:33:12', '2:24:3', '2:24:5', '106:3:1');
+  // Bentuk lain, nun para perempuan, madhi, amr, dan jamak salim
+  uji('fiil=khamsah', false, '1:5:2', '99:4:2', '2:233:2', '12:68:2', '96:19:4', '1:2:4');
+  // Fi'il yang tidak lolos tetapi bentuknya af'al khamsah
+  uji('fiil=khamsah', null, '61:8:2');
+});
+
 test("syarat fiil=mutaaddi memakai objek yang disebut, dan lazim tidak pernah punya objek di data", () => {
   const uji = (hasil, ...lokasi) => {
     for (const l of lokasi) assert.equal(penuhi('fiil=mutaaddi', r.kata.get(l), r), hasil, l);

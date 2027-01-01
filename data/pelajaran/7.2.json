@@ -1,0 +1,483 @@
+{
+  "format": 1,
+  "id": "7.2",
+  "judul": "Af'al khamsah",
+  "gambaran": "Lima bentuk mudhari' tidak memakai harakat sebagai tanda. Lihat nun di akhirnya: masih ada, atau dibuang?",
+  "poin": ["Lima bentuk mudhari'", "Nun ada: rafa'", "Nun dibuang: nashab atau jazm"],
+  "warna": "fiil",
+  "kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Af'al khamsah",
+          "kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ", "bagian": ["تَعْبُدُو", "نَ"], "tandai": [1]},
+          "arti": "Lima bentuk mudhari' yang tandanya huruf nun, bukan harakat.",
+          "isi": "Selama nun di akhirnya masih ada, {fiil|fi'il} ini {rafa|rafa'}."
+        }
+      ],
+      "catatan": "Karena ini jawaban dari pelajaran 3.7: kenapa nun-nya kadang hilang."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Lihat nunnya",
+          "baris": [
+            {
+              "teks": "Rafa': nun ada",
+              "ket": "Kalian menyembah",
+              "kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ", "bagian": ["تَعْبُدُو", "نَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Nashab: nun dibuang",
+              "ket": "Kalian tidak akan melakukannya",
+              "kata": {"lokasi": "2:24:4-5", "teks": "وَلَن تَفْعَلُوا۟"}
+            },
+            {
+              "teks": "Jazm: nun dibuang juga",
+              "ket": "Kalian tidak melakukannya",
+              "kata": {"lokasi": "2:24:2-3", "teks": "لَّمْ تَفْعَلُوا۟"}
+            }
+          ]
+        }
+      ],
+      "awas": "Bentuk {nashab|nashab} dan jazmnya sama persis. Lihat huruf di depannya untuk membedakan."
+    },
+    "dalam": {
+      "judul": "Kelima bentuknya",
+      "isi": "Semuanya {mudhari|mudhari'} yang ada tambahan alif, wawu, atau ya' untuk pelakunya.",
+      "baris": [
+        {"teks": "Wawu: mereka", "ket": "Mereka masuk", "kata": {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ"}},
+        {
+          "teks": "Wawu: kalian",
+          "ket": "Kalian menyembah",
+          "kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ"}
+        },
+        {
+          "teks": "Alif: mereka atau kalian berdua",
+          "ket": "Keduanya tunduk",
+          "kata": {"lokasi": "55:6:3", "teks": "يَسْجُدَانِ"}
+        },
+        {
+          "teks": "Ya': kamu, satu perempuan",
+          "ket": "Kamu perintahkan",
+          "kata": {"lokasi": "27:33:12", "teks": "تَأْمُرِينَ"}
+        },
+        {
+          "teks": "Nun para perempuan berbeda",
+          "ket": "Itu pelakunya, jadi tidak pernah dibuang",
+          "kata": {"lokasi": "2:233:2", "teks": "يُرْضِعْنَ"}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab tanda i'rab. an-Nahw al-Wadhih"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Lima bentuk ini punya nun di ujungnya, seperti tutup pulpen. Waktu {rafa|rafa'}, tutupnya terpasang. Begitu ada {nashib|nashib} atau {jazim|jazim} di depannya, tutupnya dilepas.",
+          "Jadi kamu tidak melihat {harakat|harakat}, tetapi melihat ada atau tidaknya nun."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kenapa nun-nya yang dilihat?",
+        "isi": [
+          "Lima bentuk {mudhari|mudhari'} ini punya akhiran untuk pelakunya: alif, wawu, atau ya'. Sesudah akhiran itu ada nun.",
+          "{harakat|Harakat} di huruf terakhir tidak dipakai sebagai tanda. Tandanya adalah nun itu sendiri. Ada nun berarti {rafa|rafa'}. Nun dibuang berarti {nashab|nashab} atau {jazm|jazm}."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Lima bentuk dari “makan”",
+        "isi": "Yang berwarna adalah nun, tanda {rafa|rafa'}. Bentuk tanpa nunnya ditulis di sampingnya. Sesudah wawu muncul alif yang tidak dibaca.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Mereka berdua",
+                "arti": "Tanpa nun: يَأْكُلَا",
+                "kata": {"lokasi": "5:75:15", "teks": "يَأْكُلَانِ", "bagian": ["يَأْكُلَا", "نِ"], "tandai": [1]},
+                "baca": "ya'kulaani"
+              },
+              {
+                "nama": "Kalian berdua",
+                "arti": "Tanpa nun: تَأْكُلَا",
+                "kata": {"bentuk": "تَأْكُلَانِ", "bagian": ["تَأْكُلَا", "نِ"], "tandai": [1]},
+                "baca": "ta'kulaani"
+              },
+              {
+                "nama": "Mereka",
+                "arti": "Tanpa nun: يَأْكُلُوا",
+                "kata": {"lokasi": "2:174:15", "teks": "يَأْكُلُونَ", "bagian": ["يَأْكُلُو", "نَ"], "tandai": [1]},
+                "baca": "ya'kuluuna"
+              },
+              {
+                "nama": "Kalian",
+                "arti": "Tanpa nun: تَأْكُلُوا",
+                "kata": {"lokasi": "3:49:33", "teks": "تَأْكُلُونَ", "bagian": ["تَأْكُلُو", "نَ"], "tandai": [1]},
+                "baca": "ta'kuluuna"
+              },
+              {
+                "nama": "Kamu, perempuan",
+                "arti": "Tanpa nun: تَأْكُلِي",
+                "kata": {"bentuk": "تَأْكُلِينَ", "bagian": ["تَأْكُلِي", "نَ"], "tandai": [1]},
+                "baca": "ta'kuliina"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Nun-nya tidak ada. Nashab atau jazm?",
+        "isi": "Lihat ke depan.",
+        "baris": [
+          {
+            "teks": "Ada “tidak akan” atau “supaya”",
+            "ket": "Nashab",
+            "kata": [{"lokasi": "2:24:4-5", "teks": "وَلَن تَفْعَلُوا۟"}]
+          },
+          {
+            "teks": "Ada “tidak” untuk yang lewat, atau “jangan”",
+            "ket": "Jazm",
+            "kata": [{"lokasi": "2:24:2-3", "teks": "لَّمْ تَفْعَلُوا۟"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Ma'un ayat 6 dan 7",
+        "isi": "Nun-nya masih ada, berarti {rafa|rafa'}.",
+        "ayat": {"lokasi": "107:6", "teks": "ٱلَّذِينَ هُمْ يُرَآءُونَ"},
+        "baris": [
+          {
+            "arti": "orang-orang yang",
+            "baca": "alladziina",
+            "kata": {"lokasi": "107:6:1", "teks": "ٱلَّذِينَ"}
+          },
+          {"arti": "mereka", "baca": "hum", "kata": {"lokasi": "107:6:2", "teks": "هُمْ"}},
+          {
+            "arti": "berbuat riya",
+            "baca": "yuraa-uuna",
+            "kata": {"lokasi": "107:6:3", "teks": "يُرَآءُونَ", "bagian": ["يُرَآءُو", "نَ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Di depan fi'ilnya tidak ada {nashib|nashib} atau {jazim|jazim}, jadi nun-nya aman. Di ayat 7, وَيَمْنَعُونَ juga begitu."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Alif sesudah wawu adalah pengganti nun",
+            "benar": "Alif itu cuma penanda tulisan, sama seperti di {madhi|madhi}."
+          },
+          {
+            "salah": "Nun pada يَأْكُلْنَ juga dibuang",
+            "benar": "Tidak. Itu nun para perempuan, dan ia pelakunya."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari nunnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu yang sedang rafa'.",
+          "ajak": "Cari yang nunnya masih ada.",
+          "ubin": [
+            {"kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ"}},
+            {"kata": {"lokasi": "2:24:3", "teks": "تَفْعَلُوا۟"}},
+            {"kata": {"lokasi": "2:13:19", "teks": "يَعْلَمُونَ"}},
+            {"kata": {"lokasi": "106:3:1", "teks": "فَلْيَعْبُدُوا۟"}},
+            {"kata": {"lokasi": "55:6:3", "teks": "يَسْجُدَانِ"}},
+            {"kata": {"lokasi": "12:68:2", "teks": "دَخَلُوا۟"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari mudhari' yang masih punya nun di akhirnya.",
+          "nama": "Rafa'",
+          "isi": "Benar. Nun di akhirnya masih ada."
+        },
+        {
+          "minta": "Pada وَلَن تَفْعَلُوا۟: apa i'rab fi'ilnya?",
+          "ajak": "Artinya: kalian tidak akan melakukannya.",
+          "ubin": [{"teks": "rafa'"}, {"teks": "nashab"}, {"teks": "jazm"}],
+          "benar": [1],
+          "salah": "Belum. Lihat huruf di depannya. Artinya “tidak akan”.",
+          "nama": "Nashab",
+          "kata": {"lokasi": "2:24:5", "teks": "تَفْعَلُوا۟"},
+          "isi": "Benar. Ada لَنْ di depannya, dan tandanya nun yang dibuang."
+        },
+        {
+          "minta": "“Jangan kalian makan”, لَا ... Pilih yang mana?",
+          "ajak": "Ingat, nun dibuang saat jazm.",
+          "ubin": [
+            {"kata": {"lokasi": "3:49:33", "teks": "تَأْكُلُونَ"}},
+            {"kata": {"bentuk": "تَأْكُلُوا"}},
+            {"kata": {"bentuk": "أَكَلْتُمْ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. “Jangan” membuat jazm. Bagaimana nunnya?",
+          "nama": "Jazm",
+          "kata": {"bentuk": "تَأْكُلُوا"},
+          "isi": "Benar. “Jangan” membuat jazm, jadi nun-nya dibuang."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Nun adalah tanda rafa'",
+      "isi": "{mudhari|Mudhari'} yang pelakunya alif, wawu, atau ya' diakhiri nun. Nun itu tanda {rafa|rafa'}, bukan bagian dari pelakunya.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "kalian menyembah",
+            "kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ", "bagian": ["تَعْبُدُو", "نَ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "berdua tunduk",
+            "kata": {"lokasi": "55:6:3", "teks": "يَسْجُدَانِ", "bagian": ["يَسْجُدَا", "نِ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "kamu perintahkan",
+            "kata": {"lokasi": "27:33:12", "teks": "تَأْمُرِينَ", "bagian": ["تَأْمُرِي", "نَ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Nunnya dibuang",
+      "isi": "Saat {nashab|nashab} atau {jazm|jazm}, nunnya dibuang. Sesudah wawu muncul alif yang tidak dibaca. Bentuknya sama, jadi lihat huruf di depannya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "nashab: tidak akan",
+            "kata": {"lokasi": "2:24:4-5", "teks": "وَلَن تَفْعَلُوا۟", "dari": []}
+          },
+          {"label": "jazm: tidak", "kata": {"lokasi": "2:24:2-3", "teks": "لَّمْ تَفْعَلُوا۟", "dari": []}}
+        ]
+      }
+    },
+    {
+      "judul": "Yang mirip tetapi bukan",
+      "isi": "Kata pertama {madhi|madhi}, jadi memang tidak pernah punya nun. Di kata kedua, nunnya para perempuan, yaitu pelakunya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "madhi: mereka masuk", "kata": {"lokasi": "12:68:2", "teks": "دَخَلُوا۟", "dari": []}},
+          {"label": "nun para perempuan", "kata": {"lokasi": "2:233:2", "teks": "يُرْضِعْنَ", "dari": []}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana af'al khamsah?",
+    "syarat": "fiil=khamsah",
+    "benar": "{kunci} termasuk af'al khamsah.",
+    "salah": "{pilihan} bukan af'al khamsah.",
+    "lulus": "Kamu sudah bisa mengenali af'al khamsah. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "109:2:2", "teks": "أَعْبُدُ", "alasan": "Akhirnya tanpa tambahan."},
+          {"lokasi": "107:7:1", "teks": "وَيَمْنَعُونَ"},
+          {"lokasi": "1:2:4", "teks": "ٱلْعَـٰلَمِينَ", "alasan": "Ini isim, bukan fi'il."},
+          {"lokasi": "12:68:2", "teks": "دَخَلُوا۟", "alasan": "Ini madhi."}
+        ],
+        "jawab": 1,
+        "alasan": "Pelakunya wawu. Nunnya ada, jadi rafa'."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "2:55:5", "teks": "نُّؤْمِنَ", "alasan": "Nunnya huruf asli. Pelakunya kami."},
+          {"lokasi": "99:4:2", "teks": "تُحَدِّثُ", "alasan": "Tidak ada tambahan di akhirnya."},
+          {"lokasi": "55:6:3", "teks": "يَسْجُدَانِ"},
+          {"lokasi": "105:4:1", "teks": "تَرْمِيهِم", "alasan": "Ya'-nya huruf asli, bukan pelaku."}
+        ],
+        "jawab": 2,
+        "alasan": "Pelakunya alif: berdua. Nunnya ada, jadi rafa'."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "2:24:3", "teks": "تَفْعَلُوا۟"},
+          {"lokasi": "103:3:3", "teks": "ءَامَنُوا۟", "alasan": "Ini madhi."},
+          {"lokasi": "96:5:5", "teks": "يَعْلَمْ", "alasan": "Akhirnya tanpa tambahan."},
+          {"lokasi": "96:19:4", "teks": "وَٱسْجُدْ", "alasan": "Ini amr."}
+        ],
+        "jawab": 0,
+        "alasan": "Nunnya dibuang karena jazm. Pelakunya wawu: kalian."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "1:7:9", "teks": "ٱلضَّآلِّينَ", "alasan": "Ini isim."},
+          {"lokasi": "1:5:4", "teks": "نَسْتَعِينُ", "alasan": "Nunnya huruf asli. Pelakunya kami."},
+          {"lokasi": "110:1:2", "teks": "جَآءَ", "alasan": "Ini madhi."},
+          {"lokasi": "27:33:12", "teks": "تَأْمُرِينَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Pelakunya ya': kamu, satu perempuan. Nunnya ada."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "102:2:2", "teks": "زُرْتُمُ", "alasan": "Ini madhi."},
+          {"lokasi": "106:3:1", "teks": "فَلْيَعْبُدُوا۟"},
+          {"lokasi": "107:5:5", "teks": "سَاهُونَ", "alasan": "Ini isim."},
+          {"lokasi": "107:3:2", "teks": "يَحُضُّ", "alasan": "Akhirnya tanpa tambahan."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya hendaklah mereka menyembah. Nunnya dibuang."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Af'al khamsah",
+    "baris": [
+      {
+        "kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ", "bagian": ["تَعْبُدُو", "نَ"], "tandai": [1], "dari": []},
+        "teks": "Nun ada: rafa'"
+      },
+      {"kata": {"lokasi": "2:24:4-5", "teks": "وَلَن تَفْعَلُوا۟", "dari": []}, "teks": "Nun dibuang: nashab"},
+      {"kata": {"lokasi": "2:24:2-3", "teks": "لَّمْ تَفْعَلُوا۟", "dari": []}, "teks": "Nun dibuang: jazm"}
+    ],
+    "isi": "Kalau pelakunya alif, wawu, atau ya', jangan lihat harakatnya. Lihat nunnya, lalu huruf di depan fi'ilnya.",
+    "selain": {
+      "kata": {"lokasi": "2:233:2", "teks": "يُرْضِعْنَ"},
+      "teks": "Nunnya para perempuan, tidak pernah dibuang."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["tutsirun", "mizan", "tukrimun", "tuhibbun", "tukhsiru"],
+          "kata": ["tuhibbun", "tukhsiru", "tutsirun", "mizan", "tukrimun"],
+          "ingat": {
+            "tutsirun": "Ada di al-A'la ayat 16, tentang kehidupan dunia.",
+            "mizan": "Ada di ar-Rahman ayat 9. Dipakai untuk menimbang.",
+            "tukrimun": "Ada di al-Fajr ayat 17, tentang anak yatim.",
+            "tuhibbun": "Ada di al-Fajr ayat 20, tentang harta benda.",
+            "tukhsiru": "Ada di ar-Rahman ayat 9, yang dilarang saat menimbang."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru af'al khamsah",
+      "syarat": ["fiil=khamsah"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "109:2", "kata": ["لَآ", "أَعْبُدُ", "مَا", "تَعْبُدُونَ"]}],
+          "petunjuk": "Ketuk af'al khamsah. Ada satu.",
+          "jawab": ["109:2:4"],
+          "umpan": {
+            "109:2:1": "Artinya tidak. Itu huruf.",
+            "109:2:2": "Artinya aku menyembah. Mudhari', tetapi tidak ada tambahan di akhirnya.",
+            "109:2:3": "Artinya apa yang. Itu isim.",
+            "109:2:4": "Benar, artinya kalian menyembah. Nunnya ada, jadi rafa'."
+          },
+          "alasan": "Akarnya sama, menyembah. Yang punya wawu dan nun cuma yang pelakunya kalian.",
+          "arti": {"ayat": "109:2", "teks": "Aku tidak akan menyembah apa yang kamu sembah."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "82:12", "kata": ["يَعْلَمُونَ", "مَا", "تَفْعَلُونَ"]}],
+          "petunjuk": "Ketuk af'al khamsah. Ada dua.",
+          "jawab": ["82:12:1", "82:12:3"],
+          "umpan": {
+            "82:12:1": "Benar, artinya mereka mengetahui. Nunnya ada, jadi rafa'.",
+            "82:12:2": "Artinya apa yang. Itu isim.",
+            "82:12:3": "Benar, artinya kalian kerjakan. Nunnya ada, jadi rafa'."
+          },
+          "alasan": "Di depan keduanya tidak ada nashib atau huruf yang membuat jazm, jadi nunnya tetap.",
+          "arti": {"ayat": "82:12", "teks": "mereka mengetahui apa yang kamu kerjakan."}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [
+            {"lokasi": "55:9", "kata": ["وَأَقِيمُوا۟", "ٱلْوَزْنَ", "بِٱلْقِسْطِ", "وَلَا", "تُخْسِرُوا۟", "ٱلْمِيزَانَ"]}
+          ],
+          "petunjuk": "Ketuk af'al khamsah. Ada satu.",
+          "jawab": ["55:9:5"],
+          "umpan": {
+            "55:9:1": "Artinya dan tegakkanlah. Itu amr, bukan mudhari'.",
+            "55:9:2": "Artinya timbangan. Itu maf'ul bih.",
+            "55:9:3": "Artinya dengan adil. Itu huruf jar dan isimnya.",
+            "55:9:4": "Artinya dan jangan. Itu huruf.",
+            "55:9:5": "Benar, artinya kalian mengurangi. Nunnya dibuang, karena ada “jangan”.",
+            "55:9:6": "Artinya neraca. Itu maf'ul bih."
+          },
+          "alasan": "Tanpa nun pun tetap termasuk. Nunnya dibuang karena jazm.",
+          "arti": {
+            "ayat": "55:9",
+            "teks": "Dan tegakkanlah timbangan itu dengan adil dan janganlah kamu mengurangi neraca itu."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "87:16", "kata": ["بَلْ", "تُؤْثِرُونَ", "ٱلْحَيَوٰةَ", "ٱلدُّنْيَا"]},
+        {"lokasi": "89:17", "kata": ["كَلَّا ۖ", "بَل", "لَّا", "تُكْرِمُونَ", "ٱلْيَتِيمَ"]},
+        {"lokasi": "89:20", "kata": ["وَتُحِبُّونَ", "ٱلْمَالَ", "حُبًّا", "جَمًّا"]},
+        {"lokasi": "55:9", "kata": ["وَأَقِيمُوا۟", "ٱلْوَزْنَ", "بِٱلْقِسْطِ", "وَلَا", "تُخْسِرُوا۟", "ٱلْمِيزَانَ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "87:16:2",
+          "pilihan": ["tabudun", "tutsirun", "tuhibbun", "yadkhulun"],
+          "jawab": 1,
+          "alasan": "Nunnya ada, jadi rafa'. Pelakunya kalian."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "89:17:4",
+          "pilihan": ["tuhibbun", "tutsirun", "tabudun", "tukrimun"],
+          "jawab": 3,
+          "alasan": "Di depannya ada “tidak”, tetapi yang ini tidak mengubah. Nunnya tetap ada."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "89:20:1",
+          "pilihan": ["tuhibbun", "tukrimun", "yadkhulun", "tutsirun"],
+          "jawab": 0,
+          "alasan": "Di depannya ada “dan”. Nunnya ada, jadi rafa'."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "55:9:5",
+          "pilihan": ["tuhibbun", "tukrimun", "tukhsiru", "tutsirun"],
+          "jawab": 2,
+          "alasan": "Di depannya ada “jangan”, jadi nunnya dibuang."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "55:9:6",
+          "pilihan": ["maa", "mizan", "bayt", "mal"],
+          "jawab": 1,
+          "alasan": "Ini maf'ul bih, yang dikurangi."
+        }
+      ]
+    }
+  ]
+}

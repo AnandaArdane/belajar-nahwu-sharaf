@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "tahap": 7,
+  "kata": [
+    {"id": "kay", "ar": "كَىْ", "pelajaran": "7.1", "arti": [
+      {"arti": "supaya", "lokasi": "20:33:1", "kutipan": "supaya kami"}
+    ]},
+    {"id": "nusabbih", "ar": "نُسَبِّحَ", "pelajaran": "7.1", "arti": [
+      {"arti": "bertasbih", "lokasi": "20:33:2", "kutipan": "banyak bertasbih"}
+    ]},
+    {"id": "yahsabu", "ar": "يَحْسَبُ", "pelajaran": "7.1", "arti": [
+      {"arti": "mengira", "lokasi": "75:3:1", "kutipan": "Apakah manusia mengira"}
+    ]},
+    {"id": "izham", "ar": "عِظَام", "pelajaran": "7.1", "arti": [
+      {"arti": "tulang belulang", "lokasi": "75:3:5", "kutipan": "tulang belulangnya"}
+    ]},
+    {"id": "habb", "ar": "حَبّ", "pelajaran": "7.1", "arti": [
+      {"arti": "biji-bijian", "lokasi": "78:15:3", "kutipan": "biji-bijian"}
+    ]},
+    {"id": "tutsirun", "ar": "تُؤْثِرُونَ", "pelajaran": "7.2", "arti": [
+      {"arti": "memilih", "lokasi": "87:16:2", "kutipan": "memilih kehidupan duniawi"}
+    ]},
+    {"id": "tukrimun", "ar": "تُكْرِمُونَ", "pelajaran": "7.2", "arti": [
+      {"arti": "memuliakan", "lokasi": "89:17:4", "kutipan": "tidak memuliakan anak yatim"}
+    ]},
+    {"id": "tuhibbun", "ar": "تُحِبُّونَ", "pelajaran": "7.2", "arti": [
+      {"arti": "mencintai", "lokasi": "89:20:1", "kutipan": "kamu mencintai harta benda"}
+    ]},
+    {"id": "tukhsiru", "ar": "تُخْسِرُوا۟", "pelajaran": "7.2", "arti": [
+      {"arti": "mengurangi", "lokasi": "55:9:5", "kutipan": "janganlah kamu mengurangi"}
+    ]},
+    {"id": "mizan", "ar": "مِيزَان", "pelajaran": "7.2", "arti": [
+      {"arti": "neraca", "lokasi": "55:9:6", "kutipan": "neraca itu"}
+    ]},
+    {"id": "taqhar", "ar": "تَقْهَرْ", "pelajaran": "7.3", "arti": [
+      {"arti": "berlaku sewenang-wenang", "lokasi": "93:9:4", "kutipan": "janganlah kamu berlaku sewenang-wenang"}
+    ]},
+    {"id": "sail", "ar": "سَآئِل", "pelajaran": "7.3", "arti": [
+      {"arti": "orang yang minta-minta", "lokasi": "93:10:2", "kutipan": "terhadap orang yang minta-minta"}
+    ]},
+    {"id": "yaqdhi", "ar": "يَقْضِ", "pelajaran": "7.3", "arti": [
+      {"arti": "melaksanakan", "lokasi": "80:23:3", "kutipan": "belum melaksanakan"}
+    ]},
+    {"id": "yanzhur", "ar": "يَنظُرْ", "pelajaran": "7.3", "arti": [
+      {"arti": "memperhatikan", "lokasi": "86:5:1", "kutipan": "hendaklah manusia memperhatikan"}
+    ]},
+    {"id": "thaam", "ar": "طَعَام", "pelajaran": "7.3", "arti": [
+      {"arti": "makanan", "lokasi": "80:24:4", "kutipan": "makanannya"}
+    ]}
+  ]
+}
