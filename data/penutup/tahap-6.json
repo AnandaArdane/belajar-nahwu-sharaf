@@ -1,0 +1,191 @@
+{
+  "format": 1,
+  "tahap": 6,
+  "judul": "al-Kautsar dan al-Qadr",
+  "hasil": {
+    "isi": "Kamu sudah menjelaskan kedudukan kata di dua surah ini, lengkap dengan i'rabnya.",
+    "ayat": [
+      {"lokasi": "108:1", "kata": ["إِنَّآ", "أَعْطَيْنَـٰكَ", "ٱلْكَوْثَرَ"], "tandai": [2], "arti": "Sesungguhnya Kami telah memberikan kepadamu sebuah sungai di surga."},
+      {"lokasi": "108:2", "kata": ["فَصَلِّ", "لِرَبِّكَ", "وَٱنْحَرْ"], "tandai": [], "arti": "Maka dirikanlah salat karena Tuhan-mu dan berkurbanlah."},
+      {"lokasi": "108:3", "kata": ["إِنَّ", "شَانِئَكَ", "هُوَ", "ٱلْأَبْتَرُ"], "tandai": [1, 3], "arti": "Sesungguhnya orang-orang yang membenci kamu, dialah yang terputus."},
+      {"lokasi": "97:1", "kata": ["إِنَّآ", "أَنزَلْنَـٰهُ", "فِى", "لَيْلَةِ", "ٱلْقَدْرِ"], "tandai": [3, 4], "arti": "Sesungguhnya Kami telah menurunkannya (Al-Qur`ān) pada malam kemuliaan."},
+      {"lokasi": "97:2", "kata": ["وَمَآ", "أَدْرَىٰكَ", "مَا", "لَيْلَةُ", "ٱلْقَدْرِ"], "tandai": [3, 4], "arti": "Dan tahukah kamu apakah malam kemuliaan itu?"},
+      {"lokasi": "97:3", "kata": ["لَيْلَةُ", "ٱلْقَدْرِ", "خَيْرٌ", "مِّنْ", "أَلْفِ", "شَهْرٍ"], "tandai": [0, 1, 2, 4], "arti": "Malam kemuliaan itu lebih baik dari seribu bulan."},
+      {"lokasi": "97:4", "kata": ["تَنَزَّلُ", "ٱلْمَلَـٰٓئِكَةُ", "وَٱلرُّوحُ", "فِيهَا", "بِإِذْنِ", "رَبِّهِم", "مِّن", "كُلِّ", "أَمْرٍ"], "tandai": [1, 2], "arti": "Pada malam itu turun malaikat-malaikat dan malaikat Jibril dengan izin Tuhan-nya untuk mengatur segala urusan."},
+      {"lokasi": "97:5", "kata": ["سَلَـٰمٌ", "هِىَ", "حَتَّىٰ", "مَطْلَعِ", "ٱلْفَجْرِ"], "tandai": [4], "arti": "Malam itu (penuh) kesejahteraan sampai terbit fajar."}
+    ]
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru isim inna",
+      "syarat": ["isim=isim-inna"],
+      "soal": [
+        {
+          "id": "tutup-1",
+          "ayat": [{"lokasi": "108:3", "kata": ["إِنَّ", "شَانِئَكَ", "هُوَ", "ٱلْأَبْتَرُ"]}],
+          "petunjuk": "Ketuk isim inna. Ada satu.",
+          "jawab": ["108:3:2"],
+          "umpan": {
+            "108:3:1": "Artinya sesungguhnya. Itu huruf yang membuat isimnya nashab.",
+            "108:3:2": "Benar, artinya orang yang membencimu. Kata “orang yang membenci” nashab.",
+            "108:3:3": "Artinya dia. Itu kata ganti yang menegaskan.",
+            "108:3:4": "Artinya yang terputus. Itu beritanya, rafa'."
+          },
+          "alasan": "Yang dibicarakan orang yang membencimu. Beritanya: dialah yang terputus.",
+          "arti": {"ayat": "108:3", "teks": "Sesungguhnya orang-orang yang membenci kamu, dialah yang terputus."}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru mubtada",
+      "syarat": ["isim=mubtada"],
+      "soal": [
+        {
+          "id": "tutup-2",
+          "ayat": [{"lokasi": "97:3", "kata": ["لَيْلَةُ", "ٱلْقَدْرِ", "خَيْرٌ", "مِّنْ", "أَلْفِ", "شَهْرٍ"]}],
+          "petunjuk": "Ketuk mubtadanya. Ada satu.",
+          "jawab": ["97:3:1"],
+          "umpan": {
+            "97:3:1": "Benar, artinya malam. Ini yang dibicarakan, rafa'.",
+            "97:3:2": "Artinya kemuliaan. Itu mudhaf ilaih, jar.",
+            "97:3:3": "Artinya lebih baik. Itu khabarnya, rafa'.",
+            "97:3:4": "Artinya dari. Itu huruf jar.",
+            "97:3:5": "Artinya seribu. Itu majrur.",
+            "97:3:6": "Artinya bulan. Itu mudhaf ilaih, jar."
+          },
+          "alasan": "Malam kemuliaan itu kenapa? Lebih baik dari seribu bulan.",
+          "arti": {"ayat": "97:3", "teks": "Malam kemuliaan itu lebih baik dari seribu bulan."}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru ma'thuf",
+      "syarat": ["isim=mathuf"],
+      "soal": [
+        {
+          "id": "tutup-3",
+          "ayat": [
+            {"lokasi": "97:4", "kata": ["تَنَزَّلُ", "ٱلْمَلَـٰٓئِكَةُ", "وَٱلرُّوحُ", "فِيهَا", "بِإِذْنِ", "رَبِّهِم", "مِّن", "كُلِّ", "أَمْرٍ"]}
+          ],
+          "petunjuk": "Ketuk ma'thufnya. Ada satu.",
+          "jawab": ["97:4:3"],
+          "umpan": {
+            "97:4:1": "Artinya turun. Itu fi'il.",
+            "97:4:2": "Artinya malaikat-malaikat. Itu fa'il, yang diikuti ma'thuf.",
+            "97:4:3": "Benar, artinya dan malaikat Jibril. Rafa', ikut malaikat-malaikat.",
+            "97:4:4": "Artinya padanya. Itu huruf jar dan kata ganti.",
+            "97:4:5": "Artinya dengan izin. Itu huruf jar dan majrurnya.",
+            "97:4:6": "Artinya Tuhan mereka. Itu mudhaf ilaih.",
+            "97:4:7": "Artinya dari. Itu huruf jar.",
+            "97:4:8": "Artinya segala. Itu majrur.",
+            "97:4:9": "Artinya urusan. Itu mudhaf ilaih."
+          },
+          "alasan": "Siapa yang turun? Malaikat-malaikat, dan malaikat Jibril.",
+          "arti": {
+            "ayat": "97:4",
+            "teks": "Pada malam itu turun malaikat-malaikat dan malaikat Jibril dengan izin Tuhan-nya untuk mengatur segala urusan."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {
+          "id": "tutup-4",
+          "kata": {"lokasi": "97:3:3", "teks": "خَيْرٌ", "bagian": ["خَيْ", "رٌ"], "tandai": [1]},
+          "ayat": {"lokasi": "97:3", "kata": ["لَيْلَةُ", "ٱلْقَدْرِ", "خَيْرٌ", "مِّنْ", "أَلْفِ", "شَهْرٍ"]},
+          "pilihan": ["kedudukan=khabar", "kedudukan=fail", "kedudukan=mudhaf-ilaih"],
+          "jawab": 0,
+          "petunjuk": "Apa berita tentang malam kemuliaan?",
+          "alasan": "Ini berita untuk لَيْلَةُ, jadi {kata} khabar."
+        },
+        {
+          "id": "tutup-5",
+          "kata": {"lokasi": "97:4:2", "teks": "ٱلْمَلَـٰٓئِكَةُ", "bagian": ["ٱلْمَلَـٰٓئِكَ", "ةُ"], "tandai": [1]},
+          "ayat": {"lokasi": "97:4:1-4", "kata": ["تَنَزَّلُ", "ٱلْمَلَـٰٓئِكَةُ", "وَٱلرُّوحُ", "فِيهَا"]},
+          "pilihan": ["kedudukan=mubtada", "kedudukan=naibul-fail", "kedudukan=fail"],
+          "jawab": 2,
+          "petunjuk": "Siapa yang turun?",
+          "alasan": "تَنَزَّلُ berarti turun. Yang turun malaikat-malaikat, jadi {kata} fa'il."
+        },
+        {
+          "id": "tutup-6",
+          "kata": {"lokasi": "97:1:5", "teks": "ٱلْقَدْرِ", "bagian": ["ٱلْقَدْ", "رِ"], "tandai": [1]},
+          "ayat": {"lokasi": "97:1", "kata": ["إِنَّآ", "أَنزَلْنَـٰهُ", "فِى", "لَيْلَةِ", "ٱلْقَدْرِ"]},
+          "pilihan": ["kedudukan=majrur", "kedudukan=mudhaf-ilaih", "kedudukan=khabar"],
+          "jawab": 1,
+          "petunjuk": "Kata sebelumnya berarti malam. Malam apa?",
+          "alasan": "Kata kedua sesudah لَيْلَةِ, jadi {kata} mudhaf ilaih."
+        },
+        {
+          "id": "tutup-7",
+          "kata": {"lokasi": "97:3:5", "teks": "أَلْفِ", "bagian": ["أَلْ", "فِ"], "tandai": [1]},
+          "ayat": {"lokasi": "97:3", "kata": ["لَيْلَةُ", "ٱلْقَدْرِ", "خَيْرٌ", "مِّنْ", "أَلْفِ", "شَهْرٍ"]},
+          "pilihan": ["kedudukan=mudhaf-ilaih", "kedudukan=khabar", "kedudukan=majrur"],
+          "jawab": 2,
+          "petunjuk": "Lihat kata tepat sebelum {kata}.",
+          "alasan": "مِّنْ artinya dari. Ia huruf jar, jadi {kata} majrur."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "108:1", "kata": ["إِنَّآ", "أَعْطَيْنَـٰكَ", "ٱلْكَوْثَرَ"]},
+        {"lokasi": "108:3", "kata": ["إِنَّ", "شَانِئَكَ", "هُوَ", "ٱلْأَبْتَرُ"]},
+        {"lokasi": "97:1", "kata": ["إِنَّآ", "أَنزَلْنَـٰهُ", "فِى", "لَيْلَةِ", "ٱلْقَدْرِ"]},
+        {"lokasi": "97:3", "kata": ["لَيْلَةُ", "ٱلْقَدْرِ", "خَيْرٌ", "مِّنْ", "أَلْفِ", "شَهْرٍ"]},
+        {"lokasi": "97:5", "kata": ["سَلَـٰمٌ", "هِىَ", "حَتَّىٰ", "مَطْلَعِ", "ٱلْفَجْرِ"]}
+      ],
+      "soal": [
+        {
+          "id": "tutup-8",
+          "nyala": "108:1:3",
+          "pilihan": ["masjid", "kawtsar", "kitab", "jannah"],
+          "jawab": 1,
+          "alasan": "Ini yang diberikan, jadi nashab."
+        },
+        {
+          "id": "tutup-9",
+          "nyala": "108:3:4",
+          "pilihan": ["abtar", "dhallin", "mustaqim", "makul"],
+          "jawab": 0,
+          "alasan": "Ini berita tentang orang yang membencimu, jadi rafa'."
+        },
+        {
+          "id": "tutup-10",
+          "nyala": "97:1:4-5",
+          "pilihan": [
+            {"teks": "hari kiamat", "dari": ["yawm", "qiyamah"]},
+            {"teks": "hari pembalasan", "dari": ["yawm", "din"]},
+            {"teks": "musim dingin", "dari": ["syita"]},
+            {"teks": "malam kemuliaan", "dari": ["laylah", "qadr"], "kutipan": "malam kemuliaan"}
+          ],
+          "jawab": 3,
+          "alasan": "Ini mudhaf dan mudhaf ilaih. Jar karena huruf فِى."
+        },
+        {
+          "id": "tutup-11",
+          "nyala": "97:3:3",
+          "pilihan": ["aliyah", "azhim", "khayr", "amin"],
+          "jawab": 2,
+          "alasan": "Ini khabar. Mubtadanya malam kemuliaan."
+        },
+        {
+          "id": "tutup-12",
+          "nyala": "97:5:5",
+          "pilihan": ["nahar", "syams", "maghrib", "fajr"],
+          "jawab": 3,
+          "alasan": "Ini mudhaf ilaih: terbit fajar."
+        }
+      ]
+    }
+  ]
+}

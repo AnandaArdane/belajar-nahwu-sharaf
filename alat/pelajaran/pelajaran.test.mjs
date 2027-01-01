@@ -986,6 +986,38 @@ test("syarat susunan=naibul-fail, susunan=khabar-kana, dan isim=khabar-kana hany
   }
 });
 
+test("syarat inna, dua maf'ul bih, dan ma'thuf hanya memakai kata yang jelas", () => {
+  const uji = (syarat, hasil, ...lokasi) => {
+    for (const l of lokasi) {
+      const kata = kataDi(l, r);
+      assert.equal(penuhiPilihan(syarat, kata, r), hasil, `${syarat} ${kata.map((k) => k.teks).join(' ')} ${l}`);
+    }
+  };
+  uji('susunan=isim-inna', true, '103:2:1-2', '2:173:22-23', '42:17:9-10', '99:5:1-2', '2:251:22-23');
+  // Sesudah إِنَّمَا tetap rafa', dan إِن yang berarti jika masuk ke fi'il
+  uji('susunan=isim-inna', false, '49:10:1-2', '68:22:5-6', '4:96:5-6', '104:2:2-3', '96:2:3-4');
+  // Isimnya di belakang
+  uji('susunan=isim-inna', null, '75:17:1-2');
+  uji('isim=isim-inna', true, '108:3:2', '103:2:2');
+  uji('isim=isim-inna', false, '108:3:1', '108:3:3', '108:3:4', '49:10:2');
+  uji('isim=isim-inna', null, '110:3:5');
+
+  uji('susunan=dua-maful', true, '78:10:2-3', '78:11:2-3', '71:19:4-5', '41:50:14-15', '67:15:5-6');
+  // Benda dan sifatnya, atau isim كَانَ dan khabarnya
+  uji('susunan=dua-maful', false, '78:13:2-3', '4:96:6-7', '97:3:1-2', '91:11:1-2');
+  // Yang pertama kata ganti yang menempel
+  uji('susunan=dua-maful', null, '93:8:1-2');
+  uji('isim=maful-kedua', true, '78:9:3', '78:10:3', '71:19:5');
+  uji('isim=maful-kedua', false, '78:9:1', '78:9:2', '71:19:1');
+
+  uji('susunan=athaf', true, '106:2:3-4', '97:4:2-3', '114:6:2-3', '78:15:3-4', '75:9:2-3');
+  // Yang diikuti bukan kata tepat di depannya, jadi i'rabnya berbeda
+  uji('susunan=athaf', false, '110:1:4-5', '73:13:3-4', '97:3:1-2', '87:17:1-2');
+  uji('isim=mathuf', true, '97:4:3', '110:1:5', '95:1:2');
+  // Wawu sumpah bukan huruf 'athaf
+  uji('isim=mathuf', false, '95:1:1', '103:1:1', '110:1:4');
+});
+
 test("syarat fiil=mutaaddi memakai objek yang disebut, dan lazim tidak pernah punya objek di data", () => {
   const uji = (hasil, ...lokasi) => {
     for (const l of lokasi) assert.equal(penuhi('fiil=mutaaddi', r.kata.get(l), r), hasil, l);

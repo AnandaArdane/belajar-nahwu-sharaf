@@ -194,6 +194,9 @@ const FRASA = {
   'susunan=maful-bih': ([a, b], r) => (objekDulu(a, b, r) ? true : fiilBersama('maful-bih', a, b, r)),
   'susunan=naibul-fail': ([a, b], r) => fiilBersama('naibul-fail', a, b, r),
   'susunan=khabar-kana': ([a, b], r) => fiilBersama('khabar-kana', a, b, r),
+  'susunan=isim-inna': ([a, b], r) => innaBersama(a, b, r),
+  'susunan=dua-maful': ([a, b], r) => duaMaful(a, b, r),
+  'susunan=athaf': ([a, b], r) => mathufBersama(a, b, r),
   'nashab=kasrah': ([, b], r) => nashabKasrah(b, r),
   'fiil=tanda': ([a, b], r) => (penandaFiil(a, r) && b.jenis === 'fiil' ? true : gabung([a, b].map((k) => bertandaFiil(k, r)))),
 };
@@ -377,6 +380,105 @@ function isimBerkedudukan(nilai, k, r) {
   if (inti(potongan).some((p) => !MURAB.includes(p.kelas))) return null;
   // Sifat, mudhaf ilaih, dan isim yang jar jelas bukan salah satunya.
   return ['Adj', 'gen', 'Poss'].includes(r.label.get(k.lokasi)) || /irab=jar/.test(inti(potongan)[0].bentuk) ? false : null;
+}
+
+const berlabel = (k, r, label) => r.label.get(k.lokasi) === label;
+/** Huruf pembuka yang bekerja seperti إِنَّ. Di إِنَّمَا, مَا menghentikan kerjanya. */
+const hurufInna = (k, r) => inti(r.potongan.get(k.lokasi)).some((p) => p.kelas === 'ACC');
+const innama = (k, r) => r.potongan.get(k.lokasi).some((p) => p.kelas === 'PREV');
+
+/** إِنَّ atau saudaranya dan isimnya yang tepat sesudahnya. null kalau isimnya kata ganti yang menempel atau ada di belakang. */
+function innaBersama(a, b, r) {
+  const i = r.irab.get(b.lokasi);
+  if (i?.kedudukan === 'isim-inna') return i.pasangan.startsWith(`${a.lokasi}:`) && hurufInna(a, r) ? true : null;
+  if (innama(a, r)) return false;
+  if (hurufInna(a, r)) return null;
+  // إِنْ yang berarti jika masuk ke fi'il.
+  if (b.jenis === 'fiil') return false;
+  const jelas = ['fail', 'maful-bih', 'naibul-fail', 'isim-kana', 'khabar-kana', 'mubtada', 'khabar', 'khabar-inna', 'majrur', 'mudhaf-ilaih'];
+  return jelas.includes(i?.kedudukan) ? false : null;
+}
+
+/** Isim إِنَّ. null untuk إِنَّهُۥ, yang isimnya menempel, dan untuk isim nashab yang labelnya tidak jelas. */
+function isimInna(k, r) {
+  const i = r.irab.get(k.lokasi);
+  if (i) return i.kedudukan === 'isim-inna';
+  const potongan = r.potongan.get(k.lokasi);
+  const pokok = inti(potongan);
+  if (hurufInna(k, r)) return potongan.some((p) => p.jenis === 'isim') ? null : false;
+  const isim = pokok.filter((p) => p.jenis === 'isim');
+  if (!isim.length || potongan.some(hurufJarMenempel)) return false;
+  // هُوَ dan kata ganti lain yang berdiri sendiri bukan untuk nashab.
+  if (isim.every((p) => p.kelas === 'PRON')) return polos(isim[0].teks).startsWith('إِي') ? null : false;
+  return isim.every((p) => /irab=(rafa|jar)/.test(p.bentuk)) ? false : null;
+}
+
+/**
+ * Dua isim nashab bersebelahan yang asalnya mubtada dan khabar: ٱلَّيْلَ لِبَاسًا. Sumber melabeli keduanya Obj, dan fi'il
+ * terdekat sebelumnya harus ada di `ganda` di syarat.json, menurut daftar di al-Ajurrumiyyah. أَعْطَىٰ tidak termasuk,
+ * karena dua yang dikenainya bukan mubtada dan khabar.
+ */
+function duaMaful(a, b, r) {
+  const [x, y] = [a, b].map((k) => isimTunggal(k, r));
+  const nashab = x?.irab === 'nashab' && y?.irab === 'nashab';
+  if (nashab && berlabel(b, r, 'Obj') && !menyambung(r.potongan.get(a.lokasi)) && !menyambung(r.potongan.get(b.lokasi))) {
+    let f = sebelum(a, r);
+    while (f && f.jenis !== 'fiil') f = sebelum(f, r);
+    const fiil = f && inti(r.potongan.get(f.lokasi))[0];
+    return berlabel(a, r, 'Obj') && r.syarat.syarat['susunan=dua-maful'].ganda.includes(fiil?.lema) ? true : null;
+  }
+  // Di وَوَجَدَكَ ضَآلًّا, yang pertama kata ganti yang menempel.
+  if (berobjek(a, r) !== false) return null;
+  if (mudhafAtauNaat(a, b, r) || bukaFiil(a, b, r) || jarMajrur(a, b, r)) return false;
+  // Salah satunya jelas tidak nashab, misalnya isim كَانَ atau khabar إِنَّ.
+  return [x, y].some((p) => ['rafa', 'jar'].includes(p?.irab)) ? false : null;
+}
+
+/** Yang kedua dari `duaMaful`, untuk latihan buru. null untuk isim nashab lain yang labelnya tidak jelas. */
+function mafulKedua(k, r) {
+  if (inti(r.potongan.get(k.lokasi)).every((p) => p.jenis === 'fiil')) return false;
+  const a = sebelum(k, r);
+  if (a && a.jenis === 'isim' && duaMaful(a, k, r)) return true;
+  if (r.irab.has(k.lokasi)) return false;
+  const [surah, ayat, nomor] = k.lokasi.split(':');
+  const b = r.kata.get(`${surah}:${ayat}:${Number(nomor) + 1}`);
+  if (b && b.jenis === 'isim' && duaMaful(k, b, r)) return false;
+  const isim = inti(r.potongan.get(k.lokasi)).filter((p) => p.jenis === 'isim');
+  if (!isim.length || r.potongan.get(k.lokasi).some(hurufJarMenempel)) return false;
+  return isim.every((p) => /irab=(rafa|jar)/.test(p.bentuk)) ? false : null;
+}
+
+/** Ma'thuf menurut label sumber. null untuk wawu sumpah dan isim berawalan وَ atau فَـ yang labelnya tidak jelas. */
+function isimMathuf(k, r) {
+  const potongan = r.potongan.get(k.lokasi);
+  const isim = inti(potongan).filter((p) => p.jenis === 'isim');
+  const athaf = potongan.some((p) => p.peran === 'awalan' && hurufBertugas('athaf', p));
+  if (berlabel(k, r, 'conj')) return athaf && isim.length && isim.every((p) => MURAB.includes(p.kelas)) ? true : null;
+  if (!isim.length) return menyambung(potongan) || potongan.some((p) => p.jenis === 'huruf' && hurufBertugas('athaf', p)) ? (potongan.some((p) => p.jenis === 'fiil') ? null : false) : false;
+  if (potongan.some(sumpah)) return false;
+  // Tanpa huruf yang menempel, kata sebelumnya bisa أَوْ atau ثُمَّ.
+  const a = sebelum(k, r);
+  const terpisah = a && r.potongan.get(a.lokasi).some((p) => p.peran === 'inti' && hurufBertugas('athaf', p));
+  return athaf || menyambung(potongan) || terpisah ? null : false;
+}
+
+/** Harakat akhirnya tampak dan hanya punya satu arti, jadi bukan maqshur, ghairu munsharif, atau tanda berupa huruf. */
+const harakatJelas = (k, { irab }) => ({ rafa: /[\u064F\u064C]$/u, nashab: /\u064Bا$|\u0671ل.*\u064E$/u, jar: /[\u0650\u064D]$/u })[irab].test(k.teks.normalize('NFC'));
+
+/**
+ * Ma'thuf dan kata tepat sebelumnya, kalau itu yang diikutinya: ٱلشِّتَآءِ وَٱلصَّيْفِ. false kalau i'rab keduanya berbeda,
+ * misalnya ٱللَّهِ وَٱلْفَتْحُ, atau kata keduanya jelas bukan ma'thuf.
+ */
+function mathufBersama(a, b, r) {
+  const ma = isimMathuf(b, r);
+  if (ma === null) return null;
+  if (ma) {
+    const [x, y] = [a, b].map((k) => isimTunggal(k, r));
+    if (!x?.irab || !y?.irab || x.akhiran.length) return null;
+    if (x.irab === y.irab) return true;
+    return harakatJelas(a, x) && harakatJelas(b, y) ? false : null;
+  }
+  return mudhafAtauNaat(a, b, r) || jarMajrur(a, b, r) || bukaFiil(a, b, r) || ismiyyah(a, b, r) ? false : null;
 }
 
 const fiilDikenai = new WeakMap();
@@ -779,6 +881,9 @@ export function penuhi(syarat, k, r) {
   if (syarat.startsWith('susunan=')) return null;
   if (syarat === 'isim=mubtada') return isimMubtada(k, r);
   if (syarat.startsWith('isim=') && DARI_FIIL.includes(syarat.slice(5))) return isimBerkedudukan(syarat.slice(5), k, r);
+  if (syarat === 'isim=isim-inna') return isimInna(k, r);
+  if (syarat === 'isim=maful-kedua') return mafulKedua(k, r);
+  if (syarat === 'isim=mathuf') return isimMathuf(k, r);
   if (syarat === 'fiil=mutaaddi') return mutaaddi(k, r);
   if (syarat === 'isim=naat') return isimNaat(k, r);
   if (syarat === 'tempat=jar') return tempatJar(k, r);

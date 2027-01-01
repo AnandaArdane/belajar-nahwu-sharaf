@@ -137,6 +137,51 @@
     ]},
     {"id": "tawwab", "ar": "تَوَّاب", "pelajaran": "6.9", "arti": [
       {"arti": "Maha Penerima tobat", "lokasi": "110:3:7", "kutipan": "adalah Maha Penerima tobat"}
+    ]},
+    {"id": "yusr", "ar": "يُسْر", "pelajaran": "6.10", "arti": [
+      {"arti": "kemudahan", "lokasi": "94:5:4", "kutipan": "itu ada kemudahan"}
+    ]},
+    {"id": "usr", "ar": "عُسْر", "pelajaran": "6.10", "arti": [
+      {"arti": "kesulitan", "lokasi": "94:5:3", "kutipan": "sesudah kesulitan"}
+    ]},
+    {"id": "abrar", "ar": "أَبْرَار", "pelajaran": "6.10", "arti": [
+      {"arti": "orang-orang berbakti", "lokasi": "83:18:4", "kutipan": "kitab orang-orang berbakti"}
+    ]},
+    {"id": "fujjar", "ar": "فُجَّار", "pelajaran": "6.10", "arti": [
+      {"arti": "orang-orang yang durhaka", "lokasi": "82:14:2", "kutipan": "orang-orang yang durhaka"}
+    ]},
+    {"id": "abtar", "ar": "أَبْتَر", "pelajaran": "6.10", "arti": [
+      {"arti": "yang terputus", "lokasi": "108:3:4", "kutipan": "dialah yang terputus"}
+    ]},
+    {"id": "libas", "ar": "لِبَاس", "pelajaran": "6.11", "arti": [
+      {"arti": "pakaian", "lokasi": "78:10:3", "kutipan": "malam sebagai pakaian"}
+    ]},
+    {"id": "nahar", "ar": "نَهَار", "pelajaran": "6.11", "arti": [
+      {"arti": "siang", "lokasi": "78:11:2", "kutipan": "Kami jadikan siang"}
+    ]},
+    {"id": "bisath", "ar": "بِسَاط", "pelajaran": "6.11", "arti": [
+      {"arti": "hamparan", "lokasi": "71:19:5", "kutipan": "sebagai hamparan"}
+    ]},
+    {"id": "subat", "ar": "سُبَات", "pelajaran": "6.11", "arti": [
+      {"arti": "istirahat", "lokasi": "78:9:3", "kutipan": "untuk istirahat"}
+    ]},
+    {"id": "kawtsar", "ar": "كَوْثَر", "pelajaran": "6.11", "arti": [
+      {"arti": "sungai di surga", "lokasi": "108:1:3", "kutipan": "sebuah sungai di surga"}
+    ]},
+    {"id": "ruh", "ar": "رُوح", "pelajaran": "6.12", "arti": [
+      {"arti": "malaikat Jibril", "lokasi": "97:4:3", "kutipan": "malaikat Jibril"}
+    ]},
+    {"id": "zaytun", "ar": "زَيْتُون", "pelajaran": "6.12", "arti": [
+      {"arti": "zaitun", "lokasi": "95:1:2", "kutipan": "zaitun"}
+    ]},
+    {"id": "maghrib", "ar": "مَغْرِب", "pelajaran": "6.12", "arti": [
+      {"arti": "barat", "lokasi": "26:28:4", "kutipan": "timur dan barat"}
+    ]},
+    {"id": "nabat", "ar": "نَبَات", "pelajaran": "6.12", "arti": [
+      {"arti": "tumbuh-tumbuhan", "lokasi": "78:15:4", "kutipan": "biji-bijian dan tumbuh-tumbuhan"}
+    ]},
+    {"id": "fajr", "ar": "فَجْر", "pelajaran": "6.12", "arti": [
+      {"arti": "fajar", "lokasi": "97:5:5", "kutipan": "terbit fajar"}
     ]}
   ]
 }
