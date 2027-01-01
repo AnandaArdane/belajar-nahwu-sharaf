@@ -1,0 +1,469 @@
+{
+  "format": 1,
+  "id": "4.7",
+  "judul": "Isim maushul (kata sambung “yang”)",
+  "pendek": "Isim maushul",
+  "gambaran": "Isim maushul adalah kata “yang”. Kata ini menyambung seseorang atau sesuatu dengan keterangannya.",
+  "poin": ["“Yang” untuk siapa", "Keterangan sesudahnya", "“Yang” untuk siapa saja"],
+  "warna": "isim",
+  "kata": {"lokasi": "107:1:2", "teks": "ٱلَّذِى"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Isim maushul",
+          "kata": {"lokasi": "107:1:2", "teks": "ٱلَّذِى"},
+          "arti": "Kata “yang”, untuk menyambung isim dengan penjelasannya.",
+          "isi": "Kata ini artinya “yang” atau “orang yang”."
+        },
+        {
+          "nama": "Shilah",
+          "kata": {"lokasi": "107:1:3", "teks": "يُكَذِّبُ"},
+          "arti": "Penjelasan sesudah “yang”.",
+          "isi": "Orang yang apa? Yang mendustakan agama."
+        }
+      ],
+      "catatan": "Karena kata ini sangat sering muncul, dan kalimat panjang biasanya disambung dengannya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Empat hal yang perlu dilihat",
+          "baris": [
+            {"teks": "Untuk satu laki-laki", "ket": "Yang", "kata": {"lokasi": "107:1:2", "teks": "ٱلَّذِى"}},
+            {"teks": "Untuk satu perempuan", "ket": "Yang", "kata": {"lokasi": "104:7:1", "teks": "ٱلَّتِى"}},
+            {
+              "teks": "Untuk banyak orang",
+              "ket": "Orang-orang yang",
+              "kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"}
+            },
+            {
+              "teks": "Selalu ada lanjutannya",
+              "ket": "Yang menciptakan",
+              "kata": {"lokasi": "87:2:1-2", "teks": "ٱلَّذِى خَلَقَ", "bagian": ["ٱلَّذِى", " خَلَقَ"], "tandai": [0]}
+            }
+          ]
+        }
+      ],
+      "awas": "bentuknya mirip kata yang ada ال, dan memang sama-sama {marifah|ma'rifah}. Tetapi hafalkan sebagai satu kata utuh."
+    },
+    "dalam": {
+      "judul": "Ada juga “yang” yang umum",
+      "isi": "Dua kata ini dipakai untuk siapa saja dan apa saja, tanpa membedakan laki-laki atau perempuan.",
+      "baris": [
+        {
+          "teks": "Orang yang",
+          "ket": "Orang yang menyucikan jiwanya",
+          "kata": {"lokasi": "91:9:3", "teks": "مَن"}
+        },
+        {"teks": "Apa yang", "ket": "Apa yang kalian sembah", "kata": {"lokasi": "109:2:3", "teks": "مَا"}},
+        {"teks": "Kata ganti di dalam shilah", "ket": "Biasanya ada yang kembali ke “yang”"}
+      ],
+      "rujukan": "an-Nahw al-Wadhih, bab isim maushul"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "“Orang yang duduk di sana itu pamanku.” Kata “yang” menempelkan keterangan ke orangnya. Tanpa keterangan, “orang yang...” menggantung.",
+          "Di bahasa Arab, kata “yang” ada beberapa bentuk, karena menyesuaikan siapa yang diterangkan."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kenapa “yang” ada banyak?",
+        "isi": [
+          "Di bahasa Indonesia, “yang” dipakai untuk siapa saja. Di bahasa Arab, kata “yang” menyesuaikan dengan kata yang diterangkan: {mudzakkar|mudzakkar} atau {muannats|muannats}, satu atau banyak.",
+          "Ada juga dua kata “yang” yang umum. Satu untuk orang, satu untuk benda. Keduanya tidak berubah bentuk."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Pilih “yang” yang cocok",
+        "isi": "Cari dulu siapa yang diterangkan, lalu ambil kata “yang” di baris itu.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Satu laki-laki, benda mudzakkar",
+                "arti": "Yang",
+                "kata": {"lokasi": "107:1:2", "teks": "ٱلَّذِى"},
+                "baca": "alladzii"
+              },
+              {
+                "nama": "Satu perempuan, benda muannats",
+                "arti": "Yang",
+                "kata": {"lokasi": "104:7:1", "teks": "ٱلَّتِى"},
+                "baca": "allatii"
+              },
+              {
+                "nama": "Banyak orang, laki-laki/campuran",
+                "arti": "Orang-orang yang",
+                "kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"},
+                "baca": "alladziina"
+              },
+              {
+                "nama": "Siapa saja",
+                "arti": "Orang yang",
+                "kata": {"lokasi": "55:26:2", "teks": "مَنْ"},
+                "baca": "man"
+              },
+              {
+                "nama": "Apa saja",
+                "arti": "Apa yang",
+                "kata": {"lokasi": "109:2:3", "teks": "مَا"},
+                "baca": "maa"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara membaca kalimat yang ada “yang”",
+        "isi": "Cari batas keterangannya.",
+        "baris": [
+          {
+            "teks": "Temukan “yang”",
+            "ket": "Yang mana pun bentuknya",
+            "kata": [{"lokasi": "114:5:1", "teks": "ٱلَّذِى"}]
+          },
+          {
+            "teks": "Ambil semua keterangan sesudahnya",
+            "ket": "Membisikkan ke dalam dada manusia",
+            "kata": [{"lokasi": "114:5:2-5", "teks": "يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ"}]
+          },
+          {"teks": "Tempelkan ke kata sebelumnya", "ket": "Ke bisikan setan di ayat 4"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Ma'un ayat 1",
+        "isi": "Ayat ini memancing rasa ingin tahu: orang yang mana?",
+        "ayat": {"lokasi": "107:1", "teks": "أَرَءَيْتَ ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ"},
+        "baris": [
+          {"arti": "tahukah kamu", "baca": "ara-aita", "kata": {"lokasi": "107:1:1", "teks": "أَرَءَيْتَ"}},
+          {"arti": "orang yang", "baca": "alladzii", "kata": {"lokasi": "107:1:2", "teks": "ٱلَّذِى"}},
+          {"arti": "mendustakan", "baca": "yukadzdzibu", "kata": {"lokasi": "107:1:3", "teks": "يُكَذِّبُ"}},
+          {"arti": "agama", "baca": "bid-diini", "kata": {"lokasi": "107:1:4", "teks": "بِٱلدِّينِ"}}
+        ],
+        "penutup": "Shilahnya adalah “mendustakan agama”. Tanpa itu, kita tidak tahu orang yang mana."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "“Yang” bisa berdiri sendiri",
+            "benar": "Harus ada shilahnya. Kalau tidak ada, kalimatnya belum selesai."
+          },
+          {
+            "salah": "“Yang” dalam “jalan yang lurus” juga ditulis",
+            "benar": "Tidak. Untuk kata sifat, bahasa Arab tidak memakai kata “yang”."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari “yang”",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu isim maushul.",
+          "ajak": "Coba artikan satu per satu.",
+          "ubin": [
+            {"kata": {"lokasi": "107:1:2", "teks": "ٱلَّذِى"}},
+            {"kata": {"lokasi": "2:2:1", "teks": "ذَٰلِكَ"}},
+            {"kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"}},
+            {"kata": {"lokasi": "106:3:3", "teks": "هَـٰذَا"}},
+            {"kata": {"lokasi": "104:7:1", "teks": "ٱلَّتِى"}},
+            {"kata": {"lokasi": "112:1:2", "teks": "هُوَ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang artinya “yang”.",
+          "nama": "Isim maushul",
+          "isi": "Benar. Artinya “yang”, dan selalu butuh penjelasan sesudahnya."
+        },
+        {
+          "minta": "Pada “orang-orang yang Engkau beri nikmat”, mana shilahnya?",
+          "ajak": "Mana yang menjelaskan orangnya?",
+          "ubin": [{"teks": "orang-orang"}, {"teks": "yang"}, {"teks": "Engkau beri nikmat"}],
+          "benar": [2],
+          "salah": "Belum. Cari keterangannya, sesudah kata “yang”.",
+          "nama": "Shilah",
+          "kata": {"lokasi": "1:7:3", "teks": "أَنْعَمْتَ"},
+          "isi": "Benar. Bagian itu menjelaskan orang-orang yang mana."
+        },
+        {
+          "minta": "“Api yang sampai ke hati”. Api muannats. Mana “yang”-nya?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [
+            {"kata": {"lokasi": "107:1:2", "teks": "ٱلَّذِى"}},
+            {"kata": {"lokasi": "104:7:1", "teks": "ٱلَّتِى"}},
+            {"kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Cari “yang” untuk muannats.",
+          "nama": "Yang, muannats",
+          "kata": {"lokasi": "104:7:1", "teks": "ٱلَّتِى"},
+          "isi": "Benar. Inilah yang dipakai di al-Humazah ayat 7."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "“Yang” menyesuaikan",
+      "isi": "“Yang” berubah menurut siapa yang diterangkan: satu laki-laki, satu perempuan, atau banyak orang.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "yang (laki-laki)", "kata": {"lokasi": "107:1:2", "teks": "ٱلَّذِى", "dari": ["alladzi"]}},
+          {"label": "yang (perempuan)", "kata": {"lokasi": "104:7:1", "teks": "ٱلَّتِى", "dari": ["allati"]}},
+          {
+            "label": "orang-orang yang",
+            "kata": {"lokasi": "103:3:2", "teks": "ٱلَّذِينَ", "dari": ["alladzina"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Selalu ada keterangannya",
+      "isi": "“Yang” saja belum jelas. Yang apa? Keterangan sesudahnya disebut {shilah|shilah}. Karena jelas, {isimmaushul|isim maushul} selalu {marifah|ma'rifah}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "yang", "kata": {"lokasi": "107:1:2", "teks": "ٱلَّذِى", "dari": ["alladzi"]}},
+          {
+            "label": "yang mendustakan",
+            "kata": {"lokasi": "107:1:2-3", "teks": "ٱلَّذِى يُكَذِّبُ", "bagian": ["ٱلَّذِى", " يُكَذِّبُ"], "tandai": [0], "dari": ["alladzi", "yukadzdzibu"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "“Yang” untuk siapa saja",
+      "isi": "مَن bisa berarti “orang yang”, dan مَا bisa berarti “apa yang”. Jadi keduanya tidak selalu kata tanya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "orang yang menyucikannya",
+            "kata": {"lokasi": "91:9:3-4", "teks": "مَن زَكَّىٰهَا", "bagian": ["مَن", " زَكَّىٰهَا"], "tandai": [0], "dari": []}
+          },
+          {
+            "label": "apa yang kalian sembah",
+            "kata": {"lokasi": "109:2:3-4", "teks": "مَا تَعْبُدُونَ", "bagian": ["مَا", " تَعْبُدُونَ"], "tandai": [0], "dari": []}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang berarti “yang”?",
+    "syarat": "isim=maushul",
+    "benar": "{kunci} termasuk isim maushul.",
+    "salah": "{pilihan} bukan isim maushul.",
+    "lulus": "Kamu bisa mengenali kata “yang”. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "107:1:2", "teks": "ٱلَّذِى"},
+          {"lokasi": "2:2:1", "teks": "ذَٰلِكَ", "alasan": "Artinya itu, kata tunjuk."},
+          {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "alasan": "Artinya rumah itu. Diawali ال."},
+          {"lokasi": "112:1:2", "teks": "هُوَ", "alasan": "Artinya Dia, kata ganti."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya yang, untuk satu laki-laki."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "106:3:3", "teks": "هَـٰذَا", "alasan": "Artinya ini, kata tunjuk."},
+          {"lokasi": "96:2:3", "teks": "مِنْ", "alasan": "Artinya dari, huruf jar."},
+          {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"},
+          {"lokasi": "95:4:3", "teks": "ٱلْإِنسَـٰنَ", "alasan": "Artinya manusia. Diawali ال."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya orang-orang yang."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "2:252:1", "teks": "تِلْكَ", "alasan": "Artinya itu, kata tunjuk."},
+          {"lokasi": "104:7:1", "teks": "ٱلَّتِى"},
+          {"lokasi": "112:3:1", "teks": "لَمْ", "alasan": "Artinya tidak, huruf nafi."},
+          {"lokasi": "109:3:2", "teks": "أَنتُمْ", "alasan": "Artinya kalian, kata ganti."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya yang, untuk muannats."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "96:2:3", "teks": "مِنْ", "alasan": "Artinya dari. Mimnya berharakat kasrah."},
+          {"lokasi": "26:203:2", "teks": "هَلْ", "alasan": "Artinya apakah, untuk bertanya."},
+          {"lokasi": "112:3:1", "teks": "لَمْ", "alasan": "Artinya tidak, huruf nafi."},
+          {"lokasi": "91:9:3", "teks": "مَن"}
+        ],
+        "jawab": 3,
+        "alasan": "Di ayat ini artinya orang yang."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ", "alasan": "Artinya orang-orang kafir. Diawali ال."},
+          {"lokasi": "103:3:2", "teks": "ٱلَّذِينَ"},
+          {"lokasi": "2:5:1", "teks": "أُو۟لَـٰٓئِكَ", "alasan": "Artinya mereka itu, kata tunjuk."},
+          {"lokasi": "51:11:2", "teks": "هُمْ", "alasan": "Artinya mereka, kata ganti."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya orang-orang yang."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Kata untuk “yang”",
+    "baris": [
+      {"kata": {"lokasi": "107:1:2", "teks": "ٱلَّذِى", "dari": ["alladzi"]}, "teks": "Yang, satu laki-laki"},
+      {"kata": {"lokasi": "104:7:1", "teks": "ٱلَّتِى", "dari": ["allati"]}, "teks": "Yang, satu perempuan"},
+      {"kata": {"lokasi": "103:3:2", "teks": "ٱلَّذِينَ", "dari": ["alladzina"]}, "teks": "Orang-orang yang"},
+      {"kata": {"lokasi": "91:9:3", "teks": "مَن", "dari": []}, "teks": "Orang yang, siapa saja"}
+    ],
+    "isi": "{isimmaushul|Isim maushul} selalu diikuti keterangan, yaitu {shilah|shilah}. Baca “yang” dan keterangannya sebagai satu bagian.",
+    "selain": {"kata": {"lokasi": "2:2:1", "teks": "ذَٰلِكَ"}, "teks": "Mirip awalnya, tetapi kata tunjuk: itu."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["yatim", "alladzina", "yukadzdzibu", "shudur", "alladzi"],
+          "kata": ["alladzi", "yukadzdzibu", "yatim", "alladzina", "shudur"],
+          "ingat": {
+            "yatim": "Kata terakhir di al-Ma'un ayat 2.",
+            "alladzina": "Di al-'Ashr ayat 3, dipakai sebelum kata beriman.",
+            "yukadzdzibu": "Di al-Ma'un ayat 1, menjelaskan orang yang mana.",
+            "shudur": "Ada di an-Nas ayat 5, tempat bisikan setan.",
+            "alladzi": "Dipakai di al-Ma'un ayat 1 dan 2, untuk satu laki-laki."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru semua isim maushul",
+      "syarat": ["isim=maushul"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "107:2", "kata": ["فَذَٰلِكَ", "ٱلَّذِى", "يَدُعُّ", "ٱلْيَتِيمَ"]}],
+          "petunjuk": "Ketuk kata “yang”. Ada satu.",
+          "jawab": ["107:2:2"],
+          "umpan": {
+            "107:2:1": "Kata ini berarti maka itulah. Itu kata tunjuk.",
+            "107:2:2": "Benar, artinya yang.",
+            "107:2:3": "Kata ini berarti menghardik. Itu fi'il, diawali ya'.",
+            "107:2:4": "Kata ini berarti anak yatim. Diawali ال, tetapi bukan kata “yang”."
+          },
+          "alasan": "Yang apa? Yang menghardik anak yatim. Itulah shilahnya.",
+          "arti": {"ayat": "107:2", "teks": "Itulah orang yang menghardik anak yatim,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "91:9", "kata": ["قَدْ", "أَفْلَحَ", "مَن", "زَكَّىٰهَا"]}],
+          "petunjuk": "Ketuk kata “orang yang”. Ada satu.",
+          "jawab": ["91:9:3"],
+          "umpan": {
+            "91:9:1": "Kata ini berarti sungguh. Itu huruf.",
+            "91:9:2": "Kata ini berarti beruntung. Itu fi'il madhi.",
+            "91:9:3": "Benar, artinya orang yang.",
+            "91:9:4": "Kata ini berarti menyucikannya. Itu fi'il, bagian dari shilahnya."
+          },
+          "alasan": "Kata ini tidak bertanya “siapa”, karena diikuti keterangannya.",
+          "arti": {"ayat": "91:9", "teks": "sesungguhnya beruntunglah orang yang menyucikan jiwa itu,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "96:5", "kata": ["عَلَّمَ", "ٱلْإِنسَـٰنَ", "مَا", "لَمْ", "يَعْلَمْ"]}],
+          "petunjuk": "Ketuk kata “apa yang”. Ada satu.",
+          "jawab": ["96:5:3"],
+          "umpan": {
+            "96:5:1": "Kata ini berarti mengajarkan. Itu fi'il.",
+            "96:5:2": "Kata ini berarti manusia. Diawali ال, tetapi bukan kata “yang”.",
+            "96:5:3": "Benar, artinya apa yang.",
+            "96:5:4": "Kata ini berarti tidak. Itu huruf nafi, bagian dari shilahnya.",
+            "96:5:5": "Kata ini berarti mengetahui. Itu fi'il, bagian dari shilahnya."
+          },
+          "alasan": "Apa yang apa? Apa yang tidak diketahuinya.",
+          "arti": {"ayat": "96:5", "teks": "Dia mengajarkan kepada manusia apa yang tidak diketahuinya."}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "107:2", "kata": ["فَذَٰلِكَ", "ٱلَّذِى", "يَدُعُّ", "ٱلْيَتِيمَ"]},
+        {"lokasi": "107:1", "kata": ["أَرَءَيْتَ", "ٱلَّذِى", "يُكَذِّبُ", "بِٱلدِّينِ"]},
+        {"lokasi": "109:2", "kata": ["لَآ", "أَعْبُدُ", "مَا", "تَعْبُدُونَ"]},
+        {"lokasi": "103:3:1-3", "kata": ["إِلَّا", "ٱلَّذِينَ", "ءَامَنُوا۟"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "107:2:2",
+          "pilihan": ["dzalika", "lam", "alladzi", "min"],
+          "jawab": 2,
+          "alasan": "Kata “itu” ada di depannya. Sesudah kata ini ada keterangannya."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "107:1:2-3",
+          "pilihan": [
+            {"teks": "yang mendustakan", "dari": ["alladzi", "yukadzdzibu"], "kutipan": "yang mendustakan"},
+            {"teks": "tidak mendustakan", "dari": ["lam", "yukadzdzibu"]},
+            {"teks": "sungguh mendustakan", "dari": ["qad", "yukadzdzibu"]},
+            {"teks": "siapa mendustakan?", "dari": ["man", "yukadzdzibu"]}
+          ],
+          "jawab": 0,
+          "alasan": "“Yang” dan awal shilahnya."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "109:2:3",
+          "pilihan": [
+            {"teks": "siapa?", "dari": ["man"]},
+            {"teks": "dari", "dari": ["min"]},
+            {"teks": "tidak", "dari": ["la"]},
+            {"teks": "apa yang", "dari": ["ma"], "kutipan": "apa yang"}
+          ],
+          "jawab": 3,
+          "alasan": "Kata ini diikuti keterangan, bukan menolak."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "103:3:2-3",
+          "pilihan": [
+            {"teks": "orang-orang kafir", "dari": ["kafirun"]},
+            {
+              "teks": "orang-orang yang beriman",
+              "dari": ["alladzina", "amanu"],
+              "kutipan": "orang-orang yang beriman"
+            },
+            {"teks": "mereka itu beriman", "dari": ["ulaika", "amanu"]},
+            {"teks": "orang yang berbuat", "dari": ["man", "faala"]}
+          ],
+          "jawab": 1,
+          "alasan": "“Yang” untuk banyak orang, lalu shilahnya."
+        }
+      ]
+    }
+  ]
+}

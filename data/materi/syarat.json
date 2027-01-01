@@ -43,6 +43,12 @@
     "huruf=jar": {"nama": "Huruf jar", "sebutan": "huruf jar", "pelajaran": "4.2", "berarti": "huruf", "menempel": true},
     "huruf=athaf": {"nama": "Huruf 'athaf", "sebutan": "huruf 'athaf", "pelajaran": "4.3", "berarti": "huruf", "menempel": true},
     "huruf=istifham": {"nama": "Huruf istifham", "sebutan": "huruf istifham", "pelajaran": "4.3", "berarti": "huruf", "menempel": true},
-    "huruf=nafi": {"nama": "Huruf nafi", "sebutan": "huruf nafi", "pelajaran": "4.4", "berarti": "huruf", "menempel": true}
+    "huruf=nafi": {"nama": "Huruf nafi", "sebutan": "huruf nafi", "pelajaran": "4.4", "berarti": "huruf", "menempel": true},
+    "belah=tiga": {"nama": "Isinya tiga kata", "pelajaran": "4.5"},
+    "tempel=depan": {"nama": "Di depan", "sebutan": "tempelan depan", "pelajaran": "4.5"},
+    "tempel=belakang": {"nama": "Di belakang", "sebutan": "tempelan belakang", "pelajaran": "4.5"},
+    "dhamir=huruf": {"nama": "Huruf dengan dhamir muttashil", "pelajaran": "4.6"},
+    "isim=maushul": {"nama": "Isim maushul", "pelajaran": "4.7", "berarti": "isim"},
+    "isim=istifham": {"nama": "Isim istifham", "pelajaran": "4.8", "berarti": "isim"}
   }
 }

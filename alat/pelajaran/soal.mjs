@@ -2,7 +2,7 @@
 // dan pelajaran memakainya lewat bidang `jenis`.
 import { akar } from './akar.mjs';
 import { kenalDi, mirip, terjemahan, tolakCari } from './balik.mjs';
-import { bolehFrasa, hurufBertugas, kerangka, penuhi } from './rujukan.mjs';
+import { bolehFrasa, hurufBertugas, kerangka, penuhi, tempelan } from './rujukan.mjs';
 import { BATAS, panjang } from './konteks.mjs';
 import { bacaBentuk, pecahBentuk, tolakTashrif, tulisanPelaku } from './tashrif.mjs';
 
@@ -203,7 +203,11 @@ const LETAK = {
   tanwin: (kata) => /[\u064B-\u064D]/.test(kata.teks),
   // Huruf yang menempel harus dipotong tepat di batasnya.
   'huruf=jar': ({ isi }) => isi?.length === 1 && hurufBertugas('jar', isi[0]) === true,
+  // Semua huruf di depan, atau semua kata ganti di belakang, menjadi satu bagian: فَسَ|يَكْفِي|كَهُمُ.
+  'tempel=depan': ({ isi, semua }) => tepat(isi, tempelan(semua)?.depan),
+  'tempel=belakang': ({ isi, semua }) => tepat(isi, tempelan(semua)?.belakang),
 };
+const tepat = (isi, tempel) => Boolean(isi?.length && tempel) && isi.length === tempel.length && isi.every((p) => tempel.includes(p));
 
 function ketukTanda(c, b, di) {
   c.bidang(b, di, ['jenis', 'judul', 'syarat', 'petunjuk', 'bukan', 'terlewat', 'soal']);
@@ -226,7 +230,8 @@ function ketukTanda(c, b, di) {
     }
     for (const [i, x] of Object.entries(s.jawab)) {
       const bagian = s.kata.bagian[i];
-      if (!bagian || !LETAK[x]?.({ teks: bagian, isi: potonganDi(c.r.potongan.get(kata[0].lokasi), s.kata.bagian, Number(i)) })) c.catat(d, `bagian ${i} tidak memuat ${x}`);
+      const semua = c.r.potongan.get(kata[0].lokasi);
+      if (!bagian || !LETAK[x]?.({ teks: bagian, semua, isi: potonganDi(semua, s.kata.bagian, Number(i)) })) c.catat(d, `bagian ${i} tidak memuat ${x}`);
     }
   };
 }

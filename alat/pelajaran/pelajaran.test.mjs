@@ -597,3 +597,54 @@ test('huruf jar yang diketuk harus dipotong tepat di batasnya', () => {
   assert.match(masalah((s) => { s.jawab = { 1: 'huruf=jar' }; }), /bagian 1 tidak memuat huruf=jar/);
   assert.match(masalah((s) => { s.jawab = {}; }), /tandanya menurut data: huruf=jar/);
 });
+
+test('tempelan di depan dan di belakang dihitung dari potongan katanya', () => {
+  const uji = (syarat, hasil, ...lokasi) => {
+    for (const l of lokasi) assert.equal(penuhi(syarat, r.kata.get(l), r), hasil, `${syarat} ${l}`);
+  };
+  // لِرَبِّكَ, وَوَجَدَكَ, فَعَدَلَكَ
+  uji('belah=tiga', true, '108:2:2', '93:7:1', '82:7:4');
+  // وَدَّعَكَ, وَجَدَ, لَكَ, فَسَيَكْفِيكَهُمُ
+  uji('belah=tiga', false, '93:3:2', '28:23:5', '94:1:3', '2:137:15');
+  // بِٱلْقَلَمِ bisa dihitung dua atau tiga, dan خَلَقْنَا memuat pelakunya
+  uji('belah=tiga', null, '96:4:3', '95:4:2');
+  uji('tempel=depan', true, '93:7:3', '110:1:5', '94:1:3');
+  uji('tempel=depan', false, '28:23:5', '106:3:4', '93:3:2');
+  uji('tempel=belakang', true, '93:3:3', '94:1:3', '2:2:5');
+  // ذَٰلِكَ: kafnya bukan kata ganti
+  uji('tempel=belakang', false, '2:2:1', '93:7:3');
+  // خَلَقْنَا, رَبِّ yang berarti Tuhanku
+  uji('tempel=belakang', null, '95:4:2', '20:25:2');
+  uji('dhamir=huruf', true, '94:1:3', '2:2:5', '1:7:4', '94:2:2');
+  // رَبُّكَ, وَدَّعَكَ, فِى, هُوَ
+  uji('dhamir=huruf', false, '93:3:3', '93:3:2', '114:5:3', '112:1:2');
+});
+
+test('syarat isim=maushul dan isim=istifham membedakan مَا dan مَن menurut ayatnya', () => {
+  const uji = (syarat, hasil, ...lokasi) => {
+    for (const l of lokasi) assert.equal(penuhi(syarat, r.kata.get(l), r), hasil, `${syarat} ${l}`);
+  };
+  // ٱلَّذِى, مَا تَعْبُدُونَ, مَن زَكَّىٰهَا
+  uji('isim=maushul', true, '107:1:2', '109:2:3', '91:9:3');
+  // مَا وَدَّعَكَ, مَا ٱلْقَارِعَةُ, ذَٰلِكَ
+  uji('isim=maushul', false, '93:3:1', '101:2:1', '2:2:1');
+  // فَمَن يَعْمَلْ: siapa saja yang
+  uji('isim=maushul', null, '99:7:1');
+  uji('isim=istifham', true, '101:2:1', '105:1:3', '75:27:2', '6:22:8');
+  // هَلْ dan أَلَمْ adalah huruf
+  uji('isim=istifham', false, '55:60:1', '105:1:1', '109:2:3', '93:3:1', '99:7:1');
+});
+
+test('tempelan yang diketuk harus dipotong tepat di batasnya', () => {
+  const ketuk = pelajaran['4.5.json'].latihan.findIndex((l) => l.jenis === 'ketuk-tanda');
+  const masalah = (ubah) => {
+    const p = salin(pelajaran['4.5.json']);
+    ubah(p.latihan[ketuk].soal.find((s) => s.kata.lokasi === '2:137:15'));
+    return periksaPelajaran(p, r).join('\n');
+  };
+  assert.equal(masalah(() => {}), '');
+  // Dua huruf di depan harus satu bagian.
+  assert.match(masalah((s) => { s.kata.bagian = ['فَ', 'سَيَكْفِي', 'كَهُمُ']; }), /bagian 0 tidak memuat tempel=depan/);
+  assert.match(masalah((s) => { s.kata.bagian = ['فَسَ', 'يَكْفِيكَ', 'هُمُ']; }), /bagian 2 tidak memuat tempel=belakang/);
+  assert.match(masalah((s) => { delete s.jawab[2]; }), /tandanya menurut data: tempel=depan, tempel=belakang/);
+});

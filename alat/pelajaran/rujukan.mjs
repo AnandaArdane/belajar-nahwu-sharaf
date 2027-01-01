@@ -116,7 +116,12 @@ const ISIM = {
     const tunjuk = inti(p).filter((x) => x.kelas === 'DEM');
     return tunjuk.length ? (tunjuk.some((x) => x.bentuk !== '-') ? true : null) : false;
   },
+  // Kata “yang”. مَن untuk “siapa saja yang” mirip artinya, jadi tidak dipakai di soal.
+  maushul: (p) => adaKelas(p, 'REL') || (adaKelas(p, 'COND') ? null : false),
+  // Kata tanya yang termasuk isim. هَلْ dan أَ adalah huruf, lihat `huruf=istifham`.
+  istifham: (p) => adaKelas(p, 'INTG'),
 };
+const adaKelas = (potongan, kelas) => inti(potongan).some((p) => p.jenis === 'isim' && p.kelas === kelas);
 
 const potonganLema = (k, r, lema) => inti(r.potongan.get(k.lokasi)).some((p) => p.jenis === 'huruf' && p.lema === lema);
 /** قَدْ atau سَوْفَ, yang membuat kata sesudahnya pasti fi'il. */
@@ -144,23 +149,60 @@ const FRASA = {
   'fiil=tanda': ([a, b], r) => (penandaFiil(a, r) && b.jenis === 'fiil' ? true : gabung([a, b].map((k) => bertandaFiil(k, r)))),
 };
 
+const pelaku = (p) => ['orang', 'jins', 'jumlah'].map((x) => new RegExp(`${x}=(\\w+)`).exec(p.bentuk)?.[1]).join();
+
+/** Letak akhiran yang menjadi pelaku fi'ilnya, misalnya نَا di خَلَقْنَا. -1 kalau tidak ada. */
+function letakPelaku(fiil, akhiran) {
+  const siapa = pelaku(fiil);
+  // "Dia" tidak punya akhiran pelaku, jadi kata ganti di belakangnya pasti yang dikenai.
+  return /^3,\w+,satu$/.test(siapa) ? -1 : akhiran.findIndex((p) => pelaku(p) === siapa);
+}
+
+const akhiranDhamir = (potongan) => potongan.filter((p) => p.peran === 'akhiran' && p.kelas === 'PRON');
+
 /**
  * Fi'il yang ditempeli kata ganti yang dikenai perbuatan: خَلَقَكُمْ, أَعْطَيْنَٰكَ. Kata ganti pertama yang cocok
- * dengan pelakunya adalah pelaku, misalnya نَا di خَلَقْنَا. "Dia" tidak punya akhiran pelaku, jadi kata ganti
- * di belakangnya pasti yang dikenai. null kalau kata gantinya ada tetapi tidak ditulis, misalnya يَهْدِينِ.
+ * dengan pelakunya adalah pelaku. null kalau kata gantinya ada tetapi tidak ditulis, misalnya يَهْدِينِ.
  */
 function berobjek(k, r) {
   const potongan = r.potongan.get(k.lokasi);
   const fiil = inti(potongan).filter((p) => p.jenis === 'fiil');
   if (fiil.length !== 1) return false;
-  const pelaku = (p) => ['orang', 'jins', 'jumlah'].map((x) => new RegExp(`${x}=(\\w+)`).exec(p.bentuk)?.[1]).join();
-  const siapa = pelaku(fiil[0]);
-  const akhiran = potongan.filter((p) => p.peran === 'akhiran' && p.kelas === 'PRON');
-  const letak = /^3,\w+,satu$/.test(siapa) ? -1 : akhiran.findIndex((p) => pelaku(p) === siapa);
+  const akhiran = akhiranDhamir(potongan);
+  const letak = letakPelaku(fiil[0], akhiran);
   const objek = akhiran.filter((_, i) => i !== letak);
   if (!objek.length) return false;
   return objek.some((p) => p.teks && p.teks !== 'نِ') ? true : null;
 }
+
+const hurufJarMenempel = (p) => p.peran === 'awalan' && p.kelas === 'P';
+
+/**
+ * Tempelan satu kata: huruf di depan dan kata ganti di belakang. ال tidak dihitung, karena bagian dari isimnya.
+ * Di لَكَ, kata gantinya menempel di belakang لَ. null kalau ada akhiran pelaku seperti di خَلَقْنَا, yang sudah
+ * diajarkan sebagai bentuk fi'ilnya, atau kata gantinya tidak ditulis seperti di رَبِّ.
+ */
+export function tempelan(potongan) {
+  const pokok = inti(potongan);
+  const akhiran = potongan.filter((p) => p.peran === 'akhiran');
+  if (pokok.length !== 1 || akhiran.some((p) => p.kelas !== 'PRON' || !p.teks || p.teks === 'نِ')) return null;
+  if (pokok[0].jenis === 'fiil' && letakPelaku(pokok[0], akhiran) >= 0) return null;
+  const gantiSaja = pokok[0].kelas === 'PRON' && potongan.some(hurufJarMenempel);
+  return {
+    depan: potongan.filter((p) => p.peran === 'awalan' && p.jenis === 'huruf' && p.kelas !== 'DET'),
+    belakang: gantiSaja ? pokok : akhiran,
+    kata: potongan.filter((p) => p.kelas !== 'DET').length,
+  };
+}
+
+const TEMPELAN = {
+  // Berapa kata di dalam satu tulisan. Yang ber-ال bisa dihitung dua cara, jadi tidak dipakai di soal.
+  'belah=tiga': (t, p) => (p.some((x) => x.kelas === 'DET') ? null : t.kata === 3),
+  'tempel=depan': (t) => t.depan.length > 0,
+  'tempel=belakang': (t) => t.belakang.length > 0,
+  // Kata ganti yang menempel di huruf: لَكَ, فِيهِ.
+  'dhamir=huruf': (t, p) => t.belakang.length > 0 && (inti(p)[0].jenis === 'huruf' || inti(p)[0].kelas === 'PRON'),
+};
 
 // Tugas huruf, dilihat dari kelas potongannya. `ragu` untuk kelas yang golongannya diperselisihkan atau baru
 // diajarkan nanti, misalnya فَـ yang memulai kalimat baru, atau لِـ di depan fi'il. Kata yang memuatnya tidak dipakai.
@@ -200,6 +242,11 @@ export function penuhi(syarat, k, r) {
   const { kelas } = r;
   if (syarat === 'fiil=tanda') return bertandaFiil(k, r);
   if (syarat === 'fiil=objek') return berobjek(k, r);
+  if (Object.hasOwn(TEMPELAN, syarat)) {
+    const potongan = r.potongan.get(k.lokasi);
+    const t = tempelan(potongan);
+    return t && TEMPELAN[syarat](t, potongan);
+  }
   if (syarat === 'al') {
     if (kelas.get(k.lokasi).includes('DET')) return true;
     // ٱللَّه, ٱلَّذِينَ, dan sejenisnya: tampak berawalan ال, tetapi sumber tidak menandainya.

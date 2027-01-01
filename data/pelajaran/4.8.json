@@ -1,0 +1,464 @@
+{
+  "format": 1,
+  "id": "4.8",
+  "judul": "Isim istifham dan isim syarat",
+  "pendek": "Kata tanya dan syarat",
+  "gambaran": "Siapa, apa, di mana, dan bagaimana adalah isim. Sebagiannya juga bisa berarti “siapa saja yang”.",
+  "poin": ["Lima kata tanya yang isim", "Bedanya dengan “apakah”", "“Siapa saja yang”"],
+  "warna": "isim",
+  "kata": {"lokasi": "105:1:3", "teks": "كَيْفَ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Isim istifham",
+          "kata": {"lokasi": "104:5:3", "teks": "مَا"},
+          "arti": "Kata tanya yang termasuk isim.",
+          "isi": "Kata ini artinya apa. Ada juga siapa, di mana, dan bagaimana."
+        },
+        {
+          "nama": "Isim syarat",
+          "kata": {"lokasi": "99:7:1", "teks": "فَمَن", "bagian": ["فَ", "مَن"], "tandai": [1]},
+          "arti": "Kata “siapa saja yang” atau “apa saja yang”.",
+          "isi": "Bagian berwarna artinya siapa saja yang. Lanjutannya: dia akan melihat balasannya."
+        }
+      ],
+      "catatan": "Karena jawabannya berbeda. “Apakah” biasanya dijawab ya atau tidak, sedangkan “siapa” dijawab dengan nama."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Kata tanya yang paling sering",
+          "baris": [
+            {"teks": "Siapa", "ket": "Untuk orang", "kata": {"lokasi": "75:27:2", "teks": "مَنْ"}},
+            {"teks": "Apa", "ket": "Untuk benda atau hal", "kata": {"lokasi": "104:5:3", "teks": "مَا"}},
+            {"teks": "Bagaimana", "ket": "Untuk keadaan", "kata": {"lokasi": "105:1:3", "teks": "كَيْفَ"}},
+            {"teks": "Di mana", "ket": "Untuk tempat", "kata": {"lokasi": "6:22:8", "teks": "أَيْنَ"}}
+          ]
+        }
+      ],
+      "awas": "مَا yang berarti tidak itu huruf. مَا yang berarti apa itu {isim|isim}."
+    },
+    "dalam": {
+      "judul": "Isim atau huruf?",
+      "isi": "Coba lihat jawabannya. Kalau berupa {isim|isim}, kata tanyanya juga isim.",
+      "baris": [
+        {"teks": "“Siapa?” dijawab “Musa”", "ket": "Jadi isim", "kata": {"lokasi": "75:27:2", "teks": "مَنْ"}},
+        {"teks": "“Apa?” dijawab “kitab”", "ket": "Jadi isim", "kata": {"lokasi": "104:5:3", "teks": "مَا"}},
+        {"teks": "“Apakah?” dijawab “ya”", "ket": "Jadi huruf", "kata": {"lokasi": "55:60:1", "teks": "هَلْ"}},
+        {"teks": "Kalimat syarat", "ket": "Dibahas di pelajaran 7.4"}
+      ],
+      "rujukan": "an-Nahw al-Wadhih, bab kata tanya. al-Ajurrumiyyah"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Wartawan selalu bertanya: siapa, apa, kapan, di mana, bagaimana. Jawabannya berupa nama, benda, waktu, tempat, atau keadaan.",
+          "Karena jawabannya berupa {isim|isim}, kata tanyanya juga dihitung isim."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Setiap kata tanya punya jawaban sendiri",
+        "isi": [
+          "Kata tanya ditaruh di awal kalimat. Kamu bisa mengenali artinya dari jenis jawaban yang diminta. “Di mana” meminta tempat, “kapan” meminta waktu.",
+          "Karena jawabannya berupa {isim|isim}, kata tanya ini juga termasuk isim. “Apakah” tidak masuk daftar ini, karena jawabannya biasanya ya atau tidak."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Kata tanya dan jawabannya",
+        "isi": "Di tabel ini, tulisan kecil adalah jenis jawabannya.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Siapa?",
+                "arti": "Jawabannya orang",
+                "kata": {"lokasi": "75:27:2", "teks": "مَنْ"},
+                "baca": "man"
+              },
+              {
+                "nama": "Apa?",
+                "arti": "Jawabannya benda atau hal",
+                "kata": {"lokasi": "104:5:3", "teks": "مَا"},
+                "baca": "maa"
+              },
+              {
+                "nama": "Di mana?",
+                "arti": "Jawabannya tempat",
+                "kata": {"lokasi": "6:22:8", "teks": "أَيْنَ"},
+                "baca": "aina"
+              },
+              {
+                "nama": "Kapan?",
+                "arti": "Jawabannya waktu",
+                "kata": {"lokasi": "21:38:2", "teks": "مَتَىٰ"},
+                "baca": "mataa"
+              },
+              {
+                "nama": "Bagaimana?",
+                "arti": "Jawabannya keadaan",
+                "kata": {"lokasi": "105:1:3", "teks": "كَيْفَ"},
+                "baca": "kaifa"
+              },
+              {
+                "nama": "Yang mana?",
+                "arti": "Jawabannya pilihan",
+                "kata": {"lokasi": "18:12:4", "teks": "أَىُّ"},
+                "baca": "ayyu"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "مَنْ: bertanya atau bersyarat?",
+        "isi": "Lihat lanjutannya.",
+        "baris": [
+          {"teks": "Menunggu jawaban orang lain?", "ket": "Siapa Tuhanmu? Itu pertanyaan"},
+          {
+            "teks": "Jawabannya ada di kalimat itu sendiri?",
+            "ket": "Siapa saja yang berbuat baik, dia akan melihatnya. Itu syarat",
+            "kata": [{"lokasi": "99:7:1-2", "teks": "فَمَن يَعْمَلْ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: az-Zalzalah ayat 7",
+        "isi": "Cari “siapa saja” dan akibatnya.",
+        "ayat": {"lokasi": "99:7", "teks": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُۥ"},
+        "baris": [
+          {
+            "arti": "maka siapa saja",
+            "baca": "fa-man",
+            "kata": {"lokasi": "99:7:1", "teks": "فَمَن", "bagian": ["فَ", "مَن"], "tandai": [1]}
+          },
+          {"arti": "berbuat", "baca": "ya'mal", "kata": {"lokasi": "99:7:2", "teks": "يَعْمَلْ"}},
+          {
+            "arti": "seberat butiran kecil",
+            "baca": "mitsqaala dzarratin",
+            "kata": {"lokasi": "99:7:3-4", "teks": "مِثْقَالَ ذَرَّةٍ"}
+          },
+          {"arti": "kebaikan", "baca": "khairan", "kata": {"lokasi": "99:7:5", "teks": "خَيْرًا"}},
+          {"arti": "dia akan melihatnya", "baca": "yarah", "kata": {"lokasi": "99:7:6", "teks": "يَرَهُۥ"}}
+        ],
+        "penutup": "Ini bukan bertanya, tetapi janji: yang berbuat pasti melihat balasannya."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Semua kata tanya adalah {isim|isim}",
+            "benar": "“Apakah” termasuk huruf. Biasanya dijawab ya atau tidak."
+          },
+          {
+            "salah": "Kata tanya selalu berarti orangnya tidak tahu",
+            "benar": "Di al-Quran, pertanyaan sering untuk mengajak berpikir, seperti كَيْفَ."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba tanyakan",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata tanya yang termasuk isim.",
+          "ajak": "Bayangkan jawabannya.",
+          "ubin": [
+            {"kata": {"lokasi": "104:5:3", "teks": "مَا"}, "teks": "apa"},
+            {"kata": {"lokasi": "55:60:1", "teks": "هَلْ"}, "teks": "apakah"},
+            {"kata": {"lokasi": "105:1:3", "teks": "كَيْفَ"}, "teks": "bagaimana"},
+            {"kata": {"lokasi": "2:30:7", "teks": "فِى"}, "teks": "di"},
+            {"kata": {"lokasi": "6:22:8", "teks": "أَيْنَ"}, "teks": "di mana"},
+            {"kata": {"lokasi": "112:3:1", "teks": "لَمْ"}, "teks": "tidak"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang jawabannya nama, benda, tempat, atau keadaan.",
+          "nama": "Isim istifham",
+          "isi": "Benar. Jawabannya bukan ya atau tidak, tetapi nama, benda, tempat, atau keadaan."
+        },
+        {
+          "minta": "Mana yang kamu pakai untuk menanyakan keadaan?",
+          "ajak": "Artinya “bagaimana”.",
+          "ubin": [
+            {"kata": {"lokasi": "104:5:3", "teks": "مَا"}},
+            {"kata": {"lokasi": "6:22:8", "teks": "أَيْنَ"}},
+            {"kata": {"lokasi": "105:1:3", "teks": "كَيْفَ"}},
+            {"kata": {"lokasi": "55:60:1", "teks": "هَلْ"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. Keadaan ditanyakan dengan “bagaimana”.",
+          "nama": "Bagaimana",
+          "kata": {"lokasi": "105:1:3", "teks": "كَيْفَ"},
+          "isi": "Benar. كَيْفَ artinya bagaimana."
+        },
+        {
+          "minta": "“Di mana kitabmu?” memakai yang mana?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [
+            {"kata": {"lokasi": "105:1:3", "teks": "كَيْفَ"}},
+            {"kata": {"lokasi": "6:22:8", "teks": "أَيْنَ"}},
+            {"kata": {"lokasi": "75:27:2", "teks": "مَنْ"}},
+            {"kata": {"lokasi": "104:5:3", "teks": "مَا"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Yang ditanyakan tempatnya.",
+          "nama": "Di mana",
+          "kata": {"lokasi": "6:22:8", "teks": "أَيْنَ"},
+          "isi": "Benar. Jawabannya tempat."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Kata tanya yang termasuk isim",
+      "isi": "Ketiganya menanyakan sesuatu, dan jawabannya berupa {isim|isim}. Karena itu disebut {isimistifham|isim istifham}.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "bagaimana", "kata": {"lokasi": "105:1:3", "teks": "كَيْفَ", "dari": ["kayfa"]}},
+          {"label": "di mana", "kata": {"lokasi": "6:22:8", "teks": "أَيْنَ", "dari": ["ayna"]}},
+          {"label": "kapan", "kata": {"lokasi": "21:38:2", "teks": "مَتَىٰ", "dari": ["mata"]}}
+        ]
+      }
+    },
+    {
+      "judul": "“Apakah” tetap huruf",
+      "isi": "“Apakah” biasanya dijawab ya atau tidak. “Siapa” dijawab dengan nama orang, jadi termasuk {isim|isim}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "Huruf: apakah", "kata": {"lokasi": "26:203:2", "teks": "هَلْ", "dari": []}},
+          {"label": "Isim: siapa", "kata": {"lokasi": "75:27:2", "teks": "مَنْ", "dari": []}}
+        ]
+      }
+    },
+    {
+      "judul": "Siapa saja yang",
+      "isi": "يَعْمَلْ berarti berbuat. Siapa saja yang berbuat baik akan melihat balasannya. Ini tidak bertanya, dan disebut {isimsyarat|isim syarat}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "siapa?", "kata": {"lokasi": "75:27:2", "teks": "مَنْ", "dari": []}},
+          {
+            "label": "maka siapa saja yang",
+            "kata": {"lokasi": "99:7:1", "teks": "فَمَن", "bagian": ["فَ", "مَن"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana isim untuk bertanya?",
+    "rujukan": "an-Nahw al-Wadhih, bab kata tanya",
+    "benar": "{kunci} memuat isim istifham.",
+    "salah": "{pilihan} tidak memuat isim istifham.",
+    "lulus": "Kamu bisa membedakan isim untuk bertanya dari huruf. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "26:203:2", "teks": "هَلْ", "alasan": "Untuk bertanya, tetapi termasuk huruf."},
+          {"lokasi": "105:1:3", "teks": "كَيْفَ"},
+          {"lokasi": "114:5:3", "teks": "فِى", "alasan": "Artinya di dalam, huruf jar."},
+          {"lokasi": "112:3:1", "teks": "لَمْ", "alasan": "Artinya tidak, huruf nafi."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya bagaimana."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "105:1:1", "teks": "أَلَمْ", "alasan": "Hamzah di depannya bertanya, tetapi huruf."},
+          {"lokasi": "103:2:1", "teks": "إِنَّ", "alasan": "Artinya sesungguhnya, huruf."},
+          {"lokasi": "94:1:3", "teks": "لَكَ", "alasan": "Artinya untukmu, tidak bertanya."},
+          {"lokasi": "6:22:8", "teks": "أَيْنَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya di mana."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "75:27:2-3", "teks": "مَنْ رَاقٍ"},
+          {"lokasi": "91:9:3-4", "teks": "مَن زَكَّىٰهَا", "alasan": "Artinya orang yang menyucikannya."},
+          {"lokasi": "106:4:3-4", "teks": "مِّن جُوعٍ", "alasan": "Artinya dari lapar."},
+          {"lokasi": "99:7:1-2", "teks": "فَمَن يَعْمَلْ", "alasan": "Artinya maka siapa saja yang berbuat."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya siapa yang dapat menyembuhkan."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "93:3:1-2", "teks": "مَا وَدَّعَكَ", "alasan": "Artinya tidak meninggalkanmu."},
+          {"lokasi": "109:2:3-4", "teks": "مَا تَعْبُدُونَ", "alasan": "Artinya apa yang kalian sembah."},
+          {"lokasi": "101:2:1-2", "teks": "مَا ٱلْقَارِعَةُ"},
+          {"lokasi": "113:2:3-4", "teks": "مَا خَلَقَ", "alasan": "Artinya apa yang Dia ciptakan."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya apakah hari kiamat itu."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "73:15:9", "teks": "إِلَىٰ", "alasan": "Artinya kepada, huruf jar."},
+          {"lokasi": "21:38:2", "teks": "مَتَىٰ"},
+          {"lokasi": "37:79:2", "teks": "عَلَىٰ", "alasan": "Artinya atas, huruf jar."},
+          {"lokasi": "95:5:1", "teks": "ثُمَّ", "alasan": "Artinya kemudian, huruf 'athaf."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya kapan."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Isim untuk bertanya",
+    "baris": [
+      {"kata": {"lokasi": "75:27:2", "teks": "مَنْ", "dari": []}, "teks": "Siapa, atau siapa saja yang"},
+      {"kata": {"lokasi": "104:5:3", "teks": "مَا", "dari": []}, "teks": "Apa, atau apa saja yang"},
+      {"kata": {"lokasi": "105:1:3", "teks": "كَيْفَ", "dari": ["kayfa"]}, "teks": "Bagaimana"},
+      {"kata": {"lokasi": "6:22:8", "teks": "أَيْنَ", "dari": ["ayna"]}, "teks": "Di mana"}
+    ],
+    "isi": "{isimistifham|Isim istifham} menanyakan orang, benda, tempat, waktu, atau keadaan. Kalau berarti “siapa saja yang”, namanya {isimsyarat|isim syarat}.",
+    "selain": {"kata": {"lokasi": "26:203:2", "teks": "هَلْ"}, "teks": "Apakah. Ini huruf, bukan isim."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["man", "kayfa", "ayy", "ayna", "mata"],
+          "kata": ["ayna", "ayy", "man", "mata", "kayfa"],
+          "ingat": {
+            "man": "Jawabannya nama orang.",
+            "kayfa": "Di al-Fil ayat 1, menanyakan keadaan.",
+            "ayy": "Di ar-Rahman, dipakai untuk nikmat yang mana.",
+            "ayna": "Jawabannya tempat.",
+            "mata": "Jawabannya waktu."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru semua isim istifham",
+      "syarat": ["isim=istifham"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "75:10", "kata": ["يَقُولُ", "ٱلْإِنسَـٰنُ", "يَوْمَئِذٍ", "أَيْنَ", "ٱلْمَفَرُّ"]}],
+          "petunjuk": "Ketuk kata tanyanya. Ada satu.",
+          "jawab": ["75:10:4"],
+          "umpan": {
+            "75:10:1": "Kata ini berarti berkata. Itu fi'il, diawali ya'.",
+            "75:10:2": "Kata ini berarti manusia. Itu isim, tetapi tidak bertanya.",
+            "75:10:3": "Kata ini berarti pada hari itu. Itu isim, tetapi tidak bertanya.",
+            "75:10:4": "Benar, yang ditanyakan tempat.",
+            "75:10:5": "Kata ini berarti tempat lari. Itu isim, tetapi tidak bertanya."
+          },
+          "alasan": "Yang ditanyakan tempat, yaitu tempat untuk lari.",
+          "arti": {"ayat": "75:10", "teks": "pada hari itu manusia berkata, \"Ke mana tempat lari?\""}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "37:154", "kata": ["مَا", "لَكُمْ", "كَيْفَ", "تَحْكُمُونَ"]}],
+          "petunjuk": "Ketuk kata tanyanya. Ada dua.",
+          "jawab": ["37:154:1", "37:154:3"],
+          "umpan": {
+            "37:154:1": "Benar, artinya apa. Cari lagi.",
+            "37:154:2": "Kata ini berarti untuk kalian. Tidak bertanya.",
+            "37:154:3": "Benar, artinya bagaimana. Cari lagi.",
+            "37:154:4": "Kata ini berarti kalian menetapkan. Itu fi'il."
+          },
+          "alasan": "Ada dua pertanyaan: apa yang terjadi, dan bagaimana caranya.",
+          "arti": {"ayat": "37:154", "teks": "Apakah yang terjadi padamu? Bagaimana (caranya) kamu menetapkan?"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [
+            {"lokasi": "105:1", "kata": ["أَلَمْ", "تَرَ", "كَيْفَ", "فَعَلَ", "رَبُّكَ", "بِأَصْحَـٰبِ", "ٱلْفِيلِ"]}
+          ],
+          "petunjuk": "Ketuk isim untuk bertanya. Ada satu.",
+          "jawab": ["105:1:3"],
+          "umpan": {
+            "105:1:1": "Hamzah di depannya bertanya, tetapi itu huruf, bukan isim.",
+            "105:1:2": "Kata ini berarti kamu memperhatikan. Itu fi'il.",
+            "105:1:3": "Benar, artinya bagaimana.",
+            "105:1:4": "Kata ini berarti berbuat. Itu fi'il madhi.",
+            "105:1:5": "Kata ini berarti Tuhanmu. Itu isim, tetapi tidak bertanya.",
+            "105:1:6": "Kata ini berarti terhadap pemilik. Tidak bertanya.",
+            "105:1:7": "Kata ini berarti gajah. Itu isim, tetapi tidak bertanya."
+          },
+          "alasan": "Ada dua kata untuk bertanya di ayat ini, dan hanya satu yang isim.",
+          "arti": {
+            "ayat": "105:1",
+            "teks": "Apakah kamu tidak memperhatikan bagaimana Tuhan-mu telah bertindak terhadap tentara bergajah?"
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "105:1", "kata": ["أَلَمْ", "تَرَ", "كَيْفَ", "فَعَلَ", "رَبُّكَ", "بِأَصْحَـٰبِ", "ٱلْفِيلِ"]},
+        {"lokasi": "26:92", "kata": ["وَقِيلَ", "لَهُمْ", "أَيْنَ", "مَا", "كُنتُمْ", "تَعْبُدُونَ"]},
+        {"lokasi": "104:5", "kata": ["وَمَآ", "أَدْرَىٰكَ", "مَا", "ٱلْحُطَمَةُ"]},
+        {"lokasi": "99:7", "kata": ["فَمَن", "يَعْمَلْ", "مِثْقَالَ", "ذَرَّةٍ", "خَيْرًا", "يَرَهُۥ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "105:1:3",
+          "pilihan": ["hal", "ayna", "kayfa", "mata"],
+          "jawab": 2,
+          "alasan": "Yang ditanyakan keadaan, bukan tempat atau waktu."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "26:92:3",
+          "pilihan": ["ayna", "kayfa", "man", "mata"],
+          "jawab": 0,
+          "alasan": "Yang ditanyakan tempat."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "104:5:3",
+          "pilihan": [
+            {"teks": "siapa", "dari": ["man"]},
+            {"teks": "tidak", "dari": ["lam"]},
+            {"teks": "bagaimana", "dari": ["kayfa"]},
+            {"teks": "apa", "dari": ["ma"], "kutipan": "tahukah kamu apa"}
+          ],
+          "jawab": 3,
+          "alasan": "Kalimatnya bertanya tentang benda, bukan menolak."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "99:7:1",
+          "pilihan": [
+            {"teks": "maka apakah", "dari": ["fa", "hal"]},
+            {"teks": "maka siapa saja yang", "dari": ["fa", "man"], "kutipan": "Barang siapa yang"},
+            {"teks": "maka dari", "dari": ["fa", "min"]},
+            {"teks": "maka di mana", "dari": ["fa", "ayna"]}
+          ],
+          "jawab": 1,
+          "alasan": "Tidak bertanya. Lanjutannya menyebut balasannya."
+        }
+      ]
+    }
+  ]
+}
