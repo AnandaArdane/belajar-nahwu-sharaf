@@ -1,0 +1,485 @@
+{
+  "format": 1,
+  "id": "6.5",
+  "judul": "Lazim dan muta'addi",
+  "gambaran": "Ada fi'il yang selesai dengan pelakunya saja, ada yang membuat orang bertanya “apa?”",
+  "poin": ["Fi'il yang cukup dengan pelaku", "Fi'il yang butuh yang dikenai", "Menguji dengan “apa?”"],
+  "warna": "fiil",
+  "kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Lazim",
+          "kata": {"lokasi": "99:6:2-3", "teks": "يَصْدُرُ ٱلنَّاسُ"},
+          "arti": "Fi'il yang cukup dengan pelaku.",
+          "isi": "Artinya manusia keluar. Sudah lengkap, tidak ada yang dikenai."
+        },
+        {
+          "nama": "Muta'addi",
+          "kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ"},
+          "arti": "Fi'il yang butuh sesuatu yang dikenai.",
+          "isi": "Menciptakan apa? Manusia."
+        }
+      ],
+      "catatan": "Karena kalau fi'ilnya {mutaaddi|muta'addi}, kamu tahu harus mencari yang dikenai."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Uji dengan “apa?”",
+          "baris": [
+            {
+              "teks": "Lazim: tidak nyambung",
+              "ket": "Keluar apa? Tidak nyambung",
+              "kata": {"lokasi": "99:6:2", "teks": "يَصْدُرُ"}
+            },
+            {
+              "teks": "Muta'addi: nyambung",
+              "ket": "Menciptakan apa? Manusia",
+              "kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ"}
+            },
+            {
+              "teks": "Ada yang memakai huruf jar",
+              "ket": "Beriman kepada yang gaib",
+              "kata": {"lokasi": "2:3:2-3", "teks": "يُؤْمِنُونَ بِٱلْغَيْبِ"}
+            }
+          ]
+        }
+      ],
+      "awas": "Yang dikenai kadang tidak disebut. ٱلَّذِى خَلَقَ artinya yang menciptakan. Fi'ilnya tetap {mutaaddi|muta'addi}."
+    },
+    "dalam": {
+      "judul": "Berapa yang dikenai?",
+      "isi": "{mutaaddi|Muta'addi} ada yang butuh satu, ada yang lebih.",
+      "baris": [
+        {
+          "teks": "Satu",
+          "ket": "Menciptakan manusia",
+          "kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ"}
+        },
+        {
+          "teks": "Dua",
+          "ket": "Malam sebagai pakaian. Pelajaran 6.11",
+          "kata": {"lokasi": "78:10:1-2", "teks": "وَجَعَلْنَا ٱلَّيْلَ"}
+        },
+        {
+          "teks": "Lewat huruf jar",
+          "ket": "Beriman kepada yang gaib",
+          "kata": {"lokasi": "2:3:2-3", "teks": "يُؤْمِنُونَ بِٱلْغَيْبِ"}
+        }
+      ],
+      "rujukan": "Syadza al-'Arf, bab lazim dan muta'addi"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "“Aku tidur.” Sudah selesai. “Aku membeli...” Temanmu pasti bertanya, “Beli apa?”",
+          "Tidur itu lazim. Membeli itu {mutaaddi|muta'addi}, karena masih butuh sesuatu."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Ada yang butuh “apa”, ada yang tidak",
+        "isi": [
+          "Setiap {fiil|fi'il} punya pelaku. Sebagian fi'il sudah selesai dengan pelakunya saja, seperti “Ali tidur”. Ini disebut lazim.",
+          "Sebagian lagi belum selesai sebelum disebut apa atau siapa yang dikenai, seperti “Ali menulis”. Ini disebut {mutaaddi|muta'addi}."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Tes “apa?”",
+        "isi": "Cara mengetesnya: tambahkan “apa?” atau “siapa?” sesudah {fiil|fi'il}. Kalau pertanyaannya nyambung, berarti {mutaaddi|muta'addi}.",
+        "grup": [
+          {
+            "nama": "Lazim",
+            "baris": [
+              {
+                "nama": "Duduk",
+                "arti": "Duduk apa? Tidak nyambung",
+                "kata": {"bentuk": "جَلَسَ"},
+                "baca": "jalasa"
+              },
+              {
+                "nama": "Keluar",
+                "arti": "Keluar apa? Tidak nyambung",
+                "kata": {"bentuk": "خَرَجَ"},
+                "baca": "kharaja"
+              },
+              {
+                "nama": "Tidur",
+                "arti": "Tidur apa? Tidak nyambung",
+                "kata": {"bentuk": "نَامَ"},
+                "baca": "naama"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Tes “apa?”",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Muta'addi",
+            "baris": [
+              {
+                "nama": "Makan",
+                "arti": "Makan apa? Nasi",
+                "kata": {"lokasi": "5:3:17", "teks": "أَكَلَ"},
+                "baca": "akala"
+              },
+              {
+                "nama": "Menulis",
+                "arti": "Menulis apa? Surat",
+                "kata": {"lokasi": "2:187:28", "teks": "كَتَبَ"},
+                "baca": "kataba"
+              },
+              {
+                "nama": "Menolong",
+                "arti": "Menolong siapa? Ali",
+                "kata": {"bentuk": "نَصَرَ"},
+                "baca": "nashara"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Kalau memakai huruf jar",
+        "isi": "Sebagian {fiil|fi'il} butuh jembatan dulu.",
+        "baris": [
+          {
+            "teks": "Beriman",
+            "ket": "Beriman apa? Kurang pas",
+            "kata": [{"lokasi": "2:3:2", "teks": "يُؤْمِنُونَ"}]
+          },
+          {
+            "teks": "Beriman kepada",
+            "ket": "Jembatannya “kepada”",
+            "kata": [{"lokasi": "2:3:3", "teks": "بِٱلْغَيْبِ", "bagian": ["بِ", "ٱلْغَيْبِ"], "tandai": [0]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Ma'un ayat 7",
+        "isi": "Cari yang dikenai.",
+        "ayat": {"lokasi": "107:7", "teks": "وَيَمْنَعُونَ ٱلْمَاعُونَ"},
+        "baris": [
+          {
+            "arti": "dan mereka enggan memberi",
+            "baca": "wa yamna'uuna",
+            "kata": {"lokasi": "107:7:1", "teks": "وَيَمْنَعُونَ"}
+          },
+          {"arti": "bantuan", "baca": "al-maa'uuna", "kata": {"lokasi": "107:7:2", "teks": "ٱلْمَاعُونَ"}}
+        ],
+        "penutup": "Enggan memberi apa? Bantuan. Jadi {fiil|fi'il} ini {mutaaddi|muta'addi}."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "{mutaaddi|Muta'addi} selalu menyebut yang dikenai",
+            "benar": "Kadang tidak disebut karena sudah jelas, tetapi jenisnya tetap {mutaaddi|muta'addi}."
+          },
+          {
+            "salah": "“Lazim” artinya wajar",
+            "benar": "Di sini lazim nama untuk {fiil|fi'il} yang cukup dengan pelaku."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba tanya “apa?”",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu fi'il muta'addi.",
+          "ajak": "Tanyakan “apa?” atau “siapa?” sesudahnya.",
+          "ubin": [
+            {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}, "teks": "menciptakan"},
+            {"kata": {"lokasi": "26:80:2", "teks": "مَرِضْتُ"}, "teks": "aku sakit"},
+            {"kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}, "teks": "kami menyembah"},
+            {"kata": {"lokasi": "99:6:2", "teks": "يَصْدُرُ"}, "teks": "keluar"},
+            {"kata": {"lokasi": "30:5:3", "teks": "يَنصُرُ"}, "teks": "menolong"},
+            {"kata": {"lokasi": "91:9:2", "teks": "أَفْلَحَ"}, "teks": "beruntung"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Fi'il itu sudah lengkap dengan pelakunya.",
+          "nama": "Muta'addi",
+          "isi": "Benar. Kamu bisa bertanya “apa?” atau “siapa?” sesudahnya."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang lazim.",
+          "ajak": "Cari yang sudah lengkap dengan pelakunya.",
+          "ubin": [
+            {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}, "teks": "menciptakan"},
+            {"kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}, "teks": "kami menyembah"},
+            {"kata": {"lokasi": "91:9:2", "teks": "أَفْلَحَ"}, "teks": "beruntung"},
+            {"kata": {"lokasi": "30:5:3", "teks": "يَنصُرُ"}, "teks": "menolong"}
+          ],
+          "benar": [2],
+          "salah": "Belum. Fi'il itu masih bisa ditanya “apa?” atau “siapa?”",
+          "nama": "Lazim",
+          "kata": {"lokasi": "91:9:2", "teks": "أَفْلَحَ"},
+          "isi": "Benar. “Beruntung” sudah lengkap dengan pelakunya saja."
+        },
+        {
+          "minta": "أَكَلَ, makan, termasuk apa?",
+          "ajak": "Tanyakan “apa?” sesudahnya.",
+          "ubin": [{"teks": "lazim"}, {"teks": "muta'addi"}],
+          "benar": [1],
+          "salah": "Belum. Coba tanyakan: makan apa?",
+          "nama": "Muta'addi",
+          "kata": {"lokasi": "5:3:17", "teks": "أَكَلَ"},
+          "isi": "Benar. Makan apa? Pertanyaannya nyambung."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Sudah selesai, atau masih ditanya?",
+      "isi": "{fiil|Fi'il} lazim sudah lengkap dengan pelakunya. Fi'il {mutaaddi|muta'addi} masih butuh yang dikenai: menciptakan apa? Manusia.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "lazim", "kata": {"lokasi": "99:6:2-3", "teks": "يَصْدُرُ ٱلنَّاسُ", "dari": []}},
+          {"label": "muta'addi", "kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "dari": []}}
+        ]
+      }
+    },
+    {
+      "judul": "Yang dikenai boleh tidak disebut",
+      "isi": "“Yang menciptakan”, tanpa disebut apa. Fi'ilnya tetap {mutaaddi|muta'addi}, karena masih bisa ditanya “menciptakan apa?”",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "disebut", "kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "dari": []}},
+          {"label": "tidak disebut", "kata": {"lokasi": "96:1:4-5", "teks": "ٱلَّذِى خَلَقَ", "dari": []}}
+        ]
+      }
+    },
+    {
+      "judul": "Ada yang memakai huruf jar",
+      "isi": "Sebagian {fiil|fi'il} sampai ke tujuannya lewat {hurufjar|huruf jar}, seperti “beriman kepada”. Hafalkan bersama huruf jarnya.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "2:3:2-3", "teks": "يُؤْمِنُونَ بِٱلْغَيْبِ", "dari": []}}
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana fi'il muta'addi?",
+    "syarat": "fiil=mutaaddi",
+    "benar": "{kunci} muta'addi.",
+    "salah": "{pilihan} lazim, cukup dengan pelakunya.",
+    "lulus": "Kamu sudah bisa membedakan lazim dan muta'addi. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "99:6:2", "teks": "يَصْدُرُ", "alasan": "Keluar. Ini lazim."},
+          {"lokasi": "101:6:3", "teks": "ثَقُلَتْ", "alasan": "Berat. Ini lazim."},
+          {"lokasi": "96:2:1", "teks": "خَلَقَ"},
+          {"lokasi": "91:9:2", "teks": "أَفْلَحَ", "alasan": "Beruntung. Ini lazim."}
+        ],
+        "jawab": 2,
+        "alasan": "Menciptakan apa? Manusia."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "104:2:2", "teks": "جَمَعَ"},
+          {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ", "alasan": "Terbelah. Ini lazim."},
+          {"lokasi": "26:80:2", "teks": "مَرِضْتُ", "alasan": "Aku sakit. Ini lazim."},
+          {"lokasi": "101:8:3", "teks": "خَفَّتْ", "alasan": "Ringan. Ini lazim."}
+        ],
+        "jawab": 0,
+        "alasan": "Mengumpulkan apa? Harta."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "80:34:2", "teks": "يَفِرُّ", "alasan": "Lari. Ini lazim."},
+          {"lokasi": "107:2:3", "teks": "يَدُعُّ"},
+          {"lokasi": "84:1:3", "teks": "ٱنشَقَّتْ", "alasan": "Terbelah. Ini lazim."},
+          {"lokasi": "83:34:6", "teks": "يَضْحَكُونَ", "alasan": "Mereka tertawa. Ini lazim."}
+        ],
+        "jawab": 1,
+        "alasan": "Menghardik siapa? Anak yatim."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "91:9:2", "teks": "أَفْلَحَ", "alasan": "Beruntung. Ini lazim."},
+          {"lokasi": "81:2:3", "teks": "ٱنكَدَرَتْ", "alasan": "Berjatuhan. Ini lazim."},
+          {"lokasi": "99:6:2", "teks": "يَصْدُرُ", "alasan": "Keluar. Ini lazim."},
+          {"lokasi": "105:3:1", "teks": "وَأَرْسَلَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Mengirimkan apa? Burung."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "86:7:1", "teks": "يَخْرُجُ", "alasan": "Keluar. Ini lazim."},
+          {"lokasi": "101:6:3", "teks": "ثَقُلَتْ", "alasan": "Berat. Ini lazim."},
+          {"lokasi": "99:2:1", "teks": "وَأَخْرَجَتِ"},
+          {"lokasi": "80:34:2", "teks": "يَفِرُّ", "alasan": "Lari. Ini lazim."}
+        ],
+        "jawab": 2,
+        "alasan": "Mengeluarkan apa? Beban-beban berat."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Lazim dan muta'addi",
+    "baris": [
+      {
+        "kata": {"lokasi": "99:6:2-3", "teks": "يَصْدُرُ ٱلنَّاسُ", "dari": []},
+        "teks": "Lazim: cukup dengan pelaku"
+      },
+      {
+        "kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "dari": []},
+        "teks": "Muta'addi: ada yang dikenai"
+      }
+    ],
+    "isi": "Tanyakan “apa?” atau “siapa?” sesudah fi'ilnya. Kalau nyambung, fi'ilnya {mutaaddi|muta'addi}.",
+    "selain": {
+      "kata": {"lokasi": "96:1:4-5", "teks": "ٱلَّذِى خَلَقَ"},
+      "teks": "Tetap muta'addi, yang dikenai tidak disebut."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["jamaa", "addada", "yaduu", "yamnau", "maun"],
+          "kata": ["yaduu", "maun", "jamaa", "yamnau", "addada"],
+          "ingat": {
+            "jamaa": "Ada di al-Humazah ayat 2. Ingat kata jamak.",
+            "addada": "Ada di al-Humazah ayat 2, sesudah mengumpulkan harta.",
+            "yaduu": "Ada di al-Ma'un ayat 2, perlakuan kasar kepada anak yatim.",
+            "yamnau": "Ada di al-Ma'un ayat 7, tidak mau memberi.",
+            "maun": "Jadi nama surah al-Ma'un."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru fi'il muta'addi",
+      "syarat": ["fiil=mutaaddi"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "94:1", "kata": ["أَلَمْ", "نَشْرَحْ", "لَكَ", "صَدْرَكَ"]}],
+          "petunjuk": "Ketuk fi'il muta'addi. Ada satu.",
+          "jawab": ["94:1:2"],
+          "umpan": {
+            "94:1:1": "Artinya bukankah. Ada huruf di dalamnya, bukan fi'il.",
+            "94:1:2": "Benar, artinya melapangkan. Melapangkan apa? Dada.",
+            "94:1:3": "Artinya untukmu. Itu huruf jar dan kata ganti.",
+            "94:1:4": "Artinya dadamu. Itu isim, yang dilapangkan."
+          },
+          "alasan": "Yang dikenai tidak harus tepat sesudah fi'ilnya. Di sini ada “untukmu” di antaranya.",
+          "arti": {"ayat": "94:1", "teks": "Bukankah Kami telah melapangkan untukmu dadamu?"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "105:3", "kata": ["وَأَرْسَلَ", "عَلَيْهِمْ", "طَيْرًا", "أَبَابِيلَ"]}],
+          "petunjuk": "Ketuk fi'il muta'addi. Ada satu.",
+          "jawab": ["105:3:1"],
+          "umpan": {
+            "105:3:1": "Benar, artinya dan Dia mengirimkan. Mengirimkan apa? Burung.",
+            "105:3:2": "Artinya kepada mereka. Itu huruf jar dan kata ganti.",
+            "105:3:3": "Artinya burung. Itu isim, yang dikirimkan.",
+            "105:3:4": "Artinya yang berbondong-bondong. Itu na'at."
+          },
+          "alasan": "Mengirimkan apa? Burung. Jadi fi'ilnya muta'addi."
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "24:43:13-15", "kata": ["فَتَرَى", "ٱلْوَدْقَ", "يَخْرُجُ"]}],
+          "petunjuk": "Ada dua fi'il. Ketuk yang muta'addi.",
+          "jawab": ["24:43:13"],
+          "umpan": {
+            "24:43:13": "Benar, artinya lalu kamu melihat. Melihat apa? Hujan.",
+            "24:43:14": "Artinya hujan. Itu isim, yang dilihat.",
+            "24:43:15": "Artinya keluar. Itu lazim, cukup dengan pelakunya."
+          },
+          "alasan": "Melihat butuh yang dilihat. Keluar sudah lengkap dengan pelakunya."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "104:2", "kata": ["ٱلَّذِى", "جَمَعَ", "مَالًا", "وَعَدَّدَهُۥ"]},
+        {"lokasi": "107:2", "kata": ["فَذَٰلِكَ", "ٱلَّذِى", "يَدُعُّ", "ٱلْيَتِيمَ"]},
+        {"lokasi": "107:7", "kata": ["وَيَمْنَعُونَ", "ٱلْمَاعُونَ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "104:2:2",
+          "pilihan": ["akhlada", "jamaa", "zada", "jaala"],
+          "jawab": 1,
+          "alasan": "Mengumpulkan apa? Harta. Fi'il ini muta'addi."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "104:2:4",
+          "pilihan": [
+            {"teks": "dan memberinya makan", "dari": ["wa", "athama", "huwa"]},
+            {"teks": "dan menambahnya", "dari": ["wa", "zada", "huwa"]},
+            {
+              "teks": "dan menghitung-hitungnya",
+              "dari": ["wa", "addada"],
+              "kutipan": "dan menghitung-hitungnya"
+            },
+            {"teks": "dan meninggikannya", "dari": ["wa", "rafaa", "huwa"]}
+          ],
+          "jawab": 2,
+          "alasan": "Akhirannya berarti “-nya”, yaitu harta tadi."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "107:2:3",
+          "pilihan": ["yaduu", "athama", "yasalu", "arsala"],
+          "jawab": 0,
+          "alasan": "Menghardik siapa? Anak yatim. Fi'il ini muta'addi."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "107:7:1",
+          "pilihan": [
+            {"teks": "dan mereka menyembah", "dari": ["wa", "nabudu"]},
+            {"teks": "dan mereka memakan", "dari": ["wa", "akala"]},
+            {"teks": "dan mereka bertanya", "dari": ["wa", "yasalu"]},
+            {"teks": "dan enggan", "dari": ["wa", "yamnau"], "kutipan": "dan enggan"}
+          ],
+          "jawab": 3,
+          "alasan": "Enggan memberi apa? Jawabannya kata berikutnya."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "107:7:2",
+          "pilihan": ["mal", "nimah", "maun", "maa"],
+          "jawab": 2,
+          "alasan": "Ini yang enggan mereka berikan."
+        }
+      ]
+    }
+  ]
+}

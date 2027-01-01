@@ -1,0 +1,480 @@
+{
+  "format": 1,
+  "id": "6.6",
+  "judul": "Maf'ul bih",
+  "gambaran": "Yang dikenai perbuatan bernama maf'ul bih. Letaknya bisa pindah, tetapi selalu nashab.",
+  "poin": ["Menemukan yang dikenai", "Selalu nashab", "Urutan kata bukan patokan"],
+  "warna": "netral",
+  "kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Maf'ul bih",
+          "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"},
+          "arti": "Yang dikenai perbuatan.",
+          "isi": "Dia menciptakan siapa? Manusia. Jadi manusia adalah {mafulbih|maf'ul bih}."
+        }
+      ],
+      "catatan": "Karena letaknya bisa pindah-pindah. Bunyi akhirnya yang memberi tahu, bukan urutannya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Ciri maf'ul bih",
+          "baris": [
+            {
+              "teks": "Selalu nashab",
+              "ket": "Manusia",
+              "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْإِنسَـٰ", "نَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Menjawab “apa?” atau “siapa?”",
+              "ket": "Mengerjakan apa? Kebaikan",
+              "kata": {"lokasi": "103:3:4-5", "teks": "وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ"}
+            },
+            {
+              "teks": "Bisa berupa tempelan",
+              "ket": "Dia menciptakan kalian",
+              "kata": {"lokasi": "64:2:3", "teks": "خَلَقَكُمْ"}
+            }
+          ]
+        }
+      ],
+      "awas": "Tandanya tidak selalu {fathah|fathah}. ٱلصَّـٰلِحَـٰتِ memakai {kasrah|kasrah}, dan عَيْنَيْنِ memakai ya'. Lihat lagi Tahap 5."
+    },
+    "dalam": {
+      "judul": "Letaknya bisa di mana saja",
+      "isi": "Bahasa Indonesia bergantung pada urutan. Bahasa Arab bergantung pada akhir kata.",
+      "baris": [
+        {
+          "teks": "Biasa: di belakang",
+          "ket": "Menciptakan manusia",
+          "kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ"}
+        },
+        {
+          "teks": "Di tengah, sebelum pelaku",
+          "ket": "Yang diuji Ibrahim, karena nashab",
+          "kata": {"lokasi": "2:124:3-4", "teks": "إِبْرَٰهِـۧمَ رَبُّهُۥ"}
+        },
+        {
+          "teks": "Di depan fi'il",
+          "ket": "Hanya Engkau yang kami sembah",
+          "kata": {"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ"}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab maf'ul bih. Jami' ad-Durus"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "“Ali memukul bola.” Yang kena pukul bola. Di bahasa Indonesia, kamu tahu dari urutannya. Kalau dibalik jadi “Bola memukul Ali”, artinya kacau.",
+          "Di bahasa Arab, kata yang kena diberi tanda {nashab|nashab}. Mau ditaruh di mana pun, tetap ketahuan."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Siapa yang menolong, siapa yang ditolong?",
+        "isi": [
+          "Kalimat ini punya tiga bagian: {fiil|fi'il}, {fail|fa'il}, dan {mafulbih|maf'ul bih}. Fa'il adalah pelaku dan {rafa|rafa'}. Maf'ul bih adalah yang dikenai dan {nashab|nashab}.",
+          "Karena tandanya sudah ada di akhir kata, urutannya boleh dibalik. Jadi jangan menebak dari letaknya. Cari yang {rafa|rafa'}, itulah yang menolong. Cari yang {nashab|nashab}, itulah yang ditolong.",
+          "Umar tidak bertanwin karena {ghairumunsharif|ghairu munsharif}, seperti di pelajaran 5.10."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Urutannya dibalik, artinya tetap",
+        "isi": "Lihat bunyi akhirnya, bukan letaknya.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Ali menolong Umar",
+                "arti": "Umar nashab: yang ditolong",
+                "kata": {"bentuk": "نَصَرَ عَلِيٌّ عُمَرَ", "bagian": ["نَصَرَ عَلِيٌّ عُمَ", "رَ"], "tandai": [1]},
+                "baca": "nashara 'aliyyun 'umara"
+              },
+              {
+                "nama": "Ali menolong Umar",
+                "arti": "Urutan dibalik, artinya sama",
+                "kata": {"bentuk": "نَصَرَ عُمَرَ عَلِيٌّ"},
+                "baca": "nashara 'umara 'aliyyun"
+              },
+              {
+                "nama": "Umar menolong Ali",
+                "arti": "Ali nashab: yang ditolong",
+                "kata": {"bentuk": "نَصَرَ عُمَرُ عَلِيًّا", "bagian": ["نَصَرَ عُمَرُ عَلِ", "يًّا"], "tandai": [1]},
+                "baca": "nashara 'umaru 'aliyyan"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara menemukannya",
+        "isi": "Sesudah {fiil|fi'il} {mutaaddi|muta'addi}.",
+        "baris": [
+          {
+            "teks": "Temukan fi'ilnya",
+            "ket": "Mengerjakan",
+            "kata": [{"lokasi": "103:3:4", "teks": "وَعَمِلُوا۟"}]
+          },
+          {
+            "teks": "Temukan pelakunya",
+            "ket": "Mereka, di ujung fi'il",
+            "kata": [{"lokasi": "103:3:4", "teks": "وَعَمِلُوا۟", "bagian": ["وَعَمِلُ", "وا۟"], "tandai": [1]}]
+          },
+          {
+            "teks": "Tanya “apa?” atau “siapa?”",
+            "ket": "Kebaikan",
+            "kata": [{"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Fil ayat 3",
+        "isi": "Apa yang dikirim?",
+        "ayat": {"lokasi": "105:3", "teks": "وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ"},
+        "baris": [
+          {
+            "arti": "dan Dia mengirim",
+            "baca": "wa arsala",
+            "kata": {"lokasi": "105:3:1", "teks": "وَأَرْسَلَ"}
+          },
+          {
+            "arti": "burung",
+            "baca": "thairan",
+            "kata": {"lokasi": "105:3:3", "teks": "طَيْرًا", "bagian": ["طَيْ", "رًا"], "tandai": [1]}
+          },
+          {
+            "arti": "yang berbondong-bondong",
+            "baca": "abaabiila",
+            "kata": {"lokasi": "105:3:4", "teks": "أَبَابِيلَ"}
+          }
+        ],
+        "penutup": "Mengirim apa? Burung. Berakhir -an, jadi {nashab|nashab} sebagai {mafulbih|maf'ul bih}."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Kata tepat sesudah {fiil|fi'il} pasti pelaku",
+            "benar": "Bisa jadi yang dikenai. Di ٱبْتَلَىٰٓ إِبْرَٰهِـۧمَ رَبُّهُۥ, Ibrahim lebih dulu, tetapi ia yang diuji."
+          },
+          {"salah": "Yang dikenai selalu ditulis terpisah", "benar": "Bisa berupa akhiran: -ka, -kum, -hu."}
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari yang dikenai",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu maf'ul bih.",
+          "ajak": "Cari yang dikenai, bukan pelakunya.",
+          "ubin": [
+            {"kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"}},
+            {"kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}},
+            {"kata": {"lokasi": "98:5:5", "teks": "ٱللَّهَ"}},
+            {"kata": {"lokasi": "99:3:2", "teks": "ٱلْإِنسَـٰنُ"}},
+            {"kata": {"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ"}},
+            {"kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari kata yang nashab dan dikenai perbuatan.",
+          "nama": "Maf'ul bih",
+          "isi": "Benar. Di ayatnya, kata itu yang dikenai perbuatan, jadi nashab."
+        },
+        {
+          "minta": "Pada ٱبْتَلَىٰٓ إِبْرَٰهِـۧمَ رَبُّهُۥ, siapa yang diuji?",
+          "ajak": "Lihat akhir katanya, bukan letaknya.",
+          "ubin": [{"teks": "Ibrahim"}, {"teks": "Tuhannya"}],
+          "benar": [0],
+          "salah": "Belum. Yang rafa' itu yang menguji.",
+          "nama": "Ibrahim",
+          "kata": {"lokasi": "2:124:3", "teks": "إِبْرَٰهِـۧمَ"},
+          "isi": "Benar. Ibrahim nashab, jadi yang diuji. Tuhannya rafa', jadi yang menguji."
+        },
+        {
+          "minta": "نَصَرَ عُمَرُ عَلِيًّا. Siapa yang ditolong?",
+          "ajak": "Lihat akhir katanya, bukan letaknya.",
+          "ubin": [{"teks": "Umar"}, {"teks": "Ali"}],
+          "benar": [1],
+          "salah": "Belum. Lihat akhirnya. Yang rafa' itu yang menolong.",
+          "nama": "Yang dikenai",
+          "kata": {"bentuk": "عَلِيًّا", "bagian": ["عَلِ", "يًّا"], "tandai": [1]},
+          "isi": "Benar. Ali nashab, jadi dialah yang ditolong."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Menciptakan siapa? Manusia",
+      "isi": "Yang dikenai perbuatan disebut {mafulbih|maf'ul bih}. I'rabnya selalu {nashab|nashab}, sedangkan pelakunya, {fail|fa'il}, selalu {rafa|rafa'}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "fa'il, berkata",
+            "kata": {"lokasi": "99:3:2", "teks": "ٱلْإِنسَـٰنُ", "bagian": ["ٱلْإِنسَـٰ", "نُ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "maf'ul bih, diciptakan",
+            "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْإِنسَـٰ", "نَ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Urutannya boleh berubah",
+      "isi": "{mafulbih|Maf'ul bih} bisa di belakang, sebelum {fail|fa'il}, atau di depan {fiil|fi'il}. Jadi lihat akhir katanya, bukan letaknya.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "di belakang", "kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "dari": []}},
+          {
+            "label": "sebelum fa'il",
+            "kata": {"lokasi": "2:124:3-4", "teks": "إِبْرَٰهِـۧمَ رَبُّهُۥ", "dari": []}
+          },
+          {"label": "di depan fi'il", "kata": {"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ", "dari": []}}
+        ]
+      }
+    },
+    {
+      "judul": "Tandanya tidak selalu fathah",
+      "isi": "Jamak {muannats|muannats} salim {nashab|nashab} dengan {kasrah|kasrah}, dan {mutsanna|mutsanna} dengan ya'. Dua-duanya di sini tetap {mafulbih|maf'ul bih}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "dengan kasrah", "kata": {"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ", "dari": []}},
+          {"label": "dengan ya'", "kata": {"lokasi": "90:8:4", "teks": "عَيْنَيْنِ", "dari": []}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang ada maf'ul bih?",
+    "syarat": "susunan=maful-bih",
+    "benar": "Di {kunci} ada maf'ul bih.",
+    "salah": "Di {pilihan} tidak ada maf'ul bih.",
+    "lulus": "Kamu sudah bisa menemukan yang dikenai perbuatan. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "110:1:2-3", "teks": "جَآءَ نَصْرُ", "alasan": "Pertolongan itu fa'il."},
+          {"lokasi": "104:2:2-3", "teks": "جَمَعَ مَالًا"},
+          {"lokasi": "97:3:1-2", "teks": "لَيْلَةُ ٱلْقَدْرِ", "alasan": "Idhafah."},
+          {"lokasi": "87:17:1-2", "teks": "وَٱلْـَٔاخِرَةُ خَيْرٌ", "alasan": "Mubtada dan khabar."}
+        ],
+        "jawab": 1,
+        "alasan": "Mengumpulkan apa? Harta."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ"},
+          {"lokasi": "97:4:1-2", "teks": "تَنَزَّلُ ٱلْمَلَـٰٓئِكَةُ", "alasan": "Malaikat itu fa'il."},
+          {"lokasi": "112:1:2-3", "teks": "هُوَ ٱللَّهُ", "alasan": "Mubtada dan khabar."},
+          {"lokasi": "95:3:2-3", "teks": "ٱلْبَلَدِ ٱلْأَمِينِ", "alasan": "Man'ut dan na'at."}
+        ],
+        "jawab": 0,
+        "alasan": "Yang disembah ada di depan fi'ilnya."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "75:7:2-3", "teks": "بَرِقَ ٱلْبَصَرُ", "alasan": "Mata itu fa'il."},
+          {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ", "alasan": "Huruf jar dan isimnya."},
+          {"lokasi": "107:7:1-2", "teks": "وَيَمْنَعُونَ ٱلْمَاعُونَ"},
+          {"lokasi": "89:22:1-2", "teks": "وَجَآءَ رَبُّكَ", "alasan": "Tuhanmu itu fa'il."}
+        ],
+        "jawab": 2,
+        "alasan": "Enggan memberi apa? Barang berguna."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "4:128:16-17", "teks": "وَٱلصُّلْحُ خَيْرٌ", "alasan": "Mubtada dan khabar."},
+          {"lokasi": "101:8:3-4", "teks": "خَفَّتْ مَوَٰزِينُهُۥ", "alasan": "Timbangannya itu fa'il."},
+          {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ", "alasan": "Idhafah."},
+          {"lokasi": "6:1:4-5", "teks": "خَلَقَ ٱلسَّمَـٰوَٰتِ"}
+        ],
+        "jawab": 3,
+        "alasan": "Menciptakan apa? Langit. Tandanya kasrah."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "91:11:1-2", "teks": "كَذَّبَتْ ثَمُودُ", "alasan": "Tsamud itu fa'il."},
+          {"lokasi": "102:2:2-3", "teks": "زُرْتُمُ ٱلْمَقَابِرَ"},
+          {"lokasi": "88:12:2-3", "teks": "عَيْنٌ جَارِيَةٌ", "alasan": "Man'ut dan na'at."},
+          {"lokasi": "99:6:2-3", "teks": "يَصْدُرُ ٱلنَّاسُ", "alasan": "Manusia itu fa'il."}
+        ],
+        "jawab": 1,
+        "alasan": "Mengunjungi apa? Kubur."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Maf'ul bih",
+    "baris": [
+      {"kata": {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "dari": []}, "teks": "Di belakang fi'il"},
+      {
+        "kata": {"lokasi": "2:124:3-4", "teks": "إِبْرَٰهِـۧمَ رَبُّهُۥ", "dari": []},
+        "teks": "Sebelum fa'il: Ibrahim yang diuji"
+      },
+      {"kata": {"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ", "dari": []}, "teks": "Di depan fi'il"}
+    ],
+    "isi": "{fail|Fa'il} {rafa|rafa'}, {mafulbih|maf'ul bih} {nashab|nashab}. Urutannya boleh berubah, jadi lihat akhir katanya.",
+    "selain": {
+      "kata": {"lokasi": "103:3:4-5", "teks": "وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ"},
+      "teks": "Jamak muannats salim, nashab dengan kasrah."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["nasyrah", "wizr", "anqadha", "zhahr", "maqabir"],
+          "kata": ["zhahr", "nasyrah", "maqabir", "wizr", "anqadha"],
+          "ingat": {
+            "nasyrah": "Ada di asy-Syarh ayat 1. Yang dilapangkan: dadamu.",
+            "wizr": "Ada di asy-Syarh ayat 2, yang dihilangkan darimu.",
+            "anqadha": "Ada di asy-Syarh ayat 3, akibat beban tadi.",
+            "zhahr": "Ada di asy-Syarh ayat 3, yang terasa berat.",
+            "maqabir": "Ada di at-Takatsur ayat 2. Ingat kata makbarah."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {
+          "id": "kenapa-1",
+          "kata": {"lokasi": "2:251:5", "teks": "دَاوُۥدُ", "bagian": ["دَاوُۥ", "دُ"], "tandai": [1]},
+          "ayat": {"lokasi": "2:251:4-6", "kata": ["وَقَتَلَ", "دَاوُۥدُ", "جَالُوتَ"]},
+          "pilihan": ["kedudukan=fail", "kedudukan=maful-bih", "kedudukan=mubtada"],
+          "jawab": 0,
+          "petunjuk": "Siapa yang membunuh, Daud atau Jalut?",
+          "alasan": "وَقَتَلَ berarti dan membunuh. {kata}, Daud, rafa', jadi ia fa'ilnya."
+        },
+        {
+          "id": "kenapa-2",
+          "kata": {"lokasi": "2:251:6", "teks": "جَالُوتَ", "bagian": ["جَالُو", "تَ"], "tandai": [1]},
+          "ayat": {"lokasi": "2:251:4-6", "kata": ["وَقَتَلَ", "دَاوُۥدُ", "جَالُوتَ"]},
+          "pilihan": ["kedudukan=fail", "kedudukan=khabar", "kedudukan=maful-bih"],
+          "jawab": 2,
+          "petunjuk": "Siapa yang dibunuh?",
+          "alasan": "وَقَتَلَ berarti dan membunuh. {kata}, Jalut, nashab, jadi ia maf'ul bihnya."
+        },
+        {
+          "id": "kenapa-3",
+          "kata": {"lokasi": "87:17:1", "teks": "وَٱلْـَٔاخِرَةُ", "bagian": ["وَٱلْـَٔاخِرَ", "ةُ"], "tandai": [1]},
+          "ayat": {"lokasi": "87:17:1-2", "kata": ["وَٱلْـَٔاخِرَةُ", "خَيْرٌ"]},
+          "pilihan": ["kedudukan=fail", "kedudukan=mubtada", "kedudukan=maful-bih"],
+          "jawab": 1,
+          "petunjuk": "Adakah fi'il sebelum kata ini?",
+          "alasan": "Akhirat yang dibicarakan, dan beritanya خَيْرٌ, jadi {kata} mubtada."
+        },
+        {
+          "id": "kenapa-4",
+          "kata": {"lokasi": "35:28:10", "teks": "ٱللَّهَ", "bagian": ["ٱللَّ", "هَ"], "tandai": [1]},
+          "ayat": {"lokasi": "35:28:8-13", "kata": ["إِنَّمَا", "يَخْشَى", "ٱللَّهَ", "مِنْ", "عِبَادِهِ", "ٱلْعُلَمَـٰٓؤُا۟ ۗ"]},
+          "pilihan": ["kedudukan=maful-bih", "kedudukan=fail", "kedudukan=mubtada"],
+          "jawab": 0,
+          "petunjuk": "Siapa yang takut, dan kepada siapa?",
+          "alasan": "Yang takut adalah ulama. Yang ditakuti pada يَخْشَى adalah Allah, jadi {kata} maf'ul bih."
+        },
+        {
+          "id": "kenapa-5",
+          "kata": {"lokasi": "2:124:4", "teks": "رَبُّهُۥ", "bagian": ["رَ", "بُّ", "هُۥ"], "tandai": [1]},
+          "ayat": {"lokasi": "2:124:2-4", "kata": ["ٱبْتَلَىٰٓ", "إِبْرَٰهِـۧمَ", "رَبُّهُۥ"]},
+          "pilihan": ["kedudukan=mubtada", "kedudukan=maful-bih", "kedudukan=fail"],
+          "jawab": 2,
+          "petunjuk": "Siapa yang menguji Ibrahim?",
+          "alasan": "ٱبْتَلَىٰٓ berarti menguji. Yang menguji Tuhannya, jadi {kata} fa'il walaupun di belakang."
+        },
+        {
+          "id": "kenapa-6",
+          "kata": {"lokasi": "2:3:5", "teks": "ٱلصَّلَوٰةَ", "bagian": ["ٱلصَّلَوٰ", "ةَ"], "tandai": [1]},
+          "ayat": {"lokasi": "2:3:4-5", "kata": ["وَيُقِيمُونَ", "ٱلصَّلَوٰةَ"]},
+          "pilihan": ["kedudukan=khabar", "kedudukan=maful-bih", "kedudukan=fail"],
+          "jawab": 1,
+          "petunjuk": "Mereka mendirikan apa?",
+          "alasan": "وَيُقِيمُونَ berarti dan mereka mendirikan. Yang didirikan shalat, jadi {kata} maf'ul bih."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "94:1", "kata": ["أَلَمْ", "نَشْرَحْ", "لَكَ", "صَدْرَكَ"]},
+        {"lokasi": "94:2", "kata": ["وَوَضَعْنَا", "عَنكَ", "وِزْرَكَ"]},
+        {"lokasi": "94:3", "kata": ["ٱلَّذِىٓ", "أَنقَضَ", "ظَهْرَكَ"]},
+        {"lokasi": "102:2", "kata": ["حَتَّىٰ", "زُرْتُمُ", "ٱلْمَقَابِرَ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "94:1:2",
+          "pilihan": ["rafaa", "akhlada", "nasyrah", "wadhaa"],
+          "jawab": 2,
+          "alasan": "Melapangkan apa? Dada. Fi'il ini muta'addi."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "94:2:3",
+          "pilihan": [
+            {"teks": "bebanmu", "dari": ["wizr"], "kutipan": "bebanmu"},
+            {"teks": "dadamu", "dari": ["shudur", "anta"]},
+            {"teks": "hartamu", "dari": ["mal", "anta"]},
+            {"teks": "saudaramu", "dari": ["akh", "anta"]}
+          ],
+          "jawab": 0,
+          "alasan": "Ini maf'ul bih, yang dihilangkan darimu."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "94:3:2",
+          "pilihan": ["arsala", "anqadha", "hada", "waddaa"],
+          "jawab": 1,
+          "alasan": "Memberatkan apa? Punggung. Fi'il ini muta'addi."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "94:3:3",
+          "pilihan": [
+            {"teks": "lehermu", "dari": ["jid", "anta"]},
+            {"teks": "lidahmu", "dari": ["lisan", "anta"]},
+            {"teks": "hatimu", "dari": ["qalb", "anta"]},
+            {"teks": "punggungmu", "dari": ["zhahr"], "kutipan": "punggungmu"}
+          ],
+          "jawab": 3,
+          "alasan": "Ini maf'ul bih, yang diberatkan."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "102:2:3",
+          "pilihan": ["jannah", "maqabir", "masajid", "jibal"],
+          "jawab": 1,
+          "alasan": "Ini maf'ul bih, jadi akhirnya fathah."
+        }
+      ]
+    }
+  ]
+}

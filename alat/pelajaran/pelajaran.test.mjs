@@ -151,7 +151,7 @@ test('istilah yang belum sampai hanya boleh muncul sebagai tautan di penjelasan'
   const p = salin(berkas['2.3']);
   p.latihan[0].soal[0].alasan = 'Diawali ال, seperti isim setelah {hurufjar|huruf jar}.';
   assert.deepEqual(periksaPelajaran(p, r), []);
-  ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {fail|fa\'il}.'; }, /belum punya ringkasan/);
+  ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {naibulfail|na\'ibul fa\'il}.'; }, /belum punya ringkasan/);
   ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {isim|isim.'; }, /tidak berpasangan/);
 });
 
@@ -928,6 +928,53 @@ test('syarat susunan=ismiyyah, mubtada-khabar, khabar-dulu, dan isim=mubtada han
   uji('isim=mubtada', false, '88:12:1', '88:12:3', '2:10:2', '97:3:3', '96:2:1');
   // Kata ganti, dan دِينُكُمْ yang labelnya keliru di sumber
   uji('isim=mubtada', null, '112:1:2', '109:6:2');
+});
+
+test("syarat susunan=fail, isim=fail, susunan=maful-bih, dan isim=maful-bih hanya memakai kata yang jelas", () => {
+  const uji = (syarat, hasil, ...lokasi) => {
+    for (const l of lokasi) {
+      const kata = kataDi(l, r);
+      assert.equal(penuhiPilihan(syarat, kata, r), hasil, `${syarat} ${kata.map((k) => k.teks).join(' ')} ${l}`);
+    }
+  };
+  // Yang dikenai, isim di depan fi'il, khabar, idhafah, na'at, dan majrur bukan fa'il
+  uji('susunan=fail', true, '110:1:2-3', '97:4:1-2', '2:251:4-5', '102:1:1-2');
+  uji('susunan=fail', false, '96:2:1-2', '36:38:1-2', '87:17:1-2', '97:3:1-2', '101:11:1-2', '96:2:3-4');
+  // Fa'ilnya menempel di fi'il, tidak ditulis, atau tidak tepat sesudahnya
+  uji('susunan=fail', null, '95:4:2-3', '103:3:4-5', '105:3:1-2', '1:5:1-2');
+  uji('isim=fail', true, '110:1:3', '2:251:5', '2:124:4');
+  uji('isim=fail', false, '96:2:2', '2:251:6', '91:11:3', '96:2:1', '105:3:4', '1:5:1');
+  uji('isim=fail', null, '12:68:2', '97:4:3', '2:124:3');
+
+  uji('susunan=maful-bih', true, '96:2:1-2', '1:5:1-2', '103:3:4-5', '107:7:1-2');
+  uji('susunan=maful-bih', false, '110:1:2-3', '97:4:1-2', '87:17:1-2', '110:1:3-4', '96:2:3-4');
+  // جَآءَنَا نَذِيرٌ: yang dikenai menempel di fi'ilnya
+  uji('susunan=maful-bih', null, '67:9:4-5', '102:1:1-2', '105:3:1-2');
+  uji('isim=maful-bih', true, '96:2:2', '103:3:5', '1:5:1', '35:28:10');
+  uji('isim=maful-bih', false, '110:1:3', '2:124:4', '96:2:4', '96:2:1');
+  uji('isim=maful-bih', null, '64:2:3', '2:124:3', '90:8:4');
+});
+
+test("syarat fiil=mutaaddi memakai objek yang disebut, dan lazim tidak pernah punya objek di data", () => {
+  const uji = (hasil, ...lokasi) => {
+    for (const l of lokasi) assert.equal(penuhi('fiil=mutaaddi', r.kata.get(l), r), hasil, l);
+  };
+  uji(true, '96:2:1', '64:2:3', '105:3:1', '94:1:2', '24:43:13');
+  uji(false, '91:9:2', '99:6:2', '101:6:3', '82:1:3', '24:43:15', '96:2:2', '105:3:2');
+  // Objeknya tidak disebut, kadang lazim, atau majhul
+  uji(null, '96:1:5', '110:1:2', '88:17:6');
+
+  const { lazim } = r.syarat.syarat['fiil=mutaaddi'];
+  const dikenai = new Set([...r.irab.values()].filter((i) => i.kedudukan === 'maful-bih').map((i) => i.pasangan));
+  const ada = new Set();
+  for (const k of r.kata.values()) {
+    for (const p of r.potongan.get(k.lokasi)) {
+      if (p.jenis !== 'fiil' || !(lazim.includes(p.lema) || /wazan=7(;|$)/.test(p.bentuk))) continue;
+      ada.add(p.lema);
+      assert.ok(!dikenai.has(p.lokasi) && penuhi('fiil=objek', k, r) === false, `${k.teks} ${k.lokasi} punya objek`);
+    }
+  }
+  for (const l of lazim) assert.ok(ada.has(l), `${l} tidak ada di data`);
 });
 
 test('kata yang menyala harus di potongan pertama ayatnya', () => {
