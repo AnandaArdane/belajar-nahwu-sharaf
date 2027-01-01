@@ -36,7 +36,11 @@
               "ket": "Dari siapa? Dari jin",
               "kata": {"lokasi": "114:6:1-2", "teks": "مِنَ ٱلْجِنَّةِ", "bagian": ["مِنَ", " ٱلْجِنَّةِ"], "tandai": [0]}
             },
-            {"teks": "Artinya bisa lebih dari satu", "ket": "Bisa “ke”, bisa “kepada”", "kata": {"kosakata": "ila"}}
+            {
+              "teks": "Artinya bisa lebih dari satu",
+              "ket": "Bisa “ke”, bisa “kepada”",
+              "kata": {"kosakata": "ila"}
+            }
           ]
         }
       ],
@@ -50,8 +54,116 @@
         {"teks": "Kata penghubung", "ket": "Misalnya “dan”", "kata": {"kosakata": "wa"}},
         {"teks": "Kata untuk menolak", "ket": "Misalnya “tidak”", "kata": {"kosakata": "la"}}
       ],
-      "rujukan": "al-Ajurrumiyyah, bab kalam. an-Nahw al-Wadhih"
+      "rujukan": "an-Nahw al-Wadhih, bab huruf jar"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Kalau temanmu bilang “Aku di”, lalu diam, kamu pasti bertanya, “Di mana?” Kata “di” belum selesai sendirian.",
+          "Kata depan itu seperti lem. Gunanya menyambung, dan baru berguna kalau ada yang disambung."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa kerja kata depan?",
+        "isi": [
+          "Kata depan menghubungkan satu kata dengan kata sesudahnya. “Dari” memberi tahu asal, “ke” memberi tahu tujuan, dan “di” memberi tahu tempat.",
+          "Di bahasa Arab letaknya sama seperti di bahasa kita, yaitu sebelum kata bendanya. Bedanya, yang terdiri dari satu huruf ditulis menempel.",
+          "Di tabel ini, tulisan tebal adalah artinya. Tulisan kecil di bawahnya menjelaskan gunanya."
+        ],
+        "baris": [
+          {
+            "teks": "Ditulis terpisah",
+            "ket": "Dari, ke, di, di atas",
+            "kata": [{"lokasi": "2:74:30", "teks": "مِنْ"}, {"bentuk": "فِي"}]
+          },
+          {"teks": "Ditulis menempel", "ket": "Dengan, untuk", "kata": [{"bentuk": "بِـ"}, {"bentuk": "لِـ"}]}
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Kata depan yang sering muncul",
+        "isi": "Hafalkan enam ini dulu. Kamu akan bertemu lagi di Tahap 4.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Dari",
+                "arti": "Asal: dari jin",
+                "kata": {"lokasi": "2:74:30", "teks": "مِنْ"},
+                "baca": "min"
+              },
+              {
+                "nama": "Ke, kepada",
+                "arti": "Tujuan: kepada Tuhanmu",
+                "kata": {"lokasi": "2:29:11", "teks": "إِلَى"},
+                "baca": "ilaa"
+              },
+              {"nama": "Di, di dalam", "arti": "Tempat: di bumi", "kata": {"bentuk": "فِي"}, "baca": "fii"},
+              {
+                "nama": "Di atas",
+                "arti": "Atas mereka",
+                "kata": {"lokasi": "2:31:7", "teks": "عَلَى"},
+                "baca": "'alaa"
+              },
+              {"nama": "Dengan", "arti": "Alat: dengan pena", "kata": {"bentuk": "بِـ"}, "baca": "bi"},
+              {"nama": "Untuk, bagi", "arti": "Milik: bagi Allah", "kata": {"bentuk": "لِـ"}, "baca": "li"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara memakainya",
+        "isi": "Kata depan selalu berpasangan dengan kata benda sesudahnya.",
+        "baris": [
+          {
+            "teks": "Temukan kata depannya",
+            "ket": "Artinya di",
+            "kata": [{"lokasi": "2:30:7", "teks": "فِى"}]
+          },
+          {
+            "teks": "Tanya “di mana?”",
+            "ket": "Jawabannya kata sesudahnya: bumi",
+            "kata": [{"lokasi": "2:30:8", "teks": "ٱلْأَرْضِ"}]
+          },
+          {
+            "teks": "Artikan berdua",
+            "ket": "Di bumi",
+            "kata": [{"lokasi": "2:30:7-8", "teks": "فِى ٱلْأَرْضِ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: potongan al-'Ashr ayat 2",
+        "isi": "Ada kata depan yang menempel dengan huruf penguat.",
+        "ayat": {"lokasi": "103:2", "teks": "إِنَّ ٱلْإِنسَـٰنَ لَفِى خُسْرٍ"},
+        "baris": [
+          {"arti": "sungguh", "baca": "inna", "kata": {"lokasi": "103:2:1", "teks": "إِنَّ"}},
+          {"arti": "manusia", "baca": "al-insaana", "kata": {"lokasi": "103:2:2", "teks": "ٱلْإِنسَـٰنَ"}},
+          {"arti": "benar-benar di dalam", "baca": "lafii", "kata": {"lokasi": "103:2:3", "teks": "لَفِى"}},
+          {"arti": "kerugian", "baca": "khusrin", "kata": {"lokasi": "103:2:4", "teks": "خُسْرٍ"}}
+        ],
+        "penutup": "“Di dalam apa?” Di dalam kerugian. Kata depan selalu dijawab kata sesudahnya."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Satu kata depan cuma punya satu arti",
+            "benar": "Artinya ikut kalimat. Kata yang sama bisa berarti “ke” atau “kepada”."
+          },
+          {
+            "salah": "Semua kata pendek adalah kata depan",
+            "benar": "“Tidak” dan “siapa” juga pendek, tetapi bukan kata depan."
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "ubin",
       "judul": "Coba cari kata depannya",
@@ -59,7 +171,14 @@
         {
           "minta": "Tunjukkan satu kata depan.",
           "ajak": "Cari kata yang masih butuh lanjutan.",
-          "ubin": [{"teks": "di"}, {"teks": "bumi"}, {"teks": "ke"}, {"teks": "pena"}, {"teks": "dari"}, {"teks": "berkata"}],
+          "ubin": [
+            {"teks": "di"},
+            {"teks": "bumi"},
+            {"teks": "ke"},
+            {"teks": "pena"},
+            {"teks": "dari"},
+            {"teks": "berkata"}
+          ],
           "benar": [0, 2, 4],
           "salah": "Kata itu sudah jelas walaupun sendirian. Cari yang masih butuh lanjutan.",
           "nama": "Kata depan",
@@ -68,16 +187,37 @@
         {
           "minta": "Sekarang tunjukkan kata yang berarti “dari”.",
           "ajak": "Kata ini sudah muncul di pelajaran 1.2.",
-          "ubin": [{"kata": {"kosakata": "fi"}}, {"kata": {"kosakata": "min"}}, {"kata": {"kosakata": "ila"}}, {"kata": {"kosakata": "la"}}],
+          "ubin": [
+            {"kata": {"kosakata": "fi"}},
+            {"kata": {"kosakata": "min"}},
+            {"kata": {"kosakata": "ila"}},
+            {"kata": {"kosakata": "la"}}
+          ],
           "benar": [1],
           "salah": "Belum tepat. Cari yang dibaca min.",
           "nama": "Dari",
           "kata": {"kosakata": "min"},
           "isi": "Benar. مِنْ dibaca min, artinya dari."
+        },
+        {
+          "minta": "“Dengan pena”. Kata depan apa yang dipakai?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "dari"}, {"teks": "dengan"}, {"teks": "di"}],
+          "benar": [1],
+          "salah": "Belum. Baca lagi artinya, lalu lihat kata pertamanya.",
+          "nama": "Dengan",
+          "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]},
+          "isi": "Benar. Cuma satu huruf, dan menempel di depan kata pena."
         }
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Kata depan",

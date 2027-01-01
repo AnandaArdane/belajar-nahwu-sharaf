@@ -43,8 +43,71 @@
         {"teks": "Tulisannya", "ket": "Huruf Arab menjadi huruf Latin", "kata": {"kosakata": "kitab"}},
         {"teks": "Artinya", "ket": "Ujian menjadi tuduhan palsu", "kata": {"kosakata": "fitnah"}}
       ],
-      "rujukan": "KBBI, kata kitab, kalbu, kalam, dan fitnah"
+      "rujukan": "KBBI, kata kitab, kalbu, dan fitnah"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Coba lihat sekelilingmu: musala, kursi, kitab, selamat, akhir, hari Ahad. Banyak yang asalnya dari bahasa Arab.",
+          "Jadi kamu tidak mulai dari nol. Kamu cuma perlu menyambungkan kata yang sudah kamu pakai dengan tulisan Arabnya."
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara menebak dari kata serapan",
+        "isi": "Pakai tiga langkah ini kalau bertemu kata Arab baru.",
+        "baris": [
+          {
+            "teks": "Baca dengan suara",
+            "ket": "Dibaca al-insaana",
+            "kata": [{"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"}]
+          },
+          {"teks": "Cari yang mirip di bahasa kita", "ket": "Insaana mirip “insan”"},
+          {
+            "teks": "Cek apakah artinya cocok",
+            "ket": "Insan artinya manusia, dan di sini memang manusia",
+            "kata": [{"lokasi": "55:3:2", "teks": "ٱلْإِنسَـٰنَ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Fatihah ayat 2",
+        "isi": "Cari kata yang bunyinya sudah kamu kenal.",
+        "ayat": {"lokasi": "1:2", "teks": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ"},
+        "baris": [
+          {
+            "arti": "segala puji. Mirip “alhamdulillah”",
+            "baca": "al-hamdu",
+            "kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ"}
+          },
+          {"arti": "bagi Allah", "baca": "lillaahi", "kata": {"lokasi": "1:2:2", "teks": "لِلَّهِ"}},
+          {"arti": "Tuhan. Mirip “Rabb”", "baca": "rabbi", "kata": {"lokasi": "1:2:3", "teks": "رَبِّ"}},
+          {
+            "arti": "semesta alam. Mirip “alam”",
+            "baca": "al-'aalamiina",
+            "kata": {"lokasi": "1:2:4", "teks": "ٱلْعَـٰلَمِينَ"}
+          }
+        ],
+        "penutup": "Tiga dari empat kata ini punya saudara di bahasa Indonesia. Itulah keuntunganmu."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Kata yang mirip pasti artinya sama",
+            "benar": "Belum tentu. فِتْنَةٌ mirip “fitnah”, tetapi artinya cobaan."
+          },
+          {
+            "salah": "Kalau bunyinya berubah, berarti bukan kata yang sama",
+            "benar": "Bunyi sering menyesuaikan lidah kita. قَلْب menjadi kalbu."
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "ubin",
       "judul": "Coba cari kata serapannya",
@@ -52,7 +115,14 @@
         {
           "minta": "Tunjukkan satu kata yang diambil dari bahasa Arab.",
           "ajak": "Ingat kata yang sudah kamu lihat di halaman sebelumnya.",
-          "ubin": [{"teks": "kitab"}, {"teks": "batu"}, {"teks": "ilmu"}, {"teks": "rumah"}, {"teks": "kalbu"}, {"teks": "air"}],
+          "ubin": [
+            {"teks": "kitab"},
+            {"teks": "batu"},
+            {"teks": "ilmu"},
+            {"teks": "rumah"},
+            {"teks": "kalbu"},
+            {"teks": "air"}
+          ],
           "benar": [0, 2, 4],
           "salah": "Kata itu bukan dari bahasa Arab. Cari yang mirip kata Arab di halaman sebelumnya.",
           "nama": "Kata serapan",
@@ -72,10 +142,30 @@
           "nama": "Kalbu",
           "kata": {"kosakata": "qalb"},
           "isi": "Benar. قَلْب dibaca qalb. Di bahasa Indonesia menjadi kalbu, artinya hati."
+        },
+        {
+          "minta": "Kata “alam” mirip dengan kata yang mana?",
+          "ajak": "Baca pelan-pelan, lalu dengarkan bunyinya.",
+          "ubin": [
+            {"kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ"}, "teks": "al-hamdu"},
+            {"kata": {"lokasi": "1:2:4", "teks": "ٱلْعَـٰلَمِينَ"}, "teks": "al-'aalamiina"},
+            {"kata": {"lokasi": "1:2:2", "teks": "لِلَّهِ"}, "teks": "lillaahi"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Cari yang bunyinya mirip “alam”.",
+          "nama": "Alam",
+          "kata": {"lokasi": "1:2:4", "teks": "ٱلْعَـٰلَمِينَ"},
+          "isi": "Benar. Artinya semesta alam."
         }
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Kata yang sudah kamu kenal",

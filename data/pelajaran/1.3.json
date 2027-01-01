@@ -55,11 +55,78 @@
           "ket": "Misalnya “dengan”",
           "kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]}
         },
-        {"teks": "Lebih dari satu huruf", "ket": "Biasanya terpisah, misalnya “dari”", "kata": {"kosakata": "min"}},
+        {
+          "teks": "Lebih dari satu huruf",
+          "ket": "Biasanya terpisah, misalnya “dari”",
+          "kata": {"kosakata": "min"}
+        },
         {"teks": "Ada juga tempelan di belakang", "ket": "Misalnya “-mu”. Pelajaran 2.10"}
       ],
-      "rujukan": "Mausu'ah al-Lughah al-'Arabiyyah, bab imla"
+      "rujukan": "Kaidah imla, huruf yang ditulis bersambung"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Di bahasa Indonesia juga ada kata yang menempel: “dimakan”, “kubaca”, “rumahmu”. Ditulis satu, tetapi isinya lebih dari satu.",
+          "Di bahasa Arab, kata seperti “dan”, “dengan”, dan “untuk” juga ditulis menempel."
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara memisahkannya",
+        "isi": "Seperti membuka bungkus, mulai dari depan.",
+        "baris": [
+          {
+            "teks": "Lihat huruf pertama",
+            "ket": "Apakah dan, dengan, atau untuk?",
+            "kata": [{"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ", "bagian": ["بِ", "ٱلْقَلَمِ"], "tandai": [0]}]
+          },
+          {
+            "teks": "Tutup huruf itu dengan jari",
+            "ket": "Yang tersisa berarti pena",
+            "kata": [{"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ"}]
+          },
+          {"teks": "Sisanya masih jadi kata?", "ket": "Kalau ya, huruf depan tadi memang tempelan"},
+          {
+            "teks": "Gabungkan artinya",
+            "ket": "Dengan pena",
+            "kata": [{"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: an-Nas ayat 6",
+        "isi": "Tiga tulisan, tetapi isinya empat kata.",
+        "ayat": {"lokasi": "114:6", "teks": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ"},
+        "baris": [
+          {"arti": "dari", "baca": "mina", "kata": {"lokasi": "114:6:1", "teks": "مِنَ"}},
+          {"arti": "jin", "baca": "al-jinnati", "kata": {"lokasi": "114:6:2", "teks": "ٱلْجِنَّةِ"}},
+          {
+            "arti": "dan manusia",
+            "baca": "wan-naasi",
+            "kata": {"lokasi": "114:6:3", "teks": "وَٱلنَّاسِ", "bagian": ["وَ", "ٱلنَّاسِ"], "tandai": [0]}
+          }
+        ],
+        "penutup": "Tulisan terakhir berisi dua kata: dan, lalu manusia."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Semua huruf wawu di depan berarti “dan”",
+            "benar": "Coba lepas dulu. Kalau sisanya bukan kata, berarti huruf itu bagian dari katanya."
+          },
+          {
+            "salah": "Menempel berarti satu arti",
+            "benar": "Artinya tetap dihitung satu per satu: dengan, lalu pena."
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "ubin",
       "judul": "Coba cari dua kata",
@@ -88,10 +155,26 @@
           "nama": "Dan manusia",
           "kata": {"lokasi": "114:6:3", "teks": "وَٱلنَّاسِ", "bagian": ["وَ", "ٱلنَّاسِ"], "tandai": [0]},
           "isi": "Benar. وَ berarti dan, lalu ٱلنَّاسِ berarti manusia."
+        },
+        {
+          "minta": "لِلَّهِ artinya bagi Allah. Mana yang berarti “bagi”?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "huruf lam di depan"}, {"teks": "huruf ha di belakang"}],
+          "benar": [0],
+          "salah": "Belum. Coba tutup huruf pertamanya. Sisanya Allah.",
+          "nama": "Bagi",
+          "kata": {"lokasi": "1:2:2", "teks": "لِلَّهِ", "bagian": ["لِ", "لَّهِ"], "tandai": [0]},
+          "isi": "Benar. Huruf lam di depan artinya bagi atau untuk."
         }
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Satu tulisan, dua kata",

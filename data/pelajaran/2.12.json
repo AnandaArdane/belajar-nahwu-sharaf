@@ -27,8 +27,16 @@
               "ket": "Artinya jalan yang lurus",
               "kata": {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ", "bagian": ["ٱلصِّرَٰطَ ", "ٱلْمُسْتَقِيمَ"], "tandai": [1]}
             },
-            {"teks": "Sama-sama memakai ال", "ket": "Artinya kota yang aman", "kata": {"lokasi": "95:3:2-3", "teks": "ٱلْبَلَدِ ٱلْأَمِينِ"}},
-            {"teks": "Atau sama-sama bertanwin", "ket": "Artinya api yang sangat panas", "kata": {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ"}}
+            {
+              "teks": "Sama-sama memakai ال",
+              "ket": "Artinya kota yang aman",
+              "kata": {"lokasi": "95:3:2-3", "teks": "ٱلْبَلَدِ ٱلْأَمِينِ"}
+            },
+            {
+              "teks": "Atau sama-sama bertanwin",
+              "ket": "Artinya api yang sangat panas",
+              "kata": {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ"}
+            }
           ]
         }
       ],
@@ -38,13 +46,129 @@
       "judul": "Sifat mengikuti bendanya",
       "isi": "Seperti bayangan, sifat meniru benda di depannya dalam empat hal.",
       "baris": [
-        {"teks": "Ikut jelas atau belum jelasnya", "ket": "Sama-sama ma'rifah", "kata": {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"}},
-        {"teks": "Ikut jenisnya", "ket": "Api muannats, jadi sifatnya memakai ة", "kata": {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ"}},
-        {"teks": "Ikut jumlahnya", "ket": "Dua mata air yang memancar", "kata": {"lokasi": "55:66:2-3", "teks": "عَيْنَانِ نَضَّاخَتَانِ"}},
+        {
+          "teks": "Ikut jelas atau belum jelasnya",
+          "ket": "Sama-sama ma'rifah",
+          "kata": {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"}
+        },
+        {
+          "teks": "Ikut jenisnya",
+          "ket": "Api muannats, jadi sifatnya memakai ة",
+          "kata": {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ"}
+        },
+        {
+          "teks": "Ikut jumlahnya",
+          "ket": "Dua mata air yang memancar",
+          "kata": {"lokasi": "55:66:2-3", "teks": "عَيْنَانِ نَضَّاخَتَانِ"}
+        },
         {"teks": "Ikut bunyi akhirnya", "ket": "Pelajaran 5.12"}
       ],
-      "rujukan": "al-Ajurrumiyyah, bab na'at. an-Nahw al-Wadhih"
+      "rujukan": "al-Ajurrumiyyah, bab na'at"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "“Rumah besar”, bukan “besar rumah”. Bahasa Arab juga begitu: bendanya dulu, baru sifatnya.",
+          "Tambahannya satu: sifat harus memakai “seragam” yang sama dengan bendanya. Kalau bendanya memakai ال, sifatnya juga."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa yang harus sama?",
+        "isi": [
+          "Di bahasa Arab, kata sifat ditulis sesudah bendanya. Lalu sifat itu menyesuaikan diri dengan bendanya.",
+          "Kalau bendanya memakai ال, sifatnya juga memakai ال. Kalau bendanya bertanwin, sifatnya biasanya juga bertanwin. Kalau bendanya {muannats|muannats}, sifatnya juga muannats.",
+          "Di tabel ini ada dua kata di setiap baris. Yang kanan bendanya, yang kiri sifatnya. Bandingkan awal dan akhirnya."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Sifat meniru bendanya",
+        "isi": "Lihat bagaimana seragamnya selalu cocok.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Sama-sama ال",
+                "arti": "Jalan yang lurus",
+                "kata": {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"},
+                "baca": "ash-shiraathal mustaqiima"
+              },
+              {
+                "nama": "Sama-sama tanwin",
+                "arti": "Api yang sangat panas",
+                "kata": {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ"},
+                "baca": "naarun haamiyatun"
+              },
+              {
+                "nama": "Sama-sama ال",
+                "arti": "Negeri yang aman",
+                "kata": {"lokasi": "95:3:2-3", "teks": "ٱلْبَلَدِ ٱلْأَمِينِ"},
+                "baca": "al-baladil amiini"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara memeriksa pasangan sifat",
+        "isi": "Cocokkan tiga hal.",
+        "baris": [
+          {
+            "teks": "ال dengan ال, tanwin dengan tanwin",
+            "ket": "Cocok",
+            "kata": [{"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"}]
+          },
+          {
+            "teks": "Muannats dengan muannats",
+            "ket": "Api muannats, sifatnya ada ة",
+            "kata": [{"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ"}]
+          },
+          {
+            "teks": "Ditanya “seperti apa?”",
+            "ket": "Jalan seperti apa? Yang lurus",
+            "kata": [{"lokasi": "1:6:3", "teks": "ٱلْمُسْتَقِيمَ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Fatihah ayat 6",
+        "isi": "Doa yang kita baca setiap shalat.",
+        "ayat": {"lokasi": "1:6", "teks": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"},
+        "baris": [
+          {"arti": "tunjukilah kami", "baca": "ihdinaa", "kata": {"lokasi": "1:6:1", "teks": "ٱهْدِنَا"}},
+          {
+            "arti": "jalan",
+            "baca": "ash-shiraatha",
+            "kata": {"lokasi": "1:6:2", "teks": "ٱلصِّرَٰطَ", "bagian": ["ٱل", "صِّرَٰطَ"], "tandai": [0]}
+          },
+          {
+            "arti": "yang lurus",
+            "baca": "al-mustaqiima",
+            "kata": {"lokasi": "1:6:3", "teks": "ٱلْمُسْتَقِيمَ", "bagian": ["ٱلْ", "مُسْتَقِيمَ"], "tandai": [0]}
+          }
+        ],
+        "penutup": "Jalan dan lurus sama-sama memakai ال, dan akhirnya sama-sama berbunyi a. Itulah tanda pasangan sifat."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Mencari kata “yang” di antara benda dan sifat",
+            "benar": "Tidak ada. “Jalan yang lurus” cukup dua kata: jalan, lurus."
+          },
+          {
+            "salah": "Semua dua kata bergandengan adalah sifat",
+            "benar": "يَوْمِ ٱلدِّينِ bukan. Kata pertamanya tidak memakai ال, jadi artinya “hari milik pembalasan”."
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "ubin",
       "judul": "Coba cari sifatnya",
@@ -66,16 +190,36 @@
         {
           "minta": "Pada “api yang sangat panas”, mana sifatnya?",
           "ajak": "Sifat ada di belakang dan mengikuti bendanya.",
-          "ubin": [{"kata": {"lokasi": "101:11:1", "teks": "نَارٌ"}}, {"kata": {"lokasi": "101:11:2", "teks": "حَامِيَةٌۢ"}}, {"kata": {"lokasi": "1:6:2", "teks": "ٱلصِّرَٰطَ"}}],
+          "ubin": [
+            {"kata": {"lokasi": "101:11:1", "teks": "نَارٌ"}},
+            {"kata": {"lokasi": "101:11:2", "teks": "حَامِيَةٌۢ"}},
+            {"kata": {"lokasi": "1:6:2", "teks": "ٱلصِّرَٰطَ"}}
+          ],
           "benar": [1],
           "salah": "Itu bendanya, bukan sifatnya. Cari kata yang ada ة di akhirnya.",
           "nama": "Sifat",
           "kata": {"lokasi": "101:11:2", "teks": "حَامِيَةٌۢ"},
           "isi": "Benar. Sifat ada di belakang, dan memakai ة karena api muannats."
+        },
+        {
+          "minta": "نَارًا, api, muannats. Mana kata “panas” yang cocok?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"kata": {"bentuk": "حَامٍ"}}, {"kata": {"bentuk": "حَامِيَةٌ"}}],
+          "benar": [1],
+          "salah": "Belum. Bendanya muannats. Cari sifat yang ada ة-nya.",
+          "nama": "Ikut muannats",
+          "kata": {"bentuk": "حَامِيَةٌ", "bagian": ["حَامِيَ", "ةٌ"], "tandai": [1]},
+          "isi": "Benar. Bendanya muannats, jadi sifatnya memakai ة."
         }
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Bendanya dulu, baru sifatnya",

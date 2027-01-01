@@ -13,6 +13,7 @@ import '../komponen/label_materi.dart';
 import '../komponen/teks_arab.dart';
 import '../komponen/tombol.dart';
 import 'coba_sendiri.dart';
+import 'uraian.dart';
 
 enum _Halaman {
   arti('Arti'),
@@ -48,25 +49,54 @@ class LayarTeori extends StatefulWidget {
 }
 
 class _LayarTeoriState extends State<LayarTeori> {
-  var _halaman = _Halaman.arti;
+  var _ke = 0;
 
-  void _pindah(int langkah) =>
-      setState(() => _halaman = _Halaman.values[_halaman.index + langkah]);
+  void _pindah(int langkah) => setState(() => _ke += langkah);
+
+  /// Halamannya berurutan, dan judul di kepala yang menaunginya. Uraian ikut
+  /// lebih dalam, kecuali perbandingan sehari-hari yang ikut arti.
+  List<(_Halaman, Uraian?)> get _urutan {
+    final bayangan = widget.teori.uraian.whereType<UraianBayangan>();
+    return [
+      (_Halaman.arti, null),
+      for (final u in bayangan) (_Halaman.arti, u),
+      (_Halaman.ciri, null),
+      (_Halaman.dalam, null),
+      for (final u in widget.teori.uraian)
+        if (u is! UraianBayangan) (_Halaman.dalam, u),
+      (_Halaman.coba, null),
+    ];
+  }
 
   @override
   Widget build(BuildContext context) {
     final LayarTeori(:teori, :pelajaran) = widget;
     final jenis = pelajaran.warna;
+    final urutan = _urutan;
+    final (halaman, uraian) = urutan[_ke];
+    final sebelumCoba = _ke == urutan.length - 2;
+    final bagian = [
+      for (final (h, u) in urutan)
+        if (h == _Halaman.dalam && u != null) u,
+    ];
     return Scaffold(
       body: SafeArea(
         child: Column(
           children: [
-            _Kepala(pelajaran.pendek, ke: _halaman, keluar: widget.keluar),
+            _Kepala(pelajaran.pendek, ke: halaman, keluar: widget.keluar),
             Expanded(
               child: KeyedSubtree(
                 // Setiap halaman mulai dari atas lagi.
-                key: ValueKey(_halaman),
-                child: switch (_halaman) {
+                key: ValueKey(_ke),
+                child: switch (halaman) {
+                  _ when uraian != null => _susun(
+                    atas: halaman == _Halaman.dalam
+                        ? 'Penjelasan ${bagian.indexOf(uraian) + 1} dari ${bagian.length}'
+                        : null,
+                    judul: uraian.judul,
+                    isi: IsiUraian(uraian, jenis: jenis),
+                    lanjut: sebelumCoba ? 'Coba sendiri' : 'Lanjut',
+                  ),
                   _Halaman.arti => _susun(
                     judul: 'Apa artinya?',
                     isi: _Arti(teori, jenis: jenis),
@@ -78,7 +108,7 @@ class _LayarTeoriState extends State<LayarTeori> {
                   _Halaman.dalam => _susun(
                     judul: teori.dalam.judul,
                     isi: _Dalam(teori),
-                    lanjut: 'Coba sendiri',
+                    lanjut: sebelumCoba ? 'Coba sendiri' : 'Lanjut',
                   ),
                   _Halaman.coba => LayarCoba(
                     teori.coba,
@@ -96,13 +126,15 @@ class _LayarTeoriState extends State<LayarTeori> {
   }
 
   Widget _susun({
+    String? atas,
     required String judul,
     required Widget isi,
     String lanjut = 'Lanjut',
   }) => IsiTeori(
+    atas: atas,
     judul: judul,
     isi: isi,
-    mundur: _halaman == _Halaman.arti ? null : () => _pindah(-1),
+    mundur: _ke == 0 ? null : () => _pindah(-1),
     namaLanjut: lanjut,
     lanjut: () => _pindah(1),
   );
@@ -181,6 +213,7 @@ class _Kepala extends StatelessWidget {
 class IsiTeori extends StatelessWidget {
   const IsiTeori({
     super.key,
+    this.atas,
     required this.judul,
     required this.isi,
     this.mundur,
@@ -188,6 +221,8 @@ class IsiTeori extends StatelessWidget {
     required this.lanjut,
   });
 
+  /// Tulisan kecil di atas judul.
+  final String? atas;
   final String judul;
   final Widget isi;
 
@@ -208,6 +243,17 @@ class IsiTeori extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
+                if (atas case final atas?)
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(2, 0, 2, 2),
+                    child: Text(
+                      atas,
+                      style: Huruf.kecil.copyWith(
+                        height: 18 / 14,
+                        color: Warna.tintaRedup,
+                      ),
+                    ),
+                  ),
                 Semantics(
                   header: true,
                   child: Text(judul, style: Huruf.judulLayar),
@@ -266,10 +312,19 @@ class KataTeori extends StatelessWidget {
 
 /// Kata polos di atas latar putih atau kuning.
 class KataPolos extends StatelessWidget {
-  const KataPolos(this.kata, {super.key, required this.ukuran, this.tanda});
+  const KataPolos(
+    this.kata, {
+    super.key,
+    required this.ukuran,
+    this.tinggi,
+    this.tanda,
+  });
 
   final KataArab kata;
   final double ukuran;
+
+  /// Tinggi baris, sama dengan `line-height` di desain.
+  final double? tinggi;
 
   /// Warna bagian yang ditandai. Kosong berarti tidak diwarnai.
   final Color? tanda;
@@ -283,7 +338,7 @@ class KataPolos extends StatelessWidget {
           PotonganArab(teks, warna: kata.tandai.contains(i) ? tanda : null),
       ],
       ukuran: ukuran,
-      tinggi: ukuran == 36 ? 1.75 : 2,
+      tinggi: tinggi ?? (ukuran == 36 ? 1.75 : 2),
       warna: Warna.tinta,
       huruf: HurufArab.bertanwin(kata.teks),
     ),

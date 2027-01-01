@@ -60,6 +60,59 @@
       ],
       "rujukan": "al-Ajurrumiyyah, bab makhfudhat"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "“Rumah Ali” belum kalimat. Kalau kamu cuma bilang itu, orang menunggu: “Rumah Ali kenapa?”",
+          "Frasa itu seperti dua gerbong yang disambung. Sudah menempel, tetapi keretanya belum jalan."
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Frasa atau kalimat?",
+        "isi": "Coba ucapkan, lalu rasakan.",
+        "baris": [
+          {
+            "teks": "“Hari pembalasan”",
+            "ket": "Masih menunggu lanjutan. Ini frasa",
+            "kata": [{"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ"}]
+          },
+          {
+            "teks": "“Allah adalah Tuhan kami”",
+            "ket": "Sudah selesai. Ini kalimat",
+            "kata": [{"lokasi": "42:15:19-20", "teks": "ٱللَّهُ رَبُّنَا"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Fatihah ayat 4",
+        "isi": "Tiga kata ini bergandengan, seperti tiga gerbong.",
+        "ayat": {"lokasi": "1:4", "teks": "مَـٰلِكِ يَوْمِ ٱلدِّينِ"},
+        "baris": [
+          {"arti": "Pemilik", "baca": "maaliki", "kata": {"lokasi": "1:4:1", "teks": "مَـٰلِكِ"}},
+          {"arti": "hari", "baca": "yaumi", "kata": {"lokasi": "1:4:2", "teks": "يَوْمِ"}},
+          {"arti": "pembalasan", "baca": "ad-diini", "kata": {"lokasi": "1:4:3", "teks": "ٱلدِّينِ"}}
+        ],
+        "penutup": "Baca dari kanan, artikan berurutan: Pemilik hari pembalasan. Tidak perlu dibalik."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Mengartikan dari belakang",
+            "benar": "Urutannya sama dengan bahasa Indonesia. Kata pertama dulu, lalu penjelasnya."
+          },
+          {
+            "salah": "Dua kata bergandengan pasti frasa",
+            "benar": "“Allah” dan “Tuhan kami” juga bergandengan, tetapi itu kalimat. Tanyakan: sudah selesai atau belum?"
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "ubin",
       "judul": "Coba cari frasanya",
@@ -67,7 +120,12 @@
         {
           "minta": "Tunjukkan satu frasa.",
           "ajak": "Cari yang belum jadi kalimat.",
-          "ubin": [{"teks": "nama Allah"}, {"teks": "Allah adalah Tuhan kami"}, {"teks": "harta adalah cobaan"}, {"teks": "hari pembalasan"}],
+          "ubin": [
+            {"teks": "nama Allah"},
+            {"teks": "Allah adalah Tuhan kami"},
+            {"teks": "harta adalah cobaan"},
+            {"teks": "hari pembalasan"}
+          ],
           "benar": [0, 3],
           "salah": "Itu sudah kalimat. Cari yang masih menunggu lanjutannya.",
           "nama": "Frasa",
@@ -86,10 +144,26 @@
           "salah": "Belum tepat. Cari yang diawali kata yang berarti hari.",
           "nama": "Hari pembalasan",
           "isi": "Benar. Kata pertamanya berarti hari, dan kata keduanya menjelaskan hari apa."
+        },
+        {
+          "minta": "“Tuhan semesta alam” itu apa?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "kalimat"}, {"teks": "frasa"}],
+          "benar": [1],
+          "salah": "Belum. Coba ucapkan. Apakah beritanya sudah ada?",
+          "nama": "Frasa",
+          "kata": {"lokasi": "1:2:3-4", "teks": "رَبِّ ٱلْعَـٰلَمِينَ"},
+          "isi": "Benar. Orang masih menunggu: Tuhan semesta alam kenapa?"
         }
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Frasa, gabungan dua kata",

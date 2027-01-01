@@ -51,8 +51,60 @@
         {"teks": "Kata sifat", "ket": "Maha Penyayang, juga tidak ada", "kata": {"kosakata": "rahim"}},
         {"teks": "Letak kata sifat", "ket": "Sesudah kata bendanya. Pelajaran 2.12"}
       ],
-      "rujukan": "an-Nahw al-Wadhih. an-Nahw al-Wafi, jilid 1"
+      "rujukan": "Syadza al-'Arf, bab pembagian kata"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Mainkan tebak-tebakan. “Apa itu?” dijawab dengan kata benda: bumi, pena, rumah. “Seperti apa?” dijawab dengan kata sifat: besar, lurus, aman.",
+          "Di bahasa Arab, dua jawaban itu masuk kelompok yang sama."
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara mengetesnya dalam bahasa Indonesia",
+        "isi": "Tambahkan kata “sudah” di depannya.",
+        "baris": [
+          {"teks": "Coba “sudah bumi”", "ket": "Aneh, jadi bukan kata kerja"},
+          {"teks": "Coba “sudah menulis”", "ket": "Masuk akal, jadi kata kerja"},
+          {
+            "teks": "Tanya “apa itu?” atau “seperti apa?”",
+            "ket": "Kalau bisa menjawab salah satunya, berarti kata benda atau kata sifat"
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Fatihah ayat 3",
+        "isi": "Dua-duanya kata sifat untuk Allah.",
+        "ayat": {"lokasi": "1:3", "teks": "ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ"},
+        "baris": [
+          {
+            "arti": "Yang Maha Pengasih",
+            "baca": "ar-rahmaani",
+            "kata": {"lokasi": "1:3:1", "teks": "ٱلرَّحْمَـٰنِ"}
+          },
+          {"arti": "Maha Penyayang", "baca": "ar-rahiimi", "kata": {"lokasi": "1:3:2", "teks": "ٱلرَّحِيمِ"}}
+        ],
+        "penutup": "Dua-duanya menjawab “seperti apa?”. Di bahasa Arab, dua-duanya satu kelompok dengan kata benda."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Kata benda harus bisa dipegang",
+            "benar": "Tidak. Ilmu, pujian, dan hari tidak bisa dipegang, tetapi tetap kata benda."
+          },
+          {
+            "salah": "Kata sifat kelompok sendiri",
+            "benar": "Di bahasa Indonesia begitu. Di bahasa Arab, kata sifat ikut kelompok kata benda."
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "ubin",
       "judul": "Coba kelompokkan katanya",
@@ -60,7 +112,14 @@
         {
           "minta": "Tunjukkan satu kata benda.",
           "ajak": "Cari nama tempat, benda, atau hal.",
-          "ubin": [{"teks": "bumi"}, {"teks": "menulis"}, {"teks": "pena"}, {"teks": "pergi"}, {"teks": "ilmu"}, {"teks": "berkata"}],
+          "ubin": [
+            {"teks": "bumi"},
+            {"teks": "menulis"},
+            {"teks": "pena"},
+            {"teks": "pergi"},
+            {"teks": "ilmu"},
+            {"teks": "berkata"}
+          ],
           "benar": [0, 2, 4],
           "salah": "Itu perbuatan, bukan nama. Cari nama tempat, benda, atau hal.",
           "nama": "Kata benda",
@@ -80,10 +139,29 @@
           "nama": "Kata sifat",
           "kata": {"kosakata": "rahim"},
           "isi": "Benar. رَحِيم artinya Maha Penyayang, jadi menjawab “seperti apa?”"
+        },
+        {
+          "minta": "“Negeri yang aman”. Mana kata sifatnya?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [
+            {"kata": {"lokasi": "95:3:2", "teks": "ٱلْبَلَدِ"}, "teks": "negeri"},
+            {"kata": {"lokasi": "95:3:3", "teks": "ٱلْأَمِينِ"}, "teks": "yang aman"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Itu nama tempatnya. Yang dicari sifatnya.",
+          "nama": "Kata sifat",
+          "kata": {"lokasi": "95:3:3", "teks": "ٱلْأَمِينِ"},
+          "isi": "Benar. Menjawab “negeri yang seperti apa?”"
         }
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Kata benda",

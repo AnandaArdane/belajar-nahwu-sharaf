@@ -157,15 +157,16 @@ class KataArab {
       _ => null,
     };
     final List? arti = kosakata?['arti'];
-    final String teks = kosakata?['ar'] ?? json['teks'];
-    final String lokasi = arti?.first['lokasi'] ?? json['lokasi'];
-    final [surah, ayat, ...] = lokasi.split(':');
+    final String teks = kosakata?['ar'] ?? json['bentuk'] ?? json['teks'];
+    // Bentuk contoh, misalnya kitaabii, tidak berasal dari satu ayat.
+    final String? lokasi = arti?.first['lokasi'] ?? json['lokasi'];
+    final [surah, ayat, ...] = lokasi?.split(':') ?? const ['', ''];
     return KataArab(
       bagian: [
         ...json['bagian'] ?? [teks],
       ],
       tandai: {...json['tandai'] ?? const []},
-      surah: materi.surah(surah),
+      surah: lokasi == null ? '' : materi.surah(surah),
       ayat: ayat,
       arti: arti?.map((a) => a['arti']).join(', '),
       baru:

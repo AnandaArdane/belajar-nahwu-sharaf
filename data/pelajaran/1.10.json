@@ -52,6 +52,64 @@
       ],
       "rujukan": "Syadza al-'Arf, bab timbangan sharaf"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Di bahasa Indonesia ada “ajar”, “belajar”, “mengajar”, “pelajaran”. Hurufnya ada yang ditambah, tetapi “ajar”-nya tetap ada.",
+          "Di bahasa Arab juga begitu. Bedanya, yang tetap biasanya tiga huruf, bukan satu potong kata."
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara menemukan akarnya",
+        "isi": "Jejerkan kata-kata yang mirip, lalu cari huruf yang selalu ada.",
+        "baris": [
+          {
+            "teks": "Ambil dua atau tiga kata yang mirip",
+            "ket": "Ilmu, mengetahui, yang mengetahui",
+            "kata": [{"bentuk": "عِلْم"}, {"lokasi": "2:77:5", "teks": "يَعْلَمُ"}, {"bentuk": "عَالِم"}]
+          },
+          {"teks": "Cari huruf yang ada di semuanya", "ket": "'Ain, lam, mim"},
+          {
+            "teks": "Cek urutannya",
+            "ket": "Selalu 'ain dulu, lalu lam, lalu mim",
+            "kata": [{"bentuk": "ع ل م"}]
+          },
+          {"teks": "Cek artinya", "ket": "Semuanya tentang ilmu"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: dua kata di basmalah",
+        "isi": "Dua-duanya punya tiga huruf yang sama.",
+        "ayat": {"lokasi": "1:1:3-4", "teks": "ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ"},
+        "baris": [
+          {
+            "arti": "Maha Pengasih",
+            "baca": "ar-rahmaani",
+            "kata": {"lokasi": "1:1:3", "teks": "ٱلرَّحْمَـٰنِ"}
+          },
+          {"arti": "Maha Penyayang", "baca": "ar-rahiimi", "kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ"}}
+        ],
+        "penutup": "Huruf yang sama: ر ح م. Keduanya tentang kasih sayang."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Semua huruf di sebuah kata adalah akar",
+            "benar": "Sebagian cuma tambahan. Di ٱلرَّحِيمِ, alif, lam, dan ya' bukan akar."
+          },
+          {
+            "salah": "Akar harus ditulis bersebelahan",
+            "benar": "Tidak. Bisa disela huruf lain, asal urutannya tetap."
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "ubin",
       "judul": "Coba cari yang seakar",
@@ -80,10 +138,30 @@
           "nama": "Seakar",
           "kata": {"kosakata": "rahim"},
           "isi": "Benar. رَحْمَٰن dan رَحِيم seakar, dan artinya berdekatan."
+        },
+        {
+          "minta": "Kata “rahmat” di bahasa Indonesia seakar dengan yang mana?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [
+            {"kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ"}, "teks": "ar-rahiimi"},
+            {"kata": {"lokasi": "96:4:3", "teks": "بِٱلْقَلَمِ"}, "teks": "bil-qalami"},
+            {"kata": {"lokasi": "100:9:2", "teks": "يَعْلَمُ"}, "teks": "ya'lamu"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Cari yang hurufnya ر ح م.",
+          "nama": "Seakar",
+          "kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ"},
+          "isi": "Benar. Akarnya ر ح م, tentang kasih sayang."
         }
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Kata yang seakar",

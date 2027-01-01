@@ -23,9 +23,21 @@
         {
           "judul": "Kenali dari bentuk satunya",
           "baris": [
-            {"teks": "Bagian dalamnya berubah", "ket": "Kitab, menjadi kitab-kitab", "kata": {"lokasi": "98:3:2", "teks": "كُتُبٌ"}},
-            {"teks": "Huruf akarnya masih ada", "ket": "Hati, menjadi hati mereka semua", "kata": {"lokasi": "2:10:2", "teks": "قُلُوبِهِم"}},
-            {"teks": "Dihafal berpasangan", "ket": "Laki-laki, menjadi beberapa laki-laki", "kata": {"lokasi": "24:37:1", "teks": "رِجَالٌ"}}
+            {
+              "teks": "Bagian dalamnya berubah",
+              "ket": "Kitab, menjadi kitab-kitab",
+              "kata": {"lokasi": "98:3:2", "teks": "كُتُبٌ"}
+            },
+            {
+              "teks": "Huruf akarnya masih ada",
+              "ket": "Hati, menjadi hati mereka semua",
+              "kata": {"lokasi": "2:10:2", "teks": "قُلُوبِهِم"}
+            },
+            {
+              "teks": "Dihafal berpasangan",
+              "ket": "Laki-laki, menjadi beberapa laki-laki",
+              "kata": {"lokasi": "24:37:1", "teks": "رِجَالٌ"}
+            }
           ]
         }
       ],
@@ -35,12 +47,132 @@
       "judul": "Apa saja yang berubah?",
       "isi": "Taksir artinya memecah. Bentuk satunya “dipecah”, lalu disusun lagi menjadi bentuk banyak.",
       "baris": [
-        {"teks": "Hurufnya bertambah", "ket": "رَجُلٌ menjadi رِجَالٌ, laki-laki", "kata": {"lokasi": "24:37:1", "teks": "رِجَالٌ"}},
-        {"teks": "Hurufnya berkurang", "ket": "كِتَـٰبٌ menjadi كُتُبٌ, kitab", "kata": {"lokasi": "98:3:2", "teks": "كُتُبٌ"}},
-        {"teks": "Cuma harakatnya", "ket": "سَقْفًا menjadi سُقُفًا, atap", "kata": {"lokasi": "43:33:12", "teks": "سُقُفًا"}}
+        {
+          "teks": "Hurufnya bertambah",
+          "ket": "رَجُلٌ menjadi رِجَالٌ, laki-laki",
+          "kata": {"lokasi": "24:37:1", "teks": "رِجَالٌ"}
+        },
+        {
+          "teks": "Hurufnya berkurang",
+          "ket": "كِتَـٰبٌ menjadi كُتُبٌ, kitab",
+          "kata": {"lokasi": "98:3:2", "teks": "كُتُبٌ"}
+        },
+        {
+          "teks": "Cuma harakatnya",
+          "ket": "سَقْفًا menjadi سُقُفًا, atap",
+          "kata": {"lokasi": "43:33:12", "teks": "سُقُفًا"}
+        }
       ],
-      "rujukan": "at-Tuhfah as-Saniyyah, bab tanda i'rab"
+      "rujukan": "Syadza al-'Arf, bab jamak taksir"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Di bahasa Inggris, “book” menjadi “books”, tetapi “man” menjadi “men” dan “foot” menjadi “feet”. Bagian dalamnya yang berubah, jadi harus dihafal.",
+          "{jamaktaksir|Jamak taksir} persis seperti itu."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa yang berubah di jamak taksir?",
+        "isi": [
+          "{jamaktaksir|Jamak taksir} tidak memakai akhiran seperti -una atau -at. Yang berubah adalah bagian dalam katanya: harakatnya berganti, atau ada huruf yang ditambah dan dibuang.",
+          "Huruf asalnya biasanya masih bisa dikenali. Pada “laki-laki”, huruf ر ج ل ada di bentuk satu dan juga di bentuk banyak.",
+          "Karena perubahannya bermacam-macam, hafalkan dua bentuk sekaligus. Di tabel ini, sebelah kanan adalah bentuk satunya, dan bentuk banyaknya ada di bawah artinya."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Hafalkan berpasangan",
+        "isi": "Sebut satunya, lalu langsung sebut banyaknya.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Kitab",
+                "arti": "Banyaknya كُتُبٌ, kutubun",
+                "kata": {"lokasi": "13:38:21", "teks": "كِتَابٌ"},
+                "baca": "kitaabun"
+              },
+              {
+                "nama": "Laki-laki",
+                "arti": "Banyaknya رِجَالٌ, rijaalun",
+                "kata": {"lokasi": "4:12:52", "teks": "رَجُلٌ"},
+                "baca": "rajulun"
+              },
+              {
+                "nama": "Hati",
+                "arti": "Banyaknya قُلُوبٌ, quluubun",
+                "kata": {"lokasi": "50:37:8", "teks": "قَلْبٌ"},
+                "baca": "qalbun"
+              },
+              {
+                "nama": "Gunung",
+                "arti": "Banyaknya ٱلْجِبَالُ, al-jibaalu",
+                "kata": {"bentuk": "جَبَلٌ"},
+                "baca": "jabalun"
+              },
+              {
+                "nama": "Amal",
+                "arti": "Banyaknya أَعْمَالٌ, a'maalun",
+                "kata": {"lokasi": "9:120:45", "teks": "عَمَلٌ"},
+                "baca": "'amalun"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Salim atau taksir?",
+        "isi": "Coba cari bentuk satunya di dalam jamaknya.",
+        "baris": [
+          {
+            "teks": "Bentuk satunya masih utuh",
+            "ket": "Salim",
+            "kata": [{"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ"}]
+          },
+          {
+            "teks": "Bentuk satunya sudah “pecah”",
+            "ket": "Taksir. Huruf ج ب ل masih ada, tetapi ada alif di tengahnya",
+            "kata": [{"lokasi": "101:5:2", "teks": "ٱلْجِبَالُ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Qari'ah ayat 5",
+        "isi": "Cari jamak taksirnya.",
+        "ayat": {"lokasi": "101:5", "teks": "وَتَكُونُ ٱلْجِبَالُ كَٱلْعِهْنِ ٱلْمَنفُوشِ"},
+        "baris": [
+          {"arti": "dan menjadi", "baca": "wa takuunu", "kata": {"lokasi": "101:5:1", "teks": "وَتَكُونُ"}},
+          {"arti": "gunung-gunung", "baca": "al-jibaalu", "kata": {"lokasi": "101:5:2", "teks": "ٱلْجِبَالُ"}},
+          {"arti": "seperti bulu", "baca": "kal-'ihni", "kata": {"lokasi": "101:5:3", "teks": "كَٱلْعِهْنِ"}},
+          {
+            "arti": "yang dihambur-hamburkan",
+            "baca": "al-manfuusyi",
+            "kata": {"lokasi": "101:5:4", "teks": "ٱلْمَنفُوشِ"}
+          }
+        ],
+        "penutup": "Satunya jabal, banyaknya jibaal. Kata “menjadi” memakai bentuk perempuan, karena benda yang banyak biasanya dianggap satu perempuan."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Ada satu rumus untuk semua {jamaktaksir|jamak taksir}",
+            "benar": "Tidak ada. Polanya banyak, jadi hafalkan berpasangan."
+          },
+          {
+            "salah": "Kalau tidak ada -una, berarti bukan banyak",
+            "benar": "{jamaktaksir|Jamak taksir} tidak punya akhiran tetap. Lihat artinya."
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "ubin",
       "judul": "Coba cari yang berubah",
@@ -75,10 +207,30 @@
           "nama": "Hati mereka",
           "kata": {"lokasi": "2:10:2", "teks": "قُلُوبِهِم"},
           "isi": "Benar. Huruf ق, ل, dan ب masih ada. Akhiran -him artinya mereka."
+        },
+        {
+          "minta": "Mana jamak dari “laki-laki”?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [
+            {"kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ"}},
+            {"kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ"}},
+            {"kata": {"lokasi": "24:37:1", "teks": "رِجَالٌ"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. Itu cuma satu atau dua orang.",
+          "nama": "Para laki-laki",
+          "kata": {"lokasi": "24:37:1", "teks": "رِجَالٌ"},
+          "isi": "Benar. رَجُلَانِ artinya cuma dua orang."
         }
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Berubah dari dalam",

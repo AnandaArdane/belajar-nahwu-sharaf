@@ -24,10 +24,26 @@
         {
           "judul": "Akhirannya memberi tahu milik siapa",
           "baris": [
-            {"teks": "-nya", "ket": "Artinya hartanya. Untuk laki-laki", "kata": {"lokasi": "111:2:4", "teks": "مَالُهُۥ", "bagian": ["مَالُ", "هُۥ"], "tandai": [1]}},
-            {"teks": "-mu", "ket": "Artinya Tuhanmu. Untuk laki-laki", "kata": {"lokasi": "2:30:3", "teks": "رَبُّكَ", "bagian": ["رَبُّ", "كَ"], "tandai": [1]}},
-            {"teks": "-ku", "ket": "Artinya Tuhanku", "kata": {"lokasi": "3:51:3", "teks": "رَبِّى", "bagian": ["رَبِّ", "ى"], "tandai": [1]}},
-            {"teks": "Milik kami", "ket": "Artinya Tuhan kami", "kata": {"lokasi": "42:15:20", "teks": "رَبُّنَا", "bagian": ["رَبُّ", "نَا"], "tandai": [1]}}
+            {
+              "teks": "-nya",
+              "ket": "Artinya hartanya. Untuk laki-laki",
+              "kata": {"lokasi": "111:2:4", "teks": "مَالُهُۥ", "bagian": ["مَالُ", "هُۥ"], "tandai": [1]}
+            },
+            {
+              "teks": "-mu",
+              "ket": "Artinya Tuhanmu. Untuk laki-laki",
+              "kata": {"lokasi": "2:30:3", "teks": "رَبُّكَ", "bagian": ["رَبُّ", "كَ"], "tandai": [1]}
+            },
+            {
+              "teks": "-ku",
+              "ket": "Artinya Tuhanku",
+              "kata": {"lokasi": "3:51:3", "teks": "رَبِّى", "bagian": ["رَبِّ", "ى"], "tandai": [1]}
+            },
+            {
+              "teks": "Milik kami",
+              "ket": "Artinya Tuhan kami",
+              "kata": {"lokasi": "42:15:20", "teks": "رَبُّنَا", "bagian": ["رَبُّ", "نَا"], "tandai": [1]}
+            }
           ]
         }
       ],
@@ -37,14 +53,187 @@
       "judul": "Menempel, jadi ma'rifah",
       "isi": "“Tuhan” saja belum jelas Tuhan siapa. “Tuhanmu” sudah jelas. Karena itu isimnya menjadi {marifah|ma'rifah}.",
       "baris": [
-        {"teks": "Tidak memakai ال", "ket": "Tempelannya sudah membuatnya jelas", "kata": {"lokasi": "2:30:3", "teks": "رَبُّكَ"}},
-        {"teks": "Tidak bertanwin", "ket": "Karena sudah bukan nakirah", "kata": {"lokasi": "42:15:20", "teks": "رَبُّنَا"}},
-        {"teks": "Milik kalian", "ket": "Artinya agamamu, untuk banyak orang", "kata": {"lokasi": "109:6:2", "teks": "دِينُكُمْ", "bagian": ["دِينُ", "كُمْ"], "tandai": [1]}},
-        {"teks": "Milik mereka", "ket": "Artinya amal-amal mereka", "kata": {"lokasi": "99:6:6", "teks": "أَعْمَـٰلَهُمْ", "bagian": ["أَعْمَـٰلَ", "هُمْ"], "tandai": [1]}},
+        {
+          "teks": "Tidak memakai ال",
+          "ket": "Tempelannya sudah membuatnya jelas",
+          "kata": {"lokasi": "2:30:3", "teks": "رَبُّكَ"}
+        },
+        {
+          "teks": "Tidak bertanwin",
+          "ket": "Karena sudah bukan nakirah",
+          "kata": {"lokasi": "42:15:20", "teks": "رَبُّنَا"}
+        },
+        {
+          "teks": "Milik kalian",
+          "ket": "Artinya agamamu, untuk banyak orang",
+          "kata": {"lokasi": "109:6:2", "teks": "دِينُكُمْ", "bagian": ["دِينُ", "كُمْ"], "tandai": [1]}
+        },
+        {
+          "teks": "Milik mereka",
+          "ket": "Artinya amal-amal mereka",
+          "kata": {"lokasi": "99:6:6", "teks": "أَعْمَـٰلَهُمْ", "bagian": ["أَعْمَـٰلَ", "هُمْ"], "tandai": [1]}
+        },
         {"teks": "Digabung dengan isim lain", "ket": "Pelajaran 5.6"}
       ],
-      "rujukan": "al-Ajurrumiyyah, bab na'at. an-Nahw al-Wadhih"
+      "rujukan": "Jami' ad-Durus al-'Arabiyyah, bab dhamir"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Di bahasa Indonesia, kita bilang “rumahku, rumahmu, rumahnya”. Ada akhiran kecil di belakang kata. Di bahasa Arab persis sama.",
+          "Jadi polanya sudah kamu kenal. Tinggal mengganti -ku, -mu, -nya dengan huruf Arabnya."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa yang menempel, dan di mana?",
+        "isi": [
+          "Di bahasa Indonesia, “buku milikku” bisa dipendekkan menjadi “bukuku”. Bagian -ku itu kata ganti, dan letaknya di belakang kata benda.",
+          "Bahasa Arab juga begitu. Kata gantinya dipendekkan, lalu ditulis menyambung di belakang {isim|isim}. Inilah {dhamirmuttashil|dhamir muttashil}. Karena letaknya di belakang, kita sebut juga akhiran.",
+          "Jadi satu tulisan berisi dua hal: bendanya di depan, pemiliknya di belakang."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Arti setiap akhiran",
+        "isi": ["Kenali dulu akhirannya sendirian, sebelum dipasang ke sebuah kata."],
+        "baris": [
+          {"teks": "-ku", "ket": "Milik aku. Dibaca -ii", "kata": [{"bentuk": "ـِي"}]},
+          {"teks": "Kami", "ket": "Milik kami. Dibaca -naa", "kata": [{"bentuk": "ـنَا"}]},
+          {"teks": "-mu, laki-laki", "ket": "Milik kamu. Dibaca -ka", "kata": [{"bentuk": "ـكَ"}]},
+          {"teks": "-mu, perempuan", "ket": "Milik kamu. Dibaca -ki", "kata": [{"bentuk": "ـكِ"}]},
+          {"teks": "Kalian", "ket": "Milik kalian. Dibaca -kum", "kata": [{"bentuk": "ـكُمْ"}]},
+          {"teks": "-nya, laki-laki", "ket": "Milik dia. Dibaca -hu", "kata": [{"bentuk": "ـهُ"}]},
+          {"teks": "-nya, perempuan", "ket": "Milik dia. Dibaca -haa", "kata": [{"bentuk": "ـهَا"}]},
+          {"teks": "Mereka", "ket": "Milik mereka. Dibaca -hum", "kata": [{"bentuk": "ـهُمْ"}]}
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Satu kata, banyak pemilik",
+        "isi": "Sekarang akhiran tadi dipasang ke kata “kitab”. Bagian hitam berarti kitab, dan bagian biru adalah pemiliknya. Bunyi u sebelum akhiran bisa berganti, dan itu dibahas di Tahap 5.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Kitabku",
+                "arti": "Milikku",
+                "kata": {"bentuk": "كِتَابِي", "bagian": ["كِتَابِ", "ي"], "tandai": [1]},
+                "baca": "kitaabii"
+              },
+              {
+                "nama": "Kitab kami",
+                "arti": "Milik kami",
+                "kata": {"bentuk": "كِتَابُنَا", "bagian": ["كِتَابُ", "نَا"], "tandai": [1]},
+                "baca": "kitaabunaa"
+              },
+              {
+                "nama": "Kitabmu, laki-laki",
+                "arti": "Milik kamu",
+                "kata": {"bentuk": "كِتَابُكَ", "bagian": ["كِتَابُ", "كَ"], "tandai": [1]},
+                "baca": "kitaabuka"
+              },
+              {
+                "nama": "Kitabmu, perempuan",
+                "arti": "Milik kamu",
+                "kata": {"bentuk": "كِتَابُكِ", "bagian": ["كِتَابُ", "كِ"], "tandai": [1]},
+                "baca": "kitaabuki"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Satu kata, banyak pemilik",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Kitab kalian",
+                "arti": "Milik kalian",
+                "kata": {"bentuk": "كِتَابُكُمْ", "bagian": ["كِتَابُ", "كُمْ"], "tandai": [1]},
+                "baca": "kitaabukum"
+              },
+              {
+                "nama": "Kitabnya, laki-laki",
+                "arti": "Milik dia",
+                "kata": {"bentuk": "كِتَابُهُ", "bagian": ["كِتَابُ", "هُ"], "tandai": [1]},
+                "baca": "kitaabuhu"
+              },
+              {
+                "nama": "Kitabnya, perempuan",
+                "arti": "Milik dia",
+                "kata": {"bentuk": "كِتَابُهَا", "bagian": ["كِتَابُ", "هَا"], "tandai": [1]},
+                "baca": "kitaabuhaa"
+              },
+              {
+                "nama": "Kitab mereka",
+                "arti": "Milik mereka",
+                "kata": {"bentuk": "كِتَابُهُمْ", "bagian": ["كِتَابُ", "هُمْ"], "tandai": [1]},
+                "baca": "kitaabuhum"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara mengartikannya",
+        "isi": "Mulai dari kata bendanya, lalu akhirannya.",
+        "baris": [
+          {
+            "teks": "Pisahkan akhirannya",
+            "ket": "-ka",
+            "kata": [{"lokasi": "2:30:3", "teks": "رَبُّكَ", "bagian": ["رَبُّ", "كَ"], "tandai": [1]}]
+          },
+          {"teks": "Artikan kata bendanya", "ket": "Tuhan", "kata": [{"lokasi": "2:30:3", "teks": "رَبُّكَ"}]},
+          {"teks": "Gabungkan", "ket": "Tuhanmu", "kata": [{"lokasi": "2:30:3", "teks": "رَبُّكَ"}]}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Kafirun ayat 6",
+        "isi": "Ada empat kata ganti di ayat ini, dan satu tidak ditulis.",
+        "ayat": {"lokasi": "109:6", "teks": "لَكُمْ دِينُكُمْ وَلِىَ دِينِ"},
+        "baris": [
+          {
+            "arti": "untuk kalian",
+            "baca": "lakum",
+            "kata": {"lokasi": "109:6:1", "teks": "لَكُمْ", "bagian": ["لَ", "كُمْ"], "tandai": [1]}
+          },
+          {
+            "arti": "agama kalian",
+            "baca": "diinukum",
+            "kata": {"lokasi": "109:6:2", "teks": "دِينُكُمْ", "bagian": ["دِينُ", "كُمْ"], "tandai": [1]}
+          },
+          {"arti": "dan untukku", "baca": "wa liya", "kata": {"lokasi": "109:6:3", "teks": "وَلِىَ"}},
+          {
+            "arti": "agamaku. Huruf ya'-nya tidak ditulis",
+            "baca": "diini",
+            "kata": {"lokasi": "109:6:4", "teks": "دِينِ"}
+          }
+        ],
+        "penutup": "Akhiran -kum muncul dua kali. Di kata terakhir, “-ku” cuma tersisa bunyi i."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Kata yang diberi akhiran ini boleh diberi ال",
+            "benar": "Tidak. “Kitabku” sudah jelas, jadi tidak perlu ال dan tidak bertanwin."
+          },
+          {
+            "salah": "Akhiran “-mu” cuma ada satu",
+            "benar": "-ka untuk laki-laki, -ki untuk perempuan, -kum untuk kalian."
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "ubin",
       "judul": "Coba cari pemiliknya",
@@ -80,10 +269,26 @@
           "nama": "Tuhanku",
           "kata": {"lokasi": "3:51:3", "teks": "رَبِّى", "bagian": ["رَبِّ", "ى"], "tandai": [1]},
           "isi": "Benar. Akhirannya -i, artinya -ku."
+        },
+        {
+          "minta": "“Agama kalian” di دِينُكُمْ. Mana akhirannya?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "-kum"}, {"teks": "-hum"}, {"teks": "-naa"}],
+          "benar": [0],
+          "salah": "Belum. Dibaca diinukum.",
+          "nama": "Kalian",
+          "kata": {"lokasi": "109:6:2", "teks": "دِينُكُمْ", "bagian": ["دِينُ", "كُمْ"], "tandai": [1]},
+          "isi": "Benar. ـكُمْ artinya milik kalian."
         }
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Satu kata, tiga pemilik",

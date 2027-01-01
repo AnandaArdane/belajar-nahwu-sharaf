@@ -9,7 +9,8 @@ Satu sesi adalah satu pelajaran atau lebih yang dikerjakan sekali jalan, lalu di
 | `lib/layar/sesi.dart` | `LayarSesi` menjalankan bagiannya satu per satu dan mencatat kemajuannya |
 | `lib/layar/judul_pelajaran.dart` | `LayarJudul`, halaman judul besar dengan tombol Masuk |
 | `lib/layar/pengantar.dart` | `LayarPengantar`, penjelasan singkat sebelum penjelasan pertama |
-| `lib/layar/teori.dart` | `LayarTeori`, empat halaman dari bidang `teori` |
+| `lib/layar/teori.dart` | `LayarTeori`, halaman dari bidang `teori` |
+| `lib/layar/uraian.dart` | `IsiUraian`, penjelasan panjang dari `teori.uraian` |
 | `lib/layar/coba_sendiri.dart` | `LayarCoba`, halaman terakhirnya |
 | `lib/data/posisi.dart` | `Posisi`: letak pelajaran di tahapnya, beserta pelajaran sebelum dan sesudahnya |
 | `lib/layar/ringkasan.dart` | `LayarRingkasan`, dari bidang `ringkasan` |
@@ -43,11 +44,13 @@ Setiap pelajaran diawali dua halaman: judul besar dengan tombol Masuk, lalu penj
 
 Empat halaman di setiap pelajaran: Arti, Ciri-ciri, Lebih dalam, dan Coba. Dipilih Nan pada 30 Desember 2026, supaya istilahnya dijelaskan dulu sebelum masuk contoh. Isi dan aturannya ada di `data/pelajaran/README.md`.
 
+- Di antara halaman itu ada uraian dari `teori.uraian`, satu halaman untuk satu hal: "Bayangkan begini" sesudah Arti, lalu penjelasan dasar, tabel, langkah, bedah contoh, dan yang sering keliru sesudah Lebih dalam. Diminta Nan pada 1 Januari 2027, supaya orang awam mendapat penjelasan yang detail. Tabel selalu didahului penjelasannya.
+- Uraian tidak menambah penanda di kepala. Yang di Lebih dalam ditulis "Penjelasan 1 dari 5".
 - Halaman Coba tidak dinilai dan tidak dicatat di kemajuan. Pilihan yang keliru boleh diganti sampai benar, dan tombol Lanjut menyala setelah benar.
-- Keempat halamannya punya penanda sendiri dan tidak masuk hitungan bagian. "Baca lagi" di cek paham kembali ke penjelasan, bukan ke teori.
+- Semua halamannya tidak masuk hitungan bagian. "Baca lagi" di cek paham kembali ke penjelasan, bukan ke teori.
 - Warna kartunya mengikuti `warna` pelajaran. Teori untuk fi'il dan huruf belum digambar di desain. Desainnya perlu dibuat sebelum Tahap 3.
 
-`test/teori_test.dart` membandingkan 24 papan desainnya, memastikan semua pelajaran muat tanpa digulir di 390 × 844, dan memainkannya di 320 × 568 dengan huruf sampai dua kali lipat.
+`test/teori_test.dart` membandingkan 31 papan desainnya, memastikan semua pelajaran muat tanpa digulir di 390 × 844, dan memainkannya di 320 × 568 dengan huruf sampai dua kali lipat.
 
 ## Nama materi
 

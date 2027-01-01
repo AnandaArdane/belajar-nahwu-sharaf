@@ -37,6 +37,13 @@ Future<void> ketukTeori(WidgetTester tester, Finder apa) async {
   await tester.pumpAndSettle();
 }
 
+/// Maju sampai halaman yang berjudul [judul].
+Future<void> sampaiTeori(WidgetTester tester, String judul) async {
+  while (find.text(judul).evaluate().isEmpty) {
+    await ketukTeori(tester, find.byType(Tombol).last);
+  }
+}
+
 /// Dari halaman arti sampai selesai mencoba. Setiap ronde sempat keliru kalau
 /// ada pilihan yang keliru. [setiap] dipanggil di setiap keadaan.
 Future<void> lewatiTeori(
@@ -45,7 +52,7 @@ Future<void> lewatiTeori(
   void Function()? setiap,
 }) async {
   Finder tombol() => find.byType(Tombol).last;
-  for (var i = 0; i < 3; i++) {
+  while (find.byType(LayarCoba).evaluate().isEmpty) {
     setiap?.call();
     await ketukTeori(tester, tombol());
   }

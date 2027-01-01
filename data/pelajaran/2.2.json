@@ -62,8 +62,80 @@
         },
         {"teks": "Arti ال", "ket": "Mirip “itu”. Pelajaran 2.4"}
       ],
-      "rujukan": "Tuhfatul Athfal, hukum lam ال"
+      "rujukan": "al-Ajurrumiyyah, bab kalam. Tuhfatul Athfal"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Bayangkan ال seperti topi. Cuma {isim|isim} yang boleh memakai topi ini. Begitu melihat topinya, kamu langsung tahu itu isim.",
+          "Kata kerja dan kata depan tidak pernah memakainya."
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Membaca kata yang ada ال",
+        "isi": "Contohnya dua kata di al-Fatihah.",
+        "baris": [
+          {
+            "teks": "Lihat huruf sesudah lam",
+            "ket": "Ada tasydid atau tidak?",
+            "kata": [{"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ"}]
+          },
+          {
+            "teks": "Tidak ada: baca lam-nya",
+            "ket": "al-hamdu",
+            "kata": [{"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ", "bagian": ["ٱلْ", "حَمْدُ"], "tandai": [0]}]
+          },
+          {
+            "teks": "Ada tasydid: lewati lam-nya",
+            "ket": "ar-rahmaani",
+            "kata": [{"lokasi": "1:3:1", "teks": "ٱلرَّحْمَـٰنِ"}]
+          },
+          {
+            "teks": "Kalau disambung, alifnya juga tidak dibaca",
+            "ket": "Dibaca maaliki yaumid-diin",
+            "kata": [{"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Fatihah ayat 2",
+        "isi": "Mana yang memakai ال?",
+        "ayat": {"lokasi": "1:2", "teks": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ"},
+        "baris": [
+          {
+            "arti": "segala puji",
+            "baca": "al-hamdu",
+            "kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ", "bagian": ["ٱلْ", "حَمْدُ"], "tandai": [0]}
+          },
+          {"arti": "bagi Allah", "baca": "lillaahi", "kata": {"lokasi": "1:2:2", "teks": "لِلَّهِ"}},
+          {"arti": "Tuhan", "baca": "rabbi", "kata": {"lokasi": "1:2:3", "teks": "رَبِّ"}},
+          {
+            "arti": "semesta alam",
+            "baca": "al-'aalamiina",
+            "kata": {"lokasi": "1:2:4", "teks": "ٱلْعَـٰلَمِينَ", "bagian": ["ٱلْ", "عَـٰلَمِينَ"], "tandai": [0]}
+          }
+        ],
+        "penutup": "Kata pertama dan terakhir memakai ال, jadi pasti {isim|isim}. Kata “Tuhan” juga isim, tetapi tandanya lain."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Kata tanpa ال berarti bukan {isim|isim}",
+            "benar": "Masih bisa {isim|isim}. ال cuma salah satu tandanya."
+          },
+          {
+            "salah": "Lam di ال selalu dibaca",
+            "benar": "Di depan sebagian huruf, bunyinya hilang: ar-rahmaan, bukan al-rahmaan."
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "ubin",
       "judul": "Coba cari ال",
@@ -93,10 +165,30 @@
           "nama": "Lam hilang",
           "kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ", "bagian": ["ٱل", "رَّ", "حِيمِ"], "tandai": [1]},
           "isi": "Benar. Huruf ra-nya bertasydid, jadi bunyi lam hilang: ar-rahimi."
+        },
+        {
+          "minta": "Mana yang dibaca “al-”, dengan lam yang terdengar?",
+          "ajak": "Perhatikan huruf sesudah lam.",
+          "ubin": [
+            {"kata": {"lokasi": "1:3:1", "teks": "ٱلرَّحْمَـٰنِ"}},
+            {"kata": {"lokasi": "1:4:3", "teks": "ٱلدِّينِ"}},
+            {"kata": {"lokasi": "1:6:3", "teks": "ٱلْمُسْتَقِيمَ"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. Di kata itu, lamnya tidak terdengar.",
+          "nama": "Lam dibaca",
+          "kata": {"lokasi": "1:6:3", "teks": "ٱلْمُسْتَقِيمَ", "bagian": ["ٱلْ", "مُسْتَقِيمَ"], "tandai": [0]},
+          "isi": "Benar. Dibaca al-mustaqiima, artinya yang lurus. Dua lainnya dibaca ar- dan ad-."
         }
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Tanda pertama: ال",

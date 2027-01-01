@@ -1812,6 +1812,69 @@
    "title": "Selesai mencoba",
    "is_interactive": true,
    "page": "teori"
+  },
+  "UraianBayangan.dc.html": {
+   "x": 0,
+   "y": 3900,
+   "w": 390,
+   "h": 844,
+   "title": "Bayangkan begini",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "UraianDasar.dc.html": {
+   "x": 470,
+   "y": 3900,
+   "w": 390,
+   "h": 844,
+   "title": "Penjelasan dasar",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "UraianBaris.dc.html": {
+   "x": 940,
+   "y": 3900,
+   "w": 390,
+   "h": 844,
+   "title": "Dikenalkan sendiri dulu",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "UraianTabel.dc.html": {
+   "x": 1410,
+   "y": 3900,
+   "w": 390,
+   "h": 844,
+   "title": "Tabel",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "UraianLangkah.dc.html": {
+   "x": 1880,
+   "y": 3900,
+   "w": 390,
+   "h": 844,
+   "title": "Langkah demi langkah",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "UraianBedah.dc.html": {
+   "x": 2350,
+   "y": 3900,
+   "w": 390,
+   "h": 844,
+   "title": "Bedah contoh",
+   "is_interactive": true,
+   "page": "teori"
+  },
+  "UraianKeliru.dc.html": {
+   "x": 2820,
+   "y": 3900,
+   "w": 390,
+   "h": 844,
+   "title": "Yang sering keliru",
+   "is_interactive": true,
+   "page": "teori"
   }
  },
  "order": [
@@ -2009,7 +2072,14 @@
   "CobaKataSalah.dc.html",
   "CobaKataBenar.dc.html",
   "CobaKataLagi.dc.html",
-  "CobaKataSelesai.dc.html"
+  "CobaKataSelesai.dc.html",
+  "UraianBayangan.dc.html",
+  "UraianDasar.dc.html",
+  "UraianBaris.dc.html",
+  "UraianTabel.dc.html",
+  "UraianLangkah.dc.html",
+  "UraianBedah.dc.html",
+  "UraianKeliru.dc.html"
  ],
  "notes": {
   "t1": {
@@ -2356,6 +2426,14 @@
    "x": 0,
    "y": 2370,
    "text": "1.5 Kata kerja",
+   "kind": "title1",
+   "maxW": 3700,
+   "page": "teori"
+  },
+  "teori-uraian": {
+   "x": 0,
+   "y": 3670,
+   "text": "2.10 Dhamir muttashil, penjelasan panjang",
    "kind": "title1",
    "maxW": 3700,
    "page": "teori"

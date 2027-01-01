@@ -23,13 +23,27 @@
         {
           "judul": "Untuk laki-laki",
           "baris": [
-            {"teks": "Akhirannya -una", "ket": "Orang-orang kafir", "kata": {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ", "bagian": ["ٱلْكَـٰفِرُ", "ونَ"], "tandai": [1]}},
-            {"teks": "Atau akhirannya -ina", "ket": "Orang-orang yang sesat", "kata": {"lokasi": "1:7:9", "teks": "ٱلضَّآلِّينَ", "bagian": ["ٱلضَّآلِّ", "ينَ"], "tandai": [1]}}
+            {
+              "teks": "Akhirannya -una",
+              "ket": "Orang-orang kafir",
+              "kata": {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ", "bagian": ["ٱلْكَـٰفِرُ", "ونَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Atau akhirannya -ina",
+              "ket": "Orang-orang yang sesat",
+              "kata": {"lokasi": "1:7:9", "teks": "ٱلضَّآلِّينَ", "bagian": ["ٱلضَّآلِّ", "ينَ"], "tandai": [1]}
+            }
           ]
         },
         {
           "judul": "Untuk perempuan",
-          "baris": [{"teks": "Akhirannya -at", "ket": "Artinya surga, lebih dari satu", "kata": {"lokasi": "42:22:15", "teks": "ٱلْجَنَّاتِ", "bagian": ["ٱلْجَنَّ", "اتِ"], "tandai": [1]}}]
+          "baris": [
+            {
+              "teks": "Akhirannya -at",
+              "ket": "Artinya surga, lebih dari satu",
+              "kata": {"lokasi": "42:22:15", "teks": "ٱلْجَنَّاتِ", "bagian": ["ٱلْجَنَّ", "اتِ"], "tandai": [1]}
+            }
+          ]
         }
       ],
       "awas": "-aini untuk dua, -ina untuk banyak. ٱلْمِسْكِينِ artinya orang miskin dan cuma satu, karena -in bagian dari katanya."
@@ -38,13 +52,147 @@
       "judul": "Kenapa disebut salim?",
       "isi": "Salim artinya selamat. Bentuk satunya “selamat”: tidak ada huruf yang berubah di dalamnya, hanya ditambah akhiran.",
       "baris": [
-        {"teks": "Jamak mudzakkar salim", "ket": "Akhirannya -una atau -ina", "kata": {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ", "bagian": ["ٱلْمُؤْمِنُ", "ونَ"], "tandai": [1]}},
-        {"teks": "Jamak muannats salim", "ket": "ة dibuang, lalu ditambah -at", "kata": {"lokasi": "42:22:15", "teks": "ٱلْجَنَّاتِ", "bagian": ["ٱلْجَنَّ", "اتِ"], "tandai": [1]}},
+        {
+          "teks": "Jamak mudzakkar salim",
+          "ket": "Akhirannya -una atau -ina",
+          "kata": {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ", "bagian": ["ٱلْمُؤْمِنُ", "ونَ"], "tandai": [1]}
+        },
+        {
+          "teks": "Jamak muannats salim",
+          "ket": "ة dibuang, lalu ditambah -at",
+          "kata": {"lokasi": "42:22:15", "teks": "ٱلْجَنَّاتِ", "bagian": ["ٱلْجَنَّ", "اتِ"], "tandai": [1]}
+        },
         {"teks": "Jamak yang bentuknya berubah", "ket": "Pelajaran 2.8"},
         {"teks": "Kapan -una, kapan -ina", "ket": "Pelajaran 5.7"}
       ],
-      "rujukan": "al-Ajurrumiyyah, bab tanda i'rab. an-Nahw al-Wadhih"
+      "rujukan": "an-Nahw al-Wadhih, bab macam-macam jamak"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Di bahasa Indonesia, kita mengulang katanya: orang-orang, kebaikan-kebaikan. Di bahasa Arab, salah satu caranya menambah akhiran, seperti “-s” di bahasa Inggris: book menjadi books.",
+          "Katanya tetap utuh, cuma ujungnya bertambah."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Bagaimana kata berubah jadi banyak?",
+        "isi": [
+          "Di bahasa Indonesia, “banyak” dibuat dengan mengulang kata. Di bahasa Arab, salah satu caranya adalah menambah beberapa huruf di belakang kata. Tambahan di belakang itu kita sebut akhiran.",
+          "Setiap akhiran punya arti sendiri. Kata di depannya tidak berubah, jadi kamu cukup menghafal akhirannya."
+        ],
+        "baris": [
+          {"teks": "-ani", "ket": "Dua", "kata": [{"bentuk": "ـَانِ"}]},
+          {"teks": "-una", "ket": "Banyak, laki-laki atau campuran", "kata": [{"bentuk": "ـُونَ"}]},
+          {
+            "teks": "-at",
+            "ket": "Banyak, perempuan. Huruf ة di bentuk satunya dibuang dulu",
+            "kata": [{"bentuk": "ـَات"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Satu, dua, dan banyak",
+        "isi": "Contohnya kata “orang beriman”. Bagian biru adalah akhirannya.",
+        "grup": [
+          {
+            "nama": "Orang beriman",
+            "baris": [
+              {
+                "nama": "Satu",
+                "arti": "Seorang yang beriman",
+                "kata": {"lokasi": "4:92:30", "teks": "مُؤْمِنٌ", "bagian": ["مُؤْمِ", "نٌ"], "tandai": [1]},
+                "baca": "mu'minun"
+              },
+              {
+                "nama": "Dua",
+                "arti": "Dua orang beriman",
+                "kata": {"bentuk": "مُؤْمِنَانِ", "bagian": ["مُؤْمِنَ", "انِ"], "tandai": [1]},
+                "baca": "mu'minaani"
+              },
+              {
+                "nama": "Banyak",
+                "arti": "Orang-orang beriman",
+                "kata": {"lokasi": "5:88:12", "teks": "مُؤْمِنُونَ", "bagian": ["مُؤْمِنُ", "ونَ"], "tandai": [1]},
+                "baca": "mu'minuuna"
+              }
+            ]
+          },
+          {
+            "nama": "Orang beriman, perempuan",
+            "baris": [
+              {
+                "nama": "Satu",
+                "arti": "Seorang perempuan beriman",
+                "kata": {"bentuk": "مُؤْمِنَةٌ", "bagian": ["مُؤْمِنَ", "ةٌ"], "tandai": [1]},
+                "baca": "mu'minatun"
+              },
+              {
+                "nama": "Banyak",
+                "arti": "Perempuan-perempuan beriman",
+                "kata": {"bentuk": "مُؤْمِنَاتٌ", "bagian": ["مُؤْمِنَ", "اتٌ"], "tandai": [1]},
+                "baca": "mu'minaatun"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara memastikan jamak salim",
+        "isi": "Lepas akhirannya, lalu lihat sisanya.",
+        "baris": [
+          {
+            "teks": "Lepas -una, -ina, atau -at",
+            "ket": "Orang-orang kafir",
+            "kata": [{"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ", "bagian": ["ٱلْكَـٰفِرُ", "ونَ"], "tandai": [1]}]
+          },
+          {
+            "teks": "Sisanya masih bentuk satunya?",
+            "ket": "Kafir: ya, masih utuh",
+            "kata": [{"bentuk": "كَافِر"}]
+          },
+          {
+            "teks": "Kalau ya: jamak salim",
+            "ket": "Kalau tidak, mungkin {jamaktaksir|jamak taksir}",
+            "kata": [{"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: awal al-Mu'minun",
+        "isi": "Ada satu {jamaksalim|jamak salim} di sini.",
+        "ayat": {"lokasi": "23:1", "teks": "قَدْ أَفْلَحَ ٱلْمُؤْمِنُونَ"},
+        "baris": [
+          {"arti": "sungguh", "baca": "qad", "kata": {"lokasi": "23:1:1", "teks": "قَدْ"}},
+          {"arti": "telah beruntung", "baca": "aflaha", "kata": {"lokasi": "23:1:2", "teks": "أَفْلَحَ"}},
+          {
+            "arti": "orang-orang yang beriman",
+            "baca": "al-mu'minuuna",
+            "kata": {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ", "bagian": ["ٱلْمُؤْمِنُ", "ونَ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Akhirannya -una, dan “mukmin”-nya masih utuh."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "-aini dan -ina sama saja",
+            "benar": "-aini untuk dua, -ina untuk banyak. Dengarkan bunyi sebelum ya'."
+          },
+          {
+            "salah": "Jamak dengan -at cuma untuk orang perempuan",
+            "benar": "Juga dipakai untuk hal, seperti ٱلصَّـٰلِحَـٰتِ, kebaikan-kebaikan."
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "ubin",
       "judul": "Coba cari yang banyak",
@@ -79,10 +227,26 @@
           "nama": "Untuk perempuan",
           "kata": {"lokasi": "42:22:15", "teks": "ٱلْجَنَّاتِ", "bagian": ["ٱلْجَنَّ", "اتِ"], "tandai": [1]},
           "isi": "Benar. Akhirannya -at. Bentuk satunya jannah, dan ة-nya dibuang dulu."
+        },
+        {
+          "minta": "“Orang-orang yang sesat” di al-Fatihah 7. Apa akhirannya?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "-una"}, {"teks": "-ina"}, {"teks": "-at"}],
+          "benar": [1],
+          "salah": "Belum. Dengarkan akhir bacaannya: adh-dhaalliina.",
+          "nama": "Akhiran -ina",
+          "kata": {"lokasi": "1:7:9", "teks": "ٱلضَّآلِّينَ", "bagian": ["ٱلضَّآلِّ", "ينَ"], "tandai": [1]},
+          "isi": "Benar. Dibaca adh-dhaalliina."
         }
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Laki-laki: tambah -una atau -ina",

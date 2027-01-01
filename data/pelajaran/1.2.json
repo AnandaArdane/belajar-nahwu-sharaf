@@ -58,8 +58,94 @@
         },
         {"teks": "Nahwu", "ket": "Harakat di akhir kata. Pelajaran 1.9"}
       ],
-      "rujukan": "al-Ajurrumiyyah, bab i'rab. Tashrif al-'Izzi"
+      "rujukan": "an-Nahw al-Wadhih, bab huruf jar dan isim maushul"
     },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Huruf Arab itu seperti huruf mati: k, t, b. Kalau kamu cuma melihat “ktb”, kamu bingung: kitab, katib, atau kutub?",
+          "{harakat|Harakat} adalah huruf hidupnya. Begitu ada harakat, bacaannya jelas."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa itu harakat?",
+        "isi": [
+          "Huruf Arab di dalam kata kebanyakan cuma memberi bunyi mati, seperti b, t, atau m. Supaya bisa dibaca ba, bi, atau bu, hurufnya diberi tanda kecil. Tanda kecil itu namanya {harakat|harakat}.",
+          "Ada tiga {harakat|harakat} untuk bunyi hidup: {fathah|fathah} untuk a, {kasrah|kasrah} untuk i, dan {dhammah|dhammah} untuk u. Ada juga {sukun|sukun}, tanda bahwa hurufnya tetap mati.",
+          "Di tabel ini hurufnya sengaja sama semua, yaitu ba'. Jadi kamu bisa melihat bahwa yang mengubah bunyi cuma tandanya."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Empat tanda yang sering muncul",
+        "isi": "Hafalkan letaknya: di atas atau di bawah huruf.",
+        "grup": [
+          {
+            "baris": [
+              {"nama": "Fathah", "arti": "Garis di atas, bunyi a", "kata": {"bentuk": "بَ"}, "baca": "ba"},
+              {"nama": "Kasrah", "arti": "Garis di bawah, bunyi i", "kata": {"bentuk": "بِ"}, "baca": "bi"},
+              {
+                "nama": "Dhammah",
+                "arti": "Wau kecil di atas, bunyi u",
+                "kata": {"bentuk": "بُ"},
+                "baca": "bu"
+              },
+              {"nama": "Sukun", "arti": "Lingkaran kecil, huruf mati", "kata": {"bentuk": "بْ"}, "baca": "b"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Membaca satu kata, huruf demi huruf",
+        "isi": "Contohnya kata yang berarti pena. Baca dari kanan.",
+        "baris": [
+          {"teks": "Huruf qaf dengan fathah", "ket": "Garis di atas, dibaca qa", "kata": [{"bentuk": "قَ"}]},
+          {"teks": "Huruf lam dengan fathah", "ket": "Dibaca la", "kata": [{"bentuk": "لَ"}]},
+          {
+            "teks": "Huruf mim di akhir",
+            "ket": "Di sini belum diberi harakat, jadi dibaca m",
+            "kata": [{"bentuk": "م"}]
+          },
+          {"teks": "Gabungkan", "ket": "Dibaca qalam", "kata": [{"bentuk": "قَلَم"}]}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: dua kata yang hurufnya sama",
+        "isi": "Hurufnya sama-sama mim dan nun. Yang berbeda cuma satu {harakat|harakat}.",
+        "baris": [
+          {
+            "arti": "dari",
+            "baca": "min",
+            "kata": {"lokasi": "2:74:30", "teks": "مِنْ", "bagian": ["مِ", "نْ"], "tandai": [0]}
+          },
+          {
+            "arti": "siapa, atau orang yang",
+            "baca": "man",
+            "kata": {"lokasi": "2:62:8", "teks": "مَنْ", "bagian": ["مَ", "نْ"], "tandai": [0]}
+          }
+        ],
+        "penutup": "Satu garis pindah dari bawah ke atas, dan artinya langsung lain."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "{harakat|Harakat} cuma hiasan",
+            "benar": "{harakat|Harakat} menentukan bacaan, dan bacaan menentukan arti."
+          },
+          {
+            "salah": "{fathah|Fathah} dan {kasrah|kasrah} sama karena sama-sama garis",
+            "benar": "Lihat letaknya. Di atas dibaca a, di bawah dibaca i."
+          }
+        ]
+      }
+    ],
     "coba": {
       "jenis": "ubin",
       "judul": "Coba baca harakatnya",
@@ -83,16 +169,37 @@
         {
           "minta": "Sekarang tunjukkan kata yang berarti “dari”.",
           "ajak": "Kata itu dibaca min.",
-          "ubin": [{"kata": {"kosakata": "man"}}, {"kata": {"kosakata": "yaqulu"}}, {"kata": {"kosakata": "nas"}}, {"kata": {"kosakata": "min"}}],
+          "ubin": [
+            {"kata": {"kosakata": "man"}},
+            {"kata": {"kosakata": "yaqulu"}},
+            {"kata": {"kosakata": "nas"}},
+            {"kata": {"kosakata": "min"}}
+          ],
           "benar": [3],
           "salah": "Belum tepat. Cari yang dibaca min, dengan garis di bawah huruf mim.",
           "nama": "Dari",
           "kata": {"kosakata": "min", "bagian": ["مِ", "نْ"], "tandai": [0]},
           "isi": "Benar. مِنْ dibaca min, artinya dari."
+        },
+        {
+          "minta": "Tanda sukun artinya huruf itu dibaca bagaimana?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "mati"}, {"teks": "panjang"}, {"teks": "dua kali"}],
+          "benar": [0],
+          "salah": "Belum. Ingat huruf terakhir di kata min.",
+          "nama": "Sukun",
+          "kata": {"lokasi": "2:74:30", "teks": "مِنْ", "bagian": ["مِ", "نْ"], "tandai": [1]},
+          "isi": "Benar. Huruf nun di kata ini mati, jadi dibaca min, bukan mina."
         }
       ]
     }
   },
+
+
+
+
+
+
   "langkah": [
     {
       "judul": "Beda satu tanda, beda arti",
