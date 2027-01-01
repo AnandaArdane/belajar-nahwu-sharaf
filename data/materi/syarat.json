@@ -39,6 +39,10 @@
     "mudhari=mereka-pr": {"nama": "mereka (perempuan)", "pelajaran": "3.7", "berarti": "fiil", "bentuk": "waktu=mudhari;orang=3;jins=pr;jumlah=banyak"},
     "amr=kamu": {"nama": "kamu laki-laki", "pelajaran": "3.8", "berarti": "fiil", "bentuk": "waktu=amr;orang=2;jins=lk;jumlah=satu"},
     "amr=kalian": {"nama": "kalian", "pelajaran": "3.8", "berarti": "fiil", "bentuk": "waktu=amr;orang=2;jins=lk;jumlah=banyak"},
-    "fiil=objek": {"nama": "Fi'il dengan objek", "pelajaran": "3.9", "berarti": "fiil"}
+    "fiil=objek": {"nama": "Fi'il dengan objek", "pelajaran": "3.9", "berarti": "fiil"},
+    "huruf=jar": {"nama": "Huruf jar", "sebutan": "huruf jar", "pelajaran": "4.2", "berarti": "huruf", "menempel": true},
+    "huruf=athaf": {"nama": "Huruf 'athaf", "sebutan": "huruf 'athaf", "pelajaran": "4.3", "berarti": "huruf", "menempel": true},
+    "huruf=istifham": {"nama": "Huruf istifham", "sebutan": "huruf istifham", "pelajaran": "4.3", "berarti": "huruf", "menempel": true},
+    "huruf=nafi": {"nama": "Huruf nafi", "sebutan": "huruf nafi", "pelajaran": "4.4", "berarti": "huruf", "menempel": true}
   }
 }

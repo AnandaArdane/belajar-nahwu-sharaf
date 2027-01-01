@@ -1,0 +1,510 @@
+{
+  "format": 1,
+  "id": "4.4",
+  "judul": "Huruf nafi (tidak, bukan)",
+  "pendek": "Huruf nafi",
+  "gambaran": "Huruf nafi adalah kata untuk “tidak”. Sebagian juga memberi tahu waktunya: dulu tidak, atau nanti tidak akan.",
+  "poin": ["Empat kata untuk “tidak”", "Waktu yang dibawanya", "مَا yang berarti “apa yang”"],
+  "warna": "huruf",
+  "kata": {"lokasi": "112:3:1", "teks": "لَمْ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Nafi",
+          "kata": {"lokasi": "109:2:1", "teks": "لَآ"},
+          "arti": "Menolak atau meniadakan, seperti “tidak” dan “bukan”.",
+          "isi": "Kata ini artinya tidak."
+        }
+      ],
+      "catatan": "Karena satu huruf bisa membalik arti kalimat, dan juga memberi tahu waktunya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Empat kata untuk “tidak”",
+          "baris": [
+            {
+              "teks": "Tidak",
+              "ket": "Umum. Waktunya dilihat dari kalimatnya",
+              "kata": {"lokasi": "109:2:1-2", "teks": "لَآ أَعْبُدُ", "bagian": ["لَآ", " أَعْبُدُ"], "tandai": [0]}
+            },
+            {
+              "teks": "Tidak, untuk yang sudah lewat",
+              "ket": "Dia tidak beranak",
+              "kata": {"lokasi": "112:3:1-2", "teks": "لَمْ يَلِدْ", "bagian": ["لَمْ", " يَلِدْ"], "tandai": [0]}
+            },
+            {
+              "teks": "Tidak akan",
+              "ket": "Untuk yang akan datang",
+              "kata": {"lokasi": "2:55:4-5", "teks": "لَن نُّؤْمِنَ", "bagian": ["لَن", " نُّؤْمِنَ"], "tandai": [0]}
+            },
+            {
+              "teks": "Tidak",
+              "ket": "Sering di depan madhi",
+              "kata": {"lokasi": "93:3:1-2", "teks": "مَا وَدَّعَكَ", "bagian": ["مَا", " وَدَّعَكَ"], "tandai": [0]}
+            }
+          ]
+        }
+      ],
+      "awas": "مَا punya dua arti. Di مَا وَدَّعَكَ artinya tidak. Di مَا تَعْبُدُونَ artinya apa yang."
+    },
+    "dalam": {
+      "judul": "Kenapa ada banyak “tidak”?",
+      "isi": "Di bahasa Indonesia, waktunya ditambah dengan kata lain. Di bahasa Arab, waktunya sering sudah ada di huruf nafinya.",
+      "baris": [
+        {
+          "teks": "Dulu tidak",
+          "ket": "Diikuti mudhari', artinya jadi lampau",
+          "kata": {"lokasi": "112:3:1", "teks": "لَمْ"}
+        },
+        {
+          "teks": "Umum",
+          "ket": "Paling sering diikuti mudhari'",
+          "kata": {"lokasi": "109:2:1", "teks": "لَآ"}
+        },
+        {"teks": "Nanti tidak", "ket": "Diikuti mudhari'", "kata": {"lokasi": "2:55:4", "teks": "لَن"}},
+        {"teks": "Akhir fi'ilnya ikut berubah", "ket": "Dibahas di Tahap 7"}
+      ],
+      "rujukan": "Jami' ad-Durus al-'Arabiyyah, bab huruf"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Di bahasa Indonesia, “tidak” bisa dipakai kapan saja: tidak makan kemarin, tidak makan sekarang. Di bahasa Arab, “tidak” untuk kemarin berbeda dengan “tidak” untuk besok.",
+          "Jadi dari kata “tidak”-nya saja, kamu sering sudah tahu waktunya."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "“Tidak” yang membawa waktu",
+        "isi": [
+          "Huruf {nafi|nafi} ditaruh tepat sebelum {fiil|fi'il} untuk menolak perbuatannya. Sebagian huruf nafi juga membawa waktunya sendiri.",
+          "Jadi yang kamu lihat ada dua: huruf nafinya, dan {fiil|fi'il} sesudahnya.",
+          "Tiga huruf di daftar tadi diikuti {mudhari|mudhari'}. Satu lagi, مَا, sering diikuti {madhi|madhi} dan artinya juga “tidak”."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Empat cara bilang “tidak makan”",
+        "isi": "Semua contoh memakai kata makan. Bunyi akhir fi'ilnya ikut berubah, dan alasannya dibahas di Tahap 7.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Tidak, secara umum",
+                "arti": "Dia tidak makan",
+                "kata": {"bentuk": "لَا يَأْكُلُ"},
+                "baca": "laa ya'kulu"
+              },
+              {
+                "nama": "Tidak, waktu itu",
+                "arti": "Dia tidak makan, tadi",
+                "kata": {"bentuk": "لَمْ يَأْكُلْ"},
+                "baca": "lam ya'kul"
+              },
+              {
+                "nama": "Tidak akan",
+                "arti": "Dia tidak akan makan",
+                "kata": {"bentuk": "لَنْ يَأْكُلَ"},
+                "baca": "lan ya'kula"
+              },
+              {
+                "nama": "Tidak, dengan madhi",
+                "arti": "Dia tidak makan, tadi",
+                "kata": {"bentuk": "مَا أَكَلَ"},
+                "baca": "maa akala"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "مَا yang ini artinya apa?",
+        "isi": "Coba dua arti, lalu pilih yang masuk akal.",
+        "baris": [
+          {
+            "teks": "Coba “tidak”",
+            "ket": "Tuhanmu tidak meninggalkanmu. Masuk akal",
+            "kata": [{"lokasi": "93:3:1-3", "teks": "مَا وَدَّعَكَ رَبُّكَ"}]
+          },
+          {
+            "teks": "Coba “apa yang”",
+            "ket": "Aku tidak menyembah apa yang kalian sembah. Masuk akal",
+            "kata": [{"lokasi": "109:2", "teks": "لَآ أَعْبُدُ مَا تَعْبُدُونَ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Ikhlas ayat 3",
+        "isi": "Ada dua kata “tidak” untuk yang sudah lewat.",
+        "ayat": {"lokasi": "112:3", "teks": "لَمْ يَلِدْ وَلَمْ يُولَدْ"},
+        "baris": [
+          {"arti": "tidak", "baca": "lam", "kata": {"lokasi": "112:3:1", "teks": "لَمْ"}},
+          {
+            "arti": "Dia beranak",
+            "baca": "yalid",
+            "kata": {"lokasi": "112:3:2", "teks": "يَلِدْ", "bagian": ["يَلِ", "دْ"], "tandai": [1]}
+          },
+          {"arti": "dan tidak", "baca": "wa lam", "kata": {"lokasi": "112:3:3", "teks": "وَلَمْ"}},
+          {
+            "arti": "Dia diperanakkan",
+            "baca": "yuulad",
+            "kata": {"lokasi": "112:3:4", "teks": "يُولَدْ", "bagian": ["يُولَ", "دْ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Fi'ilnya {mudhari|mudhari'}, tetapi artinya lampau karena ada لَمْ. Huruf akhirnya juga jadi mati."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "لَمْ diikuti {madhi|madhi}",
+            "benar": "Selalu diikuti {mudhari|mudhari'}, walaupun artinya sudah lewat."
+          },
+          {
+            "salah": "لَنْ dan لَمْ sama",
+            "benar": "لَنْ untuk yang akan datang, لَمْ untuk yang sudah lewat."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari “tidak”",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu yang berisi kata “tidak”.",
+          "ajak": "Lihat huruf di depannya.",
+          "ubin": [
+            {"kata": {"lokasi": "109:2:1-2", "teks": "لَآ أَعْبُدُ"}},
+            {"kata": {"lokasi": "102:3:2-3", "teks": "سَوْفَ تَعْلَمُونَ"}},
+            {"kata": {"lokasi": "112:3:1-2", "teks": "لَمْ يَلِدْ"}},
+            {"kata": {"lokasi": "91:9:1-2", "teks": "قَدْ أَفْلَحَ"}},
+            {"kata": {"lokasi": "93:3:1-2", "teks": "مَا وَدَّعَكَ"}},
+            {"kata": {"lokasi": "109:2:3-4", "teks": "مَا تَعْبُدُونَ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Yang itu tidak menolak apa pun.",
+          "nama": "Nafi",
+          "isi": "Benar. Huruf di depannya meniadakan perbuatannya."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang berarti “tidak akan”.",
+          "ajak": "Lihat huruf di depannya lagi.",
+          "ubin": [
+            {"kata": {"lokasi": "109:2:1-2", "teks": "لَآ أَعْبُدُ"}},
+            {"kata": {"lokasi": "112:3:1-2", "teks": "لَمْ يَلِدْ"}},
+            {"kata": {"lokasi": "2:55:4-5", "teks": "لَن نُّؤْمِنَ"}},
+            {"kata": {"lokasi": "93:3:1-2", "teks": "مَا وَدَّعَكَ"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. Cari yang untuk nanti.",
+          "nama": "Tidak akan",
+          "kata": {"lokasi": "2:55:4-5", "teks": "لَن نُّؤْمِنَ"},
+          "isi": "Benar. لَن meniadakan sesuatu yang akan datang."
+        },
+        {
+          "minta": "“Aku tidak akan pergi besok.” Pakai yang mana?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [
+            {"kata": {"lokasi": "2:6:8", "teks": "لَمْ"}},
+            {"kata": {"lokasi": "12:66:2", "teks": "لَنْ"}},
+            {"kata": {"lokasi": "2:17:8", "teks": "مَا"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Besok belum terjadi. Cari yang untuk nanti.",
+          "nama": "Tidak akan",
+          "kata": {"lokasi": "12:66:2", "teks": "لَنْ"},
+          "isi": "Benar. Besok belum terjadi."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Huruf untuk menolak",
+      "isi": "Huruf {nafi|nafi} ditaruh di depan {fiil|fi'il} untuk menolak perbuatannya. Yang pertama umum, dan yang kedua untuk yang sudah lewat.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "aku tidak menyembah",
+            "kata": {"lokasi": "109:2:1-2", "teks": "لَآ أَعْبُدُ", "bagian": ["لَآ", " أَعْبُدُ"], "tandai": [0]}
+          },
+          {
+            "label": "tidak beranak",
+            "kata": {"lokasi": "112:3:1-2", "teks": "لَمْ يَلِدْ", "bagian": ["لَمْ", " يَلِدْ"], "tandai": [0]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Dulu, atau nanti?",
+      "isi": "لَمْ diikuti {mudhari|mudhari'}, tetapi artinya sudah lewat. لَن untuk yang belum terjadi, jadi artinya “tidak akan”.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "tidak diperanakkan", "kata": {"lokasi": "112:3:4", "teks": "يُولَدْ", "dari": ["yulad"]}},
+          {
+            "label": "kami tidak akan beriman",
+            "kata": {"lokasi": "2:55:4-5", "teks": "لَن نُّؤْمِنَ", "bagian": ["لَن", " نُّؤْمِنَ"], "tandai": [0], "dari": ["lan", "numin"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "مَا punya dua arti",
+      "isi": "Coba “tidak” dulu. Kalau kalimatnya tidak masuk akal, coba “apa yang”. Yang berarti “apa yang” termasuk {isim|isim}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "tidak meninggalkanmu",
+            "kata": {"lokasi": "93:3:1-2", "teks": "مَا وَدَّعَكَ", "bagian": ["مَا", " وَدَّعَكَ"], "tandai": [0], "dari": ["ma", "waddaa"]}
+          },
+          {
+            "label": "apa yang kalian sembah",
+            "kata": {"lokasi": "109:2:3-4", "teks": "مَا تَعْبُدُونَ", "bagian": ["مَا", " تَعْبُدُونَ"], "tandai": [0], "dari": ["ma"]}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Di mana ada huruf nafi?",
+    "syarat": "huruf=nafi",
+    "benar": "{kunci} memuat huruf nafi.",
+    "salah": "{pilihan} tidak memuat huruf nafi.",
+    "lulus": "Kamu bisa menemukan kata “tidak” dan artinya. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "91:9:1-2", "teks": "قَدْ أَفْلَحَ", "alasan": "Artinya sungguh beruntung."},
+          {"lokasi": "93:3:1-2", "teks": "مَا وَدَّعَكَ"},
+          {"lokasi": "102:3:2-3", "teks": "سَوْفَ تَعْلَمُونَ", "alasan": "Artinya kelak kalian mengetahui."},
+          {"lokasi": "109:2:3-4", "teks": "مَا تَعْبُدُونَ", "alasan": "Artinya apa yang kalian sembah."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya tidak meninggalkanmu."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ", "alasan": "Artinya dari segumpal darah."},
+          {"lokasi": "79:15:1-2", "teks": "هَلْ أَتَىٰكَ", "alasan": "Artinya apakah sudah datang kepadamu."},
+          {"lokasi": "2:30:7-8", "teks": "فِى ٱلْأَرْضِ", "alasan": "Artinya di bumi."},
+          {"lokasi": "112:3:1-2", "teks": "لَمْ يَلِدْ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya tidak beranak."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "2:55:4-5", "teks": "لَن نُّؤْمِنَ"},
+          {"lokasi": "73:15:9-10", "teks": "إِلَىٰ فِرْعَوْنَ", "alasan": "Artinya kepada Fir'aun."},
+          {"lokasi": "106:4:3-4", "teks": "مِّن جُوعٍ", "alasan": "Artinya dari lapar."},
+          {"lokasi": "91:9:1-2", "teks": "قَدْ أَفْلَحَ", "alasan": "Artinya sungguh beruntung."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya kami tidak akan beriman."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "113:2:3-4", "teks": "مَا خَلَقَ", "alasan": "Artinya apa yang Dia ciptakan."},
+          {"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ", "alasan": "Artinya hanya kepada-Mu kami menyembah."},
+          {"lokasi": "109:2:1-2", "teks": "لَآ أَعْبُدُ"},
+          {"lokasi": "114:6:1-2", "teks": "مِنَ ٱلْجِنَّةِ", "alasan": "Artinya dari jin."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya aku tidak menyembah."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "109:2:3-4", "teks": "مَا تَعْبُدُونَ", "alasan": "Artinya apa yang kalian sembah."},
+          {"lokasi": "53:2:1-2", "teks": "مَا ضَلَّ"},
+          {"lokasi": "113:2:3-4", "teks": "مَا خَلَقَ", "alasan": "Artinya apa yang Dia ciptakan."},
+          {"lokasi": "102:3:2-3", "teks": "سَوْفَ تَعْلَمُونَ", "alasan": "Artinya kelak kalian mengetahui."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya tidak sesat."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Empat kata “tidak”",
+    "baris": [
+      {
+        "kata": {"lokasi": "109:2:1-2", "teks": "لَآ أَعْبُدُ", "bagian": ["لَآ", " أَعْبُدُ"], "tandai": [0]},
+        "teks": "Umum, lihat kalimatnya"
+      },
+      {
+        "kata": {"lokasi": "112:3:1-2", "teks": "لَمْ يَلِدْ", "bagian": ["لَمْ", " يَلِدْ"], "tandai": [0]},
+        "teks": "Untuk yang sudah lewat"
+      },
+      {
+        "kata": {"lokasi": "2:55:4-5", "teks": "لَن نُّؤْمِنَ", "bagian": ["لَن", " نُّؤْمِنَ"], "tandai": [0], "dari": ["lan", "numin"]},
+        "teks": "Tidak akan, untuk nanti"
+      },
+      {
+        "kata": {"lokasi": "93:3:1-2", "teks": "مَا وَدَّعَكَ", "bagian": ["مَا", " وَدَّعَكَ"], "tandai": [0], "dari": ["ma", "waddaa"]},
+        "teks": "Sering di depan madhi"
+      }
+    ],
+    "isi": "Huruf {nafi|nafi} menolak perbuatan sesudahnya. Dari hurufnya, kamu sering bisa menebak waktunya.",
+    "selain": {
+      "kata": {"lokasi": "109:2:3-4", "teks": "مَا تَعْبُدُونَ", "bagian": ["مَا", " تَعْبُدُونَ"], "tandai": [0]},
+      "teks": "Di sini artinya “apa yang”, jadi isim."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["lan", "numin", "ma", "waddaa", "yulad"],
+          "kata": ["waddaa", "ma", "yulad", "lan", "numin"],
+          "ingat": {
+            "lan": "Dipakai untuk yang belum terjadi.",
+            "numin": "Di al-Baqarah 55, disebut sesudah “tidak akan”.",
+            "ma": "Di adh-Dhuha ayat 3, dipakai untuk menolak.",
+            "waddaa": "Di adh-Dhuha ayat 3, kata ini ditempeli -ka.",
+            "yulad": "Kata terakhir di al-Ikhlas ayat 3."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru huruf nafi",
+      "syarat": ["huruf=nafi"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "112:3", "kata": ["لَمْ", "يَلِدْ", "وَلَمْ", "يُولَدْ"]}],
+          "petunjuk": "Ketuk huruf nafinya. Ada dua.",
+          "jawab": ["112:3:1", "112:3:3"],
+          "umpan": {
+            "112:3:1": "Benar, artinya tidak. Cari lagi.",
+            "112:3:2": "Kata ini berarti beranak. Itu fi'il mudhari'.",
+            "112:3:3": "Benar, artinya dan tidak. Cari lagi.",
+            "112:3:4": "Kata ini berarti diperanakkan. Itu fi'il mudhari'."
+          },
+          "alasan": "Keduanya diikuti mudhari', tetapi artinya sudah lewat.",
+          "arti": {"ayat": "112:3", "teks": "Dia tiada beranak dan tiada pula diperanakkan,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "53:11", "kata": ["مَا", "كَذَبَ", "ٱلْفُؤَادُ", "مَا", "رَأَىٰٓ"]}],
+          "petunjuk": "Ketuk huruf nafinya. Ada satu.",
+          "jawab": ["53:11:1"],
+          "umpan": {
+            "53:11:1": "Benar. Artinya tidak mendustakan.",
+            "53:11:2": "Kata ini berarti mendustakan. Itu fi'il madhi.",
+            "53:11:3": "Kata ini berarti hati. Itu isim, karena diawali ال.",
+            "53:11:4": "Yang ini berarti apa yang, jadi isim: apa yang telah dilihatnya.",
+            "53:11:5": "Kata ini berarti melihat. Itu fi'il madhi."
+          },
+          "alasan": "Tulisannya sama, artinya berbeda. Yang pertama tidak, yang kedua apa yang.",
+          "arti": {"ayat": "53:11", "teks": "Hatinya tidak mendustakan apa yang telah dilihatnya."}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "53:2", "kata": ["مَا", "ضَلَّ", "صَاحِبُكُمْ", "وَمَا", "غَوَىٰ"]}],
+          "petunjuk": "Ketuk huruf nafinya. Ada dua.",
+          "jawab": ["53:2:1", "53:2:4"],
+          "umpan": {
+            "53:2:1": "Benar, artinya tidak. Cari lagi.",
+            "53:2:2": "Kata ini berarti sesat. Itu fi'il madhi.",
+            "53:2:3": "Kata ini berarti teman kalian. Itu isim.",
+            "53:2:4": "Benar, artinya dan tidak. Cari lagi.",
+            "53:2:5": "Kata ini berarti keliru. Itu fi'il madhi."
+          },
+          "alasan": "Keduanya di depan madhi. Yang kedua didahului huruf 'athaf.",
+          "arti": {"ayat": "53:2", "teks": "kawanmu (Muhammad) tidak sesat dan tidak pula keliru,"}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "112:3", "kata": ["لَمْ", "يَلِدْ", "وَلَمْ", "يُولَدْ"]},
+        {"lokasi": "93:3", "kata": ["مَا", "وَدَّعَكَ", "رَبُّكَ", "وَمَا", "قَلَىٰ"]},
+        {"lokasi": "109:2", "kata": ["لَآ", "أَعْبُدُ", "مَا", "تَعْبُدُونَ"]},
+        {"lokasi": "2:55:1-6", "kata": ["وَإِذْ", "قُلْتُمْ", "يَـٰمُوسَىٰ", "لَن", "نُّؤْمِنَ", "لَكَ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "112:3:3-4",
+          "pilihan": [
+            {"teks": "dan tidak beranak", "dari": ["wa", "lam", "yalid"]},
+            {
+              "teks": "dan tidak diperanakkan",
+              "dari": ["wa", "lam", "yulad"],
+              "kutipan": "dan tiada pula diperanakkan"
+            },
+            {"teks": "lalu diperanakkan", "dari": ["fa", "yulad"]},
+            {"teks": "dan tidak akan beriman", "dari": ["wa", "lan", "numin"]}
+          ],
+          "jawab": 1,
+          "alasan": "Diawali huruf 'athaf, lalu huruf nafi."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "93:3:1",
+          "pilihan": [
+            {"teks": "apa yang", "dari": ["ma"]},
+            {"teks": "tidak akan", "dari": ["lan"]},
+            {"teks": "apakah", "dari": ["hal"]},
+            {"teks": "tidak", "dari": ["ma"], "kutipan": "tiada"}
+          ],
+          "jawab": 3,
+          "alasan": "Diikuti madhi, dan artinya menolak."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "109:2:3-4",
+          "pilihan": [
+            {"teks": "apa yang kalian sembah", "dari": ["ma", "tabudun"], "kutipan": "apa yang kamu sembah"},
+            {"teks": "tidak kalian sembah", "dari": ["ma", "tabudun"]},
+            {"teks": "tidak akan kalian sembah", "dari": ["lan", "tabudun"]},
+            {"teks": "apakah kalian sembah", "dari": ["hal", "tabudun"]}
+          ],
+          "jawab": 0,
+          "alasan": "Di sini artinya apa yang, jadi isim."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "2:55:4-5",
+          "pilihan": [
+            {"teks": "kami tidak beriman", "dari": ["lam", "numin"]},
+            {"teks": "apakah kami beriman", "dari": ["hal", "numin"]},
+            {
+              "teks": "kami tidak akan beriman",
+              "dari": ["lan", "numin"],
+              "kutipan": "kami tidak akan beriman"
+            },
+            {"teks": "lalu kami beriman", "dari": ["fa", "numin"]}
+          ],
+          "jawab": 2,
+          "alasan": "Hurufnya untuk yang belum terjadi."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "format": 1,
+  "id": "4.1",
+  "judul": "Huruf (partikel)",
+  "gambaran": "Huruf di sini bukan huruf hijaiyah. Huruf adalah jenis kata ketiga, seperti “di” dan “dari”.",
+  "poin": ["Kata yang butuh kata lain", "Tidak punya tanda isim atau fi'il", "Kata pendek yang bukan huruf"],
+  "warna": "huruf",
+  "kata": {"lokasi": "2:30:7", "teks": "فِى"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Huruf",
+          "kata": {"lokasi": "2:30:7", "teks": "فِى"},
+          "arti": "Kata yang artinya baru jelas kalau ada kata lain.",
+          "isi": "Kata ini artinya di. Di mana? Belum jelas sampai ada kata sesudahnya."
+        }
+      ],
+      "catatan": "Karena huruf adalah jenis kata ketiga, sesudah {isim|isim} dan {fiil|fi'il}. Kalau kenal ketiganya, kamu bisa memilah semua kata."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Tiga cirinya",
+          "baris": [
+            {
+              "teks": "Tidak ada tanda isim",
+              "ket": "Tidak bisa diberi ال atau tanwin",
+              "kata": {"lokasi": "2:30:7", "teks": "فِى"}
+            },
+            {
+              "teks": "Tidak ada tanda fi'il",
+              "ket": "Tidak bisa diberi قَدْ",
+              "kata": {"lokasi": "112:3:1", "teks": "لَمْ"}
+            },
+            {
+              "teks": "Butuh teman",
+              "ket": "Di bumi",
+              "kata": {"lokasi": "2:30:7-8", "teks": "فِى ٱلْأَرْضِ", "bagian": ["فِى", " ٱلْأَرْضِ"], "tandai": [0]}
+            }
+          ]
+        }
+      ],
+      "awas": "huruf di sini bukan huruf alif, ba', ta'. Dan kata pendek belum tentu huruf: هُوَ artinya dia, dan itu {isim|isim}."
+    },
+    "dalam": {
+      "judul": "Huruf punya tugas",
+      "isi": "Setiap huruf punya pekerjaan sendiri di dalam kalimat.",
+      "baris": [
+        {
+          "teks": "Menyambung ke isim",
+          "ket": "Di, dari, ke. Pelajaran 4.2",
+          "kata": {"lokasi": "2:30:7", "teks": "فِى"}
+        },
+        {"teks": "Menggabungkan", "ket": "Dan, lalu. Pelajaran 4.3", "kata": {"kosakata": "wa"}},
+        {"teks": "Bertanya", "ket": "Apakah. Pelajaran 4.3", "kata": {"lokasi": "55:60:1", "teks": "هَلْ"}},
+        {"teks": "Menolak", "ket": "Tidak. Pelajaran 4.4", "kata": {"lokasi": "112:3:1", "teks": "لَمْ"}}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab kalam. Syadza al-'Arf"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "{isim|Isim} dan {fiil|fi'il} itu seperti bata. Huruf itu seperti semen: kecil, tetapi tanpa semen, batanya tidak tersambung.",
+          "“Aku pergi pasar” terdengar aneh. Tambah satu huruf, “ke”, dan kalimatnya langsung jelas."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa beda tiga jenis kata?",
+        "isi": [
+          "{isim|Isim} menyebut nama, sifat, atau benda. {fiil|Fi'il} menyebut perbuatan dan waktunya. Huruf tidak menyebut keduanya. Tugasnya menghubungkan atau memberi arti tambahan.",
+          "Cara gampangnya, ucapkan katanya sendirian. “Manusia” sudah jelas. “Menciptakan” juga sudah jelas. “Dari” belum jelas, jadi termasuk huruf."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Tiga jenis kata, sekarang lengkap",
+        "isi": "Setiap kata di al-Quran masuk salah satu dari tiga ini. Tabel ini memberi satu contoh untuk masing-masing.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Isim",
+                "arti": "Menyebut nama: manusia",
+                "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"},
+                "baca": "al-insaana"
+              },
+              {
+                "nama": "Fi'il",
+                "arti": "Menyebut perbuatan: menciptakan",
+                "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"},
+                "baca": "khalaqa"
+              },
+              {
+                "nama": "Huruf",
+                "arti": "Menyambung: dari",
+                "kata": {"lokasi": "96:2:3", "teks": "مِنْ"},
+                "baca": "min"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara memastikan sebuah kata adalah huruf",
+        "isi": "Coret kemungkinan lain dulu.",
+        "baris": [
+          {
+            "teks": "Punya tanda isim?",
+            "ket": "ال atau tanwin: tidak ada",
+            "kata": [{"lokasi": "2:30:7", "teks": "فِى"}]
+          },
+          {
+            "teks": "Punya tanda fi'il?",
+            "ket": "“Sungguh” di depan, atau تْ di belakang: tidak ada",
+            "kata": [{"lokasi": "2:30:7", "teks": "فِى"}]
+          },
+          {
+            "teks": "Termasuk kata ganti atau kata tunjuk?",
+            "ket": "Tidak. Berarti huruf",
+            "kata": [{"lokasi": "2:30:7", "teks": "فِى"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: potongan an-Nas ayat 5",
+        "isi": "Satu dari lima kata ini adalah huruf.",
+        "ayat": {"lokasi": "114:5", "teks": "ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ"},
+        "baris": [
+          {"arti": "yang. Ini isim", "baca": "alladzii", "kata": {"lokasi": "114:5:1", "teks": "ٱلَّذِى"}},
+          {
+            "arti": "membisikkan. Ini fi'il",
+            "baca": "yuwaswisu",
+            "kata": {"lokasi": "114:5:2", "teks": "يُوَسْوِسُ"}
+          },
+          {"arti": "di dalam. Ini huruf", "baca": "fii", "kata": {"lokasi": "114:5:3", "teks": "فِى"}},
+          {"arti": "dada. Ini isim", "baca": "shuduuri", "kata": {"lokasi": "114:5:4", "teks": "صُدُورِ"}},
+          {"arti": "manusia. Ini isim", "baca": "an-naasi", "kata": {"lokasi": "114:5:5", "teks": "ٱلنَّاسِ"}}
+        ],
+        "penutup": "Cuma “di dalam” yang belum jelas kalau sendirian. Di dalam apa? Di dalam dada."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Huruf di sini berarti huruf alfabet",
+            "benar": "Bukan. Huruf di sini artinya kata sambung atau partikel."
+          },
+          {
+            "salah": "Kata pendek pasti huruf",
+            "benar": "هُوَ dan ذَٰلِكَ pendek atau tanpa tanda, tetapi dua-duanya {isim|isim}."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari hurufnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu huruf.",
+          "ajak": "Coba ucapkan artinya sendirian.",
+          "ubin": [
+            {"kata": {"lokasi": "2:30:7", "teks": "فِى"}, "teks": "di"},
+            {"kata": {"lokasi": "112:1:2", "teks": "هُوَ"}, "teks": "dia"},
+            {"kata": {"lokasi": "55:60:1", "teks": "هَلْ"}, "teks": "apakah"},
+            {"kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ"}, "teks": "laki-laki"},
+            {"kata": {"lokasi": "112:3:1", "teks": "لَمْ"}, "teks": "tidak"},
+            {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}, "teks": "menciptakan"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang artinya belum jelas kalau sendirian.",
+          "nama": "Huruf",
+          "isi": "Benar. Artinya baru jelas kalau ada kata lain sesudahnya."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang bukan huruf.",
+          "ajak": "Lihat artinya satu per satu.",
+          "ubin": [
+            {"kata": {"lokasi": "2:30:7", "teks": "فِى"}, "teks": "di"},
+            {"kata": {"lokasi": "55:60:1", "teks": "هَلْ"}, "teks": "apakah"},
+            {"kata": {"lokasi": "112:1:2", "teks": "هُوَ"}, "teks": "dia"},
+            {"kata": {"lokasi": "112:3:1", "teks": "لَمْ"}, "teks": "tidak"}
+          ],
+          "benar": [2],
+          "salah": "Belum. Cari kata ganti. Kata ganti termasuk isim.",
+          "nama": "Bukan huruf",
+          "kata": {"lokasi": "112:1:2", "teks": "هُوَ"},
+          "isi": "Benar. هُوَ adalah kata ganti, dan kata ganti termasuk isim."
+        },
+        {
+          "minta": "Pada مِنْ عَلَقٍ, dari segumpal darah, mana hurufnya?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"kata": {"lokasi": "96:2:3", "teks": "مِنْ"}}, {"kata": {"lokasi": "96:2:4", "teks": "عَلَقٍ"}}],
+          "benar": [0],
+          "salah": "Belum. “Segumpal darah” sudah jelas kalau sendirian.",
+          "nama": "Huruf",
+          "kata": {"lokasi": "96:2:3", "teks": "مِنْ"},
+          "isi": "Benar. “Dari” baru jelas karena ada “segumpal darah”."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Artinya butuh kata lain",
+      "isi": "“Di” saja belum jelas: di mana? Setelah ada “bumi”, artinya jelas. Kata seperti ini disebut huruf.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "di", "kata": {"lokasi": "2:30:7", "teks": "فِى"}},
+          {
+            "label": "di bumi",
+            "kata": {"lokasi": "2:30:7-8", "teks": "فِى ٱلْأَرْضِ", "bagian": ["فِى", " ٱلْأَرْضِ"], "tandai": [0]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Tidak punya tanda",
+      "isi": "Huruf tidak punya tanda {isim|isim} atau tanda {fiil|fi'il}. Artinya baru lengkap bersama kata sesudahnya.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "dari jin",
+            "kata": {"lokasi": "114:6:1-2", "teks": "مِنَ ٱلْجِنَّةِ", "bagian": ["مِنَ", " ٱلْجِنَّةِ"], "tandai": [0]}
+          },
+          {
+            "label": "kepada Fir'aun",
+            "kata": {"lokasi": "73:15:9-10", "teks": "إِلَىٰ فِرْعَوْنَ", "bagian": ["إِلَىٰ", " فِرْعَوْنَ"], "tandai": [0]}
+          },
+          {
+            "label": "tidak beranak",
+            "kata": {"lokasi": "112:3:1-2", "teks": "لَمْ يَلِدْ", "bagian": ["لَمْ", " يَلِدْ"], "tandai": [0], "dari": ["lam", "yalid"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Pendek belum tentu huruf",
+      "isi": "مِنْ berarti “dari”, jadi huruf. مَن di ayat ini berarti “orang yang”. Kata itu menyebut orang, jadi {isim|isim}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "Huruf", "kata": {"lokasi": "96:2:3", "teks": "مِنْ"}},
+          {"label": "Isim", "kata": {"lokasi": "2:8:3", "teks": "مَن", "dari": []}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang huruf?",
+    "syarat": "jenis=huruf",
+    "benar": "{kunci} termasuk huruf.",
+    "salah": "{pilihan} bukan huruf.",
+    "lulus": "Kamu bisa mengenali huruf. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "112:1:2", "teks": "هُوَ", "alasan": "Artinya dia. Kata ganti termasuk isim."},
+          {"lokasi": "2:30:8", "teks": "ٱلْأَرْضِ", "alasan": "Diawali ال, jadi isim."},
+          {"lokasi": "2:30:7", "teks": "فِى"},
+          {"lokasi": "96:2:1", "teks": "خَلَقَ", "alasan": "Artinya menciptakan, jadi fi'il."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya di. Di mana, belum jelas."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "112:3:1", "teks": "لَمْ"},
+          {"lokasi": "112:3:2", "teks": "يَلِدْ", "alasan": "Artinya beranak, jadi fi'il."},
+          {"lokasi": "2:2:1", "teks": "ذَٰلِكَ", "alasan": "Artinya itu. Kata tunjuk termasuk isim."},
+          {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "alasan": "Diawali ال, jadi isim."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya tidak. Tidak apa, belum jelas."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "73:15:10", "teks": "فِرْعَوْنَ", "alasan": "Ini nama orang, jadi isim."},
+          {"lokasi": "73:15:11", "teks": "رَسُولًا", "alasan": "Bertanwin, jadi isim."},
+          {"lokasi": "109:3:2", "teks": "أَنتُمْ", "alasan": "Artinya kalian. Kata ganti termasuk isim."},
+          {"lokasi": "73:15:9", "teks": "إِلَىٰ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya kepada. Kepada siapa, belum jelas."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "112:1:1", "teks": "قُلْ", "alasan": "Artinya katakanlah, jadi fi'il."},
+          {"lokasi": "96:2:3", "teks": "مِنْ"},
+          {"lokasi": "112:1:4", "teks": "أَحَدٌ", "alasan": "Bertanwin, jadi isim."},
+          {"lokasi": "2:252:1", "teks": "تِلْكَ", "alasan": "Artinya itu. Kata tunjuk termasuk isim."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya dari. Dari mana, belum jelas."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "51:11:2", "teks": "هُمْ", "alasan": "Artinya mereka. Kata ganti termasuk isim."},
+          {"lokasi": "110:1:2", "teks": "جَآءَ", "alasan": "Artinya datang, jadi fi'il."},
+          {"lokasi": "91:9:1", "teks": "قَدْ"},
+          {"lokasi": "101:11:1", "teks": "نَارٌ", "alasan": "Bertanwin, jadi isim."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya sungguh. Dipakai bersama fi'il."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Tiga jenis kata",
+    "baris": [
+      {"kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"}, "teks": "Isim, menyebut nama: manusia"},
+      {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}, "teks": "Fi'il, menyebut perbuatan: menciptakan"},
+      {"kata": {"lokasi": "96:2:3", "teks": "مِنْ"}, "teks": "Huruf, butuh kata lain: dari"}
+    ],
+    "isi": "Huruf tidak punya tanda {isim|isim} atau tanda {fiil|fi'il}. Ucapkan artinya sendirian. Kalau belum jelas, periksa apakah itu huruf.",
+    "selain": {"kata": {"lokasi": "112:1:2", "teks": "هُوَ"}, "teks": "Pendek, tetapi kata ganti, jadi isim."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["min", "shudur", "lam", "fi", "ila"],
+          "kata": ["shudur", "ila", "min", "lam", "fi"],
+          "ingat": {
+            "min": "Di surah an-Nas ayat 6, dipakai sebelum kata jin.",
+            "shudur": "Ada di an-Nas ayat 5, tempat bisikan setan.",
+            "lam": "Dipakai dua kali di al-Ikhlas ayat 3.",
+            "fi": "Di al-Baqarah 30, dipakai sebelum kata bumi.",
+            "ila": "Di al-Muzzammil 15, dipakai sebelum nama Fir'aun."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru semua huruf",
+      "syarat": ["jenis=huruf"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "37:79", "kata": ["سَلَـٰمٌ", "عَلَىٰ", "نُوحٍ", "فِى", "ٱلْعَـٰلَمِينَ"]}],
+          "petunjuk": "Ketuk hurufnya. Ada dua.",
+          "jawab": ["37:79:2", "37:79:4"],
+          "umpan": {
+            "37:79:1": "Kata ini berarti kesejahteraan. Itu isim, karena bertanwin.",
+            "37:79:2": "Benar, artinya atas. Cari lagi.",
+            "37:79:3": "Kata ini nama Nabi Nuh, jadi isim.",
+            "37:79:4": "Benar, artinya di. Cari lagi.",
+            "37:79:5": "Kata ini berarti seluruh alam. Itu isim, karena diawali ال."
+          },
+          "alasan": "Atas siapa? Nuh. Di mana? Di seluruh alam. Keduanya butuh kata sesudahnya.",
+          "arti": {"ayat": "37:79", "teks": "\"Kesejahteraan dilimpahkan atas Nūḥ di seluruh alam\"."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "96:5", "kata": ["عَلَّمَ", "ٱلْإِنسَـٰنَ", "مَا", "لَمْ", "يَعْلَمْ"]}],
+          "petunjuk": "Ketuk hurufnya. Ada satu.",
+          "jawab": ["96:5:4"],
+          "umpan": {
+            "96:5:1": "Kata ini berarti mengajarkan. Itu fi'il.",
+            "96:5:2": "Kata ini berarti manusia. Itu isim, karena diawali ال.",
+            "96:5:3": "Kata ini berarti apa yang. Di ayat ini kata itu isim, walaupun pendek.",
+            "96:5:4": "Benar, artinya tidak.",
+            "96:5:5": "Kata ini berarti mengetahui. Itu fi'il, diawali ya'."
+          },
+          "alasan": "“Tidak” saja belum jelas. Setelah ada “mengetahui”, artinya lengkap.",
+          "arti": {"ayat": "96:5", "teks": "Dia mengajarkan kepada manusia apa yang tidak diketahuinya."}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "44:9", "kata": ["بَلْ", "هُمْ", "فِى", "شَكٍّ", "يَلْعَبُونَ"]}],
+          "petunjuk": "Ketuk hurufnya. Ada dua.",
+          "jawab": ["44:9:1", "44:9:3"],
+          "umpan": {
+            "44:9:1": "Benar, artinya tetapi atau bahkan. Cari lagi.",
+            "44:9:2": "Kata ini berarti mereka. Kata ganti termasuk isim.",
+            "44:9:3": "Benar, artinya dalam. Cari lagi.",
+            "44:9:4": "Kata ini berarti keraguan. Itu isim, karena bertanwin.",
+            "44:9:5": "Kata ini berarti mereka bermain-main. Itu fi'il, diawali ya'."
+          },
+          "alasan": "Kata kedua juga pendek, tetapi kata ganti, jadi isim.",
+          "arti": {"ayat": "44:9", "teks": "Tetapi mereka bermain-main dalam keragu-raguan."}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "114:6", "kata": ["مِنَ", "ٱلْجِنَّةِ", "وَٱلنَّاسِ"]},
+        {"lokasi": "114:5", "kata": ["ٱلَّذِى", "يُوَسْوِسُ", "فِى", "صُدُورِ", "ٱلنَّاسِ"]},
+        {"lokasi": "73:15:8-11", "kata": ["أَرْسَلْنَآ", "إِلَىٰ", "فِرْعَوْنَ", "رَسُولًا"]},
+        {"lokasi": "112:3", "kata": ["لَمْ", "يَلِدْ", "وَلَمْ", "يُولَدْ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "114:6:1-2",
+          "pilihan": [
+            {"teks": "di bumi", "dari": ["fi", "ard"]},
+            {"teks": "dari jin", "dari": ["min", "jinnah"], "kutipan": "dari (golongan) jin"},
+            {"teks": "ke jin", "dari": ["ila", "jinnah"]},
+            {"teks": "dari bumi", "dari": ["min", "ard"]}
+          ],
+          "jawab": 1,
+          "alasan": "Huruf di depannya berarti dari."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "114:5:4",
+          "pilihan": ["ard", "nas", "shudur", "yawm"],
+          "jawab": 2,
+          "alasan": "Hurufnya فِى, di dalam. Di dalam apa? Di dalam dada."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "73:15:9-10",
+          "pilihan": [
+            {"teks": "dari Fir’aun", "dari": ["min", "firawn"]},
+            {"teks": "di Fir’aun", "dari": ["fi", "firawn"]},
+            {"teks": "bagi Fir’aun", "dari": ["li", "firawn"]},
+            {"teks": "kepada Fir’aun", "dari": ["ila", "firawn"], "kutipan": "kepada Firʻawn"}
+          ],
+          "jawab": 3,
+          "alasan": "Huruf di depannya menunjukkan tujuan."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "112:3:1-2",
+          "pilihan": [
+            {"teks": "tidak beranak", "dari": ["lam", "yalid"], "kutipan": "tiada beranak"},
+            {"teks": "tidak menciptakan", "dari": ["lam", "khalaqa"]},
+            {"teks": "tidak mengetahui", "dari": ["lam", "yalamu"]},
+            {"teks": "tidak datang", "dari": ["lam", "jaa"]}
+          ],
+          "jawab": 0,
+          "alasan": "Hurufnya menolak fi'il sesudahnya."
+        }
+      ]
+    }
+  ]
+}

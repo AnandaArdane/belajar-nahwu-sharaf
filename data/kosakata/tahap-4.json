@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "tahap": 4,
+  "kata": [
+    {"id": "lam", "ar": "لَمْ", "pelajaran": "4.1", "arti": [
+      {"arti": "tidak", "lokasi": "96:5:4", "kutipan": "apa yang tidak diketahuinya"},
+      {"arti": "tiada", "lokasi": "112:3:1", "kutipan": "Dia tiada beranak"}
+    ]},
+    {"id": "yalid", "ar": "يَلِدْ", "pelajaran": "4.1", "arti": [
+      {"arti": "beranak", "lokasi": "112:3:2", "kutipan": "Dia tiada beranak"}
+    ]},
+    {"id": "shudur", "ar": "صُدُور", "pelajaran": "4.1", "arti": [
+      {"arti": "dada", "lokasi": "114:5:4", "kutipan": "ke dalam dada manusia"}
+    ]},
+    {"id": "an", "ar": "عَنْ", "pelajaran": "4.2", "arti": [
+      {"arti": "tentang", "lokasi": "78:2:1", "kutipan": "Tentang berita yang besar"}
+    ]},
+    {"id": "ala", "ar": "عَلَىٰ", "pelajaran": "4.2", "arti": [
+      {"arti": "di atas", "lokasi": "56:15:1", "kutipan": "Mereka berada di atas dipan"},
+      {"arti": "atas", "lokasi": "37:79:2", "kutipan": "atas Nūḥ"}
+    ]},
+    {"id": "ka", "ar": "كَـ", "pelajaran": "4.2", "arti": [
+      {"arti": "seperti", "lokasi": "101:4:4", "kutipan": "adalah seperti kupu-kupu"}
+    ]},
+    {"id": "farasy", "ar": "فَرَاش", "pelajaran": "4.2", "arti": [
+      {"arti": "kupu-kupu", "lokasi": "101:4:4", "kutipan": "seperti kupu-kupu yang bertebaran"}
+    ]},
+    {"id": "hijarah", "ar": "حِجَارَة", "pelajaran": "4.2", "arti": [
+      {"arti": "batu", "lokasi": "105:4:2", "kutipan": "melempari mereka dengan batu"}
+    ]},
+    {"id": "khawf", "ar": "خَوْف", "pelajaran": "4.2", "arti": [
+      {"arti": "ketakutan", "lokasi": "106:4:7", "kutipan": "mengamankan mereka dari ketakutan"}
+    ]},
+    {"id": "fa", "ar": "فَـ", "pelajaran": "4.3", "arti": [
+      {"arti": "lalu", "lokasi": "93:7:3", "kutipan": "lalu Dia memberikan petunjuk"}
+    ]},
+    {"id": "tsumma", "ar": "ثُمَّ", "pelajaran": "4.3", "arti": [
+      {"arti": "kemudian", "lokasi": "95:5:1", "kutipan": "Kemudian Kami kembalikan dia"}
+    ]},
+    {"id": "hal", "ar": "هَلْ", "pelajaran": "4.3", "arti": [
+      {"arti": "apakah", "lokasi": "26:203:2", "kutipan": "Apakah kami dapat diberi tangguh"}
+    ]},
+    {"id": "fath", "ar": "فَتْح", "pelajaran": "4.3", "arti": [
+      {"arti": "kemenangan", "lokasi": "110:1:5", "kutipan": "pertolongan Allah dan kemenangan"}
+    ]},
+    {"id": "ashr", "ar": "عَصْر", "pelajaran": "4.3", "arti": [
+      {"arti": "masa", "lokasi": "103:1:1", "kutipan": "Demi masa"}
+    ]},
+    {"id": "hada", "ar": "هَدَىٰ", "pelajaran": "4.3", "arti": [
+      {"arti": "memberikan petunjuk", "lokasi": "93:7:3", "kutipan": "lalu Dia memberikan petunjuk"}
+    ]},
+    {"id": "ma", "ar": "مَا", "pelajaran": "4.4", "arti": [
+      {"arti": "tidak", "lokasi": "53:2:1", "kutipan": "tidak sesat"},
+      {"arti": "tiada", "lokasi": "93:3:1", "kutipan": "tiada meninggalkan kamu"},
+      {"arti": "apa yang", "lokasi": "109:2:3", "kutipan": "apa yang kamu sembah"}
+    ]},
+    {"id": "lan", "ar": "لَن", "pelajaran": "4.4", "arti": [
+      {"arti": "tidak akan", "lokasi": "2:55:4", "kutipan": "kami tidak akan beriman"}
+    ]},
+    {"id": "numin", "ar": "نُؤْمِنَ", "pelajaran": "4.4", "arti": [
+      {"arti": "beriman", "lokasi": "2:55:5", "kutipan": "kami tidak akan beriman"}
+    ]},
+    {"id": "waddaa", "ar": "وَدَّعَ", "pelajaran": "4.4", "arti": [
+      {"arti": "meninggalkan", "lokasi": "93:3:2", "kutipan": "Tuhan-mu tiada meninggalkan kamu"}
+    ]},
+    {"id": "yulad", "ar": "يُولَدْ", "pelajaran": "4.4", "arti": [
+      {"arti": "diperanakkan", "lokasi": "112:3:4", "kutipan": "tiada pula diperanakkan"}
+    ]}
+  ]
+}
