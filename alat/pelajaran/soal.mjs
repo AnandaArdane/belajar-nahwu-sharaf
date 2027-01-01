@@ -2,7 +2,7 @@
 // dan pelajaran memakainya lewat bidang `jenis`.
 import { akar } from './akar.mjs';
 import { kenalDi, mirip, terjemahan, tolakCari } from './balik.mjs';
-import { bolehFrasa, hurufBertugas, kerangka, penuhi, tempelan } from './rujukan.mjs';
+import { bolehFrasa, hurufBertugas, kataDi, kerangka, penuhi, tempelan } from './rujukan.mjs';
 import { BATAS, panjang } from './konteks.mjs';
 import { bacaBentuk, pecahBentuk, tolakTashrif, tulisanPelaku } from './tashrif.mjs';
 
@@ -101,6 +101,8 @@ function artiAyat(c, b, di) {
   c.bidang(b, di, ['jenis', 'judul', 'benar', 'ayat', 'soal']);
   c.teks(b.benar, `${di}.benar`, { isian: ['kata', 'kunci'] });
   const ayat = c.ayat(b.ayat, `${di}.ayat`);
+  // Aplikasi memakai potongan pertama dari ayat itu, jadi katanya harus ada di sana.
+  const pertama = (nomor) => kataDi(b.ayat.find((a) => a.lokasi === nomor || a.lokasi.startsWith(`${nomor}:`))?.lokasi, c.r) ?? [];
   return (s, d) => {
     if (!c.bidang(s, d, ['id', 'nyala', 'pilihan', 'jawab', 'alasan'])) return;
     c.teks(s.alasan, `${d}.alasan`);
@@ -108,6 +110,7 @@ function artiAyat(c, b, di) {
     const kata = [];
     for (let i = Number(awal); i <= Number(akhir); i++) kata.push(ayat.get(`${awalan}:${i}`));
     if (!kata.length || kata.includes(undefined)) return c.catat(d, `nyala ${s.nyala} tidak ada di ayatnya`);
+    if (!kata.every((k) => pertama(awalan).includes(k))) return c.catat(d, `nyala ${s.nyala} tidak ada di potongan pertama ayatnya`);
     const pilihan = semuaPilihanArti(c, s, d);
     if (!pilihan) return;
     // Kunci harus tersusun dari kata yang menyala. Gabungan kata juga dikutip dari terjemahannya.
@@ -367,6 +370,8 @@ export const LATIHAN = { 'ketuk-tanda': ketukTanda, buru, pilah, 'pasang-arti': 
 export const DITANYA = {
   'ketuk-tanda': (s) => [s.kata.lokasi],
   buru: (s) => s.jawab,
+  pilah: (s) => [s.kata.lokasi],
+  akar: (s) => [s.kata.lokasi],
   'arti-ayat': (s) => [s.nyala],
   'cari-arti': (s) => [s.cari],
 };

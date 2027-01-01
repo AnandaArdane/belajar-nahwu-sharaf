@@ -30,7 +30,15 @@ test('menyala setelah arti semua bagiannya diajarkan', () => {
 test('atau setelah tandanya diajarkan', () => {
   assert.equal(pelajaran('1:6:2'), '2.2 tanda'); // ٱلصِّرَٰطَ
   assert.equal(pelajaran('1:6:1'), '3.1 tanda'); // ٱهْدِنَا
-  assert.equal(pelajaran('1:4:1'), '4.11 pilah'); // مَـٰلِكِ
+});
+
+test('tanpa arti dan tanda, kata menyala di pelajaran memilah', () => {
+  assert.equal(pelajaran('1:4:1'), '4.11 arti'); // مَـٰلِكِ
+  const kosakata = new Map(r.kosakata);
+  kosakata.delete('malik');
+  const [lama] = susun({ ...r, kosakata }, potongan).surah;
+  assert.equal(pelajaran('1:4:1', lama.kata), '4.11 pilah');
+  assert.equal(lama.kata.find((k) => k.lokasi === '1:4:1').isi, 'Isim.');
 });
 
 test('kosakata baru menyalakan katanya lebih awal', () => {
@@ -45,7 +53,8 @@ test('keterangan kata menyebut arti atau jenisnya', () => {
   assert.equal(isi('1:2:2'), 'Artinya “bagi Allah”.');
   assert.equal(isi('1:7:6'), 'Isim, karena diawali ال.');
   assert.equal(isi('1:6:1'), "Fi'il, atau kata kerja.");
-  assert.equal(isi('1:4:1'), 'Isim.');
+  assert.equal(isi('1:4:1'), 'Artinya “yang menguasai”.');
+  assert.equal(isi('1:7:5'), 'Artinya “bukan”.'); // غَيْرِ, akarnya juga memuat ya' tetapi itu bukan tanda
   // Fi'il baru diajarkan di 3.1, jadi belum disebut di 2.9.
   assert.equal(isi('1:5:2'), 'Ada di contoh pelajaran ini.');
 });

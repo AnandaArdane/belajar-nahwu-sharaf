@@ -106,6 +106,22 @@ void main() {
         await ketuk(tester, teks.at(urutan));
       }
     },
+    'pilah': (tester, soal) => ketuk(
+      tester,
+      find.text({'isim': 'Isim', 'fiil': "Fi'il"}[soal['jawab']] ?? 'Huruf'),
+    ),
+    'akar': (tester, soal) async {
+      final huruf = List<String>.from(soal['huruf']);
+      final ubin = find.descendant(
+        of: find.byType(Wrap),
+        matching: find.byType(InkWell),
+      );
+      var dari = 0;
+      for (final h in (soal['akar'] as String).split(' ')) {
+        dari = huruf.indexOf(h, dari);
+        await ketuk(tester, ubin.at(dari++));
+      }
+    },
     'tashrif': (tester, soal) async {
       final Json bentuk = soal['pilihan'][soal['jawab']];
       await ketuk(tester, find.text(bentuk['teks']).last);

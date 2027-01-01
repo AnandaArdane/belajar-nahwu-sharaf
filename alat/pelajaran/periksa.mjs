@@ -196,8 +196,9 @@ export function periksaMateri(r) {
   for (const [id, s] of Object.entries(r.syarat.syarat)) {
     const di = `syarat.${id}`;
     if (!/^(al|tanwin|[a-z]+=[a-z0-9-]+)$/.test(id)) c.catat(di, 'syarat tidak dikenal');
-    if (!c.bidang(s, di, ['nama', 'pelajaran', ...(id.startsWith('jenis=') ? ['padanan'] : [])], ['berarti', 'bentuk', 'sebutan', 'menempel'])) continue;
+    if (!c.bidang(s, di, ['nama', 'pelajaran', ...(id.startsWith('jenis=') ? ['padanan'] : []), ...(id.startsWith('akar=') && id !== 'akar=illat' ? ['akar'] : [])], ['berarti', 'bentuk', 'sebutan', 'menempel'])) continue;
     if (s.bentuk !== undefined && !/^[a-z]+=[a-z0-9-]+(;[a-z]+=[a-z0-9-]+)+$/.test(s.bentuk)) c.catat(di, `bentuk ${s.bentuk} salah tulis`);
+    if (s.akar !== undefined && !r.seakar.has(s.akar)) c.catat(di, `akar ${s.akar} tidak ada di data`);
     if (s.menempel !== undefined && s.menempel !== true) c.catat(di, 'menempel hanya boleh true');
     if (!r.urutan.has(s.pelajaran)) c.catat(di, `pelajaran ${s.pelajaran} tidak ada di kurikulum`);
   }

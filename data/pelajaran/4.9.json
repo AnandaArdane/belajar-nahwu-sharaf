@@ -1,0 +1,455 @@
+{
+  "format": 1,
+  "id": "4.9",
+  "judul": "Akar kata",
+  "gambaran": "Kebanyakan kata Arab lahir dari tiga huruf akar. Kata yang seakar biasanya artinya berdekatan.",
+  "poin": ["Tiga huruf yang selalu ada", "Huruf yang cuma tambahan", "Cara mencari akarnya"],
+  "warna": "netral",
+  "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Akar kata",
+          "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"},
+          "arti": "Huruf asal sebuah kata, biasanya tiga huruf.",
+          "isi": "Kata ini artinya pertolongan. Akarnya ن ص ر."
+        }
+      ],
+      "catatan": "Karena satu akar punya banyak keturunan. Hafal satu, kamu bisa menebak keluarganya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Tiga ciri akar",
+          "baris": [
+            {
+              "teks": "Biasanya tiga huruf",
+              "ket": "Pertolongan: ن ص ر",
+              "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}
+            },
+            {
+              "teks": "Selalu ada di sekeluarga",
+              "ket": "Mengetahui dan ilmu: ع ل م",
+              "kata": {"lokasi": "100:9:2", "teks": "يَعْلَمُ"}
+            },
+            {
+              "teks": "Artinya berdekatan",
+              "ket": "Maha Pemurah, Maha Penyayang: ر ح م",
+              "kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ"}
+            }
+          ]
+        }
+      ],
+      "awas": "mim di depan sering cuma tambahan. مَسْجِد artinya tempat sujud, dan akarnya س ج د."
+    },
+    "dalam": {
+      "judul": "Cara mencari akar",
+      "isi": "Pakai يَعْلَمُ, dia mengetahui, sebagai contoh.",
+      "baris": [
+        {
+          "teks": "Lepas yang menempel",
+          "ket": "Tidak ada tempelan di sini",
+          "kata": {"lokasi": "100:9:2", "teks": "يَعْلَمُ"}
+        },
+        {
+          "teks": "Lepas huruf tambahan",
+          "ket": "Ya' di depan adalah huruf mudhara'ah",
+          "kata": {"lokasi": "100:9:2", "teks": "يَعْلَمُ", "bagian": ["يَ", "عْلَمُ"], "tandai": [0]}
+        },
+        {
+          "teks": "Bandingkan dengan kerabatnya",
+          "ket": "Huruf yang selalu ada: ع ل م",
+          "kata": {"lokasi": "3:66:7", "teks": "عِلْمٌ"}
+        },
+        {"teks": "Yang tidak dicari akarnya", "ket": "Huruf, kata ganti, kata tunjuk, dan “yang”"}
+      ],
+      "rujukan": "Syadza al-'Arf, bab timbangan sharaf"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Akar pohon tidak kelihatan, tetapi semua cabang keluar dari sana. Begitu juga akar kata: “kitab”, “katib”, “maktab” semuanya keluar dari satu akar yang artinya menulis.",
+          "Kalau kamu hafal akarnya, kamu sudah separuh jalan mengenal semua cabangnya."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Satu akar, banyak kata",
+        "isi": [
+          "Akar adalah huruf asal yang selalu ada di semua anggota keluarga kata, biasanya tiga huruf. Kata baru dibuat dengan mengganti {harakat|harakat} atau menyelipkan huruf lain di antaranya.",
+          "Artinya tetap berdekatan. Kalau akarnya tentang menulis, anggota keluarganya bisa berarti penulis, tulisan, atau tempat menulis."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Satu keluarga: ك ت ب",
+        "isi": "Di setiap baris, cari kaf, ta', lalu ba'. Huruf lain di luar tiga itu adalah tambahan.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Dia menulis",
+                "arti": "Perbuatannya, sudah",
+                "kata": {"lokasi": "2:187:28", "teks": "كَتَبَ"},
+                "baca": "kataba"
+              },
+              {
+                "nama": "Dia sedang menulis",
+                "arti": "Perbuatannya, sedang",
+                "kata": {"lokasi": "4:81:14", "teks": "يَكْتُبُ"},
+                "baca": "yaktubu"
+              },
+              {"nama": "Kitab", "arti": "Yang ditulis", "kata": {"bentuk": "كِتَاب"}, "baca": "kitaab"},
+              {"nama": "Penulis", "arti": "Orangnya", "kata": {"bentuk": "كَاتِب"}, "baca": "kaatib"},
+              {"nama": "Tertulis", "arti": "Hasilnya", "kata": {"bentuk": "مَكْتُوب"}, "baca": "maktuub"},
+              {
+                "nama": "Kantor, tempat menulis",
+                "arti": "Tempatnya",
+                "kata": {"bentuk": "مَكْتَب"},
+                "baca": "maktab"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Huruf yang sering cuma tambahan",
+        "isi": "Kalau ragu, curigai huruf-huruf ini dulu.",
+        "baris": [
+          {
+            "teks": "Mim di depan",
+            "ket": "Tempat, atau hasil",
+            "kata": [{"bentuk": "مَكْتَب", "bagian": ["مَ", "كْتَب"], "tandai": [0]}]
+          },
+          {
+            "teks": "Alif di tengah",
+            "ket": "Sering tanda pelaku",
+            "kata": [{"bentuk": "كَاتِب", "bagian": ["كَ", "ا", "تِب"], "tandai": [1]}]
+          },
+          {
+            "teks": "أ, ن, ي, ت di depan fi'il",
+            "ket": "Huruf mudhara'ah",
+            "kata": [{"lokasi": "4:81:14", "teks": "يَكْتُبُ", "bagian": ["يَ", "كْتُبُ"], "tandai": [0]}]
+          },
+          {
+            "teks": "Akhiran",
+            "ket": "-una, -at, ة, dan kata ganti",
+            "kata": [{"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ", "bagian": ["ٱلْكَـٰفِرُ", "ونَ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: potongan al-Falaq ayat 5",
+        "isi": "Dua kata di sini seakar.",
+        "ayat": {"lokasi": "113:5", "teks": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ"},
+        "baris": [
+          {"arti": "dan dari", "baca": "wa min", "kata": {"lokasi": "113:5:1", "teks": "وَمِن"}},
+          {"arti": "kejahatan", "baca": "syarri", "kata": {"lokasi": "113:5:2", "teks": "شَرِّ"}},
+          {"arti": "orang yang dengki", "baca": "haasidin", "kata": {"lokasi": "113:5:3", "teks": "حَاسِدٍ"}},
+          {"arti": "apabila", "baca": "idzaa", "kata": {"lokasi": "113:5:4", "teks": "إِذَا"}},
+          {"arti": "dia dengki", "baca": "hasada", "kata": {"lokasi": "113:5:5", "teks": "حَسَدَ"}}
+        ],
+        "penutup": "Kata ketiga dan kelima sama-sama ح س د. Yang satu orangnya, yang satu perbuatannya."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Akar selalu sama dengan bentuk “dia sudah”",
+            "benar": "Sering mirip, tetapi akar cuma daftar huruf, tanpa {harakat|harakat}."
+          },
+          {
+            "salah": "Semua kata dengan tiga huruf yang mirip artinya pasti sama",
+            "benar": "Artinya berdekatan, tidak selalu sama. Cek kamus kalau ragu."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari keluarganya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata yang akarnya ع ل م.",
+          "ajak": "Artinya juga tentang tahu.",
+          "ubin": [
+            {"kata": {"lokasi": "100:9:2", "teks": "يَعْلَمُ"}, "teks": "mengetahui"},
+            {"kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}, "teks": "pertolongan"},
+            {"kata": {"lokasi": "24:15:10", "teks": "عِلْمٌ"}, "teks": "ilmu"},
+            {"kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ"}, "teks": "penyayang"},
+            {"kata": {"lokasi": "59:22:8", "teks": "عَـٰلِمُ"}, "teks": "yang tahu"},
+            {"kata": {"lokasi": "50:37:8", "teks": "قَلْبٌ"}, "teks": "hati"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari huruf ع ل م yang urut.",
+          "nama": "Seakar",
+          "isi": "Benar. Setelah tambahannya dilepas, tersisa ع ل م."
+        },
+        {
+          "minta": "Mana akar dari نَصْرُ?",
+          "ajak": "Lihat hurufnya dari kanan.",
+          "ubin": [{"teks": "ن ص ر"}, {"teks": "ر ح م"}, {"teks": "ع ل م"}, {"teks": "س ج د"}],
+          "benar": [0],
+          "salah": "Belum. Cocokkan satu per satu dengan hurufnya.",
+          "nama": "Akarnya",
+          "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"},
+          "isi": "Benar. Tiga huruf itu juga ada pada يَنصُرُ, menolong."
+        },
+        {
+          "minta": "مَكْتُوب, tertulis. Huruf mana yang bukan akar?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "mim dan wawu"}, {"teks": "kaf dan ta'"}, {"teks": "ta' dan ba'"}],
+          "benar": [0],
+          "salah": "Belum. Huruf itu juga ada di kata “dia menulis”.",
+          "nama": "Mim dan wawu",
+          "kata": {"lokasi": "2:187:28", "teks": "كَتَبَ"},
+          "isi": "Benar. Yang selalu ada adalah ك ت ب."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Cari huruf yang sama",
+      "isi": "Ketiga kata ini punya huruf ع م ل dengan urutan yang sama. Artinya juga berdekatan, yaitu berbuat. Tiga huruf itulah akarnya.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "berbuat",
+            "kata": {"lokasi": "99:7:2", "teks": "يَعْمَلْ", "bagian": ["يَ", "عْمَلْ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "amal mereka",
+            "kata": {"lokasi": "99:6:6", "teks": "أَعْمَـٰلَهُمْ", "bagian": ["أَ", "عْمَـٰلَ", "هُمْ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "dan mengerjakan",
+            "kata": {"lokasi": "103:3:4", "teks": "وَعَمِلُوا۟", "bagian": ["وَ", "عَمِلُ", "وا۟"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Huruf lain cuma tambahan",
+      "isi": "Mim di depan dan wawu di tengah bukan huruf akar. Buktinya, keduanya tidak ada di kata kemurkaan. Jadi akarnya غ ض ب.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "yang dimurkai",
+            "kata": {"lokasi": "1:7:6", "teks": "ٱلْمَغْضُوبِ", "dari": ["maghdhub"]}
+          },
+          {"label": "kemurkaan", "kata": {"lokasi": "42:16:15", "teks": "غَضَبٌ", "dari": []}}
+        ]
+      }
+    },
+    {
+      "judul": "Tidak semua kata punya akar",
+      "isi": "Huruf, kata ganti, kata tunjuk, dan kata “yang” tidak dicari akarnya. Cukup dihafal.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "kata ganti: dia", "kata": {"lokasi": "112:1:2", "teks": "هُوَ", "dari": []}},
+          {"label": "kata “yang”", "kata": {"lokasi": "107:1:2", "teks": "ٱلَّذِى", "dari": []}},
+          {"label": "huruf: dari", "kata": {"lokasi": "96:2:3", "teks": "مِنْ", "dari": []}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang akarnya ع ب د?",
+    "syarat": "akar=abd",
+    "benar": "Kata {kunci} akarnya ع ب د.",
+    "salah": "Kata {pilihan} akarnya bukan ع ب د.",
+    "lulus": "Kamu bisa menemukan kata yang seakar. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "1:5:2", "teks": "نَعْبُدُ"},
+          {"lokasi": "1:7:3", "teks": "أَنْعَمْتَ", "alasan": "Akarnya ن ع م."},
+          {"lokasi": "95:7:3", "teks": "بَعْدُ", "alasan": "Hurufnya sama, tetapi urutannya ب ع د."},
+          {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ", "alasan": "Kata “yang” tidak dicari akarnya."}
+        ],
+        "jawab": 0,
+        "alasan": "Nun di depannya huruf mudhara'ah."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "100:9:2", "teks": "يَعْلَمُ", "alasan": "Akarnya ع ل م."},
+          {"lokasi": "104:2:4", "teks": "وَعَدَّدَهُۥ", "alasan": "Akarnya ع د د."},
+          {"lokasi": "109:3:3", "teks": "عَـٰبِدُونَ"},
+          {"lokasi": "99:7:2", "teks": "يَعْمَلْ", "alasan": "Akarnya ع م ل."}
+        ],
+        "jawab": 2,
+        "alasan": "Alif dan akhiran -uuna cuma tambahan."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "96:19:4", "teks": "وَٱسْجُدْ", "alasan": "Akarnya س ج د."},
+          {"lokasi": "71:3:2", "teks": "ٱعْبُدُوا۟"},
+          {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ", "alasan": "Akarnya ك ف ر."},
+          {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ", "alasan": "Akarnya د خ ل."}
+        ],
+        "jawab": 1,
+        "alasan": "Hamzah di depan dan akhirannya cuma tambahan."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "112:1:2", "teks": "هُوَ", "alasan": "Kata ganti tidak dicari akarnya."},
+          {"lokasi": "110:3:2", "teks": "بِحَمْدِ", "alasan": "Akarnya ح م د."},
+          {"lokasi": "1:2:4", "teks": "ٱلْعَـٰلَمِينَ", "alasan": "Akarnya ع ل م."},
+          {"lokasi": "89:29:3", "teks": "عِبَـٰدِى"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya hamba-hamba-Ku. Ya' di akhir berarti -Ku."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "80:1:1", "teks": "عَبَسَ", "alasan": "Akarnya ع ب س."},
+          {"lokasi": "109:4:5", "teks": "عَبَدتُّمْ"},
+          {"lokasi": "113:5:5", "teks": "حَسَدَ", "alasan": "Akarnya ح س د."},
+          {"lokasi": "2:2:2", "teks": "ٱلْكِتَـٰبُ", "alasan": "Akarnya ك ت ب."}
+        ],
+        "jawab": 1,
+        "alasan": "Akhiran -tum cuma tambahan, artinya kalian."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Tiga huruf yang selalu ada",
+    "baris": [
+      {"kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "dari": []}, "teks": "Kami menyembah: ع ب د"},
+      {"kata": {"lokasi": "100:9:2", "teks": "يَعْلَمُ", "dari": []}, "teks": "Mengetahui: ع ل م"},
+      {"kata": {"lokasi": "110:1:3", "teks": "نَصْرُ", "dari": ["nashr"]}, "teks": "Pertolongan: ن ص ر"}
+    ],
+    "isi": "Lepas tempelan dan huruf tambahannya, lalu bandingkan dengan kerabatnya. Huruf yang selalu ada adalah akarnya.",
+    "selain": {"kata": {"lokasi": "95:7:3", "teks": "بَعْدُ"}, "teks": "Tidak seakar dengan hamba: urutannya ب ع د."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["nashr", "hasada", "masjid", "abd", "maghdhub"],
+          "kata": ["masjid", "maghdhub", "nashr", "abd", "hasada"],
+          "ingat": {
+            "nashr": "Akarnya ن ص ر. Ada di an-Nashr ayat 1.",
+            "hasada": "Akarnya ح س د. Ingat kata hasad.",
+            "masjid": "Akarnya س ج د, seakar dengan sujud. Mimnya tambahan.",
+            "abd": "Akarnya ع ب د, seakar dengan menyembah.",
+            "maghdhub": "Akarnya غ ض ب. Ada di al-Fatihah ayat 7."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "akar",
+      "judul": "Temukan tiga huruf akarnya",
+      "petunjuk": "Mulai dari kanan. Sisanya huruf tambahan.",
+      "penjelasan": "Akarnya {akar}. Kata seakar muncul {seakar} kali di al-Quran. Huruf lainnya tambahan.",
+      "soal": [
+        {
+          "id": "akar-1",
+          "kata": {"lokasi": "113:5:3", "teks": "حَاسِدٍ"},
+          "huruf": ["ح", "ا", "س", "د"],
+          "akar": "ح س د",
+          "seakar": 5
+        },
+        {
+          "id": "akar-2",
+          "kata": {"lokasi": "72:18:2", "teks": "ٱلْمَسَـٰجِدَ"},
+          "huruf": ["ا", "ل", "م", "س", "ج", "د"],
+          "akar": "س ج د",
+          "seakar": 92
+        },
+        {
+          "id": "akar-3",
+          "kata": {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ"},
+          "huruf": ["ي", "د", "خ", "ل", "و", "ن"],
+          "akar": "د خ ل",
+          "seakar": 126
+        },
+        {
+          "id": "akar-4",
+          "kata": {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ"},
+          "huruf": ["ا", "ل", "ك", "ف", "ر", "و", "ن"],
+          "akar": "ك ف ر",
+          "seakar": 525
+        },
+        {
+          "id": "akar-5",
+          "kata": {"lokasi": "1:7:6", "teks": "ٱلْمَغْضُوبِ"},
+          "huruf": ["ا", "ل", "م", "غ", "ض", "و", "ب"],
+          "akar": "غ ض ب",
+          "seakar": 24
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "110:1", "kata": ["إِذَا", "جَآءَ", "نَصْرُ", "ٱللَّهِ", "وَٱلْفَتْحُ"]},
+        {"lokasi": "113:5", "kata": ["وَمِن", "شَرِّ", "حَاسِدٍ", "إِذَا", "حَسَدَ"]},
+        {"lokasi": "53:10", "kata": ["فَأَوْحَىٰٓ", "إِلَىٰ", "عَبْدِهِۦ", "مَآ", "أَوْحَىٰ"]},
+        {"lokasi": "1:7:5-7", "kata": ["غَيْرِ", "ٱلْمَغْضُوبِ", "عَلَيْهِمْ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "110:1:3",
+          "pilihan": ["fath", "nashr", "din", "hijarah"],
+          "jawab": 1,
+          "alasan": "Akarnya ن ص ر. Kata sesudahnya menjelaskan dari siapa."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "113:5:5",
+          "pilihan": [
+            {"teks": "ia masuk", "dari": ["dakhala"]},
+            {"teks": "ia datang", "dari": ["jaa"]},
+            {"teks": "ia dengki", "dari": ["hasada"], "kutipan": "ia dengki"},
+            {"teks": "ia mengetahui", "dari": ["alima"]}
+          ],
+          "jawab": 2,
+          "alasan": "Akarnya ح س د, sama dengan kata ketiga di ayat ini."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "53:10:3",
+          "pilihan": [
+            {"teks": "hamba-Nya", "dari": ["abd"], "kutipan": "hamba-Nya"},
+            {"teks": "rumah-Nya", "dari": ["bayt"]},
+            {"teks": "kitab-Nya", "dari": ["kitab"]},
+            {"teks": "agama-Nya", "dari": ["din"]}
+          ],
+          "jawab": 0,
+          "alasan": "Akarnya ع ب د, dan akhirannya berarti -Nya."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "1:7:6",
+          "pilihan": ["muminun", "rahim", "kafirun", "maghdhub"],
+          "jawab": 3,
+          "alasan": "Akarnya غ ض ب. Mim dan wawunya tambahan."
+        }
+      ]
+    }
+  ]
+}

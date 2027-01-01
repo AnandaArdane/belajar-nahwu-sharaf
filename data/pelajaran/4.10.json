@@ -1,0 +1,499 @@
+{
+  "format": 1,
+  "id": "4.10",
+  "judul": "Akar dengan huruf 'illat",
+  "gambaran": "Wawu dan ya' di akar sering berubah atau hilang. Cari kerabat katanya untuk menemukan huruf aslinya.",
+  "poin": ["Huruf yang berubah menjadi alif", "Huruf yang hilang", "Cara menemukannya lagi"],
+  "warna": "netral",
+  "kata": {"lokasi": "2:30:2", "teks": "قَالَ", "bagian": ["قَ", "ا", "لَ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Huruf 'illat",
+          "kata": {"lokasi": "2:30:2", "teks": "قَالَ", "bagian": ["قَ", "ا", "لَ"], "tandai": [1]},
+          "arti": "Huruf و dan ي di akar, yang suka berubah atau hilang.",
+          "isi": "Akar kata ini ق و ل. Wawunya berubah menjadi alif."
+        }
+      ],
+      "catatan": "Karena banyak kata sering, seperti berkata dan ada, akarnya punya huruf ini. Kamu tidak akan bingung lagi mencarinya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Tiga hal yang bisa terjadi",
+          "baris": [
+            {
+              "teks": "Berubah menjadi alif",
+              "ket": "Berkata, dari ق و ل",
+              "kata": {"lokasi": "2:30:2", "teks": "قَالَ", "bagian": ["قَ", "ا", "لَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Muncul lagi di kerabatnya",
+              "ket": "Mengatakan, dari ق و ل",
+              "kata": {"lokasi": "2:8:4", "teks": "يَقُولُ", "bagian": ["يَقُ", "و", "لُ"], "tandai": [1]}
+            },
+            {
+              "teks": "Kadang hilang",
+              "ket": "Tunjukilah kami, dari ه د ي",
+              "kata": {"lokasi": "1:6:1", "teks": "ٱهْدِنَا"}
+            }
+          ]
+        }
+      ],
+      "awas": "alif di tengah kata kerja tiga huruf hampir selalu dari wawu atau ya'. Jangan ditulis alif saat menyebut akarnya."
+    },
+    "dalam": {
+      "judul": "Kenapa disebut 'illat?",
+      "isi": "'Illat artinya sakit. Huruf ini “lemah”, jadi mudah berubah.",
+      "baris": [
+        {
+          "teks": "Di depan",
+          "ket": "Beranak, dari و ل د. Wawunya hilang",
+          "kata": {"lokasi": "112:3:2", "teks": "يَلِدْ"}
+        },
+        {
+          "teks": "Di tengah",
+          "ket": "Adalah, dari ك و ن. Jadi alif",
+          "kata": {"lokasi": "110:3:6", "teks": "كَانَ", "bagian": ["كَ", "ا", "نَ"], "tandai": [1]}
+        },
+        {"teks": "Di belakang", "ket": "Petunjuk, dari ه د ي", "kata": {"lokasi": "2:2:6", "teks": "هُدًى"}},
+        {"teks": "Aturan berubahnya", "ket": "Dibahas di Tahap 9"}
+      ],
+      "rujukan": "Syadza al-'Arf, bab fi'il shahih dan mu'tal"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Di setiap kelas ada anak yang sering izin sakit. Di bahasa Arab, huruf yang “sering sakit” adalah wawu dan ya'. Kadang berubah jadi alif, kadang tidak masuk sama sekali.",
+          "Kalau akar yang kamu cari cuma ketemu dua huruf, curigai dua huruf ini."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa yang terjadi pada huruf lemah?",
+        "isi": [
+          "Wawu dan ya' disebut {hurufillat|huruf 'illat}, atau huruf lemah. Kalau salah satunya ada di akar, hurufnya sering tidak tampil apa adanya.",
+          "Ada dua hal yang bisa terjadi. Huruf itu berubah menjadi alif, atau huruf itu hilang. Karena itu akarnya kadang cuma terlihat dua huruf."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Sakitnya di mana?",
+        "isi": "Judul ungu menyebut akarnya dan tempat huruf lemahnya. Di bawahnya, lihat huruf itu masih ada, berubah, atau hilang.",
+        "grup": [
+          {
+            "nama": "Di depan: و ج د",
+            "baris": [
+              {
+                "nama": "Mendapati",
+                "arti": "Wawunya sehat",
+                "kata": {"lokasi": "3:37:15", "teks": "وَجَدَ", "bagian": ["وَ", "جَدَ"], "tandai": [0]},
+                "baca": "wajada"
+              },
+              {
+                "nama": "Sedang mendapati",
+                "arti": "Wawunya hilang",
+                "kata": {"bentuk": "يَجِدُ"},
+                "baca": "yajidu"
+              }
+            ]
+          },
+          {
+            "nama": "Di tengah: ق و ل",
+            "baris": [
+              {
+                "nama": "Berkata",
+                "arti": "Wawunya jadi alif",
+                "kata": {"lokasi": "2:30:2", "teks": "قَالَ", "bagian": ["قَ", "ا", "لَ"], "tandai": [1]},
+                "baca": "qaala"
+              },
+              {
+                "nama": "Sedang berkata",
+                "arti": "Wawunya muncul lagi",
+                "kata": {"lokasi": "2:8:4", "teks": "يَقُولُ", "bagian": ["يَقُ", "و", "لُ"], "tandai": [1]},
+                "baca": "yaquulu"
+              },
+              {
+                "nama": "Katakanlah",
+                "arti": "Wawunya hilang",
+                "kata": {"lokasi": "2:80:8", "teks": "قُلْ"},
+                "baca": "qul"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Sakitnya di mana?",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Di belakang: ه د ي",
+            "baris": [
+              {
+                "nama": "Memberi petunjuk",
+                "arti": "Ya' dibaca aa",
+                "kata": {"lokasi": "2:143:34", "teks": "هَدَى", "bagian": ["هَدَ", "ى"], "tandai": [1]},
+                "baca": "hadaa"
+              },
+              {
+                "nama": "Sedang memberi petunjuk",
+                "arti": "Ya' muncul lagi",
+                "kata": {"bentuk": "يَهْدِي", "bagian": ["يَهْدِ", "ي"], "tandai": [1]},
+                "baca": "yahdii"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara menemukan huruf yang hilang",
+        "isi": "Cari kerabatnya.",
+        "baris": [
+          {
+            "teks": "Kamu cuma menemukan dua huruf",
+            "ket": "Qaf dan lam",
+            "kata": [{"lokasi": "112:1:1", "teks": "قُلْ"}]
+          },
+          {
+            "teks": "Cari bentuk lain dari kata itu",
+            "ket": "Yaquulu",
+            "kata": [{"lokasi": "2:8:4", "teks": "يَقُولُ"}]
+          },
+          {
+            "teks": "Huruf yang muncul di sana adalah jawabannya",
+            "ket": "Wawu. Jadi ق و ل",
+            "kata": [{"lokasi": "2:8:4", "teks": "يَقُولُ", "bagian": ["يَقُ", "و", "لُ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: adh-Dhuha ayat 6",
+        "isi": "Dua {fiil|fi'il} di sini akarnya punya huruf lemah.",
+        "ayat": {"lokasi": "93:6", "teks": "أَلَمْ يَجِدْكَ يَتِيمًا فَـَٔاوَىٰ"},
+        "baris": [
+          {"arti": "bukankah", "baca": "alam", "kata": {"lokasi": "93:6:1", "teks": "أَلَمْ"}},
+          {
+            "arti": "Dia mendapatimu. Akarnya و ج د",
+            "baca": "yajidka",
+            "kata": {"lokasi": "93:6:2", "teks": "يَجِدْكَ"}
+          },
+          {"arti": "sebagai yatim", "baca": "yatiiman", "kata": {"lokasi": "93:6:3", "teks": "يَتِيمًا"}},
+          {
+            "arti": "lalu Dia melindungi. Akarnya أ و ي",
+            "baca": "fa-aawaa",
+            "kata": {"lokasi": "93:6:4", "teks": "فَـَٔاوَىٰ"}
+          }
+        ],
+        "penutup": "Di kata kedua, wawu di depan hilang. Bandingkan dengan وَوَجَدَكَ, yang wawunya masih ada."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Alif bisa jadi huruf akar",
+            "benar": "Alif juga disebut {hurufillat|huruf 'illat}, tetapi di {fiil|fi'il} tiga huruf alif berasal dari wawu atau ya'."
+          },
+          {
+            "salah": "Hamzah termasuk {hurufillat|huruf 'illat}",
+            "benar": "Bukan. Hamzah punya aturannya sendiri, di Tahap 9."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari yang lemah",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata yang akarnya ada huruf 'illat.",
+          "ajak": "Ingat kata yang punya alif di tengah.",
+          "ubin": [
+            {"kata": {"lokasi": "2:30:2", "teks": "قَالَ"}, "teks": "berkata"},
+            {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}, "teks": "menciptakan"},
+            {"kata": {"lokasi": "2:75:6", "teks": "كَانَ"}, "teks": "adalah"},
+            {"kata": {"lokasi": "100:9:2", "teks": "يَعْلَمُ"}, "teks": "mengetahui"},
+            {"kata": {"lokasi": "112:3:2", "teks": "يَلِدْ"}, "teks": "beranak"},
+            {"kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}, "teks": "pertolongan"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Akar kata itu tidak punya wawu atau ya'.",
+          "nama": "Huruf 'illat",
+          "isi": "Benar. Di akarnya ada wawu, yang berubah atau hilang."
+        },
+        {
+          "minta": "Kata قَالَ akarnya apa?",
+          "ajak": "Alif bukan huruf akarnya.",
+          "ubin": [{"teks": "ق و ل"}, {"teks": "ق ا ل"}, {"teks": "ق ل ب"}, {"teks": "و ق ل"}],
+          "benar": [0],
+          "salah": "Belum. Ingat bentuk “sedang berkata”.",
+          "nama": "Akarnya",
+          "kata": {"lokasi": "2:8:4", "teks": "يَقُولُ"},
+          "isi": "Benar. Wawunya muncul lagi di يَقُولُ."
+        },
+        {
+          "minta": "يَجِدُ artinya dia mendapati. Huruf akar apa yang hilang?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "wawu"}, {"teks": "ya'"}, {"teks": "alif"}],
+          "benar": [0],
+          "salah": "Belum. Lihat bentuk “sudah”-nya.",
+          "nama": "Wawu",
+          "kata": {"lokasi": "3:37:15", "teks": "وَجَدَ", "bagian": ["وَ", "جَدَ"], "tandai": [0]},
+          "isi": "Benar. Bentuk “sudah”-nya masih punya wawu."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Wawu berubah menjadi alif",
+      "isi": "Akar kedua kata ini ق و ل. Di kata pertama, wawunya menjadi alif. Di kata kedua, wawunya muncul lagi.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "berkata",
+            "kata": {"lokasi": "2:30:2", "teks": "قَالَ", "bagian": ["قَ", "ا", "لَ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "mengatakan",
+            "kata": {"lokasi": "2:8:4", "teks": "يَقُولُ", "bagian": ["يَقُ", "و", "لُ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Wawu hilang dari tulisannya",
+      "isi": "Akar kedua kata ini و ج د. Di kata pertama wawunya tampak. Di kata kedua wawunya hilang, jadi tinggal dua huruf.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "mendapati",
+            "kata": {"lokasi": "28:23:5", "teks": "وَجَدَ", "bagian": ["وَ", "جَدَ"], "tandai": [0], "dari": []}
+          },
+          {"label": "mendapatimu", "kata": {"lokasi": "93:6:2", "teks": "يَجِدْكَ", "dari": []}}
+        ]
+      }
+    },
+    {
+      "judul": "Ya' juga begitu",
+      "isi": "Akar ketiganya ه د ي. Di kata pertama ya'-nya dibaca aa, di dua kata lain tidak dibaca ya' lagi atau hilang. Artinya tetap tentang petunjuk.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "lalu memberi petunjuk",
+            "kata": {"lokasi": "93:7:3", "teks": "فَهَدَىٰ", "bagian": ["فَهَدَ", "ىٰ"], "tandai": [1], "dari": []}
+          },
+          {"label": "petunjuk", "kata": {"lokasi": "2:2:6", "teks": "هُدًى", "dari": ["huda"]}},
+          {"label": "tunjukilah kami", "kata": {"lokasi": "1:6:1", "teks": "ٱهْدِنَا", "dari": ["ihdi"]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana berakar huruf 'illat?",
+    "syarat": "akar=illat",
+    "benar": "Kata {kunci} punya huruf 'illat di akarnya.",
+    "salah": "Kata {pilihan} tidak punya huruf 'illat di akarnya.",
+    "lulus": "Kamu bisa mengenali akar dengan huruf 'illat. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "2:30:2", "teks": "قَالَ"},
+          {"lokasi": "96:2:1", "teks": "خَلَقَ", "alasan": "Akarnya خ ل ق."},
+          {"lokasi": "100:9:2", "teks": "يَعْلَمُ", "alasan": "Akarnya ع ل م. Ya' di depannya tambahan."},
+          {"lokasi": "110:1:3", "teks": "نَصْرُ", "alasan": "Akarnya ن ص ر."}
+        ],
+        "jawab": 0,
+        "alasan": "Akarnya ق و ل. Wawunya menjadi alif."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ", "alasan": "Akarnya ك ف ر. Wawunya tambahan."},
+          {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ", "alasan": "Akarnya ر ح م. Ya'-nya tambahan."},
+          {"lokasi": "112:3:2", "teks": "يَلِدْ"},
+          {"lokasi": "2:2:2", "teks": "ٱلْكِتَـٰبُ", "alasan": "Akarnya ك ت ب."}
+        ],
+        "jawab": 2,
+        "alasan": "Akarnya و ل د. Wawunya hilang."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "59:22:8", "teks": "عَـٰلِمُ", "alasan": "Akarnya ع ل م. Alifnya tambahan."},
+          {"lokasi": "110:3:6", "teks": "كَانَ"},
+          {"lokasi": "113:5:3", "teks": "حَاسِدٍ", "alasan": "Akarnya ح س د. Alifnya tambahan."},
+          {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ", "alasan": "Akarnya د خ ل. Wawunya tambahan."}
+        ],
+        "jawab": 1,
+        "alasan": "Akarnya ك و ن. Wawunya menjadi alif."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "96:19:4", "teks": "وَٱسْجُدْ", "alasan": "Akarnya س ج د. Wawunya berarti dan."},
+          {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "alasan": "Akarnya ع ب د."},
+          {"lokasi": "1:7:6", "teks": "ٱلْمَغْضُوبِ", "alasan": "Akarnya غ ض ب. Wawunya tambahan."},
+          {"lokasi": "1:6:1", "teks": "ٱهْدِنَا"}
+        ],
+        "jawab": 3,
+        "alasan": "Akarnya ه د ي. Ya'-nya hilang."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "99:7:2", "teks": "يَعْمَلْ", "alasan": "Akarnya ع م ل. Ya' di depannya tambahan."},
+          {"lokasi": "2:2:6", "teks": "هُدًى"},
+          {"lokasi": "109:3:3", "teks": "عَـٰبِدُونَ", "alasan": "Akarnya ع ب د. Wawunya tambahan."},
+          {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ", "alasan": "Akarnya ف ت ح. Wawunya berarti dan."}
+        ],
+        "jawab": 1,
+        "alasan": "Akarnya ه د ي."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Wawu dan ya' yang berubah",
+    "baris": [
+      {
+        "kata": {"lokasi": "2:30:2", "teks": "قَالَ", "bagian": ["قَ", "ا", "لَ"], "tandai": [1], "dari": []},
+        "teks": "Jadi alif: ق و ل"
+      },
+      {"kata": {"lokasi": "93:6:2", "teks": "يَجِدْكَ", "dari": []}, "teks": "Wawunya hilang: و ج د"},
+      {"kata": {"lokasi": "1:6:1", "teks": "ٱهْدِنَا", "dari": ["ihdi"]}, "teks": "Ya'-nya hilang: ه د ي"}
+    ],
+    "isi": "Kalau akarnya cuma tampak dua huruf, cari bentuk lain dari kata itu. Huruf yang muncul di sana adalah huruf akarnya.",
+    "selain": {
+      "kata": {"lokasi": "100:9:2", "teks": "يَعْلَمُ", "bagian": ["يَ", "عْلَمُ"], "tandai": [0]},
+      "teks": "Ya' di sini huruf mudhara'ah, bukan akar."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["kana", "ihdi", "huda", "ghawa", "wadhaa"],
+          "kata": ["huda", "wadhaa", "kana", "ghawa", "ihdi"],
+          "ingat": {
+            "kana": "Akarnya ك و ن. Ada di an-Nashr ayat 3.",
+            "ihdi": "Akarnya ه د ي. Ada di al-Fatihah ayat 6.",
+            "huda": "Akarnya ه د ي, seakar dengan tunjukilah.",
+            "ghawa": "Akarnya غ و ي. Ada di an-Najm ayat 2.",
+            "wadhaa": "Akarnya و ض ع. Wawunya tampak di depan."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru fi'il yang akarnya ber-'illat",
+      "syarat": ["fiil=illat"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "55:7", "kata": ["وَٱلسَّمَآءَ", "رَفَعَهَا", "وَوَضَعَ", "ٱلْمِيزَانَ"]}],
+          "petunjuk": "Ketuk fi'il yang akarnya punya huruf 'illat. Ada satu.",
+          "jawab": ["55:7:3"],
+          "umpan": {
+            "55:7:1": "Kata ini berarti dan langit. Itu isim, diawali ال.",
+            "55:7:2": "Kata ini berarti meninggikannya. Akarnya ر ف ع, tidak ada huruf 'illatnya.",
+            "55:7:3": "Benar, akarnya و ض ع. Wawu yang pertama berarti dan.",
+            "55:7:4": "Kata ini berarti neraca. Itu isim, diawali ال."
+          },
+          "alasan": "Dua-duanya fi'il. Yang satu berakar ر ف ع, yang satu و ض ع.",
+          "arti": {"ayat": "55:7", "teks": "Dan Allah telah meninggikan langit dan Dia meletakkan neraca (keadilan)."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "56:24", "kata": ["جَزَآءًۢ", "بِمَا", "كَانُوا۟", "يَعْمَلُونَ"]}],
+          "petunjuk": "Ketuk fi'il yang akarnya punya huruf 'illat. Ada satu.",
+          "jawab": ["56:24:3"],
+          "umpan": {
+            "56:24:1": "Kata ini berarti balasan. Itu isim, karena bertanwin.",
+            "56:24:2": "Kata ini berarti atas apa yang. Itu bukan fi'il.",
+            "56:24:3": "Benar, akarnya ك و ن. Wawunya menjadi alif.",
+            "56:24:4": "Kata ini berarti mereka kerjakan. Akarnya ع م ل. Ya' dan wawunya tambahan."
+          },
+          "alasan": "Yang dilihat huruf akarnya, bukan ya' dan wawu tambahan.",
+          "arti": {"ayat": "56:24", "teks": "Sebagai balasan bagi apa yang telah mereka kerjakan."}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "53:2", "kata": ["مَا", "ضَلَّ", "صَاحِبُكُمْ", "وَمَا", "غَوَىٰ"]}],
+          "petunjuk": "Ketuk fi'il yang akarnya punya huruf 'illat. Ada satu.",
+          "jawab": ["53:2:5"],
+          "umpan": {
+            "53:2:1": "Kata ini berarti tidak. Itu huruf.",
+            "53:2:2": "Kata ini berarti sesat. Akarnya ض ل ل, tidak ada huruf 'illatnya.",
+            "53:2:3": "Kata ini berarti kawanmu. Itu isim.",
+            "53:2:4": "Kata ini berarti dan tidak. Itu huruf.",
+            "53:2:5": "Benar, akarnya غ و ي. Ya'-nya dibaca aa."
+          },
+          "alasan": "Akar fi'il pertama ض ل ل, akar fi'il kedua غ و ي.",
+          "arti": {"ayat": "53:2", "teks": "kawanmu (Muhammad) tidak sesat dan tidak pula keliru,"}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "110:3:5-7", "kata": ["إِنَّهُۥ", "كَانَ", "تَوَّابًۢا"]},
+        {"lokasi": "1:6", "kata": ["ٱهْدِنَا", "ٱلصِّرَٰطَ", "ٱلْمُسْتَقِيمَ"]},
+        {"lokasi": "53:2", "kata": ["مَا", "ضَلَّ", "صَاحِبُكُمْ", "وَمَا", "غَوَىٰ"]},
+        {"lokasi": "2:2:6-7", "kata": ["هُدًى", "لِّلْمُتَّقِينَ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "110:3:6",
+          "pilihan": ["jaala", "kana", "qala", "wajada"],
+          "jawab": 1,
+          "alasan": "Akarnya ك و ن. Wawunya menjadi alif."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "1:6:1",
+          "pilihan": [
+            {"teks": "dan kami masuk", "dari": ["wa", "dakhala"]},
+            {"teks": "kami menyembah", "dari": ["nabudu"]},
+            {"teks": "tunjukilah kami", "dari": ["ihdi"], "kutipan": "Tunjukilah kami"},
+            {"teks": "bagi kami", "dari": ["li"]}
+          ],
+          "jawab": 2,
+          "alasan": "Akarnya ه د ي. Huruf ya'-nya hilang."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "53:2:5",
+          "pilihan": ["ghawa", "dakhala", "hasada", "akala"],
+          "jawab": 0,
+          "alasan": "Akarnya غ و ي. Ya'-nya dibaca aa."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "2:2:6",
+          "pilihan": ["fitnah", "ilm", "nashr", "huda"],
+          "jawab": 3,
+          "alasan": "Akarnya ه د ي, seakar dengan “tunjukilah”."
+        }
+      ]
+    }
+  ]
+}
