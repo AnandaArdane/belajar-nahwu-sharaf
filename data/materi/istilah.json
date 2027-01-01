@@ -576,6 +576,33 @@
         {"kata": {"lokasi": "95:1:2", "teks": "وَٱلزَّيْتُونِ"}, "label": "ikut “buah tin”"}
       ]
     },
+    "nashib": {
+      "nama": "Nashib",
+      "pelajaran": "7.1",
+      "arti": "Huruf yang membuat mudhari' sesudahnya menjadi nashab, misalnya yang berarti tidak akan.",
+      "contoh": [
+        {"kata": {"lokasi": "2:55:4-5", "teks": "لَن نُّؤْمِنَ"}, "label": "tidak akan"},
+        {"kata": {"lokasi": "20:33:1-2", "teks": "كَىْ نُسَبِّحَكَ"}, "label": "supaya"}
+      ]
+    },
+    "afalkhamsah": {
+      "nama": "Af'al khamsah",
+      "pelajaran": "7.2",
+      "arti": "Lima bentuk mudhari' yang tandanya huruf nun. Kalau nashab atau jazm, nunnya dibuang.",
+      "contoh": [
+        {"kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ"}, "label": "rafa', nunnya ada"},
+        {"kata": {"lokasi": "2:24:4-5", "teks": "وَلَن تَفْعَلُوا۟"}, "label": "nashab, nunnya dibuang"}
+      ]
+    },
+    "jazim": {
+      "nama": "Jazim",
+      "pelajaran": "7.3",
+      "arti": "Kata yang membuat mudhari' sesudahnya menjadi jazm, misalnya yang berarti jangan.",
+      "contoh": [
+        {"kata": {"lokasi": "112:3:1-2", "teks": "لَمْ يَلِدْ"}, "label": "tidak beranak"},
+        {"kata": {"lokasi": "93:9:3-4", "teks": "فَلَا تَقْهَرْ"}, "label": "jangan sewenang-wenang"}
+      ]
+    },
     "wazan": {"nama": "Wazan", "pelajaran": "8.1"},
     "mashdar": {"nama": "Mashdar", "pelajaran": "8.10"},
     "tamyiz": {"nama": "Tamyiz", "pelajaran": "10.4"},

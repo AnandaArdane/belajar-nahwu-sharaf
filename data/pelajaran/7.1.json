@@ -1,0 +1,505 @@
+{
+  "format": 1,
+  "id": "7.1",
+  "judul": "Mudhari' rafa' dan nashab",
+  "gambaran": "Mudhari' asalnya rafa'. Kalau di depannya ada kata seperti “tidak akan” atau “supaya”, ia menjadi nashab.",
+  "poin": ["Mudhari' asalnya rafa'", "Huruf yang membuatnya nashab", "حَتَّىٰ yang punya dua tugas"],
+  "warna": "fiil",
+  "kata": {"lokasi": "2:55:4-5", "teks": "لَن نُّؤْمِنَ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Nawashib",
+          "kata": {"lokasi": "2:55:4", "teks": "لَن"},
+          "arti": "Huruf yang membuat mudhari' menjadi nashab.",
+          "isi": "Kata ini artinya tidak akan. {mudhari|Mudhari'} sesudahnya berakhir a."
+        }
+      ],
+      "catatan": "Karena {mudhari|mudhari'} juga berganti akhir seperti {isim|isim}. Asalnya {rafa|rafa'}, lalu berubah kalau ada kata tertentu di depannya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Rafa' atau nashab?",
+          "baris": [
+            {
+              "teks": "Tanpa apa-apa: rafa'",
+              "ket": "Kami menyembah",
+              "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "bagian": ["نَعْبُ", "دُ"], "tandai": [1]}
+            },
+            {
+              "teks": "Ada nashib: nashab",
+              "ket": "Kami tidak akan beriman",
+              "kata": {"lokasi": "2:55:4-5", "teks": "لَن نُّؤْمِنَ", "bagian": ["لَن نُّؤْمِ", "نَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Supaya",
+              "ket": "Supaya kami bertasbih",
+              "kata": {"lokasi": "20:33:1-2", "teks": "كَىْ نُسَبِّحَكَ"}
+            },
+            {
+              "teks": "Lam yang berarti supaya",
+              "ket": "Agar engkau menerangkan",
+              "kata": {"lokasi": "16:44:6", "teks": "لِتُبَيِّنَ", "bagian": ["لِتُبَيِّ", "نَ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "حَتَّىٰ di depan {isim|isim} adalah {hurufjar|huruf jar}: حَتَّىٰ مَطْلَعِ. Di depan {mudhari|mudhari'}, biasanya {nashab|nashab}."
+    },
+    "dalam": {
+      "judul": "Daftar nawashib",
+      "isi": "al-Ajurrumiyyah menyebut sepuluh. Ini yang perlu kamu kenal dulu.",
+      "baris": [
+        {
+          "teks": "Bahwa, atau untuk",
+          "ket": "Allah ingin meringankan",
+          "kata": {"lokasi": "4:28:3-4", "teks": "أَن يُخَفِّفَ"}
+        },
+        {
+          "teks": "Sampai",
+          "ket": "Sampai kami melihat Allah. Tandanya tersembunyi",
+          "kata": {"lokasi": "2:55:7-8", "teks": "حَتَّىٰ نَرَى"}
+        },
+        {
+          "teks": "Lam sesudah “tidaklah”",
+          "ket": "Tidaklah Allah akan mengazab mereka",
+          "kata": {"lokasi": "8:33:4", "teks": "لِيُعَذِّبَهُمْ"}
+        },
+        {
+          "teks": "Fa' yang berarti akibatnya",
+          "ket": "Jangan berdusta, nanti Dia membinasakan kalian",
+          "kata": {"lokasi": "20:61:10", "teks": "فَيُسْحِتَكُم"}
+        },
+        {"teks": "Kalau begitu", "ket": "Jarang menashabkan di al-Quran"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab af'al"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "{mudhari|Mudhari'} itu seperti air tenang: asalnya {rafa|rafa'}, berakhir u. Kalau ada yang dilemparkan ke dalamnya, permukaannya berubah.",
+          "“Tidak akan”, “supaya”, dan “bahwa” adalah batu yang membuatnya jadi {nashab|nashab}."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kapan mudhari' berubah?",
+        "isi": [
+          "{mudhari|Mudhari'} asalnya {rafa|rafa'} dan berakhir u. Itu terjadi kalau tidak ada kata yang mengubahnya.",
+          "Kalau di depannya ada {nashib|nashib}, akhirnya menjadi a. Nashib adalah huruf yang membuat {mudhari|mudhari'} menjadi {nashab|nashab}. Artinya macam-macam, misalnya “tidak akan” atau “supaya”."
+        ],
+        "baris": [
+          {
+            "teks": "Tidak akan",
+            "ket": "Untuk yang akan datang",
+            "kata": [{"lokasi": "12:66:2", "teks": "لَنْ"}]
+          },
+          {
+            "teks": "Bahwa, atau untuk",
+            "ket": "Sering sesudah kata “ingin”",
+            "kata": [{"lokasi": "2:67:17", "teks": "أَنْ"}]
+          },
+          {"teks": "Supaya", "ket": "Ditulis menempel", "kata": [{"bentuk": "لِـ"}]}
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Makan, sebelum dan sesudah",
+        "isi": "Semua contoh memakai kata makan. Baris pertama tanpa {nashib|nashib}. Lihat huruf terakhir di baris lainnya.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Tanpa apa-apa",
+                "arti": "Dia makan. Rafa'",
+                "kata": {"lokasi": "10:24:14", "teks": "يَأْكُلُ", "bagian": ["يَأْكُ", "لُ"], "tandai": [1]},
+                "baca": "ya'kulu"
+              },
+              {
+                "nama": "Tidak akan",
+                "arti": "Dia tidak akan makan. Nashab",
+                "kata": {"bentuk": "لَنْ يَأْكُلَ", "bagian": ["لَنْ يَأْكُ", "لَ"], "tandai": [1]},
+                "baca": "lan ya'kula"
+              },
+              {
+                "nama": "Ingin",
+                "arti": "Dia ingin makan. Nashab",
+                "kata": {"bentuk": "يُرِيدُ أَنْ يَأْكُلَ", "bagian": ["يُرِيدُ أَنْ يَأْكُ", "لَ"], "tandai": [1]},
+                "baca": "yuriidu an ya'kula"
+              },
+              {
+                "nama": "Supaya",
+                "arti": "Supaya dia makan. Nashab",
+                "kata": {"bentuk": "لِيَأْكُلَ", "bagian": ["لِيَأْكُ", "لَ"], "tandai": [1]},
+                "baca": "li-ya'kula"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara menjelaskannya",
+        "isi": "Urutannya selalu begini.",
+        "baris": [
+          {
+            "teks": "Mudhari'-kah?",
+            "ket": "Ada huruf mudhara'ah",
+            "kata": [{"lokasi": "2:55:5", "teks": "نُّؤْمِنَ"}]
+          },
+          {
+            "teks": "Apa yang ada di depannya?",
+            "ket": "“Tidak akan”",
+            "kata": [{"lokasi": "2:55:4", "teks": "لَن"}]
+          },
+          {
+            "teks": "Jadi i'rabnya",
+            "ket": "Nashab, tandanya fathah",
+            "kata": [{"lokasi": "2:55:5", "teks": "نُّؤْمِنَ", "bagian": ["نُّؤْمِ", "نَ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: Taha ayat 33",
+        "isi": "Doa Nabi Musa.",
+        "ayat": {"lokasi": "20:33", "teks": "كَىْ نُسَبِّحَكَ كَثِيرًا"},
+        "baris": [
+          {"arti": "supaya", "baca": "kai", "kata": {"lokasi": "20:33:1", "teks": "كَىْ"}},
+          {
+            "arti": "kami bertasbih kepada-Mu",
+            "baca": "nusabbihaka",
+            "kata": {"lokasi": "20:33:2", "teks": "نُسَبِّحَكَ", "bagian": ["نُسَبِّ", "حَ", "كَ"], "tandai": [1]}
+          },
+          {"arti": "banyak", "baca": "katsiiran", "kata": {"lokasi": "20:33:3", "teks": "كَثِيرًا"}}
+        ],
+        "penutup": "Huruf terakhir fi'ilnya berbunyi a, karena ada “supaya”. Huruf kaf sesudahnya adalah “-Mu”."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "لِـ di depan {mudhari|mudhari'} adalah {hurufjar|huruf jar} biasa",
+            "benar": "Artinya supaya, dan {mudhari|mudhari'}-nya jadi {nashab|nashab}."
+          },
+          {
+            "salah": "{rafa|Rafa'} pada {mudhari|mudhari'} berarti pelaku",
+            "benar": "Bukan. {fiil|Fi'il} tidak pernah menjadi pelaku. {rafa|Rafa'} di sini cuma tanda bahwa tidak ada pengubahnya."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba lihat akhirnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu mudhari' yang di ayatnya nashab.",
+          "ajak": "Lihat harakat akhir fi'ilnya.",
+          "ubin": [
+            {"kata": {"lokasi": "2:55:5", "teks": "نُّؤْمِنَ"}},
+            {"kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}},
+            {"kata": {"lokasi": "20:33:2", "teks": "نُسَبِّحَكَ"}},
+            {"kata": {"lokasi": "109:2:2", "teks": "أَعْبُدُ"}},
+            {"kata": {"lokasi": "4:28:4", "teks": "يُخَفِّفَ"}},
+            {"kata": {"lokasi": "100:9:2", "teks": "يَعْلَمُ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang akhirnya berbunyi a.",
+          "nama": "Mudhari' nashab",
+          "isi": "Benar. Di ayatnya, kata di depannya membuatnya nashab."
+        },
+        {
+          "minta": "Kenapa نَعْبُدُ rafa'?",
+          "ajak": "Di depannya cuma ada kata “hanya kepada Engkau”.",
+          "ubin": [{"teks": "ada “tidak akan”"}, {"teks": "ada “supaya”"}, {"teks": "tanpa pengubah"}],
+          "benar": [2],
+          "salah": "Belum. Lihat kata di depannya. Ada “tidak akan” atau “supaya”?",
+          "nama": "Rafa'",
+          "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"},
+          "isi": "Benar. Mudhari' yang tidak didahului pengubah selalu rafa'."
+        },
+        {
+          "minta": "“Aku tidak akan menulis.” Lanjutkan لَنْ ...",
+          "ajak": "Lihat harakat huruf terakhirnya.",
+          "ubin": [
+            {"kata": {"bentuk": "أَكْتُبُ"}},
+            {"kata": {"bentuk": "أَكْتُبَ"}},
+            {"kata": {"bentuk": "كَتَبْتُ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Sesudah “tidak akan”, akhirnya berbunyi a.",
+          "nama": "Nashab",
+          "kata": {"bentuk": "أَكْتُبَ", "bagian": ["أَكْتُ", "بَ"], "tandai": [1]},
+          "isi": "Benar. Sesudah لَنْ, mudhari' berakhir a."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Asalnya rafa'",
+      "isi": "Kalau tidak ada kata yang mengubahnya, {mudhari|mudhari'} {rafa|rafa'}. Begitu ada “tidak akan” di depannya, akhirnya menjadi a.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "rafa', kami menyembah",
+            "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "bagian": ["نَعْبُ", "دُ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "nashab: tidak beriman",
+            "kata": {"lokasi": "2:55:4-5", "teks": "لَن نُّؤْمِنَ", "bagian": ["لَن نُّؤْمِ", "نَ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Hurufnya bisa terpisah, bisa menempel",
+      "isi": "Huruf seperti لَن dan كَىْ disebut {nashib|nashib}. Lam yang berarti supaya juga nashib, dan ditulis menempel di fi'ilnya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "terpisah: supaya",
+            "kata": {"lokasi": "20:33:1-2", "teks": "كَىْ نُسَبِّحَكَ", "dari": []}
+          },
+          {"label": "menempel: supaya", "kata": {"lokasi": "78:15:1", "teks": "لِّنُخْرِجَ", "dari": []}}
+        ]
+      }
+    },
+    {
+      "judul": "حَتَّىٰ punya dua tugas",
+      "isi": "Di depan {isim|isim}, حَتَّىٰ {hurufjar|huruf jar}, jadi isimnya {jar|jar}. Di depan {mudhari|mudhari'}, ia biasanya membuat {nashab|nashab}. Lihat kata sesudahnya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "jar, sampai terbit",
+            "kata": {"lokasi": "97:5:3-4", "teks": "حَتَّىٰ مَطْلَعِ", "bagian": ["حَتَّىٰ مَطْلَ", "عِ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "nashab, sampai datang",
+            "kata": {"lokasi": "15:99:3-4", "teks": "حَتَّىٰ يَأْتِيَكَ", "dari": []}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana mudhari' yang nashab?",
+    "syarat": "fiil=nashab",
+    "benar": "{kunci} nashab.",
+    "salah": "{pilihan} tidak nashab.",
+    "lulus": "Kamu sudah bisa membedakan mudhari' rafa' dan nashab. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ", "alasan": "Tidak ada yang mengubahnya, jadi rafa'."},
+          {"lokasi": "2:55:4-5", "teks": "لَن نُّؤْمِنَ"},
+          {"lokasi": "112:3:1-2", "teks": "لَمْ يَلِدْ", "alasan": "Akhirnya mati, jadi jazm."},
+          {"lokasi": "110:1:2-3", "teks": "جَآءَ نَصْرُ", "alasan": "Fi'ilnya madhi, bukan mudhari'."}
+        ],
+        "jawab": 1,
+        "alasan": "Kami tidak akan beriman. Huruf di depannya berarti tidak akan."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "109:2:1-2", "teks": "لَآ أَعْبُدُ", "alasan": "Tidak yang ini tidak mengubah, jadi rafa'."},
+          {"lokasi": "97:5:3-4", "teks": "حَتَّىٰ مَطْلَعِ", "alasan": "Sesudahnya isim, jadi jar."},
+          {"lokasi": "20:33:1-2", "teks": "كَىْ نُسَبِّحَكَ"},
+          {"lokasi": "94:1:1-2", "teks": "أَلَمْ نَشْرَحْ", "alasan": "Akhirnya mati, jadi jazm."}
+        ],
+        "jawab": 2,
+        "alasan": "Supaya kami bertasbih. Ada kata supaya di depannya."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "4:28:3-4", "teks": "أَن يُخَفِّفَ"},
+          {"lokasi": "4:28:1-2", "teks": "يُرِيدُ ٱللَّهُ", "alasan": "Di depannya tidak ada nashib, jadi rafa'."},
+          {"lokasi": "105:1:4-5", "teks": "فَعَلَ رَبُّكَ", "alasan": "Fi'ilnya madhi."},
+          {"lokasi": "100:9:1-2", "teks": "أَفَلَا يَعْلَمُ", "alasan": "Apakah dan tidak tidak mengubahnya."}
+        ],
+        "jawab": 0,
+        "alasan": "Ada huruf yang berarti bahwa atau untuk di depannya."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "99:4:2", "teks": "تُحَدِّثُ", "alasan": "Tidak ada yang mengubahnya, jadi rafa'."},
+          {"lokasi": "112:3:2", "teks": "يَلِدْ", "alasan": "Akhirnya mati, jadi jazm."},
+          {"lokasi": "91:9:2", "teks": "أَفْلَحَ", "alasan": "Madhi, bukan mudhari'."},
+          {"lokasi": "51:33:1", "teks": "لِنُرْسِلَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Lam yang berarti supaya menempel di depannya."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "75:5:2", "teks": "يُرِيدُ", "alasan": "Tidak ada yang mengubahnya, jadi rafa'."},
+          {"lokasi": "75:5:4", "teks": "لِيَفْجُرَ"},
+          {"lokasi": "105:2:2", "teks": "يَجْعَلْ", "alasan": "Akhirnya mati, jadi jazm."},
+          {"lokasi": "96:1:1", "teks": "ٱقْرَأْ", "alasan": "Amr, bukan mudhari'."}
+        ],
+        "jawab": 1,
+        "alasan": "Lam yang berarti untuk menempel di depannya. Akhirnya a."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Mudhari' rafa' dan nashab",
+    "baris": [
+      {
+        "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "bagian": ["نَعْبُ", "دُ"], "tandai": [1], "dari": []},
+        "teks": "Tanpa pengubah: rafa'"
+      },
+      {
+        "kata": {"lokasi": "2:55:4-5", "teks": "لَن نُّؤْمِنَ", "dari": []},
+        "teks": "Sesudah tidak akan: nashab"
+      },
+      {
+        "kata": {"lokasi": "20:33:1-2", "teks": "كَىْ نُسَبِّحَكَ", "dari": []},
+        "teks": "Sesudah supaya: nashab"
+      },
+      {
+        "kata": {"lokasi": "78:15:1", "teks": "لِّنُخْرِجَ", "dari": []},
+        "teks": "Sesudah lam, supaya: nashab"
+      }
+    ],
+    "isi": "Temukan {mudhari|mudhari'}, lalu lihat kata di depannya. Ada {nashib|nashib} berarti {nashab|nashab}. Tidak ada apa-apa berarti {rafa|rafa'}.",
+    "selain": {
+      "kata": {"lokasi": "97:5:3-4", "teks": "حَتَّىٰ مَطْلَعِ"},
+      "teks": "Sesudahnya isim, jadi ini huruf jar."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["kay", "yahsabu", "izham", "habb", "nusabbih"],
+          "kata": ["habb", "nusabbih", "kay", "izham", "yahsabu"],
+          "ingat": {
+            "kay": "Ada di Taha ayat 33, sebelum kata bertasbih.",
+            "yahsabu": "Ada di al-Qiyamah ayat 3, tentang manusia yang menyangka.",
+            "izham": "Ada di al-Qiyamah ayat 3, yang akan dikumpulkan lagi.",
+            "habb": "Ada di an-Naba' ayat 15, yang tumbuh karena air hujan.",
+            "nusabbih": "Ada di Taha ayat 33. Ingat kata tasbih."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru mudhari' nashab",
+      "syarat": ["fiil=nashab"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "74:15", "kata": ["ثُمَّ", "يَطْمَعُ", "أَنْ", "أَزِيدَ"]}],
+          "petunjuk": "Ketuk mudhari' yang nashab. Ada satu.",
+          "jawab": ["74:15:4"],
+          "umpan": {
+            "74:15:1": "Artinya kemudian. Itu huruf.",
+            "74:15:2": "Artinya dia ingin sekali. Rafa', karena di depannya tidak ada nashib.",
+            "74:15:3": "Artinya supaya. Itu nashibnya.",
+            "74:15:4": "Benar, artinya Aku menambahnya. Akhirnya a, karena ada nashib di depannya."
+          },
+          "alasan": "Ada dua mudhari'. Cuma yang kedua didahului nashib.",
+          "arti": {"ayat": "74:15", "teks": "kemudian dia ingin sekali supaya Aku menambahnya."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "75:3", "kata": ["أَيَحْسَبُ", "ٱلْإِنسَـٰنُ", "أَلَّن", "نَّجْمَعَ", "عِظَامَهُۥ"]}],
+          "petunjuk": "Ketuk mudhari' yang nashab. Ada satu.",
+          "jawab": ["75:3:4"],
+          "umpan": {
+            "75:3:1": "Artinya apakah mengira. Rafa', karena tidak ada nashib.",
+            "75:3:2": "Artinya manusia. Itu fa'ilnya.",
+            "75:3:3": "Artinya bahwa tidak akan. Itu nashibnya.",
+            "75:3:4": "Benar, artinya Kami mengumpulkan. Nashab, karena ada “tidak akan”.",
+            "75:3:5": "Artinya tulang belulangnya. Itu isim dan kata ganti."
+          },
+          "alasan": "Kata “tidak akan” ada di antara keduanya. Yang berubah kata sesudahnya.",
+          "arti": {
+            "ayat": "75:3",
+            "teks": "Apakah manusia mengira, bahwa Kami tidak akan mengumpulkan (kembali) tulang belulangnya?"
+          }
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "78:15", "kata": ["لِّنُخْرِجَ", "بِهِۦ", "حَبًّا", "وَنَبَاتًا"]}],
+          "petunjuk": "Ketuk mudhari' yang nashab. Ada satu.",
+          "jawab": ["78:15:1"],
+          "umpan": {
+            "78:15:1": "Benar, artinya supaya Kami tumbuhkan. Nashibnya lam yang menempel di depannya.",
+            "78:15:2": "Artinya dengannya. Itu huruf jar dan kata ganti.",
+            "78:15:3": "Artinya biji-bijian. Nashab juga, tetapi isim.",
+            "78:15:4": "Artinya dan tumbuh-tumbuhan. Itu ma'thuf."
+          },
+          "alasan": "Lam di sini berarti supaya, jadi nashib. Bukan huruf jar biasa.",
+          "arti": {"ayat": "78:15", "teks": "supaya Kami tumbuhkan dengan air itu biji-bijian dan tumbuh-tumbuhan,"}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "20:33", "kata": ["كَىْ", "نُسَبِّحَكَ", "كَثِيرًا"]},
+        {"lokasi": "75:3", "kata": ["أَيَحْسَبُ", "ٱلْإِنسَـٰنُ", "أَلَّن", "نَّجْمَعَ", "عِظَامَهُۥ"]},
+        {"lokasi": "78:15", "kata": ["لِّنُخْرِجَ", "بِهِۦ", "حَبًّا", "وَنَبَاتًا"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "20:33:1",
+          "pilihan": ["hatta", "kay", "tsumma", "min"],
+          "jawab": 1,
+          "alasan": "Ini nashib. Karena itu, fi'il sesudahnya nashab."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "20:33:2",
+          "pilihan": ["nabudu", "nastain", "numin", "nusabbih"],
+          "jawab": 3,
+          "alasan": "Mudhari' nashab. Huruf di belakangnya berarti “-Mu”."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "75:3:1",
+          "pilihan": ["yahsabu", "yalamu", "yasalu", "yaqulu"],
+          "jawab": 0,
+          "alasan": "Rafa', karena di depannya cuma kata tanya."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "75:3:5",
+          "pilihan": ["lisan", "qalb", "izham", "zhahr"],
+          "jawab": 2,
+          "alasan": "Ini yang dikumpulkan kembali. Di belakangnya ada -nya."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "78:15:3",
+          "pilihan": ["syajarah", "habb", "mara", "maa"],
+          "jawab": 1,
+          "alasan": "Ini maf'ul bih, yang ditumbuhkan."
+        }
+      ]
+    }
+  ]
+}
