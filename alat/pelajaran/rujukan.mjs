@@ -294,6 +294,35 @@ function berakhir(tanda, k, r) {
 }
 
 /**
+ * Ma'lum atau majhul, menurut label sumber yang cocok dengan harakatnya. Sumber keliru di beberapa kata: مِتُّمْ
+ * berlabel majhul, sedangkan يُعْرَضُ tidak. Yang tidak cocok dijawab null, begitu juga yang tulisannya tidak
+ * membedakan keduanya, misalnya يُلْقُونَ.
+ */
+function berbina(nilai, k, r) {
+  const fiil = inti(r.potongan.get(k.lokasi)).filter((p) => p.jenis === 'fiil');
+  if (!fiil.length) return false;
+  const [{ teks, bentuk, akar }] = fiil;
+  const waktu = /waktu=(\w+)/.exec(bentuk)?.[1];
+  const majhul = bentuk.includes('bina=majhul');
+  if (fiil.length > 1 || (waktu === 'amr' && majhul)) return null;
+  if (waktu === 'amr') return nilai === 'majhul' ? false : null;
+  const [awal, ...sisa] = teks.match(/[\u064E-\u0650]/gu) ?? [];
+  const dhammah = awal === '\u064F';
+  let cocok;
+  if (waktu === 'madhi') {
+    // قِيلَ dan سِيقَ berawal kasrah. Dengan pelaku lain, misalnya كِيدُوا۟, tulisannya juga bisa berarti amr.
+    const sepertiQila = /^\P{M}\u0650\p{M}*ي/u.test(teks) && /orang=3;jins=\w+;jumlah=satu/.test(bentuk);
+    cocok = majhul ? dhammah || sepertiQila : !(dhammah && sisa[0] === '\u0650');
+  } else if (majhul) cocok = dhammah && !sisa.slice(0, -1).includes('\u0650');
+  else {
+    // Mudhari' ma'lum hanya berawal dhammah kalau madhinya empat huruf, dan huruf sebelum akhirnya kasrah.
+    const empat = /wazan=[234](;|$)/.test(bentuk) || akar.split(' ').length === 4;
+    cocok = !dhammah || (empat && sisa.includes('\u0650'));
+  }
+  return cocok ? majhul === (nilai === 'majhul') : null;
+}
+
+/**
  * Apakah satu kata memenuhi syarat soal? true, false, atau null kalau datanya
  * tidak cukup jelas. Kata yang null tidak boleh dipakai di soal itu.
  */
@@ -313,6 +342,7 @@ export function penuhi(syarat, k, r) {
   if (syarat.startsWith('irab=')) return berirab(syarat.slice(5), k, r);
   if (syarat.startsWith('akhir=')) return berakhir(syarat.slice(6), k, r);
   if (syarat === 'isim=mabni') return isimMabni(r.potongan.get(k.lokasi));
+  if (syarat.startsWith('bina=')) return berbina(syarat.slice(5), k, r);
   const { kelas } = r;
   if (syarat === 'fiil=tanda') return bertandaFiil(k, r);
   if (syarat === 'fiil=objek') return berobjek(k, r);

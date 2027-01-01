@@ -30,7 +30,7 @@
       "kartu": { "gaya": "huruf", "kata": [{ "lokasi": "40:72:4-5", "teks": "فِى ٱلنَّارِ", "bagian": ["فِى", " ٱلنَّارِ"], "tandai": [0] }] }
     },
     {
-      "tahap": 6, "judul": "Kembar beda", "isi": "Mirip, tapi maknanya lain",
+      "jenis": "kembar", "tahap": 6, "judul": "Kembar beda", "isi": "Mirip, tapi maknanya lain",
       "kartu": { "gaya": "pasangan", "kata": [{ "lokasi": "112:3:2", "teks": "يَلِدْ" }, { "lokasi": "112:3:4", "teks": "يُولَدْ" }] }
     },
     {

@@ -19,6 +19,7 @@
 | `lib/latihan/tashrif.dart` | Jenis `tashrif`: memilih bentuk fi'il untuk satu pelaku |
 | `lib/latihan/akar.dart` | Jenis `akar`: detektif akar, memilih tiga huruf akar satu kata |
 | `lib/latihan/kenapa.dart` | Jenis `kenapa`: memilih alasan harakat akhir satu isim di ayatnya |
+| `lib/latihan/kembar.dart` | Jenis `kembar`: memilih satu dari dua kata yang mirip |
 | `lib/latihan/ketuk_tanda.dart` | Jenis `ketuk-tanda`. Tampilannya di [`KetukTanda`](latihan-ketuk.md) |
 | `lib/komponen/kerangka_soal.dart` | Judul, isi, penjelasan, dan tombol. Bergulir sendiri ke penjelasannya di layar kecil |
 | `lib/komponen/umpan_balik.dart` | Penjelasan jawaban |
@@ -91,10 +92,18 @@ Jenis yang belum terdaftar ditolak saat berkasnya dibaca.
 - `kedudukan=pelaku` dan `kedudukan=dikenai` adalah sebutan sementara di 5.3, sebelum nama fa'il dan maf'ul bih diajarkan di Tahap 6. Keduanya tidak boleh menjadi pilihan bersama nama aslinya, dan pemeriksa menolaknya.
 - Contohnya di `alat/pelajaran/uji/kenapa.json`. Isi yang sebenarnya mulai ada di [5.3](../data/pelajaran/5.3.json).
 
+## Kembar beda
+
+- Dua kata, dijawab sekali. Yang atas ungu dan yang bawah pudar, dan jawabannya boleh di mana saja. Pemeriksa menolak latihan berisi tiga soal atau lebih yang jawabannya selalu di tempat yang sama.
+- Kuncinya dari `syarat`, sekarang `bina=majhul` atau `bina=malum`. Judulnya menyebut syarat itu lewat `{syarat}`.
+- Kedua katanya harus seakar, sebentuk, dan sama tempelannya, jadi yang berbeda hanya hal yang ditanyakan. I'rabnya boleh berbeda, misalnya يَخْلُقُ dan يُخْلَقْ. Syarat lain bisa dipakai setelah yang boleh berbeda ditulis di `BEDA` di `alat/pelajaran/kembar.mjs`.
+- Kata yang label majhulnya tidak cocok dengan harakatnya ditolak, lihat `berbina` di `alat/pelajaran/rujukan.mjs`.
+- Contohnya di `alat/pelajaran/uji/kembar.json`. Isi yang sebenarnya ditulis bersama pelajaran 6.7.
+
 ## Mencobanya di ponsel
 
 ```sh
 flutter run -t test/uji_latihan.dart --dart-define=berkas=$(base64 -w0 alat/pelajaran/uji/tahap-1.json)
 ```
 
-`test/pilah_test.dart` membandingkan papan Pilah, JawabBenar, dan JawabKeliru. `test/tashrif_test.dart` membandingkan papan Tashrif dan JawabTashrif. `test/akar_test.dart` membandingkan papan Akar dan JawabAkar. `test/kenapa_test.dart` membandingkan papan Kenapa dan JawabKenapa. `test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, dan semua papan berburu di ayat. `test/pasang_arti_test.dart` membandingkan keempat papan pasangkan arti, lalu memainkan ke-40 kata Tahap 1. Isi papan lain disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.
+`test/pilah_test.dart` membandingkan papan Pilah, JawabBenar, dan JawabKeliru. `test/tashrif_test.dart` membandingkan papan Tashrif dan JawabTashrif. `test/akar_test.dart` membandingkan papan Akar dan JawabAkar. `test/kenapa_test.dart` membandingkan papan Kenapa dan JawabKenapa. `test/kembar_test.dart` membandingkan papan Kembar dan JawabKembar. `test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, dan semua papan berburu di ayat. `test/pasang_arti_test.dart` membandingkan keempat papan pasangkan arti, lalu memainkan ke-40 kata Tahap 1. Isi papan lain disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.

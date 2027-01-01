@@ -319,6 +319,43 @@ test('kenapa harakatnya begitu', () => {
   assert.deepEqual(DITANYA.kenapa(contoh.soal[0]), ['110:1:3']);
 });
 
+test('kembar beda', () => {
+  const contoh = bacaJson('alat/pelajaran/uji/kembar.json').latihan[0];
+  const kata = (lokasi) => ({ lokasi, teks: r.kata.get(lokasi).teks });
+  const periksa = (ubah = () => {}, sampai = '6.7') => {
+    const c = new Konteks(r, sampai);
+    const b = salin(contoh);
+    ubah(b.soal[0], b);
+    periksaBabak(c, b, 'kembar', LATIHAN);
+    return c.masalah.join('\n');
+  };
+  assert.equal(periksa(), '');
+  assert.match(periksa(undefined, '6.6'), /bina=majhul baru diajarkan di 6\.7/);
+  assert.match(periksa((s) => { s.jawab = 0; }), /tidak memenuhi bina=majhul[^]*juga memenuhi bina=majhul/);
+  assert.match(periksa((s) => { s.pilihan[0] = kata('96:2:1'); }), /berbeda di hal lain/);
+  assert.match(periksa((s) => { s.pilihan.push(s.pilihan[0]); }), /berisi 2/);
+  assert.match(periksa((_, b) => { b.judul = 'Mana yang benar?'; }), /harus menyebut \{syarat\}/);
+  assert.match(periksa((_, b) => { b.syarat = 'waktu=madhi'; }), /belum bisa dipakai di kembar/);
+  assert.match(periksa((_, b) => { b.soal = b.soal.filter((s) => s.jawab === 1); }), /selalu di tempat yang sama/);
+  // Kedua katanya ma'lum, tetapi sumber menandai yang kedua majhul.
+  assert.match(periksa((s) => { s.pilihan = [kata('3:157:7'), kata('23:35:4')]; }), /meragukan untuk bina=majhul/);
+  assert.deepEqual(DITANYA.kembar(contoh.soal[0]), ['112:3:4']);
+});
+
+test("ma'lum dan majhul", () => {
+  const majhul = (l) => penuhi('bina=majhul', r.kata.get(l), r);
+  const malum = (l) => penuhi('bina=malum', r.kata.get(l), r);
+  // زُلْزِلَتِ, يُولَدْ, قِيلَ, وَسِيقَ, ٱبْتُلِىَ, يُذْكَرِ
+  for (const l of ['99:1:2', '112:3:4', '77:48:2', '39:73:1', '33:11:2', '6:121:5']) assert.deepEqual([majhul(l), malum(l)], [true, false], l);
+  // خَلَقَ, يُكَذِّبُ, مُتُّمْ, يُقَٰتِلُونَ
+  for (const l of ['96:2:1', '107:1:3', '3:157:7', '4:76:3']) assert.deepEqual([majhul(l), malum(l)], [false, true], l);
+  // Label yang keliru: مِتُّمْ, فَكِيدُونِى, تُكَذِّبُوا۟, يُعْرَضُ, يُحْمَىٰ. Tulisannya tidak membedakan: يُلْقُونَ.
+  for (const l of ['23:35:4', '11:55:3', '29:18:2', '46:34:2', '9:35:2', '26:223:1']) assert.deepEqual([majhul(l), malum(l)], [null, null], l);
+  // Amr bukan majhul, dan isim bukan keduanya.
+  assert.deepEqual([majhul('96:1:1'), malum('96:1:1')], [false, null]);
+  assert.deepEqual([majhul('96:2:2'), malum('96:2:2')], [false, false]);
+});
+
 test('syarat kedudukan dan kaidahnya', () => {
   const ubah = (f) => {
     const x = { ...r, syarat: salin(r.syarat) };

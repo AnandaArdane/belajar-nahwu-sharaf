@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "id": "6.7",
+  "latihan": [
+    {
+      "jenis": "kembar",
+      "judul": "Mana yang {syarat}?",
+      "syarat": "bina=majhul",
+      "soal": [
+        {"id": "kembar-1", "pilihan": [{"lokasi": "112:3:2", "teks": "يَلِدْ"}, {"lokasi": "112:3:4", "teks": "يُولَدْ"}], "jawab": 1, "petunjuk": "Fi'il majhul tidak menyebut pelakunya.", "alasan": "{kata} majhul: huruf pertamanya berdhammah dan huruf sebelum akhirnya berfathah."},
+        {"id": "kembar-2", "pilihan": [{"lokasi": "21:37:1", "teks": "خُلِقَ"}, {"lokasi": "96:2:1", "teks": "خَلَقَ"}], "jawab": 0, "petunjuk": "Salah satunya berarti “diciptakan”.", "alasan": "{kata} majhul: huruf pertamanya berdhammah dan huruf sebelum akhirnya berkasrah."},
+        {"id": "kembar-3", "pilihan": [{"lokasi": "2:8:4", "teks": "يَقُولُ"}, {"lokasi": "21:60:5", "teks": "يُقَالُ"}], "jawab": 1, "petunjuk": "Fi'il majhul tidak menyebut pelakunya.", "alasan": "{kata} majhul. {lain} berawal fathah, jadi ma'lum."},
+        {"id": "kembar-4", "pilihan": [{"lokasi": "22:39:3", "teks": "يُقَـٰتَلُونَ"}, {"lokasi": "4:76:3", "teks": "يُقَـٰتِلُونَ"}], "jawab": 0, "petunjuk": "Keduanya berawal dhammah. Lihat huruf sebelum akhirnya.", "alasan": "Huruf ت di {kata} berfathah, jadi majhul. Di {lain} ia berkasrah, jadi ma'lum."},
+        {"id": "kembar-5", "pilihan": [{"lokasi": "13:16:33", "teks": "خَلَقُوا۟"}, {"lokasi": "52:35:2", "teks": "خُلِقُوا۟"}], "jawab": 1, "petunjuk": "Fi'il majhul tidak menyebut pelakunya.", "alasan": "{kata} majhul, karena huruf pertamanya berdhammah. {lain} ma'lum."}
+      ]
+    }
+  ]
+}

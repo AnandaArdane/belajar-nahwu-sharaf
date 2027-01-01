@@ -63,6 +63,8 @@
     "kedudukan=dikenai": {"nama": "Yang dikenai perbuatan", "sebutan": "yang dikenai perbuatan", "pelajaran": "5.3", "berarti": "isim", "kedudukan": "maful-bih"},
     "kedudukan=majrur": {"nama": "Setelah huruf jar", "sebutan": "setelah huruf jar", "pelajaran": "5.3", "berarti": "isim", "kedudukan": "majrur", "kaidah": {"teks": "مخفوض بالحرف", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/30"}},
     "kedudukan=mudhaf-ilaih": {"nama": "Mudhaf ilaih", "sebutan": "mudhaf ilaih", "pelajaran": "5.6", "berarti": "isim", "kedudukan": "mudhaf-ilaih", "kaidah": {"teks": "مخفوض بالإضافة", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/30"}},
+    "bina=malum": {"nama": "Ma'lum", "sebutan": "ma'lum", "pelajaran": "6.7", "berarti": "fiil"},
+    "bina=majhul": {"nama": "Majhul", "sebutan": "majhul", "pelajaran": "6.7", "berarti": "fiil"},
     "kedudukan=mubtada": {"nama": "Mubtada", "sebutan": "mubtada", "pelajaran": "6.2", "berarti": "isim", "kedudukan": "mubtada", "kaidah": {"teks": "المبتدأ هو الاسم المرفوع العاري عن العوامل اللفظية", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/11"}},
     "kedudukan=khabar": {"nama": "Khabar", "sebutan": "khabar", "pelajaran": "6.2", "berarti": "isim", "kedudukan": "khabar", "kaidah": {"teks": "الخبر هو الاسم المرفوع المسند إليه", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/11"}},
     "kedudukan=fail": {"nama": "Fa'il", "sebutan": "fa'il", "pelajaran": "6.4", "berarti": "isim", "kedudukan": "fail", "kaidah": {"teks": "الفاعل هو الاسم المرفوع المذكور قبله فعله", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/9"}},
