@@ -4,7 +4,7 @@ import { periksaJalur, periksaKurikulum, periksaMateri, periksaPelajaran, periks
 import { tolakAkar } from './akar.mjs';
 import { Konteks } from './konteks.mjs';
 import { LATIHAN, periksaBabak } from './soal.mjs';
-import { bacaFolder, bacaJson, bacaRujukan, penuhi } from './rujukan.mjs';
+import { bacaFolder, bacaJson, bacaRujukan, penuhi, penuhiPilihan } from './rujukan.mjs';
 import { pecahBentuk } from './tashrif.mjs';
 
 const r = bacaRujukan();
@@ -405,7 +405,10 @@ test('pilihan latihan dicocokkan dengan latihan di pelajaran', () => {
   assert.equal(ubah(() => {}), '');
   assert.match(ubah((l) => { l.shift(); }), /ketuk-tanda di 2\.3 harus masuk satu pilihan, sekarang 0/);
   assert.match(ubah((l) => { l.push(l[0]); }), /sekarang 2/);
-  assert.match(ubah((l) => { delete l[1].cari; }), /^$/);
+  // Tanpa `cari`, satu pilihan memuat semua warna. Pilihan buru lain jadi bentrok kalau tidak ikut dihapus.
+  const satuBuru = (l) => { delete l[1].cari; l.splice(0, l.length, ...l.filter((p) => p === l[1] || p.jenis !== 'buru')); };
+  assert.equal(ubah(satuBuru), '');
+  assert.match(ubah((l) => { delete l[1].cari; }), /buru di 3\.1 harus masuk satu pilihan, sekarang 2/);
   assert.match(ubah((l) => { l[1].cari = 'huruf'; }), /buru di 2\.3 harus masuk satu pilihan/);
   assert.match(ubah((l) => { delete l[0].kartu; }), /harus punya kartu/);
   assert.match(ubah((l) => { l[0].tahap = 3; }), /tahapnya harus 2/);
@@ -523,4 +526,28 @@ test('pilihan cek boleh gabungan dua kata, hanya dengan rujukan', () => {
   assert.equal(masalah(() => {}), '');
   assert.match(masalah(pilihan('1:4', 'مَـٰلِكِ يَوْمِ ٱلدِّينِ')), /paling banyak dua kata/);
   assert.match(masalah((cek) => { delete cek.rujukan; cek.syarat = 'tanwin'; }), /harus satu kata dari ayat/);
+});
+
+test('syarat fiil=tanda melihat tanda di katanya, dan pilihannya boleh dua kata', () => {
+  const uji = (...lokasi) => {
+    const kata = lokasi.map((l) => r.kata.get(l));
+    assert.ok(kata.every(Boolean), lokasi.join());
+    return penuhiPilihan('fiil=tanda', kata, r);
+  };
+  // سَيَصْلَىٰ, تَبَّتْ, قَدْ أَفْلَحَ, سَوْفَ تَعْلَمُونَ
+  for (const l of [['111:3:1'], ['111:1:1'], ['91:9:1', '91:9:2'], ['102:3:2', '102:3:3']]) assert.equal(uji(...l), true, l.join());
+  // سَلَـٰمٌ, خَلَقَ, ذَاتَ لَهَبٍ
+  for (const l of [['97:5:1'], ['96:2:1'], ['111:3:3', '111:3:4']]) assert.equal(uji(...l), false, l.join());
+  // Tandanya cuma di kata sebelumnya, atau ta'-nya dibaca -ti: أَفْلَحَ, وَأَخْرَجَتِ
+  for (const l of [['91:9:2'], ['99:2:1']]) assert.equal(uji(...l), null, l.join());
+
+  const masalah = (ubah) => {
+    const p = salin(pelajaran['3.2.json']);
+    ubah(p.cek);
+    return periksaPelajaran(p, r).join('\n');
+  };
+  const pilihan = (lokasi, teks) => (cek) => { cek.soal[0].pilihan[0] = { lokasi, teks }; };
+  assert.equal(masalah(() => {}), '');
+  assert.match(masalah(pilihan('91:9:1-2', 'قَدْ أَفْلَحَ')), /قَدْ أَفْلَحَ juga memenuhi fiil=tanda/);
+  assert.match(masalah(pilihan('91:9:1-3', 'قَدْ أَفْلَحَ مَن')), /paling banyak dua kata/);
 });

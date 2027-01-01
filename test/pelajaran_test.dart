@@ -23,7 +23,7 @@ import 'ketuk_teori.dart';
 import 'materi_uji.dart';
 import 'muat_huruf.dart';
 
-/// Memainkan setiap sesi di Tahap 1 dan 2, dari halaman awal sampai selesai,
+/// Memainkan setiap sesi di Tahap 1 sampai 3, dari halaman awal sampai selesai,
 /// lalu penutup setiap tahap, langsung dari berkasnya. Berkas baru ikut
 /// dimainkan tanpa mengubah tes ini. Sesi 2.2 dan 2.3 dimainkan di
 /// `sesi_test.dart`.
@@ -42,7 +42,7 @@ void main() {
   };
   final sesiSemua = [
     for (final Json t in bacaJson('data/materi/jalur.json')['tahap'])
-      if (t['nomor'] <= 2)
+      if (t['nomor'] <= 3)
         for (final Json s in t['sesi'])
           if (List<String>.from(s['pelajaran']) case final id
               when !id.contains('2.2') && id.every(berkas.containsKey))
@@ -82,12 +82,13 @@ void main() {
     },
     'arti-ayat': jawab,
     'buru': (tester, soal) async {
+      // Umpannya satu per kata dan urut, juga kalau ayatnya dipotong.
+      final kata = Map<String, String>.fromIterables(
+        (soal['umpan'] as Json).keys,
+        [for (final a in soal['ayat']) ...List<String>.from(a['kata'])],
+      );
       for (final String lokasi in soal['jawab']) {
-        final [surah, ayat, kata] = lokasi.split(':');
-        final Json isi = (soal['ayat'] as List).firstWhere(
-          (a) => a['lokasi'] == '$surah:$ayat',
-        );
-        final teks = find.text(isi['kata'][int.parse(kata) - 1]);
+        final teks = find.text(kata[lokasi]!);
         // Dengan huruf besar di layar kecil, ayatnya di bawah judul dan baru
         // dibuat setelah digulir.
         if (teks.evaluate().isEmpty) {
@@ -99,6 +100,11 @@ void main() {
         }
         await ketuk(tester, teks.first);
       }
+    },
+    'tashrif': (tester, soal) async {
+      final Json bentuk = soal['pilihan'][soal['jawab']];
+      await ketuk(tester, find.text(bentuk['teks']).last);
+      await ketuk(tester, find.byType(Tombol).last);
     },
     'ketuk-tanda': (tester, soal) async {
       final Json jawab = soal['jawab'];

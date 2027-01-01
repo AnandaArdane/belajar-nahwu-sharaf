@@ -1,5 +1,5 @@
 // Pemeriksaan yang dipakai bersama oleh pelajaran, penutup, dan semua jenis latihan.
-import { kataDi, penuhi, rapikanIstilah, tampakSama } from './rujukan.mjs';
+import { kataDi, penuhiPilihan, rapikanIstilah, tampakSama } from './rujukan.mjs';
 
 export const FORMAT = 1;
 
@@ -246,7 +246,13 @@ export class Konteks {
 
   /** Jawaban satu kata menurut data. Kata yang datanya tidak jelas ditolak. */
   uji(syarat, k, di) {
-    const ya = penuhi(syarat, k, this.r);
+    return this.ujiPilihan(syarat, [k], di);
+  }
+
+  /** Seperti `uji`, untuk pilihan yang boleh berisi dua kata. Jenisnya dilihat dari kata terakhir. */
+  ujiPilihan(syarat, kata, di) {
+    const ya = penuhiPilihan(syarat, kata, this.r);
+    const k = kata.at(-1);
     if (ya === null) this.catat(di, `${k.teks} (${k.lokasi}) meragukan untuk ${syarat}, pakai kata lain`);
     const berarti = this.r.syarat.syarat[syarat].berarti;
     if (ya && berarti && k.jenis !== berarti) this.catat(di, `${k.teks} memenuhi ${syarat} tetapi bukan ${berarti}`);

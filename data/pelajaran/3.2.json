@@ -1,0 +1,435 @@
+{
+  "format": 1,
+  "id": "3.2",
+  "judul": "Tanda fi'il",
+  "gambaran": "Fi'il bisa dikenali dari tandanya, walaupun kamu belum tahu artinya. Tandanya ada di depan atau di ujung kata.",
+  "poin": ["Tanda سَـ di awal kata", "Tiga tanda lainnya", "Yang mirip, tapi bukan fi'il"],
+  "warna": "fiil",
+  "kata": {"lokasi": "111:3:1", "teks": "سَيَصْلَىٰ", "bagian": ["سَ", "يَصْلَىٰ"], "tandai": [0]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Tanda fi'il",
+          "kata": {"lokasi": "91:9:1-2", "teks": "قَدْ أَفْلَحَ", "bagian": ["قَدْ", " أَفْلَحَ"], "tandai": [0]},
+          "arti": "Petunjuk yang membuat kita yakin sebuah kata adalah fi'il.",
+          "isi": "Kata pertama artinya sungguh. Kata seperti ini cuma muncul di depan {fiil|fi'il}."
+        }
+      ],
+      "catatan": "Karena sama seperti {isim|isim}, {fiil|fi'il} bisa dikenali walaupun kamu belum tahu artinya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Empat tanda fi'il",
+          "baris": [
+            {
+              "teks": "Ada قَدْ di depannya",
+              "ket": "Sungguh, atau telah",
+              "kata": {"lokasi": "91:9:1-2", "teks": "قَدْ أَفْلَحَ", "bagian": ["قَدْ", " أَفْلَحَ"], "tandai": [0]}
+            },
+            {
+              "teks": "Ada سَوْفَ di depannya",
+              "ket": "Kelak, atau akan",
+              "kata": {"lokasi": "102:3:2-3", "teks": "سَوْفَ تَعْلَمُونَ", "bagian": ["سَوْفَ", " تَعْلَمُونَ"], "tandai": [0]}
+            },
+            {
+              "teks": "Ada سَـ di depannya",
+              "ket": "Akan, dan ditulis menempel",
+              "kata": {"lokasi": "111:3:1", "teks": "سَيَصْلَىٰ", "bagian": ["سَ", "يَصْلَىٰ"], "tandai": [0]}
+            },
+            {
+              "teks": "Ada تْ di akhirnya",
+              "ket": "Pelakunya perempuan",
+              "kata": {"lokasi": "111:1:1", "teks": "تَبَّتْ", "bagian": ["تَبَّ", "تْ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "huruf س di depan belum tentu berarti akan. سَلَـٰمٌ artinya sejahtera, dan itu {isim|isim}."
+    },
+    "dalam": {
+      "judul": "Tanda mana untuk fi'il yang mana?",
+      "isi": "Tidak semua tanda cocok untuk semua {fiil|fi'il}.",
+      "baris": [
+        {
+          "teks": "قَدْ",
+          "ket": "Untuk madhi dan mudhari'",
+          "kata": {"lokasi": "91:9:1-2", "teks": "قَدْ أَفْلَحَ", "bagian": ["قَدْ", " أَفْلَحَ"], "tandai": [0]}
+        },
+        {
+          "teks": "سَـ dan سَوْفَ",
+          "ket": "Hanya untuk mudhari'",
+          "kata": {"lokasi": "102:3:2-3", "teks": "سَوْفَ تَعْلَمُونَ", "bagian": ["سَوْفَ", " تَعْلَمُونَ"], "tandai": [0]}
+        },
+        {
+          "teks": "تْ di akhir",
+          "ket": "Hanya untuk madhi",
+          "kata": {"lokasi": "111:1:1", "teks": "تَبَّتْ", "bagian": ["تَبَّ", "تْ"], "tandai": [1]}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab kalam"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Pelari membawa nomor dada, koki memakai topi putih. Dari tandanya, kamu tahu pekerjaannya.",
+          "{fiil|Fi'il} juga punya tanda. Kalau salah satu tandanya ada, kamu boleh yakin itu fi'il."
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara memakai tandanya",
+        "isi": "Cukup temukan satu.",
+        "baris": [
+          {
+            "teks": "Lihat kata sebelumnya",
+            "ket": "Ada “sungguh” atau “kelak”?",
+            "kata": [{"lokasi": "91:9:1-2", "teks": "قَدْ أَفْلَحَ"}]
+          },
+          {
+            "teks": "Lihat huruf pertamanya",
+            "ket": "Ada سَـ yang berarti akan?",
+            "kata": [{"lokasi": "111:3:1", "teks": "سَيَصْلَىٰ", "bagian": ["سَ", "يَصْلَىٰ"], "tandai": [0]}]
+          },
+          {
+            "teks": "Lihat huruf terakhirnya",
+            "ket": "Ada تْ yang mati?",
+            "kata": [{"lokasi": "111:1:1", "teks": "تَبَّتْ", "bagian": ["تَبَّ", "تْ"], "tandai": [1]}]
+          },
+          {
+            "teks": "Tidak ada tandanya",
+            "ket": "Belum tentu bukan fi'il. Lihat bentuknya, mulai pelajaran 3.3"
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: at-Takatsur ayat 3",
+        "isi": "Satu kata di sini memastikan kata berikutnya {fiil|fi'il}.",
+        "ayat": {"lokasi": "102:3", "teks": "كَلَّا سَوْفَ تَعْلَمُونَ"},
+        "baris": [
+          {"arti": "sekali-kali tidak", "baca": "kallaa", "kata": {"lokasi": "102:3:1", "teks": "كَلَّا"}},
+          {"arti": "kelak", "baca": "saufa", "kata": {"lokasi": "102:3:2", "teks": "سَوْفَ"}},
+          {
+            "arti": "kalian akan mengetahui",
+            "baca": "ta'lamuuna",
+            "kata": {"lokasi": "102:3:3", "teks": "تَعْلَمُونَ"}
+          }
+        ],
+        "penutup": "Sesudah “kelak” pasti {fiil|fi'il}. Kamu sudah tahu itu sebelum tahu artinya."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "قَدْ selalu berarti “sudah”",
+            "benar": "Di depan {madhi|madhi} artinya sungguh, atau sudah. Di depan {mudhari|mudhari'} bisa berarti kadang-kadang, atau memang."
+          },
+          {
+            "salah": "ة dan تْ sama",
+            "benar": "ة di akhir {isim|isim}, تْ yang mati di akhir {fiil|fi'il}. لَيْلَةِ isim, تَبَّتْ fi'il."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari tandanya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu yang ada tanda fi'ilnya.",
+          "ajak": "Lihat depannya, lalu ujungnya.",
+          "ubin": [
+            {"kata": {"lokasi": "91:9:1-2", "teks": "قَدْ أَفْلَحَ"}},
+            {"kata": {"lokasi": "97:5:1", "teks": "سَلَـٰمٌ"}},
+            {"kata": {"lokasi": "102:3:2-3", "teks": "سَوْفَ تَعْلَمُونَ"}},
+            {"kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ"}},
+            {"kata": {"lokasi": "111:1:1", "teks": "تَبَّتْ"}},
+            {"kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari kata “sungguh”, kata “kelak”, atau تْ di ujung.",
+          "nama": "Fi'il",
+          "isi": "Benar. Ada tanda yang hanya dimiliki fi'il."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang berarti “akan”.",
+          "ajak": "Lihat kata pertamanya.",
+          "ubin": [
+            {"kata": {"lokasi": "91:9:1-2", "teks": "قَدْ أَفْلَحَ"}},
+            {"kata": {"lokasi": "111:1:1", "teks": "تَبَّتْ"}},
+            {"kata": {"lokasi": "102:3:2-3", "teks": "سَوْفَ تَعْلَمُونَ"}},
+            {"kata": {"lokasi": "97:5:1", "teks": "سَلَـٰمٌ"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. Cari yang ada سَوْفَ di depannya.",
+          "nama": "Akan",
+          "kata": {"lokasi": "102:3:2-3", "teks": "سَوْفَ تَعْلَمُونَ"},
+          "isi": "Benar. سَوْفَ artinya akan atau kelak, dan sesudahnya pasti fi'il."
+        },
+        {
+          "minta": "يَدْخُلُونَ, mereka masuk. Tambah apa supaya jadi “akan”?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "سَـ"}, {"teks": "ال"}, {"teks": "تْ"}],
+          "benar": [0],
+          "salah": "Belum. Cari tambahan yang berarti akan.",
+          "nama": "Akan",
+          "kata": {"lokasi": "40:60:11", "teks": "سَيَدْخُلُونَ", "bagian": ["سَ", "يَدْخُلُونَ"], "tandai": [0]},
+          "isi": "Benar. Jadinya sayadkhuluuna, mereka akan masuk."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Tanda pertama: سَـ",
+      "isi": "Kata yang diawali سَـ dengan arti “akan” pasti {fiil|fi'il}. Lihat huruf yang berwarna. Kata ini artinya dia akan masuk.",
+      "visual": {
+        "jenis": "kata",
+        "kata": {"lokasi": "111:3:1", "teks": "سَيَصْلَىٰ", "bagian": ["سَ", "يَصْلَىٰ"], "tandai": [0]}
+      }
+    },
+    {
+      "judul": "Tiga tanda lainnya",
+      "isi": "Kata setelah قَدْ dan سَوْفَ pasti {fiil|fi'il}. Kata yang berakhiran ta' {sukun|sukun} juga fi'il.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "sungguh beruntung",
+            "kata": {"lokasi": "91:9:1-2", "teks": "قَدْ أَفْلَحَ", "bagian": ["قَدْ", " أَفْلَحَ"], "tandai": [0], "dari": ["qad", "aflaha"]}
+          },
+          {
+            "label": "kelak kalian mengetahui",
+            "kata": {"lokasi": "102:3:2-3", "teks": "سَوْفَ تَعْلَمُونَ", "bagian": ["سَوْفَ", " تَعْلَمُونَ"], "tandai": [0], "dari": ["sawfa"]}
+          },
+          {
+            "label": "binasa",
+            "kata": {"lokasi": "111:1:1", "teks": "تَبَّتْ", "bagian": ["تَبَّ", "تْ"], "tandai": [1], "dari": ["tabbat"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Awas yang mirip",
+      "isi": "Pada سَلَـٰمٌ, huruf sin adalah huruf asli katanya, bukan سَـ yang berarti “akan”. Artinya sejahtera.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "Fi'il",
+            "kata": {"lokasi": "111:3:1", "teks": "سَيَصْلَىٰ", "bagian": ["سَ", "يَصْلَىٰ"], "tandai": [0]}
+          },
+          {"label": "Bukan fi'il", "kata": {"lokasi": "97:5:1", "teks": "سَلَـٰمٌ"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang bertanda fi'il?",
+    "syarat": "fiil=tanda",
+    "benar": "{kunci} punya tandanya.",
+    "salah": "{pilihan} tidak punya tanda fi'il.",
+    "lulus": "Kamu mengenali tanda fi'il dua kali berturut-turut. Sekarang cari di dalam ayat.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "97:5:1", "teks": "سَلَـٰمٌ", "alasan": "Huruf sin di sini huruf asli katanya."},
+          {"lokasi": "111:3:1", "teks": "سَيَصْلَىٰ"},
+          {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ"},
+          {"lokasi": "1:4:2", "teks": "يَوْمِ"}
+        ],
+        "jawab": 1,
+        "alasan": "Ada سَـ yang berarti akan."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "97:1:4", "teks": "لَيْلَةِ"},
+          {"lokasi": "1:4:3", "teks": "ٱلدِّينِ"},
+          {"lokasi": "111:1:1", "teks": "تَبَّتْ"},
+          {"lokasi": "1:2:3", "teks": "رَبِّ"}
+        ],
+        "jawab": 2,
+        "alasan": "Di ujungnya ada ta' sukun."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "91:9:1-2", "teks": "قَدْ أَفْلَحَ"},
+          {"lokasi": "112:1:4", "teks": "أَحَدٌ"},
+          {"lokasi": "111:3:3-4", "teks": "ذَاتَ لَهَبٍ"},
+          {"lokasi": "2:2:2", "teks": "ٱلْكِتَـٰبُ"}
+        ],
+        "jawab": 0,
+        "alasan": "Ada قَدْ di depannya."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ"},
+          {"lokasi": "73:15:11", "teks": "رَسُولًا"},
+          {"lokasi": "97:5:1", "teks": "سَلَـٰمٌ", "alasan": "Huruf sin di sini huruf asli katanya."},
+          {"lokasi": "101:6:3", "teks": "ثَقُلَتْ"}
+        ],
+        "jawab": 3,
+        "alasan": "Di ujungnya ada ta' sukun."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "106:3:3-4", "teks": "هَـٰذَا ٱلْبَيْتِ"},
+          {"lokasi": "102:3:2-3", "teks": "سَوْفَ تَعْلَمُونَ"},
+          {"lokasi": "103:2:4", "teks": "خُسْرٍ"},
+          {"lokasi": "88:10:2", "teks": "جَنَّةٍ", "alasan": "Di ujungnya ة, bukan تْ."}
+        ],
+        "jawab": 1,
+        "alasan": "Ada سَوْفَ di depannya."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Empat tanda fi'il",
+    "baris": [
+      {
+        "kata": {"lokasi": "91:9:1-2", "teks": "قَدْ أَفْلَحَ", "bagian": ["قَدْ", " أَفْلَحَ"], "tandai": [0], "dari": ["qad", "aflaha"]},
+        "teks": "Ada قَدْ, berarti sungguh"
+      },
+      {
+        "kata": {"lokasi": "102:3:2-3", "teks": "سَوْفَ تَعْلَمُونَ", "bagian": ["سَوْفَ", " تَعْلَمُونَ"], "tandai": [0], "dari": ["sawfa"]},
+        "teks": "Ada سَوْفَ, berarti kelak"
+      },
+      {
+        "kata": {"lokasi": "111:3:1", "teks": "سَيَصْلَىٰ", "bagian": ["سَ", "يَصْلَىٰ"], "tandai": [0]},
+        "teks": "Ada سَـ, berarti akan"
+      },
+      {
+        "kata": {"lokasi": "111:1:1", "teks": "تَبَّتْ", "bagian": ["تَبَّ", "تْ"], "tandai": [1], "dari": ["tabbat"]},
+        "teks": "Ada ta' sukun di ujungnya"
+      }
+    ],
+    "isi": "Cukup satu tanda untuk yakin sebuah kata adalah {fiil|fi'il}. Kalau tidak ada tandanya, lihat bentuknya.",
+    "selain": {"kata": {"lokasi": "97:5:1", "teks": "سَلَـٰمٌ"}, "teks": "Huruf sin-nya asli, jadi ini isim."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["sawfa", "tabbat", "jaa", "qad", "aflaha"],
+          "kata": ["aflaha", "qad", "tabbat", "sawfa", "jaa"],
+          "ingat": {
+            "aflaha": "Di asy-Syams, sesudah قَدْ.",
+            "qad": "Tanda fi'il yang menguatkan kabar.",
+            "tabbat": "Kata pertama surah al-Masad.",
+            "sawfa": "Tanda fi'il untuk yang akan terjadi.",
+            "jaa": "Di an-Nashr, dipakai untuk pertolongan Allah."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru semua fi'il",
+      "syarat": ["jenis=fiil"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "102:3", "kata": ["كَلَّا", "سَوْفَ", "تَعْلَمُونَ"]}],
+          "petunjuk": "Ketuk fi'ilnya. Ada satu.",
+          "jawab": ["102:3:3"],
+          "umpan": {
+            "102:3:1": "Kata ini berarti sekali-kali tidak. Itu huruf.",
+            "102:3:2": "Kata ini berarti kelak. Ini tandanya. Fi'ilnya ada sesudah kata ini.",
+            "102:3:3": "Benar, kata ini berarti kalian akan mengetahui."
+          },
+          "alasan": "Sesudah سَوْفَ pasti fi'il.",
+          "arti": {"ayat": "102:3", "teks": "Janganlah begitu, kelak kamu akan mengetahui (akibat perbuatanmu itu),"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "111:3", "kata": ["سَيَصْلَىٰ", "نَارًا", "ذَاتَ", "لَهَبٍ"]}],
+          "petunjuk": "Ketuk fi'ilnya. Ada satu.",
+          "jawab": ["111:3:1"],
+          "umpan": {
+            "111:3:1": "Benar, kata ini berarti dia akan masuk.",
+            "111:3:2": "Kata ini berarti api. Itu isim, karena bertanwin.",
+            "111:3:3": "Kata ini berarti yang mempunyai. Itu isim.",
+            "111:3:4": "Kata ini berarti gejolak api. Itu isim, karena bertanwin."
+          },
+          "alasan": "Ada سَـ yang berarti akan di depannya.",
+          "arti": {"ayat": "111:3", "teks": "Kelak dia akan masuk ke dalam api yang bergejolak."}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "111:1", "kata": ["تَبَّتْ", "يَدَآ", "أَبِى", "لَهَبٍ", "وَتَبَّ"]}],
+          "petunjuk": "Ketuk fi'ilnya. Ada dua.",
+          "jawab": ["111:1:1", "111:1:5"],
+          "umpan": {
+            "111:1:1": "Benar, di ujungnya ada ta' sukun. Cari lagi.",
+            "111:1:2": "Kata ini berarti dua tangan. Itu isim.",
+            "111:1:3": "Kata ini berarti bapak. Itu isim.",
+            "111:1:4": "Kata ini bagian dari nama Abu Lahab. Itu isim, karena bertanwin.",
+            "111:1:5": "Benar, akarnya sama dengan kata pertama ayat ini. Cari lagi."
+          },
+          "alasan": "Yang satu ada ta' sukunnya. Yang satu lagi tanpa tanda, tetapi akarnya sama.",
+          "arti": {"ayat": "111:1", "teks": "Binasalah kedua tangan Abu Lahab dan sesungguhnya dia akan binasa."}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "91:9", "kata": ["قَدْ", "أَفْلَحَ", "مَن", "زَكَّىٰهَا"]},
+        {"lokasi": "102:3", "kata": ["كَلَّا", "سَوْفَ", "تَعْلَمُونَ"]},
+        {"lokasi": "111:1", "kata": ["تَبَّتْ", "يَدَآ", "أَبِى", "لَهَبٍ", "وَتَبَّ"]},
+        {"lokasi": "23:1", "kata": ["قَدْ", "أَفْلَحَ", "ٱلْمُؤْمِنُونَ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "91:9:1-2",
+          "pilihan": [
+            {"teks": "kelak beruntung", "dari": ["sawfa", "aflaha"]},
+            {"teks": "sungguh binasa", "dari": ["qad", "tabbat"]},
+            {"teks": "sungguh beruntung", "dari": ["qad", "aflaha"], "kutipan": "sesungguhnya beruntunglah"},
+            {"teks": "sungguh datang", "dari": ["qad", "jaa"]}
+          ],
+          "jawab": 2,
+          "alasan": "Kata pertama adalah tanda fi'il yang menguatkan kabar."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "102:3:2",
+          "pilihan": ["sawfa", "qad", "aflaha", "tabbat"],
+          "jawab": 0,
+          "alasan": "Kata ini tanda fi'il untuk yang akan terjadi."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "111:1:1",
+          "pilihan": ["aflaha", "jaa", "sawfa", "tabbat"],
+          "jawab": 3,
+          "alasan": "Di ujungnya ada ta' sukun, jadi ini fi'il."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "23:1:2",
+          "pilihan": ["tabbat", "aflaha", "khalaqa", "jaa"],
+          "jawab": 1,
+          "alasan": "Ada قَدْ di depannya, jadi ini fi'il."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,587 @@
+{
+  "format": 1,
+  "id": "3.4",
+  "judul": "Fi'il madhi: kamu, kalian, aku, kami",
+  "pendek": "Madhi: kamu, aku, kami",
+  "gambaran": "Akhiran fi'il madhi juga memberi tahu kapan pelakunya aku, kami, kamu, atau kalian.",
+  "poin": ["Akhiran untuk aku dan kami", "Akhiran untuk kamu dan kalian", "Kamu, atau dia perempuan?"],
+  "warna": "fiil",
+  "kata": {"lokasi": "28:38:6", "teks": "عَلِمْتُ", "bagian": ["عَلِمْ", "تُ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Akhiran",
+          "kata": {"lokasi": "28:38:6", "teks": "عَلِمْتُ", "bagian": ["عَلِمْ", "تُ"], "tandai": [1]},
+          "arti": "Ujung fi'il madhi untuk aku, kami, kamu, dan kalian.",
+          "isi": "Kata ini dibaca 'alimtu, artinya aku mengetahui. Bagian jingga tua adalah “aku”-nya."
+        }
+      ],
+      "catatan": "Karena di al-Quran, Allah sering berfirman dengan “Kami” dan “Aku”, lalu menyapa dengan “kamu” dan “kalian”."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Yang berbicara",
+          "baris": [
+            {
+              "teks": "Aku",
+              "ket": "Ujungnya -tu",
+              "kata": {"lokasi": "28:38:6", "teks": "عَلِمْتُ", "bagian": ["عَلِمْ", "تُ"], "tandai": [1]}
+            },
+            {
+              "teks": "Kami",
+              "ket": "Ujungnya -naa, dibaca panjang",
+              "kata": {"lokasi": "12:51:13", "teks": "عَلِمْنَا", "bagian": ["عَلِمْ", "نَا"], "tandai": [1]}
+            }
+          ]
+        },
+        {
+          "judul": "Yang diajak bicara",
+          "baris": [
+            {
+              "teks": "Kamu, laki-laki",
+              "ket": "Ujungnya -ta",
+              "kata": {"lokasi": "11:79:3", "teks": "عَلِمْتَ", "bagian": ["عَلِمْ", "تَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Kalian",
+              "ket": "Ujungnya -tum",
+              "kata": {"lokasi": "24:33:19", "teks": "عَلِمْتُمْ", "bagian": ["عَلِمْ", "تُمْ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "untuk kamu perempuan, ujungnya -ti, seperti خِفْتِ. Sebelum semua ujung ini, huruf terakhirnya mati."
+    },
+    "dalam": {
+      "judul": "Tiga ta' yang mirip",
+      "isi": "Hurufnya sama-sama ta'. Yang membedakan orangnya adalah harakatnya.",
+      "baris": [
+        {
+          "teks": "-tu: aku",
+          "ket": "U seperti “aku”",
+          "kata": {"lokasi": "28:38:6", "teks": "عَلِمْتُ", "bagian": ["عَلِمْ", "تُ"], "tandai": [1]}
+        },
+        {
+          "teks": "-ta: kamu, laki-laki",
+          "ket": "Mirip anta, kamu",
+          "kata": {"lokasi": "11:79:3", "teks": "عَلِمْتَ", "bagian": ["عَلِمْ", "تَ"], "tandai": [1]}
+        },
+        {
+          "teks": "-ti: kamu, perempuan",
+          "ket": "Mirip anti. Kata ini artinya kamu takut",
+          "kata": {"lokasi": "28:7:8", "teks": "خِفْتِ", "bagian": ["خِفْ", "تِ"], "tandai": [1]}
+        },
+        {
+          "teks": "-tum: kalian",
+          "ket": "Mirip antum, kalian",
+          "kata": {"lokasi": "24:33:19", "teks": "عَلِمْتُمْ", "bagian": ["عَلِمْ", "تُمْ"], "tandai": [1]}
+        }
+      ],
+      "rujukan": "an-Nahw al-Wadhih, bab fi'il madhi. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Kalau kamu bercerita, kamu sering bilang “aku sudah makan, kamu sudah makan?”. Di bahasa Arab, bedanya cuma satu {harakat|harakat} di ujung: akaltu untuk aku, akalta untuk kamu.",
+          "Jadi dengarkan ujungnya baik-baik. Salah {harakat|harakat} berarti salah orang."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Bagaimana “aku” masuk ke kata kerja?",
+        "isi": [
+          "Akhiran ini berasal dari orang yang berbicara dan orang yang diajak bicara. Ia ditulis menyambung di belakang {fiil|fi'il} {madhi|madhi}.",
+          "Sebelum dipasang, huruf terakhir kata kerjanya dimatikan dulu. Jadi akala menjadi akal, lalu ditambah akhiran."
+        ],
+        "baris": [
+          {"teks": "Aku", "ket": "Ditambah -tu", "kata": [{"bentuk": "ـْتُ"}]},
+          {"teks": "Kami", "ket": "Ditambah -naa", "kata": [{"bentuk": "ـْنَا"}]},
+          {"teks": "Kamu, laki-laki", "ket": "Ditambah -ta", "kata": [{"bentuk": "ـْتَ"}]},
+          {"teks": "Kamu, perempuan", "ket": "Ditambah -ti", "kata": [{"bentuk": "ـْتِ"}]},
+          {"teks": "Kalian", "ket": "Ditambah -tum", "kata": [{"bentuk": "ـْتُمْ"}]}
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Lima orang, lima ujung",
+        "isi": "Lihat akhirannya di dua kata, yaitu makan dan mengetahui. Bagian jingga tua adalah orangnya.",
+        "grup": [
+          {
+            "nama": "Makan",
+            "baris": [
+              {
+                "nama": "Aku",
+                "arti": "Aku sudah makan",
+                "kata": {"bentuk": "أَكَلْتُ", "bagian": ["أَكَلْ", "تُ"], "tandai": [1]},
+                "baca": "akaltu"
+              },
+              {
+                "nama": "Kami",
+                "arti": "Kami sudah makan",
+                "kata": {"bentuk": "أَكَلْنَا", "bagian": ["أَكَلْ", "نَا"], "tandai": [1]},
+                "baca": "akalnaa"
+              },
+              {
+                "nama": "Kamu, laki-laki",
+                "arti": "Kamu sudah makan",
+                "kata": {"bentuk": "أَكَلْتَ", "bagian": ["أَكَلْ", "تَ"], "tandai": [1]},
+                "baca": "akalta"
+              },
+              {
+                "nama": "Kamu, perempuan",
+                "arti": "Kamu sudah makan",
+                "kata": {"bentuk": "أَكَلْتِ", "bagian": ["أَكَلْ", "تِ"], "tandai": [1]},
+                "baca": "akalti"
+              },
+              {
+                "nama": "Kalian",
+                "arti": "Kalian sudah makan",
+                "kata": {"bentuk": "أَكَلْتُمْ", "bagian": ["أَكَلْ", "تُمْ"], "tandai": [1]},
+                "baca": "akaltum"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Lima orang, lima ujung",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Contoh dari al-Quran: mengetahui",
+            "baris": [
+              {
+                "nama": "Aku",
+                "arti": "Aku mengetahui",
+                "kata": {"lokasi": "28:38:6", "teks": "عَلِمْتُ", "bagian": ["عَلِمْ", "تُ"], "tandai": [1]},
+                "baca": "'alimtu"
+              },
+              {
+                "nama": "Kami",
+                "arti": "Kami mengetahui",
+                "kata": {"lokasi": "12:51:13", "teks": "عَلِمْنَا", "bagian": ["عَلِمْ", "نَا"], "tandai": [1]},
+                "baca": "'alimnaa"
+              },
+              {
+                "nama": "Kamu, laki-laki",
+                "arti": "Kamu mengetahui",
+                "kata": {"lokasi": "11:79:3", "teks": "عَلِمْتَ", "bagian": ["عَلِمْ", "تَ"], "tandai": [1]},
+                "baca": "'alimta"
+              },
+              {
+                "nama": "Kalian",
+                "arti": "Kalian mengetahui",
+                "kata": {"lokasi": "24:33:19", "teks": "عَلِمْتُمْ", "bagian": ["عَلِمْ", "تُمْ"], "tandai": [1]},
+                "baca": "'alimtum"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara membuatnya sendiri",
+        "isi": "Contohnya “aku sudah makan”.",
+        "baris": [
+          {
+            "teks": "Ambil bentuk “dia”",
+            "ket": "Dibaca akala",
+            "kata": [{"lokasi": "5:3:17", "teks": "أَكَلَ"}]
+          },
+          {
+            "teks": "Matikan huruf terakhir",
+            "ket": "Dibaca akal",
+            "kata": [{"bentuk": "أَكَلْ", "bagian": ["أَكَ", "لْ"], "tandai": [1]}]
+          },
+          {
+            "teks": "Pasang ujung untuk “aku”",
+            "ket": "Dibaca akaltu",
+            "kata": [{"bentuk": "أَكَلْتُ", "bagian": ["أَكَلْ", "تُ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Kamu, atau dia perempuan?",
+        "isi": "Dua-duanya berujung ta'. Lihat huruf tepat sebelum ta'.",
+        "baris": [
+          {
+            "teks": "Huruf sebelumnya mati: kamu",
+            "ket": "akal-ta, kamu sudah makan",
+            "kata": [{"bentuk": "أَكَلْتَ", "bagian": ["أَكَ", "لْتَ"], "tandai": [1]}]
+          },
+          {
+            "teks": "Huruf sebelumnya berbunyi a: dia",
+            "ket": "akala-t, dia sudah makan",
+            "kata": [{"bentuk": "أَكَلَتْ", "bagian": ["أَكَ", "لَتْ"], "tandai": [1]}]
+          },
+          {
+            "teks": "Kadang تْ dibaca -ti",
+            "ket": "Supaya mudah disambung ke ال. Artinya tetap dia: bumi mengeluarkan",
+            "kata": [{"lokasi": "99:2:1-2", "teks": "وَأَخْرَجَتِ ٱلْأَرْضُ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: potongan al-Fatihah ayat 7",
+        "isi": "Kata di tengah adalah {fiil|fi'il}. Siapa pelakunya?",
+        "ayat": {"lokasi": "1:7:2-4", "teks": "ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ"},
+        "baris": [
+          {"arti": "orang-orang yang", "baca": "alladziina", "kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"}},
+          {
+            "arti": "Engkau beri nikmat",
+            "baca": "an'amta",
+            "kata": {"lokasi": "1:7:3", "teks": "أَنْعَمْتَ", "bagian": ["أَنْعَمْ", "تَ"], "tandai": [1]}
+          },
+          {"arti": "kepada mereka", "baca": "'alaihim", "kata": {"lokasi": "1:7:4", "teks": "عَلَيْهِمْ"}}
+        ],
+        "penutup": "Ujungnya -ta dan huruf sebelumnya mati, jadi pelakunya “Engkau”, yaitu Allah yang sedang kita ajak bicara."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Membaca -na panjang dan pendek sama saja",
+            "benar": "أَكَلْنَا dengan naa panjang artinya kami. Yang pendek punya arti lain, dan dibahas di pelajaran 3.5."
+          },
+          {"salah": "Mengira -ta untuk semua “kamu”", "benar": "-ta untuk laki-laki, -ti untuk perempuan."},
+          {"salah": "Lupa mematikan huruf sebelum ujungnya", "benar": "Yang benar أَكَلْتُ, akaltu."}
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari orangnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu yang pelakunya “aku” atau “kami”.",
+          "ajak": "Lihat ujung katanya.",
+          "ubin": [
+            {"kata": {"lokasi": "51:56:2", "teks": "خَلَقْتُ"}, "teks": "menciptakan"},
+            {"kata": {"lokasi": "17:61:12", "teks": "خَلَقْتَ"}, "teks": "menciptakan"},
+            {"kata": {"lokasi": "95:4:2", "teks": "خَلَقْنَا"}, "teks": "menciptakan"},
+            {"kata": {"lokasi": "24:33:19", "teks": "عَلِمْتُمْ"}, "teks": "mengetahui"},
+            {"kata": {"lokasi": "28:38:6", "teks": "عَلِمْتُ"}, "teks": "mengetahui"},
+            {"kata": {"lokasi": "11:79:3", "teks": "عَلِمْتَ"}, "teks": "mengetahui"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang ujungnya -tu atau -naa.",
+          "nama": "Yang berbicara",
+          "isi": "Benar. Ujung -tu artinya aku, dan ujung -naa artinya kami."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang pelakunya “kalian”.",
+          "ajak": "Lihat ujung katanya lagi.",
+          "ubin": [
+            {"kata": {"lokasi": "51:56:2", "teks": "خَلَقْتُ"}},
+            {"kata": {"lokasi": "95:4:2", "teks": "خَلَقْنَا"}},
+            {"kata": {"lokasi": "17:61:12", "teks": "خَلَقْتَ"}},
+            {"kata": {"lokasi": "24:33:19", "teks": "عَلِمْتُمْ"}}
+          ],
+          "benar": [3],
+          "salah": "Belum. Cari yang ujungnya -tum.",
+          "nama": "Kalian",
+          "kata": {"lokasi": "24:33:19", "teks": "عَلِمْتُمْ", "bagian": ["عَلِمْ", "تُمْ"], "tandai": [1]},
+          "isi": "Benar. Ujungnya -tum, artinya kalian."
+        },
+        {
+          "minta": "Kamu ingin bilang “aku sudah makan”. Pilih yang mana?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [
+            {"kata": {"bentuk": "أَكَلْتَ"}},
+            {"kata": {"bentuk": "أَكَلَتْ"}},
+            {"kata": {"bentuk": "أَكَلْتُ"}},
+            {"kata": {"bentuk": "أَكَلْنَا"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. Ujung untuk aku berbunyi -tu.",
+          "nama": "Aku sudah makan",
+          "kata": {"bentuk": "أَكَلْتُ", "bagian": ["أَكَلْ", "تُ"], "tandai": [1]},
+          "isi": "Benar. Dibaca akaltu."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Aku dan kami",
+      "isi": "Aku memakai ujung -tu, kami memakai ujung -naa yang dibaca panjang. Huruf sebelumnya selalu mati.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "aku mengetahui",
+            "kata": {"lokasi": "28:38:6", "teks": "عَلِمْتُ", "bagian": ["عَلِمْ", "تُ"], "tandai": [1], "dari": ["alima"]}
+          },
+          {
+            "label": "kami mengetahui",
+            "kata": {"lokasi": "12:51:13", "teks": "عَلِمْنَا", "bagian": ["عَلِمْ", "نَا"], "tandai": [1], "dari": ["alima"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Kamu dan kalian",
+      "isi": "Untuk kamu laki-laki ujungnya -ta, untuk kamu perempuan -ti, dan untuk kalian -tum. Kepada Allah, -ta diartikan Engkau.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "Engkau anugerahkan nikmat",
+            "kata": {"lokasi": "1:7:3", "teks": "أَنْعَمْتَ", "bagian": ["أَنْعَمْ", "تَ"], "tandai": [1], "dari": ["anamta"]}
+          },
+          {
+            "label": "kalian menyembah",
+            "kata": {"lokasi": "109:4:5", "teks": "عَبَدتُّمْ", "bagian": ["عَبَد", "تُّمْ"], "tandai": [1]}
+          },
+          {
+            "label": "kamu takut, perempuan",
+            "kata": {"lokasi": "28:7:8", "teks": "خِفْتِ", "bagian": ["خِفْ", "تِ"], "tandai": [1]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Kamu, atau dia perempuan?",
+      "isi": "Lihat huruf sebelum ta'. Kalau mati, artinya kamu atau aku. Kalau berbunyi a, artinya dia, walaupun تْ kadang dibaca -ti supaya tersambung.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "Engkau anugerahkan nikmat",
+            "kata": {"lokasi": "1:7:3", "teks": "أَنْعَمْتَ", "bagian": ["أَنْعَمْ", "تَ"], "tandai": [1], "dari": ["anamta"]}
+          },
+          {"label": "bumi mengeluarkan", "kata": {"lokasi": "99:2:1-2", "teks": "وَأَخْرَجَتِ ٱلْأَرْضُ"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana untuk “aku”?",
+    "syarat": "madhi=aku",
+    "benar": "{kunci} untuk aku.",
+    "salah": "{pilihan} bukan untuk aku.",
+    "lulus": "Kamu bisa membedakan aku, kami, kamu, dan kalian. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "28:38:6", "teks": "عَلِمْتُ"},
+          {"lokasi": "11:79:3", "teks": "عَلِمْتَ", "alasan": "Ujungnya -ta, untuk kamu."},
+          {"lokasi": "12:51:13", "teks": "عَلِمْنَا", "alasan": "Ujungnya -naa, untuk kami."},
+          {"lokasi": "2:102:58", "teks": "عَلِمُوا۟", "alasan": "Ujungnya wawu, untuk mereka."}
+        ],
+        "jawab": 0,
+        "alasan": "Ujungnya -tu."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "96:2:1", "teks": "خَلَقَ", "alasan": "Tanpa tambahan, untuk dia."},
+          {"lokasi": "17:61:12", "teks": "خَلَقْتَ", "alasan": "Ujungnya -ta, untuk kamu."},
+          {"lokasi": "51:56:2", "teks": "خَلَقْتُ"},
+          {"lokasi": "95:4:2", "teks": "خَلَقْنَا", "alasan": "Ujungnya -naa, untuk kami."}
+        ],
+        "jawab": 2,
+        "alasan": "Ujungnya -tu."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "1:7:3", "teks": "أَنْعَمْتَ", "alasan": "Ujungnya -ta, untuk kamu."},
+          {"lokasi": "27:44:21", "teks": "ظَلَمْتُ"},
+          {"lokasi": "2:59:3", "teks": "ظَلَمُوا۟", "alasan": "Ujungnya wawu, untuk mereka."},
+          {"lokasi": "2:54:7", "teks": "ظَلَمْتُمْ", "alasan": "Ujungnya -tum, untuk kalian."}
+        ],
+        "jawab": 1,
+        "alasan": "Ujungnya -tu."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "111:1:1", "teks": "تَبَّتْ", "alasan": "Ujungnya تْ, untuk dia perempuan."},
+          {"lokasi": "109:4:5", "teks": "عَبَدتُّمْ", "alasan": "Ujungnya -tum, untuk kalian."},
+          {"lokasi": "28:7:8", "teks": "خِفْتِ", "alasan": "Ujungnya -ti, untuk kamu perempuan."},
+          {"lokasi": "89:24:3", "teks": "قَدَّمْتُ"}
+        ],
+        "jawab": 3,
+        "alasan": "Ujungnya -tu."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "10:106:12", "teks": "فَعَلْتَ", "alasan": "Ujungnya -ta, untuk kamu."},
+          {"lokasi": "81:14:1", "teks": "عَلِمَتْ", "alasan": "Ujungnya تْ, untuk dia perempuan."},
+          {"lokasi": "49:6:16", "teks": "فَعَلْتُمْ", "alasan": "Ujungnya -tum, untuk kalian."},
+          {"lokasi": "71:5:4", "teks": "دَعَوْتُ"}
+        ],
+        "jawab": 3,
+        "alasan": "Ujungnya -tu."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Aku, kami, kamu, kalian",
+    "baris": [
+      {
+        "kata": {"lokasi": "28:38:6", "teks": "عَلِمْتُ", "bagian": ["عَلِمْ", "تُ"], "tandai": [1], "dari": ["alima"]},
+        "teks": "Aku, ujungnya -tu"
+      },
+      {
+        "kata": {"lokasi": "12:51:13", "teks": "عَلِمْنَا", "bagian": ["عَلِمْ", "نَا"], "tandai": [1], "dari": ["alima"]},
+        "teks": "Kami, ujungnya -naa panjang"
+      },
+      {
+        "kata": {"lokasi": "11:79:3", "teks": "عَلِمْتَ", "bagian": ["عَلِمْ", "تَ"], "tandai": [1], "dari": ["alima"]},
+        "teks": "Kamu laki-laki, ujungnya -ta"
+      },
+      {
+        "kata": {"lokasi": "24:33:19", "teks": "عَلِمْتُمْ", "bagian": ["عَلِمْ", "تُمْ"], "tandai": [1], "dari": ["alima"]},
+        "teks": "Kalian, ujungnya -tum"
+      }
+    ],
+    "isi": "Semua ujung ini dipasang di belakang {fiil|fi'il} {madhi|madhi}, dan huruf sebelumnya mati. Untuk kamu perempuan, ujungnya -ti.",
+    "selain": {
+      "kata": {"lokasi": "99:2:1", "teks": "وَأَخْرَجَتِ"},
+      "teks": "Huruf sebelum ta' berbunyi a, jadi untuk dia."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "tashrif",
+      "judul": "Pasang bentuk untuk",
+      "petunjuk": "Coba tiap bentuk dan lihat bagian mana yang berubah.",
+      "soal": [
+        {
+          "id": "tashrif-1",
+          "akar": "ع ل م",
+          "syarat": "madhi=aku",
+          "pilihan": [
+            {"lokasi": "11:79:3", "teks": "عَلِمْتَ"},
+            {"lokasi": "28:38:6", "teks": "عَلِمْتُ"},
+            {"lokasi": "2:60:15", "teks": "عَلِمَ"},
+            {"lokasi": "24:33:19", "teks": "عَلِمْتُمْ"}
+          ],
+          "jawab": 1,
+          "alasan": "Akhiran {akhiran} menandai pelaku “{pelaku}”."
+        },
+        {
+          "id": "tashrif-2",
+          "akar": "ظ ل م",
+          "syarat": "madhi=kalian",
+          "pilihan": [
+            {"lokasi": "2:231:19", "teks": "ظَلَمَ"},
+            {"lokasi": "27:44:21", "teks": "ظَلَمْتُ"},
+            {"lokasi": "10:54:5", "teks": "ظَلَمَتْ"},
+            {"lokasi": "2:54:7", "teks": "ظَلَمْتُمْ"}
+          ],
+          "jawab": 3,
+          "alasan": "Akhiran {akhiran} menandai pelaku “{pelaku}”."
+        },
+        {
+          "id": "tashrif-3",
+          "akar": "ع ل م",
+          "syarat": "madhi=kami",
+          "pilihan": [
+            {"lokasi": "2:102:58", "teks": "عَلِمُوا۟"},
+            {"lokasi": "81:14:1", "teks": "عَلِمَتْ"},
+            {"lokasi": "12:51:13", "teks": "عَلِمْنَا"},
+            {"lokasi": "28:38:6", "teks": "عَلِمْتُ"}
+          ],
+          "jawab": 2,
+          "alasan": "Akhiran {akhiran} menandai pelaku “{pelaku}”."
+        },
+        {
+          "id": "tashrif-4",
+          "akar": "ف ع ل",
+          "syarat": "madhi=kamu",
+          "pilihan": [
+            {"lokasi": "10:106:12", "teks": "فَعَلْتَ"},
+            {"lokasi": "7:155:20", "teks": "فَعَلَ"},
+            {"lokasi": "49:6:16", "teks": "فَعَلْتُمْ"},
+            {"lokasi": "3:135:3", "teks": "فَعَلُوا۟"}
+          ],
+          "jawab": 0,
+          "alasan": "Akhiran {akhiran} menandai pelaku “{pelaku}”."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "1:7:2-4", "kata": ["ٱلَّذِينَ", "أَنْعَمْتَ", "عَلَيْهِمْ"]},
+        {"lokasi": "95:4", "kata": ["لَقَدْ", "خَلَقْنَا", "ٱلْإِنسَـٰنَ", "فِىٓ", "أَحْسَنِ", "تَقْوِيمٍ"]},
+        {"lokasi": "51:56", "kata": ["وَمَا", "خَلَقْتُ", "ٱلْجِنَّ", "وَٱلْإِنسَ", "إِلَّا", "لِيَعْبُدُونِ"]},
+        {"lokasi": "12:51:9-16", "kata": ["قُلْنَ", "حَـٰشَ", "لِلَّهِ", "مَا", "عَلِمْنَا", "عَلَيْهِ", "مِن", "سُوٓءٍ ۚ"]},
+        {"lokasi": "17:61:11-13", "kata": ["لِمَنْ", "خَلَقْتَ", "طِينًا"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "1:7:3",
+          "pilihan": ["amilu", "anamta", "dakhala", "alima"],
+          "jawab": 1,
+          "alasan": "Ujungnya -ta, jadi Allah sedang diajak bicara."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "95:4:2",
+          "pilihan": [
+            {"teks": "aku menciptakan", "dari": ["khalaqa"]},
+            {"teks": "kalian menciptakan", "dari": ["khalaqa"]},
+            {"teks": "mereka menciptakan", "dari": ["khalaqa"]},
+            {"teks": "Kami menciptakan", "dari": ["khalaqa"], "kutipan": "Kami telah menciptakan"}
+          ],
+          "jawab": 3,
+          "alasan": "Ujungnya -naa panjang, jadi pelakunya Kami."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "51:56:2",
+          "pilihan": [
+            {"teks": "aku menciptakan", "dari": ["khalaqa"], "kutipan": "aku tidak menciptakan"},
+            {"teks": "Kami menciptakan", "dari": ["khalaqa"]},
+            {"teks": "kamu menciptakan", "dari": ["khalaqa"]},
+            {"teks": "aku mengetahui", "dari": ["alima"]}
+          ],
+          "jawab": 0,
+          "alasan": "Ujungnya -tu, jadi pelakunya aku. Kata di depannya berarti dan tidak."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "12:51:13",
+          "pilihan": [
+            {"teks": "mereka mengetahui", "dari": ["alima"]},
+            {"teks": "kamu mengetahui", "dari": ["alima"]},
+            {"teks": "kami mengetahui", "dari": ["alima"], "kutipan": "kami tiada mengetahui"},
+            {"teks": "kami masuk", "dari": ["dakhala"]}
+          ],
+          "jawab": 2,
+          "alasan": "Ujungnya -naa panjang, jadi pelakunya kami."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "17:61:12",
+          "pilihan": [
+            {"teks": "aku menciptakan", "dari": ["khalaqa"]},
+            {"teks": "Engkau menciptakan", "dari": ["khalaqa"], "kutipan": "Engkau ciptakan"},
+            {"teks": "Engkau mengetahui", "dari": ["alima"]},
+            {"teks": "mereka menciptakan", "dari": ["khalaqa"]}
+          ],
+          "jawab": 1,
+          "alasan": "Ujungnya -ta, jadi pelakunya diajak bicara."
+        }
+      ]
+    }
+  ]
+}

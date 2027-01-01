@@ -1,0 +1,480 @@
+{
+  "format": 1,
+  "id": "3.1",
+  "judul": "Fi'il (kata kerja)",
+  "gambaran": "Fi'il adalah kata kerja. Bentuknya tiga: untuk yang sudah terjadi, yang sedang atau akan, dan untuk perintah.",
+  "poin": ["Fi'il madhi: sudah terjadi", "Fi'il mudhari': sedang atau akan", "Fi'il amr: perintah"],
+  "warna": "fiil",
+  "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Fi'il",
+          "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"},
+          "arti": "Kata kerja.",
+          "isi": "Kata ini artinya menciptakan. {fiil|Fi'il} adalah nama Arab untuk kata kerja."
+        }
+      ],
+      "catatan": "Karena di bahasa Arab, bentuk {fiil|fi'il} sudah memberi tahu waktunya. Tidak perlu kata “sudah” atau “sedang”."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Tiga bentuk fi'il",
+          "baris": [
+            {
+              "teks": "Madhi: sudah terjadi",
+              "ket": "Kalian sudah menyembah",
+              "kata": {"lokasi": "109:4:5", "teks": "عَبَدتُّمْ"}
+            },
+            {
+              "teks": "Mudhari': sedang atau akan",
+              "ket": "Kalian sedang atau akan menyembah",
+              "kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ"}
+            },
+            {"teks": "Amr: perintah", "ket": "Bacalah", "kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ"}}
+          ]
+        }
+      ],
+      "awas": "dari akar yang sama, bentuknya bisa berbeda. عَبَدتُّمْ dan تَعْبُدُونَ sama-sama tentang menyembah, tetapi waktunya lain."
+    },
+    "dalam": {
+      "judul": "Bagaimana menebak waktunya?",
+      "isi": "Lihat bagian mana yang ditambah.",
+      "baris": [
+        {
+          "teks": "Madhi",
+          "ket": "Tambahannya di belakang",
+          "kata": {"lokasi": "109:4:5", "teks": "عَبَدتُّمْ", "bagian": ["عَبَد", "تُّمْ"], "tandai": [1]}
+        },
+        {
+          "teks": "Mudhari'",
+          "ket": "Selalu ada tambahan di depan",
+          "kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ", "bagian": ["تَ", "عْبُدُونَ"], "tandai": [0]}
+        },
+        {"teks": "Amr", "ket": "Dipakai untuk menyuruh", "kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ"}}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab af'al. Syadza al-'Arf"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Di bahasa Indonesia, kata “makan” tidak tahu waktu. Kita tambah kata lain: sudah makan, sedang makan, makanlah.",
+          "Di bahasa Arab, waktunya sudah ada di dalam bentuk katanya. Satu kata, tiga wajah."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Satu perbuatan, tiga bentuk",
+        "isi": [
+          "Di bahasa Indonesia, waktu ditunjukkan dengan kata lain: sudah makan, sedang makan, akan makan. Di bahasa Arab, kata kerjanya sendiri yang berubah bentuk.",
+          "Ada tiga bentuk. {madhi|Madhi} untuk yang sudah terjadi. {mudhari|Mudhari'} untuk yang sedang atau akan terjadi. {amr|Amr} untuk menyuruh.",
+          "Huruf asalnya tetap sama. Di tabel ini, lihat huruf yang selalu ada, lalu lihat tambahannya. Pada “makanlah”, satu huruf asalnya malah hilang, dan itu dibahas di pelajaran 3.8."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Tiga wajah satu perbuatan",
+        "isi": "Contohnya makan dan menulis.",
+        "grup": [
+          {
+            "nama": "Makan",
+            "baris": [
+              {
+                "nama": "Sudah: madhi",
+                "arti": "Dia sudah makan",
+                "kata": {"lokasi": "5:3:17", "teks": "أَكَلَ"},
+                "baca": "akala"
+              },
+              {
+                "nama": "Sedang, akan: mudhari'",
+                "arti": "Dia sedang atau akan makan",
+                "kata": {"lokasi": "10:24:14", "teks": "يَأْكُلُ"},
+                "baca": "ya'kulu"
+              },
+              {"nama": "Perintah: amr", "arti": "Makanlah", "kata": {"bentuk": "كُلْ"}, "baca": "kul"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Tiga wajah satu perbuatan",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Menulis",
+            "baris": [
+              {
+                "nama": "Sudah: madhi",
+                "arti": "Dia sudah menulis",
+                "kata": {"lokasi": "2:187:28", "teks": "كَتَبَ"},
+                "baca": "kataba"
+              },
+              {
+                "nama": "Sedang, akan: mudhari'",
+                "arti": "Dia sedang atau akan menulis",
+                "kata": {"lokasi": "4:81:14", "teks": "يَكْتُبُ"},
+                "baca": "yaktubu"
+              },
+              {"nama": "Perintah: amr", "arti": "Tulislah", "kata": {"bentuk": "ٱكْتُبْ"}, "baca": "uktub"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara menebak waktunya",
+        "isi": "Lihat depannya dulu, lalu akhirnya.",
+        "baris": [
+          {
+            "teks": "Ada huruf tambahan أ, ن, ي, atau ت di depan?",
+            "ket": "Mudhari'",
+            "kata": [{"lokasi": "4:81:14", "teks": "يَكْتُبُ", "bagian": ["يَ", "كْتُبُ"], "tandai": [0]}]
+          },
+          {
+            "teks": "Tidak ada, dan akhirnya berbunyi a?",
+            "ket": "Biasanya madhi, untuk “dia”",
+            "kata": [{"lokasi": "2:187:28", "teks": "كَتَبَ", "bagian": ["كَتَ", "بَ"], "tandai": [1]}]
+          },
+          {
+            "teks": "Menyuruh, dan akhirnya mati?",
+            "ket": "Amr",
+            "kata": [{"bentuk": "ٱكْتُبْ", "bagian": ["ٱكْتُ", "بْ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: awal al-'Alaq",
+        "isi": "Ada perintah dan ada yang sudah terjadi.",
+        "ayat": {"lokasi": "96:1", "teks": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ"},
+        "baris": [
+          {"arti": "bacalah. Ini amr", "baca": "iqra'", "kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ"}},
+          {"arti": "dengan nama", "baca": "bismi", "kata": {"lokasi": "96:1:2", "teks": "بِٱسْمِ"}},
+          {"arti": "Tuhanmu", "baca": "rabbika", "kata": {"lokasi": "96:1:3", "teks": "رَبِّكَ"}},
+          {"arti": "yang", "baca": "alladzii", "kata": {"lokasi": "96:1:4", "teks": "ٱلَّذِى"}},
+          {
+            "arti": "menciptakan. Ini madhi",
+            "baca": "khalaqa",
+            "kata": {"lokasi": "96:1:5", "teks": "خَلَقَ"}
+          }
+        ],
+        "penutup": "Satu ayat, dua wajah {fiil|fi'il}: disuruh membaca, dan diberi tahu Siapa yang sudah menciptakan."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "{mudhari|Mudhari'} cuma berarti “sedang”",
+            "benar": "Bisa sedang, akan, atau kebiasaan. Lihat kalimatnya."
+          },
+          {
+            "salah": "Mencari kata “sudah” di ayat",
+            "benar": "Biasanya tidak ada, karena bentuk katanya sudah berarti sudah."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba tebak waktunya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu fi'il yang sudah terjadi.",
+          "ajak": "Lihat artinya, lalu lihat bentuknya.",
+          "ubin": [
+            {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}, "teks": "menciptakan"},
+            {"kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ"}, "teks": "kalian menyembah"},
+            {"kata": {"lokasi": "109:4:5", "teks": "عَبَدتُّمْ"}, "teks": "kalian sudah menyembah"},
+            {"kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ"}, "teks": "bacalah"},
+            {"kata": {"lokasi": "110:1:2", "teks": "جَآءَ"}, "teks": "datang"},
+            {"kata": {"lokasi": "100:9:2", "teks": "يَعْلَمُ"}, "teks": "mengetahui"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang perbuatannya sudah selesai.",
+          "nama": "Madhi",
+          "isi": "Benar. Perbuatannya sudah selesai, jadi disebut madhi."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang berupa perintah.",
+          "ajak": "Perintah artinya menyuruh.",
+          "ubin": [
+            {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}, "teks": "menciptakan"},
+            {"kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ"}, "teks": "bacalah"},
+            {"kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ"}, "teks": "kalian menyembah"},
+            {"kata": {"lokasi": "110:1:2", "teks": "جَآءَ"}, "teks": "datang"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Cari kata yang menyuruh.",
+          "nama": "Amr",
+          "kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ"},
+          "isi": "Benar. Bacalah adalah perintah, jadi disebut amr."
+        },
+        {
+          "minta": "يَكْتُبُ artinya apa?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "dia sudah menulis"}, {"teks": "dia sedang/akan menulis"}, {"teks": "tulislah"}],
+          "benar": [1],
+          "salah": "Belum. Lihat huruf pertamanya, ada ya' tambahan.",
+          "nama": "Mudhari'",
+          "kata": {"lokasi": "4:81:14", "teks": "يَكْتُبُ", "bagian": ["يَ", "كْتُبُ"], "tandai": [0]},
+          "isi": "Benar. Ada ya' tambahan di depannya."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Madhi: sudah terjadi",
+      "isi": "{fiil|Fi'il} {madhi|madhi} adalah kata kerja untuk yang sudah terjadi. Tidak ada kata “sudah” di ayat, karena bentuknya sudah memberi tahu.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "menciptakan", "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}},
+          {"label": "berkata", "kata": {"lokasi": "26:117:1", "teks": "قَالَ"}},
+          {"label": "datang", "kata": {"lokasi": "110:1:2", "teks": "جَآءَ", "dari": ["jaa"]}}
+        ]
+      }
+    },
+    {
+      "judul": "Mudhari': sedang atau akan",
+      "isi": "Ketiganya tentang menyembah. Yang pertama {madhi|madhi}. Dua yang lain {fiil|fi'il} {mudhari|mudhari'}, karena ada huruf tambahan di depannya.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "kalian sudah menyembah", "kata": {"lokasi": "109:4:5", "teks": "عَبَدتُّمْ"}},
+          {
+            "label": "kalian menyembah",
+            "kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ", "bagian": ["تَ", "عْبُدُونَ"], "tandai": [0]}
+          },
+          {
+            "label": "aku menyembah",
+            "kata": {"lokasi": "109:2:2", "teks": "أَعْبُدُ", "bagian": ["أَ", "عْبُدُ"], "tandai": [0], "dari": ["abudu"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Amr: perintah",
+      "isi": "{fiil|Fi'il} {amr|amr} dipakai untuk menyuruh. Kepada Allah, bentuk yang sama menjadi doa, seperti tunjukilah kami.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "bacalah", "kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ", "dari": ["iqra"]}},
+          {"label": "katakanlah", "kata": {"lokasi": "112:1:1", "teks": "قُلْ", "dari": ["qul"]}},
+          {"label": "tunjukilah kami", "kata": {"lokasi": "1:6:1", "teks": "ٱهْدِنَا"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana fi'il madhi?",
+    "syarat": "waktu=madhi",
+    "benar": "{kunci} fi'il madhi.",
+    "salah": "{pilihan} bukan fi'il madhi.",
+    "lulus": "Kamu bisa membedakan tiga bentuk fi'il. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "96:2:1", "teks": "خَلَقَ"},
+          {"lokasi": "109:2:2", "teks": "أَعْبُدُ", "alasan": "Ada أَ di depannya, artinya aku menyembah."},
+          {"lokasi": "96:1:1", "teks": "ٱقْرَأْ", "alasan": "Artinya bacalah, sebuah perintah."},
+          {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "alasan": "Artinya manusia, jadi isim."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya menciptakan, dan sudah terjadi."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "100:9:2", "teks": "يَعْلَمُ", "alasan": "Ada يَ di depannya, artinya mengetahui."},
+          {"lokasi": "110:1:2", "teks": "جَآءَ"},
+          {"lokasi": "112:1:1", "teks": "قُلْ", "alasan": "Artinya katakanlah, sebuah perintah."},
+          {"lokasi": "96:1:3", "teks": "رَبِّكَ", "alasan": "Artinya Tuhanmu, jadi isim."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya datang, tanpa huruf tambahan di depan."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ", "alasan": "Ada تَ di depannya, artinya kalian menyembah."},
+          {"lokasi": "1:6:1", "teks": "ٱهْدِنَا", "alasan": "Artinya tunjukilah kami, sebuah perintah."},
+          {"lokasi": "109:4:5", "teks": "عَبَدتُّمْ"},
+          {"lokasi": "1:6:2", "teks": "ٱلصِّرَٰطَ", "alasan": "Artinya jalan, jadi isim."}
+        ],
+        "jawab": 2,
+        "alasan": "Tambahannya di belakang, bukan di depan."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "75:10:1", "teks": "يَقُولُ", "alasan": "Ada يَ di depannya, artinya berkata."},
+          {"lokasi": "96:1:1", "teks": "ٱقْرَأْ", "alasan": "Artinya bacalah, sebuah perintah."},
+          {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "alasan": "Artinya rumah, jadi isim."},
+          {"lokasi": "26:117:1", "teks": "قَالَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya berkata, dan sudah terjadi."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "alasan": "Ada نَ di depannya, artinya kami menyembah."},
+          {"lokasi": "112:1:1", "teks": "قُلْ", "alasan": "Artinya katakanlah, sebuah perintah."},
+          {"lokasi": "28:23:5", "teks": "وَجَدَ"},
+          {"lokasi": "100:9:2", "teks": "يَعْلَمُ", "alasan": "Ada يَ di depannya, artinya mengetahui."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya mendapati, dan sudah terjadi."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Tiga bentuk fi'il",
+    "baris": [
+      {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}, "teks": "Madhi, sudah menciptakan"},
+      {
+        "kata": {"lokasi": "109:2:2", "teks": "أَعْبُدُ", "bagian": ["أَ", "عْبُدُ"], "tandai": [0], "dari": ["abudu"]},
+        "teks": "Mudhari', aku menyembah"
+      },
+      {"kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ", "dari": ["iqra"]}, "teks": "Amr, bacalah"}
+    ],
+    "isi": "{fiil|Fi'il} adalah kata kerja. {madhi|Madhi} untuk yang sudah terjadi, {mudhari|mudhari'} untuk yang sedang atau akan, dan {amr|amr} untuk menyuruh.",
+    "selain": {
+      "kata": {"lokasi": "109:4:5", "teks": "عَبَدتُّمْ", "bagian": ["عَبَد", "تُّمْ"], "tandai": [1]},
+      "teks": "Madhi juga, dengan tambahan di belakang."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["jaa", "iqra", "abudu", "khalaqa", "qul"],
+          "kata": ["qul", "khalaqa", "iqra", "jaa", "abudu"],
+          "ingat": {
+            "qul": "Kata pertama surah al-Ikhlas.",
+            "khalaqa": "Ada di ayat kedua surah al-'Alaq, tentang manusia.",
+            "iqra": "Perintah pertama di surah al-'Alaq.",
+            "jaa": "Di an-Nashr, dipakai untuk pertolongan Allah.",
+            "abudu": "Mudhari' untuk aku. Ada di surah al-Kafirun."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru semua fi'il",
+      "syarat": ["jenis=fiil"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [
+            {"lokasi": "1:5", "kata": ["إِيَّاكَ", "نَعْبُدُ", "وَإِيَّاكَ", "نَسْتَعِينُ"]},
+            {"lokasi": "1:6", "kata": ["ٱهْدِنَا", "ٱلصِّرَٰطَ", "ٱلْمُسْتَقِيمَ"]}
+          ],
+          "petunjuk": "Ketuk fi'ilnya. Ada tiga.",
+          "jawab": ["1:5:2", "1:5:4", "1:6:1"],
+          "umpan": {
+            "1:5:1": "Kata ini berarti hanya kepada-Mu. Itu bukan perbuatan.",
+            "1:5:2": "Benar, mudhari', artinya kami menyembah. Cari lagi.",
+            "1:5:3": "Kata ini berarti dan hanya kepada-Mu. Itu bukan perbuatan.",
+            "1:5:4": "Benar, mudhari', artinya kami memohon pertolongan. Cari lagi.",
+            "1:6:1": "Benar, perintah yang dipakai untuk berdoa, artinya tunjukilah kami. Cari lagi.",
+            "1:6:2": "Kata ini berarti jalan. Itu isim.",
+            "1:6:3": "Ini kata sifat, artinya lurus. Itu isim."
+          },
+          "alasan": "Dua mudhari' diawali نَ, dan satu lagi perintah yang menjadi doa."
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "96:1", "kata": ["ٱقْرَأْ", "بِٱسْمِ", "رَبِّكَ", "ٱلَّذِى", "خَلَقَ"]}],
+          "petunjuk": "Ketuk fi'ilnya. Ada dua.",
+          "jawab": ["96:1:1", "96:1:5"],
+          "umpan": {
+            "96:1:1": "Benar, amr, artinya bacalah. Cari lagi.",
+            "96:1:2": "Kata ini berarti dengan nama. Itu isim yang ditempeli بِ.",
+            "96:1:3": "Kata ini berarti Tuhanmu. Itu isim.",
+            "96:1:4": "Kata ini berarti yang. Itu isim penghubung.",
+            "96:1:5": "Benar, madhi, artinya menciptakan. Cari lagi."
+          },
+          "alasan": "Yang pertama perintah, yang terakhir sudah terjadi.",
+          "arti": {"ayat": "96:1", "teks": "Bacalah dengan (menyebut) nama Tuhan-mu Yang menciptakan,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "109:2", "kata": ["لَآ", "أَعْبُدُ", "مَا", "تَعْبُدُونَ"]}],
+          "petunjuk": "Ketuk fi'ilnya. Ada dua.",
+          "jawab": ["109:2:2", "109:2:4"],
+          "umpan": {
+            "109:2:1": "Kata ini berarti tidak. Itu huruf.",
+            "109:2:2": "Benar, mudhari', artinya aku menyembah. Cari lagi.",
+            "109:2:3": "Kata ini berarti apa yang. Itu bukan perbuatan.",
+            "109:2:4": "Benar, mudhari', artinya kalian menyembah. Cari lagi."
+          },
+          "alasan": "Akarnya sama. Yang berganti hanya pelakunya, aku dan kalian.",
+          "arti": {"ayat": "109:2", "teks": "Aku tidak akan menyembah apa yang kamu sembah."}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "109:2", "kata": ["لَآ", "أَعْبُدُ", "مَا", "تَعْبُدُونَ"]},
+        {"lokasi": "96:1", "kata": ["ٱقْرَأْ", "بِٱسْمِ", "رَبِّكَ", "ٱلَّذِى", "خَلَقَ"]},
+        {"lokasi": "112:1", "kata": ["قُلْ", "هُوَ", "ٱللَّهُ", "أَحَدٌ"]},
+        {"lokasi": "110:1", "kata": ["إِذَا", "جَآءَ", "نَصْرُ", "ٱللَّهِ", "وَٱلْفَتْحُ"]},
+        {"lokasi": "55:3", "kata": ["خَلَقَ", "ٱلْإِنسَـٰنَ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "109:2:2",
+          "pilihan": ["iqra", "abudu", "jaa", "qul"],
+          "jawab": 1,
+          "alasan": "Ada أَ di depannya, jadi mudhari' untuk aku."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "96:1:1",
+          "pilihan": ["qul", "khalaqa", "abudu", "iqra"],
+          "jawab": 3,
+          "alasan": "Bentuknya amr, jadi menyuruh."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "112:1:1",
+          "pilihan": ["qul", "iqra", "jaa", "khalaqa"],
+          "jawab": 0,
+          "alasan": "Bentuknya amr, jadi menyuruh."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "110:1:2",
+          "pilihan": ["khalaqa", "qul", "jaa", "abudu"],
+          "jawab": 2,
+          "alasan": "Kata sesudahnya berarti pertolongan."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "55:3:1",
+          "pilihan": ["abudu", "khalaqa", "jaa", "iqra"],
+          "jawab": 1,
+          "alasan": "Bentuknya madhi. Kata sesudahnya berarti manusia."
+        }
+      ]
+    }
+  ]
+}

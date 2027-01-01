@@ -15,6 +15,7 @@
     "waktu=madhi": {"nama": "Fi'il madhi", "pelajaran": "3.1", "berarti": "fiil"},
     "waktu=mudhari": {"nama": "Fi'il mudhari'", "pelajaran": "3.1", "berarti": "fiil"},
     "waktu=amr": {"nama": "Fi'il amr", "pelajaran": "3.1", "berarti": "fiil"},
+    "fiil=tanda": {"nama": "Tanda fi'il", "pelajaran": "3.2", "berarti": "fiil"},
     "madhi=dia": {"nama": "dia laki-laki", "pelajaran": "3.3", "berarti": "fiil", "bentuk": "waktu=madhi;orang=3;jins=lk;jumlah=satu"},
     "madhi=dia-pr": {"nama": "dia perempuan", "pelajaran": "3.3", "berarti": "fiil", "bentuk": "waktu=madhi;orang=3;jins=pr;jumlah=satu"},
     "madhi=mereka": {"nama": "mereka", "pelajaran": "3.3", "berarti": "fiil", "bentuk": "waktu=madhi;orang=3;jins=lk;jumlah=banyak"},
