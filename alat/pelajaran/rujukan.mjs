@@ -141,6 +141,25 @@ function bertandaFiil(k, r) {
 const FRASA = {
   'fiil=tanda': ([a, b], r) => (penandaFiil(a, r) && b.jenis === 'fiil' ? true : gabung([a, b].map((k) => bertandaFiil(k, r)))),
 };
+
+/**
+ * Fi'il yang ditempeli kata ganti yang dikenai perbuatan: خَلَقَكُمْ, أَعْطَيْنَٰكَ. Kata ganti pertama yang cocok
+ * dengan pelakunya adalah pelaku, misalnya نَا di خَلَقْنَا. "Dia" tidak punya akhiran pelaku, jadi kata ganti
+ * di belakangnya pasti yang dikenai. null kalau kata gantinya ada tetapi tidak ditulis, misalnya يَهْدِينِ.
+ */
+function berobjek(k, r) {
+  const potongan = r.potongan.get(k.lokasi);
+  const fiil = inti(potongan).filter((p) => p.jenis === 'fiil');
+  if (fiil.length !== 1) return false;
+  const pelaku = (p) => ['orang', 'jins', 'jumlah'].map((x) => new RegExp(`${x}=(\\w+)`).exec(p.bentuk)?.[1]).join();
+  const siapa = pelaku(fiil[0]);
+  const akhiran = potongan.filter((p) => p.peran === 'akhiran' && p.kelas === 'PRON');
+  const letak = /^3,\w+,satu$/.test(siapa) ? -1 : akhiran.findIndex((p) => pelaku(p) === siapa);
+  const objek = akhiran.filter((_, i) => i !== letak);
+  if (!objek.length) return false;
+  return objek.some((p) => p.teks && p.teks !== 'نِ') ? true : null;
+}
+
 const gabung = (hasil) => (hasil.includes(true) ? true : hasil.includes(null) ? null : false);
 export const bolehFrasa = (syarat) => Object.hasOwn(FRASA, syarat);
 
@@ -160,6 +179,7 @@ export function penuhi(syarat, k, r) {
   }
   const { kelas } = r;
   if (syarat === 'fiil=tanda') return bertandaFiil(k, r);
+  if (syarat === 'fiil=objek') return berobjek(k, r);
   if (syarat === 'al') {
     if (kelas.get(k.lokasi).includes('DET')) return true;
     // ٱللَّه, ٱلَّذِينَ, dan sejenisnya: tampak berawalan ال, tetapi sumber tidak menandainya.

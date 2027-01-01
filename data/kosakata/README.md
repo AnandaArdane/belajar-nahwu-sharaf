@@ -51,7 +51,7 @@ Arti yang diganti atau dirujuk ke ayat lain, karena terjemahan ayat contohnya be
 
 ## Kata Tahap 3
 
-`tahap-3.json` berisi kata yang artinya dijelaskan di Tahap 3 dan belum ada di tahap sebelumnya. Yang sudah ada baru untuk 3.1 sampai 3.5. Fi'il ditulis dengan bentuk yang pertama ditemui di pelajarannya, misalnya أَعْبُدُ di 3.1 dan ءَامَنُوا۟ di 3.3.
+`tahap-3.json` berisi kata yang artinya dijelaskan di Tahap 3 dan belum ada di tahap sebelumnya. Fi'il ditulis dengan bentuk yang pertama ditemui di pelajarannya, misalnya أَعْبُدُ di 3.1 dan ءَامَنُوا۟ di 3.3.
 
 ## Memeriksa
 

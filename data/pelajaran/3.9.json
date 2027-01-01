@@ -1,0 +1,576 @@
+{
+  "format": 1,
+  "id": "3.9",
+  "judul": "Dhamir muttashil (kata ganti objek)",
+  "pendek": "Kata ganti objek",
+  "gambaran": "Kata ganti juga bisa menempel di akhir fi'il. Artinya orang yang dikenai perbuatan, misalnya menciptakan kalian.",
+  "poin": ["Tempelan untuk kamu dan kalian", "Nun tambahan untuk aku", "Kami: pelaku, atau yang dikenai?"],
+  "warna": "fiil",
+  "kata": {"lokasi": "64:2:3", "teks": "خَلَقَكُمْ", "bagian": ["خَلَقَ", "كُمْ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Kata ganti objek",
+          "kata": {"lokasi": "64:2:3", "teks": "خَلَقَكُمْ", "bagian": ["خَلَقَ", "كُمْ"], "tandai": [1]},
+          "arti": "Tempelan di akhir fi'il yang menunjukkan siapa yang dikenai perbuatan.",
+          "isi": "Dia menciptakan siapa? Bagian jingga tua menjawab: kalian."
+        }
+      ],
+      "catatan": "Karena satu tulisan bisa berisi satu kalimat penuh: pelakunya, perbuatannya, dan yang dikenai."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Siapa yang dikenai?",
+          "baris": [
+            {
+              "teks": "Kamu",
+              "ket": "Kami memberimu",
+              "kata": {"lokasi": "108:1:2", "teks": "أَعْطَيْنَـٰكَ", "bagian": ["أَعْطَيْنَـٰ", "كَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Kalian",
+              "ket": "Dia menciptakan kalian",
+              "kata": {"lokasi": "64:2:3", "teks": "خَلَقَكُمْ", "bagian": ["خَلَقَ", "كُمْ"], "tandai": [1]}
+            },
+            {
+              "teks": "Aku",
+              "ket": "Dia menciptakanku",
+              "kata": {"lokasi": "26:78:2", "teks": "خَلَقَنِى", "bagian": ["خَلَقَ", "نِى"], "tandai": [1]}
+            },
+            {
+              "teks": "Dia",
+              "ket": "Mengekalkannya",
+              "kata": {"lokasi": "104:3:4", "teks": "أَخْلَدَهُۥ", "bagian": ["أَخْلَدَ", "هُۥ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "untuk “aku” ada tambahan nun, jadi -nii. Pada {isim|isim} cukup -ii, seperti رَبِّى."
+    },
+    "dalam": {
+      "judul": "Pelaku atau yang dikenai?",
+      "isi": "Lihat huruf sebelum نا. Satu {harakat|harakat} membalik artinya.",
+      "baris": [
+        {
+          "teks": "Hurufnya mati: pelaku",
+          "ket": "Kami menciptakan",
+          "kata": {"lokasi": "95:4:2", "teks": "خَلَقْنَا", "bagian": ["خَلَقْ", "نَا"], "tandai": [1]}
+        },
+        {
+          "teks": "Hurufnya berbunyi a: yang dikenai",
+          "ket": "Allah menjanjikan kepada kami",
+          "kata": {"lokasi": "33:22:8", "teks": "وَعَدَنَا", "bagian": ["وَعَدَ", "نَا"], "tandai": [1]}
+        },
+        {
+          "teks": "Kalau dua-duanya ada",
+          "ket": "Pelakunya dulu, lalu yang dikenai",
+          "kata": {"lokasi": "108:1:2", "teks": "أَعْطَيْنَـٰكَ", "bagian": ["أَعْطَيْنَـٰ", "كَ"], "tandai": [1]}
+        }
+      ],
+      "rujukan": "Jami' ad-Durus al-'Arabiyyah, bab dhamir"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "“Aku melihatnya.” Ada dua orang di kalimat itu: aku yang melihat, dan dia yang dilihat. Di bahasa Arab, keduanya bisa masuk dalam satu kata.",
+          "Akhirannya sama dengan akhiran milik di pelajaran 2.10. Di {isim|isim} artinya milik, di {fiil|fi'il} artinya yang dikenai."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Akhiran yang sama, tempat yang baru",
+        "isi": [
+          "Di pelajaran 2.10, akhiran seperti -ka dan -hum menempel pada {isim|isim} dan artinya milik. Sekarang akhiran itu menempel pada {fiil|fi'il}. Artinya berubah menjadi orang yang dikenai perbuatan.",
+          "Cuma “-ku” yang sedikit berbeda. Di {fiil|fi'il}, ada nun tambahan sebelum ya', jadi dibaca -nii."
+        ],
+        "baris": [
+          {
+            "teks": "Di isim",
+            "ket": "Tuhanmu: kamu yang punya Tuhan",
+            "kata": [{"lokasi": "2:30:3", "teks": "رَبُّكَ", "bagian": ["رَبُّ", "كَ"], "tandai": [1]}]
+          },
+          {
+            "teks": "Di fi'il",
+            "ket": "Dia menciptakanmu: kamu yang diciptakan",
+            "kata": [{"lokasi": "18:37:8", "teks": "خَلَقَكَ", "bagian": ["خَلَقَ", "كَ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Dia menciptakan siapa?",
+        "isi": "Bagian depannya berarti “Dia menciptakan”, dan selalu sama. Bagian jingga tua menjawab “siapa yang diciptakan?”",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Aku",
+                "arti": "Dia menciptakanku",
+                "kata": {"lokasi": "26:78:2", "teks": "خَلَقَنِى", "bagian": ["خَلَقَ", "نِى"], "tandai": [1]},
+                "baca": "khalaqanii"
+              },
+              {
+                "nama": "Kami",
+                "arti": "Dia menciptakan kami",
+                "kata": {"bentuk": "خَلَقَنَا", "bagian": ["خَلَقَ", "نَا"], "tandai": [1]},
+                "baca": "khalaqanaa"
+              },
+              {
+                "nama": "Kamu, laki-laki",
+                "arti": "Dia menciptakanmu",
+                "kata": {"lokasi": "82:7:2", "teks": "خَلَقَكَ", "bagian": ["خَلَقَ", "كَ"], "tandai": [1]},
+                "baca": "khalaqaka"
+              },
+              {
+                "nama": "Kalian",
+                "arti": "Dia menciptakan kalian",
+                "kata": {"lokasi": "64:2:3", "teks": "خَلَقَكُمْ", "bagian": ["خَلَقَ", "كُمْ"], "tandai": [1]},
+                "baca": "khalaqakum"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Dia menciptakan siapa?",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Dia, laki-laki",
+                "arti": "Dia menciptakannya",
+                "kata": {"bentuk": "خَلَقَهُ", "bagian": ["خَلَقَ", "هُ"], "tandai": [1]},
+                "baca": "khalaqahu"
+              },
+              {
+                "nama": "Dia, perempuan",
+                "arti": "Dia menciptakannya",
+                "kata": {"lokasi": "16:5:2", "teks": "خَلَقَهَا", "bagian": ["خَلَقَ", "هَا"], "tandai": [1]},
+                "baca": "khalaqahaa"
+              },
+              {
+                "nama": "Mereka",
+                "arti": "Dia menciptakan mereka",
+                "kata": {"lokasi": "11:119:6", "teks": "خَلَقَهُمْ", "bagian": ["خَلَقَ", "هُمْ"], "tandai": [1]},
+                "baca": "khalaqahum"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Membelah satu kata jadi tiga",
+        "isi": "Contohnya “Kami menciptakan kalian”.",
+        "baris": [
+          {"teks": "Perbuatannya", "ket": "Menciptakan, dari خ ل ق", "kata": [{"bentuk": "خَلَقْنَاكُمْ"}]},
+          {
+            "teks": "Pelakunya",
+            "ket": "-naa sesudah huruf mati: Kami",
+            "kata": [{"lokasi": "15:26:2", "teks": "خَلَقْنَا", "bagian": ["خَلَقْ", "نَا"], "tandai": [1]}]
+          },
+          {
+            "teks": "Yang dikenai",
+            "ket": "-kum: kalian",
+            "kata": [{"bentuk": "خَلَقْنَاكُمْ", "bagian": ["خَلَقْنَا", "كُمْ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Kautsar ayat 1",
+        "isi": "Satu tulisan di tengah berisi satu kalimat.",
+        "ayat": {"lokasi": "108:1", "teks": "إِنَّآ أَعْطَيْنَـٰكَ ٱلْكَوْثَرَ"},
+        "baris": [
+          {"arti": "sungguh, Kami", "baca": "innaa", "kata": {"lokasi": "108:1:1", "teks": "إِنَّآ"}},
+          {
+            "arti": "Kami telah memberimu",
+            "baca": "a'thainaaka",
+            "kata": {"lokasi": "108:1:2", "teks": "أَعْطَيْنَـٰكَ", "bagian": ["أَعْطَيْنَـٰ", "كَ"], "tandai": [1]}
+          },
+          {
+            "arti": "al-Kautsar, nikmat yang banyak",
+            "baca": "al-kautsara",
+            "kata": {"lokasi": "108:1:3", "teks": "ٱلْكَوْثَرَ"}
+          }
+        ],
+        "penutup": "Di kata tengah ada tiga bagian: memberi, Kami, dan -mu. Pelakunya disebut dulu, baru yang diberi."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Tertukar antara pelaku dan yang dikenai",
+            "benar": "خَلَقْنَا: Kami yang menciptakan. خَلَقَنَا: Dia menciptakan kami. Lihat huruf sebelum -naa."
+          },
+          {
+            "salah": "“-ku” di {fiil|fi'il} cukup -ii",
+            "benar": "Di {fiil|fi'il} harus -nii. Nun itu melindungi akhir fi'ilnya supaya tidak jadi i."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari yang dikenai",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu fi'il yang ada tempelan objeknya.",
+          "ajak": "Cari fi'il yang menjawab “siapa yang dikenai?”",
+          "ubin": [
+            {"kata": {"lokasi": "64:2:3", "teks": "خَلَقَكُمْ"}},
+            {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}},
+            {"kata": {"lokasi": "108:1:2", "teks": "أَعْطَيْنَـٰكَ"}},
+            {"kata": {"lokasi": "95:4:2", "teks": "خَلَقْنَا"}},
+            {"kata": {"lokasi": "26:78:2", "teks": "خَلَقَنِى"}},
+            {"kata": {"lokasi": "12:68:2", "teks": "دَخَلُوا۟"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang ujungnya menunjukkan orang yang dikenai.",
+          "nama": "Kata ganti objek",
+          "isi": "Benar. Tempelan di akhirnya menunjukkan siapa yang dikenai."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang berarti “Dia menciptakanku”.",
+          "ajak": "Lihat ujung katanya.",
+          "ubin": [
+            {"kata": {"lokasi": "64:2:3", "teks": "خَلَقَكُمْ"}},
+            {"kata": {"lokasi": "95:4:2", "teks": "خَلَقْنَا"}},
+            {"kata": {"lokasi": "26:78:2", "teks": "خَلَقَنِى"}},
+            {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. Untuk aku, ujungnya -nii.",
+          "nama": "Menciptakanku",
+          "kata": {"lokasi": "26:78:2", "teks": "خَلَقَنِى"},
+          "isi": "Benar. Akhiran -nii artinya aku yang dikenai."
+        },
+        {
+          "minta": "“Dia menciptakanmu” memakai akhiran yang mana?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "-ka"}, {"teks": "-hu"}, {"teks": "-nii"}],
+          "benar": [0],
+          "salah": "Belum. Yang dikenai adalah kamu.",
+          "nama": "Menciptakanmu",
+          "kata": {"lokasi": "82:7:2", "teks": "خَلَقَكَ", "bagian": ["خَلَقَ", "كَ"], "tandai": [1]},
+          "isi": "Benar. -ka artinya kamu, yang dikenai perbuatan."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Tempelan sama, arti berbeda",
+      "isi": "Pada {isim|isim}, tempelan seperti -ka artinya milik. Pada {fiil|fi'il}, tempelan yang sama menunjukkan siapa yang dikenai perbuatan.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "Tuhanmu",
+            "kata": {"lokasi": "93:3:3", "teks": "رَبُّكَ", "bagian": ["رَبُّ", "كَ"], "tandai": [1]}
+          },
+          {
+            "label": "menciptakanmu",
+            "kata": {"lokasi": "82:7:2", "teks": "خَلَقَكَ", "bagian": ["خَلَقَ", "كَ"], "tandai": [1]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Kalian, aku, dan mereka",
+      "isi": "Untuk “aku” ada nun tambahan, jadi dibaca -nii. Tempelan lainnya sama dengan yang menempel pada {isim|isim}.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "menciptakan kalian",
+            "kata": {"lokasi": "64:2:3", "teks": "خَلَقَكُمْ", "bagian": ["خَلَقَ", "كُمْ"], "tandai": [1]}
+          },
+          {
+            "label": "menciptakanku",
+            "kata": {"lokasi": "26:78:2", "teks": "خَلَقَنِى", "bagian": ["خَلَقَ", "نِى"], "tandai": [1]}
+          },
+          {
+            "label": "memberi mereka makanan",
+            "kata": {"lokasi": "106:4:2", "teks": "أَطْعَمَهُم", "bagian": ["أَطْعَمَ", "هُم"], "tandai": [1], "dari": ["athama"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Kami: pelaku, atau yang dikenai?",
+      "isi": "Lihat huruf sebelum -naa. Kalau mati, “kami” adalah pelakunya. Kalau berbunyi a, “kami” yang dikenai.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "Kami menciptakan",
+            "kata": {"lokasi": "95:4:2", "teks": "خَلَقْنَا", "bagian": ["خَلَقْ", "نَا"], "tandai": [1]}
+          },
+          {
+            "label": "menjanjikan kami",
+            "kata": {"lokasi": "33:22:8", "teks": "وَعَدَنَا", "bagian": ["وَعَدَ", "نَا"], "tandai": [1]}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang ada objeknya?",
+    "syarat": "fiil=objek",
+    "benar": "{kunci} ditempeli objek.",
+    "salah": "{pilihan} tidak ditempeli objek.",
+    "lulus": "Kamu bisa membedakan pelaku dan yang dikenai. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "95:4:2", "teks": "خَلَقْنَا", "alasan": "Sebelum -naa hurufnya mati, jadi Kami pelakunya."},
+          {"lokasi": "96:2:1", "teks": "خَلَقَ", "alasan": "Tidak ada tempelan di ujungnya."},
+          {"lokasi": "64:2:3", "teks": "خَلَقَكُمْ"},
+          {"lokasi": "93:3:3", "teks": "رَبُّكَ", "alasan": "Ini isim, jadi -ka artinya milik."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya menciptakan kalian."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "26:78:2", "teks": "خَلَقَنِى"},
+          {"lokasi": "51:56:2", "teks": "خَلَقْتُ", "alasan": "Ujungnya -tu, jadi aku pelakunya."},
+          {"lokasi": "3:51:3", "teks": "رَبِّى", "alasan": "Ini isim, artinya Tuhanku."},
+          {"lokasi": "2:30:25", "teks": "أَعْلَمُ", "alasan": "Artinya aku mengetahui, tanpa tempelan."}
+        ],
+        "jawab": 0,
+        "alasan": "Ujungnya -nii, artinya menciptakanku."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "12:51:13", "teks": "عَلِمْنَا", "alasan": "Sebelum -naa hurufnya mati, jadi kami pelakunya."},
+          {"lokasi": "109:6:2", "teks": "دِينُكُمْ", "alasan": "Ini isim, artinya agama kalian."},
+          {"lokasi": "109:4:5", "teks": "عَبَدتُّمْ", "alasan": "Ujungnya -tum, jadi kalian pelakunya."},
+          {"lokasi": "108:1:2", "teks": "أَعْطَيْنَـٰكَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Ujungnya -ka, artinya Kami memberimu."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "111:2:4", "teks": "مَالُهُۥ", "alasan": "Ini isim, artinya hartanya."},
+          {"lokasi": "104:3:4", "teks": "أَخْلَدَهُۥ"},
+          {"lokasi": "12:68:2", "teks": "دَخَلُوا۟", "alasan": "Ujungnya wawu, jadi mereka pelakunya."},
+          {"lokasi": "103:3:3", "teks": "ءَامَنُوا۟", "alasan": "Ujungnya wawu, jadi mereka pelakunya."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya mengekalkannya."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "2:34:2", "teks": "قُلْنَا", "alasan": "Sebelum -naa hurufnya mati, jadi kami pelakunya."},
+          {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ", "alasan": "Ujungnya -uuna, jadi mereka pelakunya."},
+          {"lokasi": "33:22:8", "teks": "وَعَدَنَا"},
+          {"lokasi": "106:2:1", "teks": "إِۦلَـٰفِهِمْ", "alasan": "Ini isim, artinya kebiasaan mereka."}
+        ],
+        "jawab": 2,
+        "alasan": "Sebelum -naa bunyinya a, jadi kami yang dikenai."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Siapa yang dikenai?",
+    "baris": [
+      {
+        "kata": {"lokasi": "82:7:2", "teks": "خَلَقَكَ", "bagian": ["خَلَقَ", "كَ"], "tandai": [1]},
+        "teks": "-ka, menciptakanmu"
+      },
+      {
+        "kata": {"lokasi": "64:2:3", "teks": "خَلَقَكُمْ", "bagian": ["خَلَقَ", "كُمْ"], "tandai": [1]},
+        "teks": "-kum, menciptakan kalian"
+      },
+      {
+        "kata": {"lokasi": "26:78:2", "teks": "خَلَقَنِى", "bagian": ["خَلَقَ", "نِى"], "tandai": [1]},
+        "teks": "-nii, menciptakanku"
+      },
+      {
+        "kata": {"lokasi": "106:4:2", "teks": "أَطْعَمَهُم", "bagian": ["أَطْعَمَ", "هُم"], "tandai": [1], "dari": ["athama"]},
+        "teks": "-hum, memberi mereka makanan"
+      }
+    ],
+    "isi": "Kata ganti di akhir {fiil|fi'il} menunjukkan siapa yang dikenai perbuatan. Kalau pelakunya juga menempel, pelaku disebut lebih dulu.",
+    "selain": {
+      "kata": {"lokasi": "95:4:2", "teks": "خَلَقْنَا", "bagian": ["خَلَقْ", "نَا"], "tandai": [1]},
+      "teks": "Huruf sebelumnya mati, jadi Kami pelakunya."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["khalaqa", "athama", "wajada", "akhlada", "jaala"],
+          "kata": ["akhlada", "wajada", "jaala", "athama", "khalaqa"],
+          "ingat": {
+            "khalaqa": "Di al-Infithar ayat 7, kata ini ditempeli -ka.",
+            "athama": "Di surah Quraisy, disebut sebelum kata lapar.",
+            "wajada": "Di adh-Dhuha, kata ini ditempeli -ka.",
+            "akhlada": "Di al-Humazah, dipakai untuk harta yang dikira membuat kekal.",
+            "jaala": "Di surah al-Fil ayat 5, kata ini ditempeli -hum."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru yang ditempeli objek",
+      "syarat": ["fiil=objek"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "93:7", "kata": ["وَوَجَدَكَ", "ضَآلًّا", "فَهَدَىٰ"]}],
+          "petunjuk": "Ketuk fi'il yang ditempeli objek. Ada satu.",
+          "jawab": ["93:7:1"],
+          "umpan": {
+            "93:7:1": "Benar, artinya dan Dia mendapatimu.",
+            "93:7:2": "Kata ini berarti orang yang bingung. Itu isim, karena bertanwin.",
+            "93:7:3": "Kata ini berarti lalu Dia memberi petunjuk. Tidak ada tempelan di ujungnya."
+          },
+          "alasan": "Ujungnya -ka, artinya kamu yang dikenai.",
+          "arti": {
+            "ayat": "93:7",
+            "teks": "Dan Dia mendapatimu sebagai seorang yang bingung, lalu Dia memberikan petunjuk."
+          }
+        },
+        {
+          "id": "buru-2",
+          "ayat": [
+            {"lokasi": "106:4", "kata": ["ٱلَّذِىٓ", "أَطْعَمَهُم", "مِّن", "جُوعٍ", "وَءَامَنَهُم", "مِّنْ", "خَوْفٍۭ"]}
+          ],
+          "petunjuk": "Ketuk fi'il yang ditempeli objek. Ada dua.",
+          "jawab": ["106:4:2", "106:4:5"],
+          "umpan": {
+            "106:4:1": "Kata ini berarti yang. Itu bukan perbuatan.",
+            "106:4:2": "Benar, artinya memberi mereka makanan. Cari lagi.",
+            "106:4:3": "Kata ini berarti dari. Itu huruf.",
+            "106:4:4": "Kata ini berarti lapar. Itu isim, karena bertanwin.",
+            "106:4:5": "Benar, artinya dan mengamankan mereka. Cari lagi.",
+            "106:4:6": "Kata ini berarti dari. Itu huruf.",
+            "106:4:7": "Kata ini berarti ketakutan. Itu isim, karena bertanwin."
+          },
+          "alasan": "Keduanya ditempeli -hum, artinya mereka yang dikenai.",
+          "arti": {
+            "ayat": "106:4",
+            "teks": "Yang telah memberi makanan kepada mereka untuk menghilangkan lapar dan mengamankan mereka dari ketakutan."
+          }
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "82:7", "kata": ["ٱلَّذِى", "خَلَقَكَ", "فَسَوَّىٰكَ", "فَعَدَلَكَ"]}],
+          "petunjuk": "Ketuk fi'il yang ditempeli objek. Ada tiga.",
+          "jawab": ["82:7:2", "82:7:3", "82:7:4"],
+          "umpan": {
+            "82:7:1": "Kata ini berarti yang. Itu bukan perbuatan.",
+            "82:7:2": "Benar, artinya menciptakanmu. Cari lagi.",
+            "82:7:3": "Benar, artinya lalu menyempurnakanmu. Cari lagi.",
+            "82:7:4": "Benar, artinya lalu menjadikanmu seimbang. Cari lagi."
+          },
+          "alasan": "Ketiganya ditempeli -ka, artinya kamu yang dikenai.",
+          "arti": {
+            "ayat": "82:7",
+            "teks": "Yang telah menciptakan kamu lalu menyempurnakan kejadianmu dan menjadikan (susunan tubuh)mu seimbang,"
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "64:2:1-3", "kata": ["هُوَ", "ٱلَّذِى", "خَلَقَكُمْ"]},
+        {"lokasi": "26:78", "kata": ["ٱلَّذِى", "خَلَقَنِى", "فَهُوَ", "يَهْدِينِ"]},
+        {"lokasi": "108:1", "kata": ["إِنَّآ", "أَعْطَيْنَـٰكَ", "ٱلْكَوْثَرَ"]},
+        {"lokasi": "104:3", "kata": ["يَحْسَبُ", "أَنَّ", "مَالَهُۥٓ", "أَخْلَدَهُۥ"]},
+        {"lokasi": "105:5", "kata": ["فَجَعَلَهُمْ", "كَعَصْفٍ", "مَّأْكُولٍۭ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "64:2:3",
+          "pilihan": [
+            {"teks": "kalian menciptakan", "dari": ["khalaqa"]},
+            {"teks": "menciptakan kalian", "dari": ["khalaqa"], "kutipan": "menciptakan kamu"},
+            {"teks": "menciptakan kami", "dari": ["khalaqa"]},
+            {"teks": "menciptakan mereka", "dari": ["khalaqa"]}
+          ],
+          "jawab": 1,
+          "alasan": "Ujungnya -kum. Kalian yang diciptakan, bukan pelakunya."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "26:78:2",
+          "pilihan": [
+            {"teks": "aku menciptakan", "dari": ["khalaqa"]},
+            {"teks": "menciptakanmu", "dari": ["khalaqa"]},
+            {"teks": "menciptakanku", "dari": ["khalaqa"], "kutipan": "menciptakan aku"},
+            {"teks": "memberiku makanan", "dari": ["athama"]}
+          ],
+          "jawab": 2,
+          "alasan": "Ujungnya -nii, jadi aku yang diciptakan."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "108:1:2",
+          "pilihan": [
+            {
+              "teks": "Kami memberikan kepadamu",
+              "dari": ["athaynaka"],
+              "kutipan": "Kami telah memberikan kepadamu"
+            },
+            {"teks": "kamu memberi Kami", "dari": ["athaynaka"]},
+            {"teks": "Kami menciptakanmu", "dari": ["khalaqa"]},
+            {"teks": "Kami mendapatimu", "dari": ["wajada"]}
+          ],
+          "jawab": 0,
+          "alasan": "Pelakunya Kami, lalu -ka menunjukkan yang diberi."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "104:3:4",
+          "pilihan": [
+            {"teks": "mengekalkanmu", "dari": ["akhlada"]},
+            {"teks": "menciptakannya", "dari": ["khalaqa"]},
+            {"teks": "mengekalkan mereka", "dari": ["akhlada"]},
+            {"teks": "mengekalkannya", "dari": ["akhlada"], "kutipan": "mengekalkannya"}
+          ],
+          "jawab": 3,
+          "alasan": "Ujungnya -hu, jadi dia yang dikekalkan."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "105:5:1",
+          "pilihan": [
+            {"teks": "lalu memberinya makanan", "dari": ["athama"]},
+            {"teks": "lalu menjadikan mereka", "dari": ["jaala"], "kutipan": "lalu Dia menjadikan mereka"},
+            {"teks": "lalu mereka menjadikan", "dari": ["jaala"]},
+            {"teks": "lalu menjadikanmu", "dari": ["jaala"]}
+          ],
+          "jawab": 1,
+          "alasan": "Ujungnya -hum, jadi mereka yang dikenai."
+        }
+      ]
+    }
+  ]
+}

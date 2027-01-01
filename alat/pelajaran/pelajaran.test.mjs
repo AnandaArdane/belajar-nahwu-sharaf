@@ -551,3 +551,13 @@ test('syarat fiil=tanda melihat tanda di katanya, dan pilihannya boleh dua kata'
   assert.match(masalah(pilihan('91:9:1-2', 'قَدْ أَفْلَحَ')), /قَدْ أَفْلَحَ juga memenuhi fiil=tanda/);
   assert.match(masalah(pilihan('91:9:1-3', 'قَدْ أَفْلَحَ مَن')), /paling banyak dua kata/);
 });
+
+test('syarat fiil=objek membedakan pelaku dan yang dikenai', () => {
+  const uji = (l) => penuhi('fiil=objek', r.kata.get(l), r);
+  // خَلَقَكُمْ, أَعْطَيْنَـٰكَ, خَلَقَنِى, أَخْلَدَهُۥ, ظَلَمُونَا, وَعَدَنَا
+  for (const l of ['64:2:3', '108:1:2', '26:78:2', '104:3:4', '2:57:14', '33:22:8']) assert.equal(uji(l), true, l);
+  // خَلَقْنَا, خَلَقْتُ, عَبَدتُّمْ, يَدْخُلُونَ, خَلَقَ, دِينُكُمْ
+  for (const l of ['95:4:2', '51:56:2', '109:4:5', '110:2:3', '96:2:1', '109:6:2']) assert.equal(uji(l), false, l);
+  // Ya' untuk aku tidak ditulis: يَهْدِينِ
+  assert.equal(uji('26:78:4'), null);
+});

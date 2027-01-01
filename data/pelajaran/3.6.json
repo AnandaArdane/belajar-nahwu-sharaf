@@ -1,0 +1,634 @@
+{
+  "format": 1,
+  "id": "3.6",
+  "judul": "Fi'il mudhari': huruf mudhara'ah",
+  "pendek": "Mudhari': huruf depannya",
+  "gambaran": "Fi'il mudhari' diawali satu huruf tambahan. Huruf itu memberi tahu pelakunya: aku, kami, kamu, atau dia.",
+  "poin": ["Hamzah untuk aku, nun untuk kami", "Ya' untuk dia, ta' untuk kamu", "Yang depannya mirip, tapi madhi"],
+  "warna": "fiil",
+  "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "bagian": ["نَ", "عْبُدُ"], "tandai": [0]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Huruf mudhara'ah",
+          "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "bagian": ["نَ", "عْبُدُ"], "tandai": [0]},
+          "arti": "Huruf tambahan di depan fi'il, penunjuk waktu dan pelakunya.",
+          "isi": "Dibaca na'budu, artinya kami menyembah. Huruf nun di depannya berarti “kami”."
+        }
+      ],
+      "catatan": "Karena huruf pertama ini memberi tahu dua hal sekaligus: waktunya sedang atau akan, dan siapa pelakunya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Empat huruf di depan",
+          "baris": [
+            {
+              "teks": "Hamzah: aku",
+              "ket": "Aku menyembah",
+              "kata": {"lokasi": "109:2:2", "teks": "أَعْبُدُ", "bagian": ["أَ", "عْبُدُ"], "tandai": [0]}
+            },
+            {
+              "teks": "Nun: kami",
+              "ket": "Kami menyembah",
+              "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "bagian": ["نَ", "عْبُدُ"], "tandai": [0]}
+            },
+            {
+              "teks": "Ya': dia, laki-laki",
+              "ket": "Dia mengetahui",
+              "kata": {"lokasi": "100:9:2", "teks": "يَعْلَمُ", "bagian": ["يَ", "عْلَمُ"], "tandai": [0]}
+            },
+            {
+              "teks": "Ta': kamu, atau dia perempuan",
+              "ket": "Kamu mengetahui",
+              "kata": {"lokasi": "5:116:32", "teks": "تَعْلَمُ", "bagian": ["تَ", "عْلَمُ"], "tandai": [0]}
+            }
+          ]
+        }
+      ],
+      "awas": "huruf depan yang sama belum tentu tambahan. تَبَّتْ juga diawali ta', tetapi itu {madhi|madhi}, dan ta'-nya huruf asli."
+    },
+    "dalam": {
+      "judul": "Cara menghafal keempatnya",
+      "isi": "Empat huruf itu dikumpulkan dalam satu kata: أنيت. Tiga di antaranya mirip huruf di kata gantinya.",
+      "baris": [
+        {
+          "teks": "Hamzah, seperti ana",
+          "ket": "Ana artinya aku",
+          "kata": {"lokasi": "109:4:2", "teks": "أَنَا۠", "bagian": ["أَ", "نَا۠"], "tandai": [0]}
+        },
+        {
+          "teks": "Nun, seperti nahnu",
+          "ket": "Nahnu artinya kami",
+          "kata": {"lokasi": "56:57:1", "teks": "نَحْنُ", "bagian": ["نَ", "حْنُ"], "tandai": [0]}
+        },
+        {
+          "teks": "Ya', untuk dia",
+          "ket": "Untuk laki-laki",
+          "kata": {"lokasi": "100:9:2", "teks": "يَعْلَمُ", "bagian": ["يَ", "عْلَمُ"], "tandai": [0]}
+        },
+        {
+          "teks": "Ta', seperti anta",
+          "ket": "Anta artinya kamu. Dia perempuan juga ta'",
+          "kata": {"lokasi": "2:32:10", "teks": "أَنتَ", "bagian": ["أَن", "تَ"], "tandai": [1]}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab af'al. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Tadi, untuk yang sudah terjadi, tambahannya di belakang. Sekarang, untuk yang sedang atau akan terjadi, tambahannya pindah ke depan.",
+          "Mirip awalan “ku-” dan “kau-” di bahasa Indonesia: kumakan, kaumakan. Awalannya memberi tahu siapa yang makan."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa yang ditambah di depan?",
+        "isi": [
+          "Untuk yang sedang atau akan terjadi, tandanya pindah ke depan kata. Satu huruf ditambahkan sebelum huruf pertama. Huruf itu memberi tahu siapa pelakunya, yaitu empat huruf yang baru kamu lihat.",
+          "Satu huruf dipakai dua kali: ta' bisa berarti “kamu” dan bisa berarti “dia, perempuan”. Bedanya dilihat dari kalimatnya."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Ganti huruf depannya saja",
+        "isi": "Di tabel ini cuma huruf berwarna yang berganti. Sisanya tetap, yaitu kata makan atau mengetahui.",
+        "grup": [
+          {
+            "nama": "Makan",
+            "baris": [
+              {
+                "nama": "Aku",
+                "arti": "Aku sedang atau akan makan",
+                "kata": {"bentuk": "آكُلُ", "bagian": ["آ", "كُلُ"], "tandai": [0]},
+                "baca": "aakulu"
+              },
+              {
+                "nama": "Kami",
+                "arti": "Kami sedang atau akan makan",
+                "kata": {"bentuk": "نَأْكُلُ", "bagian": ["نَ", "أْكُلُ"], "tandai": [0]},
+                "baca": "na'kulu"
+              },
+              {
+                "nama": "Kamu, laki-laki",
+                "arti": "Kamu sedang atau akan makan",
+                "kata": {"lokasi": "12:36:19", "teks": "تَأْكُلُ", "bagian": ["تَ", "أْكُلُ"], "tandai": [0]},
+                "baca": "ta'kulu"
+              },
+              {
+                "nama": "Dia, laki-laki",
+                "arti": "Dia sedang atau akan makan",
+                "kata": {"lokasi": "10:24:14", "teks": "يَأْكُلُ", "bagian": ["يَ", "أْكُلُ"], "tandai": [0]},
+                "baca": "ya'kulu"
+              },
+              {
+                "nama": "Dia, perempuan",
+                "arti": "Dia sedang atau akan makan",
+                "kata": {"lokasi": "12:36:19", "teks": "تَأْكُلُ", "bagian": ["تَ", "أْكُلُ"], "tandai": [0]},
+                "baca": "ta'kulu"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Ganti huruf depannya saja",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Mengetahui",
+            "baris": [
+              {
+                "nama": "Aku",
+                "arti": "Aku mengetahui",
+                "kata": {"lokasi": "2:30:25", "teks": "أَعْلَمُ", "bagian": ["أَ", "عْلَمُ"], "tandai": [0]},
+                "baca": "a'lamu"
+              },
+              {
+                "nama": "Kami",
+                "arti": "Kami mengetahui",
+                "kata": {"lokasi": "3:167:15", "teks": "نَعْلَمُ", "bagian": ["نَ", "عْلَمُ"], "tandai": [0]},
+                "baca": "na'lamu"
+              },
+              {
+                "nama": "Kamu, laki-laki",
+                "arti": "Kamu mengetahui",
+                "kata": {"lokasi": "5:116:32", "teks": "تَعْلَمُ", "bagian": ["تَ", "عْلَمُ"], "tandai": [0]},
+                "baca": "ta'lamu"
+              },
+              {
+                "nama": "Dia, laki-laki",
+                "arti": "Dia mengetahui",
+                "kata": {"lokasi": "2:77:5", "teks": "يَعْلَمُ", "bagian": ["يَ", "عْلَمُ"], "tandai": [0]},
+                "baca": "ya'lamu"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Dari sudah ke sedang",
+        "isi": "Contohnya mengubah “dia sudah makan” menjadi “dia sedang makan”.",
+        "baris": [
+          {
+            "teks": "Ambil bentuk “dia sudah”",
+            "ket": "Dibaca akala",
+            "kata": [{"lokasi": "5:3:17", "teks": "أَكَلَ"}]
+          },
+          {
+            "teks": "Tambah huruf di depan",
+            "ket": "Ya' untuk dia",
+            "kata": [{"lokasi": "10:24:14", "teks": "يَأْكُلُ", "bagian": ["يَ", "أْكُلُ"], "tandai": [0]}]
+          },
+          {
+            "teks": "Matikan huruf sesudahnya",
+            "ket": "Huruf pertama kata dasarnya jadi mati",
+            "kata": [{"lokasi": "10:24:14", "teks": "يَأْكُلُ", "bagian": ["يَ", "أْ", "كُلُ"], "tandai": [1]}]
+          },
+          {
+            "teks": "Akhirnya jadi berbunyi u",
+            "ket": "Ini bunyi asalnya. Bisa berubah, dan dibahas di Tahap 7",
+            "kata": [{"lokasi": "10:24:14", "teks": "يَأْكُلُ", "bagian": ["يَأْكُ", "لُ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Yang perlu dihafal",
+        "isi": "Ada dua hal yang tidak bisa ditebak dari bentuk “sudah”.",
+        "baris": [
+          {
+            "teks": "Bunyi huruf tengah",
+            "ket": "Bisa u, i, atau a: ya'kulu, yadhribu, ya'lamu",
+            "kata": [
+              {"lokasi": "10:24:14", "teks": "يَأْكُلُ"},
+              {"lokasi": "13:17:24", "teks": "يَضْرِبُ"},
+              {"lokasi": "2:77:5", "teks": "يَعْلَمُ"}
+            ]
+          },
+          {
+            "teks": "Huruf depan kadang dibaca u",
+            "ket": "Kalau bentuk “sudah”-nya empat huruf. Bumi menceritakan",
+            "kata": [{"lokasi": "99:4:2", "teks": "تُحَدِّثُ", "bagian": ["تُ", "حَدِّثُ"], "tandai": [0]}]
+          },
+          {
+            "teks": "“Aku makan” ditulis آ",
+            "ket": "Dua hamzah bertemu, jadi dibaca panjang",
+            "kata": [{"bentuk": "آكُلُ", "bagian": ["آ", "كُلُ"], "tandai": [0]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Fatihah ayat 5",
+        "isi": "Di ayat ini ada dua {fiil|fi'il} {mudhari|mudhari'}. Dua-duanya diawali nun.",
+        "ayat": {"lokasi": "1:5", "teks": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ"},
+        "baris": [
+          {"arti": "hanya kepada Engkau", "baca": "iyyaaka", "kata": {"lokasi": "1:5:1", "teks": "إِيَّاكَ"}},
+          {
+            "arti": "kami menyembah",
+            "baca": "na'budu",
+            "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "bagian": ["نَ", "عْبُدُ"], "tandai": [0]}
+          },
+          {
+            "arti": "dan hanya kepada Engkau",
+            "baca": "wa iyyaaka",
+            "kata": {"lokasi": "1:5:3", "teks": "وَإِيَّاكَ"}
+          },
+          {
+            "arti": "kami memohon pertolongan",
+            "baca": "nasta'iinu",
+            "kata": {"lokasi": "1:5:4", "teks": "نَسْتَعِينُ", "bagian": ["نَ", "سْتَعِينُ"], "tandai": [0]}
+          }
+        ],
+        "penutup": "Huruf nun berarti “kami”. Jadi kita membacanya sebagai doa bersama, bukan “aku” sendiri."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Mengira ta' selalu berarti kamu",
+            "benar": "Ta' juga untuk “dia, perempuan”. Lihat siapa yang dibicarakan di kalimatnya."
+          },
+          {
+            "salah": "Menulis kata “sedang” secara terpisah",
+            "benar": "Waktunya sudah ada di bentuk katanya. يَأْكُلُ saja sudah berarti sedang atau akan makan."
+          },
+          {
+            "salah": "Tertukar dengan {madhi|madhi} yang huruf aslinya alif atau ta'",
+            "benar": "Dengarkan juga ujungnya. أَكَلَ berakhir a, jadi {madhi|madhi}. يَأْكُلُ berakhir u, jadi {mudhari|mudhari'}."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba lihat huruf depannya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu fi'il mudhari'.",
+          "ajak": "Lihat huruf depannya, lalu dengarkan ujungnya.",
+          "ubin": [
+            {"kata": {"lokasi": "109:2:2", "teks": "أَعْبُدُ"}},
+            {"kata": {"lokasi": "111:1:1", "teks": "تَبَّتْ"}},
+            {"kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}},
+            {"kata": {"lokasi": "5:3:17", "teks": "أَكَلَ"}},
+            {"kata": {"lokasi": "100:9:2", "teks": "يَعْلَمُ"}},
+            {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang huruf depannya tambahan, bukan huruf asli.",
+          "nama": "Mudhari'",
+          "isi": "Benar. Ada huruf tambahan di depannya yang memberi tahu pelakunya."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang pelakunya “kami”.",
+          "ajak": "Lihat huruf depannya lagi.",
+          "ubin": [
+            {"kata": {"lokasi": "109:2:2", "teks": "أَعْبُدُ"}},
+            {"kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}},
+            {"kata": {"lokasi": "100:9:2", "teks": "يَعْلَمُ"}},
+            {"kata": {"lokasi": "5:116:32", "teks": "تَعْلَمُ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Cari yang diawali nun.",
+          "nama": "Kami",
+          "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "bagian": ["نَ", "عْبُدُ"], "tandai": [0]},
+          "isi": "Benar. Diawali nun, artinya kami menyembah."
+        },
+        {
+          "minta": "Kamu ingin bilang “aku sedang makan”. Pilih yang mana?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [
+            {"kata": {"lokasi": "10:24:14", "teks": "يَأْكُلُ"}},
+            {"kata": {"bentuk": "آكُلُ"}},
+            {"kata": {"bentuk": "أَكَلْتُ"}},
+            {"kata": {"bentuk": "نَأْكُلُ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Kata ini tentang “aku”, dan belum selesai dikerjakan.",
+          "nama": "Aku sedang makan",
+          "kata": {"bentuk": "آكُلُ", "bagian": ["آ", "كُلُ"], "tandai": [0]},
+          "isi": "Benar. Dibaca aakulu. Kalau أَكَلْتُ, artinya aku sudah makan."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Hamzah untuk aku, nun untuk kami",
+      "isi": "Kata dasarnya sama, menyembah. Huruf depannya yang berganti, dan pelakunya ikut berganti.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "aku menyembah",
+            "kata": {"lokasi": "109:2:2", "teks": "أَعْبُدُ", "bagian": ["أَ", "عْبُدُ"], "tandai": [0]}
+          },
+          {
+            "label": "kami menyembah",
+            "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "bagian": ["نَ", "عْبُدُ"], "tandai": [0], "dari": ["nabudu"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Ya' untuk dia, ta' untuk kamu",
+      "isi": "Ya' dipakai untuk dia laki-laki. Ta' dipakai untuk kamu laki-laki. Kepada Allah, ta' diartikan Engkau.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "dia mengetahui",
+            "kata": {"lokasi": "100:9:2", "teks": "يَعْلَمُ", "bagian": ["يَ", "عْلَمُ"], "tandai": [0]}
+          },
+          {
+            "label": "Engkau mengetahui",
+            "kata": {"lokasi": "5:116:32", "teks": "تَعْلَمُ", "bagian": ["تَ", "عْلَمُ"], "tandai": [0]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Ta' yang lain",
+      "isi": "Ta' juga untuk dia perempuan. Di kata pertama pelakunya bumi, dan bumi {muannats|muannats}. Kata kedua {madhi|madhi}, karena ta'-nya huruf asli.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "bumi menceritakan",
+            "kata": {"lokasi": "99:4:2", "teks": "تُحَدِّثُ", "bagian": ["تُ", "حَدِّثُ"], "tandai": [0], "dari": ["tuhadditsu"]}
+          },
+          {"label": "bukan mudhari'", "kata": {"lokasi": "111:1:1", "teks": "تَبَّتْ"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana untuk “kami”?",
+    "syarat": "mudhari=kami",
+    "benar": "{kunci} untuk kami.",
+    "salah": "{pilihan} bukan untuk kami.",
+    "lulus": "Kamu bisa menebak pelaku mudhari' dari huruf depannya. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "109:2:2", "teks": "أَعْبُدُ", "alasan": "Diawali hamzah, untuk aku."},
+          {"lokasi": "1:5:2", "teks": "نَعْبُدُ"},
+          {"lokasi": "100:9:2", "teks": "يَعْلَمُ", "alasan": "Diawali ya', untuk dia."},
+          {"lokasi": "19:42:6", "teks": "تَعْبُدُ", "alasan": "Diawali ta', untuk kamu."}
+        ],
+        "jawab": 1,
+        "alasan": "Diawali nun tambahan."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "2:30:25", "teks": "أَعْلَمُ", "alasan": "Diawali hamzah, untuk aku."},
+          {"lokasi": "2:77:5", "teks": "يَعْلَمُ", "alasan": "Diawali ya', untuk dia."},
+          {"lokasi": "5:116:32", "teks": "تَعْلَمُ", "alasan": "Diawali ta', untuk kamu."},
+          {"lokasi": "3:167:15", "teks": "نَعْلَمُ"}
+        ],
+        "jawab": 3,
+        "alasan": "Diawali nun tambahan."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "2:30:19", "teks": "نُسَبِّحُ"},
+          {"lokasi": "2:101:10", "teks": "نَبَذَ", "alasan": "Nun-nya huruf asli. Ini madhi, untuk dia."},
+          {"lokasi": "17:44:12", "teks": "يُسَبِّحُ", "alasan": "Diawali ya', untuk dia."},
+          {"lokasi": "99:4:2", "teks": "تُحَدِّثُ", "alasan": "Diawali ta', untuk dia perempuan."}
+        ],
+        "jawab": 0,
+        "alasan": "Diawali nun tambahan."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "10:41:11", "teks": "أَعْمَلُ", "alasan": "Diawali hamzah, untuk aku."},
+          {"lokasi": "14:42:6", "teks": "يَعْمَلُ", "alasan": "Diawali ya', untuk dia."},
+          {"lokasi": "7:53:30", "teks": "نَعْمَلُ"},
+          {"lokasi": "111:1:1", "teks": "تَبَّتْ", "alasan": "Ini madhi, dan ta'-nya huruf asli."}
+        ],
+        "jawab": 2,
+        "alasan": "Diawali nun tambahan."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "111:3:2", "teks": "نَارًا", "alasan": "Artinya api. Ini isim, karena bertanwin."},
+          {"lokasi": "43:80:5", "teks": "نَسْمَعُ"},
+          {"lokasi": "20:46:6", "teks": "أَسْمَعُ", "alasan": "Diawali hamzah, untuk aku."},
+          {"lokasi": "2:171:9", "teks": "يَسْمَعُ", "alasan": "Diawali ya', untuk dia."}
+        ],
+        "jawab": 1,
+        "alasan": "Diawali nun tambahan."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Empat huruf di depan",
+    "baris": [
+      {
+        "kata": {"lokasi": "109:2:2", "teks": "أَعْبُدُ", "bagian": ["أَ", "عْبُدُ"], "tandai": [0]},
+        "teks": "Hamzah, untuk aku"
+      },
+      {
+        "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "bagian": ["نَ", "عْبُدُ"], "tandai": [0], "dari": ["nabudu"]},
+        "teks": "Nun, untuk kami"
+      },
+      {
+        "kata": {"lokasi": "100:9:2", "teks": "يَعْلَمُ", "bagian": ["يَ", "عْلَمُ"], "tandai": [0]},
+        "teks": "Ya', untuk dia laki-laki"
+      },
+      {
+        "kata": {"lokasi": "5:116:32", "teks": "تَعْلَمُ", "bagian": ["تَ", "عْلَمُ"], "tandai": [0]},
+        "teks": "Ta', untuk kamu laki-laki"
+      }
+    ],
+    "isi": "Satu huruf di depan {mudhari|mudhari'} menunjukkan waktu dan pelakunya. Kalau depannya ta', lihat juga siapa yang dibicarakan di ayatnya.",
+    "selain": {
+      "kata": {"lokasi": "99:4:2", "teks": "تُحَدِّثُ", "bagian": ["تُ", "حَدِّثُ"], "tandai": [0]},
+      "teks": "Ta' di sini untuk dia perempuan, yaitu bumi."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "tashrif",
+      "judul": "Pasang bentuk untuk",
+      "petunjuk": "Coba tiap bentuk dan lihat bagian mana yang berubah.",
+      "soal": [
+        {
+          "id": "tashrif-1",
+          "akar": "ع ب د",
+          "syarat": "mudhari=kami",
+          "pilihan": [
+            {"lokasi": "109:2:2", "teks": "أَعْبُدُ"},
+            {"lokasi": "7:70:9", "teks": "يَعْبُدُ"},
+            {"lokasi": "1:5:2", "teks": "نَعْبُدُ"},
+            {"lokasi": "19:42:6", "teks": "تَعْبُدُ"}
+          ],
+          "jawab": 2,
+          "alasan": "Awalan {awalan} menandai pelaku “{pelaku}”."
+        },
+        {
+          "id": "tashrif-2",
+          "akar": "ع ل م",
+          "syarat": "mudhari=aku",
+          "pilihan": [
+            {"lokasi": "2:30:25", "teks": "أَعْلَمُ"},
+            {"lokasi": "3:167:15", "teks": "نَعْلَمُ"},
+            {"lokasi": "5:116:32", "teks": "تَعْلَمُ"},
+            {"lokasi": "2:77:5", "teks": "يَعْلَمُ"}
+          ],
+          "jawab": 0,
+          "alasan": "Awalan {awalan} menandai pelaku “{pelaku}”."
+        },
+        {
+          "id": "tashrif-3",
+          "akar": "س م ع",
+          "syarat": "mudhari=dia",
+          "pilihan": [
+            {"lokasi": "43:80:5", "teks": "نَسْمَعُ"},
+            {"lokasi": "19:98:12", "teks": "تَسْمَعُ"},
+            {"lokasi": "20:46:6", "teks": "أَسْمَعُ"},
+            {"lokasi": "2:171:9", "teks": "يَسْمَعُ"}
+          ],
+          "jawab": 3,
+          "alasan": "Awalan {awalan} menandai pelaku “{pelaku}”."
+        },
+        {
+          "id": "tashrif-4",
+          "akar": "ش ه د",
+          "syarat": "mudhari=dia-pr",
+          "pilihan": [
+            {"lokasi": "63:1:5", "teks": "نَشْهَدُ"},
+            {"lokasi": "24:24:2", "teks": "تَشْهَدُ"},
+            {"lokasi": "4:166:3", "teks": "يَشْهَدُ"},
+            {"lokasi": "6:19:28", "teks": "أَشْهَدُ"}
+          ],
+          "jawab": 1,
+          "alasan": "Awalan {awalan} menandai pelaku “{pelaku}”."
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru semua fi'il mudhari'",
+      "syarat": ["waktu=mudhari"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "1:5", "kata": ["إِيَّاكَ", "نَعْبُدُ", "وَإِيَّاكَ", "نَسْتَعِينُ"]}],
+          "petunjuk": "Ketuk fi'il mudhari'-nya. Ada dua.",
+          "jawab": ["1:5:2", "1:5:4"],
+          "umpan": {
+            "1:5:1": "Kata ini berarti hanya kepada-Mu. Itu bukan perbuatan.",
+            "1:5:2": "Benar, diawali nun, artinya kami menyembah. Cari lagi.",
+            "1:5:3": "Kata ini berarti dan hanya kepada-Mu. Itu bukan perbuatan.",
+            "1:5:4": "Benar, diawali nun, artinya kami memohon pertolongan. Cari lagi."
+          },
+          "alasan": "Keduanya diawali nun, jadi doa ini dibaca untuk “kami”.",
+          "arti": {
+            "ayat": "1:5",
+            "teks": "Hanya kepada Engkau-lah kami menyembah dan hanya kepada Engkau-lah kami memohon pertolongan."
+          }
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "87:6", "kata": ["سَنُقْرِئُكَ", "فَلَا", "تَنسَىٰٓ"]}],
+          "petunjuk": "Ketuk fi'il mudhari'-nya. Ada dua.",
+          "jawab": ["87:6:1", "87:6:3"],
+          "umpan": {
+            "87:6:1": "Benar, artinya Kami akan membacakan kepadamu. Nun-nya ada sesudah سَـ. Cari lagi.",
+            "87:6:2": "Kata ini berarti maka tidak. Itu huruf.",
+            "87:6:3": "Benar, diawali ta', artinya kamu lupa. Cari lagi."
+          },
+          "alasan": "Yang pertama untuk Kami, yang kedua untuk kamu.",
+          "arti": {
+            "ayat": "87:6",
+            "teks": "Kami akan membacakan (Al-Qur`ān) kepadamu (Muhammad) maka kamu tidak akan lupa,"
+          }
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "99:4", "kata": ["يَوْمَئِذٍ", "تُحَدِّثُ", "أَخْبَارَهَا"]}],
+          "petunjuk": "Ketuk fi'il mudhari'-nya. Ada satu.",
+          "jawab": ["99:4:2"],
+          "umpan": {
+            "99:4:1": "Kata ini berarti pada hari itu. Itu bukan perbuatan.",
+            "99:4:2": "Benar, diawali ta', artinya bumi menceritakan.",
+            "99:4:3": "Kata ini berarti berita-beritanya. Itu isim. Hamzah di depannya bukan untuk aku."
+          },
+          "alasan": "Ta' di sini untuk dia perempuan, yaitu bumi.",
+          "arti": {"ayat": "99:4", "teks": "pada hari itu bumi menceritakan beritanya,"}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "1:5", "kata": ["إِيَّاكَ", "نَعْبُدُ", "وَإِيَّاكَ", "نَسْتَعِينُ"]},
+        {"lokasi": "99:4", "kata": ["يَوْمَئِذٍ", "تُحَدِّثُ", "أَخْبَارَهَا"]},
+        {"lokasi": "75:6", "kata": ["يَسْـَٔلُ", "أَيَّانَ", "يَوْمُ", "ٱلْقِيَـٰمَةِ"]},
+        {"lokasi": "5:116:32-35", "kata": ["تَعْلَمُ", "مَا", "فِى", "نَفْسِى"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "1:5:4",
+          "pilihan": [
+            "yasalu",
+            "tuhadditsu",
+            {"teks": "kami memohon pertolongan", "dari": ["nastain"], "kutipan": "kami memohon pertolongan"},
+            {"teks": "kami menyembah", "dari": ["nabudu"]}
+          ],
+          "jawab": 2,
+          "alasan": "Diawali nun, jadi pelakunya kami."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "99:4:2",
+          "pilihan": ["nabudu", "tuhadditsu", "yasalu", "nastain"],
+          "jawab": 1,
+          "alasan": "Ta' di depannya untuk bumi, dan bumi muannats."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "75:6:1",
+          "pilihan": ["yasalu", "abudu", "tuhadditsu", "nastain"],
+          "jawab": 0,
+          "alasan": "Diawali ya', jadi pelakunya dia."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "5:116:32",
+          "pilihan": [
+            {"teks": "aku mengetahui", "dari": ["yalamu"]},
+            {"teks": "kami mengetahui", "dari": ["yalamu"]},
+            {"teks": "dia menciptakan", "dari": ["khalaqa"]},
+            {
+              "teks": "Engkau mengetahui",
+              "dari": ["alima"],
+              "kutipan": "Engkau mengetahui apa yang ada pada diriku"
+            }
+          ],
+          "jawab": 3,
+          "alasan": "Diawali ta'. Di ayat ini Nabi Isa berbicara kepada Allah."
+        }
+      ]
+    }
+  ]
+}

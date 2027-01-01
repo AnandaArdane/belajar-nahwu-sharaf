@@ -1,0 +1,687 @@
+{
+  "format": 1,
+  "id": "3.7",
+  "judul": "Fi'il mudhari': akhirannya",
+  "pendek": "Mudhari': akhirannya",
+  "gambaran": "Huruf depan memberi tahu siapa pelakunya. Akhiran memberi tahu jumlahnya, atau bahwa pelakunya perempuan.",
+  "poin": ["Mereka dan kalian", "Berdua, dan para perempuan", "Isim yang akhirannya sama"],
+  "warna": "fiil",
+  "kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ", "bagian": ["تَ", "عْبُدُ", "ونَ"], "tandai": [0, 2]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Akhiran mudhari'",
+          "kata": {"lokasi": "2:174:15", "teks": "يَأْكُلُونَ", "bagian": ["يَأْكُلُ", "ونَ"], "tandai": [1]},
+          "arti": "Bagian belakang mudhari' yang memberi tahu jumlah pelakunya.",
+          "isi": "Dibaca ya'kuluuna, artinya mereka makan. Ya' berarti “dia”, lalu akhirannya membuatnya menjadi “mereka”."
+        }
+      ],
+      "catatan": "Karena huruf depan saja belum cukup. “Dia makan” dan “mereka makan” sama-sama diawali ya'."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Banyak",
+          "baris": [
+            {
+              "teks": "Mereka",
+              "ket": "Depan ya', belakang -uuna",
+              "kata": {"lokasi": "2:174:15", "teks": "يَأْكُلُونَ", "bagian": ["يَ", "أْكُلُ", "ونَ"], "tandai": [0, 2]}
+            },
+            {
+              "teks": "Kalian",
+              "ket": "Depan ta', belakang -uuna",
+              "kata": {"lokasi": "3:49:33", "teks": "تَأْكُلُونَ", "bagian": ["تَ", "أْكُلُ", "ونَ"], "tandai": [0, 2]}
+            }
+          ]
+        },
+        {
+          "judul": "Berdua, dan satu perempuan",
+          "baris": [
+            {
+              "teks": "Mereka berdua",
+              "ket": "Depan ya', belakang -aani",
+              "kata": {"lokasi": "5:75:15", "teks": "يَأْكُلَانِ", "bagian": ["يَ", "أْكُلَ", "انِ"], "tandai": [0, 2]}
+            },
+            {
+              "teks": "Kamu, perempuan",
+              "ket": "Depan ta', belakang -iina",
+              "kata": {"lokasi": "27:33:12", "teks": "تَأْمُرِينَ", "bagian": ["تَ", "أْمُرِ", "ينَ"], "tandai": [0, 2]}
+            }
+          ]
+        }
+      ],
+      "awas": "{isim|isim} juga bisa berakhiran -uuna. عَـٰبِدُونَ artinya para penyembah. Tidak ada {hurufmudharaah|huruf mudhara'ah} di depannya, jadi isim."
+    },
+    "dalam": {
+      "judul": "Baca depan, lalu belakang",
+      "isi": "Contohnya تَأْكُلُونَ, kalian makan.",
+      "baris": [
+        {
+          "teks": "Depan: siapa",
+          "ket": "Ta' artinya kamu",
+          "kata": {"lokasi": "3:49:33", "teks": "تَأْكُلُونَ", "bagian": ["تَ", "أْكُلُونَ"], "tandai": [0]}
+        },
+        {
+          "teks": "Tengah: perbuatannya",
+          "ket": "Makan, dari أ ك ل",
+          "kata": {"lokasi": "3:49:33", "teks": "تَأْكُلُونَ"}
+        },
+        {
+          "teks": "Belakang: berapa",
+          "ket": "-uuna artinya banyak",
+          "kata": {"lokasi": "3:49:33", "teks": "تَأْكُلُونَ", "bagian": ["تَأْكُلُ", "ونَ"], "tandai": [1]}
+        },
+        {
+          "teks": "Para perempuan: -na pendek",
+          "ket": "Artinya mereka makan. Huruf sebelumnya mati",
+          "kata": {"lokasi": "12:48:8", "teks": "يَأْكُلْنَ", "bagian": ["يَأْكُلْ", "نَ"], "tandai": [1]}
+        }
+      ],
+      "rujukan": "an-Nahw al-Wadhih, bab af'al khamsah. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Bayangkan roti lapis. Roti di atas, isi di tengah, roti di bawah. {mudhari|Mudhari'} juga begitu: huruf depan, kata dasar, lalu akhiran.",
+          "Huruf depan menjawab “siapa?”. Akhiran menjawab “berapa orang?”, atau memberi tahu kalau pelakunya perempuan."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kenapa ada tambahan di belakang juga?",
+        "isi": [
+          "Huruf depan cuma memberi tahu orangnya: aku, kamu, atau dia. Jumlahnya belum jelas. Karena itu, sebagian bentuk mendapat akhiran.",
+          "Jadi {mudhari|mudhari'} dibaca dari dua sisi. Depan menjawab “siapa”, belakang menjawab “berapa”."
+        ],
+        "baris": [
+          {"teks": "-aani", "ket": "Berdua", "kata": [{"bentuk": "ـَانِ"}]},
+          {"teks": "-uuna", "ket": "Banyak, laki-laki/campuran", "kata": [{"bentuk": "ـُونَ"}]},
+          {"teks": "-iina", "ket": "Kamu, satu perempuan", "kata": [{"bentuk": "ـِينَ"}]},
+          {"teks": "-na", "ket": "Banyak, semuanya perempuan", "kata": [{"bentuk": "ـْنَ"}]}
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Semua bentuk mudhari': makan",
+        "isi": "Semuanya 14 bentuk, pasangannya sama dengan tabel {madhi|madhi} di pelajaran 3.5. Lihat bagian berwarna di depan, lalu di belakang.",
+        "grup": [
+          {
+            "nama": "Yang dibicarakan: dia dan mereka",
+            "baris": [
+              {
+                "nama": "Dia, laki-laki",
+                "arti": "Dia sedang makan",
+                "kata": {"lokasi": "10:24:14", "teks": "يَأْكُلُ", "bagian": ["يَ", "أْكُلُ"], "tandai": [0]},
+                "baca": "ya'kulu"
+              },
+              {
+                "nama": "Mereka berdua, laki-laki/campuran",
+                "arti": "Mereka berdua sedang makan",
+                "kata": {"lokasi": "5:75:15", "teks": "يَأْكُلَانِ", "bagian": ["يَ", "أْكُلَ", "انِ"], "tandai": [0, 2]},
+                "baca": "ya'kulaani"
+              },
+              {
+                "nama": "Mereka, laki-laki/campuran",
+                "arti": "Mereka sedang makan",
+                "kata": {"lokasi": "2:174:15", "teks": "يَأْكُلُونَ", "bagian": ["يَ", "أْكُلُ", "ونَ"], "tandai": [0, 2]},
+                "baca": "ya'kuluuna"
+              },
+              {
+                "nama": "Dia, perempuan",
+                "arti": "Dia sedang makan",
+                "kata": {"lokasi": "12:36:19", "teks": "تَأْكُلُ", "bagian": ["تَ", "أْكُلُ"], "tandai": [0]},
+                "baca": "ta'kulu"
+              },
+              {
+                "nama": "Mereka berdua, perempuan",
+                "arti": "Mereka berdua sedang makan",
+                "kata": {"bentuk": "تَأْكُلَانِ", "bagian": ["تَ", "أْكُلَ", "انِ"], "tandai": [0, 2]},
+                "baca": "ta'kulaani"
+              },
+              {
+                "nama": "Mereka, perempuan",
+                "arti": "Mereka sedang makan",
+                "kata": {"lokasi": "12:48:8", "teks": "يَأْكُلْنَ", "bagian": ["يَ", "أْكُلْ", "نَ"], "tandai": [0, 2]},
+                "baca": "ya'kulna"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Semua bentuk mudhari': makan",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Yang diajak bicara: kamu dan kalian",
+            "baris": [
+              {
+                "nama": "Kamu, laki-laki",
+                "arti": "Kamu sedang makan",
+                "kata": {"lokasi": "12:36:19", "teks": "تَأْكُلُ", "bagian": ["تَ", "أْكُلُ"], "tandai": [0]},
+                "baca": "ta'kulu"
+              },
+              {
+                "nama": "Kalian berdua, laki-laki",
+                "arti": "Kalian berdua sedang makan",
+                "kata": {"bentuk": "تَأْكُلَانِ", "bagian": ["تَ", "أْكُلَ", "انِ"], "tandai": [0, 2]},
+                "baca": "ta'kulaani"
+              },
+              {
+                "nama": "Kalian, laki-laki/campuran",
+                "arti": "Kalian sedang makan",
+                "kata": {"lokasi": "3:49:33", "teks": "تَأْكُلُونَ", "bagian": ["تَ", "أْكُلُ", "ونَ"], "tandai": [0, 2]},
+                "baca": "ta'kuluuna"
+              },
+              {
+                "nama": "Kamu, perempuan",
+                "arti": "Kamu sedang makan",
+                "kata": {"bentuk": "تَأْكُلِينَ", "bagian": ["تَ", "أْكُلِ", "ينَ"], "tandai": [0, 2]},
+                "baca": "ta'kuliina"
+              },
+              {
+                "nama": "Kalian berdua, perempuan",
+                "arti": "Kalian berdua sedang makan",
+                "kata": {"bentuk": "تَأْكُلَانِ", "bagian": ["تَ", "أْكُلَ", "انِ"], "tandai": [0, 2]},
+                "baca": "ta'kulaani"
+              },
+              {
+                "nama": "Kalian, perempuan",
+                "arti": "Kalian sedang makan",
+                "kata": {"bentuk": "تَأْكُلْنَ", "bagian": ["تَ", "أْكُلْ", "نَ"], "tandai": [0, 2]},
+                "baca": "ta'kulna"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Semua bentuk mudhari': makan",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Yang berbicara: aku dan kami",
+            "baris": [
+              {
+                "nama": "Aku",
+                "arti": "Aku sedang makan",
+                "kata": {"bentuk": "آكُلُ", "bagian": ["آ", "كُلُ"], "tandai": [0]},
+                "baca": "aakulu"
+              },
+              {
+                "nama": "Kami",
+                "arti": "Kami sedang makan",
+                "kata": {"bentuk": "نَأْكُلُ", "bagian": ["نَ", "أْكُلُ"], "tandai": [0]},
+                "baca": "na'kulu"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cuma empat akhiran",
+        "isi": "Kelihatannya banyak, padahal akhirannya itu-itu saja.",
+        "baris": [
+          {
+            "teks": "Tanpa tambahan",
+            "ket": "Aku, kami, kamu laki-laki, dia",
+            "kata": [{"lokasi": "10:24:14", "teks": "يَأْكُلُ"}]
+          },
+          {
+            "teks": "-aani: berdua",
+            "ket": "Alif artinya dua, seperti pada isim",
+            "kata": [{"lokasi": "5:75:15", "teks": "يَأْكُلَانِ", "bagian": ["يَأْكُلَ", "انِ"], "tandai": [1]}]
+          },
+          {
+            "teks": "-uuna: banyak",
+            "ket": "Wawu artinya banyak, seperti pada isim",
+            "kata": [{"lokasi": "2:174:15", "teks": "يَأْكُلُونَ", "bagian": ["يَأْكُلُ", "ونَ"], "tandai": [1]}]
+          },
+          {
+            "teks": "-iina: kamu, perempuan",
+            "ket": "Cuma untuk satu orang, bukan banyak",
+            "kata": [{"bentuk": "تَأْكُلِينَ", "bagian": ["تَأْكُلِ", "ينَ"], "tandai": [1]}]
+          },
+          {
+            "teks": "-na: para perempuan",
+            "ket": "Huruf sebelumnya mati",
+            "kata": [{"lokasi": "12:48:8", "teks": "يَأْكُلْنَ", "bagian": ["يَأْكُلْ", "نَ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Kafirun ayat 2",
+        "isi": "Di satu ayat pendek ini ada “aku” dan “kalian”.",
+        "ayat": {"lokasi": "109:2", "teks": "لَآ أَعْبُدُ مَا تَعْبُدُونَ"},
+        "baris": [
+          {"arti": "tidak", "baca": "laa", "kata": {"lokasi": "109:2:1", "teks": "لَآ"}},
+          {
+            "arti": "aku menyembah",
+            "baca": "a'budu",
+            "kata": {"lokasi": "109:2:2", "teks": "أَعْبُدُ", "bagian": ["أَ", "عْبُدُ"], "tandai": [0]}
+          },
+          {"arti": "apa yang", "baca": "maa", "kata": {"lokasi": "109:2:3", "teks": "مَا"}},
+          {
+            "arti": "kalian sembah",
+            "baca": "ta'buduuna",
+            "kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ", "bagian": ["تَ", "عْبُدُ", "ونَ"], "tandai": [0, 2]}
+          }
+        ],
+        "penutup": "Kata dasarnya sama, yaitu menyembah. Yang membedakan “aku” dan “kalian” cuma huruf depan dan akhirannya."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Mengira -iina di {fiil|fi'il} berarti banyak",
+            "benar": "Pada {isim|isim}, -iina memang banyak. Pada {fiil|fi'il}, -iina artinya kamu, satu perempuan."
+          },
+          {
+            "salah": "Cuma melihat akhirannya",
+            "benar": "يَأْكُلُونَ dan تَأْكُلُونَ akhirannya sama. Huruf depannya yang membedakan mereka dan kalian."
+          },
+          {
+            "salah": "Mengira nun di ujung pasti selalu ada",
+            "benar": "Kadang nun-nya hilang, misalnya تَفْعَلُوا۟. Alasannya di pelajaran 7.2."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba hitung pelakunya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu yang pelakunya banyak.",
+          "ajak": "Lihat akhirannya.",
+          "ubin": [
+            {"kata": {"lokasi": "2:13:19", "teks": "يَعْلَمُونَ"}, "teks": "mengetahui"},
+            {"kata": {"lokasi": "55:6:3", "teks": "يَسْجُدَانِ"}, "teks": "bersujud"},
+            {"kata": {"lokasi": "102:3:3", "teks": "تَعْلَمُونَ"}, "teks": "mengetahui"},
+            {"kata": {"lokasi": "100:9:2", "teks": "يَعْلَمُ"}, "teks": "mengetahui"},
+            {"kata": {"lokasi": "12:48:8", "teks": "يَأْكُلْنَ"}, "teks": "makan"},
+            {"kata": {"lokasi": "27:33:12", "teks": "تَأْمُرِينَ"}, "teks": "menyuruh"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang pelakunya lebih dari dua.",
+          "nama": "Banyak",
+          "isi": "Benar. Akhirannya memberi tahu pelakunya lebih dari dua."
+        },
+        {
+          "minta": "Sekarang tunjukkan yang pelakunya berdua.",
+          "ajak": "Lihat akhirannya lagi.",
+          "ubin": [
+            {"kata": {"lokasi": "2:13:19", "teks": "يَعْلَمُونَ"}},
+            {"kata": {"lokasi": "102:3:3", "teks": "تَعْلَمُونَ"}},
+            {"kata": {"lokasi": "5:75:15", "teks": "يَأْكُلَانِ"}},
+            {"kata": {"lokasi": "27:33:12", "teks": "تَأْمُرِينَ"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. Cari yang ujungnya -aani.",
+          "nama": "Berdua",
+          "kata": {"lokasi": "5:75:15", "teks": "يَأْكُلَانِ", "bagian": ["يَأْكُلَ", "انِ"], "tandai": [1]},
+          "isi": "Benar. Akhirannya -aani, artinya mereka berdua makan."
+        },
+        {
+          "minta": "Tanya teman-temanmu, “Kalian sedang makan?” Yang mana?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [
+            {"kata": {"lokasi": "2:174:15", "teks": "يَأْكُلُونَ"}},
+            {"kata": {"lokasi": "3:49:33", "teks": "تَأْكُلُونَ"}},
+            {"kata": {"bentuk": "تَأْكُلِينَ"}},
+            {"kata": {"bentuk": "أَكَلْتُمْ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Yang diajak bicara diawali ta', dan banyak berarti -uuna.",
+          "nama": "Kalian",
+          "kata": {"lokasi": "3:49:33", "teks": "تَأْكُلُونَ", "bagian": ["تَ", "أْكُلُ", "ونَ"], "tandai": [0, 2]},
+          "isi": "Benar. Ta' untuk yang diajak bicara, -uuna untuk banyak. أَكَلْتُمْ artinya kalian sudah makan."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Mereka dan kalian",
+      "isi": "Akhiran -uuna berarti banyak. Huruf depannya yang membedakan: ya' untuk mereka, ta' untuk kalian.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "mereka masuk",
+            "kata": {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ", "bagian": ["يَ", "دْخُلُ", "ونَ"], "tandai": [0, 2], "dari": ["yadkhulun"]}
+          },
+          {
+            "label": "kalian menyembah",
+            "kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ", "bagian": ["تَ", "عْبُدُ", "ونَ"], "tandai": [0, 2], "dari": ["tabudun"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Akhiran yang lain",
+      "isi": "Akhiran -aani untuk berdua, dan -iina untuk kamu, satu perempuan. Akhiran -na yang pendek untuk banyak perempuan.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "berdua tunduk",
+            "kata": {"lokasi": "55:6:3", "teks": "يَسْجُدَانِ", "bagian": ["يَ", "سْجُدَ", "انِ"], "tandai": [0, 2], "dari": ["yasjudan"]}
+          },
+          {
+            "label": "kamu perintahkan",
+            "kata": {"lokasi": "27:33:12", "teks": "تَأْمُرِينَ", "bagian": ["تَ", "أْمُرِ", "ينَ"], "tandai": [0, 2], "dari": ["tamurin"]}
+          },
+          {
+            "label": "para ibu menyusukan",
+            "kata": {"lokasi": "2:233:2", "teks": "يُرْضِعْنَ", "bagian": ["يُ", "رْضِعْ", "نَ"], "tandai": [0, 2], "dari": ["yurdhina"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Isim yang akhirannya sama",
+      "isi": "{isim|Isim} juga bisa berakhiran -uuna. عَـٰبِدُونَ artinya para penyembah. Depannya bukan {hurufmudharaah|huruf mudhara'ah}, jadi isim.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "Fi'il",
+            "kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ", "bagian": ["تَ", "عْبُدُ", "ونَ"], "tandai": [0, 2], "dari": ["tabudun"]}
+          },
+          {
+            "label": "Isim",
+            "kata": {"lokasi": "109:3:3", "teks": "عَـٰبِدُونَ", "bagian": ["عَـٰبِدُ", "ونَ"], "tandai": [1]}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana untuk “kalian”?",
+    "syarat": "mudhari=kalian",
+    "benar": "{kunci} untuk kalian.",
+    "salah": "{pilihan} bukan untuk kalian.",
+    "lulus": "Kamu bisa membaca mudhari' dari depan dan belakang. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "109:3:3", "teks": "عَـٰبِدُونَ", "alasan": "Tidak ada huruf mudhara'ah di depannya, jadi isim."},
+          {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ", "alasan": "Depannya ya', untuk mereka."},
+          {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ"},
+          {"lokasi": "19:42:6", "teks": "تَعْبُدُ", "alasan": "Tanpa akhiran, untuk satu orang."}
+        ],
+        "jawab": 2,
+        "alasan": "Depannya ta', belakangnya -uuna."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "102:3:3", "teks": "تَعْلَمُونَ"},
+          {"lokasi": "2:13:19", "teks": "يَعْلَمُونَ", "alasan": "Depannya ya', untuk mereka."},
+          {"lokasi": "5:116:32", "teks": "تَعْلَمُ", "alasan": "Tanpa akhiran, untuk satu orang."},
+          {"lokasi": "55:6:3", "teks": "يَسْجُدَانِ", "alasan": "Belakangnya -aani, untuk berdua."}
+        ],
+        "jawab": 0,
+        "alasan": "Depannya ta', belakangnya -uuna."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "12:48:8", "teks": "يَأْكُلْنَ", "alasan": "Belakangnya -na, untuk para perempuan."},
+          {"lokasi": "5:75:15", "teks": "يَأْكُلَانِ", "alasan": "Belakangnya -aani, untuk berdua."},
+          {"lokasi": "2:174:15", "teks": "يَأْكُلُونَ", "alasan": "Depannya ya', untuk mereka."},
+          {"lokasi": "3:49:33", "teks": "تَأْكُلُونَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Depannya ta', belakangnya -uuna."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "103:3:4", "teks": "وَعَمِلُوا۟", "alasan": "Ini madhi, untuk mereka."},
+          {"lokasi": "2:74:37", "teks": "تَعْمَلُونَ"},
+          {"lokasi": "27:33:12", "teks": "تَأْمُرِينَ", "alasan": "Belakangnya -iina, untuk satu perempuan."},
+          {"lokasi": "2:96:25", "teks": "يَعْمَلُونَ", "alasan": "Depannya ya', untuk mereka."}
+        ],
+        "jawab": 1,
+        "alasan": "Depannya ta', belakangnya -uuna."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "109:1:3", "teks": "ٱلْكَـٰفِرُونَ", "alasan": "Diawali ال, jadi isim."},
+          {"lokasi": "2:243:28", "teks": "يَشْكُرُونَ", "alasan": "Depannya ya', untuk mereka."},
+          {"lokasi": "2:233:2", "teks": "يُرْضِعْنَ", "alasan": "Belakangnya -na, untuk para perempuan."},
+          {"lokasi": "2:52:8", "teks": "تَشْكُرُونَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Depannya ta', belakangnya -uuna."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Dua sisi mudhari'",
+    "baris": [
+      {
+        "kata": {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ", "bagian": ["يَ", "دْخُلُ", "ونَ"], "tandai": [0, 2], "dari": ["yadkhulun"]},
+        "teks": "Mereka, depan ya', belakang -uuna"
+      },
+      {
+        "kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ", "bagian": ["تَ", "عْبُدُ", "ونَ"], "tandai": [0, 2], "dari": ["tabudun"]},
+        "teks": "Kalian, depan ta', belakang -uuna"
+      },
+      {
+        "kata": {"lokasi": "55:6:3", "teks": "يَسْجُدَانِ", "bagian": ["يَ", "سْجُدَ", "انِ"], "tandai": [0, 2], "dari": ["yasjudan"]},
+        "teks": "Mereka berdua, belakang -aani"
+      },
+      {
+        "kata": {"lokasi": "2:233:2", "teks": "يُرْضِعْنَ", "bagian": ["يُ", "رْضِعْ", "نَ"], "tandai": [0, 2], "dari": ["yurdhina"]},
+        "teks": "Para perempuan, belakang -na"
+      }
+    ],
+    "isi": "Depan: siapa. Belakang: berapa. Tanpa {hurufmudharaah|huruf mudhara'ah} di depan, akhiran -uuna ada pada {isim|isim}.",
+    "selain": {
+      "kata": {"lokasi": "27:33:12", "teks": "تَأْمُرِينَ", "bagian": ["تَ", "أْمُرِ", "ينَ"], "tandai": [0, 2]},
+      "teks": "Belakang -iina untuk kamu, satu perempuan."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "tashrif",
+      "judul": "Pasang bentuk untuk",
+      "petunjuk": "Coba tiap bentuk dan lihat bagian mana yang berubah.",
+      "soal": [
+        {
+          "id": "tashrif-1",
+          "akar": "ء ك ل",
+          "syarat": "mudhari=mereka-dua",
+          "pilihan": [
+            {"lokasi": "2:174:15", "teks": "يَأْكُلُونَ"},
+            {"lokasi": "5:75:15", "teks": "يَأْكُلَانِ"},
+            {"lokasi": "10:24:14", "teks": "يَأْكُلُ"},
+            {"lokasi": "3:49:33", "teks": "تَأْكُلُونَ"}
+          ],
+          "jawab": 1,
+          "alasan": "Awalan {awalan} dan akhiran {akhiran} menandai “{pelaku}”."
+        },
+        {
+          "id": "tashrif-2",
+          "akar": "ع ب د",
+          "syarat": "mudhari=kalian",
+          "pilihan": [
+            {"lokasi": "19:42:6", "teks": "تَعْبُدُ"},
+            {"lokasi": "11:109:9", "teks": "يَعْبُدُونَ"},
+            {"lokasi": "1:5:2", "teks": "نَعْبُدُ"},
+            {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ"}
+          ],
+          "jawab": 3,
+          "alasan": "Awalan {awalan} dan akhiran {akhiran} menandai “{pelaku}”."
+        },
+        {
+          "id": "tashrif-3",
+          "akar": "ء م ر",
+          "syarat": "mudhari=kamu-pr",
+          "pilihan": [
+            {"lokasi": "27:33:12", "teks": "تَأْمُرِينَ"},
+            {"lokasi": "7:28:15", "teks": "يَأْمُرُ"},
+            {"lokasi": "3:110:6", "teks": "تَأْمُرُونَ"},
+            {"lokasi": "3:21:12", "teks": "يَأْمُرُونَ"}
+          ],
+          "jawab": 0,
+          "alasan": "Awalan {awalan} dan akhiran {akhiran} menandai “{pelaku}”."
+        },
+        {
+          "id": "tashrif-4",
+          "akar": "ء ك ل",
+          "syarat": "mudhari=mereka-pr",
+          "pilihan": [
+            {"lokasi": "5:75:15", "teks": "يَأْكُلَانِ"},
+            {"lokasi": "2:174:15", "teks": "يَأْكُلُونَ"},
+            {"lokasi": "12:48:8", "teks": "يَأْكُلْنَ"},
+            {"lokasi": "12:36:19", "teks": "تَأْكُلُ"}
+          ],
+          "jawab": 2,
+          "alasan": "Awalan {awalan} dan akhiran {akhiran} menandai “{pelaku}”."
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru yang pelakunya mereka",
+      "syarat": ["mudhari=mereka"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "82:12", "kata": ["يَعْلَمُونَ", "مَا", "تَفْعَلُونَ"]}],
+          "petunjuk": "Ketuk fi'il mudhari' untuk mereka. Ada satu.",
+          "jawab": ["82:12:1"],
+          "umpan": {
+            "82:12:1": "Benar, diawali ya', artinya mereka mengetahui.",
+            "82:12:2": "Kata ini berarti apa yang. Itu bukan perbuatan.",
+            "82:12:3": "Depannya ta', jadi untuk kalian. Artinya kalian kerjakan."
+          },
+          "alasan": "Akhirannya sama. Huruf depannya yang membedakan mereka dan kalian.",
+          "arti": {"ayat": "82:12", "teks": "mereka mengetahui apa yang kamu kerjakan."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "21:20", "kata": ["يُسَبِّحُونَ", "ٱلَّيْلَ", "وَٱلنَّهَارَ", "لَا", "يَفْتُرُونَ"]}],
+          "petunjuk": "Ketuk fi'il mudhari' untuk mereka. Ada dua.",
+          "jawab": ["21:20:1", "21:20:5"],
+          "umpan": {
+            "21:20:1": "Benar, artinya mereka bertasbih. Cari lagi.",
+            "21:20:2": "Kata ini berarti malam. Itu isim, karena diawali ال.",
+            "21:20:3": "Kata ini berarti dan siang. Itu isim.",
+            "21:20:4": "Kata ini berarti tidak. Itu huruf.",
+            "21:20:5": "Benar, depannya ya' dan belakangnya -uuna. Cari lagi."
+          },
+          "alasan": "Ayat ini tentang malaikat. Keduanya diawali ya' dan berakhiran -uuna.",
+          "arti": {"ayat": "21:20", "teks": "Mereka selalu bertasbih malam dan siang tiada henti-hentinya."}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "26:226", "kata": ["وَأَنَّهُمْ", "يَقُولُونَ", "مَا", "لَا", "يَفْعَلُونَ"]}],
+          "petunjuk": "Ketuk fi'il mudhari' untuk mereka. Ada dua.",
+          "jawab": ["26:226:2", "26:226:5"],
+          "umpan": {
+            "26:226:1": "Kata ini berarti dan bahwa mereka. Itu bukan perbuatan.",
+            "26:226:2": "Benar, artinya mereka mengatakan. Cari lagi.",
+            "26:226:3": "Kata ini berarti apa yang. Itu bukan perbuatan.",
+            "26:226:4": "Kata ini berarti tidak. Itu huruf.",
+            "26:226:5": "Benar, artinya mereka kerjakan. Cari lagi."
+          },
+          "alasan": "Keduanya diawali ya' dan berakhiran -uuna.",
+          "arti": {
+            "ayat": "26:226",
+            "teks": "dan bahwasanya mereka suka mengatakan apa yang mereka sendiri tidak mengerjakan(nya)?,"
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "110:2", "kata": ["وَرَأَيْتَ", "ٱلنَّاسَ", "يَدْخُلُونَ", "فِى", "دِينِ", "ٱللَّهِ", "أَفْوَاجًا"]},
+        {"lokasi": "55:6", "kata": ["وَٱلنَّجْمُ", "وَٱلشَّجَرُ", "يَسْجُدَانِ"]},
+        {"lokasi": "109:2", "kata": ["لَآ", "أَعْبُدُ", "مَا", "تَعْبُدُونَ"]},
+        {"lokasi": "2:233:1-3", "kata": ["وَٱلْوَٰلِدَٰتُ", "يُرْضِعْنَ", "أَوْلَـٰدَهُنَّ"]},
+        {"lokasi": "102:4", "kata": ["ثُمَّ", "كَلَّا", "سَوْفَ", "تَعْلَمُونَ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "110:2:3",
+          "pilihan": [
+            {"teks": "kalian masuk", "dari": ["yadkhulun"]},
+            {"teks": "mereka masuk", "dari": ["yadkhulun"], "kutipan": "manusia masuk agama Allah"},
+            {"teks": "mereka berdua masuk", "dari": ["yadkhulun"]},
+            {"teks": "mereka menyembah", "dari": ["abudu"]}
+          ],
+          "jawab": 1,
+          "alasan": "Depannya ya', belakangnya -uuna. Yang masuk adalah manusia."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "55:6:3",
+          "pilihan": [
+            {
+              "teks": "mereka berdua tunduk",
+              "dari": ["yasjudan"],
+              "kutipan": "kedua-duanya tunduk kepada-Nya"
+            },
+            {"teks": "kalian tunduk", "dari": ["yasjudan"]},
+            {"teks": "aku tunduk", "dari": ["yasjudan"]},
+            {"teks": "mereka berdua masuk", "dari": ["yadkhulun"]}
+          ],
+          "jawab": 0,
+          "alasan": "Belakangnya -aani, jadi pelakunya berdua."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "109:2:4",
+          "pilihan": [
+            {"teks": "aku sembah", "dari": ["tabudun"]},
+            {"teks": "mereka sembah", "dari": ["tabudun"]},
+            {"teks": "kalian masuk", "dari": ["yadkhulun"]},
+            {"teks": "kalian sembah", "dari": ["tabudun"], "kutipan": "kamu sembah"}
+          ],
+          "jawab": 3,
+          "alasan": "Depannya ta', belakangnya -uuna."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "2:233:2",
+          "pilihan": ["tamurin", "tabudun", "yurdhina", "yadkhulun"],
+          "jawab": 2,
+          "alasan": "Belakangnya -na. Pelakunya para ibu."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "102:4:4",
+          "pilihan": [
+            {"teks": "mereka mengetahui", "dari": ["yalamu"]},
+            {"teks": "kalian mengetahui", "dari": ["alima"], "kutipan": "kamu akan mengetahui"},
+            {"teks": "aku mengetahui", "dari": ["yalamu"]},
+            {"teks": "kalian sembah", "dari": ["tabudun"]}
+          ],
+          "jawab": 1,
+          "alasan": "Depannya ta', belakangnya -uuna. Kata sebelumnya berarti kelak."
+        }
+      ]
+    }
+  ]
+}
