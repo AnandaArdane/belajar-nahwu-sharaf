@@ -503,9 +503,43 @@
         {"kata": {"lokasi": "14:24:12", "teks": "ثَابِتٌ"}, "label": "teguh"}
       ]
     },
-    "fail": {"nama": "Fa'il", "pelajaran": "6.4"},
-    "mutaaddi": {"nama": "Muta'addi", "pelajaran": "6.5"},
-    "mafulbih": {"nama": "Maf'ul bih", "pelajaran": "6.6"},
+    "fail": {
+      "nama": "Fa'il",
+      "pelajaran": "6.4",
+      "arti": "Pelaku, yang disebut sesudah fi'ilnya. I'rabnya rafa'.",
+      "contoh": [
+        {"kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}, "label": "pertolongan, yang datang"},
+        {"kata": {"lokasi": "99:3:2", "teks": "ٱلْإِنسَـٰنُ"}, "label": "manusia, yang berkata"}
+      ]
+    },
+    "lazim": {
+      "nama": "Lazim",
+      "pelajaran": "6.5",
+      "umum": true,
+      "arti": "Fi'il yang sudah lengkap dengan pelakunya, tanpa ada yang dikenai.",
+      "contoh": [
+        {"kata": {"lokasi": "91:9:2", "teks": "أَفْلَحَ"}, "label": "beruntung"},
+        {"kata": {"lokasi": "99:6:2", "teks": "يَصْدُرُ"}, "label": "keluar"}
+      ]
+    },
+    "mutaaddi": {
+      "nama": "Muta'addi",
+      "pelajaran": "6.5",
+      "arti": "Fi'il yang membutuhkan sesuatu atau seseorang yang dikenai.",
+      "contoh": [
+        {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}, "label": "menciptakan"},
+        {"kata": {"lokasi": "104:2:2", "teks": "جَمَعَ"}, "label": "mengumpulkan"}
+      ]
+    },
+    "mafulbih": {
+      "nama": "Maf'ul bih",
+      "pelajaran": "6.6",
+      "arti": "Yang dikenai perbuatan. I'rabnya nashab, dan letaknya boleh di depan.",
+      "contoh": [
+        {"kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"}, "label": "manusia, yang diciptakan"},
+        {"kata": {"lokasi": "104:2:3", "teks": "مَالًا"}, "label": "harta, yang dikumpulkan"}
+      ]
+    },
     "malum": {"nama": "Ma'lum", "pelajaran": "6.7"},
     "majhul": {"nama": "Majhul", "pelajaran": "6.7"},
     "naibulfail": {"nama": "Na'ibul fa'il", "pelajaran": "6.8"},

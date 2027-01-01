@@ -196,7 +196,7 @@ export function periksaMateri(r) {
   for (const [id, s] of Object.entries(r.syarat.syarat)) {
     const di = `syarat.${id}`;
     if (!/^(al|tanwin|[a-z]+=[a-z0-9-]+)$/.test(id)) c.catat(di, 'syarat tidak dikenal');
-    if (!c.bidang(s, di, ['nama', 'pelajaran', ...(id.startsWith('jenis=') ? ['padanan'] : []), ...(id.startsWith('akar=') && id !== 'akar=illat' ? ['akar'] : []), ...(id.startsWith('kedudukan=') ? ['kedudukan'] : [])], ['berarti', 'bentuk', 'sebutan', 'menempel', ...(id.startsWith('kedudukan=') ? ['kaidah'] : [])])) continue;
+    if (!c.bidang(s, di, ['nama', 'pelajaran', ...(id.startsWith('jenis=') ? ['padanan'] : []), ...(id.startsWith('akar=') && id !== 'akar=illat' ? ['akar'] : []), ...(id.startsWith('kedudukan=') ? ['kedudukan'] : []), ...(id === 'fiil=mutaaddi' ? ['lazim'] : [])], ['berarti', 'bentuk', 'sebutan', 'menempel', ...(id.startsWith('kedudukan=') ? ['kaidah'] : [])])) continue;
     if (s.kedudukan !== undefined && ![...r.irab.values()].some((x) => x.kedudukan === s.kedudukan)) c.catat(di, `kedudukan ${s.kedudukan} tidak ada di data`);
     if (s.kaidah !== undefined && c.bidang(s.kaidah, `${di}.kaidah`, ['teks', 'rujukan'])) {
       // Dikutip dari kitabnya tanpa harakat.

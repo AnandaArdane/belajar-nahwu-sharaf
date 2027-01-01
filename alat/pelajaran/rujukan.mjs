@@ -190,6 +190,8 @@ const FRASA = {
   'susunan=ismiyyah': ([a, b], r) => ismiyyah(a, b, r),
   'susunan=mubtada-khabar': ([a, b], r) => mubtadaKhabar(a, b, r),
   'susunan=khabar-dulu': ([a, b], r) => khabarDulu(a, b, r),
+  'susunan=fail': ([a, b], r) => fiilBersama('fail', a, b, r),
+  'susunan=maful-bih': ([a, b], r) => (objekDulu(a, b, r) ? true : fiilBersama('maful-bih', a, b, r)),
   'nashab=kasrah': ([, b], r) => nashabKasrah(b, r),
   'fiil=tanda': ([a, b], r) => (penandaFiil(a, r) && b.jenis === 'fiil' ? true : gabung([a, b].map((k) => bertandaFiil(k, r)))),
 };
@@ -328,6 +330,62 @@ function isimMubtada(k, r) {
   }
   // Label Pred juga dipakai sumber untuk sebagian mubtada, misalnya دِينُكُمْ di 109:6.
   return ['Adj', ...BUKAN_SIFAT].filter((x) => x !== 'Pred').includes(r.label.get(k.lokasi)) ? false : null;
+}
+/** Kata ganti yang menempel di fi'il, sebagai pelaku atau yang dikenai: دَخَلُوا۟, جَآءَهُمُ. */
+const fiilBertempelan = (k, r) => inti(r.potongan.get(k.lokasi)).some((p) => p.jenis === 'fiil') && akhiranDhamir(r.potongan.get(k.lokasi)).length > 0;
+/** إِيَّاكَ tepat sebelum fi'ilnya: إِيَّاكَ نَعْبُدُ. */
+const objekDulu = (a, b, r) => b?.jenis === 'fiil' && inti(r.potongan.get(a.lokasi)).every((p) => p.kelas === 'PRON' && polos(p.teks).startsWith('إِي'));
+/** Jamak muannats salim yang nashab karena dikenai. Tandanya kasrah, jadi sumber menyisihkannya. */
+const dikenaiKasrah = (k, r) => r.label.get(k.lokasi) === 'Obj' && nashabKasrah(k, r) === true;
+
+/**
+ * Fi'il dan isim tepat sesudahnya, yang menjadi `fail` atau `maful-bih`-nya. false untuk frasa yang kata keduanya jelas
+ * berkedudukan lain. null kalau fi'ilnya juga ditempeli kata ganti, karena fa'il atau maf'ul bihnya bisa di sana.
+ */
+function fiilBersama(nilai, a, b, r) {
+  const i = r.irab.get(b.lokasi);
+  const fiil = inti(r.potongan.get(a.lokasi)).every((p) => p.jenis === 'fiil');
+  if (fiil && i?.kedudukan === nilai && i.pasangan.startsWith(`${a.lokasi}:`)) return true;
+  if (fiil && nilai === 'maful-bih' && dikenaiKasrah(b, r)) return true;
+  if ([a, b].some((k) => fiilBertempelan(k, r))) return null;
+  if (fiil) return ['fail', 'maful-bih'].includes(i?.kedudukan) && i.pasangan.startsWith(`${a.lokasi}:`) ? false : null;
+  return ismiyyah(a, b, r) || jarMajrur(a, b, r) || mudhafAtauNaat(a, b, r) ? false : null;
+}
+
+/** Isim yang menjadi `fail` atau `maful-bih`. null untuk kata ganti, isim mabni, dan isim yang labelnya tidak jelas. */
+function isimBerkedudukan(nilai, k, r) {
+  const i = r.irab.get(k.lokasi);
+  if (i) return i.kedudukan === nilai;
+  if (fiilBertempelan(k, r)) return null;
+  const potongan = r.potongan.get(k.lokasi);
+  const isim = potongan.filter((p) => p.jenis === 'isim');
+  if (!isim.length || potongan.some(hurufJarMenempel)) return false;
+  if (dikenaiKasrah(k, r)) return nilai === 'maful-bih';
+  if (inti(potongan).every((p) => p.jenis === 'huruf')) return inti(potongan).every((p) => p.kelas === 'P') ? false : null;
+  const [surah, ayat, nomor] = k.lokasi.split(':');
+  if (objekDulu(k, r.kata.get(`${surah}:${ayat}:${Number(nomor) + 1}`), r)) return nilai === 'maful-bih';
+  if (inti(potongan).some((p) => !MURAB.includes(p.kelas))) return null;
+  // Sifat, mudhaf ilaih, dan isim yang jar jelas bukan keduanya.
+  return ['Adj', 'gen', 'Poss'].includes(r.label.get(k.lokasi)) || /irab=jar/.test(inti(potongan)[0].bentuk) ? false : null;
+}
+
+const fiilDikenai = new WeakMap();
+/** Letak setiap fi'il yang maf'ul bihnya lolos saringan. */
+function daftarDikenai(r) {
+  if (!fiilDikenai.has(r)) fiilDikenai.set(r, new Set([...r.irab.values()].filter((i) => i.kedudukan === 'maful-bih').map((i) => i.pasangan)));
+  return fiilDikenai.get(r);
+}
+
+/**
+ * Muta'addi kalau yang dikenai disebut di ayat itu, berupa isim atau kata ganti yang menempel. Lazim, yaitu false, untuk
+ * wazan ٱنفَعَلَ dan lema yang didaftar di `lazim` di syarat.json. null untuk fi'il lain, termasuk yang objeknya tidak disebut.
+ */
+function mutaaddi(k, r) {
+  const fiil = inti(r.potongan.get(k.lokasi)).filter((p) => p.jenis === 'fiil');
+  if (!fiil.length) return false;
+  if (fiil.length > 1 || fiil[0].bentuk.includes('bina=majhul')) return null;
+  if (/wazan=7(;|$)/.test(fiil[0].bentuk) || r.syarat.syarat['fiil=mutaaddi'].lazim.includes(fiil[0].lema)) return false;
+  return daftarDikenai(r).has(fiil[0].lokasi) || berobjek(k, r) ? true : null;
 }
 const bertanwin = new WeakMap();
 /** Isim yang bertanwin di salah satu ayat, jadi bukan ghairu munsharif. */
@@ -710,6 +768,8 @@ export function penuhi(syarat, k, r) {
   // Susunan selalu dua kata, lihat FRASA.
   if (syarat.startsWith('susunan=')) return null;
   if (syarat === 'isim=mubtada') return isimMubtada(k, r);
+  if (syarat === 'isim=fail' || syarat === 'isim=maful-bih') return isimBerkedudukan(syarat.slice(5), k, r);
+  if (syarat === 'fiil=mutaaddi') return mutaaddi(k, r);
   if (syarat === 'isim=naat') return isimNaat(k, r);
   if (syarat === 'tempat=jar') return tempatJar(k, r);
   if (syarat === 'nashab=kasrah') return nashabKasrah(k, r);

@@ -1,0 +1,495 @@
+{
+  "format": 1,
+  "id": "6.4",
+  "judul": "Fa'il",
+  "gambaran": "Setiap fi'il punya pelaku. Namanya fa'il, dan letaknya selalu sesudah fi'ilnya.",
+  "poin": ["Menemukan pelaku sesudah fi'il", "Pelaku yang selalu rafa'", "Pelaku yang tidak ditulis"],
+  "warna": "netral",
+  "kata": {"lokasi": "110:1:2-3", "teks": "جَآءَ نَصْرُ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Fa'il",
+          "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"},
+          "arti": "Pelaku, yang disebut sesudah fi'ilnya.",
+          "isi": "Apa yang datang? Pertolongan. Jadi pertolongan adalah {fail|fa'il}."
+        }
+      ],
+      "catatan": "Karena pertanyaan pertama setelah menemukan {fiil|fi'il} adalah: siapa pelakunya?"
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Ciri fa'il",
+          "baris": [
+            {
+              "teks": "Selalu rafa'",
+              "ket": "Pertolongan",
+              "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ", "bagian": ["نَصْ", "رُ"], "tandai": [1]}
+            },
+            {
+              "teks": "Selalu sesudah fi'il",
+              "ket": "Datang pertolongan",
+              "kata": {"lokasi": "110:1:2-3", "teks": "جَآءَ نَصْرُ"}
+            },
+            {
+              "teks": "Bisa menempel di fi'il",
+              "ket": "Mereka masuk",
+              "kata": {"lokasi": "12:68:2", "teks": "دَخَلُوا۟"}
+            },
+            {
+              "teks": "Bisa tersembunyi",
+              "ket": "Dia menciptakan. “Dia” tidak ditulis",
+              "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}
+            }
+          ]
+        }
+      ],
+      "awas": "Fi'ilnya tetap bentuk satu walaupun pelakunya banyak: أَفْلَحَ ٱلْمُؤْمِنُونَ, beruntung orang-orang beriman."
+    },
+    "dalam": {
+      "judul": "Kenapa harus sesudah fi'il?",
+      "isi": "Kalau pelakunya di depan, kalimatnya berganti jenis.",
+      "baris": [
+        {
+          "teks": "Fi'il lalu pelaku",
+          "ket": "Pelakunya fa'il",
+          "kata": {"lokasi": "99:3:1-2", "teks": "وَقَالَ ٱلْإِنسَـٰنُ"}
+        },
+        {
+          "teks": "Isim dulu",
+          "ket": "Isimnya mubtada, fa'ilnya tersembunyi",
+          "kata": {"lokasi": "36:38:1-2", "teks": "وَٱلشَّمْسُ تَجْرِى"}
+        },
+        {
+          "teks": "Pelaku perempuan",
+          "ket": "Fi'ilnya ditambah تْ",
+          "kata": {"lokasi": "99:2:1-2", "teks": "وَأَخْرَجَتِ ٱلْأَرْضُ"}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab fa'il"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Mendengar “Pecah!”, kamu bertanya, “Apa yang pecah?” atau “Siapa yang memecahkan?” Di bahasa Arab, jawaban untuk “siapa yang melakukan?” ada tepat sesudah fi'ilnya, atau sudah terselip di dalamnya.",
+          "Kamu sudah mengenal yang terselip itu sejak pelajaran 3.3: -tu, -ta, -uu, dan kawan-kawannya."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Dua tempat untuk mencari pelaku",
+        "isi": [
+          "{fail|Fa'il} adalah pelaku, dan letaknya selalu sesudah {fiil|fi'il}. Ada dua kemungkinan.",
+          "Pertama, pelakunya disebut dengan nama atau benda. Kata itu {rafa|rafa'}, dan fi'ilnya tetap bentuk satu, walaupun pelakunya banyak.",
+          "Kedua, pelakunya tidak disebut. Kalau begitu, lihat akhiran fi'ilnya, seperti di pelajaran 3.3 sampai 3.5. {madhi|Madhi} tanpa akhiran pelakunya “dia”, tersembunyi."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Pelakunya disebut, atau terselip",
+        "isi": "Semua contoh memakai kata makan. Bagian jingga tua membantumu menemukan pelakunya.",
+        "grup": [
+          {
+            "nama": "Disebut sesudah fi'il",
+            "baris": [
+              {
+                "nama": "Ali makan",
+                "arti": "Pelakunya Ali",
+                "kata": {"bentuk": "أَكَلَ عَلِيٌّ", "bagian": ["أَكَلَ عَلِ", "يٌّ"], "tandai": [1]},
+                "baca": "akala 'aliyyun"
+              },
+              {
+                "nama": "Maryam makan",
+                "arti": "Pelakunya Maryam",
+                "kata": {"bentuk": "أَكَلَتْ مَرْيَمُ", "bagian": ["أَكَلَتْ مَرْيَ", "مُ"], "tandai": [1]},
+                "baca": "akalat maryamu"
+              },
+              {
+                "nama": "Orang-orang itu makan",
+                "arti": "Fi'ilnya tetap bentuk satu",
+                "kata": {"bentuk": "أَكَلَ ٱلرِّجَالُ", "bagian": ["أَكَلَ ٱلرِّجَا", "لُ"], "tandai": [1]},
+                "baca": "akalar rijaalu"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Pelakunya disebut, atau terselip",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Terselip di dalam fi'il",
+            "baris": [
+              {
+                "nama": "Aku makan",
+                "arti": "Pelakunya -tu",
+                "kata": {"bentuk": "أَكَلْتُ", "bagian": ["أَكَلْ", "تُ"], "tandai": [1]},
+                "baca": "akaltu"
+              },
+              {
+                "nama": "Mereka makan",
+                "arti": "Pelakunya wawu",
+                "kata": {"bentuk": "أَكَلُوا", "bagian": ["أَكَلُ", "وا"], "tandai": [1]},
+                "baca": "akaluu"
+              },
+              {
+                "nama": "Dia makan",
+                "arti": "Pelakunya tidak ditulis",
+                "kata": {"lokasi": "5:3:17", "teks": "أَكَلَ"},
+                "baca": "akala"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara mencarinya",
+        "isi": "Mulai dari fi'ilnya.",
+        "baris": [
+          {"teks": "Temukan fi'il", "ket": "Datang", "kata": [{"lokasi": "110:1:2", "teks": "جَآءَ"}]},
+          {
+            "teks": "Ada akhiran pelaku?",
+            "ket": "Tidak ada",
+            "kata": [{"lokasi": "110:1:2", "teks": "جَآءَ"}]
+          },
+          {
+            "teks": "Ada isim rafa' sesudahnya?",
+            "ket": "Pertolongan. Itulah fa'ilnya",
+            "kata": [{"lokasi": "110:1:3", "teks": "نَصْرُ", "bagian": ["نَصْ", "رُ"], "tandai": [1]}]
+          },
+          {
+            "teks": "Kalau tidak ada juga",
+            "ket": "Pelakunya “dia”, tersembunyi",
+            "kata": [{"lokasi": "96:2:1", "teks": "خَلَقَ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Fil ayat 1",
+        "isi": "Siapa yang bertindak?",
+        "ayat": {"lokasi": "105:1", "teks": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَـٰبِ ٱلْفِيلِ"},
+        "baris": [
+          {"arti": "telah bertindak", "baca": "fa'ala", "kata": {"lokasi": "105:1:4", "teks": "فَعَلَ"}},
+          {
+            "arti": "Tuhanmu",
+            "baca": "rabbuka",
+            "kata": {"lokasi": "105:1:5", "teks": "رَبُّكَ", "bagian": ["رَ", "بُّ", "كَ"], "tandai": [1]}
+          },
+          {
+            "arti": "terhadap tentara bergajah",
+            "baca": "bi-ash-haabil fiili",
+            "kata": {"lokasi": "105:1:6-7", "teks": "بِأَصْحَـٰبِ ٱلْفِيلِ"}
+          }
+        ],
+        "penutup": "Siapa yang bertindak? Tuhanmu. Bunyinya rabbu-ka, dengan u di huruf ba', jadi {rafa|rafa'}."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Memakai أَكَلُوا walaupun pelakunya disebut",
+            "benar": "Kalau pelakunya disebut sesudahnya, pakai bentuk satu: أَكَلَ ٱلرِّجَالُ."
+          },
+          {
+            "salah": "Pelaku boleh di depan {fiil|fi'il}",
+            "benar": "Boleh diucapkan, tetapi namanya berubah jadi {mubtada|mubtada}."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari pelakunya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu fa'il.",
+          "ajak": "Cari isim rafa' yang menjadi pelaku.",
+          "ubin": [
+            {"kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}},
+            {"kata": {"lokasi": "110:1:2", "teks": "جَآءَ"}},
+            {"kata": {"lokasi": "99:3:2", "teks": "ٱلْإِنسَـٰنُ"}},
+            {"kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"}},
+            {"kata": {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ"}},
+            {"kata": {"lokasi": "98:5:5", "teks": "ٱللَّهَ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari pelaku yang rafa', bukan fi'il atau yang dikenai.",
+          "nama": "Fa'il",
+          "isi": "Benar. Kata itu pelaku, letaknya sesudah fi'il, dan rafa'."
+        },
+        {
+          "minta": "Pada خَلَقَ ٱلْإِنسَـٰنَ, Dia menciptakan manusia, di mana fa'ilnya?",
+          "ajak": "Cari siapa yang menciptakan.",
+          "ubin": [{"teks": "manusia"}, {"teks": "menciptakan"}, {"teks": "di dalam fi'il"}],
+          "benar": [2],
+          "salah": "Belum. Manusia itu yang diciptakan. Siapa yang menciptakan?",
+          "nama": "Tersembunyi",
+          "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"},
+          "isi": "Benar. Fa'ilnya “Dia”, tidak ditulis. Manusia adalah yang diciptakan."
+        },
+        {
+          "minta": "“Maryam makan.” Kenapa fi'ilnya أَكَلَتْ, bukan أَكَلَ?",
+          "ajak": "Lihat siapa yang makan.",
+          "ubin": [{"teks": "pelakunya wanita"}, {"teks": "pelakunya banyak"}, {"teks": "belum terjadi"}],
+          "benar": [0],
+          "salah": "Belum. تْ di akhirnya menunjukkan siapa pelakunya.",
+          "nama": "Ikut pelaku",
+          "kata": {"bentuk": "أَكَلَتْ", "bagian": ["أَكَلَ", "تْ"], "tandai": [1]},
+          "isi": "Benar. تْ menunjukkan pelakunya perempuan."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Apa yang datang? Pertolongan",
+      "isi": "Pelaku yang disebut sesudah fi'ilnya dinamai {fail|fa'il}. I'rabnya selalu {rafa|rafa'}. Tanyakan “siapa?” atau “apa?” pada fi'ilnya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "fi'il", "kata": {"lokasi": "110:1:2", "teks": "جَآءَ", "dari": []}},
+          {
+            "label": "fa'il",
+            "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ", "bagian": ["نَصْ", "رُ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Fa'il tidak selalu ditulis terpisah",
+      "isi": "{fail|Fa'il} bisa berupa {isim|isim}, bisa menempel di ujung {fiil|fi'il}, dan bisa tersembunyi. Di kata ketiga, yang tersembunyi “dia”.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "isim", "kata": {"lokasi": "99:3:1-2", "teks": "وَقَالَ ٱلْإِنسَـٰنُ", "dari": []}},
+          {"label": "menempel di fi'il", "kata": {"lokasi": "12:68:2", "teks": "دَخَلُوا۟", "dari": []}},
+          {"label": "tersembunyi", "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ", "dari": []}}
+        ]
+      }
+    },
+    {
+      "judul": "Pelakunya banyak, fi'ilnya tetap satu",
+      "isi": "Kalau pelakunya disebut sesudahnya, fi'ilnya tetap bentuk satu. Kalau isimnya di depan, {isim|isim} itu {mubtada|mubtada}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "pelakunya banyak",
+            "kata": {"lokasi": "23:1:2-3", "teks": "أَفْلَحَ ٱلْمُؤْمِنُونَ", "dari": []}
+          },
+          {
+            "label": "isim di depan",
+            "kata": {"lokasi": "36:38:1-2", "teks": "وَٱلشَّمْسُ تَجْرِى", "dari": []}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana fi'il dan fa'ilnya?",
+    "syarat": "susunan=fail",
+    "benar": "{kunci} fi'il dan fa'ilnya.",
+    "salah": "{pilihan} bukan fi'il dan fa'ilnya.",
+    "lulus": "Kamu sudah bisa menemukan pelakunya. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "104:2:2-3", "teks": "جَمَعَ مَالًا", "alasan": "Harta itu yang dikumpulkan."},
+          {"lokasi": "110:1:2-3", "teks": "جَآءَ نَصْرُ"},
+          {"lokasi": "97:3:1-2", "teks": "لَيْلَةُ ٱلْقَدْرِ", "alasan": "Idhafah."},
+          {"lokasi": "87:17:1-2", "teks": "وَٱلْـَٔاخِرَةُ خَيْرٌ", "alasan": "Mubtada dan khabar."}
+        ],
+        "jawab": 1,
+        "alasan": "Apa yang datang? Pertolongan."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "97:4:1-2", "teks": "تَنَزَّلُ ٱلْمَلَـٰٓئِكَةُ"},
+          {"lokasi": "107:2:3-4", "teks": "يَدُعُّ ٱلْيَتِيمَ", "alasan": "Anak yatim itu yang dihardik."},
+          {"lokasi": "95:3:2-3", "teks": "ٱلْبَلَدِ ٱلْأَمِينِ", "alasan": "Man'ut dan na'at."},
+          {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ", "alasan": "Huruf jar dan isimnya."}
+        ],
+        "jawab": 0,
+        "alasan": "Malaikatnya banyak, fi'ilnya tetap satu."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "36:38:1-2", "teks": "وَٱلشَّمْسُ تَجْرِى", "alasan": "Isimnya di depan, jadi mubtada."},
+          {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ", "alasan": "Idhafah."},
+          {"lokasi": "88:4:1-2", "teks": "تَصْلَىٰ نَارًا", "alasan": "Api itu yang dimasuki."},
+          {"lokasi": "89:22:1-2", "teks": "وَجَآءَ رَبُّكَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Siapa yang datang? Tuhanmu."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "88:12:2-3", "teks": "عَيْنٌ جَارِيَةٌ", "alasan": "Man'ut dan na'at."},
+          {"lokasi": "112:1:2-3", "teks": "هُوَ ٱللَّهُ", "alasan": "Mubtada dan khabar."},
+          {"lokasi": "75:7:2-3", "teks": "بَرِقَ ٱلْبَصَرُ"},
+          {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "alasan": "Manusia itu yang diciptakan."}
+        ],
+        "jawab": 2,
+        "alasan": "Apa yang terbelalak? Mata."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "4:128:16-17", "teks": "وَٱلصُّلْحُ خَيْرٌ", "alasan": "Mubtada dan khabar."},
+          {"lokasi": "101:8:3-4", "teks": "خَفَّتْ مَوَٰزِينُهُۥ"},
+          {"lokasi": "104:2:2-3", "teks": "جَمَعَ مَالًا", "alasan": "Harta itu yang dikumpulkan."},
+          {"lokasi": "106:4:3-4", "teks": "مِّن جُوعٍ", "alasan": "Huruf jar dan isimnya."}
+        ],
+        "jawab": 1,
+        "alasan": "Apa yang ringan? Timbangannya."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Fa'il",
+    "baris": [
+      {"kata": {"lokasi": "110:1:2-3", "teks": "جَآءَ نَصْرُ", "dari": []}, "teks": "Fa'il berupa isim"},
+      {"kata": {"lokasi": "12:68:2", "teks": "دَخَلُوا۟", "dari": []}, "teks": "Fa'il menempel: mereka"},
+      {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ", "dari": []}, "teks": "Fa'il tersembunyi: dia"}
+    ],
+    "isi": "Temukan fi'ilnya, lalu tanyakan siapa pelakunya. Jawabannya ada sesudah {fiil|fi'il}, atau di dalam fi'il itu sendiri.",
+    "selain": {
+      "kata": {"lokasi": "36:38:1-2", "teks": "وَٱلشَّمْسُ تَجْرِى"},
+      "teks": "Isimnya di depan fi'il, jadi namanya mubtada."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["tanazzala", "malaikah", "alha", "takatsur", "bayyinah"],
+          "kata": ["takatsur", "tanazzala", "bayyinah", "alha", "malaikah"],
+          "ingat": {
+            "tanazzala": "Ada di al-Qadr ayat 4, yang terjadi pada malam kemuliaan.",
+            "malaikah": "Ada di al-Qadr ayat 4. Mirip kata malaikat.",
+            "alha": "Ada di at-Takatsur ayat 1, membuat orang lupa.",
+            "takatsur": "Jadi nama surah at-Takatsur, berlomba dalam banyaknya harta.",
+            "bayyinah": "Jadi nama surah al-Bayyinah."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru fa'ilnya",
+      "syarat": ["isim=fail"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "91:11", "kata": ["كَذَّبَتْ", "ثَمُودُ", "بِطَغْوَىٰهَآ"]}],
+          "petunjuk": "Ketuk fa'ilnya. Ada satu.",
+          "jawab": ["91:11:2"],
+          "umpan": {
+            "91:11:1": "Artinya mendustakan. Itu fi'ilnya.",
+            "91:11:2": "Benar, artinya kaum Tsamud. Rafa', dan sesudah fi'il.",
+            "91:11:3": "Artinya karena mereka melampaui batas. Ada huruf jar di depannya."
+          },
+          "alasan": "Siapa yang mendustakan? Kaum Tsamud.",
+          "arti": {
+            "ayat": "91:11",
+            "teks": "(Kaum) Ṡamūd telah mendustakan (rasulnya) karena mereka melampaui batas,"
+          }
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "99:2", "kata": ["وَأَخْرَجَتِ", "ٱلْأَرْضُ", "أَثْقَالَهَا"]}],
+          "petunjuk": "Ketuk fa'ilnya. Ada satu.",
+          "jawab": ["99:2:2"],
+          "umpan": {
+            "99:2:1": "Artinya dan mengeluarkan. Itu fi'ilnya.",
+            "99:2:2": "Benar, artinya bumi. Rafa', dan sesudah fi'il.",
+            "99:2:3": "Artinya beban-beban beratnya. Itu nashab, yang dikeluarkan."
+          },
+          "alasan": "Apa yang mengeluarkan? Bumi.",
+          "arti": {"ayat": "99:2", "teks": "dan bumi telah mengeluarkan beban-beban berat (yang dikandung)nya,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "2:251:4-6", "kata": ["وَقَتَلَ", "دَاوُۥدُ", "جَالُوتَ"]}],
+          "petunjuk": "Ketuk fa'ilnya. Ada satu.",
+          "jawab": ["2:251:5"],
+          "umpan": {
+            "2:251:4": "Artinya dan membunuh. Itu fi'ilnya.",
+            "2:251:5": "Benar, artinya Daud. Rafa', jadi dialah pelakunya.",
+            "2:251:6": "Artinya Jalut. Itu nashab, yang dibunuh."
+          },
+          "alasan": "Dua-duanya nama orang. Yang rafa' pelakunya, yaitu Daud."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "97:4", "kata": ["تَنَزَّلُ", "ٱلْمَلَـٰٓئِكَةُ", "وَٱلرُّوحُ", "فِيهَا", "بِإِذْنِ", "رَبِّهِم", "مِّن", "كُلِّ", "أَمْرٍ"]},
+        {"lokasi": "102:1", "kata": ["أَلْهَىٰكُمُ", "ٱلتَّكَاثُرُ"]},
+        {"lokasi": "98:4:10-11", "kata": ["جَآءَتْهُمُ", "ٱلْبَيِّنَةُ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "97:4:1",
+          "pilihan": ["dakhala", "tanazzala", "jaa", "balagha"],
+          "jawab": 1,
+          "alasan": "Ini fi'ilnya. Pelakunya disebut sesudahnya."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "97:4:2",
+          "pilihan": ["malaikah", "muminun", "ayat", "awlad"],
+          "jawab": 0,
+          "alasan": "Ini fa'ilnya, yang turun pada malam kemuliaan."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "102:1:1",
+          "pilihan": [
+            {"teks": "mengekalkan kamu", "dari": ["akhlada", "antum"]},
+            {"teks": "memberi kamu makanan", "dari": ["athama", "antum"]},
+            {"teks": "menciptakan kamu", "dari": ["khalaqa", "antum"]},
+            {"teks": "melalaikan kamu", "dari": ["alha"], "kutipan": "melalaikan kamu"}
+          ],
+          "jawab": 3,
+          "alasan": "Akhirannya berarti “kamu”, yang dilalaikan."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "102:1:2",
+          "pilihan": ["khawf", "maradh", "takatsur", "fitnah"],
+          "jawab": 2,
+          "alasan": "Ini fa'ilnya, yang melalaikan kamu."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "98:4:11",
+          "pilihan": ["rasul", "bayyinah", "adzab", "nashr"],
+          "jawab": 1,
+          "alasan": "Ini fa'ilnya, yang datang kepada mereka."
+        }
+      ]
+    }
+  ]
+}

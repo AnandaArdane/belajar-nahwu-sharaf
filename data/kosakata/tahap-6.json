@@ -46,6 +46,51 @@
     ]},
     {"id": "masad", "ar": "مَسَد", "pelajaran": "6.3", "arti": [
       {"arti": "sabut", "lokasi": "111:5:5", "kutipan": "dari sabut"}
+    ]},
+    {"id": "tanazzala", "ar": "تَنَزَّلُ", "pelajaran": "6.4", "arti": [
+      {"arti": "turun", "lokasi": "97:4:1", "kutipan": "Pada malam itu turun malaikat-malaikat"}
+    ]},
+    {"id": "malaikah", "ar": "مَلَـٰٓئِكَة", "pelajaran": "6.4", "arti": [
+      {"arti": "malaikat-malaikat", "lokasi": "97:4:2", "kutipan": "turun malaikat-malaikat"}
+    ]},
+    {"id": "alha", "ar": "أَلْهَىٰ", "pelajaran": "6.4", "arti": [
+      {"arti": "melalaikan", "lokasi": "102:1:1", "kutipan": "telah melalaikan kamu"}
+    ]},
+    {"id": "takatsur", "ar": "تَكَاثُر", "pelajaran": "6.4", "arti": [
+      {"arti": "bermegah-megahan", "lokasi": "102:1:2", "kutipan": "Bermegah-megahan"}
+    ]},
+    {"id": "bayyinah", "ar": "بَيِّنَة", "pelajaran": "6.4", "arti": [
+      {"arti": "bukti yang nyata", "lokasi": "98:4:11", "kutipan": "datang kepada mereka bukti yang nyata"}
+    ]},
+    {"id": "jamaa", "ar": "جَمَعَ", "pelajaran": "6.5", "arti": [
+      {"arti": "mengumpulkan", "lokasi": "104:2:2", "kutipan": "yang mengumpulkan harta"}
+    ]},
+    {"id": "addada", "ar": "عَدَّدَ", "pelajaran": "6.5", "arti": [
+      {"arti": "menghitung-hitung", "lokasi": "104:2:4", "kutipan": "menghitung-hitungnya"}
+    ]},
+    {"id": "yaduu", "ar": "يَدُعُّ", "pelajaran": "6.5", "arti": [
+      {"arti": "menghardik", "lokasi": "107:2:3", "kutipan": "yang menghardik anak yatim"}
+    ]},
+    {"id": "yamnau", "ar": "يَمْنَعُ", "pelajaran": "6.5", "arti": [
+      {"arti": "enggan", "lokasi": "107:7:1", "kutipan": "dan enggan"}
+    ]},
+    {"id": "maun", "ar": "مَاعُون", "pelajaran": "6.5", "arti": [
+      {"arti": "barang berguna", "lokasi": "107:7:2", "kutipan": "barang berguna"}
+    ]},
+    {"id": "nasyrah", "ar": "نَشْرَحْ", "pelajaran": "6.6", "arti": [
+      {"arti": "melapangkan", "lokasi": "94:1:2", "kutipan": "Kami telah melapangkan"}
+    ]},
+    {"id": "wizr", "ar": "وِزْر", "pelajaran": "6.6", "arti": [
+      {"arti": "beban", "lokasi": "94:2:3", "kutipan": "darimu bebanmu"}
+    ]},
+    {"id": "anqadha", "ar": "أَنقَضَ", "pelajaran": "6.6", "arti": [
+      {"arti": "memberatkan", "lokasi": "94:3:2", "kutipan": "yang memberatkan punggungmu"}
+    ]},
+    {"id": "zhahr", "ar": "ظَهْر", "pelajaran": "6.6", "arti": [
+      {"arti": "punggung", "lokasi": "94:3:3", "kutipan": "memberatkan punggungmu"}
+    ]},
+    {"id": "maqabir", "ar": "مَقَابِر", "pelajaran": "6.6", "arti": [
+      {"arti": "kubur", "lokasi": "102:2:3", "kutipan": "masuk ke dalam kubur"}
     ]}
   ]
 }
