@@ -1,0 +1,452 @@
+{
+  "format": 1,
+  "id": "6.3",
+  "judul": "Bentuk khabar",
+  "gambaran": "Khabar tidak selalu satu kata, dan tidak selalu di belakang. Kadang ia maju ke depan mubtadanya.",
+  "poin": ["Khabar lebih dari satu kata", "Khabar yang maju ke depan", "Mencari mubtada yang di belakang"],
+  "warna": "netral",
+  "kata": {"lokasi": "1:2:1-2", "teks": "ٱلْحَمْدُ لِلَّهِ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Bentuk khabar",
+          "kata": {"lokasi": "1:2:2", "teks": "لِلَّهِ"},
+          "arti": "Khabar tidak harus satu kata.",
+          "isi": "Segala puji untuk siapa? Bagi Allah. Khabarnya berupa {hurufjar|huruf jar} dan isimnya."
+        }
+      ],
+      "catatan": "Karena kalau kamu cuma mencari satu kata yang {rafa|rafa'}, banyak {khabar|khabar} yang terlewat."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Empat bentuk khabar",
+          "baris": [
+            {"teks": "Satu kata", "ket": "Lebih baik", "kata": {"lokasi": "4:128:17", "teks": "خَيْرٌ"}},
+            {
+              "teks": "Huruf jar dan isimnya",
+              "ket": "Bagi Allah",
+              "kata": {"lokasi": "1:2:2", "teks": "لِلَّهِ"}
+            },
+            {
+              "teks": "Kalimat",
+              "ket": "Matahari, ia berjalan",
+              "kata": {"lokasi": "36:38:2", "teks": "تَجْرِى"}
+            },
+            {
+              "teks": "Keterangan tempat atau waktu",
+              "ket": "Di sisi Kami ada tambahannya",
+              "kata": {"lokasi": "50:35:5", "teks": "وَلَدَيْنَا"}
+            }
+          ]
+        }
+      ],
+      "awas": "{khabar|Khabar} bisa ada di depan. فِى قُلُوبِهِم مَّرَضٌ artinya di hati mereka ada penyakit, dan mubtadanya “penyakit”."
+    },
+    "dalam": {
+      "judul": "Kapan khabar di depan?",
+      "isi": "Bahasa Indonesia juga begitu: “di meja ada buku”, bukan “buku ada di meja”.",
+      "baris": [
+        {"teks": "Mubtadanya nakirah", "ket": "Ada penyakit", "kata": {"lokasi": "2:10:3", "teks": "مَّرَضٌ"}},
+        {
+          "teks": "Khabarnya maju ke depan",
+          "ket": "Di hati mereka",
+          "kata": {"lokasi": "2:10:1-2", "teks": "فِى قُلُوبِهِم"}
+        },
+        {
+          "teks": "Kecuali doa atau ancaman",
+          "ket": "Celakalah orang yang curang",
+          "kata": {"lokasi": "83:1:1-2", "teks": "وَيْلٌ لِّلْمُطَفِّفِينَ"}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab mubtada dan khabar"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "“Budi kenapa?” Jawabannya bisa satu kata: “Sakit.” Bisa tempat: “Di rumah.” Bisa juga satu kalimat: “Ibunya datang.”",
+          "{khabar|Khabar} juga bebas bentuknya. Yang penting menjawab “kenapa?”"
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Khabar tidak selalu satu kata",
+        "isi": [
+          "{khabar|Khabar} adalah jawaban dari “kenapa dengan dia?” Jawabannya bisa pendek, bisa juga panjang.",
+          "Bisa satu kata, misalnya “sakit”. Bisa {hurufjar|huruf jar} dengan isimnya, misalnya “di rumah”. Bisa keterangan tempat atau waktu, misalnya “di depan rumah”. Bisa juga satu kalimat, misalnya “dia sudah makan”."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Empat bentuk khabar",
+        "isi": "Mubtadanya selalu “Ali” di sebelah kanan. Semua yang ada di sebelah kirinya adalah {khabar|khabar}.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Satu kata",
+                "arti": "Ali sakit",
+                "kata": {"bentuk": "عَلِيٌّ مَرِيضٌ"},
+                "baca": "'aliyyun mariidhun"
+              },
+              {
+                "nama": "Huruf jar dan isimnya",
+                "arti": "Ali di rumah",
+                "kata": {"bentuk": "عَلِيٌّ فِي ٱلْبَيْتِ"},
+                "baca": "'aliyyun fil baiti"
+              },
+              {
+                "nama": "Keterangan tempat",
+                "arti": "Ali di depan rumah",
+                "kata": {"bentuk": "عَلِيٌّ أَمَامَ ٱلْبَيْتِ"},
+                "baca": "'aliyyun amaamal baiti"
+              },
+              {
+                "nama": "Kalimat",
+                "arti": "Ali, dia sudah makan",
+                "kata": {"bentuk": "عَلِيٌّ أَكَلَ"},
+                "baca": "'aliyyun akala"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Kalau kalimatnya diawali “di” atau “untuk”",
+        "isi": "Khabarnya sedang maju ke depan.",
+        "baris": [
+          {
+            "teks": "Temukan huruf jar di depan",
+            "ket": "Di dalam hati mereka",
+            "kata": [{"lokasi": "2:10:1-2", "teks": "فِى قُلُوبِهِم"}]
+          },
+          {
+            "teks": "Cari isim rafa' sesudahnya",
+            "ket": "Penyakit, berakhir -un",
+            "kata": [{"lokasi": "2:10:3", "teks": "مَّرَضٌ", "bagian": ["مَّرَ", "ضٌ"], "tandai": [1]}]
+          },
+          {
+            "teks": "Baca: ada penyakit",
+            "ket": "“Di hati mereka ada penyakit”",
+            "kata": [{"lokasi": "2:10:1-3", "teks": "فِى قُلُوبِهِم مَّرَضٌ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Masad ayat 5",
+        "isi": "Mana mubtadanya?",
+        "ayat": {"lokasi": "111:5", "teks": "فِى جِيدِهَا حَبْلٌ مِّن مَّسَدٍۭ"},
+        "baris": [
+          {"arti": "di", "baca": "fii", "kata": {"lokasi": "111:5:1", "teks": "فِى"}},
+          {"arti": "lehernya", "baca": "jiidihaa", "kata": {"lokasi": "111:5:2", "teks": "جِيدِهَا"}},
+          {
+            "arti": "ada tali",
+            "baca": "hablun",
+            "kata": {"lokasi": "111:5:3", "teks": "حَبْلٌ", "bagian": ["حَبْ", "لٌ"], "tandai": [1]}
+          },
+          {"arti": "dari", "baca": "min", "kata": {"lokasi": "111:5:4", "teks": "مِّن"}},
+          {"arti": "sabut", "baca": "masadin", "kata": {"lokasi": "111:5:5", "teks": "مَّسَدٍۭ"}}
+        ],
+        "penutup": "Yang {rafa|rafa'} adalah “tali”, jadi itulah mubtadanya. “Di lehernya” adalah {khabar|khabar} yang maju ke depan."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Kata pertama selalu {mubtada|mubtada}",
+            "benar": "Kalau diawali {hurufjar|huruf jar}, mubtadanya biasanya di belakang."
+          },
+          {"salah": "Kata “ada” harus ditulis", "benar": "Tidak. “Di rumah ada tamu” cukup “di rumah, tamu”."}
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari beritanya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu khabar.",
+          "ajak": "Cari beritanya, bukan yang dibicarakan.",
+          "ubin": [
+            {"kata": {"lokasi": "1:2:2", "teks": "لِلَّهِ"}},
+            {"kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ"}},
+            {"kata": {"lokasi": "4:128:17", "teks": "خَيْرٌ"}},
+            {"kata": {"lokasi": "4:128:16", "teks": "وَٱلصُّلْحُ"}},
+            {"kata": {"lokasi": "2:15:2-3", "teks": "يَسْتَهْزِئُ بِهِمْ"}},
+            {"kata": {"lokasi": "2:15:1", "teks": "ٱللَّهُ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Itu mubtadanya. Cari beritanya.",
+          "nama": "Khabar",
+          "isi": "Benar. Bagian itu memberi tahu sesuatu tentang mubtadanya."
+        },
+        {
+          "minta": "Pada فِى قُلُوبِهِم مَّرَضٌ, mana mubtadanya?",
+          "ajak": "Artinya: di hati mereka ada penyakit.",
+          "ubin": [
+            {"kata": {"lokasi": "2:10:1", "teks": "فِى"}},
+            {"kata": {"lokasi": "2:10:2", "teks": "قُلُوبِهِم"}},
+            {"kata": {"lokasi": "2:10:3", "teks": "مَّرَضٌ"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. Cari isim yang rafa' dan nakirah.",
+          "nama": "Mubtada",
+          "kata": {"lokasi": "2:10:3", "teks": "مَّرَضٌ"},
+          "isi": "Benar. Kata ini rafa' dan nakirah, jadi letaknya di belakang."
+        },
+        {
+          "minta": "Di rumah ada laki-laki, فِي ٱلْبَيْتِ رَجُلٌ: mana mubtadanya?",
+          "ajak": "Ada siapa di rumah itu?",
+          "ubin": [{"teks": "di rumah"}, {"teks": "seorang laki-laki"}],
+          "benar": [1],
+          "salah": "Belum. Itu tempatnya. Siapa yang ada di sana?",
+          "nama": "Mubtada",
+          "kata": {"lokasi": "4:12:52", "teks": "رَجُلٌ", "bagian": ["رَجُ", "لٌ"], "tandai": [1]},
+          "isi": "Benar. Ia rafa' dan nakirah, jadi letaknya di belakang."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Khabar bisa lebih dari satu kata",
+      "isi": "{khabar|Khabar} bisa satu kata, bisa {hurufjar|huruf jar} dengan isimnya, bisa juga kalimat. Semuanya menjawab “kenapa dengan dia?”",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "satu kata",
+            "kata": {"lokasi": "87:17:1-2", "teks": "وَٱلْـَٔاخِرَةُ خَيْرٌ", "dari": []}
+          },
+          {
+            "label": "huruf jar dan isimnya",
+            "kata": {"lokasi": "1:2:1-2", "teks": "ٱلْحَمْدُ لِلَّهِ", "dari": []}
+          },
+          {"label": "kalimat", "kata": {"lokasi": "36:38:1-2", "teks": "وَٱلشَّمْسُ تَجْرِى", "dari": []}}
+        ]
+      }
+    },
+    {
+      "judul": "Khabar bisa maju ke depan",
+      "isi": "Kalau mubtadanya {nakirah|nakirah}, khabarnya biasanya di depan, seperti “di meja ada buku”. Cari {isim|isim} yang {rafa|rafa'} sesudahnya.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "2:10:1-3", "teks": "فِى قُلُوبِهِم مَّرَضٌ", "dari": ["maradh"]}}
+    },
+    {
+      "judul": "Doa dan ancaman boleh di depan",
+      "isi": "{mubtada|Mubtada} {nakirah|nakirah} di ayat ini tetap di depan, karena artinya ancaman. Yang satu lagi didahului khabarnya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "mubtada di depan",
+            "kata": {"lokasi": "104:1:1-2", "teks": "وَيْلٌ لِّكُلِّ", "dari": []}
+          },
+          {"label": "khabar di depan", "kata": {"lokasi": "88:12:1-2", "teks": "فِيهَا عَيْنٌ", "dari": []}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana khabar yang di depan?",
+    "syarat": "susunan=khabar-dulu",
+    "benar": "Di {kunci}, khabarnya di depan.",
+    "salah": "Di {pilihan}, khabarnya di belakang.",
+    "lulus": "Kamu sudah bisa menemukan khabar yang maju ke depan. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ", "alasan": "Ini belum kalimat."},
+          {"lokasi": "88:12:1-2", "teks": "فِيهَا عَيْنٌ"},
+          {"lokasi": "4:128:16-17", "teks": "وَٱلصُّلْحُ خَيْرٌ"},
+          {"lokasi": "97:4:1-2", "teks": "تَنَزَّلُ ٱلْمَلَـٰٓئِكَةُ", "alasan": "Ini jumlah fi'liyyah."}
+        ],
+        "jawab": 1,
+        "alasan": "Di dalamnya ada mata air."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "1:2:1-2", "teks": "ٱلْحَمْدُ لِلَّهِ"},
+          {"lokasi": "101:11:1-2", "teks": "نَارٌ حَامِيَةٌۢ", "alasan": "Ini na'at."},
+          {"lokasi": "99:2:1-2", "teks": "وَأَخْرَجَتِ ٱلْأَرْضُ", "alasan": "Ini jumlah fi'liyyah."},
+          {"lokasi": "90:20:1-2", "teks": "عَلَيْهِمْ نَارٌ"}
+        ],
+        "jawab": 3,
+        "alasan": "Atas mereka ada api."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "98:3:1-2", "teks": "فِيهَا كُتُبٌ"},
+          {"lokasi": "97:3:1-2", "teks": "لَيْلَةُ ٱلْقَدْرِ", "alasan": "Ini idhafah."},
+          {"lokasi": "104:1:1-2", "teks": "وَيْلٌ لِّكُلِّ"},
+          {"lokasi": "105:4:3-4", "teks": "مِّن سِجِّيلٍ", "alasan": "Ini belum kalimat."}
+        ],
+        "jawab": 0,
+        "alasan": "Di dalamnya ada kitab-kitab."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "36:38:1-2", "teks": "وَٱلشَّمْسُ تَجْرِى"},
+          {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ", "alasan": "Ini idhafah."},
+          {"lokasi": "95:6:6-7", "teks": "فَلَهُمْ أَجْرٌ"},
+          {"lokasi": "88:13:2-3", "teks": "سُرُرٌ مَّرْفُوعَةٌ", "alasan": "Ini na'at."}
+        ],
+        "jawab": 2,
+        "alasan": "Bagi mereka ada pahala."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "110:1:2-3", "teks": "جَآءَ نَصْرُ", "alasan": "Ini jumlah fi'liyyah."},
+          {"lokasi": "14:24:11-12", "teks": "أَصْلُهَا ثَابِتٌ"},
+          {"lokasi": "88:13:1-2", "teks": "فِيهَا سُرُرٌ"},
+          {"lokasi": "106:4:3-4", "teks": "مِّن جُوعٍ", "alasan": "Ini belum kalimat."}
+        ],
+        "jawab": 2,
+        "alasan": "Di dalamnya ada takhta-takhta."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Bentuk dan letak khabar",
+    "baris": [
+      {
+        "kata": {"lokasi": "1:2:1-2", "teks": "ٱلْحَمْدُ لِلَّهِ", "dari": []},
+        "teks": "Khabar: huruf jar dan isimnya"
+      },
+      {"kata": {"lokasi": "36:38:1-2", "teks": "وَٱلشَّمْسُ تَجْرِى", "dari": []}, "teks": "Khabar: kalimat"},
+      {"kata": {"lokasi": "88:12:1-2", "teks": "فِيهَا عَيْنٌ", "dari": []}, "teks": "Khabar di depan"}
+    ],
+    "isi": "Kalau kalimat diawali {hurufjar|huruf jar}, cari {isim|isim} {nakirah|nakirah} yang {rafa|rafa'} sesudahnya. Itulah mubtadanya.",
+    "selain": {
+      "kata": {"lokasi": "104:1:1-2", "teks": "وَيْلٌ لِّكُلِّ"},
+      "teks": "Mubtada nakirah tetap di depan, karena ancaman."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["maradh", "adzab", "habl", "jid", "masad"],
+          "kata": ["jid", "maradh", "masad", "adzab", "habl"],
+          "ingat": {
+            "maradh": "Ada di al-Baqarah ayat 10, yang ada di hati mereka.",
+            "adzab": "Ingat kata azab di bahasa Indonesia.",
+            "habl": "Ada di al-Masad ayat 5, yang melilit di leher.",
+            "jid": "Ada di al-Masad ayat 5, tempat talinya.",
+            "masad": "Jadi nama surah al-Masad, bahan talinya."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru mubtadanya",
+      "syarat": ["isim=mubtada"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "88:12", "kata": ["فِيهَا", "عَيْنٌ", "جَارِيَةٌ"]}],
+          "petunjuk": "Ketuk mubtadanya. Ada satu.",
+          "jawab": ["88:12:2"],
+          "umpan": {
+            "88:12:1": "Artinya di dalamnya. Itu khabar yang maju ke depan.",
+            "88:12:2": "Benar, artinya mata air. Rafa' dan nakirah.",
+            "88:12:3": "Artinya yang mengalir. Itu na'atnya."
+          },
+          "alasan": "Di dalamnya ada apa? Mata air. Khabarnya ada di depan.",
+          "arti": {"ayat": "88:12", "teks": "Di dalamnya ada mata air yang mengalir."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "2:10:1-3", "kata": ["فِى", "قُلُوبِهِم", "مَّرَضٌ"]}],
+          "petunjuk": "Ketuk mubtadanya. Ada satu.",
+          "jawab": ["2:10:3"],
+          "umpan": {
+            "2:10:1": "Artinya di dalam. Itu huruf jar.",
+            "2:10:2": "Artinya hati mereka. Kata “hati” jar karena huruf jar.",
+            "2:10:3": "Benar, artinya penyakit. Rafa' dan nakirah."
+          },
+          "alasan": "Khabarnya “di hati mereka”, dan letaknya di depan."
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "83:1", "kata": ["وَيْلٌ", "لِّلْمُطَفِّفِينَ"]}],
+          "petunjuk": "Ketuk mubtadanya. Ada satu.",
+          "jawab": ["83:1:1"],
+          "umpan": {
+            "83:1:1": "Benar, artinya kecelakaan besar. Rafa' dan nakirah.",
+            "83:1:2": "Artinya bagi orang-orang yang curang. Itu khabarnya."
+          },
+          "alasan": "Mubtada nakirah di sini boleh di depan, karena artinya ancaman.",
+          "arti": {"ayat": "83:1", "teks": "Kecelakaan besarlah bagi orang-orang yang curang,"}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "2:10:1-3", "kata": ["فِى", "قُلُوبِهِم", "مَّرَضٌ"]},
+        {"lokasi": "2:7:10-12", "kata": ["وَلَهُمْ", "عَذَابٌ", "عَظِيمٌ"]},
+        {"lokasi": "111:5", "kata": ["فِى", "جِيدِهَا", "حَبْلٌ", "مِّن", "مَّسَدٍۭ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "2:10:3",
+          "pilihan": ["khawf", "maradh", "fitnah", "ju"],
+          "jawab": 1,
+          "alasan": "Ini mubtadanya. Khabarnya “di hati mereka”."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "2:7:11",
+          "pilihan": ["adzab", "khusr", "wayl", "nimah"],
+          "jawab": 0,
+          "alasan": "Ini mubtadanya. Khabarnya “bagi mereka”."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "111:5:2",
+          "pilihan": [
+            {"teks": "hatinya", "dari": ["qalb", "hiya"]},
+            {"teks": "dadanya", "dari": ["shudur", "hiya"]},
+            {"teks": "lidahnya", "dari": ["lisan", "hiya"]},
+            {"teks": "lehernya", "dari": ["jid"], "kutipan": "lehernya"}
+          ],
+          "jawab": 3,
+          "alasan": "Di depannya ada huruf jar. Keduanya menjadi khabar yang maju."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "111:5:3",
+          "pilihan": ["hathab", "nar", "habl", "syajarah"],
+          "jawab": 2,
+          "alasan": "Isim yang rafa' dan nakirah, jadi inilah mubtadanya."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "111:5:5",
+          "pilihan": ["sijjil", "ihn", "hijarah", "masad"],
+          "jawab": 3,
+          "alasan": "Ini bahan talinya. Jar karena kata dari."
+        }
+      ]
+    }
+  ]
+}

@@ -151,7 +151,7 @@ test('istilah yang belum sampai hanya boleh muncul sebagai tautan di penjelasan'
   const p = salin(berkas['2.3']);
   p.latihan[0].soal[0].alasan = 'Diawali ال, seperti isim setelah {hurufjar|huruf jar}.';
   assert.deepEqual(periksaPelajaran(p, r), []);
-  ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {mubtada|mubtada}.'; }, /belum punya ringkasan/);
+  ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {fail|fa\'il}.'; }, /belum punya ringkasan/);
   ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {isim|isim.'; }, /tidak berpasangan/);
 });
 
@@ -899,6 +899,35 @@ test('syarat isim=naat, susunan=naat, dan tempat=jar hanya memakai kata yang jel
   uji('tempat=jar', false, '108:1:2', '1:6:1', '1:5:1', '112:1:2', '110:3:5', '96:2:4', '110:1:3-4', '112:1:1-2');
   // Kata mabni sendirian belum jelas tempatnya, dan ٱللَّهِ ذَٰلِكَ bukan idhafah
   uji('tempat=jar', null, '1:7:2', '106:3:3', '59:13:7-8');
+});
+
+test('syarat susunan=ismiyyah, mubtada-khabar, khabar-dulu, dan isim=mubtada hanya memakai kata yang jelas', () => {
+  const uji = (syarat, hasil, ...lokasi) => {
+    for (const l of lokasi) {
+      const kata = kataDi(l, r);
+      assert.equal(penuhiPilihan(syarat, kata, r), hasil, `${syarat} ${kata.map((k) => k.teks).join(' ')} ${l}`);
+    }
+  };
+  // ٱلْحَمْدُ لِلَّهِ, وَٱلشَّمْسُ تَجْرِى, هُوَ ٱللَّهُ, أَصْلُهَا ثَابِتٌ, وَيْلٌ لِّلْمُطَفِّفِينَ
+  uji('susunan=ismiyyah', true, '1:2:1-2', '36:38:1-2', '112:1:2-3', '14:24:11-12', '83:1:1-2');
+  // إِيَّاكَ نَعْبُدُ dan قَدْ أَفْلَحَ tetap fi'liyyah
+  uji('susunan=ismiyyah', false, '1:5:1-2', '1:5:3-4', '91:9:1-2', '95:4:1-2', '96:2:1-2');
+  // Idhafah dan na'at belum kalimat. Di وَلَهُ ٱلْحَمْدُ فِى, khabarnya di depan. فَلْيَأْتُوا۟ memulai kalimat baru.
+  uji('susunan=ismiyyah', null, '97:3:1-2', '101:11:1-2', '30:18:2-3', '68:41:3-4');
+
+  uji('susunan=mubtada-khabar', true, '4:128:16-17', '87:17:1-2', '112:1:2-3', '49:5:10-11');
+  uji('susunan=mubtada-khabar', false, '1:6:2-3', '101:11:1-2', '97:3:1-2', '96:2:3-4', '99:2:1-2');
+  uji('susunan=mubtada-khabar', null, '1:2:1-2', '36:38:1-2', '88:12:1-2');
+
+  uji('susunan=khabar-dulu', true, '88:12:1-2', '90:20:1-2', '95:6:6-7', '58:4:24-25');
+  uji('susunan=khabar-dulu', false, '1:2:1-2', '104:1:1-2', '36:38:1-2', '96:2:3-4', '101:11:1-2', '110:1:2-3');
+  // Huruf jarnya milik kata sebelumnya, dan di 91:14 kata keduanya pelaku
+  uji('susunan=khabar-dulu', null, '3:7:37-38', '67:6:3-4', '91:14:4-5');
+
+  uji('isim=mubtada', true, '88:12:2', '2:10:3', '83:1:1', '97:3:1');
+  uji('isim=mubtada', false, '88:12:1', '88:12:3', '2:10:2', '97:3:3', '96:2:1');
+  // Kata ganti, dan دِينُكُمْ yang labelnya keliru di sumber
+  uji('isim=mubtada', null, '112:1:2', '109:6:2');
 });
 
 test('kata yang menyala harus di potongan pertama ayatnya', () => {

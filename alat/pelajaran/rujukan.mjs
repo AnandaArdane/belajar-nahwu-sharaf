@@ -187,6 +187,9 @@ const FRASA = {
   'susunan=idhafah': ([a, b], r) => idhafah(a, b, r),
   'susunan=naat': ([a, b], r) => naatManut(a, b, r),
   'tempat=jar': ([a, b], r) => tempatSetelah(a, b, r),
+  'susunan=ismiyyah': ([a, b], r) => ismiyyah(a, b, r),
+  'susunan=mubtada-khabar': ([a, b], r) => mubtadaKhabar(a, b, r),
+  'susunan=khabar-dulu': ([a, b], r) => khabarDulu(a, b, r),
   'nashab=kasrah': ([, b], r) => nashabKasrah(b, r),
   'fiil=tanda': ([a, b], r) => (penandaFiil(a, r) && b.jenis === 'fiil' ? true : gabung([a, b].map((k) => bertandaFiil(k, r)))),
 };
@@ -257,6 +260,75 @@ function tempatJar(k, r) {
 }
 
 const TANWIN = /[\u064B-\u064D]/u;
+
+const kedudukan = (k, r) => r.irab.get(k.lokasi)?.kedudukan;
+const mudhafAtauNaat = (a, b, r) => idhafah(a, b, r) === true || naatManut(a, b, r) === true;
+/** Pembuka kalimat fi'liyyah: fi'il, قَدْ dan سَوْفَ sebelum fi'il, atau إِيَّاكَ yang dipindah ke depan fi'ilnya. */
+function bukaFiil(a, b, r) {
+  const pokok = inti(r.potongan.get(a.lokasi));
+  if (pokok.length === 1 && pokok[0].jenis === 'fiil') return true;
+  if (b.jenis !== 'fiil') return false;
+  return penandaFiil(a, r) || (pokok.length === 1 && pokok[0].kelas === 'PRON' && polos(pokok[0].teks).startsWith('إِي'));
+}
+/** Huruf jar yang berdiri sendiri dengan majrurnya: مِنْ عَلَقٍ. */
+const jarMajrur = (a, b, r) => r.potongan.get(a.lokasi).every((p) => hurufBertugas('jar', p)) && kedudukan(b, r) === 'majrur';
+
+/** Mubtada dan khabarnya yang berupa satu kata dan bersebelahan, dari isim yang lolos saringan. null kalau tidak jelas. */
+function mubtadaKhabar(a, b, r) {
+  const i = r.irab.get(b.lokasi);
+  if (i?.kedudukan === 'khabar') return i.pasangan.startsWith(`${a.lokasi}:`) ? true : null;
+  return bukaFiil(a, b, r) || jarMajrur(a, b, r) || mudhafAtauNaat(a, b, r) ? false : null;
+}
+
+/** Diawali وَ, فَـ, atau huruf lain yang memulai bagian baru. ال, سَـ, dan huruf jar tidak dihitung. */
+const menyambung = (potongan) => potongan.some((p) => p.peran === 'awalan' && !['DET', 'FUT', 'P'].includes(p.kelas));
+
+/** Dua kata pembuka jumlah ismiyyah. false hanya untuk pembuka fi'liyyah, karena frasa lain bukan kalimat. */
+function ismiyyah(a, b, r) {
+  if (mubtadaKhabar(a, b, r)) return true;
+  if (bukaFiil(a, b, r)) return false;
+  const i = r.irab.get(a.lokasi);
+  // Mubtada nakirah biasanya di belakang khabarnya, jadi kata sesudahnya belum tentu khabar. وَيْلٌ boleh di depan.
+  if (i?.kedudukan !== 'mubtada' || (i.pasangan !== '-' && !i.pasangan.startsWith(`${b.lokasi}:`)) || (TANWIN.test(a.teks) && !isimTunggal(a, r)?.lema.startsWith('وَيْل'))) return null;
+  // Di فَلِأُمِّهِ ٱلسُّدُسُ مِمَّا, khabarnya sudah disebut di depan.
+  const depan = sebelum(a, r);
+  if (depan && khabarDulu(depan, a, r)) return null;
+  const potongan = r.potongan.get(b.lokasi);
+  return inti(potongan)[0].jenis === 'fiil' ? (menyambung(potongan) ? null : true) : potongan[0].kelas === 'P' ? true : null;
+}
+
+/** Khabar di depan mubtadanya: فِيهَا عَيْنٌ, وَلَهُمْ عَذَابٌ. Huruf jar dan isimnya harus menjadi satu tulisan. */
+function khabarDulu(a, b, r) {
+  const [depan, belakang] = [a, b].map((k) => r.potongan.get(k.lokasi));
+  const i = r.irab.get(b.lokasi);
+  if (i?.kedudukan === 'mubtada' && i.pasangan === '-' && !menyambung(belakang)) {
+    // Di بِهِۦ كُلٌّ 3:7, huruf jarnya milik fi'il sebelumnya.
+    if (/^كُلّ/u.test(isimTunggal(b, r).lema)) return null;
+    const [p, ...lain] = inti(depan);
+    const ganti = akhiranDhamir(depan).length > 0;
+    if (lain.length || !p) return null;
+    // Isim sesudah huruf jar lain sering milik kata sebelumnya, misalnya بِرَبِّهِمْ, jadi hanya لِـ yang dipakai.
+    const huruf = depan.find(hurufJarMenempel);
+    const isim = huruf?.teks.startsWith('لِ') && MURAB.includes(p.kelas) && !ganti;
+    return (p.kelas === 'P' && ganti) || (huruf && p.kelas === 'PRON') || isim ? true : null;
+  }
+  return ismiyyah(a, b, r) !== null || jarMajrur(a, b, r) || mudhafAtauNaat(a, b, r) ? false : null;
+}
+
+/** Mubtada yang berupa isim mu'rab. false untuk kata yang jelas bukan, misalnya fi'il dan isim yang jar. */
+function isimMubtada(k, r) {
+  const i = r.irab.get(k.lokasi);
+  if (i) return i.kedudukan === 'mubtada';
+  const potongan = r.potongan.get(k.lokasi);
+  const isim = inti(potongan).filter((p) => p.jenis === 'isim');
+  if (!isim.length || potongan.some(hurufJarMenempel)) return false;
+  if (isim.some((p) => !MURAB.includes(p.kelas))) {
+    const a = sebelum(k, r);
+    return a && r.potongan.get(a.lokasi).every((p) => hurufBertugas('jar', p)) ? false : null;
+  }
+  // Label Pred juga dipakai sumber untuk sebagian mubtada, misalnya دِينُكُمْ di 109:6.
+  return ['Adj', ...BUKAN_SIFAT].filter((x) => x !== 'Pred').includes(r.label.get(k.lokasi)) ? false : null;
+}
 const bertanwin = new WeakMap();
 /** Isim yang bertanwin di salah satu ayat, jadi bukan ghairu munsharif. */
 function daftarBertanwin(r) {
@@ -635,9 +707,9 @@ export function penuhi(syarat, k, r) {
   if (syarat.startsWith('irab=')) return berirab(syarat.slice(5), k, r);
   if (syarat.startsWith('akhir=')) return berakhir(syarat.slice(6), k, r);
   if (syarat === 'isim=majrur') return isimMajrur(k, r);
-  // Idhafah dan na'at selalu dua kata, lihat FRASA.
-  if (syarat === 'susunan=idhafah') return null;
-  if (syarat === 'susunan=naat') return null;
+  // Susunan selalu dua kata, lihat FRASA.
+  if (syarat.startsWith('susunan=')) return null;
+  if (syarat === 'isim=mubtada') return isimMubtada(k, r);
   if (syarat === 'isim=naat') return isimNaat(k, r);
   if (syarat === 'tempat=jar') return tempatJar(k, r);
   if (syarat === 'nashab=kasrah') return nashabKasrah(k, r);
