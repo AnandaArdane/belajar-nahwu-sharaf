@@ -846,6 +846,35 @@ test('syarat tanda=huruf, nashab=kasrah, dan isim=khamsah hanya memakai kata yan
   uji('isim=khamsah', false, '4:11:40', '80:35:1');
 });
 
+test('syarat isim=ghairu-munsharif, isim=taqdiri, dan tanda=taqdiri hanya memakai kata yang jelas', () => {
+  const uji = (syarat, hasil, ...lokasi) => {
+    for (const l of lokasi) assert.equal(penuhi(syarat, r.kata.get(l), r), hasil, `${syarat} ${r.kata.get(l).teks} ${l}`);
+  };
+  // فِرْعَوْنَ, إِبْرَٰهِيمَ, بِأَحْسَنَ, وَفَوَٰكِهَ jar dengan fathah. فِرْعَوْنُ dan إِبْرَٰهِيمَ di 11:75 dikenali dari ayat lain.
+  uji('isim=ghairu-munsharif', true, '79:17:3', '87:19:2', '4:86:5', '77:42:1', '69:9:2', '11:75:2');
+  // مُّحَمَّدٌ, نُوحٍ, لُوطٍ, ٱلْإِنسَـٰنَ, عَلَقٍ, ضَيْفِ, خَلَقَ
+  uji('isim=ghairu-munsharif', false, '48:29:1', '26:105:3', '26:160:3', '96:2:2', '96:2:4', '15:51:3', '96:2:1');
+  // ٱلْمَسَـٰجِدِ kembali kasrah, مَسَـٰجِدَ nashab, ثَمُودُ diperselisihkan, يَـٰمَرْيَمُ dipanggil
+  uji('isim=ghairu-munsharif', null, '2:187:53', '2:114:5', '91:11:2', '19:27:6');
+  // Jamak salim berakhir fathah, tetapi fathahnya bukan tanda.
+  for (const k of r.kata.values()) {
+    if (/\u0650ينَ$/u.test(k.teks)) assert.notEqual(penuhi('isim=ghairu-munsharif', k, r), true, `${k.teks} ${k.lokasi}`);
+  }
+
+  // مُوسَىٰ, ٱلْأَعْمَىٰ, ٱلدُّنْيَا, رَبِّىٓ, عِبَـٰدِى, ٱلْمُهْتَدِى
+  for (const s of ['isim=taqdiri', 'tanda=taqdiri']) {
+    uji(s, true, '2:54:3', '80:2:3', '79:38:3', '89:15:10', '89:29:3', '7:178:5');
+    // ٱلدَّاعِىَ nashab, ٱلَّذِينَ dan هَـٰذَا mabni, أَبَاهُمْ, رَجُلَانِ, ٱلصَّـٰلِحَـٰتِ, فِرْعَوْنَ, نَارًا, غَوَىٰ madhi
+    uji(s, false, '20:108:3', '1:7:2', '106:3:3', '12:16:2', '5:23:2', '103:3:5', '79:17:3', '111:3:2', '53:2:5');
+    // ٱلدَّاعِ tanpa ya', dan يَـٰمُوسَىٰ dipanggil
+    uji(s, null, '54:8:3', '20:17:4');
+  }
+  // يَرْضَىٰ mudhari', jadi bukan isim. يَخْشَىٰ di 87:10 tidak lolos saringan.
+  uji('tanda=taqdiri', true, '92:21:2');
+  uji('isim=taqdiri', false, '92:21:2');
+  uji('tanda=taqdiri', null, '87:10:3');
+});
+
 test('kata yang menyala harus di potongan pertama ayatnya', () => {
   const p = salin(pelajaran['4.11.json']);
   const b = p.latihan.find((l) => l.jenis === 'arti-ayat');

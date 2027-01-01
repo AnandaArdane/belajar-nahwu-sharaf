@@ -1,0 +1,489 @@
+{
+  "format": 1,
+  "id": "5.10",
+  "judul": "Isim ghairu munsharif",
+  "gambaran": "Sebagian isim tidak bertanwin, dan saat jar akhirnya a, bukan i. Banyak nama nabi termasuk kelompok ini.",
+  "poin": ["Kelompok isim tanpa tanwin", "Jar dengan fathah", "Kapan kembali kasrah"],
+  "warna": "netral",
+  "kata": {"lokasi": "87:19:2", "teks": "إِبْرَٰهِيمَ", "bagian": ["إِبْرَٰهِي", "مَ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Ghairu munsharif",
+          "kata": {"lokasi": "87:19:2", "teks": "إِبْرَٰهِيمَ", "bagian": ["إِبْرَٰهِي", "مَ"], "tandai": [1]},
+          "arti": "Isim yang tidak pernah bertanwin, dan jarnya memakai fathah.",
+          "isi": "Kitab-kitab Ibrahim. Mestinya berakhir i, tetapi dibaca Ibrahima."
+        }
+      ],
+      "catatan": "Karena ini jawaban dari pertanyaan lama: kenapa “kepada Fir'aun” dibaca إِلَىٰ فِرْعَوْنَ, bukan berakhir i."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Yang termasuk kelompok ini",
+          "baris": [
+            {
+              "teks": "Nama asing dan nama perempuan",
+              "ket": "Misalnya Ibrahim dan Maryam",
+              "kata": {"lokasi": "87:19:2", "teks": "إِبْرَٰهِيمَ", "bagian": ["إِبْرَٰهِي", "مَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Sifat sepola أَحْسَن",
+              "ket": "Dengan yang lebih baik",
+              "kata": {"lokasi": "4:86:5", "teks": "بِأَحْسَنَ", "bagian": ["بِأَحْسَ", "نَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Jamak sepola مَسَـٰجِد",
+              "ket": "Masjid-masjid",
+              "kata": {"lokasi": "2:114:5", "teks": "مَسَـٰجِدَ", "bagian": ["مَسَـٰجِ", "دَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Akhirannya alif muannats",
+              "ket": "Yang putih",
+              "kata": {"lokasi": "20:22:6", "teks": "بَيْضَآءَ"}
+            }
+          ]
+        }
+      ],
+      "awas": "kalau diberi ال atau menjadi {mudhaf|mudhaf}, jarnya kembali {kasrah|kasrah}: فِى ٱلْمَسَـٰجِدِ."
+    },
+    "dalam": {
+      "judul": "Apa bedanya dengan isim biasa?",
+      "isi": "Ada dua: tidak bertanwin, dan jarnya memakai {fathah|fathah}. Selebihnya sama.",
+      "baris": [
+        {
+          "teks": "Biasa: jar dengan kasrah",
+          "ket": "Dari segumpal darah",
+          "kata": {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ", "bagian": ["مِنْ عَلَ", "قٍ"], "tandai": [1]}
+        },
+        {
+          "teks": "Ghairu munsharif: dengan fathah",
+          "ket": "Kepada Fir'aun",
+          "kata": {"lokasi": "73:15:9-10", "teks": "إِلَىٰ فِرْعَوْنَ", "bagian": ["إِلَىٰ فِرْعَوْ", "نَ"], "tandai": [1]}
+        },
+        {
+          "teks": "Ber-ال: kembali kasrah",
+          "ket": "Di dalam masjid",
+          "kata": {"lokasi": "2:187:52-53", "teks": "فِى ٱلْمَسَـٰجِدِ", "bagian": ["فِى ٱلْمَسَـٰجِ", "دِ"], "tandai": [1]}
+        },
+        {
+          "teks": "Nama pendek tetap bertanwin",
+          "ket": "Nuh",
+          "kata": {"lokasi": "26:105:3", "teks": "نُوحٍ", "bagian": ["نُو", "حٍ"], "tandai": [1]}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab tanda i'rab. ash-Shabban"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Di kelas ada anak yang tidak mau pakai topi dan tidak mau pakai sepatu. {ghairumunsharif|Ghairu munsharif} begitu: tidak mau {tanwin|tanwin}, dan tidak mau {kasrah|kasrah}.",
+          "Waktu {jar|jar}, ia memilih {fathah|fathah}. Jadi Ibraahiima bisa berarti {nashab|nashab}, bisa juga jar."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa bedanya dengan isim biasa?",
+        "isi": [
+          "{isim|Isim} biasa boleh bertanwin, dan jarnya memakai {kasrah|kasrah}. Isim {ghairumunsharif|ghairu munsharif} berbeda dalam dua hal itu: ia tidak bertanwin, dan jarnya memakai {fathah|fathah}.",
+          "Jadi bunyi akhirnya cuma dua: u untuk {rafa|rafa'}, dan a untuk {nashab|nashab} dan {jar|jar}. Untuk tahu nashab atau jar, lihat kata di depannya."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Biasa dan yang “menolak”",
+        "isi": "Muhammad {isim|isim} biasa, Ibrahim {ghairumunsharif|ghairu munsharif}. Bandingkan baris jarnya.",
+        "grup": [
+          {
+            "nama": "Muhammad: biasa",
+            "baris": [
+              {
+                "nama": "Rafa'",
+                "arti": "Dhammah, bertanwin",
+                "kata": {"bentuk": "مُحَمَّدٌ", "bagian": ["مُحَمَّ", "دٌ"], "tandai": [1]},
+                "baca": "muhammadun"
+              },
+              {
+                "nama": "Nashab",
+                "arti": "Fathah, bertanwin",
+                "kata": {"bentuk": "مُحَمَّدًا", "bagian": ["مُحَمَّ", "دًا"], "tandai": [1]},
+                "baca": "muhammadan"
+              },
+              {
+                "nama": "Jar",
+                "arti": "Kasrah, bertanwin",
+                "kata": {"bentuk": "مُحَمَّدٍ", "bagian": ["مُحَمَّ", "دٍ"], "tandai": [1]},
+                "baca": "muhammadin"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Biasa dan yang “menolak”",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Ibrahim: ghairu munsharif",
+            "baris": [
+              {
+                "nama": "Rafa'",
+                "arti": "Dhammah, tanpa tanwin",
+                "kata": {"bentuk": "إِبْرَاهِيمُ", "bagian": ["إِبْرَاهِي", "مُ"], "tandai": [1]},
+                "baca": "ibraahiimu"
+              },
+              {
+                "nama": "Nashab",
+                "arti": "Fathah, tanpa tanwin",
+                "kata": {"bentuk": "إِبْرَاهِيمَ", "bagian": ["إِبْرَاهِي", "مَ"], "tandai": [1]},
+                "baca": "ibraahiima"
+              },
+              {
+                "nama": "Jar",
+                "arti": "Fathah juga, bukan kasrah",
+                "kata": {"bentuk": "إِبْرَاهِيمَ", "bagian": ["إِبْرَاهِي", "مَ"], "tandai": [1]},
+                "baca": "ibraahiima"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara mencurigainya",
+        "isi": "Ada tiga petunjuk.",
+        "baris": [
+          {
+            "teks": "Isim tanpa ال, tanpa tanwin",
+            "ket": "Dan bukan mudhaf",
+            "kata": [{"lokasi": "87:19:2", "teks": "إِبْرَٰهِيمَ"}]
+          },
+          {
+            "teks": "Nama dari bahasa lain, atau nama perempuan",
+            "ket": "Ibrahim, Fir'aun, Maryam",
+            "kata": [{"lokasi": "73:15:10", "teks": "فِرْعَوْنَ"}]
+          },
+          {
+            "teks": "Ada huruf jar, tetapi akhirnya a",
+            "ket": "Kepada Fir'aun",
+            "kata": [{"lokasi": "73:15:9-10", "teks": "إِلَىٰ فِرْعَوْنَ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-A'la ayat 19",
+        "isi": "Dua nama nabi, dua-duanya {jar|jar}.",
+        "ayat": {"lokasi": "87:19", "teks": "صُحُفِ إِبْرَٰهِيمَ وَمُوسَىٰ"},
+        "baris": [
+          {"arti": "kitab-kitab", "baca": "shuhufi", "kata": {"lokasi": "87:19:1", "teks": "صُحُفِ"}},
+          {
+            "arti": "Ibrahim",
+            "baca": "ibraahiima",
+            "kata": {"lokasi": "87:19:2", "teks": "إِبْرَٰهِيمَ", "bagian": ["إِبْرَٰهِي", "مَ"], "tandai": [1]}
+          },
+          {"arti": "dan Musa", "baca": "wa muusaa", "kata": {"lokasi": "87:19:3", "teks": "وَمُوسَىٰ"}}
+        ],
+        "penutup": "Ibrahim menjadi pemilik, jadi {jar|jar}, tetapi bunyinya a. Musa juga jar, tetapi tandanya tidak kelihatan."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Akhir a berarti {nashab|nashab}",
+            "benar": "Untuk kelompok ini, a bisa berarti {jar|jar}. Lihat kata di depannya."
+          },
+          {"salah": "Semua nama nabi termasuk kelompok ini", "benar": "Muhammad, Nuh, dan Luth bertanwin."}
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari yang tanpa tanwin",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu isim ghairu munsharif.",
+          "ajak": "Cari yang tidak bertanwin.",
+          "ubin": [
+            {"kata": {"lokasi": "87:19:2", "teks": "إِبْرَٰهِيمَ"}},
+            {"kata": {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ"}},
+            {"kata": {"lokasi": "3:36:17", "teks": "مَرْيَمَ"}},
+            {"kata": {"lokasi": "28:20:2", "teks": "رَجُلٌ"}},
+            {"kata": {"lokasi": "4:86:5", "teks": "بِأَحْسَنَ"}},
+            {"kata": {"lokasi": "96:2:4", "teks": "عَلَقٍ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Kata itu bertanwin.",
+          "nama": "Ghairu munsharif",
+          "isi": "Benar. Kata itu tidak bertanwin, walaupun tidak ada ال."
+        },
+        {
+          "minta": "Pada صُحُفِ إِبْرَٰهِيمَ, kitab-kitab Ibrahim, apa i'rab kata kedua?",
+          "ajak": "Lihat kata di depannya.",
+          "ubin": [{"teks": "rafa'"}, {"teks": "nashab"}, {"teks": "jar"}],
+          "benar": [2],
+          "salah": "Belum. Kata pertamanya mudhaf. Jadi kata kedua apa?",
+          "nama": "Jar",
+          "kata": {"lokasi": "87:19:2", "teks": "إِبْرَٰهِيمَ"},
+          "isi": "Benar. Ia mudhaf ilaih, jadi jar. Tandanya fathah."
+        },
+        {
+          "minta": "“Dari Makkah”, مِنْ مَكَّةَ. Kenapa akhirnya a?",
+          "ajak": "Ketuk jawabanmu.",
+          "ubin": [{"teks": "nashab"}, {"teks": "jar, ghairu munsharif"}],
+          "benar": [1],
+          "salah": "Belum. Sesudah kata dari, isimnya jar.",
+          "nama": "Jar pakai fathah",
+          "kata": {"bentuk": "مَكَّةَ", "bagian": ["مَكَّ", "ةَ"], "tandai": [1]},
+          "isi": "Benar. Makkah nama tempat yang muannats, jadi tidak mau kasrah."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Tidak pernah bertanwin",
+      "isi": "{isim|Isim} biasa tanpa ال sering bertanwin, misalnya Nuh. Nama Ibrahim tidak pernah, walaupun tanpa ال.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "bertanwin",
+            "kata": {"lokasi": "26:105:3", "teks": "نُوحٍ", "bagian": ["نُو", "حٍ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "tanpa tanwin",
+            "kata": {"lokasi": "87:19:2", "teks": "إِبْرَٰهِيمَ", "bagian": ["إِبْرَٰهِي", "مَ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Jarnya memakai fathah",
+      "isi": "Sesudah kata kepada, {isim|isim} mestinya {jar|jar}. Nama Fir'aun memang jar, tetapi tandanya {fathah|fathah}. Jadi akhirnya a, bukan i.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "biasa: kasrah",
+            "kata": {"lokasi": "96:2:3-4", "teks": "مِنْ عَلَقٍ", "bagian": ["مِنْ عَلَ", "قٍ"], "tandai": [1], "dari": []}
+          },
+          {
+            "label": "fathah",
+            "kata": {"lokasi": "79:17:2-3", "teks": "إِلَىٰ فِرْعَوْنَ", "bagian": ["إِلَىٰ فِرْعَوْ", "نَ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Dengan ال, kembali kasrah",
+      "isi": "Kata masjid-masjid termasuk kelompok ini. Kalau diberi ال atau menjadi {mudhaf|mudhaf}, tanda jarnya kembali {kasrah|kasrah}.",
+      "visual": {
+        "jenis": "kata",
+        "kata": {"lokasi": "2:187:52-53", "teks": "فِى ٱلْمَسَـٰجِدِ", "bagian": ["فِى ٱلْمَسَـٰجِ", "دِ"], "tandai": [1], "dari": []}
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana ghairu munsharif?",
+    "syarat": "isim=ghairu-munsharif",
+    "benar": "Kata {kunci} ghairu munsharif.",
+    "salah": "Kata {pilihan} bukan ghairu munsharif.",
+    "lulus": "Kamu sudah mengenali isim tanpa tanwin. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "96:2:4", "teks": "عَلَقٍ", "alasan": "Kata ini bertanwin."},
+          {"lokasi": "79:17:3", "teks": "فِرْعَوْنَ"},
+          {"lokasi": "107:2:4", "teks": "ٱلْيَتِيمَ", "alasan": "Ber-ال. Fathahnya tanda nashab."},
+          {"lokasi": "112:1:4", "teks": "أَحَدٌ", "alasan": "Kata ini bertanwin."}
+        ],
+        "jawab": 1,
+        "alasan": "Jar karena ada kata kepada, tetapi akhirnya a."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "87:19:2", "teks": "إِبْرَٰهِيمَ"},
+          {"lokasi": "48:29:1", "teks": "مُّحَمَّدٌ", "alasan": "Nama ini bertanwin."},
+          {"lokasi": "26:105:3", "teks": "نُوحٍ", "alasan": "Nama ini bertanwin."},
+          {"lokasi": "1:2:3", "teks": "رَبِّ", "alasan": "Isim biasa, jarnya kasrah."}
+        ],
+        "jawab": 0,
+        "alasan": "Nama dari bahasa lain. Jar, tetapi akhirnya a."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "alasan": "Ber-ال. Fathahnya tanda nashab."},
+          {"lokasi": "105:4:2", "teks": "بِحِجَارَةٍ", "alasan": "Kata ini bertanwin."},
+          {"lokasi": "4:86:5", "teks": "بِأَحْسَنَ"},
+          {"lokasi": "104:2:3", "teks": "مَالًا", "alasan": "Kata ini bertanwin."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya lebih baik. Ada huruf بِ, tetapi akhirnya a."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "96:2:1", "teks": "خَلَقَ", "alasan": "Ini fi'il madhi, bukan isim."},
+          {"lokasi": "26:160:3", "teks": "لُوطٍ", "alasan": "Nama ini bertanwin."},
+          {"lokasi": "111:3:2", "teks": "نَارًا", "alasan": "Kata ini bertanwin."},
+          {"lokasi": "66:12:1", "teks": "وَمَرْيَمَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Ini nama perempuan, Maryam."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "107:2:4", "teks": "ٱلْيَتِيمَ", "alasan": "Ber-ال. Fathahnya tanda nashab."},
+          {"lokasi": "74:42:4", "teks": "سَقَرَ"},
+          {"lokasi": "88:19:2", "teks": "ٱلْجِبَالِ", "alasan": "Isim biasa, jarnya kasrah."},
+          {"lokasi": "33:40:3", "teks": "مُحَمَّدٌ", "alasan": "Nama ini bertanwin."}
+        ],
+        "jawab": 1,
+        "alasan": "Nama neraka, muannats. Ada huruf jar, tetapi akhirnya a."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Tanpa tanwin, jarnya fathah",
+    "baris": [
+      {
+        "kata": {"lokasi": "69:9:2", "teks": "فِرْعَوْنُ", "bagian": ["فِرْعَوْ", "نُ"], "tandai": [1], "dari": []},
+        "teks": "Rafa': dhammah"
+      },
+      {
+        "kata": {"lokasi": "11:75:2", "teks": "إِبْرَٰهِيمَ", "bagian": ["إِبْرَٰهِي", "مَ"], "tandai": [1], "dari": []},
+        "teks": "Nashab: fathah"
+      },
+      {
+        "kata": {"lokasi": "79:17:3", "teks": "فِرْعَوْنَ", "bagian": ["فِرْعَوْ", "نَ"], "tandai": [1], "dari": []},
+        "teks": "Jar: fathah juga"
+      }
+    ],
+    "isi": "Kalau {isim|isim} tanpa ال dan tanpa {tanwin|tanwin} berakhir a, lihat kata di depannya. {hurufjar|Huruf jar} atau {mudhaf|mudhaf} berarti {jar|jar}.",
+    "selain": {
+      "kata": {"lokasi": "2:187:53", "teks": "ٱلْمَسَـٰجِدِ", "bagian": ["ٱلْمَسَـٰجِ", "دِ"], "tandai": [1]},
+      "teks": "Ber-ال, jadi jarnya kembali kasrah."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["jahannam", "dhayf", "shuhuf", "ahsan", "masajid"],
+          "kata": ["masajid", "shuhuf", "ahsan", "jahannam", "dhayf"],
+          "ingat": {
+            "jahannam": "Ada di Yasin ayat 63. Nama neraka.",
+            "dhayf": "Ada di al-Hijr ayat 51, yang datang kepada Ibrahim.",
+            "shuhuf": "Ada di al-A'la ayat 19, milik Ibrahim dan Musa.",
+            "ahsan": "Ada di an-Nisa' ayat 86, cara membalas penghormatan.",
+            "masajid": "Ini jamak dari مَسْجِد."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru isim ghairu munsharif",
+      "syarat": ["isim=ghairu-munsharif"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "74:42", "kata": ["مَا", "سَلَكَكُمْ", "فِى", "سَقَرَ"]}],
+          "petunjuk": "Ketuk isim ghairu munsharif. Ada satu.",
+          "jawab": ["74:42:4"],
+          "umpan": {
+            "74:42:1": "Artinya apa. Ini kata tanya, jadi mabni.",
+            "74:42:2": "Artinya memasukkan kamu. Itu fi'il dan kata ganti.",
+            "74:42:3": "Artinya di dalam. Itu huruf jar.",
+            "74:42:4": "Benar, ini nama neraka. Jar, tetapi tandanya fathah."
+          },
+          "alasan": "Huruf jar membuat isim sesudahnya jar. Karena ghairu munsharif, tandanya fathah.",
+          "arti": {"ayat": "74:42", "teks": "\"Apakah yang memasukkan kamu ke dalam Saqar (neraka)?\""}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "15:51", "kata": ["وَنَبِّئْهُمْ", "عَن", "ضَيْفِ", "إِبْرَٰهِيمَ"]}],
+          "petunjuk": "Ketuk isim ghairu munsharif. Ada satu.",
+          "jawab": ["15:51:4"],
+          "umpan": {
+            "15:51:1": "Artinya dan kabarkanlah kepada mereka. Itu fi'il.",
+            "15:51:2": "Artinya tentang. Itu huruf jar.",
+            "15:51:3": "Artinya tamu-tamu. Akhirnya kasrah, jadi isim biasa.",
+            "15:51:4": "Benar, ini nama Ibrahim. Jar, tetapi tandanya fathah."
+          },
+          "alasan": "Tamu dan Ibrahim sama-sama jar. Tamu memakai kasrah, Ibrahim memakai fathah."
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "20:79", "kata": ["وَأَضَلَّ", "فِرْعَوْنُ", "قَوْمَهُۥ", "وَمَا", "هَدَىٰ"]}],
+          "petunjuk": "Ketuk isim ghairu munsharif. Ada satu.",
+          "jawab": ["20:79:2"],
+          "umpan": {
+            "20:79:1": "Artinya dan menyesatkan. Itu fi'il madhi.",
+            "20:79:2": "Benar, ini nama Fir'aun. Rafa'nya tetap dhammah, tanpa tanwin.",
+            "20:79:3": "Artinya kaumnya. Ini isim biasa yang digabung dengan kata ganti.",
+            "20:79:4": "Artinya dan tidak. Itu huruf.",
+            "20:79:5": "Artinya memberi petunjuk. Itu fi'il madhi."
+          },
+          "alasan": "Fir'aun pelakunya, jadi rafa'. Yang berbeda dari isim biasa cuma jarnya dan tanwinnya.",
+          "arti": {"ayat": "20:79", "teks": "Dan Firʻawn telah menyesatkan kaumnya dan tidak memberi petunjuk."}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "15:51", "kata": ["وَنَبِّئْهُمْ", "عَن", "ضَيْفِ", "إِبْرَٰهِيمَ"]},
+        {"lokasi": "36:63", "kata": ["هَـٰذِهِۦ", "جَهَنَّمُ", "ٱلَّتِى", "كُنتُمْ", "تُوعَدُونَ"]},
+        {"lokasi": "87:19", "kata": ["صُحُفِ", "إِبْرَٰهِيمَ", "وَمُوسَىٰ"]},
+        {"lokasi": "79:17", "kata": ["ٱذْهَبْ", "إِلَىٰ", "فِرْعَوْنَ", "إِنَّهُۥ", "طَغَىٰ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "15:51:3",
+          "pilihan": ["dhayf", "shuhuf", "masajid", "rasul"],
+          "jawab": 0,
+          "alasan": "Kata sesudahnya menjawab: tamu-tamu siapa? Ibrahim."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "36:63:2",
+          "pilihan": ["jannah", "jahannam", "sama", "qiyamah"],
+          "jawab": 1,
+          "alasan": "Di depannya ada kata ini. Dhammahnya tanda rafa', tanpa tanwin."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "87:19:1",
+          "pilihan": ["dhayf", "jibal", "shuhuf", "masajid"],
+          "jawab": 2,
+          "alasan": "Milik siapa? Ibrahim dan Musa."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "79:17:3",
+          "pilihan": ["quraysh", "insan", "muhammad", "firawn"],
+          "jawab": 3,
+          "alasan": "Kepadanyalah Musa disuruh pergi. Jar, tetapi akhirnya a."
+        }
+      ]
+    }
+  ]
+}
