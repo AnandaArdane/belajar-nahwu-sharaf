@@ -440,8 +440,33 @@
         {"kata": {"lokasi": "89:15:10", "teks": "رَبِّىٓ"}, "label": "Tuhanku"}
       ]
     },
-    "naat": {"nama": "Na'at", "pelajaran": "5.12"},
-    "manut": {"nama": "Man'ut", "pelajaran": "5.12"},
+    "mahalli": {
+      "nama": "Mahalli",
+      "pelajaran": "5.13",
+      "arti": "I'rab untuk kata mabni, dilihat dari tempat atau tugasnya, karena bunyi akhirnya tidak berubah.",
+      "contoh": [
+        {"kata": {"lokasi": "112:1:2", "teks": "هُوَ"}, "label": "di tempat rafa'"},
+        {"kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ"}, "label": "-mu di tempat jar"}
+      ]
+    },
+    "naat": {
+      "nama": "Na'at",
+      "pelajaran": "5.12",
+      "arti": "Kata sifat. Ikut man'utnya dalam i'rab, ma'rifah atau nakirah, jenis, dan jumlahnya.",
+      "contoh": [
+        {"kata": {"lokasi": "1:6:3", "teks": "ٱلْمُسْتَقِيمَ"}, "label": "yang lurus"},
+        {"kata": {"lokasi": "95:3:3", "teks": "ٱلْأَمِينِ"}, "label": "yang aman"}
+      ]
+    },
+    "manut": {
+      "nama": "Man'ut",
+      "pelajaran": "5.12",
+      "arti": "Isim yang disifati. Na'atnya mengikuti dia, misalnya “jalan” di “jalan yang lurus”.",
+      "contoh": [
+        {"kata": {"lokasi": "1:6:2", "teks": "ٱلصِّرَٰطَ"}, "label": "jalan"},
+        {"kata": {"lokasi": "95:3:2", "teks": "ٱلْبَلَدِ"}, "label": "kota"}
+      ]
+    },
     "ismiyyah": {"nama": "Ismiyyah", "pelajaran": "6.1"},
     "filiyyah": {"nama": "Fi'liyyah", "pelajaran": "6.1"},
     "mubtada": {"nama": "Mubtada", "pelajaran": "6.2"},

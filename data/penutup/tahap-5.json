@@ -1,0 +1,192 @@
+{
+  "format": 1,
+  "tahap": 5,
+  "judul": "al-Fil ayat 1–5",
+  "hasil": {
+    "isi": "Kamu sudah mengenali majrur, idhafah, dan na'at di surah ini, lengkap dengan i'rabnya.",
+    "ayat": [
+      {"lokasi": "105:1", "kata": ["أَلَمْ", "تَرَ", "كَيْفَ", "فَعَلَ", "رَبُّكَ", "بِأَصْحَـٰبِ", "ٱلْفِيلِ"], "tandai": [5, 6], "arti": "Apakah kamu tidak memperhatikan bagaimana Tuhan-mu telah bertindak terhadap tentara bergajah?"},
+      {"lokasi": "105:2", "kata": ["أَلَمْ", "يَجْعَلْ", "كَيْدَهُمْ", "فِى", "تَضْلِيلٍ"], "tandai": [2, 4], "arti": "Bukankah Dia telah menjadikan tipu daya mereka (untuk menghancurkan Kakbah) itu sia-sia?"},
+      {"lokasi": "105:3", "kata": ["وَأَرْسَلَ", "عَلَيْهِمْ", "طَيْرًا", "أَبَابِيلَ"], "tandai": [2, 3], "arti": "dan Dia mengirimkan kapada mereka burung yang berbondong-bondong,"},
+      {"lokasi": "105:4", "kata": ["تَرْمِيهِم", "بِحِجَارَةٍ", "مِّن", "سِجِّيلٍ"], "tandai": [1, 3], "arti": "yang melempari mereka dengan batu (berasal) dari tanah yang terbakar,"},
+      {"lokasi": "105:5", "kata": ["فَجَعَلَهُمْ", "كَعَصْفٍ", "مَّأْكُولٍۭ"], "tandai": [1, 2], "arti": "lalu Dia menjadikan mereka seperti daun-daun yang dimakan (ulat)."}
+    ]
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru isim majrur",
+      "syarat": ["isim=majrur"],
+      "soal": [
+        {
+          "id": "tutup-1",
+          "ayat": [{"lokasi": "105:2", "kata": ["أَلَمْ", "يَجْعَلْ", "كَيْدَهُمْ", "فِى", "تَضْلِيلٍ"]}],
+          "petunjuk": "Ketuk isim yang jar karena huruf jar. Ada satu.",
+          "jawab": ["105:2:5"],
+          "umpan": {
+            "105:2:1": "Artinya bukankah. Itu dua huruf.",
+            "105:2:2": "Artinya menjadikan. Itu mudhari'.",
+            "105:2:3": "Artinya tipu daya mereka. Kata “tipu daya” nashab, karena dikenai perbuatan.",
+            "105:2:4": "Artinya di dalam. Itu huruf jarnya.",
+            "105:2:5": "Benar, artinya sia-sia. Huruf jarnya فِى."
+          },
+          "alasan": "Majrur ada tepat sesudah huruf jarnya.",
+          "arti": {
+            "ayat": "105:2",
+            "teks": "Bukankah Dia telah menjadikan tipu daya mereka (untuk menghancurkan Kakbah) itu sia-sia?"
+          }
+        },
+        {
+          "id": "tutup-2",
+          "ayat": [{"lokasi": "105:4", "kata": ["تَرْمِيهِم", "بِحِجَارَةٍ", "مِّن", "سِجِّيلٍ"]}],
+          "petunjuk": "Ketuk isim yang jar karena huruf jar. Ada dua.",
+          "jawab": ["105:4:2", "105:4:4"],
+          "umpan": {
+            "105:4:1": "Artinya melempari mereka. Itu fi'il dan kata ganti.",
+            "105:4:2": "Benar, artinya dengan batu. Huruf jarnya بِ, menempel di depan.",
+            "105:4:3": "Artinya dari. Itu huruf jarnya.",
+            "105:4:4": "Benar, artinya tanah yang terbakar. Huruf jarnya مِنْ."
+          },
+          "alasan": "Huruf jar bisa menempel, bisa terpisah. Isim sesudahnya sama-sama jar.",
+          "arti": {"ayat": "105:4", "teks": "yang melempari mereka dengan batu (berasal) dari tanah yang terbakar,"}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru na'atnya",
+      "syarat": ["isim=naat"],
+      "soal": [
+        {
+          "id": "tutup-3",
+          "ayat": [{"lokasi": "105:3", "kata": ["وَأَرْسَلَ", "عَلَيْهِمْ", "طَيْرًا", "أَبَابِيلَ"]}],
+          "petunjuk": "Ketuk na'atnya. Ada satu.",
+          "jawab": ["105:3:4"],
+          "umpan": {
+            "105:3:1": "Artinya dan Dia mengirimkan. Itu huruf dan fi'il.",
+            "105:3:2": "Artinya kepada mereka. Itu huruf jar dan kata ganti.",
+            "105:3:3": "Artinya burung. Itu man'utnya.",
+            "105:3:4": "Benar, artinya yang berbondong-bondong. Nashab, ikut man'utnya."
+          },
+          "alasan": "Na'atnya tidak bertanwin karena ghairu munsharif. I'rabnya tetap ikut: sama-sama nashab.",
+          "arti": {"ayat": "105:3", "teks": "dan Dia mengirimkan kapada mereka burung yang berbondong-bondong,"}
+        },
+        {
+          "id": "tutup-4",
+          "ayat": [{"lokasi": "105:5", "kata": ["فَجَعَلَهُمْ", "كَعَصْفٍ", "مَّأْكُولٍۭ"]}],
+          "petunjuk": "Ketuk na'atnya. Ada satu.",
+          "jawab": ["105:5:3"],
+          "umpan": {
+            "105:5:1": "Artinya lalu Dia menjadikan mereka. Itu huruf, fi'il, dan kata ganti.",
+            "105:5:2": "Artinya seperti daun-daun. Itu man'utnya, jar karena huruf كَ.",
+            "105:5:3": "Benar, artinya yang dimakan. Jar karena ikut man'utnya."
+          },
+          "alasan": "Huruf jarnya cuma satu. Na'atnya ikut jar karena man'utnya jar.",
+          "arti": {"ayat": "105:5", "teks": "lalu Dia menjadikan mereka seperti daun-daun yang dimakan (ulat)."}
+        }
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {
+          "id": "tutup-5",
+          "kata": {"lokasi": "105:1:7", "teks": "ٱلْفِيلِ", "bagian": ["ٱلْفِي", "لِ"], "tandai": [1]},
+          "ayat": {"lokasi": "105:1", "kata": ["أَلَمْ", "تَرَ", "كَيْفَ", "فَعَلَ", "رَبُّكَ", "بِأَصْحَـٰبِ", "ٱلْفِيلِ"]},
+          "pilihan": ["kedudukan=majrur", "kedudukan=mudhaf-ilaih", "kedudukan=pelaku"],
+          "jawab": 1,
+          "petunjuk": "Kata sebelumnya berarti tentara. Tentara apa?",
+          "alasan": "Kata kedua sesudah أَصْحَـٰبِ, jadi {kata} mudhaf ilaih."
+        },
+        {
+          "id": "tutup-6",
+          "kata": {"lokasi": "105:4:4", "teks": "سِجِّيلٍ", "bagian": ["سِجِّي", "لٍ"], "tandai": [1]},
+          "ayat": {"lokasi": "105:4", "kata": ["تَرْمِيهِم", "بِحِجَارَةٍ", "مِّن", "سِجِّيلٍ"]},
+          "pilihan": ["kedudukan=majrur", "kedudukan=dikenai", "kedudukan=mudhaf-ilaih"],
+          "jawab": 0,
+          "petunjuk": "Lihat kata tepat sebelum {kata}.",
+          "alasan": "Ada huruf jar مِّن tepat sebelumnya, jadi {kata} majrur."
+        },
+        {
+          "id": "tutup-7",
+          "kata": {"lokasi": "105:3:3", "teks": "طَيْرًا", "bagian": ["طَيْ", "رًا"], "tandai": [1]},
+          "ayat": {"lokasi": "105:3", "kata": ["وَأَرْسَلَ", "عَلَيْهِمْ", "طَيْرًا", "أَبَابِيلَ"]},
+          "pilihan": ["kedudukan=pelaku", "kedudukan=majrur", "kedudukan=dikenai"],
+          "jawab": 2,
+          "petunjuk": "Apa yang dikirimkan?",
+          "alasan": "Burung itulah yang dikirimkan, jadi {kata} dikenai perbuatan أَرْسَلَ."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "105:1", "kata": ["أَلَمْ", "تَرَ", "كَيْفَ", "فَعَلَ", "رَبُّكَ", "بِأَصْحَـٰبِ", "ٱلْفِيلِ"]},
+        {"lokasi": "105:2", "kata": ["أَلَمْ", "يَجْعَلْ", "كَيْدَهُمْ", "فِى", "تَضْلِيلٍ"]},
+        {"lokasi": "105:3", "kata": ["وَأَرْسَلَ", "عَلَيْهِمْ", "طَيْرًا", "أَبَابِيلَ"]},
+        {"lokasi": "105:4", "kata": ["تَرْمِيهِم", "بِحِجَارَةٍ", "مِّن", "سِجِّيلٍ"]},
+        {"lokasi": "105:5", "kata": ["فَجَعَلَهُمْ", "كَعَصْفٍ", "مَّأْكُولٍۭ"]}
+      ],
+      "soal": [
+        {
+          "id": "tutup-8",
+          "nyala": "105:1:6-7",
+          "pilihan": [
+            {"teks": "tentara mereka", "dari": ["ashhab", "hum"]},
+            {"teks": "tentara bergajah", "dari": ["ashhab"], "kutipan": "tentara bergajah"},
+            {"teks": "orang-orang Quraisy", "dari": ["quraysh"]},
+            {"teks": "orang-orang kafir", "dari": ["kafirun"]}
+          ],
+          "jawab": 1,
+          "alasan": "Ini idhafah. Kata keduanya berarti gajah."
+        },
+        {
+          "id": "tutup-9",
+          "nyala": "105:2:3",
+          "pilihan": [
+            {"teks": "tentara mereka", "dari": ["ashhab", "hum"]},
+            {"teks": "agama mereka", "dari": ["din", "hum"]},
+            {"teks": "tipu daya mereka", "dari": ["kayd", "hum"], "kutipan": "tipu daya mereka"},
+            {"teks": "rumah mereka", "dari": ["bayt", "hum"]}
+          ],
+          "jawab": 2,
+          "alasan": "Akhiran -hum di tempat jar, karena menjadi pemilik."
+        },
+        {
+          "id": "tutup-10",
+          "nyala": "105:3:3",
+          "pilihan": ["syajarah", "thayr", "hijarah", "farasy"],
+          "jawab": 1,
+          "alasan": "Ini man'utnya. Sifatnya: berbondong-bondong."
+        },
+        {
+          "id": "tutup-11",
+          "nyala": "105:4:2",
+          "pilihan": [
+            {"teks": "dengan pena", "dari": ["bi", "qalam"]},
+            {"teks": "dengan burung", "dari": ["bi", "thayr"]},
+            {"teks": "dengan nama", "dari": ["bi", "ism"]},
+            {"teks": "dengan batu", "dari": ["bi", "hijarah"], "kutipan": "dengan batu"}
+          ],
+          "jawab": 3,
+          "alasan": "Huruf بِ di depannya berarti dengan, dan isimnya jar."
+        },
+        {
+          "id": "tutup-12",
+          "nyala": "105:5:2",
+          "pilihan": [
+            {"teks": "seperti daun-daun", "dari": ["ka", "ashf"], "kutipan": "seperti daun-daun"},
+            {"teks": "seperti bulu", "dari": ["ka", "ihn"]},
+            {"teks": "seperti kupu-kupu", "dari": ["ka", "farasy"]},
+            {"teks": "seperti gunung-gunung", "dari": ["ka", "jibal"]}
+          ],
+          "jawab": 0,
+          "alasan": "Huruf كَ berarti seperti, dan isimnya jar."
+        }
+      ]
+    }
+  ]
+}

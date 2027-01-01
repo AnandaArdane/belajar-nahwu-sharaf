@@ -59,7 +59,7 @@ Arti yang diganti atau dirujuk ke ayat lain, karena terjemahan ayat contohnya be
 
 ## Kata Tahap 5
 
-`tahap-5.json` berisi kata di pelajaran 5.1 sampai 5.11 yang belum ada di tahap sebelumnya. Isim yang akhirnya dibahas di pelajaran ditulis tanpa harakat akhir, misalnya خُسْر, supaya kartunya tidak memberi tahu jawaban i'rabnya. أَب diartikan “ayah” di 12:16 dan “bapak” di 80:35. صُحُف diartikan “kitab-kitab” di 87:19 seperti كُتُب, jadi keduanya tidak boleh menjadi pilihan satu sama lain. Kata untuk pelajaran berikutnya ditambahkan bersama pelajarannya.
+`tahap-5.json` berisi kata di pelajaran 5.1 sampai 5.13 yang belum ada di tahap sebelumnya. Isim yang akhirnya dibahas di pelajaran ditulis tanpa harakat akhir, misalnya خُسْر, supaya kartunya tidak memberi tahu jawaban i'rabnya. أَب diartikan “ayah” di 12:16 dan “bapak” di 80:35. صُحُف diartikan “kitab-kitab” di 87:19 seperti كُتُب, jadi keduanya tidak boleh menjadi pilihan satu sama lain. أَصْحَـٰب diartikan “tentara” di 105:1 dan “golongan” di 56:91.
 
 ## Memeriksa
 

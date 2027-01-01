@@ -1,7 +1,7 @@
 // Membaca semua data yang dirujuk berkas pelajaran, dan menjawab pertanyaan tentangnya.
 import { readdirSync, readFileSync } from 'node:fs';
 import { KOLOM_LOLOS as KOLOM_FIIL } from '../irab-fiil/saring.mjs';
-import { KOLOM_LOLOS } from '../irab-isim/saring.mjs';
+import { KOLOM_LOLOS, KOLOM_SISIH } from '../irab-isim/saring.mjs';
 import { bacaTabel } from '../kata/periksa.mjs';
 import { bacaTsv } from '../kata/tabel.mjs';
 
@@ -58,6 +58,10 @@ export function bacaRujukan() {
     // Kedudukan isim yang lolos saringan, menurut lokasi katanya. Lihat alat/irab-isim/README.md.
     irab: new Map(
       bacaTsv(readFileSync(new URL('data/olahan/irab-isim.tsv', akar), 'utf8'), KOLOM_LOLOS).map((i) => [i.lokasi.slice(0, i.lokasi.lastIndexOf(':')), i]),
+    ),
+    // Label treebank untuk isim yang tidak lolos saringan, misalnya Adj untuk sifat.
+    label: new Map(
+      bacaTsv(readFileSync(new URL('data/olahan/irab-isim-disisihkan.tsv', akar), 'utf8'), KOLOM_SISIH).map((i) => [i.lokasi.slice(0, i.lokasi.lastIndexOf(':')), i.label]),
     ),
     // Mudhari' yang lolos saringan. Lihat alat/irab-fiil/README.md.
     irabFiil: new Map(
@@ -181,6 +185,8 @@ const FRASA = {
   // مَا saja belum jelas artinya. Kata sesudahnya yang membedakan مَا وَدَّعَكَ dari مَا تَعْبُدُونَ.
   'huruf=nafi': (kata, r) => gabung(kata.map((k) => penuhi('huruf=nafi', k, r))),
   'susunan=idhafah': ([a, b], r) => idhafah(a, b, r),
+  'susunan=naat': ([a, b], r) => naatManut(a, b, r),
+  'tempat=jar': ([a, b], r) => tempatSetelah(a, b, r),
   'nashab=kasrah': ([, b], r) => nashabKasrah(b, r),
   'fiil=tanda': ([a, b], r) => (penandaFiil(a, r) && b.jenis === 'fiil' ? true : gabung([a, b].map((k) => bertandaFiil(k, r)))),
 };
@@ -195,6 +201,87 @@ function idhafah(a, b, r) {
   const irab = inti(r.potongan.get(b.lokasi)).map((p) => /irab=(\w+)/.exec(p.bentuk)?.[1]);
   const bukan = i || a.jenis !== 'isim' || /[\u064B-\u064D]/.test(a.teks) || (irab.length === 1 && ['rafa', 'nashab'].includes(irab[0]));
   return bukan ? false : null;
+}
+
+const beral = (k, r) => r.potongan.get(k.lokasi).some((p) => p.kelas === 'DET');
+// Isim dengan label ini jelas bukan sifat. App (badal) dan conj (ma'thuf) tidak dipakai, karena bisa mengikuti sifat.
+const BUKAN_SIFAT = ['Subj', 'Obj', 'Pred', 'Pass', 'gen', 'Poss'];
+
+/** Kata sebelum [k] di ayat yang sama. */
+function sebelum(k, r) {
+  const [surah, ayat, nomor] = k.lokasi.split(':');
+  return r.kata.get(`${surah}:${ayat}:${nomor - 1}`);
+}
+
+/**
+ * Man'ut dan na'atnya yang bersebelahan: kata kedua berlabel Adj, serta i'rab dan ال-nya sama dengan kata pertama.
+ * false untuk idhafah dan pasangan lain yang kata keduanya jelas bukan sifat.
+ */
+function naatManut(a, b, r) {
+  if (r.label.get(b.lokasi) !== 'Adj') return isimNaat(b, r);
+  const [x, y] = [a, b].map((k) => isimTunggal(k, r));
+  // Dua sifat berurutan, misalnya سَمِيعٌۢ بَصِيرٌ, bukan man'ut dan na'atnya.
+  return x?.irab && x.kelas !== 'ADJ' && x.irab === y?.irab && beral(a, r) === beral(b, r) && !x.akhiran.length ? true : null;
+}
+
+/** Na'at yang tepat sesudah man'utnya. null kalau ada kata lain di antaranya, atau labelnya tidak jelas. */
+function isimNaat(k, r) {
+  const label = r.label.get(k.lokasi);
+  if (label === 'Adj') {
+    const a = sebelum(k, r);
+    return a && naatManut(a, k, r) ? true : null;
+  }
+  const isim = inti(r.potongan.get(k.lokasi)).filter((p) => p.jenis === 'isim');
+  if (r.irab.has(k.lokasi) || BUKAN_SIFAT.includes(label) || !isim.length) return false;
+  // Kata tunjuk dan “yang” bisa menjadi sifat.
+  return isim.every((p) => ['PRON', 'INTG'].includes(p.kelas)) ? false : null;
+}
+
+/**
+ * Kata ganti yang menempel di tempat jar: milik di belakang isim, atau di belakang huruf jar. Isim mu'rab tidak
+ * mahalli. Kata mabni yang berdiri sendiri baru jelas tempatnya dari kata sebelumnya, lihat `tempatSetelah`.
+ */
+function tempatJar(k, r) {
+  const potongan = r.potongan.get(k.lokasi);
+  const [p, ...lain] = inti(potongan);
+  if (lain.length || !p) return null;
+  const akhiran = akhiranDhamir(potongan);
+  if (akhiran.some((x) => !x.teks)) return null;
+  if (p.kelas === 'PRON') return potongan.some(hurufJarMenempel) ? true : false;
+  if (p.jenis === 'isim' && !MURAB.includes(p.kelas)) return null;
+  if (!akhiran.length) return false;
+  if (p.jenis === 'fiil') return false;
+  // إِنَّ menashabkan kata gantinya. Huruf lain tidak dipakai.
+  if (p.jenis === 'huruf') return p.kelas === 'P' ? true : p.kelas === 'ACC' ? false : null;
+  return true;
+}
+
+const TANWIN = /[\u064B-\u064D]/u;
+const bertanwin = new WeakMap();
+/** Isim yang bertanwin di salah satu ayat, jadi bukan ghairu munsharif. */
+function daftarBertanwin(r) {
+  if (!bertanwin.has(r)) {
+    const isim = [...r.kata.values()].map((k) => isimTunggal(k, r)).filter((p) => p && TANWIN.test(p.teks));
+    bertanwin.set(r, new Set(isim.map((p) => p.lema)));
+  }
+  return bertanwin.get(r);
+}
+
+/** Dua kata yang memuat kata di tempat jar, termasuk isim mabni sesudah huruf jar atau mudhaf: صِرَٰطَ ٱلَّذِينَ. */
+function tempatSetelah(a, b, r) {
+  const potongan = r.potongan.get(a.lokasi);
+  // Sesudah fi'il, isim mabni menjadi pelaku atau yang dikenai.
+  if (!isimMabni(r.potongan.get(b.lokasi)) || inti(potongan).every((p) => p.jenis === 'fiil')) {
+    const [x, y] = [a, b].map((k) => tempatJar(k, r));
+    return isimMabni(r.potongan.get(b.lokasi)) ? x : gabung([x, y]);
+  }
+  if (r.potongan.get(b.lokasi).some((p) => p.peran === 'awalan' && p.jenis === 'huruf' && p.kelas !== 'DET')) return null;
+  if (potongan.length === 1 && hurufBertugas('jar', potongan[0])) return true;
+  const p = isimTunggal(a, r);
+  // Isim yang bisa bertanwin, tetapi di sini tanpa ال dan tanpa tanwin, pasti mudhaf. Yang dipanggil dan yang
+  // setelah لَا juga tanpa tanwin, jadi tidak dipakai.
+  const mudhaf = p?.irab && p.kelas === 'N' && !beral(a, r) && !p.akhiran.length && !TANWIN.test(p.teks) && daftarBertanwin(r).has(p.lema);
+  return mudhaf && !potongan.some(panggilan) && !(sebelum(a, r) && potonganLema(sebelum(a, r), r, 'لَا')) ? true : null;
 }
 
 const pelaku = (p) => ['orang', 'jins', 'jumlah'].map((x) => new RegExp(`${x}=(\\w+)`).exec(p.bentuk)?.[1]).join();
@@ -548,8 +635,11 @@ export function penuhi(syarat, k, r) {
   if (syarat.startsWith('irab=')) return berirab(syarat.slice(5), k, r);
   if (syarat.startsWith('akhir=')) return berakhir(syarat.slice(6), k, r);
   if (syarat === 'isim=majrur') return isimMajrur(k, r);
-  // Idhafah selalu dua kata, lihat FRASA.
+  // Idhafah dan na'at selalu dua kata, lihat FRASA.
   if (syarat === 'susunan=idhafah') return null;
+  if (syarat === 'susunan=naat') return null;
+  if (syarat === 'isim=naat') return isimNaat(k, r);
+  if (syarat === 'tempat=jar') return tempatJar(k, r);
   if (syarat === 'nashab=kasrah') return nashabKasrah(k, r);
   if (syarat === 'tanda=huruf') return tandaHuruf(k, r);
   if (syarat === 'isim=muannats-salim') return muannatsSalim(k, r);

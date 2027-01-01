@@ -4,7 +4,7 @@ import { periksaJalur, periksaKurikulum, periksaMateri, periksaPelajaran, periks
 import { tolakAkar } from './akar.mjs';
 import { Konteks } from './konteks.mjs';
 import { DITANYA, LATIHAN, periksaBabak } from './soal.mjs';
-import { bacaFolder, bacaJson, bacaRujukan, penuhi, penuhiPilihan } from './rujukan.mjs';
+import { bacaFolder, bacaJson, bacaRujukan, kataDi, penuhi, penuhiPilihan } from './rujukan.mjs';
 import { pecahBentuk } from './tashrif.mjs';
 
 const r = bacaRujukan();
@@ -873,6 +873,32 @@ test('syarat isim=ghairu-munsharif, isim=taqdiri, dan tanda=taqdiri hanya memaka
   uji('tanda=taqdiri', true, '92:21:2');
   uji('isim=taqdiri', false, '92:21:2');
   uji('tanda=taqdiri', null, '87:10:3');
+});
+
+test('syarat isim=naat, susunan=naat, dan tempat=jar hanya memakai kata yang jelas', () => {
+  const uji = (syarat, hasil, ...lokasi) => {
+    for (const l of lokasi) {
+      const kata = kataDi(l, r);
+      assert.equal(penuhiPilihan(syarat, kata, r), hasil, `${syarat} ${kata.map((k) => k.teks).join(' ')} ${l}`);
+    }
+  };
+  // ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ, نَارٌ حَامِيَةٌ, سُرُرٌ مَّرْفُوعَةٌ, طَيْرًا أَبَابِيلَ, كَعَصْفٍ مَّأْكُولٍ
+  uji('susunan=naat', true, '1:6:2-3', '101:11:1-2', '88:13:2-3', '105:3:3-4', '105:5:2-3');
+  // Idhafah, fi'il, dan huruf jar. Di مَلِكِ ٱلنَّاسِ bunyi akhirnya sama.
+  uji('susunan=naat', false, '114:2:1-2', '97:3:1-2', '96:2:1-2', '96:2:3-4');
+  // سَمِيعٌۢ بَصِيرٌ dua sifat, أَحَدٌ di 112:1 bukan na'at
+  uji('susunan=naat', null, '58:1:17-18', '112:1:3-4');
+  uji('isim=naat', true, '78:2:3', '85:21:4', '105:3:4', '105:5:3');
+  uji('isim=naat', false, '78:2:2', '85:21:2', '105:3:3', '105:1:7', '96:2:1');
+  // ٱلْمُوقَدَةُ dipisahkan satu kata dari man'utnya, ٱلَّذِى bisa menjadi sifat
+  uji('isim=naat', null, '104:6:3', '107:1:2');
+
+  // لِرَبِّكَ, لَكُمْ, عَلَيْهِمْ, كَيْدَهُمْ, صِرَٰطَ ٱلَّذِينَ, رَبَّ هَـٰذَا, مِنَ ٱلَّذِينَ
+  uji('tempat=jar', true, '108:2:2', '109:6:1', '105:3:2', '105:2:3', '1:7:1-2', '106:3:2-3', '90:17:3-4');
+  // أَعْطَيْنَـٰكَ, ٱهْدِنَا, إِيَّاكَ, هُوَ, إِنَّهُۥ, serta عَلَقٍ dan نَصْرُ ٱللَّهِ yang mu'rab
+  uji('tempat=jar', false, '108:1:2', '1:6:1', '1:5:1', '112:1:2', '110:3:5', '96:2:4', '110:1:3-4', '112:1:1-2');
+  // Kata mabni sendirian belum jelas tempatnya, dan ٱللَّهِ ذَٰلِكَ bukan idhafah
+  uji('tempat=jar', null, '1:7:2', '106:3:3', '59:13:7-8');
 });
 
 test('kata yang menyala harus di potongan pertama ayatnya', () => {

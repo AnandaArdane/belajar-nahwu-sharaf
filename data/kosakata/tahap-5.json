@@ -132,6 +132,37 @@
     ]},
     {"id": "mawta", "ar": "مَوْتَىٰ", "pelajaran": "5.11", "arti": [
       {"arti": "orang mati", "lokasi": "75:40:7", "kutipan": "menghidupkan orang mati"}
+    ]},
+    {"id": "hamiyah", "ar": "حَامِيَة", "pelajaran": "5.12", "arti": [
+      {"arti": "yang sangat panas", "lokasi": "101:11:2", "kutipan": "api yang sangat panas"}
+    ]},
+    {"id": "aliyah", "ar": "عَالِيَة", "pelajaran": "5.12", "arti": [
+      {"arti": "yang tinggi", "lokasi": "88:10:3", "kutipan": "dalam surga yang tinggi"}
+    ]},
+    {"id": "naba", "ar": "نَبَإ", "pelajaran": "5.12", "arti": [
+      {"arti": "berita", "lokasi": "78:2:2", "kutipan": "Tentang berita yang besar"}
+    ]},
+    {"id": "thayr", "ar": "طَيْر", "pelajaran": "5.12", "arti": [
+      {"arti": "burung", "lokasi": "105:3:3", "kutipan": "burung yang berbondong-bondong"}
+    ]},
+    {"id": "makul", "ar": "مَأْكُول", "pelajaran": "5.12", "arti": [
+      {"arti": "yang dimakan", "lokasi": "105:5:3", "kutipan": "daun-daun yang dimakan"}
+    ]},
+    {"id": "ashhab", "ar": "أَصْحَـٰب", "pelajaran": "5.13", "arti": [
+      {"arti": "tentara", "lokasi": "105:1:6", "kutipan": "terhadap tentara bergajah"},
+      {"arti": "golongan", "lokasi": "56:91:4", "kutipan": "dari golongan kanan"}
+    ]},
+    {"id": "kayd", "ar": "كَيْد", "pelajaran": "5.13", "arti": [
+      {"arti": "tipu daya", "lokasi": "105:2:3", "kutipan": "menjadikan tipu daya mereka"}
+    ]},
+    {"id": "tadhlil", "ar": "تَضْلِيل", "pelajaran": "5.13", "arti": [
+      {"arti": "sia-sia", "lokasi": "105:2:5", "kutipan": "itu sia-sia"}
+    ]},
+    {"id": "arsala", "ar": "أَرْسَلَ", "pelajaran": "5.13", "arti": [
+      {"arti": "mengirimkan", "lokasi": "105:3:1", "kutipan": "dan Dia mengirimkan"}
+    ]},
+    {"id": "ashf", "ar": "عَصْف", "pelajaran": "5.13", "arti": [
+      {"arti": "daun-daun", "lokasi": "105:5:2", "kutipan": "seperti daun-daun yang dimakan"}
     ]}
   ]
 }
