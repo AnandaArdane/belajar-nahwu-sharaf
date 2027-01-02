@@ -1045,6 +1045,31 @@ test("syarat mudhari' nashab, jazm, dan af'al khamsah hanya memakai kata yang lo
   uji('fiil=khamsah', null, '61:8:2');
 });
 
+test('syarat kalimat syarat dan nun taukid hanya memakai kata yang jelas', () => {
+  const uji = (syarat, hasil, ...lokasi) => {
+    for (const l of lokasi) {
+      const kata = kataDi(l, r);
+      assert.equal(penuhiPilihan(syarat, kata, r), hasil, `${syarat} ${kata.map((k) => k.teks).join(' ')} ${l}`);
+    }
+  };
+  uji('susunan=syarat', true, '99:7:1-2', '99:8:1-2', '47:7:4-5', '3:115:1-2', '65:2:25-26', '20:7:1-2');
+  // إِذَا, لَوْ, jazm karena لَمْ, مَا yang berarti “apa yang”, dan rafa'
+  uji('susunan=syarat', false, '110:1:1-2', '99:1:1-2', '102:5:2-3', '112:3:1-2', '109:2:3-4', '1:5:1-2', '2:55:4-5');
+  // Syaratnya madhi, dan مَن yang fi'ilnya tidak lolos saringan
+  uji('susunan=syarat', null, '17:7:1-2', '87:10:2-3');
+  uji('fiil=syarat', true, '99:7:2', '99:7:6', '47:7:5', '47:7:7', '36:43:2', '36:43:3', '65:2:26', '65:2:28');
+  uji('fiil=syarat', false, '112:3:2', '20:7:5', '110:1:2', '99:7:3', '36:43:9');
+  // Ma'thuf ke jawab, amr, dan jawab perintah
+  uji('fiil=syarat', null, '47:7:8', '2:284:14', '96:1:1', '40:60:4');
+
+  uji('fiil=taukid', true, '104:4:2', '102:6:1', '102:7:2', '102:8:2', '96:15:5', '7:6:1', '38:88:1');
+  uji('fiil=taukid', false, '2:233:2', '109:2:4', '84:14:2', '103:2:1', '112:4:2', '108:1:2', '1:5:4', '12:51:9');
+  // Sumber tidak menandai nun taukidnya
+  uji('fiil=taukid', null, '7:17:2');
+  // Kurikulum menghitung 243 kata
+  assert.equal([...r.kata.values()].filter((k) => penuhi('fiil=taukid', k, r)).length, 243);
+});
+
 test("syarat fiil=mutaaddi memakai objek yang disebut, dan lazim tidak pernah punya objek di data", () => {
   const uji = (hasil, ...lokasi) => {
     for (const l of lokasi) assert.equal(penuhi('fiil=mutaaddi', r.kata.get(l), r), hasil, l);

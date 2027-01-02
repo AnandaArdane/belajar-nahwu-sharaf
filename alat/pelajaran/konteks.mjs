@@ -49,7 +49,10 @@ export class Konteks {
     this.masalah = [];
     this.id = new Set();
     const istilah = daftarIstilah(rujukan);
-    this.istilahNanti = istilah.filter((i) => !this.sudah(i.pelajaran));
+    // “nun taukid” sudah diajarkan di 7.5, walaupun “taukid” saja baru di 10.9.
+    this.istilahNanti = istilah
+      .filter((i) => !this.sudah(i.pelajaran))
+      .map((i) => ({ ...i, kecuali: istilah.filter((j) => j !== i && this.sudah(j.pelajaran) && i.pola.test(rapikanIstilah(j.nama))) }));
     this.istilahTampil = berTooltip ? istilah.filter((i) => this.sudah(i.pelajaran)) : [];
   }
 
@@ -111,7 +114,8 @@ export class Konteks {
     this.arab(polos, di, bentuk);
     const rapi = rapikanIstilah(polos);
     for (const i of this.istilahNanti) {
-      if (i.pola.test(rapi)) this.catat(di, `“${i.nama}” baru diajarkan di ${i.pelajaran}`);
+      const sisa = i.kecuali.reduce((t, j) => t.replace(new RegExp(j.pola, 'gu'), ' '), rapi);
+      if (i.pola.test(sisa)) this.catat(di, `“${i.nama}” baru diajarkan di ${i.pelajaran}`);
     }
     this.tooltip(s, di, wajib);
   }

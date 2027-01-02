@@ -1,0 +1,478 @@
+{
+  "format": 1,
+  "id": "7.4",
+  "judul": "Syarat dan jawabnya",
+  "gambaran": "Kalimat “jika begini, maka begitu” punya dua fi'il. Banyak kata syarat membuat keduanya jazm sekaligus.",
+  "poin": ["Kata syarat, syarat, dan jawab", "Dua fi'il yang sama-sama jazm", "“Jika” yang tidak membuat jazm"],
+  "warna": "fiil",
+  "kata": {"lokasi": "47:7:4-7", "teks": "إِن تَنصُرُوا۟ ٱللَّهَ يَنصُرْكُمْ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Syarat",
+          "kata": {"lokasi": "47:7:4-6", "teks": "إِن تَنصُرُوا۟ ٱللَّهَ"},
+          "arti": "Bagian “jika”.",
+          "isi": "Artinya jika kalian menolong agama Allah."
+        },
+        {
+          "nama": "Jawab",
+          "kata": {"lokasi": "47:7:7", "teks": "يَنصُرْكُمْ"},
+          "arti": "Bagian “maka”.",
+          "isi": "Artinya Dia akan menolong kalian."
+        }
+      ],
+      "catatan": "Karena janji dan peringatan di al-Quran sering berbentuk “jika begini, maka begitu”."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Ciri kalimat syarat",
+          "baris": [
+            {
+              "teks": "Ada kata syarat di depan",
+              "ket": "Jika, siapa saja yang, apa saja yang",
+              "kata": {"lokasi": "99:7:1", "teks": "فَمَن"}
+            },
+            {
+              "teks": "Syaratnya jazm",
+              "ket": "Kalian menolong. Nunnya dibuang",
+              "kata": {"lokasi": "47:7:5", "teks": "تَنصُرُوا۟"}
+            },
+            {
+              "teks": "Jawabnya jazm juga",
+              "ket": "Dia menolong kalian. Tandanya sukun",
+              "kata": {"lokasi": "47:7:7", "teks": "يَنصُرْكُمْ", "bagian": ["يَنصُ", "رْ", "كُمْ"], "tandai": [1]}
+            },
+            {
+              "teks": "Kadang jawabnya diawali fa'",
+              "ket": "Maka takutlah",
+              "kata": {"lokasi": "2:24:6", "teks": "فَٱتَّقُوا۟", "bagian": ["فَ", "ٱتَّقُوا۟"], "tandai": [0]}
+            }
+          ]
+        }
+      ],
+      "awas": "إِذَا dan لَوْ juga berarti jika atau kalau, tetapi tidak membuat {jazm|jazm}."
+    },
+    "dalam": {
+      "judul": "Kapan jawabnya memakai fa'?",
+      "isi": "Kalau jawabnya tidak bisa menjadi syarat, ia butuh fa' sebagai penyambung.",
+      "baris": [
+        {
+          "teks": "Jawabnya perintah",
+          "ket": "Maka takutlah",
+          "kata": {"lokasi": "2:24:6", "teks": "فَٱتَّقُوا۟"}
+        },
+        {
+          "teks": "Jawabnya jumlah ismiyyah",
+          "ket": "Maka sungguh, Allah Maha Pengampun",
+          "kata": {"lokasi": "5:3:58-60", "teks": "فَإِنَّ ٱللَّهَ غَفُورٌ"}
+        },
+        {"teks": "Masih ada beberapa lagi", "ket": "Misalnya diawali لَن atau سَوْفَ"},
+        {
+          "teks": "Perintah juga bisa punya jawab",
+          "ket": "Berdoalah, niscaya Aku kabulkan. Jawabnya jazm",
+          "kata": {"lokasi": "40:60:3-4", "teks": "ٱدْعُونِىٓ أَسْتَجِبْ"}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab af'al. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "“Kalau hujan, aku naik mobil.” Ada sebab, ada akibat. Separuh pertama membuat orang menunggu, separuh kedua menjawabnya.",
+          "Di bahasa Arab, kata “jika” ini kuat sekali. Ia menekan dua tombol bisu sekaligus."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Dua bagian kalimat “jika”",
+        "isi": [
+          "Kalimat seperti ini punya kata syarat, lalu {syarat|syarat}, lalu {jawab|jawab}. Syarat adalah “jika begini”, dan jawab adalah “maka begitu”.",
+          "Kata syarat seperti “jika” dan “siapa yang” membuat dua {fiil|fi'il} sekaligus menjadi {jazm|jazm}: satu di syarat, satu di jawab.",
+          "Kalau jawabnya berupa perintah, di depannya ditambah fa' yang berarti “maka”."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Satu “jika”, dua jazm",
+        "isi": "Baca dari kanan: kata syarat, {fiil|fi'il} syarat, lalu jawabnya. Baris ketiga memakai fi'il {madhi|madhi} dan jawab berupa perintah, jadi ujungnya tidak berubah.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Jika kamu belajar, kamu berhasil",
+                "arti": "Dua-duanya mati",
+                "kata": {"bentuk": "إِنْ تَدْرُسْ تَنْجَحْ"},
+                "baca": "in tadrus tanjah"
+              },
+              {
+                "nama": "Siapa yang menulis, dia ingat",
+                "arti": "Dua-duanya mati",
+                "kata": {"bentuk": "مَنْ يَكْتُبْ يَذْكُرْ"},
+                "baca": "man yaktub yadzkur"
+              },
+              {
+                "nama": "Jika makan, ucapkan basmalah",
+                "arti": "Jawabnya perintah, jadi memakai fa'",
+                "kata": {"bentuk": "إِنْ أَكَلْتَ فَسَمِّ"},
+                "baca": "in akalta fa-sammi"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara membelah kalimat syarat",
+        "isi": "Tiga potong.",
+        "baris": [
+          {
+            "teks": "Kata syaratnya",
+            "ket": "Siapa saja yang",
+            "kata": [{"lokasi": "99:7:1", "teks": "فَمَن", "bagian": ["فَ", "مَن"], "tandai": [1]}]
+          },
+          {
+            "teks": "Syaratnya",
+            "ket": "Berbuat kebaikan seberat butiran kecil",
+            "kata": [{"lokasi": "99:7:2-5", "teks": "يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا"}]
+          },
+          {
+            "teks": "Jawabnya",
+            "ket": "Dia akan melihatnya",
+            "kata": [{"lokasi": "99:7:6", "teks": "يَرَهُۥ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: potongan Muhammad ayat 7",
+        "isi": "Janji Allah dalam bentuk “jika, maka”.",
+        "ayat": {"lokasi": "47:7:4-7", "teks": "إِن تَنصُرُوا۟ ٱللَّهَ يَنصُرْكُمْ"},
+        "baris": [
+          {"arti": "jika", "baca": "in", "kata": {"lokasi": "47:7:4", "teks": "إِن"}},
+          {"arti": "kalian menolong", "baca": "tanshuruu", "kata": {"lokasi": "47:7:5", "teks": "تَنصُرُوا۟"}},
+          {
+            "arti": "Allah, yaitu agama-Nya",
+            "baca": "allaaha",
+            "kata": {"lokasi": "47:7:6", "teks": "ٱللَّهَ"}
+          },
+          {
+            "arti": "Dia akan menolong kalian",
+            "baca": "yanshurkum",
+            "kata": {"lokasi": "47:7:7", "teks": "يَنصُرْكُمْ", "bagian": ["يَنصُ", "رْ", "كُمْ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Yang pertama {jazm|jazm} dengan buang nun. Yang kedua jazm dengan {sukun|sukun} di huruf ra'. Kata -kum adalah yang ditolong."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {"salah": "Semua kata “jika” membuat {jazm|jazm}", "benar": "إِذَا dan لَوْ tidak."},
+          {
+            "salah": "Jawab selalu memakai “maka”",
+            "benar": "Cuma kalau jawabnya tidak bisa jadi syarat, misalnya perintah."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari pasangannya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata syarat yang membuat jazm.",
+          "ajak": "Cari yang artinya jika atau siapa saja.",
+          "ubin": [
+            {"kata": {"lokasi": "47:7:4", "teks": "إِن"}, "teks": "jika"},
+            {"kata": {"lokasi": "110:1:1", "teks": "إِذَا"}, "teks": "apabila"},
+            {"kata": {"lokasi": "99:7:1", "teks": "فَمَن"}, "teks": "siapa saja yang"},
+            {"kata": {"lokasi": "55:60:1", "teks": "هَلْ"}, "teks": "apakah"}
+          ],
+          "benar": [0, 2],
+          "salah": "Belum. Itu “apabila” atau “apakah”. Keduanya tidak membuat jazm.",
+          "nama": "Kata syarat",
+          "isi": "Benar. Kata itu membuat fi'il syarat dan jawabnya jazm."
+        },
+        {
+          "minta": "Pada إِن تَنصُرُوا۟ ٱللَّهَ يَنصُرْكُمْ, mana jawabnya?",
+          "ajak": "Artinya: jika kalian menolong Allah, Dia menolong kalian.",
+          "ubin": [
+            {"kata": {"lokasi": "47:7:4", "teks": "إِن"}},
+            {"kata": {"lokasi": "47:7:5", "teks": "تَنصُرُوا۟"}},
+            {"kata": {"lokasi": "47:7:6", "teks": "ٱللَّهَ"}},
+            {"kata": {"lokasi": "47:7:7", "teks": "يَنصُرْكُمْ"}}
+          ],
+          "benar": [3],
+          "salah": "Belum. Cari bagian “maka”, akibat dari syaratnya.",
+          "nama": "Jawab",
+          "kata": {"lokasi": "47:7:7", "teks": "يَنصُرْكُمْ"},
+          "isi": "Benar. Artinya Dia akan menolong kalian. Itu akibat dari syaratnya."
+        },
+        {
+          "minta": "إِنْ تَأْكُلْ ..., jika kamu makan, kamu kenyang. Apa lanjutannya?",
+          "ajak": "Lihat harakat huruf terakhirnya.",
+          "ubin": [
+            {"kata": {"bentuk": "تَشْبَعُ"}},
+            {"kata": {"bentuk": "تَشْبَعَ"}},
+            {"kata": {"bentuk": "تَشْبَعْ"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. Jawabnya jazm, jadi akhirnya mati.",
+          "nama": "Jawab",
+          "kata": {"bentuk": "تَشْبَعْ", "bagian": ["تَشْبَ", "عْ"], "tandai": [1]},
+          "isi": "Benar. Jawabnya juga jazm."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Kata syarat, syarat, lalu jawab",
+      "isi": "{syarat|Syarat} adalah bagian “jika begini”. {jawab|Jawab} adalah bagian “maka begitu”. Di depan keduanya ada kata syarat.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "kata syarat: jika", "kata": {"lokasi": "47:7:4", "teks": "إِن", "dari": []}},
+          {
+            "label": "syarat: kalian menolong",
+            "kata": {"lokasi": "47:7:5", "teks": "تَنصُرُوا۟", "dari": ["tanshuru"]}
+          },
+          {"label": "jawab: Dia menolong", "kata": {"lokasi": "47:7:7", "teks": "يَنصُرْكُمْ", "dari": []}}
+        ]
+      }
+    },
+    {
+      "judul": "Satu kata, dua jazm",
+      "isi": "Kata syarat seperti “jika” dan “siapa saja yang” membuat {fiil|fi'il} syarat dan fi'il jawabnya {jazm|jazm}. Tandanya sama seperti jazm yang lain.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "syarat: nun dibuang",
+            "kata": {"lokasi": "47:7:5", "teks": "تَنصُرُوا۟", "dari": ["tanshuru"]}
+          },
+          {
+            "label": "jawab: sukun",
+            "kata": {"lokasi": "47:7:7", "teks": "يَنصُرْكُمْ", "bagian": ["يَنصُ", "رْ", "كُمْ"], "tandai": [1], "dari": []}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "“Jika” yang tidak membuat jazm",
+      "isi": "إِذَا berarti apabila, dan لَوْ berarti jika atau kalau. Keduanya juga membuka syarat, tetapi {mudhari|mudhari'} sesudahnya tetap {rafa|rafa'}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "apabila datang", "kata": {"lokasi": "110:1:1-2", "teks": "إِذَا جَآءَ", "dari": []}},
+          {
+            "label": "rafa', nunnya ada",
+            "kata": {"lokasi": "102:5:2-3", "teks": "لَوْ تَعْلَمُونَ", "dari": []}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana syarat yang jazm?",
+    "syarat": "susunan=syarat",
+    "benar": "{kunci} syarat yang jazm.",
+    "salah": "{pilihan} bukan syarat yang jazm.",
+    "lulus": "Kamu sudah bisa menemukan syarat yang jazm. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "110:1:1-2", "teks": "إِذَا جَآءَ", "alasan": "Artinya apabila, tidak membuat jazm."},
+          {"lokasi": "99:7:1-2", "teks": "فَمَن يَعْمَلْ"},
+          {"lokasi": "112:3:1-2", "teks": "لَمْ يَلِدْ", "alasan": "Jazm, tetapi karena “tidak”."},
+          {"lokasi": "109:2:3-4", "teks": "مَا تَعْبُدُونَ", "alasan": "Artinya apa yang kalian sembah. Nunnya masih ada."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya siapa saja yang mengerjakan."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "102:5:2-3", "teks": "لَوْ تَعْلَمُونَ", "alasan": "Artinya jika, tetapi fi'ilnya tetap rafa'."},
+          {"lokasi": "2:55:4-5", "teks": "لَن نُّؤْمِنَ", "alasan": "Sesudah “tidak akan” nashab."},
+          {"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ", "alasan": "Tidak ada kata syarat, jadi rafa'."},
+          {"lokasi": "47:7:4-5", "teks": "إِن تَنصُرُوا۟"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya jika kalian menolong. Nunnya dibuang."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "65:2:25-26", "teks": "وَمَن يَتَّقِ"},
+          {"lokasi": "80:23:2-3", "teks": "لَمَّا يَقْضِ", "alasan": "Jazm, tetapi karena “belum”."},
+          {"lokasi": "99:1:1-2", "teks": "إِذَا زُلْزِلَتِ", "alasan": "Artinya apabila, tidak membuat jazm."},
+          {"lokasi": "109:2:1-2", "teks": "لَآ أَعْبُدُ", "alasan": "Artinya aku tidak menyembah. Tetap rafa'."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya siapa saja yang bertakwa. Ya' dibuang."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "93:10:3-4", "teks": "فَلَا تَنْهَرْ", "alasan": "Jazm, tetapi karena “jangan”."},
+          {"lokasi": "20:33:1-2", "teks": "كَىْ نُسَبِّحَكَ", "alasan": "Sesudah “supaya” nashab."},
+          {"lokasi": "2:197:16-17", "teks": "وَمَا تَفْعَلُوا۟"},
+          {"lokasi": "105:1:4-5", "teks": "فَعَلَ رَبُّكَ", "alasan": "Fi'ilnya madhi, tanpa kata syarat."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya apa saja yang kalian kerjakan. Nunnya dibuang."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "107:3:1-2", "teks": "وَلَا يَحُضُّ", "alasan": "Artinya dan tidak menganjurkan. Tetap rafa'."},
+          {"lokasi": "20:7:1-2", "teks": "وَإِن تَجْهَرْ"},
+          {"lokasi": "112:3:3-4", "teks": "وَلَمْ يُولَدْ", "alasan": "Jazm, tetapi karena “tidak”."},
+          {"lokasi": "110:1:1-2", "teks": "إِذَا جَآءَ", "alasan": "Artinya apabila, tidak membuat jazm."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya dan jika kamu mengeraskan suara."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Syarat dan jawabnya",
+    "baris": [
+      {"kata": {"lokasi": "47:7:4", "teks": "إِن", "dari": []}, "teks": "Kata syarat: jika"},
+      {"kata": {"lokasi": "47:7:5", "teks": "تَنصُرُوا۟", "dari": ["tanshuru"]}, "teks": "Syarat: jazm"},
+      {
+        "kata": {"lokasi": "47:7:7", "teks": "يَنصُرْكُمْ", "bagian": ["يَنصُ", "رْ", "كُمْ"], "tandai": [1], "dari": []},
+        "teks": "Jawab: jazm juga"
+      }
+    ],
+    "isi": "Temukan kata syaratnya, lalu cari dua fi'ilnya. Kalau jawabnya diawali fa', lihat dulu: bisa jadi bukan {mudhari|mudhari'} yang {jazm|jazm}.",
+    "selain": {
+      "kata": {"lokasi": "102:5:2-3", "teks": "لَوْ تَعْلَمُونَ"},
+      "teks": "Artinya jika, tetapi tidak membuat jazm."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["makhraj", "tanshuru", "yamal", "mitsqal", "dzarrah"],
+          "kata": ["mitsqal", "yamal", "makhraj", "dzarrah", "tanshuru"],
+          "ingat": {
+            "makhraj": "Ada di at-Talaq ayat 2, diberikan kepada orang yang bertakwa.",
+            "tanshuru": "Ada di Muhammad ayat 7. Seakar dengan نَصْر, pertolongan.",
+            "yamal": "Ada di az-Zalzalah ayat 7. Seakar dengan kata amal.",
+            "mitsqal": "Ada di az-Zalzalah ayat 7, tentang beratnya kebaikan.",
+            "dzarrah": "Ada di az-Zalzalah ayat 7, sesuatu yang sangat kecil."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru syarat dan jawabnya",
+      "syarat": ["fiil=syarat"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "47:7:4-7", "kata": ["إِن", "تَنصُرُوا۟", "ٱللَّهَ", "يَنصُرْكُمْ"]}],
+          "petunjuk": "Ketuk fi'il syarat dan jawabnya. Ada dua.",
+          "jawab": ["47:7:5", "47:7:7"],
+          "umpan": {
+            "47:7:4": "Artinya jika. Itu kata syaratnya.",
+            "47:7:5": "Benar, artinya kalian menolong. Ini syaratnya, nunnya dibuang.",
+            "47:7:6": "Artinya Allah. Itu maf'ul bih.",
+            "47:7:7": "Benar, artinya Dia menolong kalian. Ini jawabnya, huruf ra' sukun."
+          },
+          "alasan": "Jika apa? Jika kalian menolong. Maka apa? Dia menolong kalian."
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "36:43:1-3", "kata": ["وَإِن", "نَّشَأْ", "نُغْرِقْهُمْ"]}],
+          "petunjuk": "Ketuk fi'il syarat dan jawabnya. Ada dua.",
+          "jawab": ["36:43:2", "36:43:3"],
+          "umpan": {
+            "36:43:1": "Artinya dan jika. Itu kata syaratnya.",
+            "36:43:2": "Benar, artinya Kami menghendaki. Ini syaratnya, akhirnya sukun.",
+            "36:43:3": "Benar, artinya Kami tenggelamkan mereka. Ini jawabnya, huruf qaf sukun."
+          },
+          "alasan": "Dua-duanya jazm karena satu kata syarat di depan."
+        },
+        {
+          "id": "buru-3",
+          "ayat": [
+            {"lokasi": "20:7", "kata": ["وَإِن", "تَجْهَرْ", "بِٱلْقَوْلِ", "فَإِنَّهُۥ", "يَعْلَمُ", "ٱلسِّرَّ", "وَأَخْفَى"]}
+          ],
+          "petunjuk": "Ketuk fi'il syarat yang jazm. Ada satu.",
+          "jawab": ["20:7:2"],
+          "umpan": {
+            "20:7:1": "Artinya dan jika. Itu kata syaratnya.",
+            "20:7:2": "Benar, artinya kamu mengeraskan. Ini syaratnya, akhirnya sukun.",
+            "20:7:3": "Artinya ucapan. Itu huruf jar dan majrurnya.",
+            "20:7:4": "Artinya maka sesungguhnya Dia. Jawabnya mulai di sini, dengan fa'.",
+            "20:7:5": "Artinya mengetahui. Rafa', karena jawabnya jumlah ismiyyah.",
+            "20:7:6": "Artinya rahasia. Itu maf'ul bih.",
+            "20:7:7": "Artinya dan yang lebih tersembunyi. Itu isim."
+          },
+          "alasan": "Jawabnya jumlah ismiyyah, jadi memakai fa' dan tidak ada mudhari' yang jazm."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "47:7:4-7", "kata": ["إِن", "تَنصُرُوا۟", "ٱللَّهَ", "يَنصُرْكُمْ"]},
+        {"lokasi": "99:7", "kata": ["فَمَن", "يَعْمَلْ", "مِثْقَالَ", "ذَرَّةٍ", "خَيْرًا", "يَرَهُۥ"]},
+        {"lokasi": "65:2:25-30", "kata": ["وَمَن", "يَتَّقِ", "ٱللَّهَ", "يَجْعَل", "لَّهُۥ", "مَخْرَجًا"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "47:7:5",
+          "pilihan": ["tabudun", "tuhibbun", "tanshuru", "tukrimun"],
+          "jawab": 2,
+          "alasan": "Ini syaratnya. Jazm, jadi nunnya dibuang."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "99:7:2",
+          "pilihan": ["yamal", "yanzhur", "yalamu", "yaqdhi"],
+          "jawab": 0,
+          "alasan": "Ini syaratnya. Jazm dengan sukun."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "99:7:3",
+          "pilihan": ["makul", "habb", "thaam", "mitsqal"],
+          "jawab": 3,
+          "alasan": "Ini maf'ul bih, yang dikerjakan."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "99:7:4",
+          "pilihan": ["hijarah", "dzarrah", "syajarah", "ashf"],
+          "jawab": 1,
+          "alasan": "Ini mudhaf ilaih, jadi jar."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "65:2:30",
+          "pilihan": ["balad", "makhraj", "shirath", "maghrib"],
+          "jawab": 1,
+          "alasan": "Ini maf'ul bih di bagian jawabnya."
+        }
+      ]
+    }
+  ]
+}

@@ -603,6 +603,33 @@
         {"kata": {"lokasi": "93:9:3-4", "teks": "فَلَا تَقْهَرْ"}, "label": "jangan sewenang-wenang"}
       ]
     },
+    "syarat": {
+      "nama": "Syarat",
+      "pelajaran": "7.4",
+      "umum": true,
+      "arti": "Bagian “jika” di kalimat bersyarat. Kalau kata syaratnya menjazmkan, mudhari' di sini jazm.",
+      "contoh": [
+        {"kata": {"lokasi": "47:7:4-5", "teks": "إِن تَنصُرُوا۟"}, "label": "jika kalian menolong"}
+      ]
+    },
+    "jawab": {
+      "nama": "Jawab",
+      "pelajaran": "7.4",
+      "umum": true,
+      "arti": "Bagian “maka” di kalimat bersyarat, yaitu akibat dari syaratnya.",
+      "contoh": [
+        {"kata": {"lokasi": "47:7:7", "teks": "يَنصُرْكُمْ"}, "label": "Dia menolong kalian"}
+      ]
+    },
+    "nuntaukid": {
+      "nama": "Nun taukid",
+      "pelajaran": "7.5",
+      "arti": "Nun di akhir mudhari' atau amr yang menguatkan arti, seperti “pasti” atau “sungguh”.",
+      "contoh": [
+        {"kata": {"lokasi": "104:4:2", "teks": "لَيُنۢبَذَنَّ"}, "label": "pasti dilemparkan"},
+        {"kata": {"lokasi": "102:6:1", "teks": "لَتَرَوُنَّ"}, "label": "kalian pasti melihat"}
+      ]
+    },
     "wazan": {"nama": "Wazan", "pelajaran": "8.1"},
     "mashdar": {"nama": "Mashdar", "pelajaran": "8.10"},
     "tamyiz": {"nama": "Tamyiz", "pelajaran": "10.4"},

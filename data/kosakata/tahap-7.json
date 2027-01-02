@@ -46,6 +46,36 @@
     ]},
     {"id": "thaam", "ar": "طَعَام", "pelajaran": "7.3", "arti": [
       {"arti": "makanan", "lokasi": "80:24:4", "kutipan": "makanannya"}
+    ]},
+    {"id": "tanshuru", "ar": "تَنصُرُوا۟", "pelajaran": "7.4", "arti": [
+      {"arti": "menolong", "lokasi": "47:7:5", "kutipan": "jika kamu menolong"}
+    ]},
+    {"id": "yamal", "ar": "يَعْمَلْ", "pelajaran": "7.4", "arti": [
+      {"arti": "mengerjakan", "lokasi": "99:7:2", "kutipan": "yang mengerjakan kebaikan"}
+    ]},
+    {"id": "mitsqal", "ar": "مِثْقَال", "pelajaran": "7.4", "arti": [
+      {"arti": "seberat", "lokasi": "99:7:3", "kutipan": "seberat zarah"}
+    ]},
+    {"id": "dzarrah", "ar": "ذَرَّة", "pelajaran": "7.4", "arti": [
+      {"arti": "zarah", "lokasi": "99:7:4", "kutipan": "seberat zarah"}
+    ]},
+    {"id": "makhraj", "ar": "مَخْرَج", "pelajaran": "7.4", "arti": [
+      {"arti": "jalan keluar", "lokasi": "65:2:30", "kutipan": "baginya jalan keluar"}
+    ]},
+    {"id": "tarawunna", "ar": "لَتَرَوُنَّ", "pelajaran": "7.5", "arti": [
+      {"arti": "benar-benar akan melihat", "lokasi": "102:6:1", "kutipan": "kamu benar-benar akan melihat"}
+    ]},
+    {"id": "tusalunna", "ar": "لَتُسْـَٔلُنَّ", "pelajaran": "7.5", "arti": [
+      {"arti": "pasti akan ditanyai", "lokasi": "102:8:2", "kutipan": "kamu pasti akan ditanyai"}
+    ]},
+    {"id": "naim", "ar": "نَعِيم", "pelajaran": "7.5", "arti": [
+      {"arti": "kenikmatan", "lokasi": "102:8:5", "kutipan": "tentang kenikmatan"}
+    ]},
+    {"id": "yunbadzanna", "ar": "لَيُنۢبَذَنَّ", "pelajaran": "7.5", "arti": [
+      {"arti": "akan dilemparkan", "lokasi": "104:4:2", "kutipan": "benar-benar akan dilemparkan"}
+    ]},
+    {"id": "nashiyah", "ar": "نَاصِيَة", "pelajaran": "7.5", "arti": [
+      {"arti": "ubun-ubun", "lokasi": "96:15:6", "kutipan": "ubun-ubunnya"}
     ]}
   ]
 }
