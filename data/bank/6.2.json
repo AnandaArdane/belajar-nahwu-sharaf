@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "id": "6.2",
+  "latihan": [
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-6-2-88-2-3","kata":{"lokasi":"88:2:3","teks":"خَـٰشِعَةٌ","bagian":["خَـٰشِعَ","ةٌ"],"tandai":[1]},"ayat":{"lokasi":"88:2","kata":["وُجُوهٌ","يَوْمَئِذٍ","خَـٰشِعَةٌ"]},"pilihan":["kedudukan=mubtada","kedudukan=khabar","kedudukan=mudhaf-ilaih"],"jawab":1,"petunjuk":"Muka-muka itu kenapa?","alasan":"Yang dibicarakan وُجُوهٌ, muka-muka. Beritanya tunduk, jadi {kata} khabar.","rujukan":"I'rabul Qur'an, ad-Da'as 88:2"},
+        {"id":"bank-kenapa-6-2-85-21-3","kata":{"lokasi":"85:21:3","teks":"قُرْءَانٌ","bagian":["قُرْءَا","نٌ"],"tandai":[1]},"ayat":{"lokasi":"85:21","kata":["بَلْ","هُوَ","قُرْءَانٌ","مَّجِيدٌ"]},"pilihan":["kedudukan=khabar","kedudukan=mubtada","kedudukan=dikenai"],"jawab":0,"petunjuk":"Siapa yang dibicarakan, dan apa beritanya?","alasan":"Yang dibicarakan هُوَ, dia. Beritanya Al-Qur'an, jadi {kata} khabar.","rujukan":"I'rabul Qur'an, ad-Da'as 85:21"},
+        {"id":"bank-kenapa-6-2-93-4-2","kata":{"lokasi":"93:4:2","teks":"خَيْرٌ","bagian":["خَيْ","رٌ"],"tandai":[1]},"ayat":{"lokasi":"93:4","kata":["وَلَلْـَٔاخِرَةُ","خَيْرٌ","لَّكَ","مِنَ","ٱلْأُولَىٰ"]},"pilihan":["kedudukan=mubtada","kedudukan=khabar","kedudukan=majrur"],"jawab":1,"petunjuk":"Yang akhir itu bagaimana?","alasan":"Yang dibicarakan وَلَلْـَٔاخِرَةُ. Beritanya lebih baik, jadi {kata} khabar.","rujukan":"I'rabul Qur'an, ad-Da'as 93:4"},
+        {"id":"bank-kenapa-6-2-104-1-1","kata":{"lokasi":"104:1:1","teks":"وَيْلٌ","bagian":["وَيْ","لٌ"],"tandai":[1]},"ayat":{"lokasi":"104:1","kata":["وَيْلٌ","لِّكُلِّ","هُمَزَةٍ","لُّمَزَةٍ"]},"pilihan":["kedudukan=khabar","kedudukan=mubtada","kedudukan=majrur"],"jawab":1,"petunjuk":"Apa yang dibicarakan di ayat ini?","alasan":"Yang dibicarakan celaka, dan beritanya bagi siapa. Jadi {kata} mubtada.","rujukan":"I'rabul Qur'an, ad-Da'as 104:1"},
+        {"id":"bank-kenapa-6-2-83-26-2","kata":{"lokasi":"83:26:2","teks":"مِسْكٌ","bagian":["مِسْ","كٌ"],"tandai":[1]},"ayat":{"lokasi":"83:26:1-2","kata":["خِتَـٰمُهُۥ","مِسْكٌ ۚ"]},"pilihan":["kedudukan=khabar","kedudukan=mudhaf-ilaih","kedudukan=mubtada"],"jawab":0,"petunjuk":"Penutupnya apa?","alasan":"Yang dibicarakan خِتَـٰمُهُۥ, penutupnya. Beritanya kesturi, jadi {kata} khabar.","rujukan":"I'rabul Qur'an, ad-Da'as 83:26"},
+        {"id":"bank-kenapa-6-2-84-23-1","kata":{"lokasi":"84:23:1","teks":"وَٱللَّهُ","bagian":["وَٱللَّ","هُ"],"tandai":[1]},"ayat":{"lokasi":"84:23","kata":["وَٱللَّهُ","أَعْلَمُ","بِمَا","يُوعُونَ"]},"pilihan":["kedudukan=majrur","kedudukan=mubtada","kedudukan=khabar"],"jawab":1,"petunjuk":"Siapa yang dibicarakan?","alasan":"Yang dibicarakan Allah, dan beritanya أَعْلَمُ, lebih mengetahui. Jadi {kata} mubtada.","rujukan":"I'rabul Qur'an, ad-Da'as 84:23"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-hayah-6-2","arti":"kehidupan","pilihan":["qiyamah","laylah","hayah","quwwah"],"jawab":2},
+        {"id":"bank-arab-dunya-6-2","arti":"dunia","pilihan":["awlad","nas","dunya","insan"],"jawab":2},
+        {"id":"bank-arab-untsa-6-2","arti":"perempuan","pilihan":["antum","ana","amin","untsa"],"jawab":3},
+        {"id":"bank-arab-mara-6-2","arti":"rumput-rumputan","pilihan":["mara","alim","amal","azhim"],"jawab":0},
+        {"id":"bank-arab-mawta-6-2","arti":"orang mati","pilihan":["allati","yatim","ghawa","mawta"],"jawab":3},
+        {"id":"bank-arab-ashhab-6-2","arti":"tentara","pilihan":["jibal","ashhab","abudu","aflaha"],"jawab":1},
+        {"id":"bank-arab-kayd-6-2","arti":"tipu daya","pilihan":["iyyaka","yulad","kayd","yukadzdzibu"],"jawab":2},
+        {"id":"bank-arab-tadhlil-6-2","arti":"sia-sia","pilihan":["alamin","khalifah","tadhlil","shalihat"],"jawab":2},
+        {"id":"bank-arab-arsala-6-2","arti":"mengirimkan","pilihan":["amwal","awlad","arsala","nas"],"jawab":2},
+        {"id":"bank-arab-ashf-6-2","arti":"daun-daun","pilihan":["ashf","rafaa","shuhuf","firawn"],"jawab":0},
+        {"id":"bank-arab-akhirah-6-2","arti":"akhirat","pilihan":["akhirah","khalifah","rihlah","akhlada"],"jawab":0},
+        {"id":"bank-arab-ghafur-6-2","arti":"Maha Pengampun","pilihan":["firawn","kafirun","ghafur","rasul"],"jawab":2},
+        {"id":"bank-arab-wadud-6-2","arti":"Maha Pengasih","pilihan":["wadud","awlad","wajada","shudur"],"jawab":0},
+        {"id":"bank-arab-muhith-6-2","arti":"mengepung","pilihan":["rahim","hamiyah","muhith","yawm"],"jawab":2},
+        {"id":"bank-arab-majid-6-2","arti":"yang mulia","pilihan":["masjid","masajid","majid","yawm"],"jawab":2}
+      ]
+    }
+  ]
+}

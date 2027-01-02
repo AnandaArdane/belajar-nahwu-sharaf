@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "id": "6.11",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru maf'ul bih kedua",
+      "syarat": ["isim=maful-kedua"],
+      "soal": [
+        {"id":"bank-buru-6-11-78-6","ayat":[{"lokasi":"78:6","kata":["أَلَمْ","نَجْعَلِ","ٱلْأَرْضَ","مِهَـٰدًا"]}],"petunjuk":"Ketuk maf'ul bih kedua. Ada satu.","jawab":["78:6:4"],"umpan":{"78:6:1":"Artinya bukankah. Ada huruf di dalamnya, bukan isim.","78:6:2":"Artinya Kami menjadikan. Itu fi'ilnya.","78:6:3":"Artinya bumi. Itu maf'ul bih pertama.","78:6:4":"Benar, artinya hamparan. Asalnya khabar: bumi itu hamparan."},"alasan":"Menjadikan apa? Bumi. Menjadi apa? Hamparan.","arti":{"ayat":"78:6","teks":"Bukankah Kami telah menjadikan bumi itu sebagai hamparan,"},"rujukan":"I'rabul Qur'an, ad-Da'as 78:6"},
+        {"id":"bank-buru-6-11-78-10","ayat":[{"lokasi":"78:10","kata":["وَجَعَلْنَا","ٱلَّيْلَ","لِبَاسًا"]}],"petunjuk":"Ketuk maf'ul bih kedua. Ada satu.","jawab":["78:10:3"],"umpan":{"78:10:1":"Artinya dan Kami jadikan. Itu fi'il dan pelakunya.","78:10:2":"Artinya malam. Itu maf'ul bih pertama.","78:10:3":"Benar, artinya pakaian. Asalnya khabar: malam itu pakaian."},"alasan":"Menjadikan apa? Malam. Menjadi apa? Pakaian.","arti":{"ayat":"78:10","teks":"dan Kami jadikan malam sebagai pakaian,"},"rujukan":"al-Jadwal, Mahmud Shafi 78:10"},
+        {"id":"bank-buru-6-11-77-25","ayat":[{"lokasi":"77:25","kata":["أَلَمْ","نَجْعَلِ","ٱلْأَرْضَ","كِفَاتًا"]}],"petunjuk":"Ketuk maf'ul bih kedua. Ada satu.","jawab":["77:25:4"],"umpan":{"77:25:1":"Artinya bukankah. Ada huruf di dalamnya, bukan isim.","77:25:2":"Artinya Kami menjadikan. Itu fi'ilnya.","77:25:3":"Artinya bumi. Itu maf'ul bih pertama.","77:25:4":"Benar, artinya tempat berkumpul. Asalnya khabar: bumi itu tempat berkumpul."},"alasan":"Menjadikan apa? Bumi. Menjadi apa? Tempat berkumpul.","arti":{"ayat":"77:25","teks":"Bukankah Kami menjadikan bumi (tempat) berkumpul,"},"rujukan":"I'rabul Qur'an, ad-Da'as 77:25"},
+        {"id":"bank-buru-6-11-4-125-14-17","ayat":[{"lokasi":"4:125:14-17","kata":["وَٱتَّخَذَ","ٱللَّهُ","إِبْرَٰهِيمَ","خَلِيلًا"]}],"petunjuk":"Ketuk maf'ul bih kedua. Ada satu.","jawab":["4:125:17"],"umpan":{"4:125:14":"Artinya dan menjadikan. Itu fi'ilnya.","4:125:15":"Ini nama Allah. Rafa', jadi fa'ilnya.","4:125:16":"Ini nama Nabi Ibrahim. Itu maf'ul bih pertama.","4:125:17":"Benar, artinya kesayangan. Ini maf'ul bih kedua."},"alasan":"Menjadikan siapa? Ibrahim. Menjadi apa? Kesayangan.","rujukan":"I'rabul Qur'an, ad-Da'as 4:125"}
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-6-11-99-5-2","kata":{"lokasi":"99:5:2","teks":"رَبَّكَ","bagian":["رَ","بَّ","كَ"],"tandai":[1]},"ayat":{"lokasi":"99:5","kata":["بِأَنَّ","رَبَّكَ","أَوْحَىٰ","لَهَا"]},"pilihan":["kedudukan=khabar-inna","kedudukan=maful-bih","kedudukan=isim-inna"],"jawab":2,"petunjuk":"Lihat kata tepat sebelum {kata}.","alasan":"بِأَنَّ termasuk saudara inna. Yang dibicarakan Tuhanmu, jadi {kata} isimnya. I'rabnya nashab.","rujukan":"I'rabul Qur'an, ad-Da'as 99:5"},
+        {"id":"bank-kenapa-6-11-95-8-2","kata":{"lokasi":"95:8:2","teks":"ٱللَّهُ","bagian":["ٱللَّ","هُ"],"tandai":[1]},"ayat":{"lokasi":"95:8","kata":["أَلَيْسَ","ٱللَّهُ","بِأَحْكَمِ","ٱلْحَـٰكِمِينَ"]},"pilihan":["kedudukan=isim-kana","kedudukan=khabar-kana","kedudukan=fail"],"jawab":0,"petunjuk":"Lihat kata tepat sebelum {kata}.","alasan":"أَلَيْسَ memuat saudara kana. Yang dibicarakan Allah, jadi {kata} isimnya. I'rabnya rafa'.","rujukan":"I'rabul Qur'an, ad-Da'as 95:8"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-khuliqa-6-11","arti":"diciptakan","pilihan":["alaq","falaq","khuliqa","yaqulu"],"jawab":2},
+        {"id":"bank-arab-rufiat-6-11","arti":"ditinggikan","pilihan":["farasy","rufiat","fath","ashr"],"jawab":1},
+        {"id":"bank-arab-nushibat-6-11","arti":"ditegakkan","pilihan":["nushibat","antum","bayt","tabbat"],"jawab":0},
+        {"id":"bank-arab-suthihat-6-11","arti":"dihamparkan","pilihan":["muhith","suthihat","futihat","suyyirat"],"jawab":1},
+        {"id":"bank-arab-zulzilat-6-11","arti":"diguncangkan","pilihan":["tadhlil","kitab","zulzilat","ilm"],"jawab":2},
+        {"id":"bank-arab-abwab-6-11","arti":"pintu","pilihan":["amwal","abwab","awlad","rabbuna"],"jawab":1},
+        {"id":"bank-arab-sarab-6-11","arti":"fatamorgana","pilihan":["sarab","libas","bisath","subat"],"jawab":0},
+        {"id":"bank-arab-kufuw-6-11","arti":"setara","pilihan":["kufuw","kulu","ghafur","kawtsar"],"jawab":0},
+        {"id":"bank-arab-ahad-6-11","arti":"seorang pun","pilihan":["muhammad","ahad","alhamd","abudu"],"jawab":1},
+        {"id":"bank-arab-tawwab-6-11","arti":"Maha Penerima tobat","pilihan":["ubudu","isyrabu","kitab","tawwab"],"jawab":3},
+        {"id":"bank-arab-libas-6-11","arti":"pakaian","pilihan":["lisan","jibal","libas","arsala"],"jawab":2},
+        {"id":"bank-arab-nahar-6-11","arti":"siang","pilihan":["rabbuna","nar","sahun","nahar"],"jawab":3},
+        {"id":"bank-arab-bisath-6-11","arti":"hamparan","pilihan":["sarab","libas","bisath","subat"],"jawab":2},
+        {"id":"bank-arab-subat-6-11","arti":"istirahat","pilihan":["sarab","subat","tawwab","abtar"],"jawab":1},
+        {"id":"bank-arab-kawtsar-6-11","arti":"sungai di surga","pilihan":["kawtsar","kafirun","takatsur","rabbuka"],"jawab":0}
+      ]
+    }
+  ]
+}

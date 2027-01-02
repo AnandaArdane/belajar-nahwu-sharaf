@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "id": "5.13",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru isim yang i'rabnya mahalli",
+      "syarat": ["isim=mabni"],
+      "soal": [
+        {"id":"bank-buru-5-13-89-5","ayat":[{"lokasi":"89:5","kata":["هَلْ","فِى","ذَٰلِكَ","قَسَمٌ","لِّذِى","حِجْرٍ"]}],"petunjuk":"Ketuk isim yang i'rabnya mahalli. Ada satu.","jawab":["89:5:3"],"umpan":{"89:5:1":"Artinya apakah. Itu huruf.","89:5:2":"Artinya pada. Itu huruf jar.","89:5:3":"Benar, artinya itu. Didahului huruf jar, jadi di tempat jar.","89:5:4":"Artinya sumpah. Dhammahnya kelihatan, jadi mu'rab.","89:5:5":"Artinya bagi yang mempunyai. Ini asma' khamsah, tandanya ya'.","89:5:6":"Artinya akal. Kasrahnya kelihatan, jadi mu'rab."},"alasan":"Kata tunjuk mabni, jadi i'rabnya dilihat dari tempatnya.","arti":{"ayat":"89:5","teks":"Pada yang demikian itu terdapat sumpah (yang dapat diterima) oleh orang-orang yang berakal."},"rujukan":"I'rabul Qur'an, ad-Da'as 89:5"},
+        {"id":"bank-buru-5-13-83-11","ayat":[{"lokasi":"83:11","kata":["ٱلَّذِينَ","يُكَذِّبُونَ","بِيَوْمِ","ٱلدِّينِ"]}],"petunjuk":"Ketuk isim yang i'rabnya mahalli. Ada satu.","jawab":["83:11:1"],"umpan":{"83:11:1":"Benar, artinya orang-orang yang. Ia na'at dari para pendusta, jadi di tempat jar.","83:11:2":"Artinya mereka mendustakan. Itu fi'il dan pelakunya.","83:11:3":"Artinya pada hari. Kasrahnya kelihatan, jadi mu'rab.","83:11:4":"Artinya pembalasan. Kasrahnya kelihatan, jadi mu'rab."},"alasan":"Kata “yang” mabni. Di sini ia menjelaskan para pendusta di ayat sebelumnya, yang i'rabnya jar.","arti":{"ayat":"83:11","teks":"(yaitu) orang-orang yang mendustakan hari pembalasan."},"rujukan":"I'rabul Qur'an, ad-Da'as 83:11"},
+        {"id":"bank-buru-5-13-97-5","ayat":[{"lokasi":"97:5","kata":["سَلَـٰمٌ","هِىَ","حَتَّىٰ","مَطْلَعِ","ٱلْفَجْرِ"]}],"petunjuk":"Ketuk isim yang i'rabnya mahalli. Ada satu.","jawab":["97:5:2"],"umpan":{"97:5:1":"Artinya kesejahteraan. Dhammahnya kelihatan, jadi mu'rab.","97:5:2":"Benar, artinya dia, yaitu malam itu. Ia yang dibicarakan, jadi di tempat rafa'.","97:5:3":"Artinya sampai. Itu huruf jar.","97:5:4":"Artinya terbit. Kasrahnya kelihatan, jadi mu'rab.","97:5:5":"Artinya fajar. Kasrahnya kelihatan, jadi mu'rab."},"alasan":"Kata ganti mabni, jadi i'rabnya dilihat dari tempatnya.","arti":{"ayat":"97:5","teks":"Malam itu (penuh) kesejahteraan sampai terbit fajar."},"rujukan":"I'rabul Qur'an, ad-Da'as 97:5"},
+        {"id":"bank-buru-5-13-96-9","ayat":[{"lokasi":"96:9","kata":["أَرَءَيْتَ","ٱلَّذِى","يَنْهَىٰ"]}],"petunjuk":"Ketuk isim yang i'rabnya mahalli. Ada satu.","jawab":["96:9:2"],"umpan":{"96:9:1":"Artinya bagaimana pendapatmu. Itu fi'il dan pelakunya.","96:9:2":"Benar, artinya orang yang. Ia dikenai perbuatan, jadi di tempat nashab.","96:9:3":"Artinya melarang. Itu fi'il mudhari'."},"alasan":"Kata “yang” mabni, jadi i'rabnya dilihat dari tempatnya.","arti":{"ayat":"96:9","teks":"Bagaimana pendapatmu tentang orang yang melarang,"},"rujukan":"I'rabul Qur'an, ad-Da'as 96:9"}
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-5-13-89-12-3","kata":{"lokasi":"89:12:3","teks":"ٱلْفَسَادَ","bagian":["ٱلْفَسَا","دَ"],"tandai":[1]},"ayat":{"lokasi":"89:12","kata":["فَأَكْثَرُوا۟","فِيهَا","ٱلْفَسَادَ"]},"pilihan":["kedudukan=dikenai","kedudukan=pelaku","kedudukan=majrur"],"jawab":0,"petunjuk":"Apa yang mereka perbanyak?","alasan":"Yang diperbanyak kerusakan, jadi {kata} dikenai perbuatan فَأَكْثَرُوا۟. I'rabnya nashab.","rujukan":"I'rabul Qur'an, ad-Da'as 89:12"},
+        {"id":"bank-kenapa-5-13-110-2-5","kata":{"lokasi":"110:2:5","teks":"دِينِ","bagian":["دِي","نِ"],"tandai":[1]},"ayat":{"lokasi":"110:2","kata":["وَرَأَيْتَ","ٱلنَّاسَ","يَدْخُلُونَ","فِى","دِينِ","ٱللَّهِ","أَفْوَاجًا"]},"pilihan":["kedudukan=mudhaf-ilaih","kedudukan=majrur","kedudukan=dikenai"],"jawab":1,"petunjuk":"Lihat huruf tepat sebelum {kata}.","alasan":"Di depannya ada huruf jar فِى, jadi {kata} majrur. I'rabnya jar.","rujukan":"I'rabul Qur'an, ad-Da'as 110:2"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-ab-5-13","arti":"ayah","pilihan":["akh","ashhab","ab","misbah"],"jawab":2},
+        {"id":"bank-arab-akh-5-13","arti":"saudara","pilihan":["akh","qala","nar","anta"],"jawab":0},
+        {"id":"bank-arab-dzu-5-13","arti":"yang mempunyai","pilihan":["hadza","hadzihi","dzalika","dzu"],"jawab":3},
+        {"id":"bank-arab-arsy-5-13","arti":"arasy","pilihan":["farasy","mara","firawn","arsy"],"jawab":3},
+        {"id":"bank-arab-quwwah-5-13","arti":"kekuatan","pilihan":["quwwah","wa","yawm","wajada"],"jawab":0},
+        {"id":"bank-arab-hayah-5-13","arti":"kehidupan","pilihan":["rahim","rihlah","hayah","yulad"],"jawab":2},
+        {"id":"bank-arab-dunya-5-13","arti":"dunia","pilihan":["dunya","yasjudan","dhallin","awwalin"],"jawab":0},
+        {"id":"bank-arab-untsa-5-13","arti":"perempuan","pilihan":["nar","lisan","anta","untsa"],"jawab":3},
+        {"id":"bank-arab-mara-5-13","arti":"rumput-rumputan","pilihan":["rahman","mara","yalamu","rabbi"],"jawab":1},
+        {"id":"bank-arab-mawta-5-13","arti":"orang mati","pilihan":["antum","qawm","mawta","numin"],"jawab":2},
+        {"id":"bank-arab-ashhab-5-13","arti":"tentara","pilihan":["misbah","rabbuna","shalihat","ashhab"],"jawab":3},
+        {"id":"bank-arab-ashhab-5-13-2","arti":"golongan","pilihan":["jibal","abudu","ashhab","aflaha"],"jawab":2},
+        {"id":"bank-arab-kayd-5-13","arti":"tipu daya","pilihan":["kayd","din","yalid","kayfa"],"jawab":0},
+        {"id":"bank-arab-tadhlil-5-13","arti":"sia-sia","pilihan":["dhallin","yaqulu","yalamu","tadhlil"],"jawab":3},
+        {"id":"bank-arab-arsala-5-13","arti":"mengirimkan","pilihan":["arsala","rasul","lisan","amwal"],"jawab":0},
+        {"id":"bank-arab-arsala-5-13-2","arti":"mengutus","pilihan":["awlad","nas","ard","arsala"],"jawab":3},
+        {"id":"bank-arab-ashf-5-13","arti":"daun-daun","pilihan":["shayf","faala","ashr","ashf"],"jawab":3}
+      ]
+    }
+  ]
+}

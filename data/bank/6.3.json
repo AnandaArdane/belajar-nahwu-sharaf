@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "id": "6.3",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru mubtadanya",
+      "syarat": ["isim=mubtada"],
+      "soal": [
+        {"id":"bank-buru-6-3-98-3","ayat":[{"lokasi":"98:3","kata":["فِيهَا","كُتُبٌ","قَيِّمَةٌ"]}],"petunjuk":"Ketuk mubtadanya. Ada satu.","jawab":["98:3:2"],"umpan":{"98:3:1":"Artinya di dalamnya. Itu khabar yang maju ke depan.","98:3:2":"Benar, artinya kitab-kitab. Rafa' dan nakirah.","98:3:3":"Artinya yang lurus. Itu na'atnya."},"alasan":"Di dalamnya ada apa? Kitab-kitab. Khabarnya ada di depan.","arti":{"ayat":"98:3","teks":"di dalamnya terdapat (isi) Kitab-kitab yang lurus."},"rujukan":"I'rabul Qur'an, ad-Da'as 98:3"},
+        {"id":"bank-buru-6-3-51-20","ayat":[{"lokasi":"51:20","kata":["وَفِى","ٱلْأَرْضِ","ءَايَـٰتٌ","لِّلْمُوقِنِينَ"]}],"petunjuk":"Ketuk mubtadanya. Ada satu.","jawab":["51:20:3"],"umpan":{"51:20:1":"Artinya dan di. Itu huruf jar, bagian dari khabar yang maju.","51:20:2":"Artinya bumi. Itu majrur, bagian dari khabar yang maju.","51:20:3":"Benar, artinya tanda-tanda. Rafa' dan nakirah.","51:20:4":"Artinya bagi orang-orang yang yakin. Ada huruf jar di depannya."},"alasan":"Di bumi ada apa? Tanda-tanda. Khabarnya ada di depan.","arti":{"ayat":"51:20","teks":"Dan di bumi itu terdapat tanda-tanda (kekuasaan Allah) bagi orang-orang yang yakin,"},"rujukan":"I'rabul Qur'an, ad-Da'as 51:20"},
+        {"id":"bank-buru-6-3-85-20","ayat":[{"lokasi":"85:20","kata":["وَٱللَّهُ","مِن","وَرَآئِهِم","مُّحِيطٌۢ"]}],"petunjuk":"Ketuk mubtadanya. Ada satu.","jawab":["85:20:1"],"umpan":{"85:20:1":"Benar, ini nama Allah. Rafa', dan Dia yang dibicarakan.","85:20:2":"Artinya dari. Itu huruf jar.","85:20:3":"Artinya belakang mereka. Itu majrur karena huruf jar.","85:20:4":"Artinya mengepung. Itu khabarnya."},"alasan":"Siapa yang dibicarakan? Allah. Beritanya ada di ujung ayat.","arti":{"ayat":"85:20","teks":"padahal Allah mengepung mereka dari belakang mereka."},"rujukan":"I'rabul Qur'an, ad-Da'as 85:20"},
+        {"id":"bank-buru-6-3-83-27","ayat":[{"lokasi":"83:27","kata":["وَمِزَاجُهُۥ","مِن","تَسْنِيمٍ"]}],"petunjuk":"Ketuk mubtadanya. Ada satu.","jawab":["83:27:1"],"umpan":{"83:27:1":"Benar, artinya dan campurannya. Rafa', dan itu yang dibicarakan.","83:27:2":"Artinya dari. Itu huruf jar, bagian dari khabarnya.","83:27:3":"Artinya Tasnim. Itu majrur, bagian dari khabarnya."},"alasan":"Campurannya dari apa? Dari Tasnim. Khabarnya huruf jar dan majrurnya.","arti":{"ayat":"83:27","teks":"Dan campuran khamar murni itu adalah dari Tasnīm,"},"rujukan":"I'rabul Qur'an, ad-Da'as 83:27"}
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-6-3-88-13-2","kata":{"lokasi":"88:13:2","teks":"سُرُرٌ","bagian":["سُرُ","رٌ"],"tandai":[1]},"ayat":{"lokasi":"88:13","kata":["فِيهَا","سُرُرٌ","مَّرْفُوعَةٌ"]},"pilihan":["kedudukan=mudhaf-ilaih","kedudukan=mubtada","kedudukan=khabar"],"jawab":1,"petunjuk":"Di dalamnya ada apa?","alasan":"Di dalamnya ada takhta-takhta. Khabarnya maju ke depan, jadi {kata} mubtada.","rujukan":"I'rabul Qur'an, ad-Da'as 88:13"},
+        {"id":"bank-kenapa-6-3-89-5-4","kata":{"lokasi":"89:5:4","teks":"قَسَمٌ","bagian":["قَسَ","مٌ"],"tandai":[1]},"ayat":{"lokasi":"89:5","kata":["هَلْ","فِى","ذَٰلِكَ","قَسَمٌ","لِّذِى","حِجْرٍ"]},"pilihan":["kedudukan=khabar","kedudukan=majrur","kedudukan=mubtada"],"jawab":2,"petunjuk":"Pada yang demikian itu ada apa?","alasan":"Pada yang demikian itu ada sumpah. Khabarnya maju ke depan, jadi {kata} mubtada.","rujukan":"I'rabul Qur'an, ad-Da'as 89:5"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-hamiyah-6-3","arti":"yang sangat panas","pilihan":["hamiyah","aliyah","muhith","tamurin"],"jawab":0},
+        {"id":"bank-arab-aliyah-6-3","arti":"yang tinggi","pilihan":["aliyah","laylah","awwalin","hamiyah"],"jawab":0},
+        {"id":"bank-arab-naba-6-3","arti":"berita","pilihan":["kana","naba","ab","insan"],"jawab":1},
+        {"id":"bank-arab-thayr-6-3","arti":"burung","pilihan":["thayr","yurdhina","yawm","ard"],"jawab":0},
+        {"id":"bank-arab-makul-6-3","arti":"yang dimakan","pilihan":["makul","mal","malik","awwalin"],"jawab":0},
+        {"id":"bank-arab-shulh-6-3","arti":"perdamaian","pilihan":["alhamd","rihlah","shulh","aflaha"],"jawab":2},
+        {"id":"bank-arab-khayr-6-3","arti":"lebih baik","pilihan":["rahim","khayr","quraysh","akhraja"],"jawab":1},
+        {"id":"bank-arab-akhraja-6-3","arti":"mengeluarkan","pilihan":["rabbuna","syajarah","nar","akhraja"],"jawab":3},
+        {"id":"bank-arab-atsqal-6-3","arti":"beban-beban berat","pilihan":["atsqal","amwal","awlad","yaqulu"],"jawab":0},
+        {"id":"bank-arab-wayl-6-3","arti":"kecelakaan","pilihan":["yasalu","yalid","ulaika","wayl"],"jawab":3},
+        {"id":"bank-arab-maradh-6-3","arti":"penyakit","pilihan":["maradh","ard","rahim","rahman"],"jawab":0},
+        {"id":"bank-arab-adzab-6-3","arti":"siksa","pilihan":["abudu","adzab","audzu","ubudu"],"jawab":1},
+        {"id":"bank-arab-habl-6-3","arti":"tali","pilihan":["qalb","kalb","balad","habl"],"jawab":3},
+        {"id":"bank-arab-jid-6-3","arti":"leher","pilihan":["jid","majid","wajada","din"],"jawab":0},
+        {"id":"bank-arab-masad-6-3","arti":"sabut","pilihan":["masjid","masad","masajid","ism"],"jawab":1}
+      ]
+    }
+  ]
+}

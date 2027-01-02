@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "id": "7.1",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru mudhari' nashab",
+      "syarat": ["fiil=nashab"],
+      "soal": [
+        {"id":"bank-buru-7-1-84-14","ayat":[{"lokasi":"84:14","kata":["إِنَّهُۥ","ظَنَّ","أَن","لَّن","يَحُورَ"]}],"petunjuk":"Ketuk mudhari' yang nashab. Ada satu.","jawab":["84:14:5"],"umpan":{"84:14:1":"Artinya sesungguhnya dia. Itu huruf dan kata ganti.","84:14:2":"Artinya menyangka. Itu fi'il madhi.","84:14:3":"Artinya bahwa. Itu huruf.","84:14:4":"Artinya tidak akan. Itu nashibnya.","84:14:5":"Benar, artinya dia kembali. Akhirnya a, karena ada nashib di depannya."},"alasan":"Huruf yang berarti tidak akan termasuk nashib. Mudhari' sesudahnya nashab.","arti":{"ayat":"84:14","teks":"Sesungguhnya dia yakin bahwa dia sekali-kali tidak akan kembali (kepada Tuhan-nya)."},"rujukan":"I'rabul Qur'an, ad-Da'as 84:14"},
+        {"id":"bank-buru-7-1-81-28","ayat":[{"lokasi":"81:28","kata":["لِمَن","شَآءَ","مِنكُمْ","أَن","يَسْتَقِيمَ"]}],"petunjuk":"Ketuk mudhari' yang nashab. Ada satu.","jawab":["81:28:5"],"umpan":{"81:28:1":"Artinya bagi siapa. Itu bukan fi'il.","81:28:2":"Artinya mau. Itu fi'il madhi.","81:28:3":"Artinya di antara kalian. Itu huruf jar dan kata ganti.","81:28:4":"Artinya untuk. Itu nashibnya.","81:28:5":"Benar, artinya menempuh jalan lurus. Akhirnya a, karena ada nashib di depannya."},"alasan":"Ada dua fi'il. Yang mudhari' cuma yang sesudah nashib.","arti":{"ayat":"81:28","teks":"(yaitu) bagi siapa di antara kamu yang mau menempuh jalan yang lurus."},"rujukan":"I'rabul Qur'an, ad-Da'as 81:28"},
+        {"id":"bank-buru-7-1-78-30","ayat":[{"lokasi":"78:30","kata":["فَذُوقُوا۟","فَلَن","نَّزِيدَكُمْ","إِلَّا","عَذَابًا"]}],"petunjuk":"Ketuk mudhari' yang nashab. Ada satu.","jawab":["78:30:3"],"umpan":{"78:30:1":"Artinya maka rasakanlah. Itu fi'il amr.","78:30:2":"Artinya maka tidak akan. Itu nashibnya.","78:30:3":"Benar, artinya Kami menambah kalian. Huruf dal berharakat a, karena ada nashib.","78:30:4":"Artinya kecuali. Itu huruf.","78:30:5":"Artinya azab. Itu isim. Nashabnya karena maf'ul bih."},"alasan":"Kata ganti كُمْ menempel di belakangnya. Yang dilihat harakat huruf sebelum kata ganti itu.","arti":{"ayat":"78:30","teks":"Karena itu rasakanlah. Dan Kami sekali-kali tidak akan menambah kepada kamu selain dari azab."},"rujukan":"I'rabul Qur'an, ad-Da'as 78:30"},
+        {"id":"bank-buru-7-1-75-36","ayat":[{"lokasi":"75:36","kata":["أَيَحْسَبُ","ٱلْإِنسَـٰنُ","أَن","يُتْرَكَ","سُدًى"]}],"petunjuk":"Ketuk mudhari' yang nashab. Ada satu.","jawab":["75:36:4"],"umpan":{"75:36:1":"Artinya apakah mengira. Mudhari', tetapi rafa' karena tidak ada nashib.","75:36:2":"Artinya manusia. Itu isim, fa'ilnya.","75:36:3":"Artinya bahwa. Itu nashibnya.","75:36:4":"Benar, artinya dibiarkan. Akhirnya a, karena ada nashib di depannya.","75:36:5":"Artinya begitu saja. Itu isim."},"alasan":"Ada dua mudhari'. Cuma yang kedua didahului nashib.","arti":{"ayat":"75:36","teks":"Apakah manusia mengira, bahwa ia akan dibiarkan begitu saja (tanpa pertanggungjawaban)?"},"rujukan":"I'rabul Qur'an, ad-Da'as 75:36"},
+        {"id":"bank-buru-7-1-75-4","ayat":[{"lokasi":"75:4","kata":["بَلَىٰ","قَـٰدِرِينَ","عَلَىٰٓ","أَن","نُّسَوِّىَ","بَنَانَهُۥ"]}],"petunjuk":"Ketuk mudhari' yang nashab. Ada satu.","jawab":["75:4:5"],"umpan":{"75:4:1":"Artinya benar. Itu huruf jawaban.","75:4:2":"Artinya mampu. Itu isim, tandanya ya'.","75:4:3":"Artinya atas. Itu huruf jar.","75:4:4":"Artinya untuk. Itu nashibnya.","75:4:5":"Benar, artinya Kami menyempurnakan. Akhirnya a, karena ada nashib di depannya.","75:4:6":"Artinya jari-jarinya. Itu isim, maf'ul bihnya."},"alasan":"Huruf ya' di akhir kata ini tetap bisa berharakat fathah, jadi tandanya kelihatan.","arti":{"ayat":"75:4","teks":"Bukan demikian, sebenarnya Kami kuasa menyusun (kembali) jari jemarinya dengan sempurna."},"rujukan":"I'rabul Qur'an, ad-Da'as 75:4"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-abwab-7-1","arti":"pintu","pilihan":["jibal","abudu","kulu","abwab"],"jawab":3},
+        {"id":"bank-arab-sarab-7-1","arti":"fatamorgana","pilihan":["sarab","isyrabu","maqabir","abrar"],"jawab":0},
+        {"id":"bank-arab-kufuw-7-1","arti":"setara","pilihan":["firawn","ulaika","afwaj","kufuw"],"jawab":3},
+        {"id":"bank-arab-ahad-7-1","arti":"seorang pun","pilihan":["aflaha","tuhadditsu","akhlada","ahad"],"jawab":3},
+        {"id":"bank-arab-tawwab-7-1","arti":"Maha Penerima tobat","pilihan":["kitab","tawwab","amwal","awlad"],"jawab":1},
+        {"id":"bank-arab-libas-7-1","arti":"pakaian","pilihan":["sarab","libas","bisath","subat"],"jawab":1},
+        {"id":"bank-arab-nahar-7-1","arti":"siang","pilihan":["nas","nahar","ard","rahman"],"jawab":1},
+        {"id":"bank-arab-bisath-7-1","arti":"hamparan","pilihan":["nas","insan","bisath","rabbuna"],"jawab":2},
+        {"id":"bank-arab-subat-7-1","arti":"istirahat","pilihan":["libas","bisath","nabat","subat"],"jawab":3},
+        {"id":"bank-arab-kawtsar-7-1","arti":"sungai di surga","pilihan":["rasul","kawtsar","kulu","udzkur"],"jawab":1},
+        {"id":"bank-arab-kay-7-1","arti":"supaya","pilihan":["fi","ka","kay","ila"],"jawab":2},
+        {"id":"bank-arab-nusabbih-7-1","arti":"bertasbih","pilihan":["ahsan","yahsabu","nusabbih","nas"],"jawab":2},
+        {"id":"bank-arab-yahsabu-7-1","arti":"mengira","pilihan":["yahsabu","nusabbih","rahim","bayt"],"jawab":0},
+        {"id":"bank-arab-izham-7-1","arti":"tulang belulang","pilihan":["izham","azhim","athama","amilu"],"jawab":0},
+        {"id":"bank-arab-habb-7-1","arti":"biji-bijian","pilihan":["hathab","habl","habb","rabb"],"jawab":2}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "id": "5.5",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru isim yang majrur",
+      "syarat": ["isim=majrur"],
+      "soal": [
+        {"id":"bank-buru-5-5-88-18","ayat":[{"lokasi":"88:18","kata":["وَإِلَى","ٱلسَّمَآءِ","كَيْفَ","رُفِعَتْ"]}],"petunjuk":"Ketuk isim yang jar karena huruf jar. Ada satu.","jawab":["88:18:2"],"umpan":{"88:18:1":"Kata ini berarti dan kepada. Itu huruf jarnya.","88:18:2":"Benar, huruf jar di depannya membuat akhirnya kasrah.","88:18:3":"Kata ini berarti bagaimana. Akhirnya selalu tetap.","88:18:4":"Kata ini berarti ditinggikan. Itu fi'il madhi."},"alasan":"Huruf jarnya إِلَى. Isim tepat sesudahnya jadi majrur.","arti":{"ayat":"88:18","teks":"Dan langit, bagaimana ia ditinggikan?"},"rujukan":"al-Jadwal, Mahmud Shafi 88:18"},
+        {"id":"bank-buru-5-5-89-14","ayat":[{"lokasi":"89:14","kata":["إِنَّ","رَبَّكَ","لَبِٱلْمِرْصَادِ"]}],"petunjuk":"Ketuk isim yang jar karena huruf jar. Ada satu.","jawab":["89:14:3"],"umpan":{"89:14:1":"Kata ini berarti sesungguhnya. Itu huruf, tetapi bukan huruf jar.","89:14:2":"Kata ini berarti Tuhanmu. Akhir isimnya fathah, jadi bukan jar.","89:14:3":"Benar, huruf بِ di depannya membuat akhirnya kasrah."},"alasan":"Huruf jar yang satu huruf ditulis menempel di isimnya.","arti":{"ayat":"89:14","teks":"sesungguhnya Tuhan-mu benar-benar mengawasi."},"rujukan":"I'rabul Qur'an, ad-Da'as 89:14"},
+        {"id":"bank-buru-5-5-88-7","ayat":[{"lokasi":"88:7","kata":["لَّا","يُسْمِنُ","وَلَا","يُغْنِى","مِن","جُوعٍ"]}],"petunjuk":"Ketuk isim yang jar karena huruf jar. Ada satu.","jawab":["88:7:6"],"umpan":{"88:7:1":"Kata ini berarti tidak. Itu huruf.","88:7:2":"Kata ini berarti menggemukkan. Itu fi'il mudhari'.","88:7:3":"Kata ini berarti dan tidak. Itu huruf.","88:7:4":"Kata ini berarti mencukupi. Itu fi'il mudhari'.","88:7:5":"Kata ini berarti dari. Itu huruf jarnya.","88:7:6":"Benar, huruf jar di depannya membuat akhirnya kasrah."},"alasan":"Huruf jarnya مِن. Isim tepat sesudahnya jadi majrur.","arti":{"ayat":"88:7","teks":"yang tidak menggemukkan dan tidak pula menghilangkan lapar."},"rujukan":"I'rabul Qur'an, ad-Da'as 88:7"},
+        {"id":"bank-buru-5-5-90-4","ayat":[{"lokasi":"90:4","kata":["لَقَدْ","خَلَقْنَا","ٱلْإِنسَـٰنَ","فِى","كَبَدٍ"]}],"petunjuk":"Ketuk isim yang jar karena huruf jar. Ada satu.","jawab":["90:4:5"],"umpan":{"90:4:1":"Kata ini berarti sungguh. Itu huruf.","90:4:2":"Kata ini berarti Kami menciptakan. Itu fi'il dan pelakunya.","90:4:3":"Kata ini berarti manusia. Akhirnya fathah, karena manusia yang diciptakan.","90:4:4":"Kata ini berarti di dalam. Itu huruf jarnya.","90:4:5":"Benar, huruf jar di depannya membuat akhirnya kasrah."},"alasan":"Ada dua isim. Manusia nashab karena diciptakan, susah payah jar karena huruf فِى.","arti":{"ayat":"90:4","teks":"Sesungguhnya Kami telah menciptakan manusia berada dalam susah payah."},"rujukan":"I'rabul Qur'an, ad-Da'as 90:4"}
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-5-5-114-5-4","kata":{"lokasi":"114:5:4","teks":"صُدُورِ","bagian":["صُدُو","رِ"],"tandai":[1]},"ayat":{"lokasi":"114:5","kata":["ٱلَّذِى","يُوَسْوِسُ","فِى","صُدُورِ","ٱلنَّاسِ"]},"pilihan":["kedudukan=pelaku","kedudukan=dikenai","kedudukan=majrur"],"jawab":2,"petunjuk":"Lihat huruf tepat sebelum {kata}.","alasan":"Di depannya ada huruf jar فِى, jadi {kata} majrur. Tandanya kasrah.","rujukan":"I'rabul Qur'an, ad-Da'as 114:5"},
+        {"id":"bank-kenapa-5-5-80-24-2","kata":{"lokasi":"80:24:2","teks":"ٱلْإِنسَـٰنُ","bagian":["ٱلْإِنسَـٰ","نُ"],"tandai":[1]},"ayat":{"lokasi":"80:24","kata":["فَلْيَنظُرِ","ٱلْإِنسَـٰنُ","إِلَىٰ","طَعَامِهِۦٓ"]},"pilihan":["kedudukan=dikenai","kedudukan=pelaku","kedudukan=majrur"],"jawab":1,"petunjuk":"Siapa yang disuruh memperhatikan?","alasan":"Yang disuruh memperhatikan manusia, jadi {kata} pelaku dari فَلْيَنظُرِ. I'rabnya rafa'.","rujukan":"I'rabul Qur'an, ad-Da'as 80:24"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-sama-5-5","arti":"langit","pilihan":["lisan","antum","syita","sama"],"jawab":3},
+        {"id":"bank-arab-alaq-5-5","arti":"segumpal darah","pilihan":["alaq","amal","qul","alima"],"jawab":0},
+        {"id":"bank-arab-miskin-5-5","arti":"orang miskin","pilihan":["miskin","athaynaka","man","nas"],"jawab":0},
+        {"id":"bank-arab-qiyamah-5-5","arti":"kiamat","pilihan":["qawm","mustaqim","qiyamah","amin"],"jawab":2},
+        {"id":"bank-arab-khusr-5-5","arti":"kerugian","pilihan":["khusr","ard","khalaqa","rabbuka"],"jawab":0},
+        {"id":"bank-arab-ju-5-5","arti":"lapar","pilihan":["wadhaa","ju","audzu","firawn"],"jawab":1},
+        {"id":"bank-arab-nimah-5-5","arti":"nikmat","pilihan":["nimah","man","rahman","yalamu"],"jawab":0},
+        {"id":"bank-arab-tin-5-5","arti":"tin","pilihan":["tin","ayn","anta","din"],"jawab":0},
+        {"id":"bank-arab-sijjil-5-5","arti":"tanah yang terbakar","pilihan":["yasalu","sijjil","yaqulu","yalamu"],"jawab":1},
+        {"id":"bank-arab-ihn-5-5","arti":"bulu","pilihan":["ayn","nabudu","ihn","nimah"],"jawab":2},
+        {"id":"bank-arab-hatta-5-5","arti":"sampai","pilihan":["hatta","fi","ila","ala"],"jawab":0}
+      ]
+    }
+  ]
+}

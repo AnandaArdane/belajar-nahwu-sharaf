@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "id": "5.11",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru isim yang tandanya tersembunyi",
+      "syarat": ["isim=taqdiri"],
+      "soal": [
+        {"id":"bank-buru-5-11-92-12","ayat":[{"lokasi":"92:12","kata":["إِنَّ","عَلَيْنَا","لَلْهُدَىٰ"]}],"petunjuk":"Ketuk isim yang tandanya tersembunyi. Ada satu.","jawab":["92:12:3"],"umpan":{"92:12:1":"Artinya sesungguhnya. Itu huruf.","92:12:2":"Artinya atas Kami. Itu huruf jar dan kata ganti.","92:12:3":"Benar, artinya petunjuk. I'rabnya nashab, fathahnya tersembunyi."},"alasan":"Mestinya berakhir fathah. Di sini fathahnya tertutup alif.","arti":{"ayat":"92:12","teks":"Sesungguhnya kewajiban Kami-lah memberi petunjuk,"},"rujukan":"I'rabul Qur'an, ad-Da'as 92:12"},
+        {"id":"bank-buru-5-11-96-8","ayat":[{"lokasi":"96:8","kata":["إِنَّ","إِلَىٰ","رَبِّكَ","ٱلرُّجْعَىٰٓ"]}],"petunjuk":"Ketuk isim yang tandanya tersembunyi. Ada satu.","jawab":["96:8:4"],"umpan":{"96:8:1":"Artinya sesungguhnya. Itu huruf.","96:8:2":"Artinya kepada. Itu huruf jar.","96:8:3":"Artinya Tuhanmu. Kasrahnya kelihatan di huruf ba'.","96:8:4":"Benar, artinya tempat kembali. I'rabnya nashab, fathahnya tersembunyi."},"alasan":"Mestinya berakhir fathah. Di sini fathahnya tertutup alif.","arti":{"ayat":"96:8","teks":"Sesungguhnya hanya kepada Tuhan-mulah kembali(mu)."},"rujukan":"I'rabul Qur'an, ad-Da'as 96:8"},
+        {"id":"bank-buru-5-11-87-9","ayat":[{"lokasi":"87:9","kata":["فَذَكِّرْ","إِن","نَّفَعَتِ","ٱلذِّكْرَىٰ"]}],"petunjuk":"Ketuk isim yang tandanya tersembunyi. Ada satu.","jawab":["87:9:4"],"umpan":{"87:9:1":"Artinya maka berilah peringatan. Itu fi'il amr.","87:9:2":"Artinya jika. Itu huruf.","87:9:3":"Artinya bermanfaat. Itu fi'il madhi.","87:9:4":"Benar, artinya peringatan. Ia pelakunya, jadi rafa'."},"alasan":"Apa yang bermanfaat? Peringatan. Dhammahnya tertutup alif.","arti":{"ayat":"87:9","teks":"oleh sebab itu, berikanlah peringatan karena peringatan itu bermanfaat,"},"rujukan":"I'rabul Qur'an, ad-Da'as 87:9"},
+        {"id":"bank-buru-5-11-96-11","ayat":[{"lokasi":"96:11","kata":["أَرَءَيْتَ","إِن","كَانَ","عَلَى","ٱلْهُدَىٰٓ"]}],"petunjuk":"Ketuk isim yang tandanya tersembunyi. Ada satu.","jawab":["96:11:5"],"umpan":{"96:11:1":"Artinya bagaimana pendapatmu. Itu fi'il dan pelakunya.","96:11:2":"Artinya jika. Itu huruf.","96:11:3":"Artinya dia berada. Itu fi'il madhi.","96:11:4":"Artinya di atas. Itu huruf jar.","96:11:5":"Benar, artinya petunjuk. I'rabnya jar, kasrahnya tersembunyi."},"alasan":"Huruf عَلَى membuat isim sesudahnya jar. Di sini kasrahnya tertutup alif.","arti":{"ayat":"96:11","teks":"bagaimana pendapatmu jika orang yang dilarang (yaitu Muhammad) itu berada di atas kebenaran,"},"rujukan":"I'rabul Qur'an, ad-Da'as 96:11"}
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-5-11-56-17-3","kata":{"lokasi":"56:17:3","teks":"وِلْدَٰنٌ","bagian":["وِلْدَٰ","نٌ"],"tandai":[1]},"ayat":{"lokasi":"56:17","kata":["يَطُوفُ","عَلَيْهِمْ","وِلْدَٰنٌ","مُّخَلَّدُونَ"]},"pilihan":["kedudukan=majrur","kedudukan=pelaku","kedudukan=dikenai"],"jawab":1,"petunjuk":"Siapa yang berkeliling?","alasan":"Yang berkeliling anak-anak muda, jadi {kata} pelaku dari يَطُوفُ. I'rabnya rafa'.","rujukan":"I'rabul Qur'an, ad-Da'as 56:17"},
+        {"id":"bank-kenapa-5-11-93-11-2","kata":{"lokasi":"93:11:2","teks":"بِنِعْمَةِ","bagian":["بِنِعْمَ","ةِ"],"tandai":[1]},"ayat":{"lokasi":"93:11","kata":["وَأَمَّا","بِنِعْمَةِ","رَبِّكَ","فَحَدِّثْ"]},"pilihan":["kedudukan=majrur","kedudukan=mudhaf-ilaih","kedudukan=dikenai"],"jawab":0,"petunjuk":"Lihat huruf yang menempel di depannya.","alasan":"Di depannya menempel huruf jar بِ, jadi {kata} majrur. Tandanya kasrah.","rujukan":"I'rabul Qur'an, ad-Da'as 93:11"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-syafatayn-5-11","arti":"dua buah bibir","pilihan":["syafatayn","alamin","quraysh","khalifah"],"jawab":0},
+        {"id":"bank-arab-sahun-5-11","arti":"orang-orang yang lalai","pilihan":["sahun","yasjudan","amwal","awlad"],"jawab":0},
+        {"id":"bank-arab-muttaqin-5-11","arti":"orang-orang yang bertakwa","pilihan":["yatim","miskin","muttaqin","qiyamah"],"jawab":2},
+        {"id":"bank-arab-awwalin-5-11","arti":"orang-orang yang dahulu","pilihan":["awwalin","alamin","lisan","amin"],"jawab":0},
+        {"id":"bank-arab-ab-5-11","arti":"ayah","pilihan":["ab","abudu","ayy","akh"],"jawab":0},
+        {"id":"bank-arab-akh-5-11","arti":"saudara","pilihan":["nas","ard","akh","khalaqa"],"jawab":2},
+        {"id":"bank-arab-dzu-5-11","arti":"yang mempunyai","pilihan":["yawm","dzu","wajada","qawm"],"jawab":1},
+        {"id":"bank-arab-arsy-5-11","arti":"arasy","pilihan":["syahr","arsy","quraysh","syajarah"],"jawab":1},
+        {"id":"bank-arab-quwwah-5-11","arti":"kekuatan","pilihan":["hayah","qalb","quwwah","qalam"],"jawab":2},
+        {"id":"bank-arab-hayah-5-11","arti":"kehidupan","pilihan":["hayah","yaqulu","yawm","rahim"],"jawab":0},
+        {"id":"bank-arab-dunya-5-11","arti":"dunia","pilihan":["din","amin","dunya","ayna"],"jawab":2},
+        {"id":"bank-arab-untsa-5-11","arti":"perempuan","pilihan":["nas","untsa","insan","rabbuna"],"jawab":1},
+        {"id":"bank-arab-mara-5-11","arti":"rumput-rumputan","pilihan":["mushirat","ilm","rahim","mara"],"jawab":3},
+        {"id":"bank-arab-mawta-5-11","arti":"orang mati","pilihan":["mawta","mata","amwal","yawm"],"jawab":0}
+      ]
+    }
+  ]
+}

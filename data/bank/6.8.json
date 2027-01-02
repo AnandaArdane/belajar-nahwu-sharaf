@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "id": "6.8",
+  "latihan": [
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-6-8-85-4-2","kata":{"lokasi":"85:4:2","teks":"أَصْحَـٰبُ","bagian":["أَصْحَـٰ","بُ"],"tandai":[1]},"ayat":{"lokasi":"85:4","kata":["قُتِلَ","أَصْحَـٰبُ","ٱلْأُخْدُودِ"]},"pilihan":["kedudukan=naibul-fail","kedudukan=fail","kedudukan=mubtada"],"jawab":0,"petunjuk":"Mereka membinasakan, atau dibinasakan?","alasan":"قُتِلَ berarti dibinasakan. {kata} yang dikenai, jadi na'ibul fa'il.","rujukan":"I'rabul Qur'an, ad-Da'as 85:4"},
+        {"id":"bank-kenapa-6-8-86-9-3","kata":{"lokasi":"86:9:3","teks":"ٱلسَّرَآئِرُ","bagian":["ٱلسَّرَآئِ","رُ"],"tandai":[1]},"ayat":{"lokasi":"86:9","kata":["يَوْمَ","تُبْلَى","ٱلسَّرَآئِرُ"]},"pilihan":["kedudukan=maful-bih","kedudukan=fail","kedudukan=naibul-fail"],"jawab":2,"petunjuk":"Rahasia menampakkan, atau ditampakkan?","alasan":"تُبْلَى berarti ditampakkan. Rahasia yang dikenai, jadi {kata} na'ibul fa'il.","rujukan":"I'rabul Qur'an, ad-Da'as 86:9"},
+        {"id":"bank-kenapa-6-8-79-36-2","kata":{"lokasi":"79:36:2","teks":"ٱلْجَحِيمُ","bagian":["ٱلْجَحِي","مُ"],"tandai":[1]},"ayat":{"lokasi":"79:36","kata":["وَبُرِّزَتِ","ٱلْجَحِيمُ","لِمَن","يَرَىٰ"]},"pilihan":["kedudukan=fail","kedudukan=maful-bih","kedudukan=naibul-fail"],"jawab":2,"petunjuk":"Neraka memperlihatkan, atau diperlihatkan?","alasan":"وَبُرِّزَتِ berarti dan diperlihatkan. Neraka yang dikenai, jadi {kata} na'ibul fa'il.","rujukan":"I'rabul Qur'an, ad-Da'as 79:36"},
+        {"id":"bank-kenapa-6-8-75-9-2","kata":{"lokasi":"75:9:2","teks":"ٱلشَّمْسُ","bagian":["ٱلشَّمْ","سُ"],"tandai":[1]},"ayat":{"lokasi":"75:9","kata":["وَجُمِعَ","ٱلشَّمْسُ","وَٱلْقَمَرُ"]},"pilihan":["kedudukan=naibul-fail","kedudukan=khabar","kedudukan=fail"],"jawab":0,"petunjuk":"Matahari mengumpulkan, atau dikumpulkan?","alasan":"وَجُمِعَ berarti dan dikumpulkan. Matahari yang dikenai, jadi {kata} na'ibul fa'il.","rujukan":"I'rabul Qur'an, ad-Da'as 75:9"},
+        {"id":"bank-kenapa-6-8-54-41-5","kata":{"lokasi":"54:41:5","teks":"ٱلنُّذُرُ","bagian":["ٱلنُّذُ","رُ"],"tandai":[1]},"ayat":{"lokasi":"54:41","kata":["وَلَقَدْ","جَآءَ","ءَالَ","فِرْعَوْنَ","ٱلنُّذُرُ"]},"pilihan":["kedudukan=fail","kedudukan=naibul-fail","kedudukan=maful-bih"],"jawab":0,"petunjuk":"Fi'ilnya datang, atau didatangkan?","alasan":"جَآءَ berarti datang, bukan majhul. Yang datang peringatan, jadi {kata} fa'ilnya.","rujukan":"I'rabul Qur'an, ad-Da'as 54:41"},
+        {"id":"bank-kenapa-6-8-50-31-2","kata":{"lokasi":"50:31:2","teks":"ٱلْجَنَّةُ","bagian":["ٱلْجَنَّ","ةُ"],"tandai":[1]},"ayat":{"lokasi":"50:31","kata":["وَأُزْلِفَتِ","ٱلْجَنَّةُ","لِلْمُتَّقِينَ","غَيْرَ","بَعِيدٍ"]},"pilihan":["kedudukan=naibul-fail","kedudukan=maful-bih","kedudukan=mubtada"],"jawab":0,"petunjuk":"Surga mendekatkan, atau didekatkan?","alasan":"وَأُزْلِفَتِ berarti dan didekatkan. Surga yang dikenai, jadi {kata} na'ibul fa'il.","rujukan":"I'rabul Qur'an, ad-Da'as 50:31"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-tanazzala-6-8","arti":"turun","pilihan":["tilka","tsaqulat","alladzina","tanazzala"],"jawab":3},
+        {"id":"bank-arab-malaikah-6-8","arti":"malaikat-malaikat","pilihan":["qiyamah","malaikah","laylah","hamiyah"],"jawab":1},
+        {"id":"bank-arab-alha-6-8","arti":"melalaikan","pilihan":["alha","hiya","hadza","aflaha"],"jawab":0},
+        {"id":"bank-arab-takatsur-6-8","arti":"bermegah-megahan","pilihan":["nar","kafirun","takatsur","kutub"],"jawab":2},
+        {"id":"bank-arab-bayyinah-6-8","arti":"bukti yang nyata","pilihan":["bayt","amin","bayyinah","nabudu"],"jawab":2},
+        {"id":"bank-arab-nasyrah-6-8","arti":"melapangkan","pilihan":["quraysh","syajarah","nasyrah","nar"],"jawab":2},
+        {"id":"bank-arab-wizr-6-8","arti":"beban","pilihan":["firawn","wizr","kafirun","isyrabu"],"jawab":1},
+        {"id":"bank-arab-anqadha-6-8","arti":"memberatkan","pilihan":["qala","insan","anqadha","rabbuna"],"jawab":2},
+        {"id":"bank-arab-zhahr-6-8","arti":"punggung","pilihan":["rabbuka","rabb","rabbi","zhahr"],"jawab":3},
+        {"id":"bank-arab-maqabir-6-8","arti":"kubur","pilihan":["maqabir","isyrabu","tamurin","qalb"],"jawab":0},
+        {"id":"bank-arab-kutiba-6-8","arti":"diwajibkan","pilihan":["kitab","kutub","rabbuka","kutiba"],"jawab":3},
+        {"id":"bank-arab-shiyam-6-8","arti":"berpuasa","pilihan":["shiyam","amin","misbah","hamiyah"],"jawab":0},
+        {"id":"bank-arab-butsirat-6-8","arti":"dibongkar","pilihan":["mushirat","butsirat","takatsur","rufiat"],"jawab":1},
+        {"id":"bank-arab-futihat-6-8","arti":"dibuka","pilihan":["fath","fitnah","futihat","shalihat"],"jawab":2},
+        {"id":"bank-arab-suyyirat-6-8","arti":"dijalankan","pilihan":["rahim","suyyirat","rasul","quraysh"],"jawab":1}
+      ]
+    }
+  ]
+}

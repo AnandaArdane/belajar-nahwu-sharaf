@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "id": "7.3",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru mudhari' jazm",
+      "syarat": ["fiil=jazm"],
+      "soal": [
+        {"id":"bank-buru-7-3-93-9","ayat":[{"lokasi":"93:9","kata":["فَأَمَّا","ٱلْيَتِيمَ","فَلَا","تَقْهَرْ"]}],"petunjuk":"Ketuk mudhari' yang jazm. Ada satu.","jawab":["93:9:4"],"umpan":{"93:9:1":"Artinya adapun. Itu huruf.","93:9:2":"Artinya anak yatim. Itu isim, maf'ul bih yang maju ke depan.","93:9:3":"Artinya maka jangan. Itu jazimnya.","93:9:4":"Benar, artinya berlaku sewenang-wenang. Akhirnya sukun."},"alasan":"Kata jangan untuk melarang. Mudhari' sesudahnya jazm.","arti":{"ayat":"93:9","teks":"Adapun terhadap anak yatim, maka janganlah kamu berlaku sewenang-wenang."},"rujukan":"I'rabul Qur'an, ad-Da'as 93:9"},
+        {"id":"bank-buru-7-3-89-8","ayat":[{"lokasi":"89:8","kata":["ٱلَّتِى","لَمْ","يُخْلَقْ","مِثْلُهَا","فِى","ٱلْبِلَـٰدِ"]}],"petunjuk":"Ketuk mudhari' yang jazm. Ada satu.","jawab":["89:8:3"],"umpan":{"89:8:1":"Artinya yang. Itu isim.","89:8:2":"Artinya belum. Itu jazimnya.","89:8:3":"Benar, artinya diciptakan. Akhirnya sukun.","89:8:4":"Artinya yang seperti itu. Itu isim, na'ibul fa'ilnya.","89:8:5":"Artinya di. Itu huruf jar.","89:8:6":"Artinya negeri-negeri. Itu isim."},"alasan":"Huruf لَمْ jazim. Mudhari' sesudahnya jazm, juga kalau majhul.","arti":{"ayat":"89:8","teks":"yang belum pernah dibangun (suatu kota) seperti itu di negeri-negeri lain,"},"rujukan":"I'rabul Qur'an, ad-Da'as 89:8"},
+        {"id":"bank-buru-7-3-77-16","ayat":[{"lokasi":"77:16","kata":["أَلَمْ","نُهْلِكِ","ٱلْأَوَّلِينَ"]}],"petunjuk":"Ketuk mudhari' yang jazm. Ada satu.","jawab":["77:16:2"],"umpan":{"77:16:1":"Artinya bukankah. Di dalamnya ada jazimnya.","77:16:2":"Benar, artinya Kami membinasakan. Aslinya sukun, lalu dibaca i supaya bisa disambung.","77:16:3":"Artinya orang-orang terdahulu. Itu isim, maf'ul bihnya."},"alasan":"Kasrah di akhirnya cuma untuk menyambung bacaan. I'rabnya tetap jazm.","arti":{"ayat":"77:16","teks":"Bukankah Kami telah membinasakan orang-orang yang dahulu?"},"rujukan":"I'rabul Qur'an, ad-Da'as 77:16"},
+        {"id":"bank-buru-7-3-68-8","ayat":[{"lokasi":"68:8","kata":["فَلَا","تُطِعِ","ٱلْمُكَذِّبِينَ"]}],"petunjuk":"Ketuk mudhari' yang jazm. Ada satu.","jawab":["68:8:2"],"umpan":{"68:8:1":"Artinya maka jangan. Itu jazimnya.","68:8:2":"Benar, artinya mengikuti. Aslinya sukun, lalu dibaca i supaya bisa disambung.","68:8:3":"Artinya para pendusta. Itu isim, maf'ul bihnya."},"alasan":"Kasrah di akhirnya cuma untuk menyambung bacaan. I'rabnya tetap jazm.","arti":{"ayat":"68:8","teks":"Maka janganlah kamu ikuti orang-orang yang mendustakan (ayat-ayat Allah)."},"rujukan":"I'rabul Qur'an, ad-Da'as 68:8"},
+        {"id":"bank-buru-7-3-86-5","ayat":[{"lokasi":"86:5","kata":["فَلْيَنظُرِ","ٱلْإِنسَـٰنُ","مِمَّ","خُلِقَ"]}],"petunjuk":"Ketuk mudhari' yang jazm. Ada satu.","jawab":["86:5:1"],"umpan":{"86:5:1":"Benar, artinya maka hendaklah memperhatikan. Jazimnya huruf lam di depannya.","86:5:2":"Artinya manusia. Itu isim, fa'ilnya.","86:5:3":"Artinya dari apa. Itu huruf jar dan kata tanya.","86:5:4":"Artinya dia diciptakan. Itu fi'il madhi."},"alasan":"Lam perintah termasuk jazim. Kasrah di akhirnya cuma untuk menyambung bacaan.","arti":{"ayat":"86:5","teks":"Maka hendaklah manusia memperhatikan dari apakah dia diciptakan?"},"rujukan":"I'rabul Qur'an, ad-Da'as 86:5"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-libas-7-3","arti":"pakaian","pilihan":["sail","qalb","amwal","libas"],"jawab":3},
+        {"id":"bank-arab-nahar-7-3","arti":"siang","pilihan":["insan","lisan","anta","nahar"],"jawab":3},
+        {"id":"bank-arab-bisath-7-3","arti":"hamparan","pilihan":["bisath","lisan","jibal","abudu"],"jawab":0},
+        {"id":"bank-arab-subat-7-3","arti":"istirahat","pilihan":["kitab","subat","nas","insan"],"jawab":1},
+        {"id":"bank-arab-kawtsar-7-3","arti":"sungai di surga","pilihan":["shudur","dzikr","ghafur","kawtsar"],"jawab":3},
+        {"id":"bank-arab-kay-7-3","arti":"supaya","pilihan":["kay","ala","hatta","min"],"jawab":0},
+        {"id":"bank-arab-nusabbih-7-3","arti":"bertasbih","pilihan":["nusabbih","nas","rahman","insan"],"jawab":0},
+        {"id":"bank-arab-yahsabu-7-3","arti":"mengira","pilihan":["yasalu","yukadzdzibu","yahsabu","hasada"],"jawab":2},
+        {"id":"bank-arab-izham-7-3","arti":"tulang belulang","pilihan":["amilu","anamta","izham","maun"],"jawab":2},
+        {"id":"bank-arab-habb-7-3","arti":"biji-bijian","pilihan":["habb","ab","ashhab","nusabbih"],"jawab":0},
+        {"id":"bank-arab-taqhar-7-3","arti":"berlaku sewenang-wenang","pilihan":["taqhar","quraysh","iqra","tsaqulat"],"jawab":0},
+        {"id":"bank-arab-sail-7-3","arti":"orang yang minta-minta","pilihan":["lisan","yasalu","sail","sijjil"],"jawab":2},
+        {"id":"bank-arab-yaqdhi-7-3","arti":"melaksanakan","pilihan":["yaqdhi","dhayf","yaqulu","quraysh"],"jawab":0},
+        {"id":"bank-arab-yanzhur-7-3","arti":"memperhatikan","pilihan":["yurdhina","rahim","yanzhur","rahman"],"jawab":2},
+        {"id":"bank-arab-thaam-7-3","arti":"makanan","pilihan":["izham","amilu","anamta","thaam"],"jawab":3}
+      ]
+    }
+  ]
+}

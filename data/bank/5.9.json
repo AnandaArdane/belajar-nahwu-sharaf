@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "id": "5.9",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru asma' khamsah",
+      "syarat": ["isim=khamsah"],
+      "soal": [
+        {"id":"bank-buru-5-9-89-10","ayat":[{"lokasi":"89:10","kata":["وَفِرْعَوْنَ","ذِى","ٱلْأَوْتَادِ"]}],"petunjuk":"Ketuk asma' khamsah. Ada satu.","jawab":["89:10:2"],"umpan":{"89:10:1":"Artinya dan Fir'aun. Ini nama orang, bukan asma' khamsah.","89:10:2":"Benar, artinya yang mempunyai. Tandanya ya', jadi jar.","89:10:3":"Artinya pasak-pasak. Akhirnya kasrah, karena mudhaf ilaih."},"alasan":"Yang mempunyai apa? Pasak-pasak. Katanya digabung, jadi tandanya huruf.","arti":{"ayat":"89:10","teks":"dan kaum Firʻawn yang mempunyai pasak-pasak (tentara yang banyak),"},"rujukan":"I'rabul Qur'an, ad-Da'as 89:10"},
+        {"id":"bank-buru-5-9-55-12","ayat":[{"lokasi":"55:12","kata":["وَٱلْحَبُّ","ذُو","ٱلْعَصْفِ","وَٱلرَّيْحَانُ"]}],"petunjuk":"Ketuk asma' khamsah. Ada satu.","jawab":["55:12:2"],"umpan":{"55:12:1":"Artinya dan biji-bijian. Akhirnya dhammah, tanda asli.","55:12:2":"Benar, artinya yang mempunyai. Tandanya wawu, jadi rafa'.","55:12:3":"Artinya kulit. Akhirnya kasrah, karena mudhaf ilaih.","55:12:4":"Artinya dan bunga yang harum. Akhirnya dhammah, tanda asli."},"alasan":"Yang mempunyai apa? Kulit. Katanya digabung, jadi tandanya huruf.","arti":{"ayat":"55:12","teks":"Dan biji-bijian yang berkulit dan bunga-bunga yang harum baunya."},"rujukan":"I'rabul Qur'an, ad-Da'as 55:12"},
+        {"id":"bank-buru-5-9-12-61","ayat":[{"lokasi":"12:61","kata":["قَالُوا۟","سَنُرَٰوِدُ","عَنْهُ","أَبَاهُ","وَإِنَّا","لَفَـٰعِلُونَ"]}],"petunjuk":"Ketuk asma' khamsah. Ada satu.","jawab":["12:61:4"],"umpan":{"12:61:1":"Artinya mereka berkata. Itu fi'il dan pelakunya.","12:61:2":"Artinya kami akan membujuk. Itu fi'il mudhari'.","12:61:3":"Artinya tentang dia. Itu huruf jar dan kata ganti.","12:61:4":"Benar, artinya ayahnya. Tandanya alif, jadi nashab.","12:61:5":"Artinya dan sesungguhnya kami. Itu huruf dan kata ganti.","12:61:6":"Artinya benar-benar akan melakukannya. Tandanya wawu, tetapi ini jamak."},"alasan":"Siapa yang dibujuk? Ayahnya. Ia dikenai perbuatan, jadi nashab.","arti":{"ayat":"12:61","teks":"Mereka berkata, \"Kami akan membujuk ayahnya untuk membawanya (ke mari) dan sesungguhnya kami benar-benar akan melaksanakannya\"."},"rujukan":"I'rabul Qur'an, ad-Da'as 12:61"},
+        {"id":"bank-buru-5-9-70-3","ayat":[{"lokasi":"70:3","kata":["مِّنَ","ٱللَّهِ","ذِى","ٱلْمَعَارِجِ"]}],"petunjuk":"Ketuk asma' khamsah. Ada satu.","jawab":["70:3:3"],"umpan":{"70:3:1":"Artinya dari. Itu huruf jar.","70:3:2":"Ini nama Allah. Akhirnya kasrah, tanda asli.","70:3:3":"Benar, artinya yang mempunyai. Tandanya ya', jadi jar.","70:3:4":"Artinya tempat-tempat naik. Akhirnya kasrah, karena mudhaf ilaih."},"alasan":"Yang mempunyai apa? Tempat-tempat naik. Katanya digabung, jadi tandanya huruf.","arti":{"ayat":"70:3","teks":"(yang datang) dari Allah, Yang mempunyai tempat-tempat naik."},"rujukan":"I'rabul Qur'an, ad-Da'as 70:3"}
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-5-9-104-1-3","kata":{"lokasi":"104:1:3","teks":"هُمَزَةٍ","bagian":["هُمَزَ","ةٍ"],"tandai":[1]},"ayat":{"lokasi":"104:1","kata":["وَيْلٌ","لِّكُلِّ","هُمَزَةٍ","لُّمَزَةٍ"]},"pilihan":["kedudukan=mudhaf-ilaih","kedudukan=majrur","kedudukan=pelaku"],"jawab":0,"petunjuk":"Setiap apa?","alasan":"Setiap pengumpat, jadi {kata} mudhaf ilaih dari لِّكُلِّ. I'rabnya jar.","rujukan":"I'rabul Qur'an, ad-Da'as 104:1"},
+        {"id":"bank-kenapa-5-9-26-193-3","kata":{"lokasi":"26:193:3","teks":"ٱلرُّوحُ","bagian":["ٱلرُّو","حُ"],"tandai":[1]},"ayat":{"lokasi":"26:193","kata":["نَزَلَ","بِهِ","ٱلرُّوحُ","ٱلْأَمِينُ"]},"pilihan":["kedudukan=mudhaf-ilaih","kedudukan=pelaku","kedudukan=dikenai"],"jawab":1,"petunjuk":"Siapa yang turun?","alasan":"Yang turun Ar-Ruh, yaitu Jibril, jadi {kata} pelaku dari نَزَلَ. I'rabnya rafa'.","rujukan":"I'rabul Qur'an, ad-Da'as 26:193"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-tin-5-9","arti":"tin","pilihan":["tin","muttaqin","fitnah","antum"],"jawab":0},
+        {"id":"bank-arab-sijjil-5-9","arti":"tanah yang terbakar","pilihan":["jibal","sijjil","yasjudan","usjud"],"jawab":1},
+        {"id":"bank-arab-ihn-5-9","arti":"bulu","pilihan":["yurdhina","sahun","ihn","ilm"],"jawab":2},
+        {"id":"bank-arab-hatta-5-9","arti":"sampai","pilihan":["hatta","la","inna","qad"],"jawab":0},
+        {"id":"bank-arab-syafatayn-5-9","arti":"dua buah bibir","pilihan":["nastain","syafatayn","tamurin","firawn"],"jawab":1},
+        {"id":"bank-arab-sahun-5-9","arti":"orang-orang yang lalai","pilihan":["awwalin","amanu","sahun","yasjudan"],"jawab":2},
+        {"id":"bank-arab-muttaqin-5-9","arti":"orang-orang yang bertakwa","pilihan":["antum","muttaqin","amin","anamta"],"jawab":1},
+        {"id":"bank-arab-awwalin-5-9","arti":"orang-orang yang dahulu","pilihan":["amwal","awlad","awwalin","yaqulu"],"jawab":2},
+        {"id":"bank-arab-ab-5-9","arti":"ayah","pilihan":["rabbuna","rabb","ab","jibal"],"jawab":2},
+        {"id":"bank-arab-ab-5-9-2","arti":"bapak","pilihan":["ab","abudu","ayy","akh"],"jawab":0},
+        {"id":"bank-arab-akh-5-9","arti":"saudara","pilihan":["akhlada","ayy","akh","ab"],"jawab":2},
+        {"id":"bank-arab-dzu-5-9","arti":"yang mempunyai","pilihan":["wa","huwa","audzu","dzu"],"jawab":3},
+        {"id":"bank-arab-arsy-5-9","arti":"arasy","pilihan":["ashr","rafaa","syarr","arsy"],"jawab":3},
+        {"id":"bank-arab-quwwah-5-9","arti":"kekuatan","pilihan":["qawm","yaqulu","qiyamah","quwwah"],"jawab":3}
+      ]
+    }
+  ]
+}

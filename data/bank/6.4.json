@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "id": "6.4",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru fa'ilnya",
+      "syarat": ["isim=fail"],
+      "soal": [
+        {"id":"bank-buru-6-4-80-24","ayat":[{"lokasi":"80:24","kata":["فَلْيَنظُرِ","ٱلْإِنسَـٰنُ","إِلَىٰ","طَعَامِهِۦٓ"]}],"petunjuk":"Ketuk fa'ilnya. Ada satu.","jawab":["80:24:2"],"umpan":{"80:24:1":"Artinya maka hendaklah memperhatikan. Itu fi'ilnya.","80:24:2":"Benar, artinya manusia. Rafa', dan sesudah fi'il.","80:24:3":"Artinya kepada. Itu huruf jar.","80:24:4":"Artinya makanannya. Itu majrur karena huruf jar."},"alasan":"Siapa yang hendaknya memperhatikan? Manusia.","arti":{"ayat":"80:24","teks":"maka hendaklah manusia itu memperhatikan makanannya."},"rujukan":"I'rabul Qur'an, ad-Da'as 80:24"},
+        {"id":"bank-buru-6-4-70-10","ayat":[{"lokasi":"70:10","kata":["وَلَا","يَسْـَٔلُ","حَمِيمٌ","حَمِيمًا"]}],"petunjuk":"Ketuk fa'ilnya. Ada satu.","jawab":["70:10:3"],"umpan":{"70:10:1":"Artinya dan tidak. Itu huruf.","70:10:2":"Artinya bertanya. Itu fi'ilnya.","70:10:3":"Benar, artinya teman akrab. Rafa', dan sesudah fi'il.","70:10:4":"Artinya teman akrab juga, tetapi nashab. Ia yang ditanya."},"alasan":"Katanya sama. Yang rafa' bertanya, yang nashab ditanya.","arti":{"ayat":"70:10","teks":"Dan tidak ada seorang teman akrab pun menanyakan temannya."},"rujukan":"I'rabul Qur'an, ad-Da'as 70:10"},
+        {"id":"bank-buru-6-4-26-193","ayat":[{"lokasi":"26:193","kata":["نَزَلَ","بِهِ","ٱلرُّوحُ","ٱلْأَمِينُ"]}],"petunjuk":"Ketuk fa'ilnya. Ada satu.","jawab":["26:193:3"],"umpan":{"26:193:1":"Artinya turun. Itu fi'ilnya.","26:193:2":"Artinya dengannya. Itu huruf jar dan kata ganti.","26:193:3":"Benar, artinya Ruh, yaitu Jibril. Rafa', dan sesudah fi'il.","26:193:4":"Artinya yang tepercaya. Rafa' juga, tetapi ia na'atnya."},"alasan":"Siapa yang turun? Ar-Ruh. Di antara fi'il dan fa'ilnya boleh ada kata lain.","arti":{"ayat":"26:193","teks":"dia dibawa turun oleh Ar-Rūḥ Al-‘Amīn (Jibril),"},"rujukan":"I'rabul Qur'an, ad-Da'as 26:193"},
+        {"id":"bank-buru-6-4-54-33","ayat":[{"lokasi":"54:33","kata":["كَذَّبَتْ","قَوْمُ","لُوطٍۭ","بِٱلنُّذُرِ"]}],"petunjuk":"Ketuk fa'ilnya. Ada satu.","jawab":["54:33:2"],"umpan":{"54:33:1":"Artinya mendustakan. Itu fi'ilnya.","54:33:2":"Benar, artinya kaum. Rafa', dan sesudah fi'il.","54:33:3":"Ini nama Nabi Luth. Itu mudhaf ilaih.","54:33:4":"Artinya peringatan-peringatan. Ada huruf jar di depannya."},"alasan":"Siapa yang mendustakan? Kaum Luth. Yang jadi fa'il mudhafnya, yaitu kaum.","arti":{"ayat":"54:33","teks":"Kaum Lūṭ pun telah mendustakan ancaman-ancaman (nabinya)."},"rujukan":"I'rabul Qur'an, ad-Da'as 54:33"}
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-6-4-55-27-2","kata":{"lokasi":"55:27:2","teks":"وَجْهُ","bagian":["وَجْ","هُ"],"tandai":[1]},"ayat":{"lokasi":"55:27","kata":["وَيَبْقَىٰ","وَجْهُ","رَبِّكَ","ذُو","ٱلْجَلَـٰلِ","وَٱلْإِكْرَامِ"]},"pilihan":["kedudukan=fail","kedudukan=mubtada","kedudukan=khabar"],"jawab":0,"petunjuk":"Apa yang tetap kekal?","alasan":"وَيَبْقَىٰ berarti tetap kekal. Yang kekal {kata}, Wajah, jadi ia fa'ilnya.","rujukan":"I'rabul Qur'an, ad-Da'as 55:27"},
+        {"id":"bank-kenapa-6-4-37-171-3","kata":{"lokasi":"37:171:3","teks":"كَلِمَتُنَا","bagian":["كَلِمَ","تُ","نَا"],"tandai":[1]},"ayat":{"lokasi":"37:171","kata":["وَلَقَدْ","سَبَقَتْ","كَلِمَتُنَا","لِعِبَادِنَا","ٱلْمُرْسَلِينَ"]},"pilihan":["kedudukan=mubtada","kedudukan=fail","kedudukan=mudhaf-ilaih"],"jawab":1,"petunjuk":"Adakah fi'il sebelum kata ini?","alasan":"سَبَقَتْ berarti sudah lebih dulu tetap. Yang tetap {kata}, janji Kami, jadi ia fa'ilnya.","rujukan":"I'rabul Qur'an, ad-Da'as 37:171"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-ashhab-6-4","arti":"tentara","pilihan":["hathab","ab","shuhuf","ashhab"],"jawab":3},
+        {"id":"bank-arab-kayd-6-4","arti":"tipu daya","pilihan":["kayd","yukadzdzibu","dunya","majid"],"jawab":0},
+        {"id":"bank-arab-tadhlil-6-4","arti":"sia-sia","pilihan":["tadhlil","tilka","ulaika","bayt"],"jawab":0},
+        {"id":"bank-arab-arsala-6-4","arti":"mengirimkan","pilihan":["arsala","ard","qala","insan"],"jawab":0},
+        {"id":"bank-arab-ashf-6-4","arti":"daun-daun","pilihan":["mushirat","ilm","ashf","alim"],"jawab":2},
+        {"id":"bank-arab-akhirah-6-4","arti":"akhirat","pilihan":["hijarah","aliyah","akhirah","arsala"],"jawab":2},
+        {"id":"bank-arab-ghafur-6-4","arti":"Maha Pengampun","pilihan":["ghafur","shudur","farasy","khawf"],"jawab":0},
+        {"id":"bank-arab-wadud-6-4","arti":"Maha Pengasih","pilihan":["waddaa","yulad","wadud","ubudu"],"jawab":2},
+        {"id":"bank-arab-muhith-6-4","arti":"mengepung","pilihan":["muhith","muhammad","rahman","alhamd"],"jawab":0},
+        {"id":"bank-arab-majid-6-4","arti":"yang mulia","pilihan":["majid","yawm","wajada","muhammad"],"jawab":0},
+        {"id":"bank-arab-tanazzala-6-4","arti":"turun","pilihan":["fitnah","lisan","shalihat","tanazzala"],"jawab":3},
+        {"id":"bank-arab-malaikah-6-4","arti":"malaikat-malaikat","pilihan":["yalamu","malaikah","alamin","khalifah"],"jawab":1},
+        {"id":"bank-arab-alha-6-4","arti":"melalaikan","pilihan":["alha","amwal","awlad","allah"],"jawab":0},
+        {"id":"bank-arab-takatsur-6-4","arti":"bermegah-megahan","pilihan":["tamurin","kitab","takatsur","ard"],"jawab":2},
+        {"id":"bank-arab-bayyinah-6-4","arti":"bukti yang nyata","pilihan":["fitnah","jinnah","bayyinah","rabbuna"],"jawab":2}
+      ]
+    }
+  ]
+}

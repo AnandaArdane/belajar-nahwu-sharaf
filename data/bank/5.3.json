@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "id": "5.3",
+  "latihan": [
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-5-3-54-23-2","kata":{"lokasi":"54:23:2","teks":"ثَمُودُ","bagian":["ثَمُو","دُ"],"tandai":[1]},"ayat":{"lokasi":"54:23","kata":["كَذَّبَتْ","ثَمُودُ","بِٱلنُّذُرِ"]},"pilihan":["kedudukan=dikenai","kedudukan=pelaku","kedudukan=majrur"],"jawab":1,"petunjuk":"Siapa yang mendustakan?","alasan":"Yang mendustakan kaum Tsamud, jadi {kata} pelaku dari كَذَّبَتْ. I'rabnya rafa'.","rujukan":"I'rabul Qur'an, ad-Da'as 54:23"},
+        {"id":"bank-kenapa-5-3-111-2-4","kata":{"lokasi":"111:2:4","teks":"مَالُهُۥ","bagian":["مَا","لُ","هُۥ"],"tandai":[1]},"ayat":{"lokasi":"111:2","kata":["مَآ","أَغْنَىٰ","عَنْهُ","مَالُهُۥ","وَمَا","كَسَبَ"]},"pilihan":["kedudukan=majrur","kedudukan=dikenai","kedudukan=pelaku"],"jawab":2,"petunjuk":"Apa yang tidak berguna baginya?","alasan":"Yang tidak berguna adalah hartanya, jadi {kata} pelaku dari أَغْنَىٰ. I'rabnya rafa'.","rujukan":"I'rabul Qur'an, ad-Da'as 111:2"},
+        {"id":"bank-kenapa-5-3-104-2-3","kata":{"lokasi":"104:2:3","teks":"مَالًا","bagian":["مَا","لًا"],"tandai":[1]},"ayat":{"lokasi":"104:2","kata":["ٱلَّذِى","جَمَعَ","مَالًا","وَعَدَّدَهُۥ"]},"pilihan":["kedudukan=pelaku","kedudukan=dikenai","kedudukan=majrur"],"jawab":1,"petunjuk":"Apa yang dikumpulkan?","alasan":"Yang dikumpulkan harta, jadi {kata} dikenai perbuatan جَمَعَ. I'rabnya nashab.","rujukan":"I'rabul Qur'an, ad-Da'as 104:2"},
+        {"id":"bank-kenapa-5-3-89-17-5","kata":{"lokasi":"89:17:5","teks":"ٱلْيَتِيمَ","bagian":["ٱلْيَتِي","مَ"],"tandai":[1]},"ayat":{"lokasi":"89:17","kata":["كَلَّا ۖ","بَل","لَّا","تُكْرِمُونَ","ٱلْيَتِيمَ"]},"pilihan":["kedudukan=dikenai","kedudukan=majrur","kedudukan=pelaku"],"jawab":0,"petunjuk":"Siapa yang mestinya dimuliakan?","alasan":"Anak yatim yang mestinya dimuliakan, jadi {kata} dikenai perbuatan تُكْرِمُونَ. I'rabnya nashab.","rujukan":"I'rabul Qur'an, ad-Da'as 89:17"},
+        {"id":"bank-kenapa-5-3-86-6-3","kata":{"lokasi":"86:6:3","teks":"مَّآءٍ","bagian":["مَّآ","ءٍ"],"tandai":[1]},"ayat":{"lokasi":"86:6","kata":["خُلِقَ","مِن","مَّآءٍ","دَافِقٍ"]},"pilihan":["kedudukan=pelaku","kedudukan=majrur","kedudukan=dikenai"],"jawab":1,"petunjuk":"Lihat huruf tepat sebelum {kata}.","alasan":"Di depannya ada huruf jar مِن. Karena itu i'rab {kata} jar.","rujukan":"I'rabul Qur'an, ad-Da'as 86:6"},
+        {"id":"bank-kenapa-5-3-90-4-5","kata":{"lokasi":"90:4:5","teks":"كَبَدٍ","bagian":["كَبَ","دٍ"],"tandai":[1]},"ayat":{"lokasi":"90:4","kata":["لَقَدْ","خَلَقْنَا","ٱلْإِنسَـٰنَ","فِى","كَبَدٍ"]},"pilihan":["kedudukan=dikenai","kedudukan=majrur","kedudukan=pelaku"],"jawab":1,"petunjuk":"Lihat huruf tepat sebelum {kata}.","alasan":"Di depannya ada huruf jar فِى. Karena itu i'rab {kata} jar.","rujukan":"I'rabul Qur'an, ad-Da'as 90:4"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-kana-5-3","arti":"adalah","pilihan":["insan","kana","rabbuna","lisan"],"jawab":1},
+        {"id":"bank-arab-huda-5-3","arti":"petunjuk","pilihan":["huwa","huda","hum","din"],"jawab":1},
+        {"id":"bank-arab-ihdi-5-3","arti":"tunjukilah","pilihan":["wajada","din","hadza","ihdi"],"jawab":3},
+        {"id":"bank-arab-ghawa-5-3","arti":"keliru","pilihan":["ghawa","hiya","qawm","balagha"],"jawab":0},
+        {"id":"bank-arab-sama-5-3","arti":"langit","pilihan":["insan","sama","syams","lisan"],"jawab":1},
+        {"id":"bank-arab-alaq-5-3","arti":"segumpal darah","pilihan":["khalaqa","qala","alaq","alim"],"jawab":2},
+        {"id":"bank-arab-miskin-5-3","arti":"orang miskin","pilihan":["nastain","yasjudan","miskin","tamurin"],"jawab":2},
+        {"id":"bank-arab-qiyamah-5-3","arti":"kiamat","pilihan":["qiyamah","rahim","yalamu","quraysh"],"jawab":0},
+        {"id":"bank-arab-khusr-5-3","arti":"kerugian","pilihan":["rasul","nas","khusr","ism"],"jawab":2},
+        {"id":"bank-arab-ju-5-3","arti":"lapar","pilihan":["wajada","jaala","waddaa","ju"],"jawab":3},
+        {"id":"bank-arab-nimah-5-3","arti":"nikmat","pilihan":["alamin","ilm","nimah","fitnah"],"jawab":2}
+      ]
+    }
+  ]
+}

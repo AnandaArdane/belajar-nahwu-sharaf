@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "id": "6.9",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru khabar kana",
+      "syarat": ["isim=khabar-kana"],
+      "soal": [
+        {"id":"bank-buru-6-9-78-19","ayat":[{"lokasi":"78:19","kata":["وَفُتِحَتِ","ٱلسَّمَآءُ","فَكَانَتْ","أَبْوَٰبًا"]}],"petunjuk":"Ketuk khabar kana. Ada satu.","jawab":["78:19:4"],"umpan":{"78:19:1":"Artinya dan dibuka. Itu fi'il majhul.","78:19:2":"Artinya langit. Itu na'ibul fa'il dari kata dibuka.","78:19:3":"Artinya lalu menjadi. Itu kana, fi'ilnya.","78:19:4":"Benar, artinya pintu-pintu. Khabar kana, nashab."},"alasan":"Langit menjadi apa? Pintu-pintu. Isim kananya dhamir yang kembali ke langit.","arti":{"ayat":"78:19","teks":"dan dibukalah langit, maka terdapatlah beberapa pintu,"},"rujukan":"I'rabul Qur'an, ad-Da'as 78:19"},
+        {"id":"bank-buru-6-9-56-6","ayat":[{"lokasi":"56:6","kata":["فَكَانَتْ","هَبَآءً","مُّنۢبَثًّا"]}],"petunjuk":"Ketuk khabar kana. Ada satu.","jawab":["56:6:2"],"umpan":{"56:6:1":"Artinya lalu menjadi. Itu kana, fi'ilnya.","56:6:2":"Benar, artinya debu. Khabar kana, nashab.","56:6:3":"Artinya yang beterbangan. Nashab juga, tetapi ia na'atnya debu."},"alasan":"Gunung-gunung di ayat sebelumnya menjadi apa? Debu.","arti":{"ayat":"56:6","teks":"maka jadilah ia debu yang beterbangan,"},"rujukan":"I'rabul Qur'an, ad-Da'as 56:6"},
+        {"id":"bank-buru-6-9-84-15","ayat":[{"lokasi":"84:15","kata":["بَلَىٰٓ","إِنَّ","رَبَّهُۥ","كَانَ","بِهِۦ","بَصِيرًا"]}],"petunjuk":"Ketuk khabar kana. Ada satu.","jawab":["84:15:6"],"umpan":{"84:15:1":"Artinya benar. Itu huruf jawaban.","84:15:2":"Artinya sesungguhnya. Itu huruf.","84:15:3":"Artinya Tuhannya. Nashab, tetapi letaknya sebelum kana.","84:15:4":"Artinya adalah. Itu kana, fi'ilnya.","84:15:5":"Artinya kepadanya. Itu huruf jar dan kata ganti.","84:15:6":"Benar, artinya Maha Melihat. Khabar kana, nashab."},"alasan":"Isim kananya dhamir yang kembali ke Tuhannya. Khabarnya di ujung ayat.","arti":{"ayat":"84:15","teks":"(Bukan demikian), yang benar, sesungguhnya Tuhan-nya selalu melihatnya."},"rujukan":"I'rabul Qur'an, ad-Da'as 84:15"},
+        {"id":"bank-buru-6-9-4-29-19-23","ayat":[{"lokasi":"4:29:19-23","kata":["إِنَّ","ٱللَّهَ","كَانَ","بِكُمْ","رَحِيمًا"]}],"petunjuk":"Ketuk khabar kana. Ada satu.","jawab":["4:29:23"],"umpan":{"4:29:19":"Artinya sesungguhnya. Itu huruf.","4:29:20":"Ini nama Allah. Nashab, tetapi letaknya sebelum kana.","4:29:21":"Artinya adalah. Itu kana, fi'ilnya.","4:29:22":"Artinya kepada kalian. Itu huruf jar dan kata ganti.","4:29:23":"Benar, artinya Maha Penyayang. Khabar kana, nashab."},"alasan":"Isim kananya dhamir yang kembali ke Allah. Khabarnya di ujung kalimat.","rujukan":"I'rabul Qur'an, ad-Da'as 4:29"}
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-6-9-101-4-3","kata":{"lokasi":"101:4:3","teks":"ٱلنَّاسُ","bagian":["ٱلنَّا","سُ"],"tandai":[1]},"ayat":{"lokasi":"101:4","kata":["يَوْمَ","يَكُونُ","ٱلنَّاسُ","كَٱلْفَرَاشِ","ٱلْمَبْثُوثِ"]},"pilihan":["kedudukan=khabar-kana","kedudukan=fail","kedudukan=isim-kana"],"jawab":2,"petunjuk":"Siapa yang menjadi seperti kupu-kupu?","alasan":"يَكُونُ termasuk kana. Yang dibicarakan manusia, jadi {kata} isim kana. I'rabnya rafa'.","rujukan":"I'rabul Qur'an, ad-Da'as 101:4"},
+        {"id":"bank-kenapa-6-9-78-17-5","kata":{"lokasi":"78:17:5","teks":"مِيقَـٰتًا","bagian":["مِيقَـٰ","تًا"],"tandai":[1]},"ayat":{"lokasi":"78:17","kata":["إِنَّ","يَوْمَ","ٱلْفَصْلِ","كَانَ","مِيقَـٰتًا"]},"pilihan":["kedudukan=khabar-kana","kedudukan=isim-kana","kedudukan=maful-bih"],"jawab":0,"petunjuk":"Hari keputusan itu adalah apa?","alasan":"كَانَ membuat beritanya nashab. Beritanya waktu yang ditetapkan, jadi {kata} khabar kana.","rujukan":"I'rabul Qur'an, ad-Da'as 78:17"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-jamaa-6-9","arti":"mengumpulkan","pilihan":["jamaa","yalamu","azhim","athama"],"jawab":0},
+        {"id":"bank-arab-addada-6-9","arti":"menghitung-hitung","pilihan":["ubudu","addada","ilm","wajada"],"jawab":1},
+        {"id":"bank-arab-yaduu-6-9","arti":"menghardik","pilihan":["yaduu","kayd","jid","addada"],"jawab":0},
+        {"id":"bank-arab-yamnau-6-9","arti":"enggan","pilihan":["anamta","yurdhina","miskin","yamnau"],"jawab":3},
+        {"id":"bank-arab-maun-6-9","arti":"barang berguna","pilihan":["antum","maun","amin","ubudu"],"jawab":1},
+        {"id":"bank-arab-khuliqa-6-9","arti":"diciptakan","pilihan":["khuliqa","qala","qul","dakhala"],"jawab":0},
+        {"id":"bank-arab-rufiat-6-9","arti":"ditinggikan","pilihan":["rufiat","butsirat","fitnah","faala"],"jawab":0},
+        {"id":"bank-arab-nushibat-6-9","arti":"ditegakkan","pilihan":["nushibat","shalihat","kutub","anta"],"jawab":0},
+        {"id":"bank-arab-suthihat-6-9","arti":"dihamparkan","pilihan":["hasada","hathab","suthihat","ahsan"],"jawab":2},
+        {"id":"bank-arab-zulzilat-6-9","arti":"diguncangkan","pilihan":["tsaqulat","zulzilat","allati","zhulumat"],"jawab":1},
+        {"id":"bank-arab-abwab-6-9","arti":"pintu","pilihan":["tawwab","ubudu","abwab","isyrabu"],"jawab":2},
+        {"id":"bank-arab-sarab-6-9","arti":"fatamorgana","pilihan":["rabbuna","arsala","isyrabu","sarab"],"jawab":3},
+        {"id":"bank-arab-kufuw-6-9","arti":"setara","pilihan":["khawf","kayfa","kufuw","kafirun"],"jawab":2},
+        {"id":"bank-arab-ahad-6-9","arti":"seorang pun","pilihan":["zada","hasada","ahad","awlad"],"jawab":2},
+        {"id":"bank-arab-ahad-6-9-2","arti":"Maha Esa","pilihan":["muhammad","alhamd","ahad","abudu"],"jawab":2},
+        {"id":"bank-arab-tawwab-6-9","arti":"Maha Penerima tobat","pilihan":["tawwab","abwab","ubudu","isyrabu"],"jawab":0}
+      ]
+    }
+  ]
+}

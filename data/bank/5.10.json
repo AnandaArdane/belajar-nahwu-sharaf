@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "id": "5.10",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru isim ghairu munsharif",
+      "syarat": ["isim=ghairu-munsharif"],
+      "soal": [
+        {"id":"bank-buru-5-10-79-17","ayat":[{"lokasi":"79:17","kata":["ٱذْهَبْ","إِلَىٰ","فِرْعَوْنَ","إِنَّهُۥ","طَغَىٰ"]}],"petunjuk":"Ketuk isim ghairu munsharif. Ada satu.","jawab":["79:17:3"],"umpan":{"79:17:1":"Artinya pergilah. Itu fi'il amr.","79:17:2":"Artinya kepada. Itu huruf jar.","79:17:3":"Benar, ini nama orang. Jar, tetapi tandanya fathah.","79:17:4":"Artinya sesungguhnya dia. Itu huruf dan kata ganti.","79:17:5":"Artinya melampaui batas. Itu fi'il madhi."},"alasan":"Huruf إِلَىٰ membuat isim sesudahnya jar. Karena ghairu munsharif, tandanya fathah.","arti":{"ayat":"79:17","teks":"\"Pergilah kamu kepada Firʻawn , sesungguhnya dia telah melampaui batas,"},"rujukan":"I'rabul Qur'an, ad-Da'as 79:17"},
+        {"id":"bank-buru-5-10-37-109","ayat":[{"lokasi":"37:109","kata":["سَلَـٰمٌ","عَلَىٰٓ","إِبْرَٰهِيمَ"]}],"petunjuk":"Ketuk isim ghairu munsharif. Ada satu.","jawab":["37:109:3"],"umpan":{"37:109:1":"Artinya kesejahteraan. Ada tanwinnya, jadi bukan ghairu munsharif.","37:109:2":"Artinya atas. Itu huruf jar.","37:109:3":"Benar, ini nama Nabi Ibrahim. Jar, tetapi tandanya fathah."},"alasan":"Huruf عَلَىٰٓ membuat isim sesudahnya jar. Karena ghairu munsharif, tandanya fathah.","arti":{"ayat":"37:109","teks":"(yaitu), \"Kesejahteraan dilimpahkan atas Ibrāhīm\"."},"rujukan":"I'rabul Qur'an, ad-Da'as 37:109"},
+        {"id":"bank-buru-5-10-37-139","ayat":[{"lokasi":"37:139","kata":["وَإِنَّ","يُونُسَ","لَمِنَ","ٱلْمُرْسَلِينَ"]}],"petunjuk":"Ketuk isim ghairu munsharif. Ada satu.","jawab":["37:139:2"],"umpan":{"37:139:1":"Artinya dan sesungguhnya. Itu huruf.","37:139:2":"Benar, ini nama Nabi Yunus. Nashab, dan tidak pernah bertanwin.","37:139:3":"Artinya benar-benar termasuk. Itu huruf jar yang didahului huruf lam.","37:139:4":"Artinya para rasul. Ini jamak yang tandanya ya'."},"alasan":"Banyak nama nabi yang ghairu munsharif. Akhirnya tidak pernah bertanwin.","arti":{"ayat":"37:139","teks":"Sesungguhnya Yūnus benar-benar salah seorang rasul,"},"rujukan":"I'rabul Qur'an, ad-Da'as 37:139"},
+        {"id":"bank-buru-5-10-78-21","ayat":[{"lokasi":"78:21","kata":["إِنَّ","جَهَنَّمَ","كَانَتْ","مِرْصَادًا"]}],"petunjuk":"Ketuk isim ghairu munsharif. Ada satu.","jawab":["78:21:2"],"umpan":{"78:21:1":"Artinya sesungguhnya. Itu huruf.","78:21:2":"Benar, ini nama neraka. Nashab, dan tidak pernah bertanwin.","78:21:3":"Artinya adalah. Itu fi'il madhi.","78:21:4":"Artinya tempat mengintai. Ada tanwinnya, jadi bukan ghairu munsharif."},"alasan":"Dua-duanya nashab. Yang satu bertanwin, yang satu tidak pernah bertanwin.","arti":{"ayat":"78:21","teks":"Sesungguhnya neraka Jahanam itu (padanya) ada tempat pengintai,"},"rujukan":"I'rabul Qur'an, ad-Da'as 78:21"}
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-5-10-54-33-2","kata":{"lokasi":"54:33:2","teks":"قَوْمُ","bagian":["قَوْ","مُ"],"tandai":[1]},"ayat":{"lokasi":"54:33","kata":["كَذَّبَتْ","قَوْمُ","لُوطٍۭ","بِٱلنُّذُرِ"]},"pilihan":["kedudukan=dikenai","kedudukan=pelaku","kedudukan=mudhaf-ilaih"],"jawab":1,"petunjuk":"Siapa yang mendustakan?","alasan":"Yang mendustakan kaum Luth, jadi {kata} pelaku dari كَذَّبَتْ. I'rabnya rafa'.","rujukan":"I'rabul Qur'an, ad-Da'as 54:33"},
+        {"id":"bank-kenapa-5-10-99-7-4","kata":{"lokasi":"99:7:4","teks":"ذَرَّةٍ","bagian":["ذَرَّ","ةٍ"],"tandai":[1]},"ayat":{"lokasi":"99:7","kata":["فَمَن","يَعْمَلْ","مِثْقَالَ","ذَرَّةٍ","خَيْرًا","يَرَهُۥ"]},"pilihan":["kedudukan=dikenai","kedudukan=majrur","kedudukan=mudhaf-ilaih"],"jawab":2,"petunjuk":"Seberat apa?","alasan":"Seberat zarah, jadi {kata} mudhaf ilaih dari مِثْقَالَ. I'rabnya jar.","rujukan":"I'rabul Qur'an, ad-Da'as 99:7"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-laylah-5-10","arti":"malam","pilihan":["laylah","yulad","alladzina","qiyamah"],"jawab":0},
+        {"id":"bank-arab-qadr-5-10","arti":"kemuliaan","pilihan":["wajada","ard","khalaqa","qadr"],"jawab":3},
+        {"id":"bank-arab-syahr-5-10","arti":"bulan","pilihan":["syahr","allah","ard","rabbuka"],"jawab":0},
+        {"id":"bank-arab-uqad-5-10","arti":"buhul-buhul","pilihan":["qadr","abudu","uqad","nabudu"],"jawab":2},
+        {"id":"bank-arab-mushirat-5-10","arti":"awan","pilihan":["ilm","mushirat","rahim","rahman"],"jawab":1},
+        {"id":"bank-arab-ayat-5-10","arti":"ayat-ayat","pilihan":["iyyaka","bayt","amin","ayat"],"jawab":3},
+        {"id":"bank-arab-zhulumat-5-10","arti":"kegelapan","pilihan":["alhamd","zhulumat","yalamu","alim"],"jawab":1},
+        {"id":"bank-arab-jahannam-5-10","arti":"Jahanam","pilihan":["jahannam","man","rahman","jinnah"],"jawab":0},
+        {"id":"bank-arab-dhayf-5-10","arti":"tamu-tamu","pilihan":["shayf","dhayf","kayfa","khalifah"],"jawab":1},
+        {"id":"bank-arab-shuhuf-5-10","arti":"kitab-kitab","pilihan":["shayf","shuhuf","fath","shalihat"],"jawab":1},
+        {"id":"bank-arab-shuhuf-5-10-2","arti":"lembaran-lembaran","pilihan":["aflaha","misbah","nahnu","shuhuf"],"jawab":3},
+        {"id":"bank-arab-ahsan-5-10","arti":"yang lebih baik","pilihan":["nas","insan","lisan","ahsan"],"jawab":3},
+        {"id":"bank-arab-masajid-5-10","arti":"masjid-masjid","pilihan":["masjid","usjud","ism","masajid"],"jawab":3}
+      ]
+    }
+  ]
+}

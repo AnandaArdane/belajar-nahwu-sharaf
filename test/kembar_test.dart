@@ -16,6 +16,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'muat_huruf.dart';
 import 'tanda_uji.dart';
+import 'uji_bank.dart';
 
 // Isi papan Kembar di desain.
 const _desain = 'test/data/latihan/kembar-desain.json';
@@ -143,33 +144,37 @@ void main() {
   });
 
   // Teks yang tidak muat akan melempar galat dan menggagalkan tes.
-  testWidgets('semua contoh bisa diselesaikan di layar kecil', (tester) async {
-    final latihan = await baca(tester, _berkas(_contoh));
-    final List soal = _berkas(_contoh)['latihan'][0]['soal'];
-    for (final skala in [1.0, 1.5, 2.0]) {
-      var selesai = false;
-      await pasang(
-        tester,
-        latihan,
-        ukuran: const Size(320, 568),
-        skala: skala,
-        selesai: (_) => selesai = true,
-      );
-      for (final Json s in soal) {
-        await ketuk(tester, s['pilihan'][s['jawab']]['teks']);
-        expect(find.text('Benar'), findsOneWidget);
-        // Jawabannya tetap terlihat di atas panel hasilnya.
-        final kata = find.text(s['pilihan'][s['jawab']]['teks']).first;
-        expect(
-          tester.getRect(kata).bottom,
-          lessThanOrEqualTo(tester.getRect(find.byType(PanelHasil)).top),
+  testWidgets('contoh dan bank bisa diselesaikan di layar kecil', (
+    tester,
+  ) async {
+    for (final berkas in denganLatihan('kembar', _contoh)) {
+      final latihan = await baca(tester, berkas);
+      final List soal = berkas['latihan'][0]['soal'];
+      for (final skala in [1.0, 1.5, 2.0]) {
+        var selesai = false;
+        await pasang(
+          tester,
+          latihan,
+          ukuran: const Size(320, 568),
+          skala: skala,
+          selesai: (_) => selesai = true,
         );
-        final tombol = find.byType(Tombol);
-        expect(tester.getRect(tombol).bottom, lessThanOrEqualTo(548));
-        await tester.tap(tombol);
-        await tester.pumpAndSettle();
+        for (final Json s in soal) {
+          await ketuk(tester, s['pilihan'][s['jawab']]['teks']);
+          expect(find.text('Benar'), findsOneWidget);
+          // Jawabannya tetap terlihat di atas panel hasilnya.
+          final kata = find.text(s['pilihan'][s['jawab']]['teks']).first;
+          expect(
+            tester.getRect(kata).bottom,
+            lessThanOrEqualTo(tester.getRect(find.byType(PanelHasil)).top),
+          );
+          final tombol = find.byType(Tombol);
+          expect(tester.getRect(tombol).bottom, lessThanOrEqualTo(548));
+          await tester.tap(tombol);
+          await tester.pumpAndSettle();
+        }
+        expect(selesai, isTrue);
       }
-      expect(selesai, isTrue);
     }
   });
 

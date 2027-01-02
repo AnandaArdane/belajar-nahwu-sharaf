@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "id": "6.6",
+  "latihan": [
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-6-6-102-2-3","kata":{"lokasi":"102:2:3","teks":"ٱلْمَقَابِرَ","bagian":["ٱلْمَقَابِ","رَ"],"tandai":[1]},"ayat":{"lokasi":"102:2","kata":["حَتَّىٰ","زُرْتُمُ","ٱلْمَقَابِرَ"]},"pilihan":["kedudukan=maful-bih","kedudukan=fail","kedudukan=mudhaf-ilaih"],"jawab":0,"petunjuk":"Apa yang dikunjungi?","alasan":"زُرْتُمُ berarti kalian mengunjungi. Yang dikunjungi kuburan, jadi {kata} maf'ul bih.","rujukan":"I'rabul Qur'an, ad-Da'as 102:2"},
+        {"id":"bank-kenapa-6-6-92-3-3","kata":{"lokasi":"92:3:3","teks":"ٱلذَّكَرَ","bagian":["ٱلذَّكَ","رَ"],"tandai":[1]},"ayat":{"lokasi":"92:3","kata":["وَمَا","خَلَقَ","ٱلذَّكَرَ","وَٱلْأُنثَىٰٓ"]},"pilihan":["kedudukan=maful-bih","kedudukan=fail","kedudukan=mubtada"],"jawab":0,"petunjuk":"Laki-laki menciptakan, atau diciptakan?","alasan":"خَلَقَ berarti menciptakan. Laki-laki yang diciptakan, jadi {kata} maf'ul bih.","rujukan":"I'rabul Qur'an, ad-Da'as 92:3"},
+        {"id":"bank-kenapa-6-6-73-16-3","kata":{"lokasi":"73:16:3","teks":"ٱلرَّسُولَ","bagian":["ٱلرَّسُو","لَ"],"tandai":[1]},"ayat":{"lokasi":"73:16","kata":["فَعَصَىٰ","فِرْعَوْنُ","ٱلرَّسُولَ","فَأَخَذْنَـٰهُ","أَخْذًا","وَبِيلًا"]},"pilihan":["kedudukan=majrur","kedudukan=maful-bih","kedudukan=fail"],"jawab":1,"petunjuk":"Siapa yang didurhakai?","alasan":"فَعَصَىٰ berarti maka mendurhakai. Yang didurhakai rasul itu, jadi {kata} maf'ul bih.","rujukan":"I'rabul Qur'an, ad-Da'as 73:16"},
+        {"id":"bank-kenapa-6-6-73-16-2","kata":{"lokasi":"73:16:2","teks":"فِرْعَوْنُ","bagian":["فِرْعَوْ","نُ"],"tandai":[1]},"ayat":{"lokasi":"73:16","kata":["فَعَصَىٰ","فِرْعَوْنُ","ٱلرَّسُولَ","فَأَخَذْنَـٰهُ","أَخْذًا","وَبِيلًا"]},"pilihan":["kedudukan=fail","kedudukan=maful-bih","kedudukan=mubtada"],"jawab":0,"petunjuk":"Siapa yang mendurhakai rasul?","alasan":"فَعَصَىٰ berarti maka mendurhakai. {kata}, Fir'aun, rafa', jadi ia fa'ilnya.","rujukan":"I'rabul Qur'an, ad-Da'as 73:16"},
+        {"id":"bank-kenapa-6-6-105-2-3","kata":{"lokasi":"105:2:3","teks":"كَيْدَهُمْ","bagian":["كَيْ","دَ","هُمْ"],"tandai":[1]},"ayat":{"lokasi":"105:2","kata":["أَلَمْ","يَجْعَلْ","كَيْدَهُمْ","فِى","تَضْلِيلٍ"]},"pilihan":["kedudukan=maful-bih","kedudukan=khabar","kedudukan=fail"],"jawab":0,"petunjuk":"Apa yang dijadikan sia-sia?","alasan":"يَجْعَلْ berarti menjadikan. Yang dijadikan sia-sia tipu daya mereka, jadi {kata} maf'ul bih.","rujukan":"I'rabul Qur'an, ad-Da'as 105:2"},
+        {"id":"bank-kenapa-6-6-78-14-4","kata":{"lokasi":"78:14:4","teks":"مَآءً","bagian":["مَآ","ءً"],"tandai":[1]},"ayat":{"lokasi":"78:14","kata":["وَأَنزَلْنَا","مِنَ","ٱلْمُعْصِرَٰتِ","مَآءً","ثَجَّاجًا"]},"pilihan":["kedudukan=mudhaf-ilaih","kedudukan=maful-bih","kedudukan=fail"],"jawab":1,"petunjuk":"Apa yang diturunkan?","alasan":"وَأَنزَلْنَا berarti dan Kami turunkan. Yang diturunkan air, jadi {kata} maf'ul bih.","rujukan":"I'rabul Qur'an, ad-Da'as 78:14"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-akhirah-6-6","arti":"akhirat","pilihan":["akhirah","akhraja","amwal","awlad"],"jawab":0},
+        {"id":"bank-arab-ghafur-6-6","arti":"Maha Pengampun","pilihan":["rafaa","ghawa","ghafur","ghayr"],"jawab":2},
+        {"id":"bank-arab-wadud-6-6","arti":"Maha Pengasih","pilihan":["wadud","tabudun","yadkhulun","amwal"],"jawab":0},
+        {"id":"bank-arab-muhith-6-6","arti":"mengepung","pilihan":["yalamu","amin","muhith","azhim"],"jawab":2},
+        {"id":"bank-arab-majid-6-6","arti":"yang mulia","pilihan":["rahim","alhamd","majid","yalamu"],"jawab":2},
+        {"id":"bank-arab-tanazzala-6-6","arti":"turun","pilihan":["anta","tanazzala","antum","tilka"],"jawab":1},
+        {"id":"bank-arab-malaikah-6-6","arti":"malaikat-malaikat","pilihan":["ulaika","malik","miskin","malaikah"],"jawab":3},
+        {"id":"bank-arab-alha-6-6","arti":"melalaikan","pilihan":["qala","lisan","alha","jibal"],"jawab":2},
+        {"id":"bank-arab-takatsur-6-6","arti":"bermegah-megahan","pilihan":["takatsur","rabbuka","rabbuna","nar"],"jawab":0},
+        {"id":"bank-arab-bayyinah-6-6","arti":"bukti yang nyata","pilihan":["bayyinah","ayn","jannah","din"],"jawab":0},
+        {"id":"bank-arab-nasyrah-6-6","arti":"melapangkan","pilihan":["nasyrah","rahman","rahim","rabbuna"],"jawab":0},
+        {"id":"bank-arab-wizr-6-6","arti":"beban","pilihan":["rasul","shudur","ghafur","wizr"],"jawab":3},
+        {"id":"bank-arab-anqadha-6-6","arti":"memberatkan","pilihan":["anqadha","dhallin","nas","ard"],"jawab":0},
+        {"id":"bank-arab-zhahr-6-6","arti":"punggung","pilihan":["syahr","zhahr","allah","ard"],"jawab":1},
+        {"id":"bank-arab-maqabir-6-6","arti":"kubur","pilihan":["rabbuna","misbah","maqabir","iqra"],"jawab":2}
+      ]
+    }
+  ]
+}

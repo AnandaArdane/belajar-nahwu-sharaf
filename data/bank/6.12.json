@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "id": "6.12",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru ma'thuf",
+      "syarat": ["isim=mathuf"],
+      "soal": [
+        {"id":"bank-buru-6-12-114-6","ayat":[{"lokasi":"114:6","kata":["مِنَ","ٱلْجِنَّةِ","وَٱلنَّاسِ"]}],"petunjuk":"Ketuk ma'thufnya. Ada satu.","jawab":["114:6:3"],"umpan":{"114:6:1":"Artinya dari. Itu huruf jar.","114:6:2":"Artinya jin. Itu yang diikuti, jar karena huruf jar.","114:6:3":"Benar, artinya dan manusia. Jar, ikut kata jin."},"alasan":"Jin dan manusia digabung dengan wawu, jadi i'rabnya sama-sama jar.","arti":{"ayat":"114:6","teks":"dari (golongan) jin dan manusia\"."},"rujukan":"I'rabul Qur'an, ad-Da'as 114:6"},
+        {"id":"bank-buru-6-12-86-7","ayat":[{"lokasi":"86:7","kata":["يَخْرُجُ","مِنۢ","بَيْنِ","ٱلصُّلْبِ","وَٱلتَّرَآئِبِ"]}],"petunjuk":"Ketuk ma'thufnya. Ada satu.","jawab":["86:7:5"],"umpan":{"86:7:1":"Artinya keluar. Itu fi'il.","86:7:2":"Artinya dari. Itu huruf jar.","86:7:3":"Artinya antara. Itu majrur karena huruf jar.","86:7:4":"Artinya tulang sulbi. Itu yang diikuti, mudhaf ilaih.","86:7:5":"Benar, artinya dan tulang dada. Jar, ikut tulang sulbi."},"alasan":"Dua tulang itu digabung dengan wawu, jadi i'rabnya sama-sama jar.","arti":{"ayat":"86:7","teks":"yang keluar dari antara tulang sulbi laki-laki dan tulang dada."},"rujukan":"I'rabul Qur'an, ad-Da'as 86:7"},
+        {"id":"bank-buru-6-12-78-25","ayat":[{"lokasi":"78:25","kata":["إِلَّا","حَمِيمًا","وَغَسَّاقًا"]}],"petunjuk":"Ketuk ma'thufnya. Ada satu.","jawab":["78:25:3"],"umpan":{"78:25:1":"Artinya kecuali. Itu huruf.","78:25:2":"Artinya air mendidih. Itu yang diikuti, nashab.","78:25:3":"Benar, artinya dan nanah. Nashab, ikut air mendidih."},"alasan":"Dua-duanya digabung dengan wawu, jadi i'rabnya sama-sama nashab.","arti":{"ayat":"78:25","teks":"selain air yang mendidih dan nanah,"},"rujukan":"I'rabul Qur'an, ad-Da'as 78:25"},
+        {"id":"bank-buru-6-12-79-31","ayat":[{"lokasi":"79:31","kata":["أَخْرَجَ","مِنْهَا","مَآءَهَا","وَمَرْعَىٰهَا"]}],"petunjuk":"Ketuk ma'thufnya. Ada satu.","jawab":["79:31:4"],"umpan":{"79:31:1":"Artinya mengeluarkan. Itu fi'il.","79:31:2":"Artinya darinya. Itu huruf jar dan kata ganti.","79:31:3":"Artinya airnya. Itu yang diikuti, maf'ul bih.","79:31:4":"Benar, artinya dan tumbuh-tumbuhannya. Nashab, fathahnya tersembunyi."},"alasan":"Apa yang dikeluarkan dari bumi? Airnya dan tumbuh-tumbuhannya.","arti":{"ayat":"79:31","teks":"Ia memancarkan daripadanya mata airnya, dan (menumbuhkan) tumbuh-tumbuhannya."},"rujukan":"I'rabul Qur'an, ad-Da'as 79:31"}
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-6-12-84-13-5","kata":{"lokasi":"84:13:5","teks":"مَسْرُورًا","bagian":["مَسْرُو","رًا"],"tandai":[1]},"ayat":{"lokasi":"84:13","kata":["إِنَّهُۥ","كَانَ","فِىٓ","أَهْلِهِۦ","مَسْرُورًا"]},"pilihan":["kedudukan=isim-kana","kedudukan=maful-bih","kedudukan=khabar-kana"],"jawab":2,"petunjuk":"Dulu dia bagaimana?","alasan":"كَانَ membuat beritanya nashab. Beritanya bergembira, jadi {kata} khabar kana.","rujukan":"I'rabul Qur'an, ad-Da'as 84:13"},
+        {"id":"bank-kenapa-6-12-74-38-1","kata":{"lokasi":"74:38:1","teks":"كُلُّ","bagian":["كُ","لُّ"],"tandai":[1]},"ayat":{"lokasi":"74:38","kata":["كُلُّ","نَفْسٍۭ","بِمَا","كَسَبَتْ","رَهِينَةٌ"]},"pilihan":["kedudukan=khabar","kedudukan=mubtada","kedudukan=fail"],"jawab":1,"petunjuk":"Siapa yang dibicarakan di ayat ini?","alasan":"Yang dibicarakan setiap jiwa, dan beritanya رَهِينَةٌ, tergadai. Jadi {kata} mubtada.","rujukan":"I'rabul Qur'an, ad-Da'as 74:38"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-kutiba-6-12","arti":"diwajibkan","pilihan":["kutiba","tabbat","yukadzdzibu","nushibat"],"jawab":0},
+        {"id":"bank-arab-shiyam-6-12","arti":"berpuasa","pilihan":["yalamu","antum","shiyam","iyyaka"],"jawab":2},
+        {"id":"bank-arab-butsirat-6-12","arti":"dibongkar","pilihan":["rabbuka","butsirat","firawn","rabbuna"],"jawab":1},
+        {"id":"bank-arab-futihat-6-12","arti":"dibuka","pilihan":["rufiat","suthihat","syafatayn","futihat"],"jawab":3},
+        {"id":"bank-arab-suyyirat-6-12","arti":"dijalankan","pilihan":["nastain","suyyirat","yasalu","tamurin"],"jawab":1},
+        {"id":"bank-arab-yusr-6-12","arti":"kemudahan","pilihan":["yusr","khusr","thayr","khayr"],"jawab":0},
+        {"id":"bank-arab-usr-6-12","arti":"kesulitan","pilihan":["arsy","yusr","rasul","usr"],"jawab":3},
+        {"id":"bank-arab-abrar-6-12","arti":"orang-orang berbakti","pilihan":["sarab","abtar","abrar","ard"],"jawab":2},
+        {"id":"bank-arab-fujjar-6-12","arti":"orang-orang yang durhaka","pilihan":["hijarah","afwaj","fujjar","ard"],"jawab":2},
+        {"id":"bank-arab-abtar-6-12","arti":"yang terputus","pilihan":["subat","abtar","nabat","isyrabu"],"jawab":1},
+        {"id":"bank-arab-ruh-6-12","arti":"malaikat Jibril","pilihan":["wizr","ruh","rahim","rahman"],"jawab":1},
+        {"id":"bank-arab-zaytun-6-12","arti":"zaitun","pilihan":["tin","syafatayn","muttaqin","zaytun"],"jawab":3},
+        {"id":"bank-arab-maghrib-6-12","arti":"barat","pilihan":["maghdhub","maqabir","maghrib","rahim"],"jawab":2},
+        {"id":"bank-arab-nabat-6-12","arti":"tumbuh-tumbuhan","pilihan":["rabbuna","anta","nabat","antum"],"jawab":2},
+        {"id":"bank-arab-fajr-6-12","arti":"fajar","pilihan":["fujjar","rajul","fajr","rafaa"],"jawab":2}
+      ]
+    }
+  ]
+}

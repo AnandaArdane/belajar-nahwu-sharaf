@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "id": "5.12",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru na'atnya",
+      "syarat": ["isim=naat"],
+      "soal": [
+        {"id":"bank-buru-5-12-86-6","ayat":[{"lokasi":"86:6","kata":["خُلِقَ","مِن","مَّآءٍ","دَافِقٍ"]}],"petunjuk":"Ketuk na'atnya. Ada satu.","jawab":["86:6:4"],"umpan":{"86:6:1":"Artinya dia diciptakan. Itu fi'il madhi.","86:6:2":"Artinya dari. Itu huruf jar.","86:6:3":"Artinya air. Itu man'utnya, yang disifati.","86:6:4":"Benar, artinya yang terpancar. Jar, ikut kata air."},"alasan":"Air yang bagaimana? Yang terpancar. Dua-duanya jar dan nakirah.","arti":{"ayat":"86:6","teks":"Dia diciptakan dari air yang terpancar,"},"rujukan":"I'rabul Qur'an, ad-Da'as 86:6"},
+        {"id":"bank-buru-5-12-85-22","ayat":[{"lokasi":"85:22","kata":["فِى","لَوْحٍ","مَّحْفُوظٍۭ"]}],"petunjuk":"Ketuk na'atnya. Ada satu.","jawab":["85:22:3"],"umpan":{"85:22:1":"Artinya di dalam. Itu huruf jar.","85:22:2":"Artinya lembaran. Itu man'utnya, yang disifati.","85:22:3":"Benar, artinya yang terjaga. Jar, ikut kata lembaran."},"alasan":"Lembaran yang bagaimana? Yang terjaga. Dua-duanya jar dan nakirah.","arti":{"ayat":"85:22","teks":"yang (tersimpan) dalam Lawḥ Maḥfūẓ."},"rujukan":"I'rabul Qur'an, ad-Da'as 85:22"},
+        {"id":"bank-buru-5-12-90-20","ayat":[{"lokasi":"90:20","kata":["عَلَيْهِمْ","نَارٌ","مُّؤْصَدَةٌۢ"]}],"petunjuk":"Ketuk na'atnya. Ada satu.","jawab":["90:20:3"],"umpan":{"90:20:1":"Artinya di atas mereka. Itu huruf jar dan kata ganti.","90:20:2":"Artinya api. Itu man'utnya, yang disifati.","90:20:3":"Benar, artinya yang ditutup rapat. Rafa', ikut kata api."},"alasan":"Api dalam bahasa Arab dianggap perempuan, jadi sifatnya memakai ة.","arti":{"ayat":"90:20","teks":"Mereka berada dalam neraka yang ditutup rapat."},"rujukan":"I'rabul Qur'an, ad-Da'as 90:20"},
+        {"id":"bank-buru-5-12-101-7","ayat":[{"lokasi":"101:7","kata":["فَهُوَ","فِى","عِيشَةٍ","رَّاضِيَةٍ"]}],"petunjuk":"Ketuk na'atnya. Ada satu.","jawab":["101:7:4"],"umpan":{"101:7:1":"Artinya maka dia. Itu kata ganti yang didahului huruf.","101:7:2":"Artinya di dalam. Itu huruf jar.","101:7:3":"Artinya kehidupan. Itu man'utnya, yang disifati.","101:7:4":"Benar, artinya yang memuaskan. Jar, ikut kata kehidupan."},"alasan":"Dua-duanya berakhiran ة dan jar. Na'at ikut man'utnya.","arti":{"ayat":"101:7","teks":"maka dia berada dalam kehidupan yang memuaskan."},"rujukan":"I'rabul Qur'an, ad-Da'as 101:7"}
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-5-12-88-4-2","kata":{"lokasi":"88:4:2","teks":"نَارًا","bagian":["نَا","رًا"],"tandai":[1]},"ayat":{"lokasi":"88:4","kata":["تَصْلَىٰ","نَارًا","حَامِيَةً"]},"pilihan":["kedudukan=pelaku","kedudukan=dikenai","kedudukan=mudhaf-ilaih"],"jawab":1,"petunjuk":"Apa yang dimasuki?","alasan":"Yang dimasuki api, jadi {kata} dikenai perbuatan تَصْلَىٰ. I'rabnya nashab.","rujukan":"I'rabul Qur'an, ad-Da'as 88:4"},
+        {"id":"bank-kenapa-5-12-101-7-3","kata":{"lokasi":"101:7:3","teks":"عِيشَةٍ","bagian":["عِيشَ","ةٍ"],"tandai":[1]},"ayat":{"lokasi":"101:7","kata":["فَهُوَ","فِى","عِيشَةٍ","رَّاضِيَةٍ"]},"pilihan":["kedudukan=mudhaf-ilaih","kedudukan=pelaku","kedudukan=majrur"],"jawab":2,"petunjuk":"Lihat huruf tepat sebelum {kata}.","alasan":"Di depannya ada huruf jar فِى, jadi {kata} majrur. Na'atnya ikut jar.","rujukan":"I'rabul Qur'an, ad-Da'as 101:7"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-uqad-5-12","arti":"buhul-buhul","pilihan":["uqad","ubudu","ilm","qalb"],"jawab":0},
+        {"id":"bank-arab-mushirat-5-12","arti":"awan","pilihan":["rahman","yalamu","firawn","mushirat"],"jawab":3},
+        {"id":"bank-arab-ayat-5-12","arti":"ayat-ayat","pilihan":["jaa","ayat","tamurin","yatim"],"jawab":1},
+        {"id":"bank-arab-zhulumat-5-12","arti":"kegelapan","pilihan":["shalihat","amal","antum","zhulumat"],"jawab":3},
+        {"id":"bank-arab-jahannam-5-12","arti":"Jahanam","pilihan":["jannah","hum","jahannam","antum"],"jawab":2},
+        {"id":"bank-arab-dhayf-5-12","arti":"tamu-tamu","pilihan":["yurdhina","dhallin","syafatayn","dhayf"],"jawab":3},
+        {"id":"bank-arab-shuhuf-5-12","arti":"kitab-kitab","pilihan":["aflaha","misbah","nahnu","shuhuf"],"jawab":3},
+        {"id":"bank-arab-ahsan-5-12","arti":"yang lebih baik","pilihan":["sahun","ahsan","rahman","rabbuna"],"jawab":1},
+        {"id":"bank-arab-masajid-5-12","arti":"masjid-masjid","pilihan":["wajada","masajid","muhammad","alhamd"],"jawab":1},
+        {"id":"bank-arab-hamiyah-5-12","arti":"yang sangat panas","pilihan":["rahim","misbah","hamiyah","amin"],"jawab":2},
+        {"id":"bank-arab-aliyah-5-12","arti":"yang tinggi","pilihan":["yalamu","alamin","khalifah","aliyah"],"jawab":3},
+        {"id":"bank-arab-naba-5-12","arti":"berita","pilihan":["rabbuna","nas","nar","naba"],"jawab":3},
+        {"id":"bank-arab-thayr-5-12","arti":"burung","pilihan":["shirath","ghayr","rahim","thayr"],"jawab":3},
+        {"id":"bank-arab-makul-5-12","arti":"yang dimakan","pilihan":["amwal","ulaika","makul","amilu"],"jawab":2}
+      ]
+    }
+  ]
+}

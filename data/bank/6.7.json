@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "id": "6.7",
+  "latihan": [
+    {
+      "jenis": "kembar",
+      "judul": "Mana yang {syarat}?",
+      "syarat": "bina=majhul",
+      "soal": [
+        {"id":"bank-kembar-6-7-2-4-4","pilihan":[{"lokasi":"2:4:4","teks":"أُنزِلَ"},{"lokasi":"2:90:8","teks":"أَنزَلَ"}],"jawab":0,"petunjuk":"Keduanya dari akar yang sama. Lihat harakat huruf pertamanya.","alasan":"{kata} berarti diturunkan: u di awal, i sebelum akhir. {lain} berarti menurunkan.","rujukan":"I'rabul Qur'an, ad-Da'as 2:4, 2:90"},
+        {"id":"bank-kembar-6-7-2-48-19","pilihan":[{"lokasi":"7:192:7","teks":"يَنصُرُونَ"},{"lokasi":"2:48:19","teks":"يُنصَرُونَ"}],"jawab":1,"petunjuk":"Salah satunya berarti “ditolong”.","alasan":"{kata} berarti mereka ditolong: u di awal, a di tengah. {lain} berarti mereka menolong.","rujukan":"al-Jadwal, Mahmud Shafi 7:192, 2:48"},
+        {"id":"bank-kembar-6-7-2-281-15","pilihan":[{"lokasi":"2:281:15","teks":"يُظْلَمُونَ"},{"lokasi":"2:57:18","teks":"يَظْلِمُونَ"}],"jawab":0,"petunjuk":"Salah satunya berarti “dizalimi”.","alasan":"{kata} berarti mereka dizalimi: u di awal, a di tengah. {lain} berarti mereka menzalimi.","rujukan":"al-Jadwal, Mahmud Shafi 2:281, 2:57"},
+        {"id":"bank-kembar-6-7-2-178-4","pilihan":[{"lokasi":"2:187:28","teks":"كَتَبَ"},{"lokasi":"2:178:4","teks":"كُتِبَ"}],"jawab":1,"petunjuk":"Salah satunya berarti “diwajibkan”.","alasan":"{kata} berarti diwajibkan: u di awal, i sebelum akhir. {lain} berarti menetapkan.","rujukan":"I'rabul Qur'an, ad-Da'as 2:187, 2:178"},
+        {"id":"bank-kembar-6-7-22-73-3","pilihan":[{"lokasi":"22:73:3","teks":"ضُرِبَ"},{"lokasi":"14:24:4","teks":"ضَرَبَ"}],"jawab":0,"petunjuk":"Lihat huruf pertamanya, lalu huruf sebelum akhirnya.","alasan":"{kata} berarti dibuat, untuk perumpamaan: u di awal, i sebelum akhir. {lain} berarti membuat.","rujukan":"I'rabul Qur'an, ad-Da'as 22:73, 14:24"},
+        {"id":"bank-kembar-6-7-21-60-5","pilihan":[{"lokasi":"2:8:4","teks":"يَقُولُ"},{"lokasi":"21:60:5","teks":"يُقَالُ"}],"jawab":1,"petunjuk":"Salah satunya berarti “dikatakan”.","alasan":"{kata} berarti dikatakan: u di awal, a panjang sebelum akhir. {lain} berarti berkata.","rujukan":"I'rabul Qur'an, ad-Da'as 2:8, 21:60"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-maradh-6-7","arti":"penyakit","pilihan":["maradh","mushirat","maqabir","ilm"],"jawab":0},
+        {"id":"bank-arab-adzab-6-7","arti":"siksa","pilihan":["nabudu","adzab","athama","yukadzdzibu"],"jawab":1},
+        {"id":"bank-arab-habl-6-7","arti":"tali","pilihan":["alhamd","shalihat","jibal","habl"],"jawab":3},
+        {"id":"bank-arab-jid-6-7","arti":"leher","pilihan":["jid","yaduu","yasjudan","yulad"],"jawab":0},
+        {"id":"bank-arab-masad-6-7","arti":"sabut","pilihan":["muhammad","masad","alhamd","sama"],"jawab":1},
+        {"id":"bank-arab-jamaa-6-7","arti":"mengumpulkan","pilihan":["alima","jaala","jamaa","ju"],"jawab":2},
+        {"id":"bank-arab-addada-6-7","arti":"menghitung-hitung","pilihan":["yaduu","abudu","nabudu","addada"],"jawab":3},
+        {"id":"bank-arab-yaduu-6-7","arti":"menghardik","pilihan":["waddaa","abd","yaduu","uqad"],"jawab":2},
+        {"id":"bank-arab-yamnau-6-7","arti":"enggan","pilihan":["amin","yamnau","azhim","nimah"],"jawab":1},
+        {"id":"bank-arab-maun-6-7","arti":"barang berguna","pilihan":["amwal","firawn","alamin","maun"],"jawab":3},
+        {"id":"bank-arab-khuliqa-6-7","arti":"diciptakan","pilihan":["khalaqa","qalb","khuliqa","qalam"],"jawab":2},
+        {"id":"bank-arab-rufiat-6-7","arti":"ditinggikan","pilihan":["rafaa","firawn","rufiat","mushirat"],"jawab":2},
+        {"id":"bank-arab-nushibat-6-7","arti":"ditegakkan","pilihan":["kitab","fitnah","nushibat","rabbuna"],"jawab":2},
+        {"id":"bank-arab-suthihat-6-7","arti":"dihamparkan","pilihan":["suthihat","shalihat","tuhadditsu","fath"],"jawab":0},
+        {"id":"bank-arab-zulzilat-6-7","arti":"diguncangkan","pilihan":["tanazzala","shalihat","tilka","zulzilat"],"jawab":3}
+      ]
+    }
+  ]
+}
