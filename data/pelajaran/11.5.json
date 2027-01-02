@@ -315,6 +315,68 @@
   },
   "latihan": [
     {
+      "jenis": "bedah",
+      "judul": "Apa kedudukan kata ini?",
+      "pilihan": [
+        {"syarat": "kedudukan=majrur", "teks": "Majrur"},
+        {"syarat": "kedudukan=mudhaf-ilaih", "teks": "Mudhaf ilaih"},
+        {"syarat": "kedudukan=maful-bih", "teks": "Maf'ul bih"}
+      ],
+      "soal": [
+        {
+          "id": "bedah-1",
+          "ayat": {"lokasi": "113:4", "kata": ["وَمِن", "شَرِّ", "ٱلنَّفَّـٰثَـٰتِ", "فِى", "ٱلْعُقَدِ"]},
+          "arti": {"ayat": "113:4", "teks": "dan dari kejahatan wanita-wanita tukang sihir yang mengembus pada buhul-buhul,"},
+          "kata": [
+            {
+              "lokasi": "113:4:2",
+              "jawab": 0,
+              "irab": "jar",
+              "tanda": "kasrah",
+              "jenis": "Isim. Artinya kejahatan",
+              "amil": {
+                "nama": "Huruf jar",
+                "teks": "Huruf jar di depannya",
+                "kata": {"lokasi": "113:4:1", "teks": "وَمِن", "bagian": ["وَ", "مِن"], "tandai": [1]}
+              },
+              "mirip": {"teks": "Ayat 1: kepada Tuhan", "kata": {"lokasi": "113:1:3", "teks": "بِرَبِّ"}},
+              "keliru": {"1": "Di depannya bukan isim, melainkan huruf.", "2": "Maf'ul bih nashab, sedangkan kata ini jar."},
+              "alasan": "Artinya kejahatan. Ada huruf jar di depannya."
+            },
+            {
+              "lokasi": "113:4:3",
+              "jawab": 1,
+              "irab": "jar",
+              "tanda": "kasrah",
+              "jenis": "Isim, karena diawali ال",
+              "amil": {"nama": "Mudhafnya", "teks": "Isim tepat di depannya", "kata": {"lokasi": "113:4:2", "teks": "شَرِّ"}},
+              "mirip": {"teks": "Ayat 3: kejahatan malam", "kata": {"lokasi": "113:3:2-3", "teks": "شَرِّ غَاسِقٍ"}},
+              "keliru": {"0": "Kata tepat di depannya bukan huruf jar.", "2": "Maf'ul bih nashab, sedangkan kata ini jar."},
+              "alasan": "Kejahatan siapa? Para pengembus."
+            },
+            {
+              "lokasi": "113:4:5",
+              "jawab": 0,
+              "irab": "jar",
+              "tanda": "kasrah",
+              "jenis": "Isim, karena diawali ال",
+              "amil": {"nama": "Huruf jar", "teks": "Huruf jar di depannya", "kata": {"lokasi": "113:4:4", "teks": "فِى"}},
+              "mirip": {"teks": "Ayat 2: dari kejahatan", "kata": {"lokasi": "113:2:1-2", "teks": "مِن شَرِّ"}},
+              "keliru": {"1": "Di depannya bukan isim, melainkan huruf.", "2": "Maf'ul bih nashab, sedangkan kata ini jar."},
+              "alasan": "Artinya buhul-buhul. Ada huruf jar di depannya."
+            }
+          ],
+          "lain": {"113:4:1": "'Athaf, lalu huruf jar", "113:4:4": "Huruf jar"},
+          "rujukan": [
+            "I'rab al-Qur'an al-Karim, Dar ash-Shahabah, 4/2734, https://shamela.ws/book/86/2712",
+            "Muhyiddin Darwisy, I'rab al-Qur'an wa Bayanuh, https://quranpedia.net/surah/1/113/book/64",
+            "Mahmud Shafi, al-Jadwal fi I'rab al-Qur'an, 15/427, https://shamela.ws/book/22916/5919",
+            "'Amil mudhaf ilaih: Ibnu Hisyam, Audhah al-Masalik, 3/71, https://shamela.ws/book/11825/743"
+          ]
+        }
+      ]
+    },
+    {
       "jenis": "buru",
       "judul": "Buru mudhaf ilaih",
       "syarat": ["isim=mudhaf-ilaih"],
@@ -360,7 +422,7 @@
             "113:4:4": "Artinya pada. Itu huruf jar.",
             "113:4:5": "Artinya buhul-buhul. Itu majrur, karena ada huruf jar."
           },
-          "alasan": "Ini ayat yang tadi belum dibedah. Polanya sama dengan ayat 3 dan 5.",
+          "alasan": "Ini ayat yang kamu bedah sendiri tadi. Polanya sama dengan ayat 3 dan 5.",
           "arti": {"ayat": "113:4", "teks": "dan dari kejahatan wanita-wanita tukang sihir yang mengembus pada buhul-buhul,"}
         },
         {

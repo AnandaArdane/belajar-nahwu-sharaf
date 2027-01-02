@@ -19,6 +19,7 @@
 | `lib/latihan/tashrif.dart` | Jenis `tashrif`: memilih bentuk fi'il untuk satu pelaku |
 | `lib/latihan/akar.dart` | Jenis `akar`: detektif akar, memilih tiga huruf akar satu kata |
 | `lib/latihan/kenapa.dart` | Jenis `kenapa`: memilih alasan harakat akhir satu isim di ayatnya |
+| `lib/latihan/bedah.dart` | Jenis `bedah`: memilih kedudukan beberapa kata di satu ayat, dengan bantuan bertahap |
 | `lib/latihan/kembar.dart` | Jenis `kembar`: memilih satu dari dua kata yang mirip |
 | `lib/latihan/ketuk_tanda.dart` | Jenis `ketuk-tanda`. Tampilannya di [`KetukTanda`](latihan-ketuk.md) |
 | `lib/komponen/kerangka_soal.dart` | Judul, isi, penjelasan, dan tombol. Bergulir sendiri ke penjelasannya di layar kecil |
@@ -92,6 +93,16 @@ Jenis yang belum terdaftar ditolak saat berkasnya dibaca.
 - `kedudukan=pelaku` dan `kedudukan=dikenai` adalah sebutan sementara di 5.3, sebelum nama fa'il dan maf'ul bih diajarkan di Tahap 6. Keduanya tidak boleh menjadi pilihan bersama nama aslinya, dan pemeriksa menolaknya.
 - Contohnya di `alat/pelajaran/uji/kenapa.json`. Isi yang sebenarnya mulai ada di [5.3](../data/pelajaran/5.3.json).
 
+## Bedah ayat
+
+- Satu soal adalah satu ayat. Katanya ditanyakan satu per satu, dan pilihan yang keliru boleh diganti.
+- Ada tiga bantuan untuk setiap kata: jenisnya, 'amilnya, lalu contoh yang mirip. "Saya belum yakin" baru muncul setelah ketiganya terbuka.
+- Kata yang sempat keliru atau dijawab belum yakin ditanyakan lagi di akhir ayat, dengan bantuan tertutup. Jawaban benar dengan bantuan tidak diulang.
+- Antrean katanya diurus `bedah.dart` sendiri, jadi `giliran.jawab` dipanggil dengan `tuntas: true`. Ayatnya tercatat pernah keliru dan masuk jadwal ulang, tetapi tidak diulang dari awal.
+- Bantuan yang dihitung di hasil adalah yang terbanyak dari semua putaran kata itu. Jumlahnya tidak disimpan.
+- Kedudukan, tanda, dan 'amilnya dicocokkan pemeriksa dengan `data/olahan/irab-isim.tsv`, juga kedudukan contohnya. Kitab i'rab yang dipakai mencocokkannya ditulis di `rujukan`.
+- Isinya ada di [11.5](../data/pelajaran/11.5.json), untuk al-Falaq ayat 4.
+
 ## Kembar beda
 
 - Dua kata, dijawab sekali. Yang atas ungu dan yang bawah pudar, dan jawabannya boleh di mana saja. Pemeriksa menolak latihan berisi tiga soal atau lebih yang jawabannya selalu di tempat yang sama.
@@ -106,4 +117,4 @@ Jenis yang belum terdaftar ditolak saat berkasnya dibaca.
 flutter run -t test/uji_latihan.dart --dart-define=berkas=$(base64 -w0 alat/pelajaran/uji/tahap-1.json)
 ```
 
-`test/pilah_test.dart` membandingkan papan Pilah, JawabBenar, dan JawabKeliru. `test/tashrif_test.dart` membandingkan papan Tashrif dan JawabTashrif. `test/akar_test.dart` membandingkan papan Akar dan JawabAkar. `test/kenapa_test.dart` membandingkan papan Kenapa dan JawabKenapa. `test/kembar_test.dart` membandingkan papan Kembar dan JawabKembar. `test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, dan semua papan berburu di ayat. `test/pasang_arti_test.dart` membandingkan keempat papan pasangkan arti, lalu memainkan ke-40 kata Tahap 1. Isi papan lain disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.
+`test/pilah_test.dart` membandingkan papan Pilah, JawabBenar, dan JawabKeliru. `test/tashrif_test.dart` membandingkan papan Tashrif dan JawabTashrif. `test/akar_test.dart` membandingkan papan Akar dan JawabAkar. `test/kenapa_test.dart` membandingkan papan Kenapa dan JawabKenapa. `test/bedah_test.dart` membandingkan semua papan Bedah dengan isi 11.5 yang sebenarnya. `test/kembar_test.dart` membandingkan papan Kembar dan JawabKembar. `test/latihan_test.dart` membandingkan papan Penutup, PenutupSalah, dan semua papan berburu di ayat. `test/pasang_arti_test.dart` membandingkan keempat papan pasangkan arti, lalu memainkan ke-40 kata Tahap 1. Isi papan lain disalin dari desain ke `test/data/latihan/`, termasuk ejaan tanpa tatweel dan arti "milik Allah" yang tidak dipakai di data. Alurnya diuji dengan `alat/pelajaran/uji/tahap-1.json`, yang lolos pemeriksaan isi.

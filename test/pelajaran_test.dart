@@ -87,6 +87,14 @@ void main() {
         'Karena ${materi.sebutanSyarat(soal['pilihan'][soal['jawab']])}',
       ),
     ),
+    'bedah': (tester, soal) async {
+      const nama = ['Majrur', 'Mudhaf ilaih', "Maf'ul bih"];
+      for (final (i, k) in (soal['kata'] as List).indexed) {
+        if (i > 0) await ketuk(tester, find.byType(Tombol).last);
+        await ketuk(tester, find.text(nama[k['jawab']]));
+      }
+      await ketuk(tester, find.byType(Tombol).last);
+    },
     'kembar': (tester, soal) => ketuk(
       tester,
       // Di layar kecil, pilihan kedua bisa berada di bawah layar.

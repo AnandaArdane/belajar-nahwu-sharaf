@@ -5,6 +5,7 @@ import { kenalDi, mirip, terjemahan, tolakCari } from './balik.mjs';
 import { bolehFrasa, hurufBertugas, kataDi, kerangka, penuhi, tempelan } from './rujukan.mjs';
 import { BATAS, panjang } from './konteks.mjs';
 import { kembar } from './kembar.mjs';
+import { bedah } from './bedah.mjs';
 import { kenapa } from './kenapa.mjs';
 import { bacaBentuk, pecahBentuk, tolakTashrif, tulisanPelaku } from './tashrif.mjs';
 
@@ -265,13 +266,7 @@ function buru(c, b, di) {
     }
     for (const lokasi of ayat.keys()) c.teks(s.umpan[lokasi], `${d}.umpan.${lokasi}`, { maks: BATAS.umpan });
     for (const lokasi of Object.keys(s.umpan)) if (!ayat.has(lokasi)) c.catat(d, `umpan ${lokasi} tidak ada di ayatnya`);
-    if (s.arti !== undefined && c.bidang(s.arti, `${d}.arti`, ['ayat', 'teks'])) {
-      const { ayat: nomor, teks } = s.arti;
-      if (![...ayat.keys()].some((l) => l.startsWith(`${nomor}:`))) c.catat(d, `arti ${nomor} bukan arti ayat di soal ini`);
-      // Nomor catatan kaki seperti [8] tidak ikut ditampilkan.
-      else if (teks !== c.r.arti[nomor]?.arti.replace(/\[\d+\]/g, '')) c.catat(d, `arti ${nomor} tidak sama dengan terjemahannya`);
-      else if (teks.length > BATAS.isi) c.catat(d, `arti ${nomor} ${teks.length} huruf, batasnya ${BATAS.isi}`);
-    }
+    if (s.arti !== undefined) c.artiSoal(s.arti, ayat, `${d}.arti`);
   };
 }
 
@@ -366,7 +361,7 @@ function tashrif(c, b, di) {
 }
 
 export const CEK = { 'pilih-kata': pilihKata, 'pilih-arti': pilihArti };
-export const LATIHAN = { 'ketuk-tanda': ketukTanda, buru, pilah, 'pasang-arti': pasangArti, 'arti-ayat': artiAyat, tashrif, akar, 'pilih-arab': pilihArab, 'cari-arti': cariArti, kenapa, kembar };
+export const LATIHAN = { 'ketuk-tanda': ketukTanda, buru, pilah, 'pasang-arti': pasangArti, 'arti-ayat': artiAyat, tashrif, akar, 'pilih-arab': pilihArab, 'cari-arti': cariArti, kenapa, kembar, bedah };
 
 /** Lokasi kata yang ditanyakan, untuk hasil penutup. Jenis yang tidak menunjuk ayat tidak perlu didaftarkan. */
 export const DITANYA = {
@@ -375,6 +370,7 @@ export const DITANYA = {
   pilah: (s) => [s.kata.lokasi],
   akar: (s) => [s.kata.lokasi],
   kenapa: (s) => [s.kata.lokasi],
+  bedah: (s) => s.kata.map((k) => k.lokasi),
   kembar: (s) => [s.pilihan[s.jawab].lokasi],
   'arti-ayat': (s) => [s.nyala],
   'cari-arti': (s) => [s.cari],

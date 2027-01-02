@@ -38,6 +38,6 @@ Menu Latihan membuka "Mau latihan apa?", untuk berlatih di luar sesi.
 
 Gaya baru didaftarkan di `GayaPilihan`, digambar di `_Contoh`, dan ditambahkan ke `GAYA` di `alat/pelajaran/periksa.mjs`.
 
-Pemeriksa di `alat/pelajaran` menolak latihan pelajaran yang tidak masuk tepat satu pilihan. Jenis `arti-ayat` dikecualikan, karena tidak ada di desain layar ini.
+Pemeriksa di `alat/pelajaran` menolak latihan pelajaran yang tidak masuk tepat satu pilihan. Jenis `arti-ayat` dan `bedah` dikecualikan, karena tidak ada di desain layar ini.
 
 Latihan Kembar beda sudah ada, dan terbuka begitu ada pelajaran yang memakainya. Latihan Kenapa harakatnya pertama dipakai di 5.3, jadi `tahap`-nya 5, bukan 6 seperti di desain. Selama keduanya masih terkunci, barisnya berada di atas Kembar beda.

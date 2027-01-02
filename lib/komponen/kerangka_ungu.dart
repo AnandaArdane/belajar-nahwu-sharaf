@@ -51,7 +51,7 @@ class KerangkaUngu extends StatelessWidget {
   Widget build(BuildContext context) {
     // Putihnya mulai di bawah tepi atas. Kalau tepat di tepinya, di layar yang
     // pikselnya pecahan tampak garis tipis di bawah baris kemajuan.
-    return _DiAtasPutih(
+    return DiAtasPutih(
       mulai: _lengkung,
       child: LayoutBuilder(
         builder: (context, batas) {
@@ -62,7 +62,7 @@ class KerangkaUngu extends StatelessWidget {
             children: [
               Expanded(
                 child: SingleChildScrollView(
-                  child: _DiAtasPutih(
+                  child: DiAtasPutih(
                     mulai: 2,
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -129,8 +129,8 @@ class KerangkaUngu extends StatelessWidget {
 }
 
 /// Latar putih yang baru [mulai] sekian piksel di bawah tepi atasnya.
-class _DiAtasPutih extends StatelessWidget {
-  const _DiAtasPutih({required this.mulai, required this.child});
+class DiAtasPutih extends StatelessWidget {
+  const DiAtasPutih({super.key, required this.mulai, required this.child});
 
   final double mulai;
   final Widget child;

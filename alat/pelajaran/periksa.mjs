@@ -265,7 +265,7 @@ export function periksaJalur(j, pelajaran, r) {
 }
 
 /** Jenis latihan pelajaran yang sengaja tidak ada di layar “Mau latihan apa?”, karena tidak ada di desainnya. */
-const TANPA_PILIHAN = ['arti-ayat'];
+const TANPA_PILIHAN = ['arti-ayat', 'bedah'];
 
 /** Banyaknya kata di setiap gaya kartu, dan apakah bagiannya harus ditandai. Sama dengan `GayaPilihan`. */
 const GAYA = {
