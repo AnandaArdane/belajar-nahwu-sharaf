@@ -1,0 +1,452 @@
+{
+  "format": 1,
+  "id": "8.13",
+  "judul": "Isim tafdhil",
+  "gambaran": "Satu pola cukup untuk “lebih” dan “paling”. Besar menjadi lebih besar dengan pola أَفْعَل, seperti kata akbar.",
+  "poin": ["Pola أَفْعَل dan فُعْلَىٰ", "Kapan berarti lebih", "Kapan berarti paling"],
+  "warna": "isim",
+  "kata": {"lokasi": "18:34:9", "teks": "أَكْثَرُ", "bagian": ["أَ", "كْثَرُ"], "tandai": [0]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Isim tafdhil",
+          "kata": {"lokasi": "2:191:9", "teks": "أَشَدُّ", "bagian": ["أَ", "شَدُّ"], "tandai": [0]},
+          "arti": "Isim yang berarti lebih, atau paling.",
+          "isi": "Artinya lebih berat. Kata sesudahnya menunjukkan pembandingnya."
+        }
+      ],
+      "catatan": "Karena satu pola ini cukup untuk “lebih” dan “paling”. Kata sesudahnya yang menentukan."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Bentuk dan artinya",
+          "baris": [
+            {
+              "teks": "Laki-laki: أَفْعَل",
+              "ket": "Lebih banyak",
+              "kata": {"lokasi": "18:34:9", "teks": "أَكْثَرُ", "bagian": ["أَ", "كْثَرُ"], "tandai": [0]}
+            },
+            {
+              "teks": "Perempuan: فُعْلَىٰ",
+              "ket": "Yang terbesar",
+              "kata": {"lokasi": "79:20:3", "teks": "ٱلْكُبْرَىٰ", "bagian": ["ٱلْكُبْرَ", "ىٰ"], "tandai": [1]}
+            },
+            {
+              "teks": "Ada “dari”: lebih",
+              "ket": "Lebih banyak darimu",
+              "kata": {"lokasi": "18:34:9-10", "teks": "أَكْثَرُ مِنكَ", "bagian": ["أَكْثَرُ", " مِنكَ"], "tandai": [0]}
+            },
+            {
+              "teks": "Ada mudhaf ilaih: paling",
+              "ket": "Sebaik-baik bentuk",
+              "kata": {"lokasi": "95:4:5-6", "teks": "أَحْسَنِ تَقْوِيمٍ", "bagian": ["أَحْسَنِ", " تَقْوِيمٍ"], "tandai": [0]}
+            }
+          ]
+        }
+      ],
+      "awas": "خَيْرٌ berarti lebih baik, walaupun tidak berpola أَفْعَل. Di ayat lain, خَيْرًا cuma berarti kebaikan."
+    },
+    "dalam": {
+      "judul": "Kapan bentuknya ikut berubah?",
+      "isi": "Tergantung apa yang ada di dekatnya.",
+      "baris": [
+        {
+          "teks": "Dengan “dari”",
+          "ket": "Selalu bentuk satu laki-laki",
+          "kata": {"lokasi": "18:34:9-10", "teks": "أَكْثَرُ مِنكَ", "bagian": ["أَكْثَرُ", " مِنكَ"], "tandai": [0]}
+        },
+        {
+          "teks": "Dengan ال",
+          "ket": "Ikut kata yang disifati: yang terbesar",
+          "kata": {"lokasi": "79:20:3", "teks": "ٱلْكُبْرَىٰ", "bagian": ["ٱلْكُبْرَ", "ىٰ"], "tandai": [1]}
+        },
+        {
+          "teks": "Mudhaf ke nakirah",
+          "ket": "Selalu bentuk satu laki-laki",
+          "kata": {"lokasi": "95:4:5-6", "teks": "أَحْسَنِ تَقْوِيمٍ", "bagian": ["أَحْسَنِ", " تَقْوِيمٍ"], "tandai": [0]}
+        },
+        {
+          "teks": "Warna dan cacat",
+          "ket": "Buta. Ini sifat biasa, bukan “lebih buta”",
+          "kata": {"lokasi": "80:2:3", "teks": "ٱلْأَعْمَىٰ", "bagian": ["ٱلْ", "أَ", "عْمَىٰ"], "tandai": [1]}
+        }
+      ],
+      "rujukan": "Syadza al-'Arf, bab isim tafdhil. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Bahasa Indonesia memakai kata tambahan: “lebih besar” dan “paling besar”. Bahasa Arab mengubah bentuk katanya. Kabiir artinya besar, lalu akbar artinya lebih besar atau paling besar.",
+          "Kamu sudah kenal kata itu dari takbir."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Bagaimana kata “lebih” dibuat?",
+        "isi": [
+          "Bahasa Indonesia menambah kata: “lebih besar”, “paling besar”. Bahasa Arab mengubah bentuk katanya sendiri.",
+          "Caranya, ambil tiga huruf akar, lalu masukkan ke {wazan|wazan} af'al. Bentuknya sama untuk “lebih” dan “paling”. Yang menentukan artinya adalah kata sesudahnya."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Cirinya satu per satu",
+        "isi": [
+          "Untuk kata perempuan ada {wazan|wazan} lain, yaitu fu'laa. Kalau diikuti مِنْ, yang dipakai tetap af'al, walaupun yang dibicarakan perempuan."
+        ],
+        "baris": [
+          {
+            "teks": "Af'al",
+            "ket": "Lebih, atau paling",
+            "kata": [{"bentuk": "أَفْعَل"}]
+          },
+          {
+            "teks": "Fu'laa",
+            "ket": "Paling, untuk perempuan",
+            "kata": [{"bentuk": "فُعْلَىٰ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Lebih, paling, dan bentuk perempuannya",
+        "isi": "Nama barisnya sifat biasa. Lihat hamzah di kelompok pertama, lalu aa panjang di kelompok kedua.",
+        "grup": [
+          {
+            "nama": "Lebih, atau paling",
+            "baris": [
+              {"nama": "Besar", "arti": "lebih besar", "kata": {"bentuk": "أَكْبَر"}, "baca": "akbar"},
+              {"nama": "Kecil", "arti": "lebih kecil", "kata": {"bentuk": "أَصْغَر"}, "baca": "ashghar"},
+              {"nama": "Baik", "arti": "lebih baik", "kata": {"bentuk": "أَحْسَن"}, "baca": "ahsan"},
+              {"nama": "Agung", "arti": "lebih agung", "kata": {"bentuk": "أَعْظَم"}, "baca": "a'zham"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Lebih, paling, dan bentuk perempuannya",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Untuk perempuan",
+            "baris": [
+              {"nama": "Besar", "arti": "yang terbesar", "kata": {"bentuk": "كُبْرَىٰ"}, "baca": "kubraa"},
+              {"nama": "Kecil", "arti": "yang terkecil", "kata": {"bentuk": "صُغْرَىٰ"}, "baca": "shughraa"},
+              {"nama": "Baik", "arti": "yang terbaik", "kata": {"bentuk": "حُسْنَىٰ"}, "baca": "husnaa"},
+              {"nama": "Agung", "arti": "yang teragung", "kata": {"bentuk": "عُظْمَىٰ"}, "baca": "'uzhmaa"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Dari besar ke lebih besar",
+        "isi": "Ambil akarnya, lalu masukkan ke pola.",
+        "baris": [
+          {
+            "teks": "Mulai dari sifatnya",
+            "ket": "Kabiir, artinya besar",
+            "kata": [{"bentuk": "كَبِير"}]
+          },
+          {"teks": "Ambil akarnya", "ket": "ك ب ر"},
+          {
+            "teks": "Masukkan ke pola af'al",
+            "ket": "Akbar",
+            "kata": [{"bentuk": "أَكْبَر"}]
+          },
+          {"teks": "Lihat kata sesudahnya", "ket": "Kalau ada مِنْ, artinya lebih. Kalau ada mudhaf ilaih, artinya paling"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Kahfi ayat 34",
+        "isi": "Seseorang membandingkan hartanya dengan harta kawannya.",
+        "ayat": {"lokasi": "18:34:8-11", "teks": "أَنَا۠ أَكْثَرُ مِنكَ مَالًا"},
+        "baris": [
+          {"arti": "aku", "baca": "ana", "kata": {"lokasi": "18:34:8", "teks": "أَنَا۠"}},
+          {
+            "arti": "lebih banyak. Polanya أَفْعَل",
+            "baca": "aktsaru",
+            "kata": {"lokasi": "18:34:9", "teks": "أَكْثَرُ", "bagian": ["أَ", "كْثَرُ"], "tandai": [0]}
+          },
+          {"arti": "darimu, yaitu daripada kamu", "baca": "minka", "kata": {"lokasi": "18:34:10", "teks": "مِنكَ"}},
+          {"arti": "hartanya, yaitu apa yang lebih banyak", "baca": "maalan", "kata": {"lokasi": "18:34:11", "teks": "مَالًا"}}
+        ],
+        "penutup": "Karena ada “dari”, artinya lebih banyak, bukan paling banyak."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Af'al selalu {tafdhil|isim tafdhil}",
+            "benar": "Cek artinya. أَخْرَجَ juga diawali hamzah, tetapi itu {fiil|fi'il}: mengeluarkan."
+          },
+          {"salah": "Min di sini artinya “dari mana”", "benar": "Dalam perbandingan, min berarti daripada."}
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari yang “lebih” atau “paling”",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu isim tafdhil.",
+          "ajak": "Coba tambahkan “lebih” di artinya.",
+          "ubin": [
+            {"kata": {"lokasi": "95:8:3", "teks": "بِأَحْكَمِ"}, "teks": "paling adil"},
+            {"kata": {"lokasi": "80:2:3", "teks": "ٱلْأَعْمَىٰ"}, "teks": "yang buta"},
+            {"kata": {"lokasi": "18:34:9", "teks": "أَكْثَرُ"}, "teks": "lebih banyak"},
+            {"kata": {"lokasi": "99:2:1", "teks": "وَأَخْرَجَتِ"}, "teks": "mengeluarkan"},
+            {"kata": {"lokasi": "2:191:9", "teks": "أَشَدُّ"}, "teks": "lebih berat"},
+            {"kata": {"lokasi": "4:96:7", "teks": "غَفُورًا"}, "teks": "Maha Pengampun"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari kata yang membandingkan.",
+          "nama": "Isim tafdhil",
+          "isi": "Benar. Artinya membandingkan: lebih, atau paling."
+        },
+        {
+          "minta": "Pada يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا, apa arti kata terakhirnya?",
+          "ajak": "Cari dulu pembandingnya.",
+          "ubin": [
+            {"teks": "lebih baik"},
+            {"teks": "kebaikan"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Tidak ada yang dibandingkan di ayat itu.",
+          "nama": "Kebaikan",
+          "kata": {"lokasi": "99:7:5", "teks": "خَيْرًا"},
+          "isi": "Benar. Tidak ada yang dibandingkan, jadi ini isim biasa."
+        },
+        {
+          "minta": "Shaghiir artinya kecil. Mana yang artinya lebih kecil?",
+          "ajak": "Cocokkan dengan pola أَفْعَل.",
+          "ubin": [
+            {"kata": {"bentuk": "صَغِير"}},
+            {"kata": {"bentuk": "أَصْغَر"}},
+            {"kata": {"bentuk": "صُغْرَىٰ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Cari hamzah di depannya.",
+          "nama": "Lebih kecil",
+          "kata": {"bentuk": "أَصْغَر"},
+          "isi": "Benar. Yang ketiga juga artinya begitu, tetapi untuk perempuan."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Pola untuk membandingkan",
+      "isi": "Kabiir artinya besar. Ambil akarnya ك ب ر, lalu masukkan ke pola أَفْعَل. Jadilah akbar: lebih besar.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "besar", "kata": {"lokasi": "2:217:10", "teks": "كَبِيرٌ"}},
+          {
+            "label": "lebih besar",
+            "kata": {"lokasi": "2:217:22", "teks": "أَكْبَرُ", "bagian": ["أَ", "كْبَرُ"], "tandai": [0], "dari": ["akbar"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Lebih, atau paling?",
+      "isi": "Kalau ada “dari” sesudahnya, artinya lebih. Kalau sesudahnya {mudhafilaih|mudhaf ilaih}, artinya paling.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "lebih banyak darimu",
+            "kata": {"lokasi": "18:34:9-10", "teks": "أَكْثَرُ مِنكَ", "bagian": ["أَكْثَرُ", " مِنكَ"], "tandai": [0], "dari": ["aktsar"]}
+          },
+          {
+            "label": "sebaik-baik bentuk",
+            "kata": {"lokasi": "95:4:5-6", "teks": "أَحْسَنِ تَقْوِيمٍ", "bagian": ["أَحْسَنِ", " تَقْوِيمٍ"], "tandai": [0]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Yang tidak berpola",
+      "isi": "Kata ini juga berarti lebih baik, walaupun tidak berpola أَفْعَل. Kalau tidak ada yang dibandingkan, artinya kebaikan.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "lebih baik", "kata": {"lokasi": "87:17:2", "teks": "خَيْرٌ"}},
+          {"label": "kebaikan", "kata": {"lokasi": "99:7:5", "teks": "خَيْرًا", "dari": []}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana isim tafdhil?",
+    "rujukan": "Syadza al-'Arf, bab isim tafdhil",
+    "benar": "{kunci} isim tafdhil.",
+    "salah": "{pilihan} bukan isim tafdhil.",
+    "lulus": "Kamu bisa mengenali “lebih” dan “paling”. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "2:217:10", "teks": "كَبِيرٌ", "alasan": "Artinya besar, tanpa membandingkan."},
+          {"lokasi": "2:217:22", "teks": "أَكْبَرُ"},
+          {"lokasi": "7:27:7", "teks": "أَخْرَجَ", "alasan": "Ini fi'il: mengeluarkan."},
+          {"lokasi": "80:2:3", "teks": "ٱلْأَعْمَىٰ", "alasan": "Ini cacat: yang buta."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya lebih besar."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "18:34:9", "teks": "أَكْثَرُ"},
+          {"lokasi": "9:33:3", "teks": "أَرْسَلَ", "alasan": "Ini fi'il: mengutus."},
+          {"lokasi": "112:1:4", "teks": "أَحَدٌ", "alasan": "Hamzahnya huruf akar. Artinya satu."},
+          {"lokasi": "102:1:2", "teks": "ٱلتَّكَاثُرُ", "alasan": "Ini mashdar: bermegah-megahan."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya lebih banyak."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "109:2:2", "teks": "أَعْبُدُ", "alasan": "Ini fi'il: aku menyembah."},
+          {"lokasi": "101:6:3", "teks": "ثَقُلَتْ", "alasan": "Ini fi'il: berat timbangannya."},
+          {"lokasi": "20:127:11", "teks": "أَشَدُّ"},
+          {"lokasi": "99:6:6", "teks": "أَعْمَـٰلَهُمْ", "alasan": "Ini jamak: amal mereka."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya lebih berat."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "2:187:37", "teks": "ٱلْأَبْيَضُ", "alasan": "Ini warna: putih."},
+          {"lokasi": "91:9:2", "teks": "أَفْلَحَ", "alasan": "Ini fi'il: beruntung."},
+          {"lokasi": "82:6:6", "teks": "ٱلْكَرِيمِ", "alasan": "Ini sifat: Maha Pemurah."},
+          {"lokasi": "92:15:4", "teks": "ٱلْأَشْقَى"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya yang paling celaka."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "92:5:3", "teks": "أَعْطَىٰ", "alasan": "Ini fi'il: memberikan."},
+          {"lokasi": "79:20:3", "teks": "ٱلْكُبْرَىٰ"},
+          {"lokasi": "9:114:3", "teks": "ٱسْتِغْفَارُ", "alasan": "Ini mashdar: permintaan ampun."},
+          {"lokasi": "88:15:2", "teks": "مَصْفُوفَةٌ", "alasan": "Ini isim maf'ul: tersusun."}
+        ],
+        "jawab": 1,
+        "alasan": "Polanya فُعْلَىٰ: yang terbesar."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Lebih, dan paling",
+    "baris": [
+      {
+        "kata": {"lokasi": "18:34:9", "teks": "أَكْثَرُ", "bagian": ["أَ", "كْثَرُ"], "tandai": [0], "dari": ["aktsar"]},
+        "teks": "Pola أَفْعَل: lebih banyak"
+      },
+      {
+        "kata": {"lokasi": "79:20:3", "teks": "ٱلْكُبْرَىٰ", "bagian": ["ٱلْكُبْرَ", "ىٰ"], "tandai": [1]},
+        "teks": "Pola فُعْلَىٰ, untuk perempuan: terbesar"
+      },
+      {"kata": {"lokasi": "87:17:2", "teks": "خَيْرٌ"}, "teks": "Tidak berpola: lebih baik"}
+    ],
+    "isi": "Kalau ada “dari”, artinya lebih. Kalau sesudahnya {mudhafilaih|mudhaf ilaih}, artinya paling. Warna dan cacat bukan {tafdhil|isim tafdhil}.",
+    "selain": {
+      "kata": {"lokasi": "80:2:3", "teks": "ٱلْأَعْمَىٰ", "bagian": ["ٱلْ", "أَ", "عْمَىٰ"], "tandai": [1]},
+      "teks": "Yang buta. Ini sifat, bukan “lebih”."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "akar",
+      "judul": "Temukan tiga huruf akarnya",
+      "petunjuk": "Lepaskan dulu huruf tambahannya.",
+      "penjelasan": "Akarnya {akar}. Di al-Quran ada {seakar} kata dari akar ini.",
+      "soal": [
+        {"id": "akar-1", "kata": {"lokasi": "18:34:9", "teks": "أَكْثَرُ"}, "huruf": ["أ", "ك", "ث", "ر"], "akar": "ك ث ر", "seakar": 167},
+        {"id": "akar-2", "kata": {"lokasi": "2:217:22", "teks": "أَكْبَرُ"}, "huruf": ["أ", "ك", "ب", "ر"], "akar": "ك ب ر", "seakar": 161},
+        {
+          "id": "akar-3",
+          "kata": {"lokasi": "95:8:3", "teks": "بِأَحْكَمِ"},
+          "huruf": ["ب", "أ", "ح", "ك", "م"],
+          "akar": "ح ك م",
+          "seakar": 210
+        },
+        {"id": "akar-4", "kata": {"lokasi": "2:114:2", "teks": "أَظْلَمُ"}, "huruf": ["أ", "ظ", "ل", "م"], "akar": "ظ ل م", "seakar": 315},
+        {"id": "akar-5", "kata": {"lokasi": "53:30:8", "teks": "أَعْلَمُ"}, "huruf": ["أ", "ع", "ل", "م"], "akar": "ع ل م", "seakar": 854}
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["asyadd", "khayr", "aktsar", "abqa", "akbar"],
+          "kata": ["abqa", "akbar", "asyadd", "aktsar", "khayr"],
+          "ingat": {
+            "asyadd": "Dal di akhirnya dobel. Akarnya ش د د.",
+            "khayr": "Tidak berpola أَفْعَل, tetapi artinya lebih.",
+            "aktsar": "Akarnya ك ث ر, banyak.",
+            "abqa": "Seakar dengan baka, kekal.",
+            "akbar": "Kamu kenal dari takbir."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "87:17", "kata": ["وَٱلْـَٔاخِرَةُ", "خَيْرٌ", "وَأَبْقَىٰٓ"]},
+        {"lokasi": "18:34:8-11", "kata": ["أَنَا۠", "أَكْثَرُ", "مِنكَ", "مَالًا"]},
+        {"lokasi": "87:17:1-2", "kata": ["وَٱلْـَٔاخِرَةُ", "خَيْرٌ"]},
+        {"lokasi": "20:127:9-12", "kata": ["وَلَعَذَابُ", "ٱلْـَٔاخِرَةِ", "أَشَدُّ", "وَأَبْقَىٰٓ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "87:17:3",
+          "pilihan": ["akbar", "aktsar", "abqa", "asyadd"],
+          "jawab": 2,
+          "alasan": "Akarnya ب ق ي, kekal."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "18:34:9",
+          "pilihan": ["aktsar", "abqa", "asyadd", "akbar"],
+          "jawab": 0,
+          "alasan": "Ada “darimu” sesudahnya, jadi artinya lebih."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "87:17:2",
+          "pilihan": ["abqa", "khayr", "akbar", "rahim"],
+          "jawab": 1,
+          "alasan": "Di sini ada yang dibandingkan: dunia dan akhirat."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "20:127:11",
+          "pilihan": ["akbar", "aktsar", "khayr", "asyadd"],
+          "jawab": 3,
+          "alasan": "Yang dibandingkan adalah azab akhirat."
+        }
+      ]
+    }
+  ]
+}

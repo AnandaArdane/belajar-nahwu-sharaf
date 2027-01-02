@@ -51,6 +51,7 @@ export function bacaRujukan() {
     Object.values(bacaFolder('data/kosakata/')).flatMap((b) => b.kata.map((k) => [k.id, k])),
   );
   const kurikulum = bacaJson('kurikulum/kurikulum.json');
+  const bentuk = bacaJson('data/materi/bentuk.json');
   return {
     kata: petaKata,
     kelas,
@@ -90,9 +91,11 @@ export function bacaRujukan() {
       ...[...kosakata.values()].map((k) => k.ar),
       // Ta' sukun di akhir fi'il, misalnya تَبَّتْ. Di data ia menyatu dengan fi'ilnya, jadi tidak punya potongan sendiri.
       'تْ',
+      // Nama wazan, misalnya أَفْعَلَ. Ini pola, bukan contoh kata, jadi boleh disebut di semua kalimat.
+      ...Object.keys(bentuk.wazan ?? {}),
     ]),
     arti: bacaJson('data/arti/arti-ayat.json').ayat,
-    bentuk: bacaJson('data/materi/bentuk.json'),
+    bentuk,
     istilah: bacaJson('data/materi/istilah.json'),
     syarat: bacaJson('data/materi/syarat.json'),
     surah: bacaJson('data/materi/surah.json'),
@@ -688,6 +691,26 @@ const HURUF = {
 // وَ dan تَـ untuk sumpah sekelas dengan huruf jar di sumber, tetapi artinya “demi” dan baru dikenalkan di 4.3.
 const sumpah = (p) => p.kelas === 'P' && p.peran === 'awalan' && /^[وت]/u.test(p.teks);
 
+/**
+ * Nomor wazan fi'il di sumber, '1' untuk mujarrad. Sumber tidak menulis nomornya untuk mujarrad, tetapi kadang juga
+ * lupa menulisnya untuk mazid, misalnya فَتَمَارَوْا۟ di 54:36:4. Jadi kata tanpa nomor baru dianggap mujarrad kalau
+ * lemanya cuma tiga huruf. Akar empat huruf bukan keduanya, hasilnya null.
+ */
+function nomorWazan(k, r) {
+  const nomor = /wazan=(\d+)/.exec(k.bentuk)?.[1];
+  const akar = k.akar.split(' ').length;
+  if (nomor) return akar === 3 ? nomor : null;
+  const [{ lema }] = inti(r.potongan.get(k.lokasi));
+  return akar === 3 && kerangka(lema).length <= 3 ? '1' : null;
+}
+
+/** Fi'il yang wazannya satu dari `dicari`. Selain fi'il pasti bukan. */
+function berwazan(k, r, cocok) {
+  if (k.jenis !== 'fiil') return k.jenis.includes('fiil') ? null : false;
+  const nomor = nomorWazan(k, r);
+  return nomor === null ? null : cocok(nomor);
+}
+
 /** Apakah satu potongan kata adalah huruf dengan tugas itu, misalnya `jar`. */
 export function hurufBertugas(tugas, p) {
   if (p.jenis !== 'huruf') return false;
@@ -1004,6 +1027,9 @@ export function penuhi(syarat, k, r) {
     const t = tempelan(potongan);
     return t && TEMPELAN[syarat](t, potongan);
   }
+  if (syarat === 'fiil=mazid') return berwazan(k, r, (n) => n !== '1');
+  const wazan = /^fiil=wazan(\d+)$/.exec(syarat)?.[1];
+  if (wazan) return berwazan(k, r, (n) => n === wazan);
   if (syarat === 'al') {
     if (kelas.get(k.lokasi).includes('DET')) return true;
     // ٱللَّه, ٱلَّذِينَ, dan sejenisnya: tampak berawalan ال, tetapi sumber tidak menandainya.

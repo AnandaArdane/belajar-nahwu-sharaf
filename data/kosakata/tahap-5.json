@@ -159,7 +159,8 @@
       {"arti": "sia-sia", "lokasi": "105:2:5", "kutipan": "itu sia-sia"}
     ]},
     {"id": "arsala", "ar": "أَرْسَلَ", "pelajaran": "5.13", "arti": [
-      {"arti": "mengirimkan", "lokasi": "105:3:1", "kutipan": "dan Dia mengirimkan"}
+      {"arti": "mengirimkan", "lokasi": "105:3:1", "kutipan": "dan Dia mengirimkan"},
+      {"arti": "mengutus", "lokasi": "9:33:3", "kutipan": "yang telah mengutus"}
     ]},
     {"id": "ashf", "ar": "عَصْف", "pelajaran": "5.13", "arti": [
       {"arti": "daun-daun", "lokasi": "105:5:2", "kutipan": "seperti daun-daun yang dimakan"}

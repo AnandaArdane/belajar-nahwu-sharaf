@@ -151,7 +151,7 @@ test('istilah yang belum sampai hanya boleh muncul sebagai tautan di penjelasan'
   const p = salin(berkas['2.3']);
   p.latihan[0].soal[0].alasan = 'Diawali ال, seperti isim setelah {hurufjar|huruf jar}.';
   assert.deepEqual(periksaPelajaran(p, r), []);
-  ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {wazan|wazan}.'; }, /belum punya ringkasan/);
+  ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {munada|munada}.'; }, /belum punya ringkasan/);
   ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {isim|isim.'; }, /tidak berpasangan/);
 });
 
@@ -1105,4 +1105,25 @@ test('kata yang menyala harus di potongan pertama ayatnya', () => {
 test('kata yang ditanyakan latihan pilah dan akar ikut dihitung', () => {
   const kata = { lokasi: '1:5:2' };
   for (const jenis of ['pilah', 'akar']) assert.deepEqual(DITANYA[jenis]({ kata }), ['1:5:2']);
+});
+
+test('syarat fiil=wazan dibaca dari sumber, dan kata yang nomornya lupa ditulis tidak dipakai', () => {
+  const cek = (syarat, lokasi) => penuhi(syarat, r.kata.get(lokasi), r);
+  assert.equal(cek('fiil=mazid', '99:2:1'), true); // وَأَخْرَجَتِ
+  assert.equal(cek('fiil=mazid', '96:2:1'), false); // خَلَقَ
+  assert.equal(cek('fiil=mazid', '110:1:3'), false); // نَصْرُ, isim
+  assert.equal(cek('fiil=mazid', '114:5:2'), null); // يُوَسْوِسُ, akarnya empat huruf
+  assert.equal(cek('fiil=wazan4', '99:2:1'), true);
+  assert.equal(cek('fiil=wazan2', '99:2:1'), false);
+  assert.equal(cek('fiil=wazan2', '55:2:1'), true); // عَلَّمَ
+  // فَتَمَارَوْا۟ dan فَتَعَاطَىٰ wazan تَفَاعَلَ, tetapi sumbernya tidak menulis nomornya.
+  assert.equal(cek('fiil=mazid', '54:36:4'), null);
+  assert.equal(cek('fiil=wazan6', '54:29:3'), null);
+});
+
+test('nama wazan harus pola ف ع ل dan punya rujukan', () => {
+  const dengan = (wazan) => periksaMateri({ ...r, bentuk: { ...r.bentuk, wazan } });
+  assert.deepEqual(dengan({ 'أَفْعَلَ': "Syadza al-'Arf" }), []);
+  assert.ok(dengan({ 'أَخْرَجَ': "Syadza al-'Arf" }).some((m) => /bukan pola/.test(m)));
+  assert.ok(dengan({ 'أَفْعَلَ': '' }).some((m) => /rujukannya belum diisi/.test(m)));
 });

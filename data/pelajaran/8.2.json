@@ -1,0 +1,430 @@
+{
+  "format": 1,
+  "id": "8.2",
+  "judul": "Enam bab tsulatsi mujarrad",
+  "pendek": "Enam bab fi'il",
+  "gambaran": "Bunyi huruf tengah fi'il berpasangan antara madhi dan mudhari'. Pasangannya ada enam, dan disebut enam bab.",
+  "poin": ["Mendengar huruf tengahnya", "Enam pasangan bunyinya", "Membaca pasangan di kamus"],
+  "warna": "fiil",
+  "kata": {"lokasi": "109:2:2", "teks": "أَعْبُدُ", "bagian": ["أَعْ", "بُ", "دُ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Mujarrad",
+          "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"},
+          "arti": "Fi'il yang akarnya tiga huruf, tanpa tambahan.",
+          "isi": "Artinya menciptakan. Hurufnya cuma خ ل ق, dan ketiganya huruf akar."
+        },
+        {
+          "nama": "Bab",
+          "kata": {"lokasi": "3:47:13", "teks": "يَخْلُقُ", "bagian": ["يَخْ", "لُ", "قُ"], "tandai": [1]},
+          "arti": "Pasangan bunyi tengah madhi dan mudhari'.",
+          "isi": "Madhinya khalaqa, tengahnya a. Di sini yakhluqu, tengahnya u. Pasangannya a, lalu u."
+        }
+      ],
+      "catatan": "Karena bunyi tengah {mudhari|mudhari'} sering tidak bisa ditebak. Kamus menulis pasangannya, jadi kamu perlu bisa membacanya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Huruf tengah mudhari'",
+          "baris": [
+            {
+              "teks": "Berbunyi u",
+              "ket": "Aku menyembah",
+              "kata": {"lokasi": "109:2:2", "teks": "أَعْبُدُ", "bagian": ["أَعْ", "بُ", "دُ"], "tandai": [1]}
+            },
+            {
+              "teks": "Berbunyi i",
+              "ket": "Membuat",
+              "kata": {"lokasi": "2:26:6", "teks": "يَضْرِبَ", "bagian": ["يَضْ", "رِ", "بَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Berbunyi a",
+              "ket": "Kalian mengetahui",
+              "kata": {"lokasi": "102:3:3", "teks": "تَعْلَمُونَ", "bagian": ["تَعْ", "لَ", "مُونَ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "lihat huruf tengah akarnya, bukan huruf terakhir. Huruf terakhir berubah karena {irab|i'rab}."
+    },
+    "dalam": {
+      "judul": "Ada petunjuk kecilnya",
+      "isi": "Sebagian besar dihafal, tetapi beberapa {bab|bab} punya ciri.",
+      "baris": [
+        {
+          "teks": "Bab 3: a, lalu a",
+          "ket": "Ada huruf tenggorokan, seperti ح atau ع",
+          "kata": {"lokasi": "34:26:6", "teks": "يَفْتَحُ", "bagian": ["يَفْ", "تَ", "حُ"], "tandai": [1]}
+        },
+        {
+          "teks": "Bab 5: u, lalu u",
+          "ket": "Biasanya sifat, misalnya berat",
+          "kata": {"lokasi": "101:6:3", "teks": "ثَقُلَتْ", "bagian": ["ثَ", "قُ", "لَتْ"], "tandai": [1]}
+        },
+        {
+          "teks": "Bab 6: i, lalu i",
+          "ket": "Jumlahnya sedikit. Mewarisi aku",
+          "kata": {"lokasi": "19:6:1", "teks": "يَرِثُنِى", "bagian": ["يَ", "رِ", "ثُنِى"], "tandai": [1]}
+        }
+      ],
+      "rujukan": "Nuzhat ath-Tharf, syarah Bina' al-Af'al"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Di bahasa Inggris, “sing” menjadi “sang”, tetapi “bring” menjadi “brought”. Kamu harus menghafal pasangannya. {fiil|Fi'il} Arab juga begitu: bunyi tengah {madhi|madhi} dan {mudhari|mudhari'} dihafal berpasangan.",
+          "Untungnya, pasangannya cuma enam."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa yang dicari di tabel ini?",
+        "isi": [
+          "{fiil|Fi'il} tiga huruf punya tiga tempat: depan, tengah, dan belakang. Huruf depan dan belakang polanya tetap. Yang berbeda-beda cuma bunyi huruf tengahnya.",
+          "Bunyi tengah {madhi|madhi} bisa a, i, atau u. Bunyi tengah {mudhari|mudhari'} juga begitu. Dari semua kemungkinan, yang dipakai cuma enam pasangan. Setiap pasangan disebut satu {bab|bab}.",
+          "Contohnya nashara. Huruf tengahnya sha, berbunyi a. {mudhari|Mudhari}'nya yanshuru, huruf tengahnya shu, berbunyi u. Jadi pasangannya a, u."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Enam bab dan cara membacanya",
+        "isi": "Setiap baris satu {bab|bab}. Lihat huruf tengah kedua katanya, lalu cocokkan bunyinya.",
+        "grup": [
+          {
+            "baris": [
+              {"nama": "Bab 1: a, lalu u", "arti": "menolong", "kata": {"bentuk": "نَصَرَ يَنْصُرُ"}, "baca": "nashara, yanshuru"},
+              {"nama": "Bab 2: a, lalu i", "arti": "memukul", "kata": {"bentuk": "ضَرَبَ يَضْرِبُ"}, "baca": "dharaba, yadhribu"},
+              {"nama": "Bab 3: a, lalu a", "arti": "membuka", "kata": {"bentuk": "فَتَحَ يَفْتَحُ"}, "baca": "fataha, yaftahu"},
+              {"nama": "Bab 4: i, lalu a", "arti": "mengetahui", "kata": {"bentuk": "عَلِمَ يَعْلَمُ"}, "baca": "'alima, ya'lamu"},
+              {"nama": "Bab 5: u, lalu u", "arti": "bagus", "kata": {"bentuk": "حَسُنَ يَحْسُنُ"}, "baca": "hasuna, yahsunu"},
+              {"nama": "Bab 6: i, lalu i", "arti": "mewarisi", "kata": {"bentuk": "وَرِثَ يَرِثُ"}, "baca": "waritsa, yaritsu"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Membaca pasangan di kamus",
+        "isi": "Kamu cuma perlu mendengar satu bunyi di tiap bentuk.",
+        "baris": [
+          {
+            "teks": "Lihat madhinya",
+            "ket": "Cari huruf akar yang di tengah. Di sini صَ, berbunyi a",
+            "kata": [{"bentuk": "نَصَرَ"}]
+          },
+          {
+            "teks": "Lihat mudhari'nya",
+            "ket": "Cari huruf yang sama. Sekarang صُ, berbunyi u",
+            "kata": [{"bentuk": "يَنْصُرُ"}]
+          },
+          {"teks": "Cocokkan pasangannya", "ket": "a lalu u, berarti bab 1"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Kafirun ayat 2",
+        "isi": "Cari huruf akar yang tengah di setiap {mudhari|mudhari'}.",
+        "ayat": {"lokasi": "109:2:1-4", "teks": "لَآ أَعْبُدُ مَا تَعْبُدُونَ"},
+        "baris": [
+          {"arti": "tidak", "baca": "laa", "kata": {"lokasi": "109:2:1", "teks": "لَآ"}},
+          {
+            "arti": "aku menyembah. Huruf tengahnya ب, berbunyi u",
+            "baca": "a'budu",
+            "kata": {"lokasi": "109:2:2", "teks": "أَعْبُدُ", "bagian": ["أَعْ", "بُ", "دُ"], "tandai": [1]}
+          },
+          {"arti": "apa yang", "baca": "maa", "kata": {"lokasi": "109:2:3", "teks": "مَا"}},
+          {
+            "arti": "kalian menyembah. Huruf ب tetap berbunyi u",
+            "baca": "ta'buduuna",
+            "kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ", "bagian": ["تَعْ", "بُ", "دُونَ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Pelakunya berganti, tetapi bunyi tengahnya tetap u."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Bunyi yang dilihat adalah bunyi paling akhir",
+            "benar": "Bukan. Di يَنْصُرُ, yang dilihat adalah صُ di tengah, bukan رُ di akhir."
+          },
+          {
+            "salah": "Kalau madhinya a, {mudhari|mudhari}'nya pasti a",
+            "benar": "Belum tentu. {madhi|Madhi} yang berbunyi a bisa masuk {bab|bab} 1, 2, atau 3."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba dengarkan huruf tengahnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu mudhari' yang huruf tengahnya berbunyi u.",
+          "ajak": "Lewati huruf depannya dulu.",
+          "ubin": [
+            {"kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}, "teks": "kami menyembah"},
+            {"kata": {"lokasi": "2:26:6", "teks": "يَضْرِبَ"}, "teks": "membuat"},
+            {"kata": {"lokasi": "109:2:2", "teks": "أَعْبُدُ"}, "teks": "aku menyembah"},
+            {"kata": {"lokasi": "90:8:2", "teks": "نَجْعَل"}, "teks": "kami menjadikan"},
+            {"kata": {"lokasi": "2:282:19", "teks": "يَكْتُبَ"}, "teks": "menulis"},
+            {"kata": {"lokasi": "102:3:3", "teks": "تَعْلَمُونَ"}, "teks": "kalian mengetahui"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari huruf tengah akarnya, lalu dengarkan bunyinya.",
+          "nama": "Berbunyi u",
+          "isi": "Benar. Huruf tengah akarnya berbunyi u, seperti يَنْصُرُ."
+        },
+        {
+          "minta": "عَلِمَ يَعْلَمُ punya huruf tengah i, lalu a. Itu bab ke berapa?",
+          "ajak": "Cari pasangan i, lalu a.",
+          "ubin": [
+            {"teks": "bab 2"},
+            {"teks": "bab 4"},
+            {"teks": "bab 6"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Ingat urutannya: bab 1 sampai 3 madhinya a.",
+          "nama": "Bab 4",
+          "kata": {"lokasi": "102:3:3", "teks": "تَعْلَمُونَ"},
+          "isi": "Benar. Di ayat ini artinya kalian akan mengetahui."
+        },
+        {
+          "minta": "ضَرَبَ يَضْرِبُ dibaca dharaba, yadhribu. Apa bunyi tengahnya?",
+          "ajak": "Lihat huruf tengahnya, ر.",
+          "ubin": [
+            {"teks": "a, lalu u"},
+            {"teks": "a, lalu i"},
+            {"teks": "i, lalu a"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Lihat ra di madhi, lalu ri di mudhari'.",
+          "nama": "Bab 2",
+          "kata": {"lokasi": "13:17:24", "teks": "يَضْرِبُ"},
+          "isi": "Benar. Huruf tengahnya ر: ra di madhi, lalu ri di mudhari'."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Dengarkan huruf tengahnya",
+      "isi": "Di {fiil|fi'il} tiga huruf, yang berbeda cuma bunyi huruf tengah. Di {mudhari|mudhari'}, bunyinya bisa u, i, atau a.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "menulis, u",
+            "kata": {"lokasi": "2:79:3", "teks": "يَكْتُبُونَ", "bagian": ["يَكْ", "تُ", "بُونَ"], "tandai": [1], "dari": ["yaktub"]}
+          },
+          {
+            "label": "memberi ampun, i",
+            "kata": {"lokasi": "3:129:8", "teks": "يَغْفِرُ", "bagian": ["يَغْ", "فِ", "رُ"], "tandai": [1], "dari": ["yaghfir"]}
+          },
+          {"label": "mengetahui, a", "kata": {"lokasi": "2:77:5", "teks": "يَعْلَمُ", "bagian": ["يَعْ", "لَ", "مُ"], "tandai": [1]}}
+        ]
+      }
+    },
+    {
+      "judul": "Bunyinya berpasangan",
+      "isi": "Madhinya khalaqa, {mudhari|mudhari}'nya yakhluqu. Pasangannya a, lalu u. Inilah yang disebut {bab|bab} 1.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "madhi", "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ", "bagian": ["خَ", "لَ", "قَ"], "tandai": [1]}},
+          {"label": "mudhari'", "kata": {"lokasi": "3:47:13", "teks": "يَخْلُقُ", "bagian": ["يَخْ", "لُ", "قُ"], "tandai": [1]}}
+        ]
+      }
+    },
+    {
+      "judul": "Hafalkan per kata",
+      "isi": "{madhi|Madhi} yang tengahnya a bisa masuk {bab|bab} 1, 2, atau 3. Jadi setiap bertemu {fiil|fi'il} baru, hafalkan madhi dan {mudhari|mudhari}'nya sekaligus.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "madhi, mengetahui", "kata": {"lokasi": "2:60:15", "teks": "عَلِمَ", "bagian": ["عَ", "لِ", "مَ"], "tandai": [1]}},
+          {"label": "mudhari'nya", "kata": {"lokasi": "2:77:5", "teks": "يَعْلَمُ", "bagian": ["يَعْ", "لَ", "مُ"], "tandai": [1]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang tengahnya u?",
+    "rujukan": "Nuzhat ath-Tharf, syarah Bina' al-Af'al",
+    "benar": "Huruf tengah {kunci} berbunyi u.",
+    "salah": "Huruf tengah {pilihan} tidak berbunyi u.",
+    "lulus": "Kamu bisa mendengar huruf tengahnya. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "2:79:3", "teks": "يَكْتُبُونَ"},
+          {"lokasi": "3:129:8", "teks": "يَغْفِرُ", "alasan": "Huruf tengahnya ف, berbunyi i."},
+          {"lokasi": "2:77:5", "teks": "يَعْلَمُ", "alasan": "Huruf tengahnya ل, berbunyi a."},
+          {"lokasi": "14:42:6", "teks": "يَعْمَلُ", "alasan": "Huruf tengahnya م, berbunyi a."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya menulis."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "2:57:18", "teks": "يَظْلِمُونَ", "alasan": "Huruf tengahnya ل, berbunyi i."},
+          {"lokasi": "34:26:6", "teks": "يَفْتَحُ", "alasan": "Huruf tengahnya ت, berbunyi a."},
+          {"lokasi": "3:77:19", "teks": "يَنظُرُ"},
+          {"lokasi": "5:17:13", "teks": "يَمْلِكُ", "alasan": "Huruf tengahnya ل, berbunyi i."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya melihat."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "2:85:31", "teks": "يَفْعَلُ", "alasan": "Huruf tengahnya ع, berbunyi a."},
+          {"lokasi": "3:47:13", "teks": "يَخْلُقُ"},
+          {"lokasi": "2:26:6", "teks": "يَضْرِبَ", "alasan": "Huruf tengahnya ر, berbunyi i."},
+          {"lokasi": "5:109:2", "teks": "يَجْمَعُ", "alasan": "Huruf tengahnya م, berbunyi a."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya menciptakan."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "76:5:3", "teks": "يَشْرَبُونَ", "alasan": "Huruf tengahnya ر, berbunyi a."},
+          {"lokasi": "2:79:24", "teks": "يَكْسِبُونَ", "alasan": "Huruf tengahnya س, berbunyi i."},
+          {"lokasi": "2:18:6", "teks": "يَرْجِعُونَ", "alasan": "Huruf tengahnya ج, berbunyi i."},
+          {"lokasi": "4:124:12", "teks": "يَدْخُلُونَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya mereka masuk."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "2:113:24", "teks": "يَحْكُمُ"},
+          {"lokasi": "24:43:37", "teks": "يَذْهَبُ", "alasan": "Huruf tengahnya ه, berbunyi a."},
+          {"lokasi": "3:129:8", "teks": "يَغْفِرُ", "alasan": "Huruf tengahnya ف, berbunyi i."},
+          {"lokasi": "2:146:6", "teks": "يَعْرِفُونَ", "alasan": "Huruf tengahnya ر, berbunyi i."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya mengadili."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Huruf tengah mudhari'",
+    "baris": [
+      {
+        "kata": {"lokasi": "2:79:3", "teks": "يَكْتُبُونَ", "bagian": ["يَكْ", "تُ", "بُونَ"], "tandai": [1], "dari": ["yaktub"]},
+        "teks": "Berbunyi u, misalnya bab 1"
+      },
+      {
+        "kata": {"lokasi": "3:129:8", "teks": "يَغْفِرُ", "bagian": ["يَغْ", "فِ", "رُ"], "tandai": [1], "dari": ["yaghfir"]},
+        "teks": "Berbunyi i, misalnya bab 2"
+      },
+      {
+        "kata": {"lokasi": "2:77:5", "teks": "يَعْلَمُ", "bagian": ["يَعْ", "لَ", "مُ"], "tandai": [1]},
+        "teks": "Berbunyi a, misalnya bab 3 dan 4"
+      }
+    ],
+    "isi": "Bunyi huruf tengah {madhi|madhi} dan {mudhari|mudhari'} berpasangan. Ada enam pasangan, dan pasangannya dihafal bersama katanya.",
+    "selain": {
+      "kata": {"lokasi": "19:6:1", "teks": "يَرِثُنِى", "bagian": ["يَ", "رِ", "ثُنِى"], "tandai": [1]},
+      "teks": "Bab 6: i, lalu i. Jumlahnya sedikit."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "akar",
+      "judul": "Temukan tiga huruf akarnya",
+      "petunjuk": "Lepaskan dulu huruf tambahannya.",
+      "penjelasan": "Akarnya {akar}. Di al-Quran ada {seakar} kata dari akar ini.",
+      "soal": [
+        {
+          "id": "akar-1",
+          "kata": {"lokasi": "2:79:3", "teks": "يَكْتُبُونَ"},
+          "huruf": ["ي", "ك", "ت", "ب", "و", "ن"],
+          "akar": "ك ت ب",
+          "seakar": 319
+        },
+        {"id": "akar-2", "kata": {"lokasi": "3:129:8", "teks": "يَغْفِرُ"}, "huruf": ["ي", "غ", "ف", "ر"], "akar": "غ ف ر", "seakar": 234},
+        {"id": "akar-3", "kata": {"lokasi": "3:47:13", "teks": "يَخْلُقُ"}, "huruf": ["ي", "خ", "ل", "ق"], "akar": "خ ل ق", "seakar": 261},
+        {"id": "akar-4", "kata": {"lokasi": "2:113:24", "teks": "يَحْكُمُ"}, "huruf": ["ي", "ح", "ك", "م"], "akar": "ح ك م", "seakar": 210},
+        {
+          "id": "akar-5",
+          "kata": {"lokasi": "76:5:3", "teks": "يَشْرَبُونَ"},
+          "huruf": ["ي", "ش", "ر", "ب", "و", "ن"],
+          "akar": "ش ر ب",
+          "seakar": 39
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["yaktub", "yalamu", "yaghfir", "yandzur", "yarits"],
+          "kata": ["yandzur", "yarits", "yaktub", "yaghfir", "yalamu"],
+          "ingat": {
+            "yaktub": "Seakar dengan kitab.",
+            "yalamu": "Seakar dengan ilmu.",
+            "yaghfir": "Huruf tengahnya berbunyi i.",
+            "yandzur": "Huruf tengahnya berbunyi u, jadi bab 1.",
+            "yarits": "Madhinya waritsa, jadi bab 6."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "3:47:12-15", "kata": ["ٱللَّهُ", "يَخْلُقُ", "مَا", "يَشَآءُ ۚ"]},
+        {"lokasi": "2:79:1-4", "kata": ["فَوَيْلٌ", "لِّلَّذِينَ", "يَكْتُبُونَ", "ٱلْكِتَـٰبَ"]},
+        {"lokasi": "3:129:8-10", "kata": ["يَغْفِرُ", "لِمَن", "يَشَآءُ"]},
+        {"lokasi": "82:12:1-2", "kata": ["يَعْلَمُونَ", "مَا"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "3:47:13",
+          "pilihan": ["yalamu", "khalaqa", "yaktub", "yaghfir"],
+          "jawab": 1,
+          "alasan": "Ini mudhari'nya: yakhluqu."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "2:79:3",
+          "pilihan": ["yaktub", "yaghfir", "yalamu", "yandzur"],
+          "jawab": 0,
+          "alasan": "Akhiran -uuna menunjukkan pelakunya mereka."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "3:129:8",
+          "pilihan": ["yaktub", "yandzur", "yaghfir", "yalamu"],
+          "jawab": 2,
+          "alasan": "Huruf tengahnya ف, berbunyi i."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "82:12:1",
+          "pilihan": ["yaghfir", "yaktub", "yandzur", "yalamu"],
+          "jawab": 3,
+          "alasan": "Huruf tengahnya ل, berbunyi a. Pelakunya mereka."
+        }
+      ]
+    }
+  ]
+}

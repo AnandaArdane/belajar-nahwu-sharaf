@@ -135,12 +135,17 @@ export class Konteks {
     }
   }
 
+  /** Bentuk contoh, atau nama wazan, yang terdaftar di bentuk.json dengan rujukannya. */
+  bentukAda(teks) {
+    return ['bentuk', 'wazan'].some((b) => Object.hasOwn(this.r.bentuk[b] ?? {}, teks));
+  }
+
   /** Kata berharakat di dalam kalimat harus sama persis dengan data. Huruf lepas dan ال boleh. */
   arab(s, di, bentuk = false) {
     for (const [k] of s.matchAll(/[\p{Script=Arabic}\p{M}\u0640]+/gu)) {
       const kata = k.replace(/[،؟؛]/g, '');
       if (!/\p{M}/u.test(kata)) continue;
-      if (bentuk && Object.hasOwn(this.r.bentuk.bentuk, kata)) continue;
+      if (bentuk && this.bentukAda(kata)) continue;
       if (!this.r.tulisan.has(kata) && !this.r.tulisan.has(kata.replace(/\u0640$/, ''))) {
         this.catat(di, `${kata} tidak ada di data al-Quran atau kosakata`);
       }
@@ -214,7 +219,7 @@ export class Konteks {
     let teks;
     if (contoh) {
       if (!contohBentuk) this.catat(di, 'bentuk contoh cuma boleh di uraian');
-      else if (!Object.hasOwn(this.r.bentuk.bentuk, w.bentuk)) this.catat(di, `bentuk ${w.bentuk} belum ada di bentuk.json`);
+      else if (!this.bentukAda(w.bentuk)) this.catat(di, `bentuk ${w.bentuk} belum ada di bentuk.json`);
       teks = w.bentuk;
       hasil = [];
     } else if (dariKosakata) {

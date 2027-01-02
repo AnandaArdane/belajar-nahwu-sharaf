@@ -188,8 +188,10 @@ export function periksaMateri(r) {
       if (x.label !== undefined) c.teks(x.label, `${di}.contoh[${n}].label`, { maks: BATAS.pilihan });
     });
   }
-  for (const [teks, rujukan] of Object.entries(r.bentuk.bentuk)) {
-    const di = `bentuk.${teks}`;
+  const semuaBentuk = ['bentuk', 'wazan'].flatMap((b) => Object.entries(r.bentuk[b] ?? {}).map(([t, x]) => [b, t, x]));
+  for (const [bidang, teks, rujukan] of semuaBentuk) {
+    const di = `${bidang}.${teks}`;
+    if (bidang === 'wazan' && !/ف.*ع.*ل/u.test(teks)) c.catat(di, 'bukan pola ف ع ل');
     if (typeof rujukan !== 'string' || !rujukan.trim()) c.catat(di, 'rujukannya belum diisi');
     if (!/\p{Script=Arabic}/u.test(teks)) c.catat(di, 'bukan tulisan Arab');
   }

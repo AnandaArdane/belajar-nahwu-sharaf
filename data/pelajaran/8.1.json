@@ -1,0 +1,455 @@
+{
+  "format": 1,
+  "id": "8.1",
+  "judul": "Wazan, timbangan kata",
+  "gambaran": "Wazan adalah pola kata. Huruf akarnya diganti ف ع ل, supaya kata yang polanya sama mudah dikenali.",
+  "poin": ["Mengganti akar dengan ف ع ل", "Menyalin huruf tambahan", "Membaca arti dari polanya"],
+  "warna": "netral",
+  "kata": {"lokasi": "2:282:17", "teks": "كَاتِبٌ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Wazan",
+          "kata": {"lokasi": "2:282:17", "teks": "كَاتِبٌ"},
+          "arti": "Pola kata. Huruf akarnya diganti ف, ع, dan ل.",
+          "isi": "Akar kata ini ك ت ب, artinya menulis. Wazannya فَاعِل, pola untuk pelaku. Jadi artinya penulis."
+        }
+      ],
+      "catatan": "Karena kata yang wazannya sama sering punya arti yang mirip. Satu {wazan|wazan} bisa membuka puluhan kata baru."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Cara menimbang kata",
+          "baris": [
+            {
+              "teks": "Ganti huruf akarnya",
+              "ket": "Akarnya ك ت ب, menjadi ف ع ل",
+              "kata": {"lokasi": "2:282:17", "teks": "كَاتِبٌ", "bagian": ["كَ", "ا", "تِبٌ"], "tandai": [0, 2]}
+            },
+            {
+              "teks": "Salin huruf tambahannya",
+              "ket": "Alif bukan huruf akar",
+              "kata": {"lokasi": "2:282:17", "teks": "كَاتِبٌ", "bagian": ["كَ", "ا", "تِبٌ"], "tandai": [1]}
+            },
+            {
+              "teks": "Huruf akar dobel ikut dobel",
+              "ket": "Wazannya فَعَّلَ",
+              "kata": {"lokasi": "96:13:3", "teks": "كَذَّبَ", "bagian": ["كَ", "ذَّ", "بَ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "huruf yang berubah dikembalikan dulu ke asalnya. قَالَ berwazan فَعَلَ, karena akarnya ق و ل."
+    },
+    "dalam": {
+      "judul": "Nama tiap hurufnya",
+      "isi": "Di ilmu {sharaf|sharaf}, huruf akar disebut dengan nama dari timbangannya.",
+      "baris": [
+        {
+          "teks": "Huruf akar pertama",
+          "ket": "Fa' fi'il",
+          "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ", "bagian": ["خَ", "لَقَ"], "tandai": [0]}
+        },
+        {
+          "teks": "Huruf akar kedua",
+          "ket": "'Ain fi'il",
+          "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ", "bagian": ["خَ", "لَ", "قَ"], "tandai": [1]}
+        },
+        {
+          "teks": "Huruf akar ketiga",
+          "ket": "Lam fi'il",
+          "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ", "bagian": ["خَلَ", "قَ"], "tandai": [1]}
+        },
+        {"teks": "Akar empat huruf", "ket": "Lamnya ditulis dua kali: فَعْلَلَ", "kata": {"lokasi": "114:5:2", "teks": "يُوَسْوِسُ"}}
+      ],
+      "rujukan": "Syadza al-'Arf, bab mizan sharfi"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Di bahasa Indonesia, kata “penulis”, “penyanyi”, dan “pelari” punya pola yang sama: pe- di depan, artinya orang yang melakukan. Kamu mengenali polanya, walaupun kata dasarnya berbeda.",
+          "{wazan|Wazan} bekerja seperti itu. Bedanya, pola Arab sering disisipkan di tengah kata."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kenapa satu akar bisa jadi banyak kata?",
+        "isi": [
+          "Di bahasa Indonesia, “tulis” bisa menjadi “penulis”, “tertulis”, dan “tulisan”. Dasarnya satu, lalu awalan dan akhirannya berganti.",
+          "Bahasa Arab juga begitu, tetapi perubahannya sering di dalam kata. Tiga huruf akarnya tetap, lalu diberi {harakat|harakat} atau huruf tambahan. Setiap susunan membawa arti sendiri."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Cirinya satu per satu",
+        "isi": ["Jadi satu kata berisi dua hal: akarnya memberi arti dasar, wazannya memberi jenis artinya."],
+        "baris": [
+          {
+            "teks": "Faa'il",
+            "ket": "Orang yang melakukan",
+            "kata": [{"bentuk": "فَاعِل"}]
+          },
+          {
+            "teks": "Maf'uul",
+            "ket": "Yang dikenai perbuatan",
+            "kata": [{"bentuk": "مَفْعُول"}]
+          },
+          {
+            "teks": "Maf'al",
+            "ket": "Sering berarti tempat",
+            "kata": [{"bentuk": "مَفْعَل"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Satu akar, banyak wazan",
+        "isi": "Semuanya dari akar ك ت ب, artinya menulis. Cocokkan setiap kata dengan nama wazannya.",
+        "grup": [
+          {
+            "baris": [
+              {"nama": "Wazan فَعَلَ", "arti": "menulis", "kata": {"lokasi": "2:187:28", "teks": "كَتَبَ"}, "baca": "kataba"},
+              {"nama": "Wazan فَاعِل", "arti": "penulis", "kata": {"bentuk": "كَاتِب"}, "baca": "kaatib"},
+              {"nama": "Wazan مَفْعُول", "arti": "tertulis", "kata": {"bentuk": "مَكْتُوب"}, "baca": "maktuub"},
+              {"nama": "Wazan مَفْعَل", "arti": "tempat menulis, kantor", "kata": {"bentuk": "مَكْتَب"}, "baca": "maktab"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Menimbang كَاتِبٌ",
+        "isi": "Ikuti empat langkah ini untuk kata apa saja.",
+        "baris": [
+          {"teks": "Cari akarnya", "ket": "Tiga huruf yang selalu ada: ك ت ب"},
+          {"teks": "Pasangkan dengan ف ع ل", "ket": "ك dengan ف, lalu ت dengan ع, lalu ب dengan ل"},
+          {"teks": "Salin huruf sisanya", "ket": "Alif bukan huruf akar, jadi ditulis apa adanya"},
+          {
+            "teks": "Salin harakatnya",
+            "ket": "Bunyinya kaatib, jadi wazannya faa'il",
+            "kata": [
+              {"bentuk": "كَاتِب"},
+              {"bentuk": "فَاعِل"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-A'raf ayat 157",
+        "isi": "Kata ini artinya tertulis. Lihat hurufnya satu per satu.",
+        "ayat": {"lokasi": "7:157:8", "teks": "مَكْتُوبًا"},
+        "baris": [
+          {
+            "arti": "Tambahan, jadi disalin",
+            "baca": "ma-",
+            "kata": {"lokasi": "7:157:8", "teks": "مَكْتُوبًا", "bagian": ["مَ", "كْتُوبًا"], "tandai": [0]}
+          },
+          {
+            "arti": "Huruf akar pertama, diganti ف",
+            "baca": "k",
+            "kata": {"lokasi": "7:157:8", "teks": "مَكْتُوبًا", "bagian": ["مَ", "كْ", "تُوبًا"], "tandai": [1]}
+          },
+          {
+            "arti": "Huruf akar kedua, diganti ع",
+            "baca": "tu",
+            "kata": {"lokasi": "7:157:8", "teks": "مَكْتُوبًا", "bagian": ["مَكْ", "تُ", "وبًا"], "tandai": [1]}
+          },
+          {
+            "arti": "Tambahan, jadi disalin",
+            "baca": "uu",
+            "kata": {"lokasi": "7:157:8", "teks": "مَكْتُوبًا", "bagian": ["مَكْتُ", "و", "بًا"], "tandai": [1]}
+          },
+          {
+            "arti": "Huruf akar ketiga, diganti ل",
+            "baca": "ban",
+            "kata": {"lokasi": "7:157:8", "teks": "مَكْتُوبًا", "bagian": ["مَكْتُو", "بً", "ا"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Jadi wazannya مَفْعُول. Akhiran -an cuma tanda {nashab|nashab}, jadi tidak ikut ditimbang."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Huruf ف ع ل adalah bagian dari katanya",
+            "benar": "Bukan. Ketiganya cuma pengganti, seperti huruf x di pelajaran matematika."
+          },
+          {
+            "salah": "Setiap kata berawalan م punya akar yang diawali م",
+            "benar": "Periksa dulu. Pada مَكْتُوبًا, م adalah tambahan, dan akarnya ك ت ب."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba timbang katanya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata yang berwazan فَاعِل.",
+          "ajak": "Dengarkan polanya: aa, lalu i.",
+          "ubin": [
+            {"kata": {"lokasi": "2:282:17", "teks": "كَاتِبٌ"}, "teks": "penulis"},
+            {"kata": {"lokasi": "7:157:8", "teks": "مَكْتُوبًا"}, "teks": "tertulis"},
+            {"kata": {"lokasi": "113:5:3", "teks": "حَاسِدٍ"}, "teks": "pendengki"},
+            {"kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}, "teks": "pertolongan"},
+            {"kata": {"lokasi": "90:3:1", "teks": "وَوَالِدٍ"}, "teks": "ayah"},
+            {"kata": {"lokasi": "96:13:3", "teks": "كَذَّبَ"}, "teks": "mendustakan"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari alif sesudah huruf akar pertama.",
+          "nama": "Wazan فَاعِل",
+          "isi": "Benar. Ada alif sesudah huruf akar pertama, dan huruf akar keduanya berbunyi i."
+        },
+        {
+          "minta": "Apa wazan مَكْتُوبًا? Artinya tertulis, akarnya ك ت ب.",
+          "ajak": "Cocokkan huruf tambahannya.",
+          "ubin": [
+            {"kata": {"bentuk": "فَاعِل"}},
+            {"kata": {"bentuk": "مَفْعُول"}},
+            {"kata": {"bentuk": "فَعَّال"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Lihat huruf di depan akarnya.",
+          "nama": "Wazan مَفْعُول",
+          "kata": {"lokasi": "7:157:8", "teks": "مَكْتُوبًا"},
+          "isi": "Benar. Mim dan wawu adalah tambahan, jadi disalin. Akhiran -an di ayat cuma tanda nashab."
+        },
+        {
+          "minta": "Kata حَاسِدٍ artinya pendengki, akarnya ح س د. Apa wazannya?",
+          "ajak": "Lihat letak alifnya.",
+          "ubin": [
+            {"kata": {"bentuk": "فَاعِل"}},
+            {"kata": {"bentuk": "مَفْعُول"}},
+            {"kata": {"lokasi": "7:155:20", "teks": "فَعَلَ"}}
+          ],
+          "benar": [0],
+          "salah": "Belum. Cari alif sesudah huruf pertamanya.",
+          "nama": "Wazan فَاعِل",
+          "kata": {"lokasi": "113:5:3", "teks": "حَاسِدٍ"},
+          "isi": "Benar. Ada alif sesudah ح, lalu س berbunyi i."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Ganti huruf akarnya",
+      "isi": "Akar “penulis” adalah ك ت ب. Gantilah dengan ف ع ل, lalu salin harakatnya. Hasilnya {wazan|wazan} فَاعِل, pola untuk pelaku.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "penulis",
+            "kata": {"lokasi": "2:282:17", "teks": "كَاتِبٌ", "bagian": ["كَ", "ا", "تِبٌ"], "tandai": [0, 2], "dari": ["katib"]}
+          },
+          {
+            "label": "orang yang dengki",
+            "kata": {"lokasi": "113:5:3", "teks": "حَاسِدٍ", "bagian": ["حَ", "ا", "سِدٍ"], "tandai": [0, 2], "dari": ["hasid"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Salin tambahannya",
+      "isi": "Mim dan wawu di kata ini bukan huruf akar, jadi disalin. Wazannya مَفْعُول, pola untuk yang dikenai perbuatan.",
+      "visual": {
+        "jenis": "kata",
+        "kata": {"lokasi": "7:157:8", "teks": "مَكْتُوبًا", "bagian": ["مَ", "كْتُ", "و", "بًا"], "tandai": [0, 2], "dari": ["maktub"]}
+      }
+    },
+    {
+      "judul": "Huruf dobel ikut dobel",
+      "isi": "Huruf akar yang ditasydid juga ditasydid di wazannya. Dua kata ini berwazan فَعَّلَ.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "mengajarkan",
+            "kata": {"lokasi": "55:2:1", "teks": "عَلَّمَ", "bagian": ["عَ", "لَّ", "مَ"], "tandai": [1], "dari": ["allama"]}
+          },
+          {
+            "label": "mendustakan",
+            "kata": {"lokasi": "75:32:2", "teks": "كَذَّبَ", "bagian": ["كَ", "ذَّ", "بَ"], "tandai": [1], "dari": ["kadzdzaba"]}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang berwazan فَاعِل?",
+    "rujukan": "Syadza al-'Arf, bab mizan sharfi",
+    "benar": "{kunci} berwazan فَاعِل.",
+    "salah": "Wazan {pilihan} bukan فَاعِل.",
+    "lulus": "Kamu bisa menimbang kata. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "7:157:8", "teks": "مَكْتُوبًا", "alasan": "Diawali mim, jadi wazannya مَفْعُول."},
+          {"lokasi": "2:282:17", "teks": "كَاتِبٌ"},
+          {"lokasi": "96:2:1", "teks": "خَلَقَ", "alasan": "Cuma tiga huruf, jadi wazannya فَعَلَ."},
+          {"lokasi": "75:32:2", "teks": "كَذَّبَ", "alasan": "Huruf tengahnya dobel, jadi فَعَّلَ."}
+        ],
+        "jawab": 1,
+        "alasan": "Ada alif sesudah huruf akar pertama."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "112:1:4", "teks": "أَحَدٌ", "alasan": "Tidak ada alif sesudah huruf pertama."},
+          {"lokasi": "55:2:1", "teks": "عَلَّمَ", "alasan": "Huruf tengahnya dobel, jadi فَعَّلَ."},
+          {"lokasi": "113:5:3", "teks": "حَاسِدٍ"},
+          {"lokasi": "2:173:24", "teks": "غَفُورٌ", "alasan": "Ada wawu, jadi wazannya فَعُول."}
+        ],
+        "jawab": 2,
+        "alasan": "Akarnya ح س د, dan س berbunyi i."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "21:5:9", "teks": "شَاعِرٌ"},
+          {"lokasi": "104:2:2", "teks": "جَمَعَ", "alasan": "Cuma tiga huruf, jadi فَعَلَ."},
+          {"lokasi": "2:29:19", "teks": "عَلِيمٌ", "alasan": "Ada ya', jadi wazannya فَعِيل."},
+          {"lokasi": "16:14:3", "teks": "سَخَّرَ", "alasan": "Huruf tengahnya dobel, jadi فَعَّلَ."}
+        ],
+        "jawab": 0,
+        "alasan": "Akarnya ش ع ر, artinya penyair."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "2:102:9", "teks": "كَفَرَ", "alasan": "Cuma tiga huruf, jadi فَعَلَ."},
+          {"lokasi": "85:3:2", "teks": "وَمَشْهُودٍ", "alasan": "Diawali mim, jadi مَفْعُول."},
+          {"lokasi": "35:30:8", "teks": "شَكُورٌ", "alasan": "Ada wawu, jadi فَعُول."},
+          {"lokasi": "2:217:45", "teks": "كَافِرٌ"}
+        ],
+        "jawab": 3,
+        "alasan": "Akarnya ك ف ر, artinya orang kafir."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "1:7:6", "teks": "ٱلْمَغْضُوبِ", "alasan": "Ada mim, jadi مَفْعُول."},
+          {"lokasi": "51:52:11", "teks": "سَاحِرٌ"},
+          {"lokasi": "38:4:10", "teks": "كَذَّابٌ", "alasan": "Huruf tengahnya dobel, jadi فَعَّال."},
+          {"lokasi": "3:37:11", "teks": "دَخَلَ", "alasan": "Cuma tiga huruf, jadi فَعَلَ."}
+        ],
+        "jawab": 1,
+        "alasan": "Akarnya س ح ر, artinya penyihir."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Cara menimbang kata",
+    "baris": [
+      {
+        "kata": {"lokasi": "2:282:17", "teks": "كَاتِبٌ", "bagian": ["كَ", "ا", "تِبٌ"], "tandai": [0, 2], "dari": ["katib"]},
+        "teks": "Penulis. Wazannya فَاعِل"
+      },
+      {
+        "kata": {"lokasi": "7:157:8", "teks": "مَكْتُوبًا", "bagian": ["مَ", "كْتُ", "و", "بًا"], "tandai": [0, 2], "dari": ["maktub"]},
+        "teks": "Tertulis. Wazannya مَفْعُول"
+      },
+      {
+        "kata": {"lokasi": "75:32:2", "teks": "كَذَّبَ", "bagian": ["كَ", "ذَّ", "بَ"], "tandai": [1], "dari": ["kadzdzaba"]},
+        "teks": "Mendustakan. Wazannya فَعَّلَ"
+      }
+    ],
+    "isi": "Ganti huruf akar dengan ف ع ل, lalu salin {harakat|harakat} dan huruf tambahannya. Akar memberi arti dasar, {wazan|wazan} memberi jenis artinya.",
+    "selain": {"kata": {"lokasi": "26:117:1", "teks": "قَالَ"}, "teks": "Akarnya ق و ل, jadi tetap فَعَلَ."}
+  },
+  "latihan": [
+    {
+      "jenis": "akar",
+      "judul": "Temukan tiga huruf akarnya",
+      "petunjuk": "Lepaskan dulu huruf tambahannya.",
+      "penjelasan": "Akarnya {akar}. Di al-Quran ada {seakar} kata dari akar ini.",
+      "soal": [
+        {
+          "id": "akar-1",
+          "kata": {"lokasi": "7:157:8", "teks": "مَكْتُوبًا"},
+          "huruf": ["م", "ك", "ت", "و", "ب", "ا"],
+          "akar": "ك ت ب",
+          "seakar": 319
+        },
+        {"id": "akar-2", "kata": {"lokasi": "113:5:3", "teks": "حَاسِدٍ"}, "huruf": ["ح", "ا", "س", "د"], "akar": "ح س د", "seakar": 5},
+        {
+          "id": "akar-3",
+          "kata": {"lokasi": "85:3:2", "teks": "وَمَشْهُودٍ"},
+          "huruf": ["و", "م", "ش", "ه", "و", "د"],
+          "akar": "ش ه د",
+          "seakar": 160
+        },
+        {"id": "akar-4", "kata": {"lokasi": "21:5:9", "teks": "شَاعِرٌ"}, "huruf": ["ش", "ا", "ع", "ر"], "akar": "ش ع ر", "seakar": 40},
+        {"id": "akar-5", "kata": {"lokasi": "51:52:11", "teks": "سَاحِرٌ"}, "huruf": ["س", "ا", "ح", "ر"], "akar": "س ح ر", "seakar": 63}
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["katib", "allama", "hasid", "maktub", "kadzdzaba"],
+          "kata": ["maktub", "hasid", "katib", "kadzdzaba", "allama"],
+          "ingat": {
+            "katib": "Wazannya فَاعِل, pola untuk pelaku.",
+            "allama": "Huruf lamnya dobel. Ada di ar-Rahman ayat 2.",
+            "hasid": "Ada di ayat terakhir al-Falaq.",
+            "maktub": "Seakar dengan kitab. Wazannya مَفْعُول.",
+            "kadzdzaba": "Huruf dzalnya dobel. Wazannya فَعَّلَ."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "113:5:1-3", "kata": ["وَمِن", "شَرِّ", "حَاسِدٍ"]},
+        {"lokasi": "55:2", "kata": ["عَلَّمَ", "ٱلْقُرْءَانَ"]},
+        {"lokasi": "2:282:13-17", "kata": ["كَاتِبٌۢ", "بِٱلْعَدْلِ ۚ", "وَلَا", "يَأْبَ", "كَاتِبٌ"]},
+        {"lokasi": "7:157:7-9", "kata": ["يَجِدُونَهُۥ", "مَكْتُوبًا", "عِندَهُمْ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "113:5:3",
+          "pilihan": ["katib", "hasid", "rajul", "rasul"],
+          "jawab": 1,
+          "alasan": "Wazannya فَاعِل, jadi menunjuk orang yang melakukan."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "55:2:1",
+          "pilihan": ["khalaqa", "dakhala", "allama", "qala"],
+          "jawab": 2,
+          "alasan": "Wazannya فَعَّلَ. Huruf lamnya dobel."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "2:282:17",
+          "pilihan": ["katib", "kitab", "rasul", "maktub"],
+          "jawab": 0,
+          "alasan": "Alif sesudah huruf pertama menunjuk pelakunya."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "7:157:8",
+          "pilihan": ["kitab", "katib", "allama", "maktub"],
+          "jawab": 3,
+          "alasan": "Wazannya مَفْعُول, pola untuk yang dikenai perbuatan."
+        }
+      ]
+    }
+  ]
+}

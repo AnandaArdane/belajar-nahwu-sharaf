@@ -69,6 +69,10 @@ Arti yang diganti atau dirujuk ke ayat lain, karena terjemahan ayat contohnya be
 
 `tahap-7.json` berisi kata di pelajaran 7.1 sampai 7.5 yang belum ada di tahap sebelumnya. إِن yang berarti “jika” tidak dimasukkan, karena tulisan yang sama juga berarti “tidak” di 21:111 dan “sesungguhnya” di 37:56, sehingga artinya di bank soal bisa keliru.
 
+## Kata Tahap 8
+
+`tahap-8.json` berisi kata di pelajaran 8.1 sampai 8.14 yang belum ada di tahap sebelumnya. Tiga kata al-'Adiyat ditanyakan dulu di latihan 8.4 dan 8.11, lalu ditebak lagi dari akar dan wazannya di penutup. أَرْسَلَ di Tahap 5 mendapat arti kedua, “mengutus”, dari 9:33.
+
 ## Memeriksa
 
 ```

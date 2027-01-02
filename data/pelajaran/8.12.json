@@ -1,0 +1,450 @@
+{
+  "format": 1,
+  "id": "8.12",
+  "judul": "Sifat musyabbahah dan shighat mubalaghah",
+  "pendek": "Sifat dan mubalaghah",
+  "gambaran": "Ada isim untuk sifat yang menetap, seperti mulia. Ada juga isim untuk yang sangat atau sering, seperti pengampun.",
+  "poin": ["Sifat yang menetap", "Yang sangat, atau sering", "Bedanya dengan isim fa'il"],
+  "warna": "isim",
+  "kata": {"lokasi": "110:3:7", "teks": "تَوَّابًۢا", "bagian": ["تَ", "وَّا", "بًۢا"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Musyabbahah",
+          "kata": {"lokasi": "82:6:6", "teks": "ٱلْكَرِيمِ"},
+          "arti": "Isim untuk sifat yang menetap.",
+          "isi": "Artinya Maha Pemurah. Ini sifat, bukan perbuatan yang sekali terjadi."
+        },
+        {
+          "nama": "Mubalaghah",
+          "kata": {"lokasi": "110:3:7", "teks": "تَوَّابًۢا", "bagian": ["تَ", "وَّا", "بًۢا"], "tandai": [1]},
+          "arti": "Isim untuk yang sangat, atau sangat sering.",
+          "isi": "Artinya Maha Penerima tobat."
+        }
+      ],
+      "catatan": "Karena banyak nama Allah memakai pola ini. Kamu jadi paham kenapa artinya “Maha”."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Pola mubalaghah yang sering",
+          "baris": [
+            {
+              "teks": "فَعَّال",
+              "ket": "Maha Berbuat",
+              "kata": {"lokasi": "85:16:1", "teks": "فَعَّالٌ", "bagian": ["فَ", "عَّا", "لٌ"], "tandai": [1]}
+            },
+            {
+              "teks": "فَعُول",
+              "ket": "Maha Pengampun",
+              "kata": {"lokasi": "4:96:7", "teks": "غَفُورًا", "bagian": ["غَفُ", "و", "رًا"], "tandai": [1]}
+            }
+          ]
+        },
+        {
+          "judul": "Pola sifat musyabbahah",
+          "baris": [
+            {"teks": "فَعَل", "ket": "Baik", "kata": {"lokasi": "3:37:4", "teks": "حَسَنٍ"}},
+            {
+              "teks": "أَفْعَل, warna dan cacat",
+              "ket": "Yang buta",
+              "kata": {"lokasi": "80:2:3", "teks": "ٱلْأَعْمَىٰ", "bagian": ["ٱلْ", "أَ", "عْمَىٰ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "pola فَعِيل bisa masuk beberapa golongan. رَّجِيمٍ malah berarti yang terkutuk, seperti {isimmaful|isim maf'ul}."
+    },
+    "dalam": {
+      "judul": "Bedakan dari isim fa'il",
+      "isi": "Ketiganya menunjuk orang atau sesuatu yang punya sifat.",
+      "baris": [
+        {
+          "teks": "Isim fa'il",
+          "ket": "Yang melakukan",
+          "kata": {"lokasi": "113:5:3", "teks": "حَاسِدٍ", "bagian": ["حَ", "ا", "سِدٍ"], "tandai": [1]}
+        },
+        {
+          "teks": "Mubalaghah",
+          "ket": "Sangat tergesa-gesa",
+          "kata": {"lokasi": "17:11:8", "teks": "عَجُولًا", "bagian": ["عَجُ", "و", "لًا"], "tandai": [1]}
+        },
+        {"teks": "Sifat musyabbahah", "ket": "Yang memang begitu sifatnya: besar", "kata": {"lokasi": "2:217:10", "teks": "كَبِيرٌ"}}
+      ],
+      "rujukan": "Syadza al-'Arf, bab shighat mubalaghah. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Bandingkan “orang yang marah”, “pemarah”, dan “orang yang tinggi”. Yang pertama sedang marah. Yang kedua sering marah. Yang ketiga memang begitu keadaannya.",
+          "Bahasa Arab punya bentuk sendiri untuk masing-masing."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa yang membedakan artinya?",
+        "isi": [
+          "“Yang sabar”, “sangat sabar”, dan “penyabar” maknanya berdekatan. Bahasa Arab membedakannya lewat {wazan|wazan}.",
+          "Kalau artinya sangat atau sering, itu {mubalaghah|shighat mubalaghah}. Kalau artinya sifat yang menetap, seperti mulia atau merah, itu {musyabbahah|sifat musyabbahah}."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Cirinya satu per satu",
+        "isi": ["Satu {wazan|wazan} bisa dipakai keduanya, misalnya fa'iil. Jadi lihat artinya juga, bukan bentuknya saja."],
+        "baris": [
+          {
+            "teks": "Fa''aal dan fa'uul",
+            "ket": "Biasanya sangat atau sering",
+            "kata": [
+              {"bentuk": "فَعَّال"},
+              {"bentuk": "فَعُول"}
+            ]
+          },
+          {
+            "teks": "Fa'al dan af'al",
+            "ket": "Biasanya sifat atau warna",
+            "kata": [
+              {"bentuk": "فَعَل"},
+              {"bentuk": "أَفْعَل"}
+            ]
+          },
+          {
+            "teks": "Fa'iil",
+            "ket": "Bisa keduanya",
+            "kata": [{"bentuk": "فَعِيل"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Pola yang sering kamu temui",
+        "isi": "Lihat pola di nama barisnya, lalu cocokkan dengan katanya.",
+        "grup": [
+          {
+            "baris": [
+              {"nama": "Pola فَعَّال", "arti": "sangat banyak mengampuni", "kata": {"bentuk": "غَفَّار"}, "baca": "ghaffaar"},
+              {"nama": "Pola فَعُول", "arti": "sangat sabar", "kata": {"bentuk": "صَبُور"}, "baca": "shabuur"},
+              {"nama": "Pola فَعِيل", "arti": "mulia", "kata": {"bentuk": "كَرِيم"}, "baca": "kariim"},
+              {"nama": "Pola فَعَل", "arti": "baik", "kata": {"bentuk": "حَسَن"}, "baca": "hasan"},
+              {"nama": "Pola أَفْعَل, untuk warna", "arti": "merah", "kata": {"bentuk": "أَحْمَر"}, "baca": "ahmar"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Memilih golongannya",
+        "isi": "Tanyakan dua hal tentang artinya.",
+        "baris": [
+          {
+            "teks": "Apakah ini sifat yang menetap?",
+            "ket": "Kalau ya, sifat musyabbahah. Contohnya mulia",
+            "kata": [{"bentuk": "كَرِيم"}]
+          },
+          {
+            "teks": "Apakah artinya sangat atau sering?",
+            "ket": "Kalau ya, shighat mubalaghah. Contohnya sangat sabar",
+            "kata": [{"bentuk": "صَبُور"}]
+          },
+          {
+            "teks": "Selain itu",
+            "ket": "Biasanya isim fa'il. Contohnya yang bersabar",
+            "kata": [{"bentuk": "صَابِر"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: an-Nashr ayat 3",
+        "isi": "Bagian akhir surah ini menyebut satu nama Allah.",
+        "ayat": {"lokasi": "110:3:5-7", "teks": "إِنَّهُۥ كَانَ تَوَّابًۢا"},
+        "baris": [
+          {"arti": "sungguh, Dia", "baca": "innahuu", "kata": {"lokasi": "110:3:5", "teks": "إِنَّهُۥ"}},
+          {"arti": "selalu begitu, bukan cuma dulu", "baca": "kaana", "kata": {"lokasi": "110:3:6", "teks": "كَانَ"}},
+          {
+            "arti": "Maha Penerima tobat. Polanya فَعَّال",
+            "baca": "tawwaabaa",
+            "kata": {"lokasi": "110:3:7", "teks": "تَوَّابًۢا", "bagian": ["تَ", "وَّا", "بًۢا"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Huruf tengahnya dobel, lalu ada alif. Artinya bukan cuma sekali menerima tobat."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Fa''aal dan fa''ala sama karena sama-sama bertasydid",
+            "benar": "Fa''ala adalah {fiil|fi'il}, misalnya عَلَّمَ. Fa''aal adalah {isim|isim}, dan ada alif sesudah tasydidnya."
+          },
+          {
+            "salah": "Kata berpola af'al selalu berarti lebih",
+            "benar": "Untuk warna dan cacat, artinya cuma sifat. ٱلْأَعْمَىٰ artinya yang buta."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari yang “sangat”",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu yang berpola فَعَّال atau فَعُول.",
+          "ajak": "Cocokkan dengan dua polanya.",
+          "ubin": [
+            {"kata": {"lokasi": "110:3:7", "teks": "تَوَّابًۢا"}},
+            {"kata": {"lokasi": "113:5:3", "teks": "حَاسِدٍ"}},
+            {"kata": {"lokasi": "85:16:1", "teks": "فَعَّالٌ"}},
+            {"kata": {"lokasi": "7:157:8", "teks": "مَكْتُوبًا"}},
+            {"kata": {"lokasi": "4:96:7", "teks": "غَفُورًا"}},
+            {"kata": {"lokasi": "80:2:3", "teks": "ٱلْأَعْمَىٰ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari huruf tengah yang dobel, atau wawu panjang.",
+          "nama": "Mubalaghah",
+          "isi": "Benar. Polanya menunjukkan sangat, atau sering."
+        },
+        {
+          "minta": "رَّجِيمٍ di ayatnya menjelaskan setan. Apa artinya?",
+          "ajak": "Siapa yang dikutuk?",
+          "ubin": [
+            {"teks": "yang mengutuk"},
+            {"teks": "yang terkutuk"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Di ayat itu, setan yang dikutuk.",
+          "nama": "Yang terkutuk",
+          "kata": {"lokasi": "81:25:5", "teks": "رَّجِيمٍ"},
+          "isi": "Benar. Polanya فَعِيل, tetapi artinya seperti isim maf'ul."
+        },
+        {
+          "minta": "Shaabir, yang bersabar. Mana yang artinya sangat sabar?",
+          "ajak": "Dengarkan bunyi uu-nya.",
+          "ubin": [
+            {"kata": {"bentuk": "صَابِر"}},
+            {"kata": {"bentuk": "صَبُور"}},
+            {"kata": {"bentuk": "صَبْر"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Cari pola فَعُول.",
+          "nama": "Sangat sabar",
+          "kata": {"bentuk": "صَبُور"},
+          "isi": "Benar. Polanya فَعُول. Yang ketiga, shabr, adalah mashdar: kesabaran."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Sifat yang menetap",
+      "isi": "Besar, mulia, dan buta adalah keadaan, bukan perbuatan yang sekali terjadi. Kata seperti ini disebut {musyabbahah|sifat musyabbahah}.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "besar", "kata": {"lokasi": "2:217:10", "teks": "كَبِيرٌ"}},
+          {"label": "Maha Pemurah", "kata": {"lokasi": "82:6:6", "teks": "ٱلْكَرِيمِ", "dari": ["karim"]}},
+          {
+            "label": "yang buta",
+            "kata": {"lokasi": "80:2:3", "teks": "ٱلْأَعْمَىٰ", "bagian": ["ٱلْ", "أَ", "عْمَىٰ"], "tandai": [1], "dari": ["ama"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Sangat, atau sering",
+      "isi": "Pola فَعَّال dan فَعُول dipakai untuk yang sangat atau sering melakukan. Namanya {mubalaghah|shighat mubalaghah}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "Maha Penerima tobat",
+            "kata": {"lokasi": "110:3:7", "teks": "تَوَّابًۢا", "bagian": ["تَ", "وَّا", "بًۢا"], "tandai": [1]}
+          },
+          {
+            "label": "tergesa-gesa",
+            "kata": {"lokasi": "17:11:8", "teks": "عَجُولًا", "bagian": ["عَجُ", "و", "لًا"], "tandai": [1], "dari": ["ajul"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Lihat artinya juga",
+      "isi": "Pola فَعِيل bisa masuk beberapa golongan. Di ayat ini artinya yang terkutuk, seperti {isimmaful|isim maf'ul}. Jadi jangan cuma melihat bentuknya.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "81:25:5", "teks": "رَّجِيمٍ"}}
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana pola mubalaghah?",
+    "rujukan": "Syadza al-'Arf, bab shighat mubalaghah",
+    "benar": "{kunci} pola mubalaghah.",
+    "salah": "{pilihan} bukan mubalaghah.",
+    "lulus": "Kamu bisa mengenali pola “sangat”. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "113:5:3", "teks": "حَاسِدٍ", "alasan": "Polanya فَاعِل, isim fa'il."},
+          {"lokasi": "110:3:7", "teks": "تَوَّابًۢا"},
+          {"lokasi": "3:37:4", "teks": "حَسَنٍ", "alasan": "Polanya فَعَل, sifat: baik."},
+          {"lokasi": "75:32:2", "teks": "كَذَّبَ", "alasan": "Ini fi'il: mendustakan."}
+        ],
+        "jawab": 1,
+        "alasan": "Polanya فَعَّال: Maha Penerima tobat."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "7:157:8", "teks": "مَكْتُوبًا", "alasan": "Polanya مَفْعُول, isim maf'ul."},
+          {"lokasi": "80:2:3", "teks": "ٱلْأَعْمَىٰ", "alasan": "Polanya أَفْعَل, cacat: buta."},
+          {"lokasi": "110:1:3", "teks": "نَصْرُ", "alasan": "Ini mashdar: pertolongan."},
+          {"lokasi": "17:11:8", "teks": "عَجُولًا"}
+        ],
+        "jawab": 3,
+        "alasan": "Polanya فَعُول: sangat tergesa-gesa."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "68:10:4", "teks": "حَلَّافٍ"},
+          {"lokasi": "55:2:1", "teks": "عَلَّمَ", "alasan": "Ini fi'il: mengajarkan."},
+          {"lokasi": "85:3:1", "teks": "وَشَاهِدٍ", "alasan": "Polanya فَاعِل, isim fa'il."},
+          {"lokasi": "88:21:4", "teks": "مُذَكِّرٌ", "alasan": "Diawali mu-, isim fa'il."}
+        ],
+        "jawab": 0,
+        "alasan": "Polanya فَعَّال: banyak bersumpah."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "76:3:5", "teks": "شَاكِرًا", "alasan": "Polanya فَاعِل, isim fa'il."},
+          {"lokasi": "85:22:3", "teks": "مَّحْفُوظٍۭ", "alasan": "Polanya مَفْعُول, isim maf'ul."},
+          {"lokasi": "14:5:21", "teks": "شَكُورٍ"},
+          {"lokasi": "2:245:7", "teks": "حَسَنًا", "alasan": "Polanya فَعَل, sifat: baik."}
+        ],
+        "jawab": 2,
+        "alasan": "Polanya فَعُول: banyak bersyukur."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "102:1:2", "teks": "ٱلتَّكَاثُرُ", "alasan": "Ini mashdar: bermegah-megahan."},
+          {"lokasi": "68:11:1", "teks": "هَمَّازٍ"},
+          {"lokasi": "21:5:9", "teks": "شَاعِرٌ", "alasan": "Polanya فَاعِل, isim fa'il."},
+          {"lokasi": "57:1:1", "teks": "سَبَّحَ", "alasan": "Ini fi'il: bertasbih."}
+        ],
+        "jawab": 1,
+        "alasan": "Polanya فَعَّال: banyak mencela."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Sifat, dan yang sangat",
+    "baris": [
+      {
+        "kata": {"lokasi": "110:3:7", "teks": "تَوَّابًۢا", "bagian": ["تَ", "وَّا", "بًۢا"], "tandai": [1]},
+        "teks": "فَعَّال: Maha Penerima tobat"
+      },
+      {
+        "kata": {"lokasi": "17:11:8", "teks": "عَجُولًا", "bagian": ["عَجُ", "و", "لًا"], "tandai": [1], "dari": ["ajul"]},
+        "teks": "فَعُول: sangat tergesa-gesa"
+      },
+      {
+        "kata": {"lokasi": "80:2:3", "teks": "ٱلْأَعْمَىٰ", "bagian": ["ٱلْ", "أَ", "عْمَىٰ"], "tandai": [1], "dari": ["ama"]},
+        "teks": "أَفْعَل, warna atau cacat: yang buta"
+      }
+    ],
+    "isi": "Mubalaghah berarti sangat atau sering. {musyabbahah|Sifat musyabbahah} berarti sifat yang menetap. Cocokkan bentuk dengan artinya.",
+    "selain": {"kata": {"lokasi": "81:25:5", "teks": "رَّجِيمٍ"}, "teks": "Pola فَعِيل, artinya yang terkutuk."}
+  },
+  "latihan": [
+    {
+      "jenis": "akar",
+      "judul": "Temukan tiga huruf akarnya",
+      "petunjuk": "Lepaskan dulu huruf tambahannya.",
+      "penjelasan": "Akarnya {akar}. Di al-Quran ada {seakar} kata dari akar ini.",
+      "soal": [
+        {"id": "akar-1", "kata": {"lokasi": "85:16:1", "teks": "فَعَّالٌ"}, "huruf": ["ف", "ع", "ا", "ل"], "akar": "ف ع ل", "seakar": 108},
+        {
+          "id": "akar-2",
+          "kata": {"lokasi": "4:96:7", "teks": "غَفُورًا"},
+          "huruf": ["غ", "ف", "و", "ر", "ا"],
+          "akar": "غ ف ر",
+          "seakar": 234
+        },
+        {"id": "akar-3", "kata": {"lokasi": "68:10:4", "teks": "حَلَّافٍ"}, "huruf": ["ح", "ل", "ا", "ف"], "akar": "ح ل ف", "seakar": 13},
+        {
+          "id": "akar-4",
+          "kata": {"lokasi": "17:11:8", "teks": "عَجُولًا"},
+          "huruf": ["ع", "ج", "و", "ل", "ا"],
+          "akar": "ع ج ل",
+          "seakar": 47
+        },
+        {"id": "akar-5", "kata": {"lokasi": "68:11:1", "teks": "هَمَّازٍ"}, "huruf": ["ه", "م", "ا", "ز"], "akar": "ه م ز", "seakar": 3}
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["tawwab", "ama", "ghafur", "ajul", "karim"],
+          "kata": ["ghafur", "karim", "tawwab", "ajul", "ama"],
+          "ingat": {
+            "tawwab": "Seakar dengan tobat. Polanya فَعَّال.",
+            "ama": "Ada di surah 'Abasa. Polanya أَفْعَل.",
+            "ghafur": "Seakar dengan istigfar. Polanya فَعُول.",
+            "ajul": "Di al-Isra ayat 11, tentang manusia.",
+            "karim": "Seakar dengan memuliakan."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "110:3:5-7", "kata": ["إِنَّهُۥ", "كَانَ", "تَوَّابًۢا"]},
+        {"lokasi": "85:14", "kata": ["وَهُوَ", "ٱلْغَفُورُ", "ٱلْوَدُودُ"]},
+        {"lokasi": "80:2", "kata": ["أَن", "جَآءَهُ", "ٱلْأَعْمَىٰ"]},
+        {"lokasi": "17:11:6-8", "kata": ["وَكَانَ", "ٱلْإِنسَـٰنُ", "عَجُولًا"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "110:3:7",
+          "pilihan": ["ghafur", "tawwab", "karim", "rahim"],
+          "jawab": 1,
+          "alasan": "Wawunya dobel, lalu ada alif."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "85:14:2",
+          "pilihan": ["tawwab", "ajul", "rahman", "ghafur"],
+          "jawab": 3,
+          "alasan": "Polanya فَعُول, dari akar غ ف ر."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "80:2:3",
+          "pilihan": ["ama", "azhim", "ajul", "rajul"],
+          "jawab": 0,
+          "alasan": "Polanya أَفْعَل, dipakai untuk warna dan cacat."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "17:11:8",
+          "pilihan": ["ama", "karim", "ajul", "amin"],
+          "jawab": 2,
+          "alasan": "Polanya فَعُول, jadi sangat atau sering."
+        }
+      ]
+    }
+  ]
+}

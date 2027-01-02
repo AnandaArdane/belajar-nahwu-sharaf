@@ -280,6 +280,6 @@ void main() {
     expect(j.tahap[1].sesi.last.judul, "Penutup: al-'Ashr");
     expect(j.tahap[1].sesi.last.sesi, lain);
     expect(j.tahap[2].sesi.any((s) => s.sesi is Penutup), isFalse);
-    expect((j.sesudah(1), j.sesudah(7)), (2, null));
+    expect((j.sesudah(1), j.sesudah(j.tahap.last.nomor)), (2, null));
   });
 }

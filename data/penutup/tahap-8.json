@@ -1,0 +1,171 @@
+{
+  "format": 1,
+  "tahap": 8,
+  "judul": "al-'Adiyat",
+  "hasil": {
+    "isi": "Kamu sudah bisa menebak arti kata baru dari akar dan wazannya.",
+    "ayat": [
+      {
+        "lokasi": "100:1",
+        "kata": ["وَٱلْعَـٰدِيَـٰتِ", "ضَبْحًا"],
+        "tandai": [],
+        "arti": "Demi kuda perang yang berlari kencang dengan terengah-engah,"
+      },
+      {
+        "lokasi": "100:2",
+        "kata": ["فَٱلْمُورِيَـٰتِ", "قَدْحًا"],
+        "tandai": [0],
+        "arti": "dan kuda yang mencetuskan api dengan pukulan (kuku kakinya),"
+      },
+      {"lokasi": "100:3", "kata": ["فَٱلْمُغِيرَٰتِ", "صُبْحًا"], "tandai": [0, 1], "arti": "dan kuda yang menyerang dengan tiba-tiba di waktu pagi,"},
+      {"lokasi": "100:4", "kata": ["فَأَثَرْنَ", "بِهِۦ", "نَقْعًا"], "tandai": [0], "arti": "maka ia menerbangkan debu,"},
+      {"lokasi": "100:5", "kata": ["فَوَسَطْنَ", "بِهِۦ", "جَمْعًا"], "tandai": [], "arti": "dan menyerbu ke tengah-tengah kumpulan musuh,"},
+      {
+        "lokasi": "100:6",
+        "kata": ["إِنَّ", "ٱلْإِنسَـٰنَ", "لِرَبِّهِۦ", "لَكَنُودٌ"],
+        "tandai": [],
+        "arti": "sesungguhnya manusia itu sangat ingkar tidak berterima kasih kepada Tuhan-nya,"
+      },
+      {
+        "lokasi": "100:7",
+        "kata": ["وَإِنَّهُۥ", "عَلَىٰ", "ذَٰلِكَ", "لَشَهِيدٌ"],
+        "tandai": [3],
+        "arti": "dan sesungguhnya manusia itu menyaksikan (sendiri) keingkarannya,"
+      },
+      {
+        "lokasi": "100:8",
+        "kata": ["وَإِنَّهُۥ", "لِحُبِّ", "ٱلْخَيْرِ", "لَشَدِيدٌ"],
+        "tandai": [3],
+        "arti": "dan sesungguhnya dia sangat bakhil karena cintanya kepada harta."
+      },
+      {
+        "lokasi": "100:9",
+        "kata": ["أَفَلَا", "يَعْلَمُ", "إِذَا", "بُعْثِرَ", "مَا", "فِى", "ٱلْقُبُورِ"],
+        "tandai": [],
+        "arti": "Maka apakah dia tidak mengetahui apabila dibangkitkan apa yang ada di dalam kubur,"
+      },
+      {"lokasi": "100:10", "kata": ["وَحُصِّلَ", "مَا", "فِى", "ٱلصُّدُورِ"], "tandai": [0, 3], "arti": "dan dilahirkan apa yang ada di dalam dada,"},
+      {
+        "lokasi": "100:11",
+        "kata": ["إِنَّ", "رَبَّهُم", "بِهِمْ", "يَوْمَئِذٍ", "لَّخَبِيرٌۢ"],
+        "tandai": [],
+        "arti": "sesungguhnya Tuhan mereka pada hari itu Maha Mengetahui keadaan mereka."
+      }
+    ]
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru fi'il mazid",
+      "syarat": ["fiil=mazid"],
+      "soal": [
+        {
+          "id": "tutup-1",
+          "ayat": [{"lokasi": "100:4", "kata": ["فَأَثَرْنَ", "بِهِۦ", "نَقْعًا"]}],
+          "petunjuk": "Ketuk fi'il mazidnya. Akarnya ث و ر.",
+          "jawab": ["100:4:1"],
+          "umpan": {
+            "100:4:1": "Benar, artinya maka ia menerbangkan. Hamzahnya tambahan, wazan أَفْعَلَ.",
+            "100:4:2": "Artinya dengan itu. Itu huruf jar dan kata ganti.",
+            "100:4:3": "Artinya debu. Itu isim."
+          },
+          "alasan": "Akarnya berarti beterbangan. Dengan hamzah tambahan, menjadi menerbangkan.",
+          "arti": {"ayat": "100:4", "teks": "maka ia menerbangkan debu,"}
+        },
+        {
+          "id": "tutup-2",
+          "ayat": [{"lokasi": "100:10", "kata": ["وَحُصِّلَ", "مَا", "فِى", "ٱلصُّدُورِ"]}],
+          "petunjuk": "Ketuk fi'il mazidnya. Ada satu.",
+          "jawab": ["100:10:1"],
+          "umpan": {
+            "100:10:1": "Benar, artinya dan dilahirkan. Huruf tengahnya dobel, wazan فَعَّلَ, dan majhul.",
+            "100:10:2": "Artinya apa yang. Itu isim.",
+            "100:10:3": "Artinya di dalam. Itu huruf jar.",
+            "100:10:4": "Artinya dada. Itu isim."
+          },
+          "alasan": "Tasydid di huruf tengah menandai wazan فَعَّلَ.",
+          "arti": {"ayat": "100:10", "teks": "dan dilahirkan apa yang ada di dalam dada,"}
+        }
+      ]
+    },
+    {
+      "jenis": "akar",
+      "judul": "Temukan tiga huruf akarnya",
+      "petunjuk": "Lepaskan dulu huruf tambahannya.",
+      "penjelasan": "Akarnya {akar}. Di al-Quran ada {seakar} kata dari akar ini.",
+      "soal": [
+        {"id": "tutup-3", "kata": {"lokasi": "100:3:2", "teks": "صُبْحًا"}, "huruf": ["ص", "ب", "ح", "ا"], "akar": "ص ب ح", "seakar": 45},
+        {"id": "tutup-4", "kata": {"lokasi": "100:7:4", "teks": "لَشَهِيدٌ"}, "huruf": ["ل", "ش", "ه", "ي", "د"], "akar": "ش ه د", "seakar": 160},
+        {"id": "tutup-5", "kata": {"lokasi": "100:8:4", "teks": "لَشَدِيدٌ"}, "huruf": ["ل", "ش", "د", "ي", "د"], "akar": "ش د د", "seakar": 102},
+        {"id": "tutup-6", "kata": {"lokasi": "100:10:1", "teks": "وَحُصِّلَ"}, "huruf": ["و", "ح", "ص", "ل"], "akar": "ح ص ل", "seakar": 1}
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Akarnya و ر ي, api tercetus. Apa artinya?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [{"lokasi": "100:2", "kata": ["فَٱلْمُورِيَـٰتِ", "قَدْحًا"]}],
+      "soal": [
+        {
+          "id": "tutup-7",
+          "nyala": "100:2:1",
+          "pilihan": [
+            {"teks": "yang dicetuskan", "alasan": "Itu arti isim maf'ul, yang berbunyi a."},
+            {"teks": "alat mencetuskan", "alasan": "Isim alat diawali mi-, bukan mu-."},
+            "muriyat",
+            {"teks": "pencetusan", "alasan": "Itu arti mashdar, tanpa pelaku."}
+          ],
+          "jawab": 2,
+          "alasan": "Diawali mu-, dan ranya berbunyi i."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Akarnya غ ي ر, serangan. Apa artinya?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [{"lokasi": "100:3", "kata": ["فَٱلْمُغِيرَٰتِ", "صُبْحًا"]}],
+      "soal": [
+        {
+          "id": "tutup-8",
+          "nyala": "100:3:1",
+          "pilihan": [
+            {"teks": "yang diserang", "alasan": "Itu arti isim maf'ul, yang berbunyi a."},
+            {"teks": "tempat menyerang", "alasan": "Isim makan dari tiga huruf diawali ma-."},
+            {"teks": "paling menyerang", "alasan": "Isim tafdhil berpola أَفْعَل."},
+            "mughirat"
+          ],
+          "jawab": 3,
+          "alasan": "Diawali mu-, dan sebelum akhirnya berbunyi i."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Akarnya ث و ر, beterbangan. Apa artinya?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [{"lokasi": "100:4", "kata": ["فَأَثَرْنَ", "بِهِۦ", "نَقْعًا"]}],
+      "soal": [
+        {
+          "id": "tutup-9",
+          "nyala": "100:4:1",
+          "pilihan": [
+            "atsarna",
+            {"teks": "beterbangan", "alasan": "Itu arti akarnya, tanpa hamzah tambahan."},
+            {"teks": "saling menerbangkan", "alasan": "Saling berwazan تَفَاعَلَ."},
+            {"teks": "minta diterbangkan", "alasan": "Meminta berwazan اِسْتَفْعَلَ."}
+          ],
+          "jawab": 0,
+          "alasan": "Hamzahnya membuat beterbangan menjadi menerbangkan."
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [{"lokasi": "100:10", "kata": ["وَحُصِّلَ", "مَا", "فِى", "ٱلصُّدُورِ"]}],
+      "soal": [{"id": "tutup-10", "nyala": "100:10:4", "pilihan": ["yawm", "shudur", "ard", "qalb"], "jawab": 1, "alasan": "Ada di akhir surah an-Nas juga."}]
+    }
+  ]
+}

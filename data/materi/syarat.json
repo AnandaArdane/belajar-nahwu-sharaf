@@ -110,6 +110,16 @@
     "kedudukan=isim-kana": {"nama": "Isim kana", "sebutan": "isim kana", "pelajaran": "6.9", "berarti": "isim", "kedudukan": "isim-kana", "kaidah": {"teks": "كان وأخواتها فإنها ترفع الاسم وتنصب الخبر", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/13"}},
     "kedudukan=khabar-kana": {"nama": "Khabar kana", "sebutan": "khabar kana", "pelajaran": "6.9", "berarti": "isim", "kedudukan": "khabar-kana", "kaidah": {"teks": "كان وأخواتها فإنها ترفع الاسم وتنصب الخبر", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/13"}},
     "kedudukan=isim-inna": {"nama": "Isim inna", "sebutan": "isim inna", "pelajaran": "6.10", "berarti": "isim", "kedudukan": "isim-inna", "kaidah": {"teks": "إن وأخواتها فإنها تنصب الاسم وترفع الخبر", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/14"}},
-    "kedudukan=khabar-inna": {"nama": "Khabar inna", "sebutan": "khabar inna", "pelajaran": "6.10", "berarti": "isim", "kedudukan": "khabar-inna", "kaidah": {"teks": "إن وأخواتها فإنها تنصب الاسم وترفع الخبر", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/14"}}
+    "kedudukan=khabar-inna": {"nama": "Khabar inna", "sebutan": "khabar inna", "pelajaran": "6.10", "berarti": "isim", "kedudukan": "khabar-inna", "kaidah": {"teks": "إن وأخواتها فإنها تنصب الاسم وترفع الخبر", "rujukan": "al-Ajurrumiyyah, https://shamela.ws/book/11371/14"}},
+    "fiil=mazid": {"nama": "Fi'il mazid", "pelajaran": "8.3", "berarti": "fiil"},
+    "fiil=wazan4": {"nama": "Wazan أَفْعَلَ", "pelajaran": "8.4", "berarti": "fiil"},
+    "fiil=wazan2": {"nama": "Wazan فَعَّلَ", "pelajaran": "8.5", "berarti": "fiil"},
+    "fiil=wazan3": {"nama": "Wazan فَاعَلَ", "pelajaran": "8.6", "berarti": "fiil"},
+    "fiil=wazan6": {"nama": "Wazan تَفَاعَلَ", "pelajaran": "8.6", "berarti": "fiil"},
+    "fiil=wazan5": {"nama": "Wazan تَفَعَّلَ", "pelajaran": "8.7", "berarti": "fiil"},
+    "fiil=wazan7": {"nama": "Wazan اِنْفَعَلَ", "pelajaran": "8.8", "berarti": "fiil"},
+    "fiil=wazan8": {"nama": "Wazan اِفْتَعَلَ", "pelajaran": "8.8", "berarti": "fiil"},
+    "fiil=wazan9": {"nama": "Wazan اِفْعَلَّ", "pelajaran": "8.9", "berarti": "fiil"},
+    "fiil=wazan10": {"nama": "Wazan اِسْتَفْعَلَ", "pelajaran": "8.9", "berarti": "fiil"}
   }
 }

@@ -630,12 +630,134 @@
         {"kata": {"lokasi": "102:6:1", "teks": "لَتَرَوُنَّ"}, "label": "kalian pasti melihat"}
       ]
     },
-    "wazan": {"nama": "Wazan", "pelajaran": "8.1"},
-    "mashdar": {"nama": "Mashdar", "pelajaran": "8.10"},
+    "wazan": {
+      "nama": "Wazan",
+      "pelajaran": "8.1",
+      "arti": "Timbangan kata, yaitu pola yang memakai huruf ف, ع, dan ل sebagai pengganti akarnya.",
+      "contoh": [{"kata": {"lokasi": "2:282:17", "teks": "كَاتِبٌ"}, "label": "penulis"}]
+    },
+    "mashdar": {
+      "nama": "Mashdar",
+      "pelajaran": "8.10",
+      "arti": "Kata benda dari sebuah perbuatan, mirip “per-an” atau “pe-an”. Tidak menunjukkan waktu atau pelakunya.",
+      "contoh": [
+        {"kata": {"teks": "نَصْرُ", "lokasi": "110:1:3"}, "label": "pertolongan"},
+        {"kata": {"teks": "إِطْعَـٰمٌ", "lokasi": "90:14:2"}, "label": "pemberian makan"}
+      ]
+    },
     "tamyiz": {"nama": "Tamyiz", "pelajaran": "10.4"},
     "istitsna": {"nama": "Istitsna'", "pelajaran": "10.6"},
     "munada": {"nama": "Munada", "pelajaran": "10.8"},
     "taukid": {"nama": "Taukid", "pelajaran": "10.9"},
-    "badal": {"nama": "Badal", "pelajaran": "10.10"}
+    "badal": {"nama": "Badal", "pelajaran": "10.10"},
+    "sharaf": {
+      "nama": "Sharaf",
+      "pelajaran": "1.2",
+      "arti": "Ilmu tentang perubahan bentuk kata, misalnya dari keluar menjadi mengeluarkan.",
+      "contoh": [
+        {"kata": {"lokasi": "28:21:1", "teks": "فَخَرَجَ"}, "label": "keluar"},
+        {"kata": {"lokasi": "99:2:1", "teks": "وَأَخْرَجَتِ"}, "label": "mengeluarkan"}
+      ],
+      "dikenalkan": true
+    },
+    "bab": {
+      "nama": "Bab",
+      "pelajaran": "8.2",
+      "arti": "Pasangan madhi dan mudhari', dilihat dari bunyi huruf tengahnya. Semuanya ada enam.",
+      "contoh": [
+        {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}, "label": "tengahnya a"},
+        {"kata": {"lokasi": "3:47:13", "teks": "يَخْلُقُ"}, "label": "tengahnya u"}
+      ]
+    },
+    "mujarrad": {
+      "nama": "Tsulatsi mujarrad",
+      "pelajaran": "8.2",
+      "arti": "Fi'il yang akarnya tiga huruf, tanpa huruf tambahan.",
+      "contoh": [{"kata": {"teks": "خَلَقَ", "lokasi": "96:2:1"}, "label": "menciptakan"}]
+    },
+    "mazid": {
+      "nama": "Mazid",
+      "pelajaran": "8.3",
+      "arti": "Fi'il yang diberi huruf tambahan di luar akarnya. Artinya biasanya ikut berubah.",
+      "contoh": [
+        {"kata": {"lokasi": "28:21:1", "teks": "فَخَرَجَ"}, "label": "keluar"},
+        {"kata": {"lokasi": "99:2:1", "teks": "وَأَخْرَجَتِ"}, "label": "mengeluarkan"}
+      ]
+    },
+    "rubai": {
+      "nama": "Ruba'i",
+      "pelajaran": "8.3",
+      "arti": "Fi'il yang akarnya memang empat huruf.",
+      "contoh": [{"kata": {"teks": "يُوَسْوِسُ", "lokasi": "114:5:2"}, "label": "membisikkan"}]
+    },
+    "hamzahwashal": {
+      "nama": "Hamzah washal",
+      "pelajaran": "8.8",
+      "arti": "Alif di awal kata yang dibaca kalau memulai, dan tidak dibaca kalau disambung dari kata sebelumnya.",
+      "contoh": [{"kata": {"teks": "ٱنفَطَرَتْ", "lokasi": "82:1:3"}, "label": "terbelah"}]
+    },
+    "isimfail": {
+      "nama": "Isim fa'il",
+      "pelajaran": "8.11",
+      "arti": "Isim untuk pelaku perbuatan, mirip “yang me-” atau “pe-”.",
+      "contoh": [
+        {"kata": {"teks": "كَاتِبٌ", "lokasi": "2:282:17"}, "label": "penulis"},
+        {"kata": {"teks": "حَاسِدٍ", "lokasi": "113:5:3"}, "label": "pendengki"}
+      ]
+    },
+    "isimmaful": {
+      "nama": "Isim maf'ul",
+      "pelajaran": "8.11",
+      "arti": "Isim untuk yang dikenai perbuatan, mirip “yang di-” atau “ter-”.",
+      "contoh": [
+        {"kata": {"teks": "مَكْتُوبًا", "lokasi": "7:157:8"}, "label": "tertulis"},
+        {"kata": {"teks": "وَمَشْهُودٍ", "lokasi": "85:3:2"}, "label": "yang disaksikan"}
+      ]
+    },
+    "musyabbahah": {
+      "nama": "Sifat musyabbahah",
+      "pelajaran": "8.12",
+      "arti": "Isim untuk sifat yang menetap, bukan perbuatan yang terjadi sekali.",
+      "contoh": [
+        {"kata": {"teks": "ٱلْكَرِيمِ", "lokasi": "82:6:6"}, "label": "Maha Pemurah"},
+        {"kata": {"teks": "كَبِيرٌ", "lokasi": "2:217:10"}, "label": "besar"}
+      ]
+    },
+    "mubalaghah": {
+      "nama": "Shighat mubalaghah",
+      "pelajaran": "8.12",
+      "arti": "Isim untuk yang sangat, atau sangat sering melakukan sesuatu.",
+      "contoh": [
+        {"kata": {"teks": "تَوَّابًۢا", "lokasi": "110:3:7"}, "label": "Maha Penerima tobat"},
+        {"kata": {"teks": "غَفُورًا", "lokasi": "4:96:7"}, "label": "Maha Pengampun"}
+      ]
+    },
+    "tafdhil": {
+      "nama": "Isim tafdhil",
+      "pelajaran": "8.13",
+      "arti": "Isim yang berarti lebih, atau paling.",
+      "contoh": [
+        {"kata": {"teks": "أَكْثَرُ", "lokasi": "18:34:9"}, "label": "lebih banyak"},
+        {"kata": {"teks": "أَشَدُّ", "lokasi": "2:191:9"}, "label": "lebih berat"}
+      ]
+    },
+    "isimmakan": {
+      "nama": "Isim makan",
+      "pelajaran": "8.14",
+      "arti": "Isim untuk tempat sebuah perbuatan. Makan di sini kata Arab yang artinya tempat.",
+      "contoh": [{"kata": {"teks": "مَّشْرَبَهُمْ", "lokasi": "2:60:18"}, "label": "tempat minum mereka"}]
+    },
+    "isimzaman": {
+      "nama": "Isim zaman",
+      "pelajaran": "8.14",
+      "arti": "Isim untuk waktu sebuah perbuatan. Polanya sama dengan isim untuk tempat.",
+      "contoh": [{"kata": {"teks": "مَّوْعِدٌ", "lokasi": "18:58:14"}, "label": "waktu yang dijanjikan"}]
+    },
+    "isimalat": {
+      "nama": "Isim alat",
+      "pelajaran": "8.14",
+      "arti": "Isim untuk alat yang dipakai dalam sebuah perbuatan.",
+      "contoh": [{"kata": {"teks": "ٱلْمِيزَانَ", "lokasi": "55:7:4"}, "label": "timbangan"}]
+    }
   }
 }
