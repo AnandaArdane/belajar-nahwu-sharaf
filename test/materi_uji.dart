@@ -13,12 +13,19 @@ Map<String, String> judulKurikulum() => {
     p['id']: p['judul'],
 };
 
-/// Materi aplikasi.
-Materi materiUji() {
+/// Materi aplikasi. Ringkasan istilah [tanpaRingkasan] dibuang, kalau diisi.
+Materi materiUji({String? tanpaRingkasan}) {
+  final istilah = bacaJson('data/materi/istilah.json');
+  if (tanpaRingkasan != null) {
+    final Json isi = istilah['istilah'][tanpaRingkasan];
+    isi
+      ..remove('arti')
+      ..remove('contoh');
+  }
   return Materi(
     surah: bacaJson('data/materi/surah.json'),
     syarat: bacaJson('data/materi/syarat.json'),
-    istilah: bacaJson('data/materi/istilah.json'),
+    istilah: istilah,
     kosakata: [
       for (final berkas in Directory('data/kosakata').listSync())
         if (berkas.path.endsWith('.json')) bacaJson(berkas.path),

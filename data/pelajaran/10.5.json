@@ -126,11 +126,9 @@
       {
         "jenis": "bedah",
         "judul": "Bedah contoh: al-Baqarah ayat 19",
-        "isi": "Ini potongan ayatnya. Ada dua alasan, dan caranya berbeda.",
-        "ayat": {"lokasi": "2:19:9-16", "teks": "يَجْعَلُونَ أَصَـٰبِعَهُمْ فِىٓ ءَاذَانِهِم مِّنَ ٱلصَّوَٰعِقِ حَذَرَ ٱلْمَوْتِ"},
+        "isi": "Mereka menutup telinga dengan jari. Di potongan ini ada dua alasan, dan caranya berbeda.",
+        "ayat": {"lokasi": "2:19:13-16", "teks": "مِّنَ ٱلصَّوَٰعِقِ حَذَرَ ٱلْمَوْتِ"},
         "baris": [
-          {"arti": "mereka memasukkan", "baca": "yaj'aluuna", "kata": {"lokasi": "2:19:9", "teks": "يَجْعَلُونَ"}},
-          {"arti": "jari-jari mereka. Maf'ul bih", "baca": "ashaabi'ahum", "kata": {"lokasi": "2:19:10", "teks": "أَصَـٰبِعَهُمْ"}},
           {
             "arti": "karena petir. Dengan huruf jar",
             "baca": "minash-shawaa'iqi",
