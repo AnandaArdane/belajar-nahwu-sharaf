@@ -1,0 +1,182 @@
+{
+  "format": 1,
+  "tahap": 9,
+  "judul": "adh-Dhuha",
+  "hasil": {
+    "isi": "Kamu sudah bisa mengembalikan fi'il di surah ini ke akarnya.",
+    "ayat": [
+      {"lokasi": "93:1", "kata": ["وَٱلضُّحَىٰ"], "tandai": [], "arti": "Demi waktu matahari sepenggalahan naik,"},
+      {"lokasi": "93:2", "kata": ["وَٱلَّيْلِ", "إِذَا", "سَجَىٰ"], "tandai": [2], "arti": "dan demi malam apabila telah sunyi,"},
+      {
+        "lokasi": "93:3",
+        "kata": ["مَا", "وَدَّعَكَ", "رَبُّكَ", "وَمَا", "قَلَىٰ"],
+        "tandai": [1],
+        "arti": "Tuhan-mu tiada meninggalkan kamu dan tiada (pula) benci kepadamu,"
+      },
+      {
+        "lokasi": "93:4",
+        "kata": ["وَلَلْـَٔاخِرَةُ", "خَيْرٌ", "لَّكَ", "مِنَ", "ٱلْأُولَىٰ"],
+        "tandai": [],
+        "arti": "dan sesungguhnya akhir itu lebih baik bagimu dari permulaan."
+      },
+      {
+        "lokasi": "93:5",
+        "kata": ["وَلَسَوْفَ", "يُعْطِيكَ", "رَبُّكَ", "فَتَرْضَىٰٓ"],
+        "tandai": [1, 3],
+        "arti": "Dan kelak Tuhan-mu pasti memberikan karunia-Nya kepadamu, lalu (hati) kamu menjadi puas."
+      },
+      {
+        "lokasi": "93:6",
+        "kata": ["أَلَمْ", "يَجِدْكَ", "يَتِيمًا", "فَـَٔاوَىٰ"],
+        "tandai": [1, 3],
+        "arti": "Bukankah Dia mendapatimu sebagai seorang yatim, lalu Dia melindungimu."
+      },
+      {
+        "lokasi": "93:7",
+        "kata": ["وَوَجَدَكَ", "ضَآلًّا", "فَهَدَىٰ"],
+        "tandai": [],
+        "arti": "Dan Dia mendapatimu sebagai seorang yang bingung, lalu Dia memberikan petunjuk."
+      },
+      {
+        "lokasi": "93:8",
+        "kata": ["وَوَجَدَكَ", "عَآئِلًا", "فَأَغْنَىٰ"],
+        "tandai": [2],
+        "arti": "Dan Dia mendapatimu sebagai seorang yang kekurangan, lalu Dia memberikan kecukupan."
+      },
+      {
+        "lokasi": "93:9",
+        "kata": ["فَأَمَّا", "ٱلْيَتِيمَ", "فَلَا", "تَقْهَرْ"],
+        "tandai": [],
+        "arti": "Adapun terhadap anak yatim, maka janganlah kamu berlaku sewenang-wenang."
+      },
+      {
+        "lokasi": "93:10",
+        "kata": ["وَأَمَّا", "ٱلسَّآئِلَ", "فَلَا", "تَنْهَرْ"],
+        "tandai": [3],
+        "arti": "Dan terhadap orang yang minta-minta, janganlah kamu menghardiknya."
+      },
+      {
+        "lokasi": "93:11",
+        "kata": ["وَأَمَّا", "بِنِعْمَةِ", "رَبِّكَ", "فَحَدِّثْ"],
+        "tandai": [],
+        "arti": "Dan terhadap nikmat Tuhan-mu, maka hendaklah kamu menyebut-nyebutnya (dengan bersyukur)."
+      }
+    ]
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru fi'il mitsal",
+      "syarat": ["fiil=mitsal"],
+      "soal": [
+        {
+          "id": "tutup-1",
+          "ayat": [{"lokasi": "93:3", "kata": ["مَا", "وَدَّعَكَ", "رَبُّكَ", "وَمَا", "قَلَىٰ"]}],
+          "petunjuk": "Ketuk mitsalnya. Ada satu.",
+          "jawab": ["93:3:2"],
+          "umpan": {
+            "93:3:1": "Artinya tidak. Itu huruf.",
+            "93:3:2": "Benar, artinya meninggalkanmu. Akarnya و د ع.",
+            "93:3:3": "Artinya Tuhanmu. Itu isim.",
+            "93:3:4": "Artinya dan tidak. Itu huruf.",
+            "93:3:5": "Artinya benci. Akarnya ق ل ي, naqish."
+          },
+          "alasan": "Wawunya tampak, karena ini madhi.",
+          "arti": {"ayat": "93:3", "teks": "Tuhan-mu tiada meninggalkan kamu dan tiada (pula) benci kepadamu,"}
+        },
+        {
+          "id": "tutup-2",
+          "ayat": [{"lokasi": "93:6", "kata": ["أَلَمْ", "يَجِدْكَ", "يَتِيمًا", "فَـَٔاوَىٰ"]}],
+          "petunjuk": "Ketuk mitsalnya. Wawunya sedang hilang.",
+          "jawab": ["93:6:2"],
+          "umpan": {
+            "93:6:1": "Artinya bukankah. Itu huruf.",
+            "93:6:2": "Benar, artinya mendapatimu. Akarnya و ج د.",
+            "93:6:3": "Artinya seorang yatim. Itu isim.",
+            "93:6:4": "Artinya lalu Dia melindungimu. Akarnya أ و ي, lafif."
+          },
+          "alasan": "Di mudhari', wawu di awal akar hilang.",
+          "arti": {"ayat": "93:6", "teks": "Bukankah Dia mendapatimu sebagai seorang yatim, lalu Dia melindungimu."}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru fi'il naqish",
+      "syarat": ["fiil=naqish"],
+      "soal": [
+        {
+          "id": "tutup-3",
+          "ayat": [{"lokasi": "93:5", "kata": ["وَلَسَوْفَ", "يُعْطِيكَ", "رَبُّكَ", "فَتَرْضَىٰٓ"]}],
+          "petunjuk": "Ketuk naqishnya. Ada dua.",
+          "jawab": ["93:5:2", "93:5:4"],
+          "umpan": {
+            "93:5:1": "Artinya dan kelak. Itu huruf.",
+            "93:5:2": "Benar, artinya memberimu. Akarnya ع ط و. Cari lagi.",
+            "93:5:3": "Artinya Tuhanmu. Itu isim.",
+            "93:5:4": "Benar, artinya lalu kamu puas. Akarnya ر ض و. Cari lagi."
+          },
+          "alasan": "Akar keduanya berakhir wawu, tetapi di sini dibaca ii dan aa.",
+          "arti": {"ayat": "93:5", "teks": "Dan kelak Tuhan-mu pasti memberikan karunia-Nya kepadamu, lalu (hati) kamu menjadi puas."}
+        },
+        {
+          "id": "tutup-4",
+          "ayat": [{"lokasi": "93:8", "kata": ["وَوَجَدَكَ", "عَآئِلًا", "فَأَغْنَىٰ"]}],
+          "petunjuk": "Ketuk naqishnya. Ada satu.",
+          "jawab": ["93:8:3"],
+          "umpan": {
+            "93:8:1": "Artinya dan Dia mendapatimu. Akarnya و ج د, mitsal.",
+            "93:8:2": "Artinya kekurangan. Itu isim.",
+            "93:8:3": "Benar, artinya lalu Dia memberi kecukupan. Akarnya غ ن ي."
+          },
+          "alasan": "Hamzah di depannya tambahan, wazan أَفْعَلَ.",
+          "arti": {"ayat": "93:8", "teks": "Dan Dia mendapatimu sebagai seorang yang kekurangan, lalu Dia memberikan kecukupan."}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru fi'il lafif",
+      "syarat": ["fiil=lafif"],
+      "soal": [
+        {
+          "id": "tutup-5",
+          "ayat": [{"lokasi": "93:6", "kata": ["أَلَمْ", "يَجِدْكَ", "يَتِيمًا", "فَـَٔاوَىٰ"]}],
+          "petunjuk": "Ketuk yang akarnya punya dua huruf 'illat.",
+          "jawab": ["93:6:4"],
+          "umpan": {
+            "93:6:1": "Artinya bukankah. Itu huruf.",
+            "93:6:2": "Akarnya و ج د. Huruf 'illatnya cuma satu.",
+            "93:6:3": "Artinya seorang yatim. Itu isim.",
+            "93:6:4": "Benar, artinya lalu Dia melindungimu. Akarnya أ و ي."
+          },
+          "alasan": "Wawu dan ya' berdampingan, dan di depannya ada hamzah.",
+          "arti": {"ayat": "93:6", "teks": "Bukankah Dia mendapatimu sebagai seorang yatim, lalu Dia melindungimu."}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "93:2", "kata": ["وَٱلَّيْلِ", "إِذَا", "سَجَىٰ"]},
+        {"lokasi": "93:5", "kata": ["وَلَسَوْفَ", "يُعْطِيكَ", "رَبُّكَ", "فَتَرْضَىٰٓ"]},
+        {"lokasi": "93:8", "kata": ["وَوَجَدَكَ", "عَآئِلًا", "فَأَغْنَىٰ"]},
+        {"lokasi": "93:10", "kata": ["وَأَمَّا", "ٱلسَّآئِلَ", "فَلَا", "تَنْهَرْ"]}
+      ],
+      "soal": [
+        {"id": "tutup-6", "nyala": "93:2:3", "pilihan": ["khafa", "waqaba", "saja", "tasir"], "jawab": 2, "alasan": "Akarnya س ج و."},
+        {"id": "tutup-7", "nyala": "93:5:4", "pilihan": ["tardha", "tansa", "khaba", "yaqum"], "jawab": 0, "alasan": "Akarnya ر ض و."},
+        {"id": "tutup-8", "nyala": "93:8:3", "pilihan": ["qalaa", "thagha", "atha", "aghna"], "jawab": 3, "alasan": "Akarnya غ ن ي."},
+        {
+          "id": "tutup-9",
+          "nyala": "93:10:4",
+          "pilihan": ["taqhar", "tanhar", "tansa", "yanha"],
+          "jawab": 1,
+          "alasan": "Akarnya ن ه ر. Huruf akarnya utuh."
+        }
+      ]
+    }
+  ]
+}

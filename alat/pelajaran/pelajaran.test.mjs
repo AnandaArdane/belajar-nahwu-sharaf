@@ -1121,6 +1121,22 @@ test('syarat fiil=wazan dibaca dari sumber, dan kata yang nomornya lupa ditulis 
   assert.equal(cek('fiil=wazan6', '54:29:3'), null);
 });
 
+test('golongan fi\'il dibaca dari akarnya, dan lafif tidak dipakai untuk menanyakan mitsal atau naqish', () => {
+  const cek = (nama, lokasi) => penuhi(`fiil=${nama}`, r.kata.get(lokasi), r);
+  assert.equal(cek('mitsal', '112:3:2'), true); // يَلِدْ, wawunya tidak tampak
+  assert.equal(cek('ajwaf', '112:1:1'), true); // قُلْ
+  assert.equal(cek('naqish', '1:6:1'), true); // ٱهْدِنَا
+  assert.equal(cek('mudhaaf', '95:5:2'), true); // رَدَدْنَـٰهُ
+  assert.equal(cek('mudhaaf', '55:2:1'), false); // عَلَّمَ, tasydidnya dari wazan
+  for (const nama of ['ajwaf', 'mahmuz']) assert.equal(cek(nama, '110:1:2'), true); // جَآءَ
+  assert.equal(cek('lafif', '2:201:12'), true); // وَقِنَا
+  for (const nama of ['mitsal', 'naqish']) assert.equal(cek(nama, '2:201:12'), null);
+  assert.equal(cek('mitsal', '108:2:3'), false); // وَٱنْحَرْ, wawunya berarti dan
+  assert.equal(cek('ajwaf', '95:8:1'), null); // أَلَيْسَ
+  assert.equal(cek('naqish', '93:1:1'), false); // وَٱلضُّحَىٰ, isim
+  assert.equal(cek('mahmuz', '114:5:2'), null); // يُوَسْوِسُ, akarnya empat huruf
+});
+
 test('nama wazan harus pola ف ع ل dan punya rujukan', () => {
   const dengan = (wazan) => periksaMateri({ ...r, bentuk: { ...r.bentuk, wazan } });
   assert.deepEqual(dengan({ 'أَفْعَلَ': "Syadza al-'Arf" }), []);

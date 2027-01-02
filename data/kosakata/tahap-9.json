@@ -1,0 +1,117 @@
+{
+  "format": 1,
+  "tahap": 9,
+  "kata": [
+    {"id": "khafa", "ar": "خَافَ", "pelajaran": "9.1", "arti": [
+      {"arti": "takut", "lokasi": "79:40:3", "kutipan": "orang-orang yang takut"}
+    ]},
+    {"id": "yanha", "ar": "يَنْهَىٰ", "pelajaran": "9.1", "arti": [
+      {"arti": "melarang", "lokasi": "96:9:3", "kutipan": "orang yang melarang"}
+    ]},
+    {"id": "dhalla", "ar": "ضَلَّ", "pelajaran": "9.1", "arti": [
+      {"arti": "sesat", "lokasi": "53:2:2", "kutipan": "tidak sesat"}
+    ]},
+    {"id": "amara", "ar": "أَمَرَ", "pelajaran": "9.1", "arti": [
+      {"arti": "menyuruh", "lokasi": "96:12:2", "kutipan": "dia menyuruh"}
+    ]},
+    {"id": "tanhar", "ar": "تَنْهَرْ", "pelajaran": "9.1", "arti": [
+      {"arti": "menghardik", "lokasi": "93:10:4", "kutipan": "menghardiknya"}
+    ]},
+    {"id": "waqaa", "ar": "وَقَعَ", "pelajaran": "9.2", "arti": [
+      {"arti": "terjadi", "lokasi": "56:1:2", "kutipan": "terjadi hari kiamat"}
+    ]},
+    {"id": "hab", "ar": "هَبْ", "pelajaran": "9.2", "arti": [
+      {"arti": "anugerahilah", "lokasi": "19:5:9", "kutipan": "maka anugerahilah aku"}
+    ]},
+    {"id": "tazir", "ar": "تَزِرُ", "pelajaran": "9.2", "arti": [
+      {"arti": "memikul", "lokasi": "53:38:2", "kutipan": "tidak akan memikul"}
+    ]},
+    {"id": "tuadun", "ar": "تُوعَدُونَ", "pelajaran": "9.2", "arti": [
+      {"arti": "dijanjikan", "lokasi": "77:7:2", "kutipan": "dijanjikan kepadamu"}
+    ]},
+    {"id": "waqaba", "ar": "وَقَبَ", "pelajaran": "9.2", "arti": [
+      {"arti": "telah gelap gulita", "lokasi": "113:3:5", "kutipan": "telah gelap gulita"}
+    ]},
+    {"id": "yaqum", "ar": "يَقُومُ", "pelajaran": "9.3", "arti": [
+      {"arti": "berdiri", "lokasi": "78:38:2", "kutipan": "para malaikat berdiri"}
+    ]},
+    {"id": "yamut", "ar": "يَمُوتُ", "pelajaran": "9.3", "arti": [
+      {"arti": "mati", "lokasi": "87:13:3", "kutipan": "tidak akan mati"}
+    ]},
+    {"id": "dzuqu", "ar": "ذُوقُوا۟", "pelajaran": "9.3", "arti": [
+      {"arti": "rasakanlah", "lokasi": "78:30:1", "kutipan": "rasakanlah"}
+    ]},
+    {"id": "khaba", "ar": "خَابَ", "pelajaran": "9.3", "arti": [
+      {"arti": "merugilah", "lokasi": "91:10:2", "kutipan": "merugilah orang"}
+    ]},
+    {"id": "tasir", "ar": "تَسِيرُ", "pelajaran": "9.3", "arti": [
+      {"arti": "berjalan", "lokasi": "52:10:1", "kutipan": "benar-benar berjalan"}
+    ]},
+    {"id": "saja", "ar": "سَجَىٰ", "pelajaran": "9.4", "arti": [
+      {"arti": "telah sunyi", "lokasi": "93:2:3", "kutipan": "telah sunyi"}
+    ]},
+    {"id": "qalaa", "ar": "قَلَىٰ", "pelajaran": "9.4", "arti": [
+      {"arti": "benci", "lokasi": "93:3:5", "kutipan": "benci kepadamu"}
+    ]},
+    {"id": "tardha", "ar": "تَرْضَىٰ", "pelajaran": "9.4", "arti": [
+      {"arti": "puas", "lokasi": "93:5:4", "kutipan": "menjadi puas"}
+    ]},
+    {"id": "tansa", "ar": "تَنسَىٰ", "pelajaran": "9.4", "arti": [
+      {"arti": "lupa", "lokasi": "87:6:3", "kutipan": "tidak akan lupa"}
+    ]},
+    {"id": "aghna", "ar": "أَغْنَىٰ", "pelajaran": "9.4", "arti": [
+      {"arti": "memberikan kecukupan", "lokasi": "93:8:3", "kutipan": "memberikan kecukupan"}
+    ]},
+    {"id": "thagha", "ar": "طَغَىٰ", "pelajaran": "9.4", "arti": [
+      {"arti": "melampaui batas", "lokasi": "79:17:5", "kutipan": "telah melampaui batas"}
+    ]},
+    {"id": "awa", "ar": "فَـَٔاوَىٰ", "pelajaran": "9.5", "arti": [
+      {"arti": "lalu Dia melindungimu", "lokasi": "93:6:4", "kutipan": "lalu Dia melindungimu"}
+    ]},
+    {"id": "sawwa", "ar": "سَوَّىٰ", "pelajaran": "9.5", "arti": [
+      {"arti": "menyempurnakan", "lokasi": "87:2:3", "kutipan": "dan menyempurnakan"}
+    ]},
+    {"id": "ahya", "ar": "أَحْيَا", "pelajaran": "9.5", "arti": [
+      {"arti": "menghidupkan", "lokasi": "53:44:4", "kutipan": "dan menghidupkan"}
+    ]},
+    {"id": "qina", "ar": "قِنَا", "pelajaran": "9.5", "arti": [
+      {"arti": "peliharalah kami", "lokasi": "2:201:12", "kutipan": "peliharalah kami"}
+    ]},
+    {"id": "awha", "ar": "أَوْحَىٰ", "pelajaran": "9.5", "arti": [
+      {"arti": "memerintahkan", "lokasi": "99:5:3", "kutipan": "telah memerintahkan"}
+    ]},
+    {"id": "khudzuh", "ar": "خُذُوهُ", "pelajaran": "9.5", "arti": [
+      {"arti": "peganglah dia", "lokasi": "69:30:1", "kutipan": "Peganglah dia"}
+    ]},
+    {"id": "shababna", "ar": "صَبَبْنَا", "pelajaran": "9.6", "arti": [
+      {"arti": "mencurahkan", "lokasi": "80:25:2", "kutipan": "telah mencurahkan air"}
+    ]},
+    {"id": "syaqaqna", "ar": "شَقَقْنَا", "pelajaran": "9.6", "arti": [
+      {"arti": "Kami belah", "lokasi": "80:26:2", "kutipan": "Kami belah bumi"}
+    ]},
+    {"id": "yafirru", "ar": "يَفِرُّ", "pelajaran": "9.6", "arti": [
+      {"arti": "lari", "lokasi": "80:34:2", "kutipan": "manusia lari"}
+    ]},
+    {"id": "khaffat", "ar": "خَفَّتْ", "pelajaran": "9.6", "arti": [
+      {"arti": "ringan", "lokasi": "101:8:3", "kutipan": "ringan timbangan"}
+    ]},
+    {"id": "yamassu", "ar": "يَمَسُّ", "pelajaran": "9.6", "arti": [
+      {"arti": "menyentuh", "lokasi": "56:79:2", "kutipan": "tidak menyentuhnya"}
+    ]},
+    {"id": "ishthafa", "ar": "ٱصْطَفَىٰ", "pelajaran": "9.7", "arti": [
+      {"arti": "memilih", "lokasi": "2:132:9", "kutipan": "telah memilih"}
+    ]},
+    {"id": "izdujira", "ar": "ٱزْدُجِرَ", "pelajaran": "9.7", "arti": [
+      {"arti": "diberi ancaman", "lokasi": "54:9:9", "kutipan": "pernah diberi ancaman"}
+    ]},
+    {"id": "ittaqa", "ar": "ٱتَّقَىٰ", "pelajaran": "9.7", "arti": [
+      {"arti": "bertakwa", "lokasi": "92:5:4", "kutipan": "dan bertakwa"}
+    ]},
+    {"id": "ittasaqa", "ar": "ٱتَّسَقَ", "pelajaran": "9.7", "arti": [
+      {"arti": "jadi purnama", "lokasi": "84:18:3", "kutipan": "jadi purnama"}
+    ]},
+    {"id": "ishthabir", "ar": "ٱصْطَبِرْ", "pelajaran": "9.7", "arti": [
+      {"arti": "berteguh hatilah", "lokasi": "19:65:7", "kutipan": "berteguh hatilah"}
+    ]}
+  ]
+}

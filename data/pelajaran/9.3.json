@@ -1,0 +1,426 @@
+{
+  "format": 1,
+  "id": "9.3",
+  "judul": "Ajwaf",
+  "gambaran": "Ajwaf punya huruf 'illat di tengah. Di madhi ia berubah menjadi alif, dan kadang hilang sama sekali, seperti di qul.",
+  "poin": ["Tengah yang menjadi alif", "Mudhari' yang menunjukkan asalnya", "Tengah yang hilang"],
+  "warna": "fiil",
+  "kata": {"lokasi": "89:15:9", "teks": "فَيَقُولُ", "bagian": ["فَيَقُ", "و", "لُ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Ajwaf",
+          "kata": {"lokasi": "99:3:1", "teks": "وَقَالَ", "bagian": ["وَقَ", "ا", "لَ"], "tandai": [1]},
+          "arti": "Fi'il yang huruf akar keduanya و atau ي.",
+          "isi": "Artinya dan berkata. Akarnya ق و ل. Wawunya berubah menjadi alif."
+        }
+      ],
+      "catatan": "Karena قُلْ, kata pertama al-Ikhlas, cuma terlihat dua huruf. Huruf tengahnya hilang."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Lihat huruf tengahnya",
+          "baris": [
+            {
+              "teks": "Madhi: jadi alif",
+              "ket": "Dan berkata",
+              "kata": {"lokasi": "99:3:1", "teks": "وَقَالَ", "bagian": ["وَقَ", "ا", "لَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Mudhari': sering kembali ke asal",
+              "ket": "Maka dia berkata",
+              "kata": {"lokasi": "89:15:9", "teks": "فَيَقُولُ", "bagian": ["فَيَقُ", "و", "لُ"], "tandai": [1]}
+            },
+            {"teks": "Huruf akhirnya mati: hilang", "ket": "Katakanlah", "kata": {"lokasi": "112:1:1", "teks": "قُلْ"}}
+          ]
+        }
+      ],
+      "awas": "يَكُن berakhir nun mati karena terkena {jazm|jazm}. Asalnya yakuunu, dan wawunya ikut hilang."
+    },
+    "dalam": {
+      "judul": "Bunyi awalnya memberi petunjuk",
+      "isi": "Huruf panjang itu mati. Kalau huruf sesudahnya juga mati, yang panjang dibuang, dan tersisa bunyi pendeknya.",
+      "baris": [
+        {
+          "teks": "Bunyi u: biasanya asalnya و",
+          "ket": "Katakanlah",
+          "kata": {"lokasi": "112:1:1", "teks": "قُلْ", "bagian": ["قُ", "لْ"], "tandai": [0]}
+        },
+        {
+          "teks": "Bunyi i: asalnya ي",
+          "ket": "Engkau datang. Akarnya ج ي أ",
+          "kata": {"lokasi": "19:27:8", "teks": "جِئْتِ", "bagian": ["جِ", "ئْتِ"], "tandai": [0]}
+        },
+        {
+          "teks": "Bunyi i juga, asalnya wawu",
+          "ket": "Engkau khawatir. Dulu khawifa",
+          "kata": {"lokasi": "28:7:8", "teks": "خِفْتِ", "bagian": ["خِ", "فْتِ"], "tandai": [0]}
+        }
+      ],
+      "rujukan": "Syadza al-'Arf, bab hukum fi'il mu'tal. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "{ajwaf|Ajwaf} artinya berongga, seperti bambu. Bagian tengahnya kosong. {fiil|Fi'il} ini juga begitu: huruf tengahnya lemah, sehingga kadang cuma terdengar sebagai bunyi panjang, dan kadang hilang sama sekali."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kenapa qaala bisa menjadi qul-?",
+        "isi": [
+          "Huruf tengah akarnya wawu. Di “dia berkata”, wawu itu berubah menjadi aa panjang.",
+          "Untuk “kamu”, “aku”, dan “kami”, huruf lam harus mati sebelum diberi akhiran. Bunyi panjang tidak bisa bertemu huruf mati, jadi bunyi panjangnya dibuang."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Cirinya satu per satu",
+        "isi": ["Bunyi u di qul- adalah bekas wawu yang hilang. Akhirannya sama seperti di Tahap 3."],
+        "baris": [
+          {
+            "teks": "Dia dan mereka",
+            "ket": "Lam hidup, bunyi panjang tetap",
+            "kata": [{"bentuk": "قَا"}]
+          },
+          {
+            "teks": "Kamu, aku, kami",
+            "ket": "Lam mati, bunyi panjang hilang",
+            "kata": [{"bentuk": "قُلْـ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Qaala menurut pelakunya",
+        "isi": "Lihat huruf lam di setiap baris. Kalau ada {sukun|sukun} di atasnya, bagian depannya pendek.",
+        "grup": [
+          {
+            "baris": [
+              {"nama": "Dia", "arti": "dia berkata", "kata": {"lokasi": "2:30:2", "teks": "قَالَ"}, "baca": "qaala, panjang"},
+              {"nama": "Mereka", "arti": "mereka berkata", "kata": {"bentuk": "قَالُوا"}, "baca": "qaaluu, panjang"},
+              {"nama": "Kamu", "arti": "kamu berkata", "kata": {"lokasi": "5:116:8", "teks": "قُلْتَ"}, "baca": "qulta, pendek"},
+              {"nama": "Aku", "arti": "aku berkata", "kata": {"lokasi": "5:117:2", "teks": "قُلْتُ"}, "baca": "qultu, pendek"},
+              {"nama": "Kami", "arti": "kami berkata", "kata": {"lokasi": "2:34:2", "teks": "قُلْنَا"}, "baca": "qulnaa, qul- pendek"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Dari qaala ke qul",
+        "isi": "Qaala artinya berkata.",
+        "baris": [
+          {
+            "teks": "Madhi",
+            "ket": "Qawala menjadi qaala. Wawunya berubah menjadi aa",
+            "kata": [
+              {"bentuk": "قَوَلَ"},
+              {"lokasi": "2:30:2", "teks": "قَالَ"}
+            ]
+          },
+          {
+            "teks": "Mudhari'",
+            "ket": "Yaquulu. Wawunya terdengar sebagai uu",
+            "kata": [{"lokasi": "2:8:4", "teks": "يَقُولُ"}]
+          },
+          {
+            "teks": "Perintah, buang ya-",
+            "ket": "Quul, tetapi lam-nya mati. Panjang bertemu mati",
+            "kata": [{"bentuk": "قُوْلْ"}]
+          },
+          {
+            "teks": "Pendekkan",
+            "ket": "Jadi qul, artinya katakanlah",
+            "kata": [{"lokasi": "2:80:8", "teks": "قُلْ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Ikhlas ayat 4",
+        "isi": "Asal fi'ilnya yakuunu. Cari apa yang hilang.",
+        "ayat": {"lokasi": "112:4:1-5", "teks": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ"},
+        "baris": [
+          {"arti": "dan tidak, penyebab jazm", "baca": "wa-lam", "kata": {"lokasi": "112:4:1", "teks": "وَلَمْ"}},
+          {"arti": "ada. Wawunya hilang", "baca": "yakun", "kata": {"lokasi": "112:4:2", "teks": "يَكُن"}},
+          {"arti": "bagi-Nya", "baca": "lahuu", "kata": {"lokasi": "112:4:3", "teks": "لَّهُۥ"}},
+          {"arti": "setara", "baca": "kufuwan", "kata": {"lokasi": "112:4:4", "teks": "كُفُوًا"}},
+          {"arti": "seorang pun", "baca": "ahad", "kata": {"lokasi": "112:4:5", "teks": "أَحَدٌۢ"}}
+        ],
+        "penutup": "Nunnya mati karena {jazm|jazm}. Bunyi uu panjang tidak bisa bertemu huruf mati, jadi wawunya dibuang."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Qul berasal dari akar ق ل ل",
+            "benar": "Cek {mudhari|mudhari}'nya. Yaquulu punya bunyi uu panjang, jadi huruf tengahnya و."
+          },
+          {"salah": "Alif di قَالَ adalah huruf akar", "benar": "Alif itu pengganti wawu. Akarnya ق و ل."}
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari tengah yang hilang",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu fi'il yang huruf tengahnya hilang.",
+          "ajak": "Ingat akarnya satu per satu.",
+          "ubin": [
+            {"kata": {"lokasi": "112:1:1", "teks": "قُلْ"}},
+            {"kata": {"lokasi": "99:3:1", "teks": "وَقَالَ"}},
+            {"kata": {"lokasi": "28:7:8", "teks": "خِفْتِ"}},
+            {"kata": {"lokasi": "89:15:9", "teks": "فَيَقُولُ"}},
+            {"kata": {"lokasi": "112:4:2", "teks": "يَكُن"}},
+            {"kata": {"lokasi": "112:3:2", "teks": "يَلِدْ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang hurufnya tinggal dua karena tengahnya hilang.",
+          "nama": "Tengahnya hilang",
+          "isi": "Benar. Huruf akhir akarnya mati, jadi huruf 'illat di tengah dibuang."
+        },
+        {
+          "minta": "Apa akar قُلْ?",
+          "ajak": "Lihat huruf tengah mudhari'nya.",
+          "ubin": [
+            {"teks": "ق و ل"},
+            {"teks": "ق ل ل"},
+            {"teks": "و ق ل"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Ingat mudhari'nya, yaquulu.",
+          "nama": "Akarnya ق و ل",
+          "kata": {"lokasi": "112:1:1", "teks": "قُلْ"},
+          "isi": "Benar. Wawunya terlihat lagi di mudhari': يَقُولُ."
+        },
+        {
+          "minta": "كَانَ artinya ada, mudhari'nya yakuunu. Apa akarnya?",
+          "ajak": "Bunyi uu berasal dari huruf apa?",
+          "ubin": [
+            {"teks": "ك ا ن"},
+            {"teks": "ك و ن"},
+            {"teks": "ك ن ن"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Dengarkan bunyi panjang di mudhari'nya.",
+          "nama": "Akarnya ك و ن",
+          "kata": {"lokasi": "2:247:13", "teks": "يَكُونُ"},
+          "isi": "Benar. Bunyi uu panjang menunjukkan wawu di tengah."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Tengahnya jadi alif",
+      "isi": "Di {madhi|madhi}, huruf tengah {ajwaf|ajwaf} menjadi alif. Alif bukan huruf akar, jadi lihat {mudhari|mudhari}'nya untuk menemukan asalnya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "dan berkata", "kata": {"lokasi": "99:3:1", "teks": "وَقَالَ", "bagian": ["وَقَ", "ا", "لَ"], "tandai": [1]}},
+          {"label": "maka dia berkata", "kata": {"lokasi": "89:15:9", "teks": "فَيَقُولُ", "bagian": ["فَيَقُ", "و", "لُ"], "tandai": [1]}}
+        ]
+      }
+    },
+    {
+      "judul": "Wawu atau ya'?",
+      "isi": "Kalau {mudhari|mudhari}'nya berbunyi uu, asalnya wawu. Kalau berbunyi ii, asalnya ya'. Yang berbunyi aa perlu dilihat di kamus.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "berdiri, ق و م",
+            "kata": {"lokasi": "78:38:2", "teks": "يَقُومُ", "bagian": ["يَقُ", "و", "مُ"], "tandai": [1], "dari": ["yaqum"]}
+          },
+          {
+            "label": "dan berjalan, س ي ر",
+            "kata": {"lokasi": "52:10:1", "teks": "وَتَسِيرُ", "bagian": ["وَتَسِ", "ي", "رُ"], "tandai": [1], "dari": ["tasir"]}
+          },
+          {"label": "takut, خ و ف", "kata": {"lokasi": "91:15:2", "teks": "يَخَافُ", "bagian": ["يَخَ", "ا", "فُ"], "tandai": [1]}}
+        ]
+      }
+    },
+    {
+      "judul": "Kapan hilang?",
+      "isi": "Bunyi panjang tidak bisa bertemu huruf mati. Jadi kalau huruf akhirnya mati, huruf tengahnya dibuang.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "katakanlah", "kata": {"lokasi": "112:1:1", "teks": "قُلْ"}},
+          {"label": "ada, sesudah “tidak”", "kata": {"lokasi": "112:4:2", "teks": "يَكُن", "bagian": ["يَ", "كُن"], "tandai": [1]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana ajwaf?",
+    "syarat": "fiil=ajwaf",
+    "benar": "{kunci} ajwaf.",
+    "salah": "{pilihan} bukan ajwaf.",
+    "lulus": "Kamu bisa menemukan huruf tengah yang hilang. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "112:3:2", "teks": "يَلِدْ", "alasan": "Akarnya و ل د, mitsal."},
+          {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ", "alasan": "Akarnya د خ ل. Wawunya berarti mereka."},
+          {"lokasi": "78:38:2", "teks": "يَقُومُ"},
+          {"lokasi": "96:9:3", "teks": "يَنْهَىٰ", "alasan": "Akarnya ن ه ي, naqish."}
+        ],
+        "jawab": 2,
+        "alasan": "Akarnya ق و م."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "112:1:1", "teks": "قُلْ"},
+          {"lokasi": "19:5:9", "teks": "فَهَبْ", "alasan": "Akarnya و ه ب, mitsal."},
+          {"lokasi": "80:23:3", "teks": "يَقْضِ", "alasan": "Akarnya ق ض ي, naqish."},
+          {"lokasi": "96:1:1", "teks": "ٱقْرَأْ", "alasan": "Akarnya ق ر أ, mahmuz."}
+        ],
+        "jawab": 0,
+        "alasan": "Akarnya ق و ل. Wawunya hilang."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "93:7:3", "teks": "فَهَدَىٰ", "alasan": "Akarnya ه د ي, naqish."},
+          {"lokasi": "96:2:1", "teks": "خَلَقَ", "alasan": "Akarnya خ ل ق, shahih."},
+          {"lokasi": "53:2:2", "teks": "ضَلَّ", "alasan": "Akarnya ض ل ل, mudha'af."},
+          {"lokasi": "91:10:2", "teks": "خَابَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Akarnya خ ي ب."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "110:2:1", "teks": "وَرَأَيْتَ", "alasan": "Akarnya ر أ ي, naqish dan mahmuz."},
+          {"lokasi": "28:7:8", "teks": "خِفْتِ"},
+          {"lokasi": "109:4:5", "teks": "عَبَدتُّمْ", "alasan": "Akarnya ع ب د, shahih."},
+          {"lokasi": "95:5:2", "teks": "رَدَدْنَـٰهُ", "alasan": "Akarnya ر د د, mudha'af."}
+        ],
+        "jawab": 1,
+        "alasan": "Akarnya خ و ف. Wawunya hilang."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "99:7:2", "teks": "يَعْمَلْ", "alasan": "Akarnya ع م ل, shahih."},
+          {"lokasi": "93:6:2", "teks": "يَجِدْكَ", "alasan": "Akarnya و ج د, mitsal."},
+          {"lokasi": "112:4:2", "teks": "يَكُن"},
+          {"lokasi": "1:6:1", "teks": "ٱهْدِنَا", "alasan": "Akarnya ه د ي, naqish."}
+        ],
+        "jawab": 2,
+        "alasan": "Akarnya ك و ن. Wawunya hilang."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Huruf 'illat di tengah",
+    "baris": [
+      {"kata": {"lokasi": "99:3:1", "teks": "وَقَالَ", "bagian": ["وَقَ", "ا", "لَ"], "tandai": [1]}, "teks": "Madhi: jadi alif"},
+      {
+        "kata": {"lokasi": "89:15:9", "teks": "فَيَقُولُ", "bagian": ["فَيَقُ", "و", "لُ"], "tandai": [1]},
+        "teks": "Mudhari': asalnya terlihat"
+      },
+      {"kata": {"lokasi": "112:1:1", "teks": "قُلْ"}, "teks": "Amr: hilang"},
+      {"kata": {"lokasi": "112:4:2", "teks": "يَكُن", "bagian": ["يَ", "كُن"], "tandai": [1]}, "teks": "Jazm dengan sukun: hilang"}
+    ],
+    "isi": "Kalau huruf akhirnya mati, huruf tengahnya dibuang. Lihat {mudhari|mudhari}'nya untuk tahu asalnya wawu atau ya'.",
+    "selain": {"kata": {"lokasi": "28:7:8", "teks": "خِفْتِ", "bagian": ["خِ", "فْتِ"], "tandai": [0]}, "teks": "Bunyi i, tetapi akarnya خ و ف."}
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua ajwaf",
+      "syarat": ["fiil=ajwaf"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "112:4", "kata": ["وَلَمْ", "يَكُن", "لَّهُۥ", "كُفُوًا", "أَحَدٌۢ"]}],
+          "petunjuk": "Ketuk ajwafnya. Ada satu.",
+          "jawab": ["112:4:2"],
+          "umpan": {
+            "112:4:1": "Artinya dan tidak. Itu huruf.",
+            "112:4:2": "Benar, akarnya ك و ن. Wawunya hilang.",
+            "112:4:3": "Artinya bagi-Nya. Itu huruf jar dan kata ganti.",
+            "112:4:4": "Artinya setara. Itu isim.",
+            "112:4:5": "Artinya seorang pun. Itu isim."
+          },
+          "alasan": "Nunnya mati, jadi wawunya dibuang.",
+          "arti": {"ayat": "112:4", "teks": "dan tidak ada seorang pun yang setara dengan Dia\"."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "53:17", "kata": ["مَا", "زَاغَ", "ٱلْبَصَرُ", "وَمَا", "طَغَىٰ"]}],
+          "petunjuk": "Ketuk ajwafnya. Ada satu.",
+          "jawab": ["53:17:2"],
+          "umpan": {
+            "53:17:1": "Artinya tidak. Itu huruf.",
+            "53:17:2": "Benar, artinya berpaling. Akarnya ز ي غ.",
+            "53:17:3": "Artinya penglihatan. Itu isim.",
+            "53:17:4": "Artinya dan tidak. Itu huruf.",
+            "53:17:5": "Artinya melampaui. Akarnya ط غ ي, naqish."
+          },
+          "alasan": "Alif di tengahnya berasal dari ya'.",
+          "arti": {"ayat": "53:17", "teks": "Penglihatannya (Muhammad) tidak berpaling dari yang dilihatnya itu dan tidak (pula) melampauinya."}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "52:10", "kata": ["وَتَسِيرُ", "ٱلْجِبَالُ", "سَيْرًا"]}],
+          "petunjuk": "Ketuk ajwafnya. Ada satu.",
+          "jawab": ["52:10:1"],
+          "umpan": {"52:10:1": "Benar, akarnya س ي ر.", "52:10:2": "Artinya gunung-gunung. Itu isim.", "52:10:3": "Ini mashdarnya, jadi isim."},
+          "alasan": "Di mudhari', ya'-nya terlihat.",
+          "arti": {"ayat": "52:10", "teks": "dan gunung benar-benar berjalan."}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["yaqum", "yamut", "dzuqu", "khaba", "tasir"],
+          "kata": ["khaba", "yaqum", "tasir", "yamut", "dzuqu"],
+          "ingat": {
+            "yaqum": "Seakar dengan kiamat.",
+            "yamut": "Seakar dengan maut.",
+            "dzuqu": "Akarnya ذ و ق. Diikuti wawu jamak.",
+            "khaba": "Akarnya خ ي ب.",
+            "tasir": "Akarnya س ي ر."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "78:38:1-5", "kata": ["يَوْمَ", "يَقُومُ", "ٱلرُّوحُ", "وَٱلْمَلَـٰٓئِكَةُ", "صَفًّا ۖ"]},
+        {"lokasi": "87:13", "kata": ["ثُمَّ", "لَا", "يَمُوتُ", "فِيهَا", "وَلَا", "يَحْيَىٰ"]},
+        {"lokasi": "91:10", "kata": ["وَقَدْ", "خَابَ", "مَن", "دَسَّىٰهَا"]},
+        {"lokasi": "52:10", "kata": ["وَتَسِيرُ", "ٱلْجِبَالُ", "سَيْرًا"]},
+        {"lokasi": "78:30", "kata": ["فَذُوقُوا۟", "فَلَن", "نَّزِيدَكُمْ", "إِلَّا", "عَذَابًا"]}
+      ],
+      "soal": [
+        {"id": "ayat-1", "nyala": "78:38:2", "pilihan": ["yamut", "yaqum", "tasir", "dakhala"], "jawab": 1, "alasan": "Akarnya ق و م."},
+        {"id": "ayat-2", "nyala": "87:13:3", "pilihan": ["yamut", "yaqum", "khafa", "khaba"], "jawab": 0, "alasan": "Akarnya م و ت."},
+        {"id": "ayat-3", "nyala": "91:10:2", "pilihan": ["yamut", "aflaha", "khaba", "tasir"], "jawab": 2, "alasan": "Akarnya خ ي ب."},
+        {"id": "ayat-4", "nyala": "52:10:1", "pilihan": ["yaqum", "waqaa", "khafa", "tasir"], "jawab": 3, "alasan": "Akarnya س ي ر."},
+        {"id": "ayat-5", "nyala": "78:30:1", "pilihan": ["dzuqu", "iqra", "kulu", "hab"], "jawab": 0, "alasan": "Akarnya ذ و ق."}
+      ]
+    }
+  ]
+}

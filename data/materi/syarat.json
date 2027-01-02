@@ -120,6 +120,12 @@
     "fiil=wazan7": {"nama": "Wazan اِنْفَعَلَ", "pelajaran": "8.8", "berarti": "fiil"},
     "fiil=wazan8": {"nama": "Wazan اِفْتَعَلَ", "pelajaran": "8.8", "berarti": "fiil"},
     "fiil=wazan9": {"nama": "Wazan اِفْعَلَّ", "pelajaran": "8.9", "berarti": "fiil"},
-    "fiil=wazan10": {"nama": "Wazan اِسْتَفْعَلَ", "pelajaran": "8.9", "berarti": "fiil"}
+    "fiil=wazan10": {"nama": "Wazan اِسْتَفْعَلَ", "pelajaran": "8.9", "berarti": "fiil"},
+    "fiil=mitsal": {"nama": "Mitsal", "pelajaran": "9.1", "berarti": "fiil"},
+    "fiil=ajwaf": {"nama": "Ajwaf", "pelajaran": "9.1", "berarti": "fiil"},
+    "fiil=naqish": {"nama": "Naqish", "pelajaran": "9.1", "berarti": "fiil"},
+    "fiil=lafif": {"nama": "Lafif", "pelajaran": "9.1", "berarti": "fiil"},
+    "fiil=mahmuz": {"nama": "Mahmuz", "pelajaran": "9.1", "berarti": "fiil"},
+    "fiil=mudhaaf": {"nama": "Mudha'af", "pelajaran": "9.1", "berarti": "fiil"}
   }
 }

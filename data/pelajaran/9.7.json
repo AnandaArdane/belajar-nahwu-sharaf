@@ -1,0 +1,455 @@
+{
+  "format": 1,
+  "id": "9.7",
+  "judul": "Ibdal pada اِفْتَعَلَ",
+  "gambaran": "Di wazan اِفْتَعَلَ ada ta' tambahan. Kalau susah diucapkan, hurufnya diganti, misalnya ta' menjadi ط.",
+  "poin": ["Ta' yang menjadi ط", "Ta' yang menjadi د", "Wawu yang menjadi ta'"],
+  "warna": "fiil",
+  "kata": {"lokasi": "2:132:9", "teks": "ٱصْطَفَىٰ", "bagian": ["ٱصْ", "طَ", "فَىٰ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Ibdal",
+          "kata": {"lokasi": "2:132:9", "teks": "ٱصْطَفَىٰ", "bagian": ["ٱصْ", "طَ", "فَىٰ"], "tandai": [1]},
+          "arti": "Satu huruf diganti huruf lain supaya mudah diucapkan.",
+          "isi": "Artinya memilih. Huruf ط di sini asalnya ta' dari {wazan|wazan} اِفْتَعَلَ."
+        }
+      ],
+      "catatan": "Karena kalau tidak tahu, kamu akan mengira ط itu huruf akar."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Ta' yang berubah",
+          "baris": [
+            {
+              "teks": "Jadi ط",
+              "ket": "Memilih. Sesudah ص ض ط ظ",
+              "kata": {"lokasi": "2:132:9", "teks": "ٱصْطَفَىٰ", "bagian": ["ٱصْ", "طَ", "فَىٰ"], "tandai": [1]}
+            },
+            {
+              "teks": "Jadi د",
+              "ket": "Dan dia diberi ancaman. Sesudah ز د ذ",
+              "kata": {"lokasi": "54:9:9", "teks": "وَٱزْدُجِرَ", "bagian": ["وَٱزْ", "دُ", "جِرَ"], "tandai": [1]}
+            }
+          ]
+        },
+        {
+          "judul": "Wawu yang berubah",
+          "baris": [
+            {
+              "teks": "Jadi ta', lalu ditasydid",
+              "ket": "Dan bertakwa. Akarnya و ق ي",
+              "kata": {"lokasi": "92:5:4", "teks": "وَٱتَّقَىٰ", "bagian": ["وَٱ", "تَّ", "قَىٰ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "سَيَذَّكَّرُ bukan dari {wazan|wazan} اِفْتَعَلَ. Asalnya yatadzakkaru, wazan تَفَعَّلَ, lalu ta'-nya dilebur ke ذ."
+    },
+    "dalam": {
+      "judul": "Kembalikan dulu, baru cari akarnya",
+      "isi": "Kembalikan huruf yang diganti ke {wazan|wazan} اِفْتَعَلَ. Sesudah itu akarnya terlihat.",
+      "baris": [
+        {
+          "teks": "Akar ص ف و",
+          "ket": "Ta'-nya menjadi ط",
+          "kata": {"lokasi": "2:132:9", "teks": "ٱصْطَفَىٰ", "bagian": ["ٱصْ", "طَ", "فَىٰ"], "tandai": [1]}
+        },
+        {
+          "teks": "Akar ز ج ر",
+          "ket": "Ta'-nya menjadi د",
+          "kata": {"lokasi": "54:9:9", "teks": "وَٱزْدُجِرَ", "bagian": ["وَٱزْ", "دُ", "جِرَ"], "tandai": [1]}
+        },
+        {
+          "teks": "Akar و ق ي",
+          "ket": "Wawunya menjadi ta'",
+          "kata": {"lokasi": "92:5:4", "teks": "وَٱتَّقَىٰ", "bagian": ["وَٱ", "تَّ", "قَىٰ"], "tandai": [1]}
+        },
+        {
+          "teks": "Akar ط ل ع",
+          "ket": "Ta'-nya menjadi ط, lalu dilebur",
+          "kata": {"lokasi": "104:7:2", "teks": "تَطَّلِعُ", "bagian": ["تَ", "طَّ", "لِعُ"], "tandai": [1]}
+        }
+      ],
+      "rujukan": "Syadza al-'Arf, bab fa' dan ta' ifti'al. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Kita mengucapkan “sabtu”, tetapi sering terdengar “saptu”. Lidah mencari bunyi yang mudah. Di bahasa Arab, perubahan seperti ini sudah menjadi aturan, dan ikut ditulis."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kenapa ta' bisa berubah?",
+        "isi": [
+          "Di {wazan|wazan} ifta'ala, ada ta' tambahan sesudah huruf akar pertama. Kalau dua huruf itu susah diucapkan berurutan, ta'nya menyesuaikan diri.",
+          "Mirip awalan me- di bahasa kita. “Me-” bertemu “baca” menjadi “membaca”, bertemu “dengar” menjadi “mendengar”. Yang berubah cuma bunyinya, artinya tetap."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Cirinya satu per satu",
+        "isi": ["Jadi yang menentukan adalah huruf akar pertama."],
+        "baris": [
+          {
+            "teks": "Huruf tebal",
+            "ket": "Ta' ikut menjadi tebal",
+            "kata": [{"bentuk": "ط"}]
+          },
+          {
+            "teks": "Huruf seperti z dan d",
+            "ket": "Ta' ikut menjadi dal",
+            "kata": [{"bentuk": "د"}]
+          },
+          {
+            "teks": "Wawu",
+            "ket": "Wawunya yang berubah menjadi ta'",
+            "kata": [{"bentuk": "ت"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Ta' berubah mengikuti tetangganya",
+        "isi": "Lihat huruf akar pertama di nama barisnya, lalu cari perubahannya di kata Arab.",
+        "grup": [
+          {
+            "baris": [
+              {"nama": "Diawali ص", "arti": "bersabar", "kata": {"bentuk": "اِصْطَبَرَ"}, "baca": "ta' menjadi ط"},
+              {"nama": "Diawali ز", "arti": "bertambah", "kata": {"bentuk": "اِزْدَادَ"}, "baca": "ta' menjadi د"},
+              {"nama": "Diawali د", "arti": "mengaku", "kata": {"bentuk": "اِدَّعَىٰ"}, "baca": "ta' jadi د, lalu dilebur"},
+              {"nama": "Diawali و", "arti": "bersambung", "kata": {"bentuk": "اِتَّصَلَ"}, "baca": "wawu menjadi ta'"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Mencari akar ٱصْطَفَىٰ",
+        "isi": "Artinya memilih, dibaca ishthafaa.",
+        "baris": [
+          {"teks": "Kenali wazannya", "ket": "Alif di depan, lalu ada huruf sesudah huruf akar pertama"},
+          {"teks": "Curigai ط sesudah ص", "ket": "Di wazan اِفْتَعَلَ, tempat itu milik ta'"},
+          {
+            "teks": "Kembalikan ط menjadi ت",
+            "ket": "Ishtafaa",
+            "kata": [{"bentuk": "اِصْتَفَىٰ"}]
+          },
+          {"teks": "Buang tambahannya", "ket": "Alif dan ta' dibuang. Tersisa ص ف, lalu alif yang asalnya wawu: ص ف و"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Lail ayat 5",
+        "isi": "Kata terakhir berwazan اِفْتَعَلَ. Cari huruf akarnya yang berubah.",
+        "ayat": {"lokasi": "92:5:1-4", "teks": "فَأَمَّا مَنْ أَعْطَىٰ وَٱتَّقَىٰ"},
+        "baris": [
+          {"arti": "adapun", "baca": "fa-ammaa", "kata": {"lokasi": "92:5:1", "teks": "فَأَمَّا"}},
+          {"arti": "orang yang", "baca": "man", "kata": {"lokasi": "92:5:2", "teks": "مَنْ"}},
+          {"arti": "memberikan. Wazan أَفْعَلَ", "baca": "a'thaa", "kata": {"lokasi": "92:5:3", "teks": "أَعْطَىٰ"}},
+          {
+            "arti": "dan bertakwa",
+            "baca": "wattaqaa",
+            "kata": {"lokasi": "92:5:4", "teks": "وَٱتَّقَىٰ", "bagian": ["وَٱ", "تَّ", "قَىٰ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Wawu akarnya menjadi ta', lalu digabung dengan ta' tambahan. Akarnya و ق ي, sama dengan “peliharalah kami”."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {"salah": "Takwa dan ittaqaa berakar ت ق ي", "benar": "Akarnya و ق ي. Maknanya memelihara diri."},
+          {"salah": "Setiap ط adalah ta' yang berubah", "benar": "Tidak. Di ٱلصِّرَٰطَ, yang ditulis ص ر ط, huruf ط memang huruf akar."}
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari ta' yang berubah",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu yang ta' tambahannya berubah menjadi ط.",
+          "ajak": "Lihat huruf sesudah huruf akar pertama.",
+          "ubin": [
+            {"kata": {"lokasi": "2:132:9", "teks": "ٱصْطَفَىٰ"}, "teks": "memilih"},
+            {"kata": {"lokasi": "54:9:9", "teks": "وَٱزْدُجِرَ"}, "teks": "dan dia diancam"},
+            {"kata": {"lokasi": "19:65:7", "teks": "وَٱصْطَبِرْ"}, "teks": "dan teguhlah bersabar"},
+            {"kata": {"lokasi": "92:5:4", "teks": "وَٱتَّقَىٰ"}, "teks": "dan bertakwa"},
+            {"kata": {"lokasi": "104:7:2", "teks": "تَطَّلِعُ"}, "teks": "sampai ke hati"},
+            {"kata": {"lokasi": "82:2:3", "teks": "ٱنتَثَرَتْ"}, "teks": "berserakan"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari ط di tempat ta' tambahan.",
+          "nama": "Jadi ط",
+          "isi": "Benar. Huruf akar pertamanya huruf tebal, jadi ta' ikut menjadi tebal."
+        },
+        {
+          "minta": "Apa akar وَٱتَّقَىٰ, dan bertakwa?",
+          "ajak": "Ingat “peliharalah kami”.",
+          "ubin": [
+            {"teks": "ت ق ي"},
+            {"teks": "و ق ي"},
+            {"teks": "و ت ق"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Ta' yang bertasydid itu asalnya huruf lain.",
+          "nama": "Akarnya و ق ي",
+          "kata": {"lokasi": "92:5:4", "teks": "وَٱتَّقَىٰ"},
+          "isi": "Benar. Wawu di depan kata ini berarti dan. Wawu akarnya sudah menjadi ta'."
+        },
+        {
+          "minta": "Ittashala artinya bersambung. Apa akarnya?",
+          "ajak": "Kembalikan ta' pertamanya menjadi wawu.",
+          "ubin": [
+            {"teks": "ت ص ل"},
+            {"teks": "و ص ل"},
+            {"teks": "ص ل ل"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Ta' yang bertasydid asalnya wawu.",
+          "nama": "Akarnya و ص ل",
+          "kata": {"bentuk": "اِتَّصَلَ"},
+          "isi": "Benar. Wawunya berubah menjadi ta', lalu dilebur dengan ta' tambahan."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Ta' menjadi ط atau د",
+      "isi": "Ta' tambahan mengikuti huruf di depannya. Sesudah ص ض ط ظ menjadi ط, dan sesudah ز د ذ menjadi د.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "memilih, ص ف و",
+            "kata": {"lokasi": "2:132:9", "teks": "ٱصْطَفَىٰ", "bagian": ["ٱصْ", "طَ", "فَىٰ"], "tandai": [1], "dari": ["ishthafa"]}
+          },
+          {
+            "label": "diberi ancaman, ز ج ر",
+            "kata": {"lokasi": "54:9:9", "teks": "وَٱزْدُجِرَ", "bagian": ["وَٱزْ", "دُ", "جِرَ"], "tandai": [1], "dari": ["izdujira"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Wawu menjadi ta'",
+      "isi": "Kalau huruf akar pertamanya wawu, yang berubah wawunya. Ia menjadi ta', lalu digabung dengan ta' tambahan.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "dan bertakwa, و ق ي",
+            "kata": {"lokasi": "92:5:4", "teks": "وَٱتَّقَىٰ", "bagian": ["وَٱ", "تَّ", "قَىٰ"], "tandai": [1], "dari": ["ittaqa"]}
+          },
+          {
+            "label": "jadi purnama, و س ق",
+            "kata": {"lokasi": "84:18:3", "teks": "ٱتَّسَقَ", "bagian": ["ٱ", "تَّ", "سَقَ"], "tandai": [1], "dari": ["ittasaqa"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Jangan terkecoh",
+      "isi": "Huruf ط dan د sering juga memang huruf akar. Kembalikan ke {wazan|wazan} اِفْتَعَلَ, lalu lihat apakah akarnya masuk akal.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "bersabarlah, dari ta'",
+            "kata": {"lokasi": "19:65:7", "teks": "وَٱصْطَبِرْ", "bagian": ["وَٱصْ", "طَ", "بِرْ"], "tandai": [1], "dari": ["ishthabir"]}
+          },
+          {
+            "label": "terbelah, ط huruf akar",
+            "kata": {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ", "bagian": ["ٱنفَ", "طَ", "رَتْ"], "tandai": [1]}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang mengalami ibdal?",
+    "rujukan": "Syadza al-'Arf, bab fa' dan ta' ifti'al",
+    "benar": "{kunci} mengalami ibdal.",
+    "salah": "{pilihan} tidak.",
+    "lulus": "Kamu bisa menemukan huruf yang diganti. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "82:2:3", "teks": "ٱنتَثَرَتْ", "alasan": "Ta' tambahannya tetap. Akarnya ن ث ر."},
+          {"lokasi": "2:132:9", "teks": "ٱصْطَفَىٰ"},
+          {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ", "alasan": "ط di sini huruf akar: ف ط ر."},
+          {"lokasi": "110:3:4", "teks": "وَٱسْتَغْفِرْهُ", "alasan": "Ta'-nya dari wazan اِسْتَفْعَلَ, dan tetap."}
+        ],
+        "jawab": 1,
+        "alasan": "ط-nya asalnya ta'. Akarnya ص ف و."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "54:9:9", "teks": "وَٱزْدُجِرَ"},
+          {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ", "alasan": "د di sini huruf akar: د خ ل."},
+          {"lokasi": "54:1:1", "teks": "ٱقْتَرَبَتِ", "alasan": "Ta' tambahannya tetap. Akarnya ق ر ب."},
+          {"lokasi": "99:2:1", "teks": "وَأَخْرَجَتِ", "alasan": "Tambahannya hamzah. Akarnya خ ر ج."}
+        ],
+        "jawab": 0,
+        "alasan": "د-nya asalnya ta'. Akarnya ز ج ر."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "92:5:3", "teks": "أَعْطَىٰ", "alasan": "Akarnya ع ط و. ط-nya huruf akar."},
+          {"lokasi": "111:1:1", "teks": "تَبَّتْ", "alasan": "Ta'-nya huruf akar: ت ب ب."},
+          {"lokasi": "89:15:5", "teks": "ٱبْتَلَىٰهُ", "alasan": "Ta' tambahannya tetap. Akarnya ب ل و."},
+          {"lokasi": "92:5:4", "teks": "وَٱتَّقَىٰ"}
+        ],
+        "jawab": 3,
+        "alasan": "Ta' pertamanya asalnya wawu. Akarnya و ق ي."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "106:4:2", "teks": "أَطْعَمَهُم", "alasan": "ط di sini huruf akar: ط ع م."},
+          {"lokasi": "96:19:5", "teks": "وَٱقْتَرِب", "alasan": "Ta' tambahannya tetap. Akarnya ق ر ب."},
+          {"lokasi": "19:65:7", "teks": "وَٱصْطَبِرْ"},
+          {"lokasi": "110:3:1", "teks": "فَسَبِّحْ", "alasan": "Huruf tengahnya dobel. Akarnya س ب ح."}
+        ],
+        "jawab": 2,
+        "alasan": "ط-nya asalnya ta'. Akarnya ص ب ر."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "83:2:3", "teks": "ٱكْتَالُوا۟", "alasan": "Ta' tambahannya tetap. Akarnya ك ي ل."},
+          {"lokasi": "84:18:3", "teks": "ٱتَّسَقَ"},
+          {"lokasi": "93:7:1", "teks": "وَوَجَدَكَ", "alasan": "Wawu akarnya tetap. Akarnya و ج د."},
+          {"lokasi": "54:10:5", "teks": "فَٱنتَصِرْ", "alasan": "Ta' tambahannya tetap. Akarnya ن ص ر."}
+        ],
+        "jawab": 1,
+        "alasan": "Ta' pertamanya asalnya wawu. Akarnya و س ق."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Huruf yang diganti",
+    "baris": [
+      {
+        "kata": {"lokasi": "2:132:9", "teks": "ٱصْطَفَىٰ", "bagian": ["ٱصْ", "طَ", "فَىٰ"], "tandai": [1], "dari": ["ishthafa"]},
+        "teks": "Ta' menjadi ط, sesudah huruf tebal"
+      },
+      {
+        "kata": {"lokasi": "54:9:9", "teks": "وَٱزْدُجِرَ", "bagian": ["وَٱزْ", "دُ", "جِرَ"], "tandai": [1], "dari": ["izdujira"]},
+        "teks": "Ta' menjadi د, sesudah ز د ذ"
+      },
+      {
+        "kata": {"lokasi": "92:5:4", "teks": "وَٱتَّقَىٰ", "bagian": ["وَٱ", "تَّ", "قَىٰ"], "tandai": [1], "dari": ["ittaqa"]},
+        "teks": "Wawu menjadi ta', lalu ditasydid"
+      }
+    ],
+    "isi": "Kembalikan kata ke {wazan|wazan} اِفْتَعَلَ dulu. Setelah huruf yang diganti dikembalikan, akarnya baru terlihat.",
+    "selain": {
+      "kata": {"lokasi": "87:10:1", "teks": "سَيَذَّكَّرُ", "bagian": ["سَيَ", "ذَّ", "كَّرُ"], "tandai": [1]},
+      "teks": "Wazannya تَفَعَّلَ, akarnya ذ ك ر."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua wazan اِفْتَعَلَ",
+      "syarat": ["fiil=wazan8"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "92:5", "kata": ["فَأَمَّا", "مَنْ", "أَعْطَىٰ", "وَٱتَّقَىٰ"]}],
+          "petunjuk": "Ketuk yang berwazan اِفْتَعَلَ. Ada satu.",
+          "jawab": ["92:5:4"],
+          "umpan": {
+            "92:5:1": "Artinya adapun. Itu huruf.",
+            "92:5:2": "Artinya orang yang. Itu isim.",
+            "92:5:3": "Artinya memberikan. Wazannya أَفْعَلَ.",
+            "92:5:4": "Benar, artinya dan bertakwa. Wawu akarnya menjadi ta'."
+          },
+          "alasan": "Akarnya و ق ي.",
+          "arti": {"ayat": "92:5", "teks": "Adapun orang yang memberikan (hartanya di jalan Allah) dan bertakwa,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "84:18", "kata": ["وَٱلْقَمَرِ", "إِذَا", "ٱتَّسَقَ"]}],
+          "petunjuk": "Ketuk yang berwazan اِفْتَعَلَ. Ada satu.",
+          "jawab": ["84:18:3"],
+          "umpan": {
+            "84:18:1": "Artinya dan demi bulan. Itu isim.",
+            "84:18:2": "Artinya apabila. Itu bukan perbuatan.",
+            "84:18:3": "Benar, artinya jadi purnama. Wawu akarnya menjadi ta'."
+          },
+          "alasan": "Akarnya و س ق.",
+          "arti": {"ayat": "84:18", "teks": "dan dengan bulan apabila jadi purnama,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "82:2", "kata": ["وَإِذَا", "ٱلْكَوَاكِبُ", "ٱنتَثَرَتْ"]}],
+          "petunjuk": "Ketuk yang berwazan اِفْتَعَلَ. Ada satu.",
+          "jawab": ["82:2:3"],
+          "umpan": {
+            "82:2:1": "Artinya dan apabila. Itu bukan perbuatan.",
+            "82:2:2": "Artinya bintang-bintang. Itu isim.",
+            "82:2:3": "Benar, artinya jatuh berserakan. Ta' tambahannya tetap."
+          },
+          "alasan": "Akarnya ن ث ر. Ta' mudah diucapkan sesudah nun, jadi tidak diganti.",
+          "arti": {"ayat": "82:2", "teks": "dan apabila bintang-bintang jatuh berserakan,"}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["ishthafa", "izdujira", "ittaqa", "ittasaqa", "ishthabir"],
+          "kata": ["ittaqa", "ishthabir", "izdujira", "ishthafa", "ittasaqa"],
+          "ingat": {
+            "ishthafa": "Seakar dengan nama Mushthafa.",
+            "izdujira": "Majhul. د-nya asalnya ta'.",
+            "ittaqa": "Seakar dengan muttaqin.",
+            "ittasaqa": "Akarnya و س ق. Tentang bulan.",
+            "ishthabir": "Seakar dengan sabar."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "2:132:8-11", "kata": ["ٱللَّهَ", "ٱصْطَفَىٰ", "لَكُمُ", "ٱلدِّينَ"]},
+        {"lokasi": "54:9:7-9", "kata": ["وَقَالُوا۟", "مَجْنُونٌ", "وَٱزْدُجِرَ"]},
+        {"lokasi": "92:5", "kata": ["فَأَمَّا", "مَنْ", "أَعْطَىٰ", "وَٱتَّقَىٰ"]},
+        {"lokasi": "84:18", "kata": ["وَٱلْقَمَرِ", "إِذَا", "ٱتَّسَقَ"]},
+        {"lokasi": "19:65:6-8", "kata": ["فَٱعْبُدْهُ", "وَٱصْطَبِرْ", "لِعِبَـٰدَتِهِۦ ۚ"]}
+      ],
+      "soal": [
+        {"id": "ayat-1", "nyala": "2:132:9", "pilihan": ["khalaqa", "ishthafa", "anzala", "amara"], "jawab": 1, "alasan": "Akarnya ص ف و."},
+        {
+          "id": "ayat-2",
+          "nyala": "54:9:9",
+          "pilihan": ["izdujira", "khuliqa", "ittaqa", "khafa"],
+          "jawab": 0,
+          "alasan": "Akarnya ز ج ر. Majhul."
+        },
+        {"id": "ayat-3", "nyala": "92:5:4", "pilihan": ["ittasaqa", "thagha", "ittaqa", "khaba"], "jawab": 2, "alasan": "Akarnya و ق ي."},
+        {"id": "ayat-4", "nyala": "84:18:3", "pilihan": ["saja", "waqaba", "infathara", "ittasaqa"], "jawab": 3, "alasan": "Akarnya و س ق."},
+        {"id": "ayat-5", "nyala": "19:65:7", "pilihan": ["usjud", "ishthabir", "iqra", "udzkur"], "jawab": 1, "alasan": "Akarnya ص ب ر."}
+      ]
+    }
+  ]
+}
