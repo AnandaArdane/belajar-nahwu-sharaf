@@ -208,8 +208,60 @@ const FRASA = {
   'fiil=jazm': (kata, r) => amilBersama('jazm', kata, r),
   'susunan=syarat': ([a, b], r) => syaratBersama(a, b, r),
   'nashab=kasrah': ([, b], r) => nashabKasrah(b, r),
+  'isim=adad': (kata, r) => gabung(kata.map((k) => bilangan(k, r))),
   'fiil=tanda': ([a, b], r) => (penandaFiil(a, r) && b.jenis === 'fiil' ? true : gabung([a, b].map((k) => bertandaFiil(k, r)))),
 };
+
+/**
+ * Kedudukan di Tahap 10 dan labelnya di treebank. Semuanya nashab, kecuali munada yang bisa mabni, serta taukid dan badal
+ * yang mengikuti kata sebelumnya. Treebank memakai `link` untuk zharaf, dan kadang keliru, misalnya مَكَانًا di 19:57:2
+ * yang berlabel Spec. Jadi kuncinya tetap dibaca satu per satu.
+ */
+const PELENGKAP = {
+  'maful-muthlaq': { label: 'cog', nashab: true },
+  zharaf: { label: 'link', nashab: true },
+  hal: { label: 'circ', nashab: true },
+  tamyiz: { label: 'Spec', nashab: true },
+  'maful-liajlih': { label: 'prp', nashab: true },
+  mustatsna: { label: 'exp', nashab: true },
+  'isim-la': { label: 'subj <<la>>', nashab: true },
+  munada: { label: 'voc' },
+  taukid: { label: 'emph' },
+  badal: { label: 'App' },
+};
+// Supaya jelas siapa yang dikenai atau dijelaskan, pilihannya boleh dua kata: مِنْهَا خَآئِفًا.
+for (const nilai of Object.keys(PELENGKAP)) FRASA[`isim=${nilai}`] = (kata, r) => gabung(kata.map((k) => berpelengkap(nilai, k, r)));
+
+// Kata penguat di al-Ajurrumiyyah. Sumber juga memberi label emph ke وَٰحِد, yang sebenarnya sifat.
+const PENGUAT = /^(كُلّ|أَجْمَع|نَفْس|عَيْن)/u;
+
+/** Isim yang berkedudukan `nilai`, salah satu dari `PELENGKAP`. null kalau label atau i'rabnya tidak jelas. */
+function berpelengkap(nilai, k, r) {
+  const { label, nashab } = PELENGKAP[nilai];
+  const isim = inti(r.potongan.get(k.lokasi)).filter((p) => p.jenis === 'isim');
+  if (!isim.length) return false;
+  const milik = r.label.get(k.lokasi);
+  // أَجْمَعُونَ selalu menguatkan, walaupun sumber kadang memberinya label lain, misalnya di 15:30.
+  if (nilai === 'taukid' && isim[0].lema.startsWith('أَجْمَع')) return true;
+  if (milik === label) {
+    if (isim.length > 1 || (nashab && !isim[0].bentuk.includes('irab=nashab'))) return null;
+    return nilai === 'taukid' && !PENGUAT.test(isim[0].lema) ? null : true;
+  }
+  if (r.irab.has(k.lokasi) || (nashab && isim.every((p) => /irab=(rafa|jar)/.test(p.bentuk)))) return false;
+  // Kata ganti, “yang”, dan kata tunjuk tidak dipakai kalau bisa dikecualikan atau menjadi badal.
+  if (isim.every((p) => MABNI.includes(p.kelas))) return ['mustatsna', 'badal', 'zharaf'].includes(nilai) && !isim.every((p) => p.kelas === 'PRON') ? null : false;
+  const jelas = ['Adj', ...BUKAN_SIFAT, ...Object.values(PELENGKAP).map((x) => x.label)];
+  return jelas.includes(milik) || /^(subj|pred)/.test(milik ?? '') || (milik === 'conj' && !nashab) ? false : null;
+}
+
+// Bilangan pokok. Yang menyatakan urutan, misalnya ثَالِث, dan pecahan, misalnya ثُلُث, tidak termasuk.
+const BILANGAN = /^(وَٰحِدَة?|إِحْدَى|ٱثْن(َت)?َيْن|ثَلَٰثَ?ة?|ثَلَٰثِين|أَرْبَعَ?ة?|أَرْبَعِين|خَمْسَة|خَمْسِين|سِتَّة|سِتِّين|سَبْعَ?ة?|سَبْعِين|سَبْعُون|ثَمَٰنِى|ثَمَٰنِيَة|ثَمَٰنِين|تِسْعَ?ة?|تِسْعُون|عَشَرَ?ة?|عَشْرَ?ة?|عِشْرُون|مِا۟?ئَة|أَلْف)$/u;
+/** Kata bilangan. null untuk kata lain yang seakar dengan bilangan, misalnya أَحَد dan رُبُع. */
+function bilangan(k, r) {
+  const isim = inti(r.potongan.get(k.lokasi)).filter((p) => p.jenis === 'isim');
+  if (isim.some((p) => BILANGAN.test(p.lema.normalize('NFC').replace(/\u0640/gu, '')))) return true;
+  return isim.some((p) => /^(و ح د|ء ح د|ث ن ي|ث ل ث|ر ب ع|خ م س|س ت ت|س د س|س ب ع|ث م ن|ت س ع|ع ش ر|م ء ي|ء ل ف)$/.test(p.akar)) ? null : false;
+}
 
 /**
  * Dua kata berurutan yang menjadi mudhaf dan mudhaf ilaih, dari isim yang lolos saringan. false kalau kata pertamanya
@@ -734,9 +786,20 @@ function bergolongan(nama, k, r) {
   return lafif && cocok && nama !== 'mahmuz' ? null : cocok;
 }
 
+// Kata khusus di 10.13, menurut lemanya.
+const FIIL_KHUSUS = { hampir: /^(يَكاد|يَكَاد|كاد|كَاد|عَسَى)/u, pujian: /^(نِعْم|بِئْس)/u };
+function fiilKhusus(nama, k, r) {
+  const fiil = inti(r.potongan.get(k.lokasi)).filter((p) => p.jenis === 'fiil');
+  return fiil.length > 1 ? null : fiil.length === 1 && FIIL_KHUSUS[nama].test(fiil[0].lema);
+}
+
+// Huruf yang menempel di depan isim, untuk 10.12: wawu sumpah, dan lam yang menguatkan.
+const DEPAN = { sumpah: (p) => sumpah(p), penguat: (p) => p.kelas === 'EMPH' && p.peran === 'awalan' };
+
 /** Apakah satu potongan kata adalah huruf dengan tugas itu, misalnya `jar`. */
 export function hurufBertugas(tugas, p) {
   if (p.jenis !== 'huruf') return false;
+  if (Object.hasOwn(DEPAN, tugas)) return DEPAN[tugas](p);
   if (sumpah(p)) return tugas === 'jar' ? null : false;
   return HURUF[tugas].ya.includes(p.kelas) ? true : HURUF[tugas].ragu.includes(p.kelas) ? null : false;
 }
@@ -1023,6 +1086,13 @@ export function penuhi(syarat, k, r) {
   if (syarat.startsWith('susunan=')) return null;
   if (syarat === 'isim=mubtada') return isimMubtada(k, r);
   if (syarat.startsWith('isim=') && DARI_FIIL.includes(syarat.slice(5))) return isimBerkedudukan(syarat.slice(5), k, r);
+  if (syarat.startsWith('isim=') && Object.hasOwn(PELENGKAP, syarat.slice(5))) return berpelengkap(syarat.slice(5), k, r);
+  if (syarat === 'isim=adad') return bilangan(k, r);
+  // Isim yang didahului wawu sumpah atau lam penguat, untuk latihan buru.
+  const depan = /^isim=(sumpah|penguat)$/.exec(syarat)?.[1];
+  if (depan) return inti(r.potongan.get(k.lokasi)).every((p) => p.jenis === 'isim') && r.potongan.get(k.lokasi).some(DEPAN[depan]);
+  const khusus = /^fiil=(hampir|pujian)$/.exec(syarat)?.[1];
+  if (khusus) return fiilKhusus(khusus, k, r);
   if (syarat === 'isim=isim-inna') return isimInna(k, r);
   if (syarat === 'isim=maful-kedua') return mafulKedua(k, r);
   if (syarat === 'isim=mathuf') return isimMathuf(k, r);

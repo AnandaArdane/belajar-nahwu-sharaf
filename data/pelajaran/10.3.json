@@ -1,0 +1,479 @@
+{
+  "format": 1,
+  "id": "10.3",
+  "judul": "Hal",
+  "gambaran": "Hal menjelaskan keadaan seseorang saat perbuatan terjadi. Ia isim nakirah yang nashab.",
+  "poin": ["Jawaban “bagaimana?”", "Bedanya dengan na'at", "Kalimat yang menjadi hal"],
+  "warna": "isim",
+  "kata": {"lokasi": "28:21:3", "teks": "خَآئِفًا"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Hal",
+          "kata": {"lokasi": "28:21:3", "teks": "خَآئِفًا"},
+          "arti": "Isim nashab yang menjelaskan keadaan saat perbuatan terjadi.",
+          "isi": "Musa keluar. Dalam keadaan bagaimana? Takut."
+        }
+      ],
+      "catatan": "Karena tanpa hal, kamu cuma tahu kejadiannya. Hal memberi tahu suasananya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Cirinya",
+          "baris": [
+            {"teks": "Menjawab “bagaimana?”", "ket": "Berbondong-bondong", "kata": {"lokasi": "110:2:7", "teks": "أَفْوَاجًا"}},
+            {"teks": "Nakirah dan nashab", "ket": "Dalam keadaan lemah", "kata": {"lokasi": "4:28:8", "teks": "ضَعِيفًا"}},
+            {
+              "teks": "Yang dijelaskan biasanya ma'rifah",
+              "ket": "Manusia dijadikan lemah",
+              "kata": {"lokasi": "4:28:7-8", "teks": "ٱلْإِنسَـٰنُ ضَعِيفًا"}
+            }
+          ]
+        }
+      ],
+      "awas": "hal bukan {naat|na'at}. Na'at ikut {marifah|ma'rifah}, seperti ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ. Hal tetap {nakirah|nakirah} walaupun yang dijelaskan ma'rifah."
+    },
+    "dalam": {
+      "judul": "Bentuknya tidak cuma satu kata",
+      "isi": "Kalimat juga bisa menjadi hal.",
+      "baris": [
+        {"teks": "Satu kata", "ket": "Dalam keadaan takut", "kata": {"lokasi": "28:21:3", "teks": "خَآئِفًا"}},
+        {"teks": "Jumlah ismiyyah", "ket": "Sedangkan kalian mabuk", "kata": {"lokasi": "4:43:7-8", "teks": "وَأَنتُمْ سُكَـٰرَىٰ"}},
+        {"teks": "Jumlah fi'liyyah", "ket": "Sambil menangis", "kata": {"lokasi": "12:16:4", "teks": "يَبْكُونَ"}},
+        {"teks": "Keadaan siapa?", "ket": "Bisa pelaku, bisa juga yang dikenai"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab hal. an-Nahw al-Wafi 2/406"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Bandingkan “dia pulang” dengan “dia pulang menangis”. Kata “menangis” memberi tahu keadaannya saat pulang. Itulah hal.",
+          "Nama ini kebetulan sama dengan kata “hal” di bahasa Indonesia, tetapi di sini artinya keadaan."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa yang harus cocok?",
+        "isi": [
+          "Hal menjelaskan keadaan seseorang saat perbuatan terjadi. Karena ia bercerita tentang orang itu, bentuknya ikut orangnya: laki-laki atau perempuan, satu atau banyak.",
+          "Yang tidak ikut adalah ال. Orangnya biasanya {marifah|ma'rifah}, tetapi hal tetap {nakirah|nakirah}."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Cirinya satu per satu",
+        "isi": ["Hal selalu {nashab|nashab}. Tandanya mengikuti jenis katanya."],
+        "baris": [
+          {
+            "teks": "Satu laki-laki",
+            "ket": "Berakhir -an",
+            "kata": [{"bentuk": "مَاشِيًا"}]
+          },
+          {
+            "teks": "Satu perempuan",
+            "ket": "Berakhir -atan",
+            "kata": [{"bentuk": "مَاشِيَةً"}]
+          },
+          {
+            "teks": "Banyak laki-laki",
+            "ket": "Berakhir -iina",
+            "kata": [{"bentuk": "مَاشِينَ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Hal ikut orangnya",
+        "isi": "Hal-nya kata terakhir di setiap contoh: berjalan kaki. Lihat akhirnya berganti mengikuti orangnya.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Satu laki-laki",
+                "arti": "murid itu datang berjalan kaki",
+                "kata": {"bentuk": "جَاءَ الطَّالِبُ مَاشِيًا"},
+                "baca": "... maasyiyan"
+              },
+              {
+                "nama": "Satu perempuan",
+                "arti": "murid itu datang berjalan kaki",
+                "kata": {"bentuk": "جَاءَتِ الطَّالِبَةُ مَاشِيَةً"},
+                "baca": "... maasyiyatan"
+              },
+              {
+                "nama": "Banyak",
+                "arti": "para murid datang berjalan kaki",
+                "kata": {"bentuk": "جَاءَ الطُّلَّابُ مَاشِينَ"},
+                "baca": "... maasyiina"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Mencari hal",
+        "isi": "Contohnya فَخَرَجَ مِنْهَا خَآئِفًا.",
+        "baris": [
+          {
+            "teks": "Cari fi'ilnya",
+            "ket": "Maka dia keluar",
+            "kata": [{"lokasi": "28:21:1", "teks": "فَخَرَجَ"}]
+          },
+          {
+            "teks": "Tanya “dalam keadaan bagaimana?”",
+            "ket": "Jawabannya: takut",
+            "kata": [{"lokasi": "28:21:3", "teks": "خَآئِفًا"}]
+          },
+          {"teks": "Cek bentuknya", "ket": "Nakirah, dan berakhir -an. Cocok"},
+          {"teks": "Tentukan keadaan siapa", "ket": "Yang takut adalah yang keluar, yaitu Musa"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: an-Nashr ayat 2",
+        "isi": "Cari kata yang menjawab “bagaimana mereka masuk?”.",
+        "ayat": {"lokasi": "110:2:1-7", "teks": "وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًا"},
+        "baris": [
+          {"arti": "dan engkau melihat", "baca": "wa-ra-aita", "kata": {"lokasi": "110:2:1", "teks": "وَرَأَيْتَ"}},
+          {"arti": "manusia. Maf'ul bih", "baca": "an-naasa", "kata": {"lokasi": "110:2:2", "teks": "ٱلنَّاسَ"}},
+          {"arti": "mereka masuk", "baca": "yadkhuluuna", "kata": {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ"}},
+          {"arti": "berbondong-bondong. Hal", "baca": "afwaajan", "kata": {"lokasi": "110:2:7", "teks": "أَفْوَاجًا"}}
+        ],
+        "penutup": "Kalimat “mereka masuk” juga menjelaskan keadaan manusia. Jadi hal bisa berupa kalimat."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Hal dan {naat|na'at} sama-sama sifat, jadi sama",
+            "benar": "{naat|Na'at} ikut isimnya dalam segalanya, termasuk ال. Hal tetap {nakirah|nakirah} dan selalu {nashab|nashab}."
+          },
+          {
+            "salah": "Hal selalu menjelaskan pelaku",
+            "benar": "Bisa juga yang dikenai. Di وَتَرَكُوكَ قَآئِمًا, yang berdiri adalah “kamu”, yang ditinggalkan."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba tanya “bagaimana?”",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu hal di ayatnya.",
+          "ajak": "Tanyakan “dalam keadaan bagaimana?”.",
+          "ubin": [
+            {"kata": {"lokasi": "28:21:3", "teks": "خَآئِفًا"}, "teks": "takut"},
+            {"kata": {"lokasi": "71:5:6", "teks": "لَيْلًا"}, "teks": "pada malam hari"},
+            {"kata": {"lokasi": "110:2:7", "teks": "أَفْوَاجًا"}, "teks": "berkelompok"},
+            {"kata": {"lokasi": "80:25:4", "teks": "صَبًّا"}, "teks": "curahan"},
+            {"kata": {"lokasi": "4:28:8", "teks": "ضَعِيفًا"}, "teks": "lemah"},
+            {"kata": {"lokasi": "1:6:3", "teks": "ٱلْمُسْتَقِيمَ"}, "teks": "yang lurus"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang menjelaskan keadaan.",
+          "nama": "Hal",
+          "isi": "Benar. Kata ini nakirah, nashab, dan menjelaskan keadaan."
+        },
+        {
+          "minta": "“Mereka meninggalkanmu berdiri.” Siapa yang berdiri?",
+          "ajak": "Yang berdiri satu orang atau banyak?",
+          "ubin": [
+            {"teks": "mereka"},
+            {"teks": "kamu"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Bentuknya untuk satu orang.",
+          "nama": "Kamu",
+          "kata": {"lokasi": "62:11:9", "teks": "قَآئِمًا"},
+          "isi": "Benar. Bentuknya untuk satu orang, jadi ini keadaan yang ditinggalkan."
+        },
+        {
+          "minta": "Murid itu datang berjalan kaki. Mana hal-nya?",
+          "ajak": "Cari yang nakirah dan nashab.",
+          "ubin": [
+            {"kata": {"bentuk": "جَاءَ"}},
+            {"kata": {"bentuk": "الطَّالِبُ"}},
+            {"kata": {"bentuk": "مَاشِيًا"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. Tanyakan: bagaimana datangnya?",
+          "nama": "Berjalan kaki",
+          "kata": {"bentuk": "مَاشِيًا"},
+          "isi": "Benar. Kata ini menjawab “bagaimana datangnya?”."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Tanya “bagaimana?”",
+      "isi": "Cari fi'ilnya, lalu tanyakan keadaannya. Musa keluar. Bagaimana? Takut. Jawabannya {nakirah|nakirah} dan {nashab|nashab}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "maka dia keluar", "kata": {"lokasi": "28:21:1", "teks": "فَخَرَجَ"}},
+          {"label": "dalam keadaan takut", "kata": {"lokasi": "28:21:3", "teks": "خَآئِفًا", "dari": ["khaif"]}}
+        ]
+      }
+    },
+    {
+      "judul": "Bentuknya ikut orangnya",
+      "isi": "Kalau orangnya banyak, hal-nya juga jamak. Yang tidak ikut adalah ال: orangnya {marifah|ma'rifah}, hal-nya tetap {nakirah|nakirah}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "manusia, lemah", "kata": {"lokasi": "4:28:7-8", "teks": "ٱلْإِنسَـٰنُ ضَعِيفًا", "dari": ["dhaif"]}},
+          {"label": "para penyihir, bersujud", "kata": {"lokasi": "26:46:2-3", "teks": "ٱلسَّحَرَةُ سَـٰجِدِينَ", "dari": ["sajidin"]}}
+        ]
+      }
+    },
+    {
+      "judul": "Bukan na'at",
+      "isi": "{naat|Na'at} sama-sama {marifah|ma'rifah} atau sama-sama {nakirah|nakirah} dengan isimnya. Kalau yang satu ma'rifah dan yang lain nakirah, itu bukan na'at.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "jalan yang lurus, na'at", "kata": {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"}},
+          {"label": "manusia, lemah: hal", "kata": {"lokasi": "4:28:7-8", "teks": "ٱلْإِنسَـٰنُ ضَعِيفًا", "dari": ["dhaif"]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang memuat hal?",
+    "syarat": "isim=hal",
+    "benar": "{kunci} memuat hal.",
+    "salah": "Bukan {pilihan}.",
+    "lulus": "Kamu bisa menemukan hal dengan bertanya “bagaimana?”. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ", "alasan": "Dua-duanya ma'rifah, jadi na'at."},
+          {"lokasi": "4:28:7-8", "teks": "ٱلْإِنسَـٰنُ ضَعِيفًا"},
+          {"lokasi": "104:2:2-3", "teks": "جَمَعَ مَالًا", "alasan": "Mengumpulkan harta. Harta maf'ul bih."},
+          {"lokasi": "12:16:2-3", "teks": "أَبَاهُمْ عِشَآءً", "alasan": "Menjawab “kapan?”, jadi zharaf."}
+        ],
+        "jawab": 1,
+        "alasan": "Manusia diciptakan. Dalam keadaan bagaimana? Lemah."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "70:5:1-2", "teks": "فَٱصْبِرْ صَبْرًا", "alasan": "Mengulang fi'ilnya, jadi maf'ul muthlaq."},
+          {"lokasi": "73:5:4-5", "teks": "قَوْلًا ثَقِيلًا", "alasan": "Dua-duanya nakirah, jadi na'at."},
+          {"lokasi": "62:11:8-9", "teks": "وَتَرَكُوكَ قَآئِمًا"},
+          {"lokasi": "107:2:3-4", "teks": "يَدُعُّ ٱلْيَتِيمَ", "alasan": "Menghardik anak yatim. Itu maf'ul bih."}
+        ],
+        "jawab": 2,
+        "alasan": "Ditinggalkan dalam keadaan bagaimana? Berdiri."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "78:18:5-6", "teks": "فَتَأْتُونَ أَفْوَاجًا"},
+          {"lokasi": "86:16:1-2", "teks": "وَأَكِيدُ كَيْدًا", "alasan": "Mengulang fi'ilnya, jadi maf'ul muthlaq."},
+          {"lokasi": "78:12:1-2", "teks": "وَبَنَيْنَا فَوْقَكُمْ", "alasan": "Menjawab “di mana?”, jadi zharaf."},
+          {"lokasi": "4:96:6-7", "teks": "ٱللَّهُ غَفُورًا", "alasan": "Ada kana di depannya, jadi khabar kana."}
+        ],
+        "jawab": 0,
+        "alasan": "Bagaimana datangnya? Berbondong-bondong."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "110:2:1-2", "teks": "وَرَأَيْتَ ٱلنَّاسَ", "alasan": "Melihat manusia. Manusia maf'ul bih."},
+          {"lokasi": "89:27:2-3", "teks": "ٱلنَّفْسُ ٱلْمُطْمَئِنَّةُ", "alasan": "Dua-duanya ma'rifah dan rafa', jadi na'at."},
+          {"lokasi": "82:15:1-2", "teks": "يَصْلَوْنَهَا يَوْمَ", "alasan": "Menjawab “kapan?”, jadi zharaf."},
+          {"lokasi": "26:46:2-3", "teks": "ٱلسَّحَرَةُ سَـٰجِدِينَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Para penyihir tersungkur sambil bersujud."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "70:5:2-3", "teks": "صَبْرًا جَمِيلًا", "alasan": "Sabar yang baik. Dua-duanya nakirah, jadi na'at."},
+          {"lokasi": "19:80:4-5", "teks": "وَيَأْتِينَا فَرْدًا"},
+          {"lokasi": "84:8:2-3", "teks": "يُحَاسَبُ حِسَابًا", "alasan": "Mengulang fi'ilnya, jadi maf'ul muthlaq."},
+          {"lokasi": "90:6:3-4", "teks": "مَالًا لُّبَدًا", "alasan": "Menghabiskan harta. Harta maf'ul bih."}
+        ],
+        "jawab": 1,
+        "alasan": "Bagaimana datangnya? Seorang diri."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Hal",
+    "baris": [
+      {"kata": {"lokasi": "28:21:3", "teks": "خَآئِفًا", "dari": ["khaif"]}, "teks": "Nakirah, nashab: bagaimana?"},
+      {"kata": {"lokasi": "26:46:3", "teks": "سَـٰجِدِينَ", "dari": ["sajidin"]}, "teks": "Orangnya banyak: ikut jamak"},
+      {"kata": {"lokasi": "4:43:7-8", "teks": "وَأَنتُمْ سُكَـٰرَىٰ"}, "teks": "Bisa berupa kalimat"}
+    ],
+    "isi": "Tanyakan “dalam keadaan bagaimana?”. Kalau yang dijelaskan {marifah|ma'rifah} dan jawabannya {nakirah|nakirah} {nashab|nashab}, itu hal.",
+    "selain": {"kata": {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"}, "teks": "Sama-sama ma'rifah: na'at."}
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua hal",
+      "syarat": ["isim=hal"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "110:2", "kata": ["وَرَأَيْتَ", "ٱلنَّاسَ", "يَدْخُلُونَ", "فِى", "دِينِ", "ٱللَّهِ", "أَفْوَاجًا"]}],
+          "petunjuk": "Ketuk hal yang berupa satu kata.",
+          "jawab": ["110:2:7"],
+          "umpan": {
+            "110:2:1": "Artinya dan engkau melihat. Itu fi'il.",
+            "110:2:2": "Artinya manusia. Itu yang dilihat, maf'ul bih.",
+            "110:2:3": "Artinya mereka masuk. Ini fi'il, bukan satu isim.",
+            "110:2:4": "Artinya ke dalam. Itu huruf jar.",
+            "110:2:5": "Artinya agama. Itu isim majrur.",
+            "110:2:6": "Artinya Allah. Itu mudhaf ilaih.",
+            "110:2:7": "Benar, artinya berbondong-bondong."
+          },
+          "alasan": "Bagaimana mereka masuk? Berbondong-bondong.",
+          "arti": {"ayat": "110:2", "teks": "dan kamu lihat manusia masuk agama Allah dengan berbondong-bondong,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "84:9", "kata": ["وَيَنقَلِبُ", "إِلَىٰٓ", "أَهْلِهِۦ", "مَسْرُورًا"]}],
+          "petunjuk": "Ketuk hal-nya. Ada satu.",
+          "jawab": ["84:9:4"],
+          "umpan": {
+            "84:9:1": "Artinya dan dia kembali. Itu fi'il.",
+            "84:9:2": "Artinya kepada. Itu huruf jar.",
+            "84:9:3": "Artinya keluarganya. Itu isim majrur.",
+            "84:9:4": "Benar, artinya dalam keadaan gembira."
+          },
+          "alasan": "Bagaimana dia kembali? Gembira.",
+          "arti": {"ayat": "84:9", "teks": "dan dia akan kembali kepada kaumnya (yang sama-sama beriman) dengan gembira."}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "26:46", "kata": ["فَأُلْقِىَ", "ٱلسَّحَرَةُ", "سَـٰجِدِينَ"]}],
+          "petunjuk": "Ketuk hal-nya. Ada satu.",
+          "jawab": ["26:46:3"],
+          "umpan": {
+            "26:46:1": "Artinya maka dijatuhkan. Itu fi'il.",
+            "26:46:2": "Artinya para penyihir. Itu na'ibul fa'il.",
+            "26:46:3": "Benar, artinya dalam keadaan bersujud."
+          },
+          "alasan": "Jamak mudzakkar salim. Tanda nashabnya ya'.",
+          "arti": {"ayat": "26:46", "teks": "Maka tersungkurlah ahli-ahli sihir sambil bersujud (kepada Allah)."}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru semua na'at",
+      "syarat": ["isim=naat"],
+      "soal": [
+        {
+          "id": "naat-1",
+          "ayat": [{"lokasi": "73:5", "kata": ["إِنَّا", "سَنُلْقِى", "عَلَيْكَ", "قَوْلًا", "ثَقِيلًا"]}],
+          "petunjuk": "Ketuk na'atnya. Ada satu.",
+          "jawab": ["73:5:5"],
+          "umpan": {
+            "73:5:1": "Artinya sungguh, Kami. Itu huruf dan kata ganti.",
+            "73:5:2": "Artinya akan Kami turunkan. Itu fi'il.",
+            "73:5:3": "Artinya kepadamu. Itu huruf jar dan kata ganti.",
+            "73:5:4": "Artinya perkataan. Itu maf'ul bih.",
+            "73:5:5": "Benar, artinya yang berat."
+          },
+          "alasan": "Perkataan dan berat sama-sama nakirah, jadi na'at. Bukan hal.",
+          "arti": {"ayat": "73:5", "teks": "Sesungguhnya Kami akan menurunkan kepadamu perkataan yang berat."}
+        },
+        {
+          "id": "naat-2",
+          "ayat": [{"lokasi": "37:117", "kata": ["وَءَاتَيْنَـٰهُمَا", "ٱلْكِتَـٰبَ", "ٱلْمُسْتَبِينَ"]}],
+          "petunjuk": "Ketuk na'atnya. Ada satu.",
+          "jawab": ["37:117:3"],
+          "umpan": {
+            "37:117:1": "Artinya dan Kami berikan kepada keduanya. Itu fi'il.",
+            "37:117:2": "Artinya kitab itu. Itu maf'ul bih kedua.",
+            "37:117:3": "Benar, artinya yang sangat jelas."
+          },
+          "alasan": "Dua-duanya memakai ال, jadi na'at. Hal selalu nakirah.",
+          "arti": {"ayat": "37:117", "teks": "Dan Kami berikan kepada keduanya kitab yang sangat jelas."}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["khaif", "dhaif", "sajidin", "masrur", "azwaj"],
+          "kata": ["azwaj", "masrur", "khaif", "sajidin", "dhaif"],
+          "ingat": {
+            "khaif": "Seakar dengan khafa, takut.",
+            "dhaif": "Seakar dengan kata daif di bahasa Indonesia.",
+            "sajidin": "Seakar dengan sujud.",
+            "masrur": "Keadaan orang yang kembali kepada keluarganya.",
+            "azwaj": "Ada di an-Naba' ayat 8."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "84:9", "kata": ["وَيَنقَلِبُ", "إِلَىٰٓ", "أَهْلِهِۦ", "مَسْرُورًا"]},
+        {"lokasi": "26:46", "kata": ["فَأُلْقِىَ", "ٱلسَّحَرَةُ", "سَـٰجِدِينَ"]},
+        {"lokasi": "78:8", "kata": ["وَخَلَقْنَـٰكُمْ", "أَزْوَٰجًا"]},
+        {"lokasi": "4:28:6-8", "kata": ["وَخُلِقَ", "ٱلْإِنسَـٰنُ", "ضَعِيفًا"]},
+        {"lokasi": "62:11:8-9", "kata": ["وَتَرَكُوكَ", "قَآئِمًا ۚ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "84:9:4",
+          "pilihan": ["khaif", "masrur", "dhaif", "sajidin"],
+          "jawab": 1,
+          "alasan": "Hal: bagaimana dia kembali?"
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "26:46:3",
+          "pilihan": ["sajidin", "azwaj", "qaim", "masrur"],
+          "jawab": 0,
+          "alasan": "Hal: bagaimana mereka tersungkur?"
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "78:8:2",
+          "pilihan": ["afwaj", "khaif", "azwaj", "dhaif"],
+          "jawab": 2,
+          "alasan": "Hal: bagaimana kalian diciptakan?"
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "4:28:8",
+          "pilihan": ["qaim", "masrur", "khaif", "dhaif"],
+          "jawab": 3,
+          "alasan": "Hal: bagaimana manusia diciptakan?"
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "62:11:9",
+          "pilihan": ["qaim", "sajidin", "azwaj", "masrur"],
+          "jawab": 0,
+          "alasan": "Hal: bagaimana engkau ditinggalkan?"
+        }
+      ]
+    }
+  ]
+}

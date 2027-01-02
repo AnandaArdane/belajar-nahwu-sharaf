@@ -23,7 +23,8 @@ function periksaArti(c, a, di) {
     const d = `${di}.kartu[${i}]`;
     if (!c.bidang(k, d, ['nama', 'kata', 'arti', 'isi'])) return;
     c.teks(k.nama, `${d}.nama`, { maks: BATAS.sebutan });
-    c.kata(k.kata, `${d}.kata`, { maks: BATAS.arabDaftar });
+    // Contoh dari kitab dipakai kalau contohnya di al-Quran diperselisihkan, seperti maf'ul ma'ah.
+    c.kata(k.kata, `${d}.kata`, { maks: BATAS.arabDaftar, contohBentuk: 'tanpaAyat' });
     c.teks(k.arti, `${d}.arti`, { maks: BATAS.teoriArti });
     kalimat(c, k.isi, `${d}.isi`, BATAS.teoriIsi);
   });

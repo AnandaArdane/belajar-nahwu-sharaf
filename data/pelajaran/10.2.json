@@ -1,0 +1,443 @@
+{
+  "format": 1,
+  "id": "10.2",
+  "judul": "Zharaf zaman dan makan",
+  "gambaran": "Zharaf adalah keterangan waktu atau tempat yang nashab. Artinya “pada” atau “di”, walaupun katanya tidak ditulis.",
+  "poin": ["Zharaf waktu dan zharaf tempat", "Kata sesudahnya", "Kata waktu yang bukan zharaf"],
+  "warna": "isim",
+  "kata": {"lokasi": "48:18:8", "teks": "تَحْتَ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Zharaf zaman",
+          "kata": {"lokasi": "71:5:6", "teks": "لَيْلًا"},
+          "arti": "Keterangan waktu yang nashab.",
+          "isi": "Artinya pada malam hari."
+        },
+        {
+          "nama": "Zharaf makan",
+          "kata": {"lokasi": "48:18:8", "teks": "تَحْتَ"},
+          "arti": "Keterangan tempat yang nashab.",
+          "isi": "Artinya di bawah."
+        }
+      ],
+      "catatan": "Karena bahasa Indonesia butuh kata “pada” atau “di”. Di bahasa Arab, cukup dengan {nashab|nashab}."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Cirinya",
+          "baris": [
+            {"teks": "Menjawab “kapan?”", "ket": "Pada waktu petang", "kata": {"lokasi": "12:16:3", "teks": "عِشَآءً"}},
+            {"teks": "Menjawab “di mana?”", "ket": "Di atas mereka", "kata": {"lokasi": "69:17:7", "teks": "فَوْقَهُمْ"}},
+            {"teks": "Bisa diberi “pada” atau “di”", "ket": "Di bawah pohon", "kata": {"lokasi": "48:18:8-9", "teks": "تَحْتَ ٱلشَّجَرَةِ"}}
+          ]
+        }
+      ],
+      "awas": "يَوْمًا di al-Baqarah ayat 48 bukan {zharaf|zharaf}. Takutlah akan hari itu: harinya yang ditakuti, jadi {mafulbih|maf'ul bih}."
+    },
+    "dalam": {
+      "judul": "Kata yang sering dipakai",
+      "isi": "Sebagian besar langsung diikuti {mudhafilaih|mudhaf ilaih}.",
+      "baris": [
+        {"teks": "Waktu", "ket": "Hari ini", "kata": {"lokasi": "68:24:4", "teks": "ٱلْيَوْمَ"}},
+        {"teks": "Tempat", "ket": "Di hadapannya", "kata": {"lokasi": "75:5:5", "teks": "أَمَامَهُۥ"}},
+        {
+          "teks": "Kalau ada huruf jar",
+          "ket": "Dari atas kalian. Jadi jar, bukan nashab",
+          "kata": {"lokasi": "33:10:3-4", "teks": "مِّن فَوْقِكُمْ"}
+        },
+        {"teks": "Ada yang mabni", "ket": "Apabila. Akhirnya tidak berubah", "kata": {"lokasi": "110:1:1", "teks": "إِذَا"}}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab zharaf zaman dan zharaf makan"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "“Aku datang malam” dan “aku datang pada malam hari” sama artinya. Kata “pada” boleh hilang.",
+          "{zharaf|Zharaf} seperti kalimat pertama: kata waktu atau tempat langsung dipakai tanpa kata depan, lalu diberi bunyi akhir a."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Bagaimana zharaf dipakai?",
+        "isi": [
+          "{zharaf|Zharaf} adalah {isim|isim} yang menunjukkan kapan atau di mana. Karena {nashab|nashab}, akhirnya biasanya berbunyi a.",
+          "Kata seperti “sesudah” belum lengkap. Sesudah apa? Kata yang menjawabnya ditaruh tepat di belakangnya, dan menjadi {mudhafilaih|mudhaf ilaih} yang {jar|jar}."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Cirinya satu per satu",
+        "isi": ["Jadi polanya: {zharaf|zharaf} berakhir a, lalu {isim|isim} berakhir i."],
+        "baris": [
+          {
+            "teks": "Zharaf",
+            "ket": "Sesudah",
+            "kata": [{"lokasi": "2:120:19", "teks": "بَعْدَ"}]
+          },
+          {
+            "teks": "Lalu mudhaf ilaih",
+            "ket": "Sesudah shalat",
+            "kata": [{"bentuk": "بَعْدَ الصَّلَاةِ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Zharaf yang sering muncul",
+        "isi": "Semuanya berakhir a. Kata pelengkapnya datang tepat di belakangnya.",
+        "grup": [
+          {
+            "nama": "Biasanya waktu",
+            "baris": [
+              {"nama": "Qabla", "arti": "sebelum", "kata": {"lokasi": "4:159:8", "teks": "قَبْلَ"}, "baca": "qabla"},
+              {"nama": "Ba'da", "arti": "sesudah", "kata": {"lokasi": "2:120:19", "teks": "بَعْدَ"}, "baca": "ba'da"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Zharaf yang sering muncul",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Biasanya tempat",
+            "baris": [
+              {"nama": "Fauqa", "arti": "di atas", "kata": {"lokasi": "3:55:16", "teks": "فَوْقَ"}, "baca": "fauqa"},
+              {"nama": "Tahta", "arti": "di bawah", "kata": {"lokasi": "20:6:11", "teks": "تَحْتَ"}, "baca": "tahta"},
+              {"nama": "Baina", "arti": "di antara", "kata": {"lokasi": "2:66:4", "teks": "بَيْنَ"}, "baca": "baina"},
+              {"nama": "'Inda", "arti": "di sisi", "kata": {"bentuk": "عِنْدَ"}, "baca": "'inda"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Apakah kata ini zharaf?",
+        "isi": "Kata waktu belum tentu {zharaf|zharaf}. Periksa dulu.",
+        "baris": [
+          {"teks": "Apakah artinya waktu atau tempat?", "ket": "Kalau tidak, bukan zharaf"},
+          {"teks": "Sisipkan “pada” atau “di”", "ket": "Kalau maknanya tetap pas, lanjutkan"},
+          {"teks": "Lihat kata depannya", "ket": "Kalau ada huruf jar, ia menjadi jar, bukan zharaf yang nashab"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Fath ayat 18",
+        "isi": "Ini potongan ayatnya. Cari kata yang menjawab “di mana?”.",
+        "ayat": {"lokasi": "48:18:7-9", "teks": "يُبَايِعُونَكَ تَحْتَ ٱلشَّجَرَةِ"},
+        "baris": [
+          {"arti": "mereka berjanji setia kepadamu", "baca": "yubaayi'uunaka", "kata": {"lokasi": "48:18:7", "teks": "يُبَايِعُونَكَ"}},
+          {"arti": "di bawah. Zharaf", "baca": "tahta", "kata": {"lokasi": "48:18:8", "teks": "تَحْتَ"}},
+          {"arti": "pohon. Mudhaf ilaih", "baca": "asy-syajarati", "kata": {"lokasi": "48:18:9", "teks": "ٱلشَّجَرَةِ"}}
+        ],
+        "penutup": "Zharafnya {nashab|nashab}, dan kata sesudahnya {mudhafilaih|mudhaf ilaih} yang {jar|jar}."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Semua kata yang berarti hari adalah {zharaf|zharaf}",
+            "benar": "Lihat tugasnya. “Takutlah akan hari itu”: harinya yang ditakuti, jadi {mafulbih|maf'ul bih}."
+          },
+          {
+            "salah": "Kata sesudah تَحْتَ ikut {nashab|nashab}",
+            "benar": "Kata sesudahnya adalah {mudhafilaih|mudhaf ilaih}, jadi selalu {jar|jar}."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba tanya “kapan?” dan “di mana?”",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu zharaf di ayatnya.",
+          "ajak": "Tanyakan “kapan?” atau “di mana?”.",
+          "ubin": [
+            {"kata": {"lokasi": "71:5:6", "teks": "لَيْلًا"}, "teks": "pada malam hari"},
+            {"kata": {"lokasi": "2:48:2", "teks": "يَوْمًا"}, "teks": "akan hari itu"},
+            {"kata": {"lokasi": "48:18:8", "teks": "تَحْتَ"}, "teks": "di bawah"},
+            {"kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"}, "teks": "manusia"},
+            {"kata": {"lokasi": "69:17:7", "teks": "فَوْقَهُمْ"}, "teks": "di atas mereka"},
+            {"kata": {"lokasi": "80:25:4", "teks": "صَبًّا"}, "teks": "curahan"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang menjawab kapan atau di mana.",
+          "nama": "Zharaf",
+          "isi": "Benar. Kata ini nashab, dan artinya “pada” atau “di”."
+        },
+        {
+          "minta": "Kenapa “akan hari itu” di al-Baqarah 48 disebut maf'ul bih?",
+          "ajak": "Baca artinya pelan-pelan.",
+          "ubin": [
+            {"teks": "artinya “pada hari itu”"},
+            {"teks": "harinya yang ditakuti"},
+            {"teks": "ada huruf jar"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Takut akan apa?",
+          "nama": "Maf'ul bih",
+          "kata": {"lokasi": "2:48:1-2", "teks": "وَٱتَّقُوا۟ يَوْمًا"},
+          "isi": "Benar. Takut akan apa? Akan hari itu. Jadi hari adalah yang dikenai."
+        },
+        {
+          "minta": "Sesudah shalat, بَعْدَ الصَّلَاةِ. Mengapa kata kedua berakhir i?",
+          "ajak": "Lihat hubungan dua kata itu.",
+          "ubin": [
+            {"teks": "karena mudhaf ilaih"},
+            {"teks": "karena zharaf"},
+            {"teks": "karena maf'ul bih"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Kata pertamanya yang menjadi zharaf.",
+          "nama": "Mudhaf ilaih",
+          "kata": {"bentuk": "الصَّلَاةِ"},
+          "isi": "Benar. Kata sesudah zharaf seperti ini adalah mudhaf ilaih."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Kapan dan di mana",
+      "isi": "{zharaf|Zharaf} zaman menjawab “kapan?”, dan zharaf makan menjawab “di mana?”. Dua-duanya {nashab|nashab}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "pada sore hari", "kata": {"lokasi": "12:16:3", "teks": "عِشَآءً", "dari": ["isya"]}},
+          {"label": "di atas kalian", "kata": {"lokasi": "78:12:2", "teks": "فَوْقَكُمْ", "dari": ["fawqa"]}}
+        ]
+      }
+    },
+    {
+      "judul": "Lihat kata sesudahnya",
+      "isi": "Kata seperti “di bawah” butuh pelengkap: di bawah apa? Pelengkapnya {mudhafilaih|mudhaf ilaih}, jadi {jar|jar}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "di bawah pohon", "kata": {"lokasi": "48:18:8-9", "teks": "تَحْتَ ٱلشَّجَرَةِ", "dari": ["tahta"]}},
+          {"label": "pada hari pembalasan", "kata": {"lokasi": "82:15:2-3", "teks": "يَوْمَ ٱلدِّينِ"}}
+        ]
+      }
+    },
+    {
+      "judul": "Tidak selalu zharaf",
+      "isi": "Kata waktu mengikuti tugasnya. Ia bisa menjadi yang dikenai, atau terkena {hurufjar|huruf jar}.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "pada hari, zharaf", "kata": {"lokasi": "82:15:2", "teks": "يَوْمَ"}},
+          {"label": "akan hari, maf'ul bih", "kata": {"lokasi": "2:48:2", "teks": "يَوْمًا"}},
+          {"label": "hari, mudhaf ilaih", "kata": {"lokasi": "1:4:2", "teks": "يَوْمِ"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang memuat zharaf?",
+    "syarat": "isim=zharaf",
+    "benar": "{kunci} memuat zharaf.",
+    "salah": "Bukan {pilihan}.",
+    "lulus": "Kamu bisa membedakan zharaf dari nashab yang lain. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "104:2:2-3", "teks": "جَمَعَ مَالًا", "alasan": "Mengumpulkan harta. Harta maf'ul bih."},
+          {"lokasi": "80:25:3-4", "teks": "ٱلْمَآءَ صَبًّا", "alasan": "Air, lalu maf'ul muthlaq."},
+          {"lokasi": "48:18:8-9", "teks": "تَحْتَ ٱلشَّجَرَةِ"},
+          {"lokasi": "2:48:1-2", "teks": "وَٱتَّقُوا۟ يَوْمًا", "alasan": "Takutlah akan hari. Harinya maf'ul bih."}
+        ],
+        "jawab": 2,
+        "alasan": "Di mana? Di bawah pohon."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "12:16:2-3", "teks": "أَبَاهُمْ عِشَآءً"},
+          {"lokasi": "33:10:3-4", "teks": "مِّن فَوْقِكُمْ", "alasan": "Ada huruf jar, jadi jar."},
+          {"lokasi": "110:2:1-2", "teks": "وَرَأَيْتَ ٱلنَّاسَ", "alasan": "Melihat manusia. Manusia maf'ul bih."},
+          {"lokasi": "70:5:1-2", "teks": "فَٱصْبِرْ صَبْرًا", "alasan": "Bersabar dengan sabar. Itu maf'ul muthlaq."}
+        ],
+        "jawab": 0,
+        "alasan": "Kapan mereka datang kepada ayahnya? Sore hari."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ", "alasan": "Hari di sini mudhaf ilaih, jadi jar."},
+          {"lokasi": "77:38:2-3", "teks": "يَوْمُ ٱلْفَصْلِ", "alasan": "Harinya khabar, jadi rafa'."},
+          {"lokasi": "82:15:1-2", "teks": "يَصْلَوْنَهَا يَوْمَ"},
+          {"lokasi": "78:17:1-2", "teks": "إِنَّ يَوْمَ", "alasan": "Sungguh, hari. Harinya isim inna."}
+        ],
+        "jawab": 2,
+        "alasan": "Kapan mereka masuk ke sana? Pada hari pembalasan."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "78:10:1-2", "teks": "وَجَعَلْنَا ٱلَّيْلَ", "alasan": "Yang dijadikan adalah malam, jadi maf'ul bih."},
+          {"lokasi": "78:12:1-2", "teks": "وَبَنَيْنَا فَوْقَكُمْ"},
+          {"lokasi": "97:1:3-4", "teks": "فِى لَيْلَةِ", "alasan": "Ada huruf jar: pada malam kemuliaan. Jadi jar."},
+          {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "alasan": "Menciptakan manusia. Manusia maf'ul bih."}
+        ],
+        "jawab": 1,
+        "alasan": "Di mana? Di atas kalian."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "86:7:2-3", "teks": "مِنۢ بَيْنِ", "alasan": "Ada huruf jar: dari antara. Jadi jar."},
+          {"lokasi": "107:2:3-4", "teks": "يَدُعُّ ٱلْيَتِيمَ", "alasan": "Menghardik anak yatim. Itu maf'ul bih."},
+          {"lokasi": "86:16:1-2", "teks": "وَأَكِيدُ كَيْدًا", "alasan": "Mengulang fi'ilnya, jadi maf'ul muthlaq."},
+          {"lokasi": "55:20:1-2", "teks": "بَيْنَهُمَا بَرْزَخٌ"}
+        ],
+        "jawab": 3,
+        "alasan": "Di mana batasnya? Di antara keduanya."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Zharaf zaman dan makan",
+    "baris": [
+      {"kata": {"lokasi": "12:16:3", "teks": "عِشَآءً", "dari": ["isya"]}, "teks": "Zaman: kapan?"},
+      {"kata": {"lokasi": "48:18:8", "teks": "تَحْتَ", "dari": ["tahta"]}, "teks": "Makan: di mana?"},
+      {"kata": {"lokasi": "48:18:8-9", "teks": "تَحْتَ ٱلشَّجَرَةِ", "dari": ["tahta"]}, "teks": "Sesudahnya mudhaf ilaih"}
+    ],
+    "isi": "Kata waktu belum tentu {zharaf|zharaf}. Sisipkan “pada” atau “di”. Kalau maknanya pas dan katanya {nashab|nashab}, ia zharaf.",
+    "selain": {"kata": {"lokasi": "2:48:2", "teks": "يَوْمًا"}, "teks": "Akan hari itu: maf'ul bih."}
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua zharaf",
+      "syarat": ["isim=zharaf"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "55:20", "kata": ["بَيْنَهُمَا", "بَرْزَخٌ", "لَّا", "يَبْغِيَانِ"]}],
+          "petunjuk": "Ketuk zharafnya. Ada satu.",
+          "jawab": ["55:20:1"],
+          "umpan": {
+            "55:20:1": "Benar, artinya di antara keduanya.",
+            "55:20:2": "Artinya batas. Itu mubtada.",
+            "55:20:3": "Artinya tidak. Itu huruf.",
+            "55:20:4": "Artinya keduanya melampaui. Itu fi'il."
+          },
+          "alasan": "Menjawab “di mana?”.",
+          "arti": {"ayat": "55:20", "teks": "antara keduanya ada batas yang tidak dilampaui oleh masing-masing."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "78:12", "kata": ["وَبَنَيْنَا", "فَوْقَكُمْ", "سَبْعًا", "شِدَادًا"]}],
+          "petunjuk": "Ketuk zharafnya. Ada satu.",
+          "jawab": ["78:12:2"],
+          "umpan": {
+            "78:12:1": "Artinya dan Kami bangun. Itu fi'il.",
+            "78:12:2": "Benar, artinya di atas kalian.",
+            "78:12:3": "Artinya tujuh. Itu yang dibangun, maf'ul bih.",
+            "78:12:4": "Artinya yang kukuh. Itu na'at."
+          },
+          "alasan": "Ada tiga isim nashab, tetapi hanya satu yang menjawab “di mana?”.",
+          "arti": {"ayat": "78:12", "teks": "dan Kami bina di atas kamu tujuh buah (langit) yang kukuh,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "82:15", "kata": ["يَصْلَوْنَهَا", "يَوْمَ", "ٱلدِّينِ"]}],
+          "petunjuk": "Ketuk zharafnya. Ada satu.",
+          "jawab": ["82:15:2"],
+          "umpan": {
+            "82:15:1": "Artinya mereka memasukinya. Itu fi'il.",
+            "82:15:2": "Benar, artinya pada hari.",
+            "82:15:3": "Artinya pembalasan. Itu mudhaf ilaih."
+          },
+          "alasan": "Menjawab “kapan?”.",
+          "arti": {"ayat": "82:15", "teks": "Mereka masuk ke dalamnya pada hari pembalasan."}
+        },
+        {
+          "id": "buru-4",
+          "ayat": [{"lokasi": "76:26", "kata": ["وَمِنَ", "ٱلَّيْلِ", "فَٱسْجُدْ", "لَهُۥ", "وَسَبِّحْهُ", "لَيْلًا", "طَوِيلًا"]}],
+          "petunjuk": "Ketuk zharafnya. Ada satu.",
+          "jawab": ["76:26:6"],
+          "umpan": {
+            "76:26:1": "Artinya dan dari sebagian. Itu huruf jar.",
+            "76:26:2": "Artinya malam. Ada huruf jar, jadi jar.",
+            "76:26:3": "Artinya maka sujudlah. Itu fi'il.",
+            "76:26:4": "Artinya kepada-Nya. Itu huruf jar dan kata ganti.",
+            "76:26:5": "Artinya dan bertasbihlah. Itu fi'il.",
+            "76:26:6": "Benar, artinya pada malam hari.",
+            "76:26:7": "Artinya yang panjang. Itu na'at."
+          },
+          "alasan": "Kata malam muncul dua kali. Hanya yang nashab yang menjadi zharaf.",
+          "arti": {
+            "ayat": "76:26",
+            "teks": "Dan pada sebagian dari malam, maka sujudlah kepada-Nya dan bertasbihlah kepada-Nya pada bagian yang panjang di malam hari."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["tahta", "fawqa", "inda", "bayna", "isya"],
+          "kata": ["bayna", "isya", "tahta", "inda", "fawqa"],
+          "ingat": {
+            "tahta": "Lawan dari di atas.",
+            "fawqa": "Lawan dari di bawah.",
+            "inda": "Ada juga di al-Qamar ayat 55.",
+            "bayna": "Letaknya di tengah dua hal.",
+            "isya": "Seakar dengan nama shalat Isya."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "55:20", "kata": ["بَيْنَهُمَا", "بَرْزَخٌ", "لَّا", "يَبْغِيَانِ"]},
+        {"lokasi": "78:12", "kata": ["وَبَنَيْنَا", "فَوْقَكُمْ", "سَبْعًا", "شِدَادًا"]},
+        {"lokasi": "79:30", "kata": ["وَٱلْأَرْضَ", "بَعْدَ", "ذَٰلِكَ", "دَحَىٰهَآ"]},
+        {"lokasi": "12:16", "kata": ["وَجَآءُوٓ", "أَبَاهُمْ", "عِشَآءً", "يَبْكُونَ"]},
+        {"lokasi": "54:55", "kata": ["فِى", "مَقْعَدِ", "صِدْقٍ", "عِندَ", "مَلِيكٍ", "مُّقْتَدِرٍۭ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "55:20:1",
+          "pilihan": ["tahta", "inda", "bayna", "fawqa"],
+          "jawab": 2,
+          "alasan": "Zharaf tempat, diikuti kata ganti keduanya."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "78:12:2",
+          "pilihan": ["fawqa", "tahta", "bada", "bayna"],
+          "jawab": 0,
+          "alasan": "Zharaf tempat, diikuti kata ganti kalian."
+        },
+        {"id": "ayat-3", "nyala": "79:30:2", "pilihan": ["isya", "bada", "inda", "tahta"], "jawab": 1, "alasan": "Zharaf waktu."},
+        {"id": "ayat-4", "nyala": "12:16:3", "pilihan": ["yawm", "nahar", "bada", "isya"], "jawab": 3, "alasan": "Menjawab “kapan?”."},
+        {
+          "id": "ayat-5",
+          "nyala": "54:55:4",
+          "pilihan": ["fawqa", "inda", "bayna", "bada"],
+          "jawab": 1,
+          "alasan": "Zharaf tempat. Sesudahnya mudhaf ilaih."
+        }
+      ]
+    }
+  ]
+}

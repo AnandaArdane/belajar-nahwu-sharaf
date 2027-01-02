@@ -1,0 +1,467 @@
+{
+  "format": 1,
+  "id": "10.11",
+  "judul": "'Adad dan ma'dud (bilangan)",
+  "pendek": "'Adad dan ma'dud",
+  "gambaran": "'Adad adalah bilangannya, dan ma'dud adalah yang dihitung. Bentuk dan i'rab ma'dud berganti menurut angkanya.",
+  "poin": ["Tiga kelompok angka", "Jamak atau tunggal, jar atau nashab", "Angka 3 sampai 10 yang berlawanan"],
+  "warna": "isim",
+  "kata": {"lokasi": "69:7:3-4", "teks": "سَبْعَ لَيَالٍ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {"nama": "'Adad", "kata": {"lokasi": "69:7:3", "teks": "سَبْعَ"}, "arti": "Bilangannya.", "isi": "Artinya tujuh."},
+        {
+          "nama": "Ma'dud",
+          "kata": {"lokasi": "69:7:4", "teks": "لَيَالٍ"},
+          "arti": "Yang dihitung.",
+          "isi": "Artinya malam. Jadi tujuh malam."
+        }
+      ],
+      "catatan": "Karena {irab|i'rab} dan bentuk {madud|ma'dud} berganti menurut angkanya. Cukup hafal tiga kelompok."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Lihat angkanya, lalu ma'dudnya",
+          "baris": [
+            {"teks": "3 sampai 10", "ket": "Jamak dan jar: delapan hari", "kata": {"lokasi": "69:7:5-6", "teks": "وَثَمَـٰنِيَةَ أَيَّامٍ"}},
+            {
+              "teks": "11 sampai 99",
+              "ket": "Tunggal dan nashab: tujuh puluh hasta",
+              "kata": {"lokasi": "69:32:5-6", "teks": "سَبْعُونَ ذِرَاعًا"}
+            },
+            {"teks": "100 dan 1000", "ket": "Tunggal dan jar: seribu bulan", "kata": {"lokasi": "97:3:5-6", "teks": "أَلْفِ شَهْرٍ"}}
+          ]
+        }
+      ],
+      "awas": "3 sampai 10 berlawanan jenis dengan yang dihitung. Malam {muannats|muannats}: سَبْعَ tanpa ة. Hari {mudzakkar|mudzakkar}: وَثَمَـٰنِيَةَ dengan ة."
+    },
+    "dalam": {
+      "judul": "Yang perlu perhatian",
+      "isi": "Lihat bentuk tunggal ma'dudnya, baru pilih bentuk angkanya.",
+      "baris": [
+        {"teks": "1 dan 2", "ket": "Sesudah bendanya, dan jenisnya sama", "kata": {"lokasi": "69:13:5-6", "teks": "نَفْخَةٌ وَٰحِدَةٌ"}},
+        {"teks": "11, dan 13 sampai 19", "ket": "Dua katanya mabni, berakhir a", "kata": {"lokasi": "74:30:2-3", "teks": "تِسْعَةَ عَشَرَ"}},
+        {
+          "teks": "20, 30, sampai 90",
+          "ket": "Seperti jamak mudzakkar salim",
+          "kata": {"lokasi": "7:142:3-4", "teks": "ثَلَـٰثِينَ لَيْلَةً"}
+        },
+        {"teks": "Gabungan", "ket": "Sembilan puluh sembilan", "kata": {"lokasi": "38:23:5-6", "teks": "تِسْعٌ وَتِسْعُونَ"}}
+      ],
+      "rujukan": "an-Nahw al-Wadhih, bab 'adad. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Di bahasa Indonesia, “tiga buku” dan “dua puluh buku” memakai kata “buku” yang sama. Di bahasa Arab, bentuk kata bukunya berganti menurut angkanya.",
+          "Kelihatannya rumit, tetapi kelompoknya cuma tiga."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kenapa angkanya punya dua bentuk?",
+        "isi": [
+          "Di bahasa Arab, angka juga punya bentuk {mudzakkar|mudzakkar} dan {muannats|muannats}. Yang dipilih tergantung benda yang dihitung.",
+          "Angka 1 dan 2 cocok dengan bendanya. Benda {muannats|muannats} memakai angka muannats."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Cirinya satu per satu",
+        "isi": [
+          "Angka 3 sampai 10 justru berlawanan. Benda {mudzakkar|mudzakkar} memakai angka yang berakhiran ة, dan benda {muannats|muannats} memakai angka tanpa ة."
+        ],
+        "baris": [
+          {"teks": "1 dan 2", "ket": "Sama jenisnya dengan benda"},
+          {"teks": "3 sampai 10", "ket": "Berlawanan dengan benda"}
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Bentuk angkanya",
+        "isi": "Setiap angka punya dua bentuk. Angka 4, 5, 6, dan 9 polanya sama dengan 3.",
+        "grup": [
+          {
+            "nama": "1 dan 2: sama jenisnya dengan benda",
+            "baris": [
+              {"nama": "Benda mudzakkar", "arti": "satu", "kata": {"bentuk": "وَاحِد"}, "baca": "waahid"},
+              {"nama": "Benda muannats", "arti": "satu", "kata": {"bentuk": "وَاحِدَة"}, "baca": "waahidah"},
+              {"nama": "Benda mudzakkar", "arti": "dua", "kata": {"bentuk": "اِثْنَانِ"}, "baca": "itsnaani"},
+              {"nama": "Benda muannats", "arti": "dua", "kata": {"bentuk": "اِثْنَتَانِ"}, "baca": "itsnataani"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Bentuk angkanya",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "3 sampai 10: berlawanan",
+            "baris": [
+              {"nama": "Benda mudzakkar", "arti": "tiga", "kata": {"bentuk": "ثَلَاثَة"}, "baca": "tsalaatsah"},
+              {"nama": "Benda muannats", "arti": "tiga", "kata": {"bentuk": "ثَلَاث"}, "baca": "tsalaats"},
+              {"nama": "Benda mudzakkar", "arti": "tujuh", "kata": {"bentuk": "سَبْعَة"}, "baca": "sab'ah"},
+              {"nama": "Benda muannats", "arti": "tujuh", "kata": {"bentuk": "سَبْع"}, "baca": "sab'"},
+              {"nama": "Benda mudzakkar", "arti": "sepuluh", "kata": {"bentuk": "عَشَرَة"}, "baca": "'asyarah"},
+              {"nama": "Benda muannats", "arti": "sepuluh", "kata": {"bentuk": "عَشْر"}, "baca": "'asyr"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Membuat “tiga kitab”",
+        "isi": "Kitab adalah kata laki-laki.",
+        "baris": [
+          {
+            "teks": "Cek jenis bentuk tunggalnya",
+            "ket": "Kitaab, mudzakkar",
+            "kata": [{"bentuk": "كِتَاب"}]
+          },
+          {
+            "teks": "Pilih angka yang berlawanan",
+            "ket": "Mudzakkar, jadi angkanya memakai ة",
+            "kata": [{"bentuk": "ثَلَاثَة"}]
+          },
+          {
+            "teks": "Ubah bendanya menjadi jamak",
+            "ket": "Kutub",
+            "kata": [{"bentuk": "كُتُب"}]
+          },
+          {
+            "teks": "Beri akhir jar",
+            "ket": "Tsalaatsatu kutubin",
+            "kata": [{"bentuk": "ثَلَاثَةُ كُتُبٍ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Haqqah ayat 7",
+        "isi": "Ini potongan ayatnya. Ada dua bilangan. Yang satu tanpa ة, yang satu memakainya.",
+        "ayat": {"lokasi": "69:7:3-6", "teks": "سَبْعَ لَيَالٍ وَثَمَـٰنِيَةَ أَيَّامٍ"},
+        "baris": [
+          {"arti": "tujuh, tanpa ة", "baca": "sab'a", "kata": {"lokasi": "69:7:3", "teks": "سَبْعَ"}},
+          {"arti": "malam. Jamak, jar", "baca": "layaalin", "kata": {"lokasi": "69:7:4", "teks": "لَيَالٍ"}},
+          {
+            "arti": "dan delapan, dengan ة",
+            "baca": "wa-tsamaaniyata",
+            "kata": {"lokasi": "69:7:5", "teks": "وَثَمَـٰنِيَةَ", "bagian": ["وَثَمَـٰنِيَ", "ةَ"], "tandai": [1]}
+          },
+          {"arti": "hari. Jamak, jar", "baca": "ayyaamin", "kata": {"lokasi": "69:7:6", "teks": "أَيَّامٍ"}}
+        ],
+        "penutup": "Lihat bentuk tunggalnya: malam {muannats|muannats}, hari {mudzakkar|mudzakkar}. Angkanya berlawanan."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Jenis dilihat dari bentuk jamaknya",
+            "benar": "Lihat bentuk tunggalnya. أَيَّامٍ tunggalnya yaum, {mudzakkar|mudzakkar}."
+          },
+          {
+            "salah": "ة pada angka berarti yang dihitung {muannats|muannats}",
+            "benar": "Untuk 3 sampai 10 justru sebaliknya: ة dipakai untuk kata {mudzakkar|mudzakkar}."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba lihat angkanya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu ma'dud yang tunggal dan nashab.",
+          "ajak": "Lihat akhir kata kedua.",
+          "ubin": [
+            {"kata": {"lokasi": "12:4:8-10", "teks": "أَحَدَ عَشَرَ كَوْكَبًا"}},
+            {"kata": {"lokasi": "69:7:3-4", "teks": "سَبْعَ لَيَالٍ"}},
+            {"kata": {"lokasi": "38:23:6-7", "teks": "وَتِسْعُونَ نَعْجَةً"}},
+            {"kata": {"lokasi": "97:3:5-6", "teks": "أَلْفِ شَهْرٍ"}},
+            {"kata": {"lokasi": "7:142:3-4", "teks": "ثَلَـٰثِينَ لَيْلَةً"}},
+            {"kata": {"lokasi": "69:7:5-6", "teks": "وَثَمَـٰنِيَةَ أَيَّامٍ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang ma'dudnya berakhir -an.",
+          "nama": "11 sampai 99",
+          "isi": "Benar. Yang dihitung memakai bentuk satu, dan nashab."
+        },
+        {
+          "minta": "Kenapa سَبْعَ tidak memakai ة?",
+          "ajak": "Satu malam: mudzakkar atau muannats?",
+          "ubin": [
+            {"teks": "karena malam muannats"},
+            {"teks": "karena malam mudzakkar"},
+            {"teks": "karena malam jamak"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Apa jenis bentuk tunggalnya?",
+          "nama": "Berlawanan jenis",
+          "kata": {"lokasi": "69:7:3-4", "teks": "سَبْعَ لَيَالٍ"},
+          "isi": "Benar. Bentuk tunggalnya لَيْلَة, muannats. Jadi angkanya tanpa ة."
+        },
+        {
+          "minta": "Tahun itu muannats. Mana yang artinya tiga tahun?",
+          "ajak": "Muannats, jadi angkanya tanpa ة.",
+          "ubin": [
+            {"kata": {"bentuk": "ثَلَاثُ سَنَوَاتٍ"}},
+            {"kata": {"bentuk": "ثَلَاثَةُ سَنَوَاتٍ"}}
+          ],
+          "benar": [0],
+          "salah": "Belum. Angka 3 sampai 10 berlawanan jenis.",
+          "nama": "Tiga tahun",
+          "kata": {"bentuk": "ثَلَاثُ سَنَوَاتٍ"},
+          "isi": "Benar. Tahun muannats, jadi angkanya tanpa ة."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "3 sampai 10",
+      "isi": "Ma'dudnya jamak dan {jar|jar}. Angkanya berlawanan jenis dengan bentuk tunggal yang dihitung.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "tujuh malam", "kata": {"lokasi": "69:7:3-4", "teks": "سَبْعَ لَيَالٍ", "dari": ["sab"]}},
+          {"label": "delapan hari", "kata": {"lokasi": "69:7:5-6", "teks": "وَثَمَـٰنِيَةَ أَيَّامٍ", "dari": ["tsamaniyah"]}}
+        ]
+      }
+    },
+    {
+      "judul": "11 sampai 99",
+      "isi": "Ma'dudnya tunggal dan {nashab|nashab}. Ia {tamyiz|tamyiz}: tiga puluh apa? Malam.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "tiga puluh malam", "kata": {"lokasi": "7:142:3-4", "teks": "ثَلَـٰثِينَ لَيْلَةً", "dari": ["tsalatsin"]}},
+          {"label": "tujuh puluh hasta", "kata": {"lokasi": "69:32:5-6", "teks": "سَبْعُونَ ذِرَاعًا", "dari": ["sab", "sabun"]}}
+        ]
+      }
+    },
+    {
+      "judul": "100 dan 1000",
+      "isi": "Ma'dudnya tunggal seperti kelompok kedua, tetapi {jar|jar} seperti kelompok pertama. Ia menjadi {mudhafilaih|mudhaf ilaih}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "seratus biji", "kata": {"lokasi": "2:261:16-17", "teks": "مِّا۟ئَةُ حَبَّةٍ"}},
+          {"label": "seribu bulan", "kata": {"lokasi": "97:3:5-6", "teks": "أَلْفِ شَهْرٍ", "dari": ["alf"]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana ma'dud yang nashab?",
+    "syarat": "isim=tamyiz",
+    "benar": "Di {kunci}, ma'dudnya nashab.",
+    "salah": "Bukan {pilihan}.",
+    "lulus": "Kamu bisa membaca bilangan di al-Quran. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "69:7:3-4", "teks": "سَبْعَ لَيَالٍ", "alasan": "Tujuh: ma'dudnya jamak dan jar."},
+          {"lokasi": "97:3:5-6", "teks": "أَلْفِ شَهْرٍ", "alasan": "Seribu: ma'dudnya tunggal dan jar."},
+          {"lokasi": "7:142:3-4", "teks": "ثَلَـٰثِينَ لَيْلَةً"},
+          {"lokasi": "15:44:2-3", "teks": "سَبْعَةُ أَبْوَٰبٍ", "alasan": "Tujuh: ma'dudnya jamak dan jar."}
+        ],
+        "jawab": 2,
+        "alasan": "Tiga puluh: kelompok 11 sampai 99."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "69:32:5-6", "teks": "سَبْعُونَ ذِرَاعًا"},
+          {"lokasi": "41:10:12-13", "teks": "أَرْبَعَةِ أَيَّامٍ", "alasan": "Empat: ma'dudnya jamak dan jar."},
+          {"lokasi": "2:261:16-17", "teks": "مِّا۟ئَةُ حَبَّةٍ", "alasan": "Seratus: ma'dudnya tunggal dan jar."},
+          {"lokasi": "71:15:6-7", "teks": "سَبْعَ سَمَـٰوَٰتٍ", "alasan": "Tujuh: ma'dudnya jamak dan jar."}
+        ],
+        "jawab": 0,
+        "alasan": "Tujuh puluh: kelompok 11 sampai 99."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "29:14:8-9", "teks": "أَلْفَ سَنَةٍ", "alasan": "Seribu: ma'dudnya tunggal dan jar."},
+          {"lokasi": "41:10:12-13", "teks": "أَرْبَعَةِ أَيَّامٍ", "alasan": "Empat: ma'dudnya jamak dan jar."},
+          {"lokasi": "77:30:5-6", "teks": "ثَلَـٰثِ شُعَبٍ", "alasan": "Tiga: ma'dudnya jamak dan jar."},
+          {"lokasi": "38:23:6-7", "teks": "وَتِسْعُونَ نَعْجَةً"}
+        ],
+        "jawab": 3,
+        "alasan": "Sembilan puluh: kelompok 11 sampai 99."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "15:44:2-3", "teks": "سَبْعَةُ أَبْوَٰبٍ", "alasan": "Tujuh: ma'dudnya jamak dan jar."},
+          {"lokasi": "7:142:10-11", "teks": "أَرْبَعِينَ لَيْلَةً"},
+          {"lokasi": "97:3:5-6", "teks": "أَلْفِ شَهْرٍ", "alasan": "Seribu: ma'dudnya tunggal dan jar."},
+          {"lokasi": "69:7:3-4", "teks": "سَبْعَ لَيَالٍ", "alasan": "Tujuh: ma'dudnya jamak dan jar."}
+        ],
+        "jawab": 1,
+        "alasan": "Empat puluh: kelompok 11 sampai 99."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "71:15:6-7", "teks": "سَبْعَ سَمَـٰوَٰتٍ", "alasan": "Tujuh: ma'dudnya jamak dan jar."},
+          {"lokasi": "2:261:16-17", "teks": "مِّا۟ئَةُ حَبَّةٍ", "alasan": "Seratus: ma'dudnya tunggal dan jar."},
+          {"lokasi": "46:15:12-13", "teks": "ثَلَـٰثُونَ شَهْرًا"},
+          {"lokasi": "15:44:2-3", "teks": "سَبْعَةُ أَبْوَٰبٍ", "alasan": "Tujuh: ma'dudnya jamak dan jar."}
+        ],
+        "jawab": 2,
+        "alasan": "Tiga puluh: kelompok 11 sampai 99."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Tiga kelompok angka",
+    "baris": [
+      {"kata": {"lokasi": "69:7:3-4", "teks": "سَبْعَ لَيَالٍ", "dari": ["sab"]}, "teks": "3 sampai 10: jamak, jar"},
+      {"kata": {"lokasi": "7:142:3-4", "teks": "ثَلَـٰثِينَ لَيْلَةً", "dari": ["tsalatsin"]}, "teks": "11 sampai 99: tunggal, nashab"},
+      {"kata": {"lokasi": "97:3:5-6", "teks": "أَلْفِ شَهْرٍ", "dari": ["alf"]}, "teks": "100 dan 1000: tunggal, jar"}
+    ],
+    "isi": "Angka 3 sampai 10 berlawanan jenis dengan yang dihitung. Periksa selalu bentuk tunggalnya, bukan jamaknya.",
+    "selain": {"kata": {"lokasi": "69:13:5-6", "teks": "نَفْخَةٌ وَٰحِدَةٌ"}, "teks": "1 dan 2: jenisnya sama."}
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua bilangan",
+      "syarat": ["isim=adad"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "69:7:3-6", "kata": ["سَبْعَ", "لَيَالٍ", "وَثَمَـٰنِيَةَ", "أَيَّامٍ"]}],
+          "petunjuk": "Ketuk bilangannya. Ada dua.",
+          "jawab": ["69:7:3", "69:7:5"],
+          "umpan": {
+            "69:7:3": "Benar, artinya tujuh. Cari lagi.",
+            "69:7:4": "Artinya malam. Itu ma'dudnya, jamak dan jar.",
+            "69:7:5": "Benar, artinya dan delapan. Cari lagi.",
+            "69:7:6": "Artinya hari. Itu ma'dudnya, jamak dan jar."
+          },
+          "alasan": "Tujuh tanpa ة untuk malam, delapan dengan ة untuk hari."
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "97:3", "kata": ["لَيْلَةُ", "ٱلْقَدْرِ", "خَيْرٌ", "مِّنْ", "أَلْفِ", "شَهْرٍ"]}],
+          "petunjuk": "Ketuk bilangannya. Ada satu.",
+          "jawab": ["97:3:5"],
+          "umpan": {
+            "97:3:1": "Artinya malam. Itu mubtada.",
+            "97:3:2": "Artinya kemuliaan. Itu mudhaf ilaih.",
+            "97:3:3": "Artinya lebih baik. Itu khabar.",
+            "97:3:4": "Artinya dari. Itu huruf jar.",
+            "97:3:5": "Benar, artinya seribu.",
+            "97:3:6": "Artinya bulan. Itu ma'dudnya, tunggal dan jar."
+          },
+          "alasan": "Seribu diikuti isim yang tunggal dan jar.",
+          "arti": {"ayat": "97:3", "teks": "Malam kemuliaan itu lebih baik dari seribu bulan."}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "74:30", "kata": ["عَلَيْهَا", "تِسْعَةَ", "عَشَرَ"]}],
+          "petunjuk": "Ketuk bilangannya. Dua kata jadi satu angka.",
+          "jawab": ["74:30:2", "74:30:3"],
+          "umpan": {
+            "74:30:1": "Artinya di atasnya. Itu huruf jar dan kata ganti.",
+            "74:30:2": "Benar, artinya sembilan. Cari pasangannya.",
+            "74:30:3": "Benar, artinya belas. Cari pasangannya."
+          },
+          "alasan": "Sembilan belas. Dua katanya mabni, berakhir a.",
+          "arti": {"ayat": "74:30", "teks": "Di atasnya ada sembilan belas (malaikat penjaga)."}
+        },
+        {
+          "id": "buru-4",
+          "ayat": [{"lokasi": "38:23:4-7", "kata": ["لَهُۥ", "تِسْعٌ", "وَتِسْعُونَ", "نَعْجَةً"]}],
+          "petunjuk": "Ketuk bilangannya. Ada dua.",
+          "jawab": ["38:23:5", "38:23:6"],
+          "umpan": {
+            "38:23:4": "Artinya dia mempunyai. Itu huruf jar dan kata ganti.",
+            "38:23:5": "Benar, artinya sembilan. Cari lagi.",
+            "38:23:6": "Benar, artinya dan sembilan puluh. Cari lagi.",
+            "38:23:7": "Artinya kambing betina. Itu ma'dudnya, tunggal dan nashab."
+          },
+          "alasan": "Satuannya disebut lebih dulu: sembilan dan sembilan puluh."
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["sab", "tsamaniyah", "sabun", "tsalatsin", "alf"],
+          "kata": ["alf", "sabun", "tsamaniyah", "sab", "tsalatsin"],
+          "ingat": {
+            "sab": "Jumlah malam di al-Haqqah ayat 7.",
+            "tsamaniyah": "Jumlah hari di al-Haqqah ayat 7.",
+            "sabun": "Seakar dengan tujuh.",
+            "tsalatsin": "Jumlah malam yang dijanjikan kepada Nabi Musa.",
+            "alf": "Ada di al-Qadr ayat 3."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "69:7:1-6", "kata": ["سَخَّرَهَا", "عَلَيْهِمْ", "سَبْعَ", "لَيَالٍ", "وَثَمَـٰنِيَةَ", "أَيَّامٍ"]},
+        {"lokasi": "69:7:1-6", "kata": ["سَخَّرَهَا", "عَلَيْهِمْ", "سَبْعَ", "لَيَالٍ", "وَثَمَـٰنِيَةَ", "أَيَّامٍ"]},
+        {"lokasi": "69:32", "kata": ["ثُمَّ", "فِى", "سِلْسِلَةٍ", "ذَرْعُهَا", "سَبْعُونَ", "ذِرَاعًا", "فَٱسْلُكُوهُ"]},
+        {"lokasi": "97:3", "kata": ["لَيْلَةُ", "ٱلْقَدْرِ", "خَيْرٌ", "مِّنْ", "أَلْفِ", "شَهْرٍ"]},
+        {"lokasi": "38:23:1-7", "kata": ["إِنَّ", "هَـٰذَآ", "أَخِى", "لَهُۥ", "تِسْعٌ", "وَتِسْعُونَ", "نَعْجَةً"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "69:7:3",
+          "pilihan": ["tsamaniyah", "sab", "alf", "tsalatsin"],
+          "jawab": 1,
+          "alasan": "Tanpa ة, karena malam muannats."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "69:7:5",
+          "pilihan": ["tsamaniyah", "sab", "sabun", "alf"],
+          "jawab": 0,
+          "alasan": "Dengan ة, karena hari mudzakkar."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "69:32:5",
+          "pilihan": ["tsalatsin", "sab", "alf", "sabun"],
+          "jawab": 3,
+          "alasan": "Ma'dudnya tunggal dan nashab."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "97:3:5",
+          "pilihan": ["sabun", "alf", "tsamaniyah", "sab"],
+          "jawab": 1,
+          "alasan": "Ma'dudnya tunggal dan jar."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "38:23:7",
+          "pilihan": ["kalb", "thayr", "najah", "dhayf"],
+          "jawab": 2,
+          "alasan": "Ma'dud, tunggal dan nashab."
+        }
+      ]
+    }
+  ]
+}

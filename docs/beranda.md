@@ -21,7 +21,7 @@
 - "Hari ini" adalah sesi pertama yang belum selesai, termasuk latihannya. Sesi yang sama dibuka tombol di Beranda.
 - Sesi yang berkas pelajarannya belum lengkap ditulis "Segera" dan tidak menghalangi sesi sesudahnya. Tulisan ini tidak ada di desain, dan hilang sendiri setelah berkasnya ditambah.
 - Penutup tahap adalah baris terakhir di tahapnya, dari `data/penutup/`. Baris ini tidak ada di papan Jalur, dan memakai tampilan baris sesi. Penutup mendapat harinya sendiri: terbuka sehari setelah sesi terakhir tahapnya, dan tahap berikutnya terbuka sehari setelah penutupnya selesai. Selama ada pelajaran di tahapnya yang belum tersedia, penutupnya “Segera” dan tidak menghalangi.
-- Tahap 10 dan 11 belum masuk `jalur.json`, dan dipasang bertahap menurut rencana development.
+- Tahap 11 belum masuk `jalur.json`, dan dipasang menurut rencana development.
 
 ## Setelah sesi hari ini selesai
 

@@ -126,6 +126,23 @@
     "fiil=naqish": {"nama": "Naqish", "pelajaran": "9.1", "berarti": "fiil"},
     "fiil=lafif": {"nama": "Lafif", "pelajaran": "9.1", "berarti": "fiil"},
     "fiil=mahmuz": {"nama": "Mahmuz", "pelajaran": "9.1", "berarti": "fiil"},
-    "fiil=mudhaaf": {"nama": "Mudha'af", "pelajaran": "9.1", "berarti": "fiil"}
+    "fiil=mudhaaf": {"nama": "Mudha'af", "pelajaran": "9.1", "berarti": "fiil"},
+    "isim=maful-muthlaq": {"nama": "Maf'ul muthlaq", "pelajaran": "10.1", "berarti": "isim"},
+    "isim=zharaf": {"nama": "Zharaf", "pelajaran": "10.2", "berarti": "isim"},
+    "isim=hal": {"nama": "Hal", "pelajaran": "10.3", "berarti": "isim"},
+    "isim=tamyiz": {"nama": "Tamyiz", "pelajaran": "10.4", "berarti": "isim"},
+    "isim=maful-liajlih": {"nama": "Maf'ul li ajlih", "pelajaran": "10.5", "berarti": "isim"},
+    "isim=mustatsna": {"nama": "Yang dikecualikan", "pelajaran": "10.6", "berarti": "isim"},
+    "isim=isim-la": {"nama": "Isim sesudah لَا nafiyah lil jins", "pelajaran": "10.7", "berarti": "isim"},
+    "isim=munada": {"nama": "Munada", "pelajaran": "10.8", "berarti": "isim"},
+    "isim=taukid": {"nama": "Taukid", "pelajaran": "10.9", "berarti": "isim"},
+    "isim=badal": {"nama": "Badal", "pelajaran": "10.10", "berarti": "isim"},
+    "isim=adad": {"nama": "'Adad", "pelajaran": "10.11", "berarti": "isim"},
+    "huruf=sumpah": {"nama": "Wawu sumpah", "pelajaran": "10.12", "berarti": "huruf", "menempel": true},
+    "huruf=penguat": {"nama": "Lam penguat", "pelajaran": "10.12", "berarti": "huruf", "menempel": true},
+    "isim=sumpah": {"nama": "Isim sesudah wawu sumpah", "pelajaran": "10.12", "berarti": "isim"},
+    "isim=penguat": {"nama": "Isim berlam penguat", "pelajaran": "10.12", "berarti": "isim"},
+    "fiil=hampir": {"nama": "Hampir dan semoga", "pelajaran": "10.13", "berarti": "fiil"},
+    "fiil=pujian": {"nama": "Memuji dan mencela", "pelajaran": "10.13", "berarti": "fiil"}
   }
 }

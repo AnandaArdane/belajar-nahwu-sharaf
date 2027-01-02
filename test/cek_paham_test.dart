@@ -271,6 +271,18 @@ void main() {
     }
   });
 
+  testWidgets('kartu dua kata tidak lebih tinggi dari kartu satu kata', (
+    tester,
+  ) async {
+    // Katanya mengecil di satu baris, jadi tingginya tetap 118 seperti desain.
+    final pelajaran = await baca(tester, '10.3');
+    aturLayar(tester);
+    await pasang(tester, pelajaran);
+    for (final e in find.byType(KartuPilihan).evaluate()) {
+      expect(e.size!.height, 118);
+    }
+  });
+
   testWidgets('penjelasan jawaban disusun dari data', (tester) async {
     final arti = (await baca(tester, _contoh11)).cek;
     expect(arti.jenis, JenisCek.pilihArti);

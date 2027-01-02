@@ -48,6 +48,7 @@ class TeksArab extends StatelessWidget {
     this.warna,
     this.huruf,
     this.barisReadex = false,
+    this.satuBaris = false,
   });
 
   final List<PotonganArab> potongan;
@@ -65,6 +66,10 @@ class TeksArab extends StatelessWidget {
   /// Di sebagian papan, huruf lain duduk di garis dasar Readex Pro, jadi
   /// barisnya sedikit lebih tinggi.
   final bool barisReadex;
+
+  /// Untuk teks yang mengecil kalau tidak muat. Tanpa ini, tinggi kartunya
+  /// dihitung seolah-olah teksnya turun ke beberapa baris.
+  final bool satuBaris;
 
   @override
   Widget build(BuildContext context) {
@@ -86,6 +91,7 @@ class TeksArab extends StatelessWidget {
               leadingDistribution: TextLeadingDistribution.even,
             )
           : null,
+      softWrap: !satuBaris,
       textDirection: TextDirection.rtl,
       locale: const Locale('ar'),
     );

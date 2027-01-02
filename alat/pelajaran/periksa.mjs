@@ -184,9 +184,14 @@ export function periksaMateri(r) {
     if (!c.daftar(i.contoh, `${di}.contoh`, 1, 4)) continue;
     i.contoh.forEach((x, n) => {
       if (!c.bidang(x, `${di}.contoh[${n}]`, ['kata'], ['label'])) return;
-      c.kata(x.kata, `${di}.contoh[${n}].kata`, { maks: BATAS.arabDaftar });
+      // Contoh dari kitab boleh dipakai kalau contohnya di al-Quran diperselisihkan, seperti maf'ul ma'ah.
+      c.kata(x.kata, `${di}.contoh[${n}].kata`, { maks: BATAS.arabDaftar, contohBentuk: 'tanpaAyat' });
       if (x.label !== undefined) c.teks(x.label, `${di}.contoh[${n}].label`, { maks: BATAS.pilihan });
     });
+  }
+  for (const [teks, alasan] of Object.entries(r.bentuk.tanpaAyat ?? {})) {
+    if (!c.bentukAda(teks)) c.catat(`tanpaAyat.${teks}`, 'belum ada di bentuk');
+    if (typeof alasan !== 'string' || !alasan.trim()) c.catat(`tanpaAyat.${teks}`, 'alasannya belum diisi');
   }
   const semuaBentuk = ['bentuk', 'wazan'].flatMap((b) => Object.entries(r.bentuk[b] ?? {}).map(([t, x]) => [b, t, x]));
   for (const [bidang, teks, rujukan] of semuaBentuk) {

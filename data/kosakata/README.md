@@ -77,6 +77,10 @@ Arti yang diganti atau dirujuk ke ayat lain, karena terjemahan ayat contohnya be
 
 `tahap-9.json` berisi kata di pelajaran 9.1 sampai 9.7 yang belum ada di tahap sebelumnya. Kata adh-Dhuha sudah ditanyakan di 9.1, 9.4, dan 9.5, lalu muncul lagi di penutup.
 
+## Kata Tahap 10
+
+`tahap-10.json` berisi kata di pelajaran 10.1 sampai 10.13 yang belum ada di tahap sebelumnya. مَتَـٰع memakai id `mataa`, supaya tidak tertukar dengan مَتَىٰ. Arti كُلّ di 10.9 dijelaskan di pelajarannya, karena berarti “semuanya” sebagai taukid dan “setiap” sebagai mudhaf.
+
 ## Memeriksa
 
 ```

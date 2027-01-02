@@ -1,0 +1,499 @@
+{
+  "format": 1,
+  "id": "10.12",
+  "judul": "Satu huruf, banyak tugas",
+  "gambaran": "Satu huruf bisa punya beberapa tugas. Wawu bisa berarti dan, demi, atau sedangkan. Lihat kata sesudahnya.",
+  "poin": ["Empat tugas wawu", "Lam yang menguatkan", "Huruf tambahan yang tetap bermakna"],
+  "warna": "huruf",
+  "kata": {"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ", "bagian": ["وَ", "ٱلْعَصْرِ"], "tandai": [0]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Banyak tugas",
+          "kata": {"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ", "bagian": ["وَ", "ٱلْعَصْرِ"], "tandai": [0]},
+          "arti": "Huruf yang sama bisa punya arti berbeda.",
+          "isi": "Di sini wawu berarti demi. Di ayat lain, ia bisa berarti dan."
+        }
+      ],
+      "catatan": "Karena kalau semua wawu diartikan “dan”, banyak ayat jadi keliru dipahami."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Empat tugas wawu",
+          "baris": [
+            {
+              "teks": "Dan",
+              "ket": "Kata sesudahnya ikut i'rab temannya",
+              "kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ", "bagian": ["وَ", "ٱلْفَتْحُ"], "tandai": [0]}
+            },
+            {
+              "teks": "Demi",
+              "ket": "Kata sesudahnya jar, sering di awal",
+              "kata": {"lokasi": "95:1:1", "teks": "وَٱلتِّينِ", "bagian": ["وَ", "ٱلتِّينِ"], "tandai": [0]}
+            },
+            {
+              "teks": "Sedangkan",
+              "ket": "Sesudahnya kalimat tentang keadaan",
+              "kata": {"lokasi": "4:43:7", "teks": "وَأَنتُمْ", "bagian": ["وَ", "أَنتُمْ"], "tandai": [0]}
+            },
+            {
+              "teks": "Pembuka",
+              "ket": "Memulai kalimat baru",
+              "kata": {"lokasi": "22:5:27", "teks": "وَنُقِرُّ", "bagian": ["وَ", "نُقِرُّ"], "tandai": [0]}
+            }
+          ]
+        }
+      ],
+      "awas": "lam di depan {isim|isim} bisa berarti bagi, bisa juga menguatkan. لَفِى artinya benar-benar di dalam, jadi penguat."
+    },
+    "dalam": {
+      "judul": "Huruf lain",
+      "isi": "Lihat kata sesudahnya dan i'rabnya.",
+      "baris": [
+        {"teks": "Lam: bagi", "ket": "Huruf jar. Bagi Allah", "kata": {"lokasi": "1:2:2", "teks": "لِلَّهِ"}},
+        {
+          "teks": "Lam: sungguh",
+          "ket": "Penguat, tidak mengubah i'rab",
+          "kata": {"lokasi": "103:2:3", "teks": "لَفِى", "bagian": ["لَ", "فِى"], "tandai": [0]}
+        },
+        {"teks": "Min tambahan", "ket": "Tidak ada satu pun. Tetap fa'il", "kata": {"lokasi": "5:19:16-17", "teks": "مِنۢ بَشِيرٍ"}},
+        {
+          "teks": "Ba' tambahan",
+          "ket": "Menguatkan “bukankah”",
+          "kata": {"lokasi": "95:8:3", "teks": "بِأَحْكَمِ", "bagian": ["بِ", "أَحْكَمِ"], "tandai": [0]}
+        }
+      ],
+      "rujukan": "dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Kata “bisa” di bahasa Indonesia punya dua arti: dapat, dan racun ular. Kamu tidak pernah bingung, karena kata di sekitarnya memberi tahu. Huruf seperti wawu dan lam juga begitu."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Dari mana tahu arti lam?",
+        "isi": [
+          "Lam cuma satu huruf dan selalu menempel di depan kata. Artinya ditentukan oleh bunyi lamnya dan kata sesudahnya.",
+          "Kalau sesudahnya {isim|isim} yang {jar|jar}, artinya untuk atau milik. Kalau {mudhari|mudhari'} yang datang sesudahnya, lihat akhirnya: berakhir a berarti supaya, berakhir mati berarti hendaklah."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Cirinya satu per satu",
+        "isi": [
+          "Kalau bunyinya la- dan isimnya tetap {rafa|rafa'}, gunanya menguatkan. Di depan kata ganti, lam yang berarti “untuk” juga bisa dibaca la-, seperti لَّهُۥ."
+        ],
+        "baris": [
+          {
+            "teks": "Dibaca li-",
+            "ket": "Untuk, supaya, atau hendaklah",
+            "kata": [{"bentuk": "لِـ"}]
+          },
+          {
+            "teks": "Dibaca la- di depan isim rafa'",
+            "ket": "Sungguh",
+            "kata": [{"bentuk": "لَـ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Macam-macam lam",
+        "isi": "Baris kedua dan ketiga hampir sama. Lihat huruf terakhirnya saja.",
+        "grup": [
+          {
+            "nama": "Dibaca li-",
+            "baris": [
+              {"nama": "Untuk, milik", "arti": "untuk Zaid", "kata": {"bentuk": "لِزَيْدٍ"}, "baca": "li-zaidin"},
+              {"nama": "Supaya", "arti": "supaya dia menulis", "kata": {"bentuk": "لِيَكْتُبَ"}, "baca": "li-yaktuba"},
+              {"nama": "Hendaklah", "arti": "hendaklah dia menulis", "kata": {"bentuk": "لِيَكْتُبْ"}, "baca": "li-yaktub"}
+            ]
+          },
+          {
+            "nama": "Dibaca la-",
+            "baris": [{"nama": "Sungguh", "arti": "sungguh, Zaid itu mulia", "kata": {"bentuk": "لَزَيْدٌ كَرِيمٌ"}, "baca": "la-zaidun kariimun"}]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Menebak arti wawu",
+        "isi": "Lihat kata sesudahnya, lalu cocokkan artinya.",
+        "baris": [
+          {
+            "teks": "Di awal kalimat, dan isim sesudahnya jar?",
+            "ket": "Coba arti “demi”",
+            "kata": [{"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ"}]
+          },
+          {
+            "teks": "Kata sesudahnya ikut i'rab kata sebelumnya?",
+            "ket": "Artinya “dan”",
+            "kata": [{"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ"}]
+          },
+          {
+            "teks": "Sesudahnya kalimat tentang keadaan?",
+            "ket": "Coba arti “sedangkan”",
+            "kata": [{"lokasi": "4:43:7-8", "teks": "وَأَنتُمْ سُكَـٰرَىٰ"}]
+          },
+          {"teks": "Sesudahnya kalimat yang benar-benar baru?", "ket": "Wawu pembuka. Sering tetap ditulis “dan” di terjemahan"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: at-Tin ayat 8",
+        "isi": "Cari ba' yang artinya bukan “dengan”.",
+        "ayat": {"lokasi": "95:8:1-4", "teks": "أَلَيْسَ ٱللَّهُ بِأَحْكَمِ ٱلْحَـٰكِمِينَ"},
+        "baris": [
+          {"arti": "bukankah", "baca": "a-laisa", "kata": {"lokasi": "95:8:1", "teks": "أَلَيْسَ"}},
+          {"arti": "Allah. Yang dibicarakan, rafa'", "baca": "allaahu", "kata": {"lokasi": "95:8:2", "teks": "ٱللَّهُ"}},
+          {
+            "arti": "yang paling adil. Ba'-nya menguatkan",
+            "baca": "bi-ahkami",
+            "kata": {"lokasi": "95:8:3", "teks": "بِأَحْكَمِ", "bagian": ["بِ", "أَحْكَمِ"], "tandai": [0]}
+          },
+          {"arti": "para hakim. Mudhaf ilaih", "baca": "al-haakimiina", "kata": {"lokasi": "95:8:4", "teks": "ٱلْحَـٰكِمِينَ"}}
+        ],
+        "penutup": "Ba' ini disebut tambahan menurut {irab|i'rab}. Hurufnya tetap bagian dari ayat, dan gunanya menguatkan."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "لِـ di depan {isim|isim} selalu berarti milik",
+            "benar": "Bisa juga berarti untuk atau karena. Cocokkan dengan kalimatnya."
+          },
+          {
+            "salah": "Huruf tambahan boleh dihapus dari ayat",
+            "benar": "Tidak. “Tambahan” cuma istilah {irab|i'rab}. Hurufnya bagian dari ayat, dan ada maknanya, yaitu menguatkan."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari wawu yang berarti demi",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu wawu yang berarti demi.",
+          "ajak": "Biasanya ada di awal surah.",
+          "ubin": [
+            {"kata": {"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ"}},
+            {"kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ"}},
+            {"kata": {"lokasi": "95:1:1", "teks": "وَٱلتِّينِ"}},
+            {"kata": {"lokasi": "4:43:7-8", "teks": "وَأَنتُمْ سُكَـٰرَىٰ"}},
+            {"kata": {"lokasi": "93:1:1", "teks": "وَٱلضُّحَىٰ"}},
+            {"kata": {"lokasi": "22:5:27", "teks": "وَنُقِرُّ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang berarti demi.",
+          "nama": "Wawu sumpah",
+          "isi": "Benar. Ada di awal kalimat, dan kata sesudahnya jar."
+        },
+        {
+          "minta": "Mana lam yang cuma menguatkan?",
+          "ajak": "Sesudah lam ini ada huruf jar.",
+          "ubin": [
+            {"kata": {"lokasi": "1:2:2", "teks": "لِلَّهِ"}, "teks": "bagi Allah"},
+            {"kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ"}, "teks": "untuk Tuhanmu"},
+            {"kata": {"lokasi": "103:2:3", "teks": "لَفِى"}, "teks": "benar-benar di dalam"}
+          ],
+          "benar": [2],
+          "salah": "Belum. Cari lam yang tidak mengubah i'rab.",
+          "nama": "Lam penguat",
+          "kata": {"lokasi": "103:2:3", "teks": "لَفِى"},
+          "isi": "Benar. Sesudahnya ada huruf jar “di dalam”. Lam ini tidak mengubah i'rab."
+        },
+        {
+          "minta": "Supaya dia menulis. Lam di sini artinya apa?",
+          "ajak": "Lam ini menashabkan.",
+          "ubin": [
+            {"teks": "supaya"},
+            {"teks": "milik"},
+            {"teks": "sungguh"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Mudhari'nya berakhir a.",
+          "nama": "Supaya",
+          "kata": {"bentuk": "لِيَكْتُبَ"},
+          "isi": "Benar. Mudhari' sesudahnya berakhir a, jadi nashab."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Wawu: dan atau demi?",
+      "isi": "Kalau di awal kalimat dan {isim|isim} sesudahnya {jar|jar}, coba arti demi. Kalau ikut {irab|i'rab} kata sebelumnya, artinya dan.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "demi langit", "kata": {"lokasi": "86:1:1", "teks": "وَٱلسَّمَآءِ", "bagian": ["وَ", "ٱلسَّمَآءِ"], "tandai": [0]}},
+          {"label": "dan kemenangan", "kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ", "bagian": ["وَ", "ٱلْفَتْحُ"], "tandai": [0]}}
+        ]
+      }
+    },
+    {
+      "judul": "Wawu: sedangkan",
+      "isi": "Kalau sesudahnya kalimat tentang keadaan, artinya sedangkan. Kalimat itu menjadi hal.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "4:43:7", "teks": "وَأَنتُمْ", "bagian": ["وَ", "أَنتُمْ"], "tandai": [0]}}
+    },
+    {
+      "judul": "Lam: bagi atau sungguh?",
+      "isi": "Yang dibaca li- dan menjarkan berarti bagi. Yang dibaca la- dan isimnya tetap {rafa|rafa'} berarti sungguh.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "untuk Tuhanmu", "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِ", "رَبِّكَ"], "tandai": [0]}},
+          {
+            "label": "benar-benar keras",
+            "kata": {"lokasi": "85:12:4", "teks": "لَشَدِيدٌ", "bagian": ["لَ", "شَدِيدٌ"], "tandai": [0], "dari": ["syadid"]}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana wawu sumpah?",
+    "syarat": "huruf=sumpah",
+    "benar": "{kunci} memakai wawu sumpah.",
+    "salah": "Bukan {pilihan}.",
+    "lulus": "Kamu bisa menentukan arti huruf dari kata sesudahnya. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ", "alasan": "Dan kemenangan. Ikut kata sebelumnya, rafa'."},
+          {"lokasi": "4:43:7", "teks": "وَأَنتُمْ", "alasan": "Sedangkan kalian. Awal kalimat keadaan."},
+          {"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ"},
+          {"lokasi": "108:2:3", "teks": "وَٱنْحَرْ", "alasan": "Dan berkurbanlah. Sesudahnya fi'il."}
+        ],
+        "jawab": 2,
+        "alasan": "Demi masa. Di awal surah, dan isimnya jar."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "86:1:1", "teks": "وَٱلسَّمَآءِ"},
+          {"lokasi": "55:7:1", "teks": "وَٱلسَّمَآءَ", "alasan": "Dan langit. Isimnya nashab, bukan jar."},
+          {"lokasi": "97:4:3", "teks": "وَٱلرُّوحُ", "alasan": "Dan Ruh. Ikut kata sebelumnya, rafa'."},
+          {"lokasi": "103:3:4", "teks": "وَعَمِلُوا۟", "alasan": "Dan mengerjakan. Sesudahnya fi'il."}
+        ],
+        "jawab": 0,
+        "alasan": "Demi langit. Di awal surah, dan isimnya jar."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "95:1:2", "teks": "وَٱلزَّيْتُونِ", "alasan": "Dan zaitun. Ikut kata tin di depannya."},
+          {"lokasi": "1:5:3", "teks": "وَإِيَّاكَ", "alasan": "Dan kepada-Mu. Menyambung kalimat."},
+          {"lokasi": "93:7:1", "teks": "وَوَجَدَكَ", "alasan": "Dan Dia mendapatimu. Sesudahnya fi'il."},
+          {"lokasi": "68:1:2", "teks": "وَٱلْقَلَمِ"}
+        ],
+        "jawab": 3,
+        "alasan": "Demi pena. Isimnya jar, dan tidak ikut kata lain."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "106:2:4", "teks": "وَٱلصَّيْفِ", "alasan": "Dan musim panas. Ikut musim dingin di depannya."},
+          {"lokasi": "74:32:2", "teks": "وَٱلْقَمَرِ"},
+          {"lokasi": "22:5:27", "teks": "وَنُقِرُّ", "alasan": "Dan Kami tetapkan. Memulai kalimat baru."},
+          {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ", "alasan": "Dan kemenangan. Ikut kata sebelumnya, rafa'."}
+        ],
+        "jawab": 1,
+        "alasan": "Demi bulan. Isimnya jar."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "99:3:1", "teks": "وَقَالَ", "alasan": "Dan berkata. Sesudahnya fi'il."},
+          {"lokasi": "97:4:3", "teks": "وَٱلرُّوحُ", "alasan": "Dan Ruh. Ikut kata sebelumnya, rafa'."},
+          {"lokasi": "92:1:1", "teks": "وَٱلَّيْلِ"},
+          {"lokasi": "4:43:7", "teks": "وَأَنتُمْ", "alasan": "Sedangkan kalian. Awal kalimat keadaan."}
+        ],
+        "jawab": 2,
+        "alasan": "Demi malam. Di awal surah, dan isimnya jar."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Satu huruf, banyak tugas",
+    "baris": [
+      {"kata": {"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ", "bagian": ["وَ", "ٱلْعَصْرِ"], "tandai": [0]}, "teks": "Demi: isimnya jar"},
+      {
+        "kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ", "bagian": ["وَ", "ٱلْفَتْحُ"], "tandai": [0]},
+        "teks": "Dan: ikut i'rab temannya"
+      },
+      {"kata": {"lokasi": "4:43:7", "teks": "وَأَنتُمْ", "bagian": ["وَ", "أَنتُمْ"], "tandai": [0]}, "teks": "Sedangkan: kalimat keadaan"},
+      {
+        "kata": {"lokasi": "85:12:4", "teks": "لَشَدِيدٌ", "bagian": ["لَ", "شَدِيدٌ"], "tandai": [0], "dari": ["syadid"]},
+        "teks": "Lam penguat: sungguh"
+      }
+    ],
+    "isi": "Jangan menghafal satu arti untuk satu huruf. Lihat kata sesudahnya dan i'rabnya, baru tentukan artinya."
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru isim yang dipakai bersumpah",
+      "syarat": ["isim=sumpah"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "74:32", "kata": ["كَلَّا", "وَٱلْقَمَرِ"]}],
+          "petunjuk": "Ketuk isimnya. Ada satu.",
+          "jawab": ["74:32:2"],
+          "umpan": {"74:32:1": "Artinya sekali-kali tidak. Itu huruf.", "74:32:2": "Benar, artinya demi bulan."},
+          "alasan": "Wawunya menjarkan, dan artinya demi.",
+          "arti": {"ayat": "74:32", "teks": "Sekali-kali tidak, demi bulan,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "95:1", "kata": ["وَٱلتِّينِ", "وَٱلزَّيْتُونِ"]}],
+          "petunjuk": "Ketuk yang wawunya berarti demi. Ada satu.",
+          "jawab": ["95:1:1"],
+          "umpan": {"95:1:1": "Benar, artinya demi tin.", "95:1:2": "Artinya dan zaitun. Wawunya penyambung, jadi ma'thuf."},
+          "alasan": "Yang pertama bersumpah, yang kedua menyambung.",
+          "arti": {"ayat": "95:1", "teks": "Demi (buah) tin dan (buah) zaitun,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "53:1", "kata": ["وَٱلنَّجْمِ", "إِذَا", "هَوَىٰ"]}],
+          "petunjuk": "Ketuk isimnya. Ada satu.",
+          "jawab": ["53:1:1"],
+          "umpan": {
+            "53:1:1": "Benar, artinya demi bintang.",
+            "53:1:2": "Artinya apabila. Itu zharaf yang mabni.",
+            "53:1:3": "Artinya terbenam. Itu fi'il."
+          },
+          "alasan": "Di awal surah, dan isimnya jar.",
+          "arti": {"ayat": "53:1", "teks": "Demi bintang ketika terbenam,"}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru isim yang dikuatkan lam",
+      "syarat": ["isim=penguat"],
+      "soal": [
+        {
+          "id": "penguat-1",
+          "ayat": [{"lokasi": "100:6", "kata": ["إِنَّ", "ٱلْإِنسَـٰنَ", "لِرَبِّهِۦ", "لَكَنُودٌ"]}],
+          "petunjuk": "Ketuk isim yang dikuatkan lam. Ada satu.",
+          "jawab": ["100:6:4"],
+          "umpan": {
+            "100:6:1": "Artinya sungguh. Itu huruf.",
+            "100:6:2": "Artinya manusia. Itu isim inna.",
+            "100:6:3": "Artinya kepada Tuhannya. Lamnya huruf jar.",
+            "100:6:4": "Benar, artinya benar-benar sangat ingkar."
+          },
+          "alasan": "Lam yang menguatkan tidak mengubah i'rab khabarnya.",
+          "arti": {"ayat": "100:6", "teks": "sesungguhnya manusia itu sangat ingkar tidak berterima kasih kepada Tuhan-nya,"}
+        },
+        {
+          "id": "penguat-2",
+          "ayat": [{"lokasi": "85:12", "kata": ["إِنَّ", "بَطْشَ", "رَبِّكَ", "لَشَدِيدٌ"]}],
+          "petunjuk": "Ketuk isim yang dikuatkan lam. Ada satu.",
+          "jawab": ["85:12:4"],
+          "umpan": {
+            "85:12:1": "Artinya sungguh. Itu huruf.",
+            "85:12:2": "Artinya azab. Itu isim inna.",
+            "85:12:3": "Artinya Tuhanmu. Itu mudhaf ilaih.",
+            "85:12:4": "Benar, artinya benar-benar keras."
+          },
+          "alasan": "Khabarnya tetap rafa', walaupun ada lam di depannya.",
+          "arti": {"ayat": "85:12", "teks": "Sesungguhnya azab Tuhan-mu benar-benar keras."}
+        },
+        {
+          "id": "penguat-3",
+          "ayat": [{"lokasi": "86:8", "kata": ["إِنَّهُۥ", "عَلَىٰ", "رَجْعِهِۦ", "لَقَادِرٌ"]}],
+          "petunjuk": "Ketuk isim yang dikuatkan lam. Ada satu.",
+          "jawab": ["86:8:4"],
+          "umpan": {
+            "86:8:1": "Artinya sungguh, Dia. Itu huruf dan kata ganti.",
+            "86:8:2": "Artinya atas. Itu huruf jar.",
+            "86:8:3": "Artinya mengembalikannya. Itu isim majrur.",
+            "86:8:4": "Benar, artinya benar-benar kuasa."
+          },
+          "alasan": "Inna dan lam sama-sama menguatkan kalimat ini.",
+          "arti": {"ayat": "86:8", "teks": "Sesungguhnya Allah benar-benar kuasa untuk mengembalikannya (hidup sesudah mati)."}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["qamar", "thur", "kanud", "syadid", "qadir"],
+          "kata": ["syadid", "qamar", "qadir", "thur", "kanud"],
+          "ingat": {
+            "qamar": "Ada di al-Muddatstsir ayat 32.",
+            "thur": "Ada di at-Tin ayat 2.",
+            "kanud": "Ada di al-'Adiyat ayat 6.",
+            "syadid": "Seakar dengan asyaddu, lebih berat.",
+            "qadir": "Seakar dengan kata kodrat."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "74:32", "kata": ["كَلَّا", "وَٱلْقَمَرِ"]},
+        {"lokasi": "95:2", "kata": ["وَطُورِ", "سِينِينَ"]},
+        {"lokasi": "100:6", "kata": ["إِنَّ", "ٱلْإِنسَـٰنَ", "لِرَبِّهِۦ", "لَكَنُودٌ"]},
+        {"lokasi": "85:12", "kata": ["إِنَّ", "بَطْشَ", "رَبِّكَ", "لَشَدِيدٌ"]},
+        {"lokasi": "82:10", "kata": ["وَإِنَّ", "عَلَيْكُمْ", "لَحَـٰفِظِينَ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "74:32:2",
+          "pilihan": ["syams", "qamar", "nar", "kawkab"],
+          "jawab": 1,
+          "alasan": "Wawu di depannya berarti demi."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "95:2:1",
+          "pilihan": ["thur", "balad", "jibal", "masjid"],
+          "jawab": 0,
+          "alasan": "Wawunya menyambung ke sumpah di ayat sebelumnya."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "100:6:4",
+          "pilihan": ["ajul", "karim", "kanud", "sahun"],
+          "jawab": 2,
+          "alasan": "Lam di depannya menguatkan."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "85:12:4",
+          "pilihan": ["kanud", "syadid", "majid", "qadir"],
+          "jawab": 1,
+          "alasan": "Lam di depannya menguatkan."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "82:10:3",
+          "pilihan": ["sajidin", "muttaqin", "abrar", "hafizhin"],
+          "jawab": 3,
+          "alasan": "Lam di depannya menguatkan."
+        }
+      ]
+    }
+  ]
+}

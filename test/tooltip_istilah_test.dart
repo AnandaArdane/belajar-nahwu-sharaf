@@ -225,8 +225,9 @@ void main() {
   });
 
   test('istilah tanpa ringkasan ditolak', () {
+    final kosong = materiUji(tanpaRingkasan: 'badal');
     for (final id in ['badal', 'tidakada']) {
-      expect(() => materi.istilah(id, pelajaran: '2.3'), throwsFormatException);
+      expect(() => kosong.istilah(id, pelajaran: '2.3'), throwsFormatException);
     }
   });
 }
