@@ -73,6 +73,10 @@ Arti yang diganti atau dirujuk ke ayat lain, karena terjemahan ayat contohnya be
 
 `tahap-8.json` berisi kata di pelajaran 8.1 sampai 8.14 yang belum ada di tahap sebelumnya. Tiga kata al-'Adiyat ditanyakan dulu di latihan 8.4 dan 8.11, lalu ditebak lagi dari akar dan wazannya di penutup. أَرْسَلَ di Tahap 5 mendapat arti kedua, “mengutus”, dari 9:33.
 
+## Kata Tahap 9
+
+`tahap-9.json` berisi kata di pelajaran 9.1 sampai 9.7 yang belum ada di tahap sebelumnya. Kata adh-Dhuha sudah ditanyakan di 9.1, 9.4, dan 9.5, lalu muncul lagi di penutup.
+
 ## Memeriksa
 
 ```

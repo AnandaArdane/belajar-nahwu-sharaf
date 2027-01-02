@@ -1,0 +1,446 @@
+{
+  "format": 1,
+  "id": "9.5",
+  "judul": "Lafif dan mahmuz",
+  "gambaran": "Lafif punya dua huruf 'illat, jadi amrnya bisa tersisa satu huruf. Mahmuz punya hamzah, yang kadang hilang di amr.",
+  "poin": ["Akar dengan dua huruf 'illat", "Perintah yang cuma satu huruf", "Hamzah yang hilang di amr"],
+  "warna": "fiil",
+  "kata": {"lokasi": "2:201:12", "teks": "وَقِنَا", "bagian": ["وَ", "قِ", "نَا"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Lafif",
+          "kata": {"lokasi": "2:201:12", "teks": "وَقِنَا", "bagian": ["وَ", "قِ", "نَا"], "tandai": [1]},
+          "arti": "Fi'il yang akarnya punya dua huruf 'illat.",
+          "isi": "Artinya dan peliharalah kami. Akarnya و ق ي, dan cuma ق yang tersisa."
+        },
+        {
+          "nama": "Mahmuz",
+          "kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ", "bagian": ["ٱقْرَ", "أْ"], "tandai": [1]},
+          "arti": "Fi'il yang salah satu huruf akarnya hamzah.",
+          "isi": "Artinya bacalah. Akarnya ق ر أ."
+        }
+      ],
+      "catatan": "Karena di {lafif|lafif}, satu kata perintah bisa tersisa satu huruf saja."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Lafif",
+          "baris": [
+            {
+              "teks": "Huruf 'illatnya mengapit",
+              "ket": "Minta dipenuhi. Akarnya و ف ي",
+              "kata": {"lokasi": "83:2:6", "teks": "يَسْتَوْفُونَ", "bagian": ["يَسْتَوْ", "فُ", "ونَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Huruf 'illatnya berdampingan",
+              "ket": "Kami gulung. Akarnya ط و ي",
+              "kata": {"lokasi": "21:104:2", "teks": "نَطْوِى", "bagian": ["نَطْ", "وِى"], "tandai": [1]}
+            }
+          ]
+        },
+        {
+          "judul": "Mahmuz",
+          "baris": [
+            {
+              "teks": "Biasanya hamzahnya tetap",
+              "ket": "Bacalah",
+              "kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ", "bagian": ["ٱقْرَ", "أْ"], "tandai": [1]}
+            },
+            {
+              "teks": "Di beberapa amr hilang",
+              "ket": "Makanlah. Akarnya أ ك ل",
+              "kata": {"lokasi": "2:57:8", "teks": "كُلُوا۟", "bagian": ["كُلُ", "وا۟"], "tandai": [0]}
+            }
+          ]
+        }
+      ],
+      "awas": "وَقِنَا terdiri dari tiga kata: dan, peliharalah, dan kami. Fi'ilnya cuma satu huruf."
+    },
+    "dalam": {
+      "judul": "Kenapa tersisa satu huruf?",
+      "isi": "Gabungan dua pelajaran sebelumnya. Wawu di depan hilang seperti {mitsal|mitsal}, dan ya' di akhir hilang seperti {naqish|naqish}.",
+      "baris": [
+        {
+          "teks": "Wawu depan hilang",
+          "ket": "Beranak. Akarnya و ل د",
+          "kata": {"lokasi": "112:3:2", "teks": "يَلِدْ", "bagian": ["يَ", "لِدْ"], "tandai": [1]}
+        },
+        {
+          "teks": "Ya' akhir hilang",
+          "ket": "Tunjukilah kami. Akarnya ه د ي",
+          "kata": {"lokasi": "1:6:1", "teks": "ٱهْدِنَا", "bagian": ["ٱ", "هْدِ", "نَا"], "tandai": [1]}
+        },
+        {
+          "teks": "Dua-duanya hilang",
+          "ket": "Dan peliharalah kami. Akarnya و ق ي",
+          "kata": {"lokasi": "2:201:12", "teks": "وَقِنَا", "bagian": ["وَ", "قِ", "نَا"], "tandai": [1]}
+        },
+        {
+          "teks": "Hamzah bisa kembali",
+          "ket": "Sesudah wawu: dan suruhlah",
+          "kata": {"lokasi": "7:199:3", "teks": "وَأْمُرْ", "bagian": ["وَ", "أْ", "مُرْ"], "tandai": [1]}
+        }
+      ],
+      "rujukan": "Syadza al-'Arf, bab shahih dan mu'tal. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "{lafif|Lafif} artinya terlilit atau berkumpul. Dua huruf lemah berkumpul dalam satu akar. Karena dua-duanya bisa hilang, katanya bisa menjadi sangat pendek.",
+          "Jangan kaget kalau ada perintah yang cuma satu huruf."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kenapa sebagian perintah jadi pendek?",
+        "isi": [
+          "{mahmuz|Mahmuz} adalah {fiil|fi'il} yang akarnya punya hamzah. Di {amr|amr}, hamzah di depan bisa membuat kata terasa berat.",
+          "Tiga {fiil|fi'il} yang sangat sering dipakai memilih jalan singkat: hamzahnya dibuang. Yang tersisa dua huruf. Ketiganya berarti ambil, makan, dan suruh.",
+          "Kalau hamzahnya di akhir, tidak ada yang dibuang. Amrnya dibuat seperti {fiil|fi'il} biasa."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Perintah dari fi'il mahmuz",
+        "isi": "Di tiga baris pertama hamzahnya di depan, jadi hilang. Di baris terakhir hamzahnya di belakang, jadi tetap ada.",
+        "grup": [
+          {
+            "baris": [
+              {"nama": "Dari أَخَذَ", "arti": "ambillah", "kata": {"lokasi": "9:103:1", "teks": "خُذْ"}, "baca": "khudz"},
+              {"nama": "Dari أَكَلَ", "arti": "makanlah", "kata": {"bentuk": "كُلْ"}, "baca": "kul"},
+              {"nama": "Dari أَمَرَ", "arti": "suruhlah", "kata": {"bentuk": "مُرْ"}, "baca": "mur"},
+              {"nama": "Dari قَرَأَ", "arti": "bacalah", "kata": {"bentuk": "اِقْرَأْ"}, "baca": "iqra'"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Dari waqaa ke qi",
+        "isi": "Waqaa artinya memelihara atau melindungi.",
+        "baris": [
+          {
+            "teks": "Madhi",
+            "ket": "Akarnya masih lengkap",
+            "kata": [{"bentuk": "وَقَىٰ"}]
+          },
+          {
+            "teks": "Mudhari'",
+            "ket": "Wawu di depan hilang, seperti mitsal: yaqii",
+            "kata": [{"bentuk": "يَقِي"}]
+          },
+          {
+            "teks": "Perintah, buang ya-",
+            "ket": "Tersisa qii",
+            "kata": [{"bentuk": "قِي"}]
+          },
+          {
+            "teks": "Buang ya' di akhir",
+            "ket": "Seperti naqish. Tersisa qi",
+            "kata": [{"bentuk": "قِ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: doa di al-Baqarah ayat 201",
+        "isi": "Kata pertamanya berisi tiga kata. Lepaskan satu per satu.",
+        "ayat": {"lokasi": "2:201:12-14", "teks": "وَقِنَا عَذَابَ ٱلنَّارِ"},
+        "baris": [
+          {
+            "arti": "dan peliharalah kami: wa, qi, naa",
+            "baca": "wa-qinaa",
+            "kata": {"lokasi": "2:201:12", "teks": "وَقِنَا", "bagian": ["وَ", "قِ", "نَا"], "tandai": [1]}
+          },
+          {"arti": "siksa", "baca": "'adzaaba", "kata": {"lokasi": "2:201:13", "teks": "عَذَابَ"}},
+          {"arti": "neraka", "baca": "an-naar", "kata": {"lokasi": "2:201:14", "teks": "ٱلنَّارِ"}}
+        ],
+        "penutup": "Fi'ilnya cuma satu huruf, قِ. Dua huruf akar lainnya dibuang."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Kul (makanlah) sama dengan kull (semua)",
+            "benar": "Berbeda. Yang berarti semua punya {tasydid|tasydid}: كُلّ. Yang berarti makanlah tidak: كُلْ."
+          },
+          {
+            "salah": "Hamzah termasuk {hurufillat|huruf 'illat}",
+            "benar": "Hamzah bukan {hurufillat|huruf 'illat}, jadi {mahmuz|mahmuz} bisa termasuk {shahih|shahih}. Cuma penulisannya yang sering berubah."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari dua huruf 'illatnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu fi'il lafif.",
+          "ajak": "Sebut akarnya satu per satu.",
+          "ubin": [
+            {"kata": {"lokasi": "2:201:12", "teks": "وَقِنَا"}, "teks": "dan peliharalah kami"},
+            {"kata": {"lokasi": "1:6:1", "teks": "ٱهْدِنَا"}, "teks": "tunjukilah kami"},
+            {"kata": {"lokasi": "21:104:2", "teks": "نَطْوِى"}, "teks": "Kami melipat"},
+            {"kata": {"lokasi": "7:199:1", "teks": "خُذِ"}, "teks": "ambillah"},
+            {"kata": {"lokasi": "83:2:6", "teks": "يَسْتَوْفُونَ"}, "teks": "mereka minta dipenuhi"},
+            {"kata": {"lokasi": "93:7:1", "teks": "وَوَجَدَكَ"}, "teks": "mendapatimu"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Hitung huruf 'illat di akarnya. Harus dua.",
+          "nama": "Lafif",
+          "isi": "Benar. Akarnya punya dua huruf 'illat."
+        },
+        {
+          "minta": "Apa akar خُذِ, ambillah?",
+          "ajak": "Ingat madhinya, akhadza.",
+          "ubin": [
+            {"teks": "أ خ ذ"},
+            {"teks": "خ ذ ذ"},
+            {"teks": "و خ ذ"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Yang hilang hamzah di depannya.",
+          "nama": "Akarnya أ خ ذ",
+          "kata": {"lokasi": "7:199:1", "teks": "خُذِ"},
+          "isi": "Benar. Hamzahnya dibuang di bentuk perintah."
+        },
+        {
+          "minta": "كُلْ artinya makanlah. Apa akarnya?",
+          "ajak": "Huruf apa yang dibuang di depan?",
+          "ubin": [
+            {"teks": "ك ل ل"},
+            {"teks": "أ ك ل"},
+            {"teks": "ك و ل"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Madhinya akala.",
+          "nama": "Akarnya أ ك ل",
+          "kata": {"lokasi": "5:3:17", "teks": "أَكَلَ"},
+          "isi": "Benar. Hamzahnya hilang di bentuk perintah."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Dua huruf 'illat",
+      "isi": "Kalau mengapit huruf lain, dua-duanya bisa hilang. Kalau berdampingan, biasanya cuma yang terakhir yang berubah.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "mengapit, و ق ي",
+            "kata": {"lokasi": "2:201:12", "teks": "وَقِنَا", "bagian": ["وَ", "قِ", "نَا"], "tandai": [1], "dari": ["qina"]}
+          },
+          {
+            "label": "berdampingan, س و ي",
+            "kata": {"lokasi": "87:2:3", "teks": "فَسَوَّىٰ", "bagian": ["فَسَ", "وَّىٰ"], "tandai": [1], "dari": ["sawwa"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Perintah satu huruf",
+      "isi": "{mudhari|Mudhari}'nya yaqii. Buang ya' di depan, lalu buang ya' di akhir. Yang tersisa cuma qi: peliharalah.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "2:201:12", "teks": "وَقِنَا", "bagian": ["وَ", "قِ", "نَا"], "tandai": [1], "dari": ["qina"]}}
+    },
+    {
+      "judul": "Hamzah yang dibuang",
+      "isi": "Tiga {amr|amr} yang sering dipakai kehilangan hamzahnya: ambil, makan, dan suruh. Kalau hamzahnya di akhir, ia tetap ada.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "makanlah, أ ك ل", "kata": {"lokasi": "2:57:8", "teks": "كُلُوا۟", "bagian": ["كُلُ", "وا۟"], "tandai": [0]}},
+          {
+            "label": "peganglah dia, أ خ ذ",
+            "kata": {"lokasi": "69:30:1", "teks": "خُذُوهُ", "bagian": ["خُذُ", "وهُ"], "tandai": [0], "dari": ["khudzuh"]}
+          },
+          {"label": "bacalah, ق ر أ", "kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ", "bagian": ["ٱقْرَ", "أْ"], "tandai": [1]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana lafif?",
+    "syarat": "fiil=lafif",
+    "benar": "{kunci} lafif.",
+    "salah": "{pilihan} bukan lafif.",
+    "lulus": "Kamu bisa menemukan dua huruf 'illat. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "1:6:1", "teks": "ٱهْدِنَا", "alasan": "Akarnya ه د ي, naqish."},
+          {"lokasi": "19:5:9", "teks": "فَهَبْ", "alasan": "Akarnya و ه ب, mitsal."},
+          {"lokasi": "2:201:12", "teks": "وَقِنَا"},
+          {"lokasi": "112:1:1", "teks": "قُلْ", "alasan": "Akarnya ق و ل, ajwaf."}
+        ],
+        "jawab": 2,
+        "alasan": "Akarnya و ق ي. Yang tersisa cuma ق."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "21:104:2", "teks": "نَطْوِى"},
+          {"lokasi": "96:18:1", "teks": "سَنَدْعُ", "alasan": "Akarnya د ع و, naqish."},
+          {"lokasi": "91:15:2", "teks": "يَخَافُ", "alasan": "Akarnya خ و ف, ajwaf."},
+          {"lokasi": "109:2:2", "teks": "أَعْبُدُ", "alasan": "Akarnya ع ب د, shahih."}
+        ],
+        "jawab": 0,
+        "alasan": "Akarnya ط و ي."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "93:7:3", "teks": "فَهَدَىٰ", "alasan": "Akarnya ه د ي, naqish."},
+          {"lokasi": "55:2:1", "teks": "عَلَّمَ", "alasan": "Akarnya ع ل م, shahih."},
+          {"lokasi": "110:1:2", "teks": "جَآءَ", "alasan": "Akarnya ج ي أ. Cuma satu huruf 'illat."},
+          {"lokasi": "87:2:3", "teks": "فَسَوَّىٰ"}
+        ],
+        "jawab": 3,
+        "alasan": "Akarnya س و ي."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ", "alasan": "Akarnya د خ ل, shahih."},
+          {"lokasi": "83:2:6", "teks": "يَسْتَوْفُونَ"},
+          {"lokasi": "77:7:2", "teks": "تُوعَدُونَ", "alasan": "Akarnya و ع د, mitsal."},
+          {"lokasi": "53:60:3", "teks": "تَبْكُونَ", "alasan": "Akarnya ب ك ي, naqish."}
+        ],
+        "jawab": 1,
+        "alasan": "Akarnya و ف ي."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "80:1:2", "teks": "وَتَوَلَّىٰٓ"},
+          {"lokasi": "92:8:4", "teks": "وَٱسْتَغْنَىٰ", "alasan": "Akarnya غ ن ي, naqish."},
+          {"lokasi": "96:13:3", "teks": "كَذَّبَ", "alasan": "Akarnya ك ذ ب, shahih."},
+          {"lokasi": "96:7:2", "teks": "رَّءَاهُ", "alasan": "Akarnya ر أ ي, naqish dan mahmuz."}
+        ],
+        "jawab": 0,
+        "alasan": "Akarnya و ل ي, artinya berpaling."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Lafif dan mahmuz",
+    "baris": [
+      {
+        "kata": {"lokasi": "2:201:12", "teks": "وَقِنَا", "bagian": ["وَ", "قِ", "نَا"], "tandai": [1], "dari": ["qina"]},
+        "teks": "Lafif mengapit: bisa tersisa satu huruf"
+      },
+      {"kata": {"lokasi": "21:104:2", "teks": "نَطْوِى", "bagian": ["نَطْ", "وِى"], "tandai": [1]}, "teks": "Lafif berdampingan"},
+      {
+        "kata": {"lokasi": "2:57:8", "teks": "كُلُوا۟", "bagian": ["كُلُ", "وا۟"], "tandai": [0]},
+        "teks": "Mahmuz: hamzah depan hilang di amr"
+      },
+      {"kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ", "bagian": ["ٱقْرَ", "أْ"], "tandai": [1]}, "teks": "Mahmuz: hamzah akhir tetap ada"}
+    ],
+    "isi": "Kalau kata perintah sangat pendek, curigai huruf akar yang hilang: wawu di depan, ya' di akhir, atau hamzah.",
+    "selain": {
+      "kata": {"lokasi": "7:199:3", "teks": "وَأْمُرْ", "bagian": ["وَ", "أْ", "مُرْ"], "tandai": [1]},
+      "teks": "Dan suruhlah. Hamzahnya kembali."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua lafif",
+      "syarat": ["fiil=lafif"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "87:2", "kata": ["ٱلَّذِى", "خَلَقَ", "فَسَوَّىٰ"]}],
+          "petunjuk": "Ketuk lafifnya. Ada satu.",
+          "jawab": ["87:2:3"],
+          "umpan": {"87:2:1": "Artinya yang. Itu isim.", "87:2:2": "Artinya menciptakan. Akarnya خ ل ق, shahih.", "87:2:3": "Benar, akarnya س و ي."},
+          "alasan": "Dua huruf 'illatnya berdampingan.",
+          "arti": {"ayat": "87:2", "teks": "yang menciptakan, dan menyempurnakan (penciptaan-Nya),"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "53:44", "kata": ["وَأَنَّهُۥ", "هُوَ", "أَمَاتَ", "وَأَحْيَا"]}],
+          "petunjuk": "Ketuk lafifnya. Ada satu.",
+          "jawab": ["53:44:4"],
+          "umpan": {
+            "53:44:1": "Artinya dan bahwasanya Dia. Itu huruf dan kata ganti.",
+            "53:44:2": "Artinya Dia. Itu isim.",
+            "53:44:3": "Artinya mematikan. Akarnya م و ت, ajwaf.",
+            "53:44:4": "Benar, artinya dan menghidupkan. Akarnya ح ي ي."
+          },
+          "alasan": "Dua ya' di akarnya berdampingan.",
+          "arti": {"ayat": "53:44", "teks": "dan bahwasanya Dia-lah yang mematikan dan menghidupkan,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "92:5", "kata": ["فَأَمَّا", "مَنْ", "أَعْطَىٰ", "وَٱتَّقَىٰ"]}],
+          "petunjuk": "Ketuk lafifnya. Ada satu.",
+          "jawab": ["92:5:4"],
+          "umpan": {
+            "92:5:1": "Artinya adapun. Itu huruf.",
+            "92:5:2": "Artinya orang yang. Itu isim.",
+            "92:5:3": "Artinya memberikan. Akarnya ع ط و, naqish.",
+            "92:5:4": "Benar, artinya dan bertakwa. Akarnya و ق ي."
+          },
+          "alasan": "Seakar dengan “peliharalah kami”.",
+          "arti": {"ayat": "92:5", "teks": "Adapun orang yang memberikan (hartanya di jalan Allah) dan bertakwa,"}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["awa", "sawwa", "ahya", "qina", "awha"],
+          "kata": ["qina", "awha", "sawwa", "awa", "ahya"],
+          "ingat": {
+            "awa": "Akarnya أ و ي. Ada di adh-Dhuha.",
+            "sawwa": "Huruf tengahnya dobel, wazan فَعَّلَ.",
+            "ahya": "Seakar dengan hayat.",
+            "qina": "Seakar dengan takwa.",
+            "awha": "Seakar dengan wahyu."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "87:2", "kata": ["ٱلَّذِى", "خَلَقَ", "فَسَوَّىٰ"]},
+        {"lokasi": "53:44", "kata": ["وَأَنَّهُۥ", "هُوَ", "أَمَاتَ", "وَأَحْيَا"]},
+        {"lokasi": "2:201:12-14", "kata": ["وَقِنَا", "عَذَابَ", "ٱلنَّارِ"]},
+        {"lokasi": "93:6", "kata": ["أَلَمْ", "يَجِدْكَ", "يَتِيمًا", "فَـَٔاوَىٰ"]},
+        {"lokasi": "99:5", "kata": ["بِأَنَّ", "رَبَّكَ", "أَوْحَىٰ", "لَهَا"]},
+        {"lokasi": "69:30", "kata": ["خُذُوهُ", "فَغُلُّوهُ"]}
+      ],
+      "soal": [
+        {"id": "ayat-1", "nyala": "87:2:3", "pilihan": ["ahya", "khalaqa", "sawwa", "wadhaa"], "jawab": 2, "alasan": "Akarnya س و ي."},
+        {"id": "ayat-2", "nyala": "53:44:4", "pilihan": ["ahya", "sawwa", "awha", "ahlaka"], "jawab": 0, "alasan": "Akarnya ح ي ي."},
+        {"id": "ayat-3", "nyala": "2:201:12", "pilihan": ["ihdi", "qina", "udzkur", "kulu"], "jawab": 1, "alasan": "Fi'ilnya cuma huruf ق."},
+        {"id": "ayat-4", "nyala": "93:6:4", "pilihan": ["aghna", "thagha", "hada", "awa"], "jawab": 3, "alasan": "Akarnya أ و ي."},
+        {"id": "ayat-5", "nyala": "99:5:3", "pilihan": ["awha", "qala", "amara", "jaala"], "jawab": 0, "alasan": "Akarnya و ح ي."},
+        {
+          "id": "ayat-6",
+          "nyala": "69:30:1",
+          "pilihan": ["kulu", "qina", "khudzuh", "dzuqu"],
+          "jawab": 2,
+          "alasan": "Akarnya أ خ ذ. Hamzahnya hilang."
+        }
+      ]
+    }
+  ]
+}

@@ -142,6 +142,20 @@
         {"judul": "Isim tafdhil", "pelajaran": ["8.13"]},
         {"judul": "Isim makan, zaman, dan alat", "pelajaran": ["8.14"]}
       ]
+    },
+    {
+      "nomor": 9,
+      "nama": "Fi'il berhuruf 'illat",
+      "isi": "Menemukan huruf akar yang berubah",
+      "sesi": [
+        {"judul": "Fi'il shahih dan mu'tal", "pelajaran": ["9.1"]},
+        {"judul": "Mitsal", "pelajaran": ["9.2"]},
+        {"judul": "Ajwaf", "pelajaran": ["9.3"]},
+        {"judul": "Naqish", "pelajaran": ["9.4"]},
+        {"judul": "Lafif dan mahmuz", "pelajaran": ["9.5"]},
+        {"judul": "Mudha'af dan idgham", "pelajaran": ["9.6"]},
+        {"judul": "Ibdal pada اِفْتَعَلَ", "pelajaran": ["9.7"]}
+      ]
     }
   ]
 }

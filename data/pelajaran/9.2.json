@@ -1,0 +1,447 @@
+{
+  "format": 1,
+  "id": "9.2",
+  "judul": "Mitsal",
+  "gambaran": "Mitsal diawali wawu, dan wawunya sering hilang di mudhari' dan amr. Yang terlihat tinggal dua huruf akar.",
+  "poin": ["Wawu yang hilang di mudhari'", "Amr yang tinggal dua huruf", "Wawu yang kembali di majhul"],
+  "warna": "fiil",
+  "kata": {"lokasi": "93:7:1", "teks": "وَوَجَدَكَ", "bagian": ["وَ", "وَ", "جَدَكَ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Mitsal",
+          "kata": {"lokasi": "93:7:1", "teks": "وَوَجَدَكَ", "bagian": ["وَ", "وَ", "جَدَكَ"], "tandai": [1]},
+          "arti": "Fi'il yang huruf akar pertamanya و atau ي.",
+          "isi": "Artinya dan Dia mendapatimu. Wawu pertama berarti dan, wawu kedua huruf akar."
+        }
+      ],
+      "catatan": "Karena di {mudhari|mudhari'}, wawunya sering hilang. Kamu cuma melihat dua huruf, padahal akarnya tiga."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Lihat wawunya",
+          "baris": [
+            {
+              "teks": "Madhi: ada",
+              "ket": "Dan Dia mendapatimu",
+              "kata": {"lokasi": "93:7:1", "teks": "وَوَجَدَكَ", "bagian": ["وَ", "وَ", "جَدَكَ"], "tandai": [1]}
+            },
+            {"teks": "Mudhari': hilang", "ket": "Mendapatimu", "kata": {"lokasi": "93:6:2", "teks": "يَجِدْكَ"}},
+            {"teks": "Amr: hilang juga", "ket": "Maka anugerahilah", "kata": {"lokasi": "19:5:9", "teks": "فَهَبْ"}}
+          ]
+        }
+      ],
+      "awas": "di bentuk {majhul|majhul}, wawunya kembali. Bandingkan يَلِدْ dengan يُولَدْ."
+    },
+    "dalam": {
+      "judul": "Kapan wawunya hilang?",
+      "isi": "Kalau huruf tengah {mudhari|mudhari}'nya berbunyi i. Yaw-lidu berat diucapkan, jadi cukup yalidu.",
+      "baris": [
+        {
+          "teks": "Tengahnya i: hilang",
+          "ket": "Beranak",
+          "kata": {"lokasi": "112:3:2", "teks": "يَلِدْ", "bagian": ["يَ", "لِ", "دْ"], "tandai": [1]}
+        },
+        {
+          "teks": "Majhul: tetap ada",
+          "ket": "Diperanakkan",
+          "kata": {"lokasi": "112:3:4", "teks": "يُولَدْ", "bagian": ["يُ", "و", "لَدْ"], "tandai": [1]}
+        },
+        {
+          "teks": "Ada yang a, tetapi hilang",
+          "ket": "Dan meletakkan. Ini dihafal",
+          "kata": {"lokasi": "7:157:24", "teks": "وَيَضَعُ", "bagian": ["وَيَ", "ضَ", "عُ"], "tandai": [1]}
+        },
+        {"teks": "Kalau yang pertama ي", "ket": "Ya'-nya biasanya tidak hilang"}
+      ],
+      "rujukan": "Syadza al-'Arf, bab hukum fi'il mu'tal. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Di bahasa Indonesia, “me-” ditambah “pukul” menjadi “memukul”. Huruf p-nya luluh supaya enak diucapkan. Wawu di awal akar juga luluh, saat menjadi {mudhari|mudhari'}."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa yang hilang dari mitsal?",
+        "isi": [
+          "Akarnya tiga huruf, diawali wawu. Di {madhi|madhi}, ketiganya masih lengkap. Di {mudhari|mudhari'}, wawunya dibuang supaya ringan diucapkan.",
+          "{amr|Amr} dibuat dari {mudhari|mudhari'}. Huruf depannya dibuang, dan huruf terakhirnya dimatikan. Karena wawunya sudah hilang, yang tersisa cuma dua huruf."
+        ],
+        "baris": [
+          {
+            "teks": "Madhi",
+            "ket": "Tiga huruf akar lengkap",
+            "kata": [{"lokasi": "4:95:24", "teks": "وَعَدَ"}]
+          },
+          {
+            "teks": "Mudhari'",
+            "ket": "Wawu hilang, diganti ya- di depan",
+            "kata": [{"lokasi": "35:40:28", "teks": "يَعِدُ"}]
+          },
+          {
+            "teks": "Amr",
+            "ket": "Ya- juga dibuang",
+            "kata": [{"bentuk": "عِدْ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Yang sering muncul",
+        "isi": "Semua madhinya diawali wawu. Lihat hurufnya di tabel: tinggal dua huruf akar.",
+        "grup": [
+          {
+            "nama": "Mudhari'",
+            "baris": [
+              {"nama": "Dari وَعَدَ", "arti": "dia berjanji", "kata": {"lokasi": "35:40:28", "teks": "يَعِدُ"}, "baca": "ya'idu"},
+              {"nama": "Dari وَصَلَ", "arti": "dia sampai", "kata": {"lokasi": "6:136:19", "teks": "يَصِلُ"}, "baca": "yashilu"},
+              {"nama": "Dari وَضَعَ", "arti": "dia meletakkan", "kata": {"bentuk": "يَضَعُ"}, "baca": "yadha'u"},
+              {"nama": "Dari وَهَبَ", "arti": "dia memberi", "kata": {"lokasi": "42:49:8", "teks": "يَهَبُ"}, "baca": "yahabu"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Yang sering muncul",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Amr",
+            "baris": [
+              {"nama": "Dari وَعَدَ", "arti": "berjanjilah", "kata": {"bentuk": "عِدْ"}, "baca": "'id"},
+              {"nama": "Dari وَصَلَ", "arti": "sampailah", "kata": {"bentuk": "صِلْ"}, "baca": "shil"},
+              {"nama": "Dari وَضَعَ", "arti": "letakkanlah", "kata": {"bentuk": "ضَعْ"}, "baca": "dha'"},
+              {"nama": "Dari وَهَبَ", "arti": "berilah", "kata": {"lokasi": "3:38:7", "teks": "هَبْ"}, "baca": "hab"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Dari wa'ada ke ya'idu",
+        "isi": "Wa'ada artinya berjanji.",
+        "baris": [
+          {
+            "teks": "Mulai dari madhi",
+            "ket": "Wawunya masih ada",
+            "kata": [{"lokasi": "4:95:24", "teks": "وَعَدَ"}]
+          },
+          {
+            "teks": "Tambah ya-",
+            "ket": "Seharusnya yaw'idu. Berat diucapkan",
+            "kata": [{"bentuk": "يَوْعِدُ"}]
+          },
+          {
+            "teks": "Buang wawunya",
+            "ket": "Jadi ya'idu",
+            "kata": [{"lokasi": "35:40:28", "teks": "يَعِدُ"}]
+          },
+          {
+            "teks": "Untuk perintah, buang ya- juga",
+            "ket": "Tersisa 'id, artinya berjanjilah",
+            "kata": [{"bentuk": "عِدْ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Ikhlas ayat 3",
+        "isi": "Dua fi'ilnya dari akar yang sama, و ل د. Cari wawunya.",
+        "ayat": {"lokasi": "112:3:1-4", "teks": "لَمْ يَلِدْ وَلَمْ يُولَدْ"},
+        "baris": [
+          {"arti": "tidak", "baca": "lam", "kata": {"lokasi": "112:3:1", "teks": "لَمْ"}},
+          {"arti": "beranak. Wawunya hilang", "baca": "yalid", "kata": {"lokasi": "112:3:2", "teks": "يَلِدْ"}},
+          {"arti": "dan tidak", "baca": "wa-lam", "kata": {"lokasi": "112:3:3", "teks": "وَلَمْ"}},
+          {
+            "arti": "diperanakkan. Wawunya ada lagi",
+            "baca": "yuulad",
+            "kata": {"lokasi": "112:3:4", "teks": "يُولَدْ", "bagian": ["يُ", "و", "لَدْ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Di bentuk {majhul|majhul}, wawunya muncul lagi sebagai bunyi uu panjang."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Yalid cuma punya dua huruf akar",
+            "benar": "Akarnya tetap tiga. Kalau {mudhari|mudhari'} cuma menyisakan dua huruf, coba tambahkan و di depan."
+          },
+          {"salah": "Ya' di يَجِدُ adalah huruf akar", "benar": "Ya' itu artinya dia. Huruf akarnya و ج د."}
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari wawu yang hilang",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu fi'il yang wawunya hilang.",
+          "ajak": "Ingat madhinya.",
+          "ubin": [
+            {"kata": {"lokasi": "112:3:2", "teks": "يَلِدْ"}},
+            {"kata": {"lokasi": "93:7:1", "teks": "وَوَجَدَكَ"}},
+            {"kata": {"lokasi": "93:6:2", "teks": "يَجِدْكَ"}},
+            {"kata": {"lokasi": "112:3:4", "teks": "يُولَدْ"}},
+            {"kata": {"lokasi": "19:6:1", "teks": "يَرِثُنِى"}},
+            {"kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari mudhari' yang akarnya diawali و.",
+          "nama": "Wawunya hilang",
+          "isi": "Benar. Akarnya diawali wawu, tetapi di mudhari' ini tidak tampak."
+        },
+        {
+          "minta": "Apa akar يَلِدْ?",
+          "ajak": "Lepaskan ya'-nya dulu.",
+          "ubin": [
+            {"teks": "ي ل د"},
+            {"teks": "و ل د"},
+            {"teks": "ل د د"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Ya' di depannya berarti dia.",
+          "nama": "Akarnya و ل د",
+          "kata": {"lokasi": "112:3:2", "teks": "يَلِدْ"},
+          "isi": "Benar. Ya' di depannya cuma huruf mudhara'ah."
+        },
+        {
+          "minta": "يَصِلُ artinya sampai. Apa akarnya?",
+          "ajak": "Lepaskan huruf depannya, lalu cari wawunya.",
+          "ubin": [
+            {"teks": "و ص ل"},
+            {"teks": "ي ص ل"},
+            {"teks": "ص ل ل"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Tambahkan wawu di depan dua huruf yang tersisa.",
+          "nama": "Akarnya و ص ل",
+          "kata": {"lokasi": "6:136:19", "teks": "يَصِلُ"},
+          "isi": "Benar. Ya' tanda dia, dan wawunya hilang di mudhari'."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Wawunya hilang",
+      "isi": "Madhinya wajada, diawali wawu. Di {mudhari|mudhari'}, wawu itu hilang: yajidu. Huruf ya' di depannya berarti dia, bukan huruf akar.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "dan mendapatimu", "kata": {"lokasi": "93:7:1", "teks": "وَوَجَدَكَ", "bagian": ["وَ", "وَ", "جَدَكَ"], "tandai": [1]}},
+          {"label": "mendapatimu", "kata": {"lokasi": "93:6:2", "teks": "يَجِدْكَ", "bagian": ["يَ", "جِدْ", "كَ"], "tandai": [1]}}
+        ]
+      }
+    },
+    {
+      "judul": "Amrnya tinggal dua huruf",
+      "isi": "{amr|Amr} dibuat dari {mudhari|mudhari'}. Karena wawunya sudah hilang, yang tersisa cuma dua huruf akar.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "19:5:9", "teks": "فَهَبْ", "bagian": ["فَ", "هَبْ"], "tandai": [1], "dari": ["hab"]}}
+    },
+    {
+      "judul": "Kalau cuma ada dua huruf",
+      "isi": "Lepaskan huruf mudhara'ahnya. Kalau tersisa dua huruf, coba tambahkan wawu di depannya: و ر ث, mewarisi.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "akan mewarisi aku", "kata": {"lokasi": "19:6:1", "teks": "يَرِثُنِى", "bagian": ["يَ", "رِثُ", "نِى"], "tandai": [1]}},
+          {"label": "memikul", "kata": {"lokasi": "53:38:2", "teks": "تَزِرُ", "bagian": ["تَ", "زِرُ"], "tandai": [1], "dari": ["tazir"]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana mitsal?",
+    "syarat": "fiil=mitsal",
+    "benar": "{kunci} mitsal.",
+    "salah": "{pilihan} bukan mitsal.",
+    "lulus": "Kamu bisa menemukan wawu yang hilang. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "112:3:2", "teks": "يَلِدْ"},
+          {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ", "alasan": "Akarnya ع ب د. Ta'-nya berarti kalian."},
+          {"lokasi": "80:9:2", "teks": "يَخْشَىٰ", "alasan": "Akarnya خ ش ي, naqish."},
+          {"lokasi": "78:38:2", "teks": "يَقُومُ", "alasan": "Akarnya ق و م, ajwaf."}
+        ],
+        "jawab": 0,
+        "alasan": "Akarnya و ل د. Wawunya hilang."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "83:3:2", "teks": "كَالُوهُمْ", "alasan": "Akarnya ك ي ل, ajwaf."},
+          {"lokasi": "104:2:2", "teks": "جَمَعَ", "alasan": "Akarnya ج م ع, shahih."},
+          {"lokasi": "83:3:4", "teks": "وَّزَنُوهُمْ"},
+          {"lokasi": "108:2:3", "teks": "وَٱنْحَرْ", "alasan": "Akarnya ن ح ر. Wawunya berarti dan."}
+        ],
+        "jawab": 2,
+        "alasan": "Akarnya و ز ن, artinya menimbang."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "3:129:8", "teks": "يَغْفِرُ", "alasan": "Akarnya غ ف ر, shahih."},
+          {"lokasi": "19:6:1", "teks": "يَرِثُنِى"},
+          {"lokasi": "91:15:2", "teks": "يَخَافُ", "alasan": "Akarnya خ و ف, ajwaf."},
+          {"lokasi": "96:9:3", "teks": "يَنْهَىٰ", "alasan": "Akarnya ن ه ي, naqish."}
+        ],
+        "jawab": 1,
+        "alasan": "Akarnya و ر ث. Wawunya hilang."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "112:1:1", "teks": "قُلْ", "alasan": "Akarnya ق و ل, ajwaf."},
+          {"lokasi": "96:1:1", "teks": "ٱقْرَأْ", "alasan": "Akarnya ق ر أ, mahmuz."},
+          {"lokasi": "96:19:4", "teks": "وَٱسْجُدْ", "alasan": "Akarnya س ج د. Wawunya berarti dan."},
+          {"lokasi": "19:5:9", "teks": "فَهَبْ"}
+        ],
+        "jawab": 3,
+        "alasan": "Akarnya و ه ب, artinya anugerahilah."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "102:3:3", "teks": "تَعْلَمُونَ", "alasan": "Akarnya ع ل م, shahih."},
+          {"lokasi": "80:34:2", "teks": "يَفِرُّ", "alasan": "Akarnya ف ر ر, mudha'af."},
+          {"lokasi": "7:157:24", "teks": "وَيَضَعُ"},
+          {"lokasi": "105:4:1", "teks": "تَرْمِيهِم", "alasan": "Akarnya ر م ي, naqish."}
+        ],
+        "jawab": 2,
+        "alasan": "Akarnya و ض ع. Wawunya hilang."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Wawu di awal akar",
+    "baris": [
+      {"kata": {"lokasi": "93:7:1", "teks": "وَوَجَدَكَ", "bagian": ["وَ", "وَ", "جَدَكَ"], "tandai": [1]}, "teks": "Madhi: wawunya ada"},
+      {"kata": {"lokasi": "93:6:2", "teks": "يَجِدْكَ", "bagian": ["يَ", "جِدْ", "كَ"], "tandai": [1]}, "teks": "Mudhari': wawunya hilang"},
+      {
+        "kata": {"lokasi": "19:5:9", "teks": "فَهَبْ", "bagian": ["فَ", "هَبْ"], "tandai": [1], "dari": ["hab"]},
+        "teks": "Amr: tinggal dua huruf"
+      },
+      {"kata": {"lokasi": "112:3:4", "teks": "يُولَدْ", "bagian": ["يُ", "و", "لَدْ"], "tandai": [1]}, "teks": "Majhul: wawunya kembali"}
+    ],
+    "isi": "Kalau {mudhari|mudhari'} atau {amr|amr} cuma menyisakan dua huruf akar, coba tambahkan wawu di depannya."
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua mitsal",
+      "syarat": ["fiil=mitsal"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "112:3", "kata": ["لَمْ", "يَلِدْ", "وَلَمْ", "يُولَدْ"]}],
+          "petunjuk": "Ketuk mitsalnya. Ada dua.",
+          "jawab": ["112:3:2", "112:3:4"],
+          "umpan": {
+            "112:3:1": "Artinya tidak. Itu huruf.",
+            "112:3:2": "Benar, akarnya و ل د. Wawunya hilang. Cari lagi.",
+            "112:3:3": "Artinya dan tidak. Itu huruf.",
+            "112:3:4": "Benar, akarnya و ل د. Wawunya ada lagi. Cari lagi."
+          },
+          "alasan": "Akarnya sama. Yang majhul menampakkan wawunya.",
+          "arti": {"ayat": "112:3", "teks": "Dia tiada beranak dan tiada pula diperanakkan,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "75:21", "kata": ["وَتَذَرُونَ", "ٱلْـَٔاخِرَةَ"]}],
+          "petunjuk": "Ketuk mitsalnya. Ada satu.",
+          "jawab": ["75:21:1"],
+          "umpan": {"75:21:1": "Benar, artinya dan kalian meninggalkan. Akarnya و ذ ر.", "75:21:2": "Artinya akhirat. Itu isim."},
+          "alasan": "Wawu di depannya berarti dan. Wawu akarnya hilang.",
+          "arti": {"ayat": "75:21", "teks": "dan meninggalkan (kehidupan) akhirat."}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "55:7", "kata": ["وَٱلسَّمَآءَ", "رَفَعَهَا", "وَوَضَعَ", "ٱلْمِيزَانَ"]}],
+          "petunjuk": "Ketuk mitsalnya. Ada satu.",
+          "jawab": ["55:7:3"],
+          "umpan": {
+            "55:7:1": "Artinya dan langit. Itu isim.",
+            "55:7:2": "Artinya Dia meninggikannya. Akarnya ر ف ع, shahih.",
+            "55:7:3": "Benar, artinya dan Dia meletakkan. Akarnya و ض ع.",
+            "55:7:4": "Artinya neraca. Itu isim."
+          },
+          "alasan": "Di madhi, wawu akarnya masih ada.",
+          "arti": {"ayat": "55:7", "teks": "Dan Allah telah meninggikan langit dan Dia meletakkan neraca (keadilan)."}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["waqaa", "hab", "tazir", "tuadun", "waqaba"],
+          "kata": ["tuadun", "waqaba", "hab", "waqaa", "tazir"],
+          "ingat": {
+            "waqaa": "Seakar dengan al-Waqi'ah.",
+            "hab": "Madhinya wahaba, memberi.",
+            "tazir": "Seakar dengan wizr, beban.",
+            "tuadun": "Majhul, jadi wawunya ada.",
+            "waqaba": "Ada di al-Falaq ayat 3."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "56:1", "kata": ["إِذَا", "وَقَعَتِ", "ٱلْوَاقِعَةُ"]},
+        {"lokasi": "53:38", "kata": ["أَلَّا", "تَزِرُ", "وَازِرَةٌ", "وِزْرَ", "أُخْرَىٰ"]},
+        {"lokasi": "77:7", "kata": ["إِنَّمَا", "تُوعَدُونَ", "لَوَٰقِعٌ"]},
+        {"lokasi": "19:5:9-13", "kata": ["فَهَبْ", "لِى", "مِن", "لَّدُنكَ", "وَلِيًّا"]},
+        {"lokasi": "113:3", "kata": ["وَمِن", "شَرِّ", "غَاسِقٍ", "إِذَا", "وَقَبَ"]}
+      ],
+      "soal": [
+        {"id": "ayat-1", "nyala": "56:1:2", "pilihan": ["jaa", "waqaa", "waqaba", "khafa"], "jawab": 1, "alasan": "Akarnya و ق ع."},
+        {
+          "id": "ayat-2",
+          "nyala": "53:38:2",
+          "pilihan": ["tazir", "tuadun", "tanhar", "yanha"],
+          "jawab": 0,
+          "alasan": "Akarnya و ز ر. Wawunya hilang."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "77:7:2",
+          "pilihan": ["waqaa", "amara", "tuadun", "tazir"],
+          "jawab": 2,
+          "alasan": "Akarnya و ع د. Majhul, jadi wawunya ada."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "19:5:9",
+          "pilihan": ["iqra", "tazir", "ihdi", "hab"],
+          "jawab": 3,
+          "alasan": "Akarnya و ه ب. Wawunya hilang."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "113:3:5",
+          "pilihan": ["waqaa", "waqaba", "khafa", "dhalla"],
+          "jawab": 1,
+          "alasan": "Akarnya و ق ب. Madhi, jadi wawunya ada."
+        }
+      ]
+    }
+  ]
+}

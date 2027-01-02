@@ -758,6 +758,81 @@
       "pelajaran": "8.14",
       "arti": "Isim untuk alat yang dipakai dalam sebuah perbuatan.",
       "contoh": [{"kata": {"teks": "ٱلْمِيزَانَ", "lokasi": "55:7:4"}, "label": "timbangan"}]
+    },
+    "shahih": {
+      "nama": "Shahih",
+      "pelajaran": "9.1",
+      "arti": "Fi'il yang akarnya tidak memuat و atau ي, jadi hurufnya jarang berubah.",
+      "contoh": [{"kata": {"teks": "خَلَقَ", "lokasi": "96:2:1"}, "label": "akarnya خ ل ق"}]
+    },
+    "mutal": {
+      "nama": "Mu'tal",
+      "pelajaran": "9.1",
+      "arti": "Fi'il yang akarnya memuat و atau ي. Huruf itu sering berubah atau hilang.",
+      "contoh": [{"kata": {"teks": "وَقَالَ", "lokasi": "99:3:1"}, "label": "akarnya ق و ل"}]
+    },
+    "salim": {
+      "nama": "Fi'il salim",
+      "pelajaran": "9.1",
+      "arti": "Fi'il yang akarnya paling biasa: tidak ada و atau ي, tidak ada hamzah, dan tidak ada huruf kembar.",
+      "contoh": [{"kata": {"teks": "خَلَقَ", "lokasi": "96:2:1"}, "label": "akarnya خ ل ق"}]
+    },
+    "mitsal": {
+      "nama": "Mitsal",
+      "pelajaran": "9.1",
+      "arti": "Fi'il yang huruf akar pertamanya و atau ي.",
+      "contoh": [{"kata": {"teks": "وَوَجَدَكَ", "lokasi": "93:7:1"}, "label": "akarnya و ج د"}]
+    },
+    "ajwaf": {
+      "nama": "Ajwaf",
+      "pelajaran": "9.1",
+      "arti": "Fi'il yang huruf akar tengahnya و atau ي.",
+      "contoh": [{"kata": {"teks": "وَقَالَ", "lokasi": "99:3:1"}, "label": "akarnya ق و ل"}]
+    },
+    "hurufmad": {
+      "nama": "Huruf mad",
+      "pelajaran": "9.3",
+      "arti": "Huruf yang membuat bunyi menjadi panjang, yaitu alif, wawu, dan ya'.",
+      "contoh": [{"kata": {"teks": "فَيَقُولُ", "lokasi": "89:15:9"}, "label": "qu dibaca panjang"}]
+    },
+    "naqish": {
+      "nama": "Naqish",
+      "pelajaran": "9.1",
+      "arti": "Fi'il yang huruf akar terakhirnya و atau ي.",
+      "contoh": [{"kata": {"teks": "فَهَدَىٰ", "lokasi": "93:7:3"}, "label": "akarnya ه د ي"}]
+    },
+    "lafif": {
+      "nama": "Lafif",
+      "pelajaran": "9.1",
+      "arti": "Fi'il yang akarnya punya dua huruf dari و dan ي.",
+      "contoh": [{"kata": {"teks": "نَطْوِى", "lokasi": "21:104:2"}, "label": "akarnya ط و ي"}]
+    },
+    "mahmuz": {
+      "nama": "Mahmuz",
+      "pelajaran": "9.1",
+      "arti": "Fi'il yang salah satu huruf akarnya hamzah.",
+      "contoh": [{"kata": {"teks": "ٱقْرَأْ", "lokasi": "96:1:1"}, "label": "akarnya ق ر أ"}]
+    },
+    "mudhaaf": {
+      "nama": "Mudha'af",
+      "pelajaran": "9.1",
+      "arti": "Fi'il yang dua huruf akarnya kembar.",
+      "contoh": [{"kata": {"teks": "تَبَّتْ", "lokasi": "111:1:1"}, "label": "akarnya ت ب ب"}]
+    },
+    "idgham": {
+      "nama": "Idgham",
+      "pelajaran": "9.6",
+      "arti": "Dua huruf yang sama digabung menjadi satu, lalu diberi tasydid.",
+      "contoh": [
+        {"kata": {"lokasi": "95:5:2", "teks": "رَدَدْنَـٰهُ"}, "label": "belum digabung"},
+        {"kata": {"lokasi": "111:1:1", "teks": "تَبَّتْ"}, "label": "dua ba' digabung"}
+      ]
+    },
+    "ibdal": {
+      "nama": "Ibdal",
+      "pelajaran": "9.7",
+      "arti": "Mengganti satu huruf dengan huruf lain supaya mudah diucapkan.",
+      "contoh": [{"kata": {"lokasi": "2:132:9", "teks": "ٱصْطَفَىٰ"}, "label": "ط asalnya ta'"}]
     }
   }
 }

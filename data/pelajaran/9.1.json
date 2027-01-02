@@ -1,0 +1,511 @@
+{
+  "format": 1,
+  "id": "9.1",
+  "judul": "Fi'il shahih dan mu'tal",
+  "gambaran": "Fi'il digolongkan menurut huruf akarnya. Yang akarnya memuat و atau ي disebut mu'tal, karena hurufnya mudah berubah.",
+  "poin": ["Shahih dan mu'tal", "Letak huruf 'illatnya", "Nama tiap golongannya"],
+  "warna": "fiil",
+  "kata": {"lokasi": "99:3:1", "teks": "وَقَالَ", "bagian": ["وَقَ", "ا", "لَ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Shahih",
+          "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"},
+          "arti": "Fi'il yang akarnya tidak memuat و atau ي.",
+          "isi": "Artinya menciptakan. Akarnya خ ل ق, dan semua hurufnya kuat."
+        },
+        {
+          "nama": "Mu'tal",
+          "kata": {"lokasi": "99:3:1", "teks": "وَقَالَ", "bagian": ["وَقَ", "ا", "لَ"], "tandai": [1]},
+          "arti": "Fi'il yang akarnya memuat و atau ي.",
+          "isi": "Artinya berkata. Akarnya ق و ل, dan wawunya sudah berubah."
+        }
+      ],
+      "catatan": "Karena huruf و dan ي sering berubah atau hilang. Golongannya memberi tahu huruf mana yang harus dicari."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Shahih",
+          "baris": [{"teks": "Semua huruf akarnya kuat", "ket": "Menciptakan", "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}}]
+        },
+        {
+          "judul": "Mu'tal, menurut letak huruf 'illatnya",
+          "baris": [
+            {
+              "teks": "Di awal: mitsal",
+              "ket": "Dan Dia mendapatimu",
+              "kata": {"lokasi": "93:7:1", "teks": "وَوَجَدَكَ", "bagian": ["وَ", "وَ", "جَدَكَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Di tengah: ajwaf",
+              "ket": "Dan berkata",
+              "kata": {"lokasi": "99:3:1", "teks": "وَقَالَ", "bagian": ["وَقَ", "ا", "لَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Di akhir: naqish",
+              "ket": "Lalu memberi petunjuk",
+              "kata": {"lokasi": "93:7:3", "teks": "فَهَدَىٰ", "bagian": ["فَهَدَ", "ىٰ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "alif di {fiil|fi'il} tidak pernah menjadi huruf akar. Kalau ada di tempat huruf akar, asalnya و atau ي."
+    },
+    "dalam": {
+      "judul": "Satu lagi: lafif",
+      "isi": "Kalau akarnya punya dua {hurufillat|huruf 'illat}, namanya {lafif|lafif}. Ada juga {fiil|fi'il} yang masuk dua golongan.",
+      "baris": [
+        {"teks": "Terpisah", "ket": "Dan peliharalah kami. Akarnya و ق ي", "kata": {"lokasi": "2:201:12", "teks": "وَقِنَا"}},
+        {"teks": "Berdampingan", "ket": "Kami gulung. Akarnya ط و ي", "kata": {"lokasi": "21:104:2", "teks": "نَطْوِى"}},
+        {"teks": "Dua golongan", "ket": "Datang, akarnya ج ي أ: ajwaf dan mahmuz", "kata": {"lokasi": "110:1:2", "teks": "جَآءَ"}}
+      ],
+      "rujukan": "Syadza al-'Arf, bab shahih dan mu'tal"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Bayangkan tiga huruf akar sebagai tiga orang yang mengangkat meja. Kebanyakan huruf kuat dan tetap di tempatnya. Huruf و dan ي lebih lemah: kadang berganti, kadang pergi.",
+          "{fiil|Fi'il} yang punya huruf lemah itu disebut {mutal|mu'tal}."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kenapa fi'il perlu digolongkan?",
+        "isi": [
+          "Sebagian huruf mudah berubah. Wawu dan ya' sering menjadi bunyi panjang, atau hilang. Keduanya disebut {hurufillat|huruf 'illat}. Hamzah dan huruf kembar juga bisa membuat perubahan kecil.",
+          "Kalau kamu tahu golongan sebuah {fiil|fi'il}, kamu bisa menebak perubahan apa yang akan terjadi."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Cirinya satu per satu",
+        "isi": ["Golongan ditentukan dari akarnya. Tanyakan dua hal: ada huruf istimewa atau tidak, dan di mana letaknya."],
+        "baris": [
+          {"teks": "Tidak ada huruf istimewa", "ket": "Salim"},
+          {"teks": "Ada hamzah", "ket": "Mahmuz"},
+          {"teks": "Huruf kembar", "ket": "Mudha'af"},
+          {"teks": "Wawu atau ya' di depan", "ket": "Mitsal"},
+          {"teks": "Wawu atau ya' di tengah", "ket": "Ajwaf"},
+          {"teks": "Wawu atau ya' di akhir", "ket": "Naqish"},
+          {"teks": "Dua huruf 'illat", "ket": "Lafif"}
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Peta semua golongan",
+        "isi": "Cocokkan nama golongannya dengan akar di bawah kata. Tahap 9 membahasnya satu per satu.",
+        "grup": [
+          {
+            "nama": "Shahih",
+            "baris": [
+              {"nama": "Salim", "arti": "menulis", "kata": {"lokasi": "2:187:28", "teks": "كَتَبَ"}, "baca": "akarnya ك ت ب"},
+              {"nama": "Mahmuz", "arti": "makan", "kata": {"lokasi": "5:3:17", "teks": "أَكَلَ"}, "baca": "akarnya أ ك ل"},
+              {"nama": "Mudha'af", "arti": "memanjangkan", "kata": {"bentuk": "مَدَّ"}, "baca": "akarnya م د د"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Peta semua golongan",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Mu'tal",
+            "baris": [
+              {"nama": "Mitsal", "arti": "berjanji", "kata": {"lokasi": "4:95:24", "teks": "وَعَدَ"}, "baca": "akarnya و ع د"},
+              {"nama": "Ajwaf", "arti": "berkata", "kata": {"lokasi": "2:30:2", "teks": "قَالَ"}, "baca": "akarnya ق و ل"},
+              {"nama": "Naqish", "arti": "memanggil", "kata": {"lokasi": "3:38:2", "teks": "دَعَا"}, "baca": "akarnya د ع و"},
+              {"nama": "Lafif", "arti": "memelihara", "kata": {"bentuk": "وَقَىٰ"}, "baca": "akarnya و ق ي"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Menentukan golongannya",
+        "isi": "Cukup tiga pertanyaan.",
+        "baris": [
+          {"teks": "Apa tiga huruf akarnya?", "ket": "Kalau ragu, lihat kamus"},
+          {"teks": "Ada و atau ي?", "ket": "Kalau ada, mu'tal. Lihat letaknya: awal, tengah, atau akhir"},
+          {"teks": "Kalau tidak ada, shahih", "ket": "Cek ada hamzah, atau huruf kembar. Kalau tidak ada dua-duanya, ia salim"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: adh-Dhuha ayat 7",
+        "isi": "Di ayat ini ada dua {fiil|fi'il}. Cari akarnya masing-masing.",
+        "ayat": {"lokasi": "93:7:1-3", "teks": "وَوَجَدَكَ ضَآلًّا فَهَدَىٰ"},
+        "baris": [
+          {
+            "arti": "dan Dia mendapatimu. Akarnya و ج د, jadi mitsal",
+            "baca": "wa-wajadaka",
+            "kata": {"lokasi": "93:7:1", "teks": "وَوَجَدَكَ", "bagian": ["وَ", "وَ", "جَدَكَ"], "tandai": [1]}
+          },
+          {"arti": "bingung. Ini isim", "baca": "dhaallan", "kata": {"lokasi": "93:7:2", "teks": "ضَآلًّا"}},
+          {
+            "arti": "lalu Dia memberi petunjuk. Akarnya ه د ي, naqish",
+            "baca": "fa-hadaa",
+            "kata": {"lokasi": "93:7:3", "teks": "فَهَدَىٰ", "bagian": ["فَهَدَ", "ىٰ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Dua-duanya {mutal|mu'tal}, tetapi letak huruf 'illatnya berbeda."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "قَالَ tidak punya wawu, jadi ia {shahih|shahih}",
+            "benar": "Yang dilihat akarnya, bukan tulisannya. {mudhari|Mudhari}'nya يَقُولُ, dan wawunya terlihat lagi."
+          },
+          {
+            "salah": "Wawu yang berarti “dan” membuat {fiil|fi'il} menjadi {mutal|mu'tal}",
+            "benar": "Itu huruf tempelan, bukan akar. Lepaskan dulu sebelum mencari akarnya."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari huruf 'illatnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu fi'il mu'tal.",
+          "ajak": "Ingat akarnya, bukan tulisannya.",
+          "ubin": [
+            {"kata": {"lokasi": "93:7:1", "teks": "وَوَجَدَكَ"}, "teks": "mendapatimu"},
+            {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}, "teks": "menciptakan"},
+            {"kata": {"lokasi": "99:3:1", "teks": "وَقَالَ"}, "teks": "berkata"},
+            {"kata": {"lokasi": "96:1:1", "teks": "ٱقْرَأْ"}, "teks": "bacalah"},
+            {"kata": {"lokasi": "93:7:3", "teks": "فَهَدَىٰ"}, "teks": "memberi petunjuk"},
+            {"kata": {"lokasi": "111:1:1", "teks": "تَبَّتْ"}, "teks": "binasa"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang akarnya memuat و atau ي.",
+          "nama": "Mu'tal",
+          "isi": "Benar. Akarnya memuat و atau ي."
+        },
+        {
+          "minta": "جَآءَ akarnya ج ي أ. Selain ajwaf, ia termasuk apa?",
+          "ajak": "Cocokkan dengan huruf di akhirnya.",
+          "ubin": [
+            {"teks": "mahmuz"},
+            {"teks": "mudha'af"},
+            {"teks": "naqish"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Lihat huruf terakhirnya.",
+          "nama": "Mahmuz juga",
+          "kata": {"lokasi": "110:1:2", "teks": "جَآءَ"},
+          "isi": "Benar. Tengahnya huruf 'illat, dan akhirnya hamzah."
+        },
+        {
+          "minta": "أَكَلَ artinya makan, akarnya أ ك ل. Golongan apa?",
+          "ajak": "Lihat huruf pertamanya.",
+          "ubin": [
+            {"teks": "mahmuz"},
+            {"teks": "ajwaf"},
+            {"teks": "mudha'af"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Lihat huruf akar pertamanya.",
+          "nama": "Mahmuz",
+          "kata": {"lokasi": "5:3:17", "teks": "أَكَلَ"},
+          "isi": "Benar. Huruf akar pertamanya hamzah."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Lihat huruf akarnya",
+      "isi": "Carilah tiga huruf akarnya dulu. Kalau tidak ada و atau ي, fi'ilnya {shahih|shahih}. Kalau ada, {mutal|mu'tal}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "menciptakan, shahih", "kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}},
+          {"label": "berkata, mu'tal", "kata": {"lokasi": "99:3:1", "teks": "وَقَالَ", "bagian": ["وَقَ", "ا", "لَ"], "tandai": [1]}}
+        ]
+      }
+    },
+    {
+      "judul": "Letak huruf 'illatnya",
+      "isi": "{mutal|Mu'tal} diberi nama menurut letak hurufnya. Di awal disebut {mitsal|mitsal}, di tengah {ajwaf|ajwaf}, dan di akhir {naqish|naqish}.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "meletakkan, mitsal",
+            "kata": {"lokasi": "94:2:1", "teks": "وَوَضَعْنَا", "bagian": ["وَ", "وَ", "ضَعْنَا"], "tandai": [1]}
+          },
+          {
+            "label": "takut, ajwaf",
+            "kata": {"lokasi": "79:40:3", "teks": "خَافَ", "bagian": ["خَ", "ا", "فَ"], "tandai": [1], "dari": ["khafa"]}
+          },
+          {
+            "label": "melarang, naqish",
+            "kata": {"lokasi": "96:9:3", "teks": "يَنْهَىٰ", "bagian": ["يَنْهَ", "ىٰ"], "tandai": [1], "dari": ["yanha"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Shahih yang istimewa",
+      "isi": "Yang punya hamzah disebut {mahmuz|mahmuz}. Yang dua hurufnya kembar disebut {mudhaaf|mudha'af}. Yang biasa saja disebut {salim|salim}.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "menyuruh, mahmuz",
+            "kata": {"lokasi": "96:12:2", "teks": "أَمَرَ", "bagian": ["أَ", "مَرَ"], "tandai": [0], "dari": ["amara"]}
+          },
+          {
+            "label": "sesat, mudha'af",
+            "kata": {"lokasi": "53:2:2", "teks": "ضَلَّ", "bagian": ["ضَ", "لَّ"], "tandai": [1], "dari": ["dhalla"]}
+          },
+          {"label": "menghardik, salim", "kata": {"lokasi": "93:10:4", "teks": "تَنْهَرْ", "dari": ["tanhar"]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana fi'il mu'tal?",
+    "syarat": "fiil=illat",
+    "benar": "{kunci} fi'il mu'tal.",
+    "salah": "{pilihan} bukan mu'tal.",
+    "lulus": "Kamu bisa membedakan shahih dan mu'tal. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "96:2:1", "teks": "خَلَقَ", "alasan": "Akarnya خ ل ق, shahih."},
+          {"lokasi": "99:3:1", "teks": "وَقَالَ"},
+          {"lokasi": "96:1:1", "teks": "ٱقْرَأْ", "alasan": "Akarnya ق ر أ, mahmuz."},
+          {"lokasi": "111:1:1", "teks": "تَبَّتْ", "alasan": "Akarnya ت ب ب, mudha'af."}
+        ],
+        "jawab": 1,
+        "alasan": "Akarnya ق و ل."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "94:2:1", "teks": "وَوَضَعْنَا"},
+          {"lokasi": "109:2:2", "teks": "أَعْبُدُ", "alasan": "Akarnya ع ب د, shahih."},
+          {"lokasi": "82:6:4", "teks": "غَرَّكَ", "alasan": "Akarnya غ ر ر, mudha'af."},
+          {"lokasi": "96:12:2", "teks": "أَمَرَ", "alasan": "Akarnya أ م ر, mahmuz."}
+        ],
+        "jawab": 0,
+        "alasan": "Akarnya و ض ع. Wawu pertama berarti dan."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "53:2:2", "teks": "ضَلَّ", "alasan": "Akarnya ض ل ل, mudha'af."},
+          {"lokasi": "104:2:2", "teks": "جَمَعَ", "alasan": "Akarnya ج م ع, shahih."},
+          {"lokasi": "5:3:17", "teks": "أَكَلَ", "alasan": "Akarnya أ ك ل, mahmuz."},
+          {"lokasi": "80:9:2", "teks": "يَخْشَىٰ"}
+        ],
+        "jawab": 3,
+        "alasan": "Akarnya خ ش ي."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ", "alasan": "Akarnya د خ ل. Wawu di akhirnya berarti mereka."},
+          {"lokasi": "80:34:2", "teks": "يَفِرُّ", "alasan": "Akarnya ف ر ر, mudha'af."},
+          {"lokasi": "91:15:2", "teks": "يَخَافُ"},
+          {"lokasi": "55:2:1", "teks": "عَلَّمَ", "alasan": "Akarnya ع ل م, shahih."}
+        ],
+        "jawab": 2,
+        "alasan": "Akarnya خ و ف."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "108:2:3", "teks": "وَٱنْحَرْ", "alasan": "Akarnya ن ح ر. Wawunya berarti dan."},
+          {"lokasi": "93:6:2", "teks": "يَجِدْكَ"},
+          {"lokasi": "107:1:3", "teks": "يُكَذِّبُ", "alasan": "Akarnya ك ذ ب. Ya'-nya berarti dia."},
+          {"lokasi": "106:4:2", "teks": "أَطْعَمَهُم", "alasan": "Akarnya ط ع م, shahih."}
+        ],
+        "jawab": 1,
+        "alasan": "Akarnya و ج د. Wawunya sedang hilang."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Shahih dan mu'tal",
+    "baris": [
+      {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}, "teks": "Shahih: tidak ada و atau ي"},
+      {
+        "kata": {"lokasi": "94:2:1", "teks": "وَوَضَعْنَا", "bagian": ["وَ", "وَ", "ضَعْنَا"], "tandai": [1]},
+        "teks": "Mitsal: di awal akar"
+      },
+      {
+        "kata": {"lokasi": "79:40:3", "teks": "خَافَ", "bagian": ["خَ", "ا", "فَ"], "tandai": [1], "dari": ["khafa"]},
+        "teks": "Ajwaf: di tengah akar"
+      },
+      {
+        "kata": {"lokasi": "96:9:3", "teks": "يَنْهَىٰ", "bagian": ["يَنْهَ", "ىٰ"], "tandai": [1], "dari": ["yanha"]},
+        "teks": "Naqish: di akhir akar"
+      }
+    ],
+    "isi": "Golongan ditentukan dari akarnya, bukan dari tulisannya. Lepaskan dulu huruf yang menempel, lalu cari و atau ي.",
+    "selain": {"kata": {"lokasi": "110:1:2", "teks": "جَآءَ"}, "teks": "Dua golongan: ajwaf dan mahmuz."}
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua fi'il mu'tal",
+      "syarat": ["fiil=illat"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "93:7", "kata": ["وَوَجَدَكَ", "ضَآلًّا", "فَهَدَىٰ"]}],
+          "petunjuk": "Ketuk fi'il mu'talnya. Ada dua.",
+          "jawab": ["93:7:1", "93:7:3"],
+          "umpan": {
+            "93:7:1": "Benar, akarnya و ج د. Cari lagi.",
+            "93:7:2": "Artinya bingung. Itu isim.",
+            "93:7:3": "Benar, akarnya ه د ي. Cari lagi."
+          },
+          "alasan": "Yang pertama mitsal, yang kedua naqish.",
+          "arti": {"ayat": "93:7", "teks": "Dan Dia mendapatimu sebagai seorang yang bingung, lalu Dia memberikan petunjuk."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "53:2", "kata": ["مَا", "ضَلَّ", "صَاحِبُكُمْ", "وَمَا", "غَوَىٰ"]}],
+          "petunjuk": "Ketuk fi'il mu'talnya. Ada satu.",
+          "jawab": ["53:2:5"],
+          "umpan": {
+            "53:2:1": "Artinya tidak. Itu huruf.",
+            "53:2:2": "Artinya sesat. Akarnya ض ل ل, mudha'af.",
+            "53:2:3": "Artinya kawanmu. Itu isim.",
+            "53:2:4": "Artinya dan tidak. Itu huruf.",
+            "53:2:5": "Benar, artinya keliru. Akarnya غ و ي."
+          },
+          "alasan": "Akarnya punya dua huruf 'illat, jadi lafif.",
+          "arti": {"ayat": "53:2", "teks": "kawanmu (Muhammad) tidak sesat dan tidak pula keliru,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "83:3", "kata": ["وَإِذَا", "كَالُوهُمْ", "أَو", "وَّزَنُوهُمْ", "يُخْسِرُونَ"]}],
+          "petunjuk": "Ketuk fi'il mu'talnya. Ada dua.",
+          "jawab": ["83:3:2", "83:3:4"],
+          "umpan": {
+            "83:3:1": "Artinya dan apabila. Itu bukan perbuatan.",
+            "83:3:2": "Benar, artinya mereka menakar. Akarnya ك ي ل. Cari lagi.",
+            "83:3:3": "Artinya atau. Itu huruf.",
+            "83:3:4": "Benar, artinya mereka menimbang. Akarnya و ز ن. Cari lagi.",
+            "83:3:5": "Artinya mereka mengurangi. Akarnya خ س ر, shahih."
+          },
+          "alasan": "Yang satu ajwaf, yang satu mitsal.",
+          "arti": {"ayat": "83:3", "teks": "dan apabila mereka menakar atau menimbang untuk orang lain, mereka mengurangi."}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru semua fi'il mahmuz",
+      "syarat": ["fiil=mahmuz"],
+      "soal": [
+        {
+          "id": "mahmuz-1",
+          "ayat": [{"lokasi": "96:12", "kata": ["أَوْ", "أَمَرَ", "بِٱلتَّقْوَىٰٓ"]}],
+          "petunjuk": "Ketuk fi'il mahmuznya. Ada satu.",
+          "jawab": ["96:12:2"],
+          "umpan": {"96:12:1": "Artinya atau. Itu huruf.", "96:12:2": "Benar, akarnya أ م ر.", "96:12:3": "Artinya kepada takwa. Itu isim."},
+          "alasan": "Hamzahnya di awal akar.",
+          "arti": {"ayat": "96:12", "teks": "atau dia menyuruh bertakwa (kepada Allah)?"}
+        },
+        {
+          "id": "mahmuz-2",
+          "ayat": [{"lokasi": "110:1", "kata": ["إِذَا", "جَآءَ", "نَصْرُ", "ٱللَّهِ", "وَٱلْفَتْحُ"]}],
+          "petunjuk": "Ketuk fi'il mahmuznya. Ada satu.",
+          "jawab": ["110:1:2"],
+          "umpan": {
+            "110:1:1": "Artinya apabila. Itu bukan perbuatan.",
+            "110:1:2": "Benar, akarnya ج ي أ. Ia juga ajwaf.",
+            "110:1:3": "Artinya pertolongan. Itu isim.",
+            "110:1:4": "Artinya Allah. Itu isim.",
+            "110:1:5": "Artinya dan kemenangan. Itu isim."
+          },
+          "alasan": "Satu fi'il bisa masuk dua golongan.",
+          "arti": {"ayat": "110:1", "teks": "Apabila telah datang pertolongan Allah dan kemenangan,"}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["khafa", "yanha", "dhalla", "amara", "tanhar"],
+          "kata": ["dhalla", "tanhar", "khafa", "yanha", "amara"],
+          "ingat": {
+            "khafa": "Akarnya خ و ف, ajwaf.",
+            "yanha": "Akarnya ن ه ي, naqish.",
+            "dhalla": "Dua lamnya digabung, jadi mudha'af.",
+            "amara": "Diawali hamzah, jadi mahmuz.",
+            "tanhar": "Ada di adh-Dhuha ayat 10."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "96:9", "kata": ["أَرَءَيْتَ", "ٱلَّذِى", "يَنْهَىٰ"]},
+        {"lokasi": "96:12", "kata": ["أَوْ", "أَمَرَ", "بِٱلتَّقْوَىٰٓ"]},
+        {"lokasi": "53:2", "kata": ["مَا", "ضَلَّ", "صَاحِبُكُمْ", "وَمَا", "غَوَىٰ"]},
+        {"lokasi": "93:10", "kata": ["وَأَمَّا", "ٱلسَّآئِلَ", "فَلَا", "تَنْهَرْ"]},
+        {"lokasi": "79:40:1-5", "kata": ["وَأَمَّا", "مَنْ", "خَافَ", "مَقَامَ", "رَبِّهِۦ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "96:9:3",
+          "pilihan": ["khalaqa", "yanha", "khafa", "amara"],
+          "jawab": 1,
+          "alasan": "Akarnya ن ه ي, naqish."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "96:12:2",
+          "pilihan": ["yanha", "dhalla", "tanhar", "amara"],
+          "jawab": 3,
+          "alasan": "Akarnya أ م ر, mahmuz."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "53:2:2",
+          "pilihan": ["dhalla", "khafa", "jaa", "amara"],
+          "jawab": 0,
+          "alasan": "Akarnya ض ل ل, mudha'af."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "93:10:4",
+          "pilihan": ["yanha", "dhalla", "tanhar", "khafa"],
+          "jawab": 2,
+          "alasan": "Akarnya ن ه ر, salim."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "79:40:3",
+          "pilihan": ["amara", "khafa", "wajada", "yanha"],
+          "jawab": 1,
+          "alasan": "Akarnya خ و ف, ajwaf."
+        }
+      ]
+    }
+  ]
+}

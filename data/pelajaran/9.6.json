@@ -1,0 +1,475 @@
+{
+  "format": 1,
+  "id": "9.6",
+  "judul": "Mudha'af dan idgham",
+  "gambaran": "Mudha'af punya dua huruf akar yang kembar. Kadang digabung dengan tasydid, dan kadang ditulis dua kali.",
+  "poin": ["Dua huruf kembar di akar", "Kapan digabung, kapan terurai", "Bedanya dengan tasydid wazan"],
+  "warna": "fiil",
+  "kata": {"lokasi": "111:1:1", "teks": "تَبَّتْ", "bagian": ["تَ", "بَّ", "تْ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Mudha'af",
+          "kata": {"lokasi": "95:5:2", "teks": "رَدَدْنَـٰهُ", "bagian": ["رَ", "دَدْ", "نَـٰهُ"], "tandai": [1]},
+          "arti": "Fi'il yang dua huruf akarnya kembar.",
+          "isi": "Artinya Kami kembalikan dia. Akarnya ر د د, dan dua dalnya terlihat."
+        },
+        {
+          "nama": "Idgham",
+          "kata": {"lokasi": "111:1:1", "teks": "تَبَّتْ", "bagian": ["تَ", "بَّ", "تْ"], "tandai": [1]},
+          "arti": "Dua huruf yang sama digabung, lalu diberi tasydid.",
+          "isi": "Artinya binasa. Akarnya ت ب ب. Dua ba'-nya menjadi satu."
+        }
+      ],
+      "catatan": "Karena kata yang sama bisa tampak berbeda: kadang digabung, kadang terurai."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Digabung atau terurai",
+          "baris": [
+            {
+              "teks": "Digabung: ada tasydid",
+              "ket": "Lari. Akarnya ف ر ر",
+              "kata": {"lokasi": "80:34:2", "teks": "يَفِرُّ", "bagian": ["يَفِ", "رُّ"], "tandai": [1]}
+            },
+            {
+              "teks": "Terurai: huruf kedua mati",
+              "ket": "Kami kembalikan dia",
+              "kata": {"lokasi": "95:5:2", "teks": "رَدَدْنَـٰهُ", "bagian": ["رَ", "دَدْ", "نَـٰهُ"], "tandai": [1]}
+            },
+            {
+              "teks": "Terurai lagi",
+              "ket": "Mencurahkan. Akarnya ص ب ب",
+              "kata": {"lokasi": "80:25:2", "teks": "صَبَبْنَا", "bagian": ["صَ", "بَبْ", "نَا"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "{tasydid|tasydid} di عَلَّمَ bukan karena akar kembar. Akarnya ع ل م, dan tasydidnya dari {wazan|wazan} فَعَّلَ."
+    },
+    "dalam": {
+      "judul": "Kenapa kadang terurai?",
+      "isi": "{tasydid|Tasydid} artinya huruf pertama mati dan huruf kedua hidup. Kalau huruf kedua harus mati, keduanya ditulis terpisah.",
+      "baris": [
+        {
+          "teks": "Huruf kedua hidup: digabung",
+          "ket": "Ringan. Akarnya خ ف ف",
+          "kata": {"lokasi": "101:8:3", "teks": "خَفَّتْ", "bagian": ["خَ", "فَّ", "تْ"], "tandai": [1]}
+        },
+        {
+          "teks": "Huruf kedua mati: terurai",
+          "ket": "Kami belah. Akarnya ش ق ق",
+          "kata": {"lokasi": "80:26:2", "teks": "شَقَقْنَا", "bagian": ["شَ", "قَقْ", "نَا"], "tandai": [1]}
+        },
+        {
+          "teks": "Jazm, yang terurai",
+          "ket": "Murtad. Akarnya ر د د",
+          "kata": {"lokasi": "2:217:39", "teks": "يَرْتَدِدْ", "bagian": ["يَرْتَ", "دِدْ"], "tandai": [1]}
+        },
+        {
+          "teks": "Jazm, yang digabung",
+          "ket": "Kata yang sama, di ayat lain",
+          "kata": {"lokasi": "5:54:5", "teks": "يَرْتَدَّ", "bagian": ["يَرْتَ", "دَّ"], "tandai": [1]}
+        }
+      ],
+      "rujukan": "Syadza al-'Arf, bab idgham. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Coba ucapkan “mendadada” dengan cepat. Lidahmu ingin menggabungkan d yang berulang. Orang Arab juga begitu. Kalau dua huruf yang sama bertemu, keduanya digabung menjadi satu huruf bertasydid."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kapan huruf kembar digabung?",
+        "isi": [
+          "Huruf kedua dan ketiga akarnya sama. Kalau dua-duanya bisa berharakat, keduanya digabung dengan {tasydid|tasydid} supaya lidah tidak mengulang.",
+          "Saat diberi akhiran “kamu”, “aku”, atau “kami”, huruf terakhir harus mati. {tasydid|Tasydid} tidak bisa dipakai lagi, jadi dua huruf itu ditulis terpisah."
+        ],
+        "baris": [
+          {
+            "teks": "Huruf akhirnya hidup",
+            "ket": "Digabung dengan tasydid",
+            "kata": [{"bentuk": "رَدَّ"}]
+          },
+          {
+            "teks": "Huruf akhirnya mati",
+            "ket": "Ditulis dua kali",
+            "kata": [{"bentuk": "رَدَدْ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Radda menurut pelakunya",
+        "isi": "Semuanya dari akar ر د د, mengembalikan. Lihat huruf dalnya: satu bertasydid, atau dua.",
+        "grup": [
+          {
+            "nama": "Digabung",
+            "baris": [
+              {"nama": "Dia", "arti": "dia mengembalikan", "kata": {"bentuk": "رَدَّ"}, "baca": "radda"},
+              {"nama": "Mereka", "arti": "mereka mengembalikan", "kata": {"bentuk": "رَدُّوا"}, "baca": "radduu"}
+            ]
+          },
+          {
+            "nama": "Terurai",
+            "baris": [
+              {"nama": "Kamu", "arti": "kamu mengembalikan", "kata": {"bentuk": "رَدَدْتَ"}, "baca": "radadta"},
+              {"nama": "Aku", "arti": "aku mengembalikan", "kata": {"bentuk": "رَدَدْتُ"}, "baca": "radadtu"},
+              {"nama": "Kami", "arti": "kami mengembalikan", "kata": {"lokasi": "17:6:2", "teks": "رَدَدْنَا"}, "baca": "radadnaa"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Digabung atau diurai?",
+        "isi": "Lihat huruf kembar yang kedua.",
+        "baris": [
+          {
+            "teks": "Uraikan dulu",
+            "ket": "Radada, mengembalikan",
+            "kata": [{"bentuk": "رَدَدَ"}]
+          },
+          {
+            "teks": "Huruf kedua berharakat?",
+            "ket": "Gabungkan: radda",
+            "kata": [{"bentuk": "رَدَّ"}]
+          },
+          {
+            "teks": "Huruf kedua mati?",
+            "ket": "Uraikan, karena tasydid butuh huruf kedua yang hidup: radadtu",
+            "kata": [{"bentuk": "رَدَدْتُ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Masad ayat 1",
+        "isi": "{fiil|Fi'il} yang sama muncul dua kali. Cari huruf yang bertasydid.",
+        "ayat": {"lokasi": "111:1:1-5", "teks": "تَبَّتْ يَدَآ أَبِى لَهَبٍ وَتَبَّ"},
+        "baris": [
+          {
+            "arti": "binasalah. Ta' mati untuk perempuan",
+            "baca": "tabbat",
+            "kata": {"lokasi": "111:1:1", "teks": "تَبَّتْ", "bagian": ["تَ", "بَّ", "تْ"], "tandai": [1]}
+          },
+          {"arti": "kedua tangan. Dianggap perempuan", "baca": "yadaa", "kata": {"lokasi": "111:1:2", "teks": "يَدَآ"}},
+          {"arti": "Abu Lahab", "baca": "abii lahab", "kata": {"lokasi": "111:1:3-4", "teks": "أَبِى لَهَبٍ"}},
+          {
+            "arti": "dan dia binasa",
+            "baca": "wa-tabb",
+            "kata": {"lokasi": "111:1:5", "teks": "وَتَبَّ", "bagian": ["وَتَ", "بَّ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Di dua tempat itu, ba' kedua hidup. Jadi dua ba'-nya digabung."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {"salah": "Radda cuma punya dua huruf akar", "benar": "{tasydid|Tasydid} berarti dua huruf. Jadi akarnya tiga: ر د د."},
+          {
+            "salah": "Semua {tasydid|tasydid} adalah {idgham|idgham} dari akar kembar",
+            "benar": "Di عَلَّمَ, tasydidnya tambahan {wazan|wazan}. Uraikan akarnya: ع ل م, tidak ada yang kembar."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari yang terurai",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu fi'il mudha'af yang terurai.",
+          "ajak": "Cari dua huruf yang sama berdampingan.",
+          "ubin": [
+            {"kata": {"lokasi": "95:5:2", "teks": "رَدَدْنَـٰهُ"}},
+            {"kata": {"lokasi": "111:1:1", "teks": "تَبَّتْ"}},
+            {"kata": {"lokasi": "80:25:2", "teks": "صَبَبْنَا"}},
+            {"kata": {"lokasi": "55:2:1", "teks": "عَلَّمَ"}},
+            {"kata": {"lokasi": "80:26:2", "teks": "شَقَقْنَا"}},
+            {"kata": {"lokasi": "5:54:5", "teks": "يَرْتَدَّ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang huruf kembarnya terlihat dua-duanya.",
+          "nama": "Terurai",
+          "isi": "Benar. Huruf kembarnya terlihat dua-duanya, karena yang kedua mati."
+        },
+        {
+          "minta": "Mana yang tasydidnya karena akar kembar?",
+          "ajak": "Sebut akarnya dulu.",
+          "ubin": [
+            {"kata": {"lokasi": "55:2:1", "teks": "عَلَّمَ"}},
+            {"kata": {"lokasi": "107:1:3", "teks": "يُكَذِّبُ"}},
+            {"kata": {"lokasi": "111:1:1", "teks": "تَبَّتْ"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. Uraikan akarnya. Cari yang hurufnya kembar.",
+          "nama": "Akar kembar",
+          "kata": {"lokasi": "111:1:1", "teks": "تَبَّتْ"},
+          "isi": "Benar. Akarnya ت ب ب. Dua yang lain memakai wazan فَعَّلَ."
+        },
+        {
+          "minta": "Radadtu, aku mengembalikan. Kenapa tanpa tasydid?",
+          "ajak": "Ada sukun di huruf yang mana?",
+          "ubin": [
+            {"teks": "huruf kedua mati"},
+            {"teks": "huruf pertama mati"},
+            {"teks": "akarnya berbeda"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Lihat huruf sebelum akhirannya.",
+          "nama": "Terurai",
+          "kata": {"bentuk": "رَدَدْتُ"},
+          "isi": "Benar. Huruf yang mati tidak bisa menjadi bagian kedua dari tasydid."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Digabung dengan tasydid",
+      "isi": "Kalau huruf kembar yang kedua hidup, keduanya digabung. Jadi satu huruf bertasydid berarti dua huruf akar.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "binasa, ت ب ب", "kata": {"lokasi": "111:1:1", "teks": "تَبَّتْ", "bagian": ["تَ", "بَّ", "تْ"], "tandai": [1]}},
+          {
+            "label": "ringan, خ ف ف",
+            "kata": {"lokasi": "101:8:3", "teks": "خَفَّتْ", "bagian": ["خَ", "فَّ", "تْ"], "tandai": [1], "dari": ["khaffat"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Terurai kalau yang kedua mati",
+      "isi": "Akhiran “kami” membuat huruf sebelumnya mati. {tasydid|Tasydid} butuh huruf kedua yang hidup, jadi dua hurufnya ditulis terpisah.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "mencurahkan",
+            "kata": {"lokasi": "80:25:2", "teks": "صَبَبْنَا", "bagian": ["صَ", "بَبْ", "نَا"], "tandai": [1], "dari": ["shababna"]}
+          },
+          {
+            "label": "Kami belah",
+            "kata": {"lokasi": "80:26:2", "teks": "شَقَقْنَا", "bagian": ["شَ", "قَقْ", "نَا"], "tandai": [1], "dari": ["syaqaqna"]}
+          },
+          {
+            "label": "Kami kembalikan dia",
+            "kata": {"lokasi": "95:5:2", "teks": "رَدَدْنَـٰهُ", "bagian": ["رَ", "دَدْ", "نَـٰهُ"], "tandai": [1]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Tasydid dari akar, atau wazan?",
+      "isi": "Uraikan akarnya. Kalau dua hurufnya memang kembar, itu {idgham|idgham}. Kalau tidak, tasydidnya tambahan dari {wazan|wazan}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "ت ب ب, akar kembar", "kata": {"lokasi": "111:1:5", "teks": "وَتَبَّ", "bagian": ["وَتَ", "بَّ"], "tandai": [1]}},
+          {"label": "ع ل م, dari wazan", "kata": {"lokasi": "55:2:1", "teks": "عَلَّمَ", "bagian": ["عَ", "لَّ", "مَ"], "tandai": [1]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana mudha'af?",
+    "syarat": "fiil=mudhaaf",
+    "benar": "{kunci} mudha'af.",
+    "salah": "{pilihan} bukan mudha'af.",
+    "lulus": "Kamu bisa mengenali akar kembar. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "55:2:1", "teks": "عَلَّمَ", "alasan": "Akarnya ع ل م. Tasydidnya dari wazan."},
+          {"lokasi": "78:38:2", "teks": "يَقُومُ", "alasan": "Akarnya ق و م, ajwaf."},
+          {"lokasi": "80:34:2", "teks": "يَفِرُّ"},
+          {"lokasi": "109:2:2", "teks": "أَعْبُدُ", "alasan": "Akarnya ع ب د, shahih."}
+        ],
+        "jawab": 2,
+        "alasan": "Akarnya ف ر ر."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "95:5:2", "teks": "رَدَدْنَـٰهُ"},
+          {"lokasi": "99:4:2", "teks": "تُحَدِّثُ", "alasan": "Akarnya ح د ث. Tasydidnya dari wazan."},
+          {"lokasi": "94:2:1", "teks": "وَوَضَعْنَا", "alasan": "Akarnya و ض ع, mitsal."},
+          {"lokasi": "108:1:2", "teks": "أَعْطَيْنَـٰكَ", "alasan": "Akarnya ع ط و, naqish."}
+        ],
+        "jawab": 0,
+        "alasan": "Akarnya ر د د. Ditulis dua kali."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "107:1:3", "teks": "يُكَذِّبُ", "alasan": "Akarnya ك ذ ب. Tasydidnya dari wazan."},
+          {"lokasi": "82:6:4", "teks": "غَرَّكَ"},
+          {"lokasi": "104:2:2", "teks": "جَمَعَ", "alasan": "Akarnya ج م ع, shahih."},
+          {"lokasi": "96:10:3", "teks": "صَلَّىٰٓ", "alasan": "Akarnya ص ل و. Tasydidnya dari wazan."}
+        ],
+        "jawab": 1,
+        "alasan": "Akarnya غ ر ر."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "96:2:1", "teks": "خَلَقَ", "alasan": "Akarnya خ ل ق, shahih."},
+          {"lokasi": "112:1:1", "teks": "قُلْ", "alasan": "Akarnya ق و ل, ajwaf."},
+          {"lokasi": "93:3:2", "teks": "وَدَّعَكَ", "alasan": "Akarnya و د ع, mitsal."},
+          {"lokasi": "80:26:2", "teks": "شَقَقْنَا"}
+        ],
+        "jawab": 3,
+        "alasan": "Akarnya ش ق ق. Ditulis dua kali."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "79:40:3", "teks": "خَافَ", "alasan": "Akarnya خ و ف, ajwaf."},
+          {"lokasi": "101:6:3", "teks": "ثَقُلَتْ", "alasan": "Akarnya ث ق ل, shahih."},
+          {"lokasi": "101:8:3", "teks": "خَفَّتْ"},
+          {"lokasi": "83:11:2", "teks": "يُكَذِّبُونَ", "alasan": "Akarnya ك ذ ب. Tasydidnya dari wazan."}
+        ],
+        "jawab": 2,
+        "alasan": "Akarnya خ ف ف."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Dua huruf akar yang kembar",
+    "baris": [
+      {
+        "kata": {"lokasi": "111:1:1", "teks": "تَبَّتْ", "bagian": ["تَ", "بَّ", "تْ"], "tandai": [1]},
+        "teks": "Huruf kedua hidup: digabung"
+      },
+      {
+        "kata": {"lokasi": "95:5:2", "teks": "رَدَدْنَـٰهُ", "bagian": ["رَ", "دَدْ", "نَـٰهُ"], "tandai": [1]},
+        "teks": "Huruf kedua mati: terurai"
+      },
+      {"kata": {"lokasi": "2:217:39", "teks": "يَرْتَدِدْ", "bagian": ["يَرْتَ", "دِدْ"], "tandai": [1]}, "teks": "Jazm: boleh terurai"},
+      {"kata": {"lokasi": "5:54:5", "teks": "يَرْتَدَّ", "bagian": ["يَرْتَ", "دَّ"], "tandai": [1]}, "teks": "Jazm: boleh juga digabung"}
+    ],
+    "isi": "Satu huruf bertasydid berarti dua huruf. Uraikan akarnya untuk tahu apakah hurufnya memang kembar.",
+    "selain": {
+      "kata": {"lokasi": "55:2:1", "teks": "عَلَّمَ", "bagian": ["عَ", "لَّ", "مَ"], "tandai": [1]},
+      "teks": "Tasydid dari wazan, akarnya ع ل م."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua mudha'af",
+      "syarat": ["fiil=mudhaaf"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "80:25", "kata": ["أَنَّا", "صَبَبْنَا", "ٱلْمَآءَ", "صَبًّا"]}],
+          "petunjuk": "Ketuk mudha'afnya. Ada satu.",
+          "jawab": ["80:25:2"],
+          "umpan": {
+            "80:25:1": "Artinya sesungguhnya Kami. Itu huruf dan kata ganti.",
+            "80:25:2": "Benar, artinya mencurahkan. Akarnya ص ب ب.",
+            "80:25:3": "Artinya air. Itu isim.",
+            "80:25:4": "Ini mashdarnya, jadi isim."
+          },
+          "alasan": "Ba' kedua mati, jadi dua-duanya ditulis.",
+          "arti": {"ayat": "80:25", "teks": "Sesungguhnya Kami benar-benar telah mencurahkan air (dari langit),"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "111:1", "kata": ["تَبَّتْ", "يَدَآ", "أَبِى", "لَهَبٍ", "وَتَبَّ"]}],
+          "petunjuk": "Ketuk mudha'afnya. Ada dua.",
+          "jawab": ["111:1:1", "111:1:5"],
+          "umpan": {
+            "111:1:1": "Benar, akarnya ت ب ب. Cari lagi.",
+            "111:1:2": "Artinya kedua tangan. Itu isim.",
+            "111:1:3": "Artinya bapak. Itu isim.",
+            "111:1:4": "Artinya Lahab. Itu isim.",
+            "111:1:5": "Benar, akarnya ت ب ب juga. Cari lagi."
+          },
+          "alasan": "Dua ba'-nya digabung dengan tasydid.",
+          "arti": {"ayat": "111:1", "teks": "Binasalah kedua tangan Abu Lahab dan sesungguhnya dia akan binasa."}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "104:2", "kata": ["ٱلَّذِى", "جَمَعَ", "مَالًا", "وَعَدَّدَهُۥ"]}],
+          "petunjuk": "Ketuk mudha'afnya. Ada satu.",
+          "jawab": ["104:2:4"],
+          "umpan": {
+            "104:2:1": "Artinya yang. Itu isim.",
+            "104:2:2": "Artinya mengumpulkan. Akarnya ج م ع, shahih.",
+            "104:2:3": "Artinya harta. Itu isim.",
+            "104:2:4": "Benar, artinya dan menghitungnya. Akarnya ع د د."
+          },
+          "alasan": "Wazannya فَعَّلَ, dan akarnya juga kembar: ع د د.",
+          "arti": {"ayat": "104:2", "teks": "yang mengumpulkan harta dan menghitung-hitungnya,"}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["shababna", "syaqaqna", "yafirru", "khaffat", "yamassu"],
+          "kata": ["yafirru", "khaffat", "shababna", "yamassu", "syaqaqna"],
+          "ingat": {
+            "shababna": "Akarnya ص ب ب.",
+            "syaqaqna": "Seakar dengan terbelah, insyaqqa.",
+            "yafirru": "Ada di surah 'Abasa.",
+            "khaffat": "Lawannya berat, tsaqulat.",
+            "yamassu": "Akarnya م س س."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "80:25", "kata": ["أَنَّا", "صَبَبْنَا", "ٱلْمَآءَ", "صَبًّا"]},
+        {"lokasi": "80:26", "kata": ["ثُمَّ", "شَقَقْنَا", "ٱلْأَرْضَ", "شَقًّا"]},
+        {"lokasi": "80:34", "kata": ["يَوْمَ", "يَفِرُّ", "ٱلْمَرْءُ", "مِنْ", "أَخِيهِ"]},
+        {"lokasi": "101:8", "kata": ["وَأَمَّا", "مَنْ", "خَفَّتْ", "مَوَٰزِينُهُۥ"]},
+        {"lokasi": "56:79", "kata": ["لَّا", "يَمَسُّهُۥٓ", "إِلَّا", "ٱلْمُطَهَّرُونَ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "80:25:2",
+          "pilihan": ["syaqaqna", "anzala", "shababna", "akhraja"],
+          "jawab": 2,
+          "alasan": "Akarnya ص ب ب."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "80:26:2",
+          "pilihan": ["syaqaqna", "shababna", "khalaqa", "wadhaa"],
+          "jawab": 0,
+          "alasan": "Akarnya ش ق ق."
+        },
+        {"id": "ayat-3", "nyala": "80:34:2", "pilihan": ["yaqum", "khafa", "tasir", "yafirru"], "jawab": 3, "alasan": "Akarnya ف ر ر."},
+        {
+          "id": "ayat-4",
+          "nyala": "101:8:3",
+          "pilihan": ["tsaqulat", "khaffat", "khaba", "tabbat"],
+          "jawab": 1,
+          "alasan": "Akarnya خ ف ف. Lawan dari berat."
+        },
+        {"id": "ayat-5", "nyala": "56:79:2", "pilihan": ["yalamu", "yafirru", "yamassu", "yanha"], "jawab": 2, "alasan": "Akarnya م س س."}
+      ]
+    }
+  ]
+}

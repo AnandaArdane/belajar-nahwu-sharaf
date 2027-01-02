@@ -711,6 +711,29 @@ function berwazan(k, r, cocok) {
   return nomor === null ? null : cocok(nomor);
 }
 
+/**
+ * Golongan fi'il menurut huruf akarnya, misalnya `mitsal` untuk akar yang diawali و atau ي. Satu fi'il bisa dua golongan:
+ * جَآءَ ajwaf sekaligus mahmuz. Lafif punya dua huruf 'illat, dan kitab berbeda-beda menyebutnya mitsal atau naqish juga,
+ * jadi hasilnya null kalau yang ditanya salah satunya. Akar empat huruf dan لَيْسَ, yang tidak punya mudhari', juga null.
+ */
+const ILLAT = /[وي]/;
+const GOLONGAN = {
+  mitsal: ([a]) => ILLAT.test(a),
+  ajwaf: ([, b]) => ILLAT.test(b),
+  naqish: ([, , c]) => ILLAT.test(c),
+  mahmuz: (akar) => akar.includes('ء'),
+  mudhaaf: ([, b, c]) => b === c,
+};
+function bergolongan(nama, k, r) {
+  if (k.jenis !== 'fiil') return k.jenis.includes('fiil') ? null : false;
+  const akar = k.akar.split(' ');
+  if (akar.length !== 3 || k.akar === 'ل ي س' || inti(r.potongan.get(k.lokasi)).length > 1) return null;
+  const lafif = akar.filter((h) => ILLAT.test(h)).length > 1;
+  if (nama === 'lafif') return lafif;
+  const cocok = GOLONGAN[nama](akar);
+  return lafif && cocok && nama !== 'mahmuz' ? null : cocok;
+}
+
 /** Apakah satu potongan kata adalah huruf dengan tugas itu, misalnya `jar`. */
 export function hurufBertugas(tugas, p) {
   if (p.jenis !== 'huruf') return false;
@@ -1027,6 +1050,8 @@ export function penuhi(syarat, k, r) {
     const t = tempelan(potongan);
     return t && TEMPELAN[syarat](t, potongan);
   }
+  const golongan = /^fiil=(mitsal|ajwaf|naqish|lafif|mahmuz|mudhaaf)$/.exec(syarat)?.[1];
+  if (golongan) return bergolongan(golongan, k, r);
   if (syarat === 'fiil=mazid') return berwazan(k, r, (n) => n !== '1');
   const wazan = /^fiil=wazan(\d+)$/.exec(syarat)?.[1];
   if (wazan) return berwazan(k, r, (n) => n === wazan);
