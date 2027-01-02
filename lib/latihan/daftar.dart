@@ -1,6 +1,7 @@
 import '../data/pelajaran.dart';
 import 'akar.dart';
 import 'arti_ayat.dart';
+import 'bedah.dart';
 import 'buru.dart';
 import 'cari_arti.dart';
 import 'kembar.dart';
@@ -17,6 +18,7 @@ import 'tashrif.dart';
 final _jenis = <String, BacaLatihan>{
   'akar': (json, materi, _) => LatihanAkar.baca(json, materi),
   'arti-ayat': (json, materi, _) => LatihanArtiAyat.baca(json, materi),
+  'bedah': (json, materi, _) => LatihanBedah.baca(json, materi),
   'buru': (json, materi, _) => LatihanBuru.baca(json, materi),
   'cari-arti': LatihanCariArti.baca,
   'kembar': (json, materi, _) => LatihanKembar.baca(json, materi),

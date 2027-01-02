@@ -322,6 +322,42 @@ test('kenapa harakatnya begitu', () => {
   assert.deepEqual(DITANYA.kenapa(contoh.soal[0]), ['110:1:3']);
 });
 
+test('bedah ayat', () => {
+  const contoh = bacaJson('data/pelajaran/11.5.json').latihan.find((l) => l.jenis === 'bedah');
+  const periksa = (ubah = () => {}, { sampai = '11.5' } = {}) => {
+    const c = new Konteks(r, sampai);
+    const b = salin(contoh);
+    ubah(b.soal[0].kata, b.soal[0], b);
+    periksaBabak(c, b, 'bedah', LATIHAN);
+    return c.masalah.join('\n');
+  };
+  assert.equal(periksa(), '');
+  assert.match(periksa(undefined, { sampai: '6.5' }), /kedudukan=maful-bih baru diajarkan di 6\.6/);
+  // Kedudukan, i'rab, tanda, jenis, dan 'amilnya dari data.
+  assert.match(periksa((k) => { k[1].jawab = 0; }), /juga memenuhi kedudukan=mudhaf-ilaih/);
+  assert.match(periksa((k) => { k[0].irab = 'nashab'; }), /irab: menurut data: jar/);
+  assert.match(periksa((k) => { k[0].tanda = 'fathah'; }), /tanda: menurut data: kasrah/);
+  assert.match(periksa((k) => { k[0].jenis = 'Huruf'; }), /jenis: \S+ isim/);
+  assert.match(periksa((k) => { k[0].jenis = 'Isim, karena diawali ال'; }), /tidak diawali ال/);
+  assert.match(periksa((k) => { k[0].amil.kata = { lokasi: '113:4:1', teks: k[0].amil.kata.teks }; }), /'amilnya menurut data: \S+ \(113:4:1:2\)/);
+  assert.match(periksa((k) => { k[2].amil.kata = k[1].amil.kata; }), /'amilnya menurut data: \S+ \(113:4:4:1\)/);
+  assert.match(periksa((k) => { k[1].amil.nama = 'Huruf jar'; }), /'amilnya bukan huruf menurut data/);
+  // Contohnya sekedudukan, dari ayat lain yang disebut.
+  assert.match(periksa((k) => { k[1].mirip = k[0].mirip; }), /majrur, sedangkan \S+ mudhaf-ilaih/);
+  assert.match(periksa((k) => { k[2].mirip.kata = { lokasi: '113:4:2', teks: k[1].amil.kata.teks }; }), /harus dari ayat lain/);
+  assert.match(periksa((k) => { k[2].mirip.teks = 'Ayat 5: dari kejahatan'; }), /bukan ayat 5/);
+  assert.match(periksa((k) => { delete k[0].keliru[1]; }), /keliru: 1 belum diisi/);
+  // Semua kata di ayatnya ditanyakan atau disebut.
+  assert.match(periksa((k) => { k.pop(); }), /lain: 113:4:5 belum diisi/);
+  assert.match(periksa((k) => { k.push(k[0]); }), /ditanyakan dua kali/);
+  assert.match(periksa((_, s) => { s.lain['113:4:4'] = 'Isim'; }), /huruf menurut data/);
+  assert.match(periksa((_, s) => { s.arti.teks = 'dan dari'; }), /tidak sama dengan terjemahannya/);
+  assert.match(periksa((_, s) => { s.rujukan = ["I'rab al-Qur'an"]; }), /berakhir dengan tautannya/);
+  assert.match(periksa((_, s, b) => { b.pilihan[0].teks = 'Mubtada'; }), /Mubtada bukan nama kedudukan=majrur/);
+  assert.match(periksa((_, s, b) => { b.pilihan[0].syarat = 'al'; }), /al bukan kedudukan/);
+  assert.deepEqual(DITANYA.bedah(contoh.soal[0]), ['113:4:2', '113:4:3', '113:4:5']);
+});
+
 test('kembar beda', () => {
   const contoh = bacaJson('alat/pelajaran/uji/kembar.json').latihan[0];
   const kata = (lokasi) => ({ lokasi, teks: r.kata.get(lokasi).teks });

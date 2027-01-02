@@ -15,6 +15,7 @@ export const BATAS = {
   arabDaftar: 14,
   kenapaAyat: 70, // 2 baris di latihan kenapa
   kaidah: 60, // 2 baris
+  bantuan: 34, // 1 baris di latihan bedah, tanpa kata Arab di sampingnya
   tahap: 30, // 1 baris di atas judul pelajaran
   jalur: 40, // 2 baris di jalur belajar
   gambaran: 125, // 3 baris di penjelasan singkat
@@ -190,6 +191,16 @@ export class Konteks {
       for (const k of kata) isi.set(k.lokasi, k);
     });
     return isi;
+  }
+
+  /** Arti ayat yang tampil di satu soal, { ayat, teks }. Harus sama dengan terjemahannya. */
+  artiSoal(arti, ayat, d) {
+    if (!this.bidang(arti, d, ['ayat', 'teks'])) return;
+    const { ayat: nomor, teks } = arti;
+    if (![...ayat.keys()].some((l) => l.startsWith(`${nomor}:`))) this.catat(d, `arti ${nomor} bukan arti ayat di soal ini`);
+    // Nomor catatan kaki seperti [8] tidak ikut ditampilkan.
+    else if (teks !== this.r.arti[nomor]?.arti.replace(/\[\d+\]/g, '')) this.catat(d, `arti ${nomor} tidak sama dengan terjemahannya`);
+    else if (teks.length > BATAS.isi) this.catat(d, `arti ${nomor} ${teks.length} huruf, batasnya ${BATAS.isi}`);
   }
 
   /** Kosakata yang sudah diajarkan, atau null. */

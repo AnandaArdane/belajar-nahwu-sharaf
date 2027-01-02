@@ -14,6 +14,10 @@
    "name": "Desain"
   },
   {
+   "id": "bantuan",
+   "name": "Bantuan bertahap"
+  },
+  {
    "id": "teori",
    "name": "Teori sebelum contoh"
   },
@@ -2167,6 +2171,96 @@
    "title": "Selesai mencoba",
    "is_interactive": true,
    "page": "teoriwarna"
+  },
+  "Bedah.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Kata pertama",
+   "is_interactive": true,
+   "page": "bantuan"
+  },
+  "BedahMulai.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Kata kedua, belum dibantu",
+   "is_interactive": true,
+   "page": "bantuan"
+  },
+  "BedahBantu1.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Bantuan pertama dibuka",
+   "is_interactive": true,
+   "page": "bantuan"
+  },
+  "BedahBantu2.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Bantuan kedua dibuka",
+   "is_interactive": true,
+   "page": "bantuan"
+  },
+  "BedahBantu3.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Semua bantuan dibuka",
+   "is_interactive": true,
+   "page": "bantuan"
+  },
+  "BedahKeliru.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Kalau keliru",
+   "is_interactive": true,
+   "page": "bantuan"
+  },
+  "BedahBenar.dc.html": {
+   "x": 470,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Benar",
+   "is_interactive": true,
+   "page": "bantuan"
+  },
+  "BedahRagu.dc.html": {
+   "x": 940,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Saya belum yakin",
+   "is_interactive": true,
+   "page": "bantuan"
+  },
+  "BedahHasil.dc.html": {
+   "x": 1410,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Hasil, dengan bantuan",
+   "is_interactive": true,
+   "page": "bantuan"
+  },
+  "BedahHasilSendiri.dc.html": {
+   "x": 1880,
+   "y": 1200,
+   "w": 390,
+   "h": 844,
+   "title": "Hasil, tanpa bantuan",
+   "is_interactive": true,
+   "page": "bantuan"
   }
  },
  "order": [
@@ -2403,7 +2497,17 @@
   "CobaHurufSalah.dc.html",
   "CobaHurufBenar.dc.html",
   "CobaHurufLagi.dc.html",
-  "CobaHurufSelesai.dc.html"
+  "CobaHurufSelesai.dc.html",
+  "Bedah.dc.html",
+  "BedahMulai.dc.html",
+  "BedahBantu1.dc.html",
+  "BedahBantu2.dc.html",
+  "BedahBantu3.dc.html",
+  "BedahKeliru.dc.html",
+  "BedahBenar.dc.html",
+  "BedahRagu.dc.html",
+  "BedahHasil.dc.html",
+  "BedahHasilSendiri.dc.html"
  ],
  "notes": {
   "t1": {
@@ -2777,6 +2881,22 @@
    "kind": "title1",
    "maxW": 3700,
    "page": "teoriwarna"
+  },
+  "bantuan-1": {
+   "x": 0,
+   "y": -230,
+   "text": "11.5 Bedah mandiri: bantuan dibuka satu per satu",
+   "kind": "title1",
+   "maxW": 2270,
+   "page": "bantuan"
+  },
+  "bantuan-2": {
+   "x": 0,
+   "y": 970,
+   "text": "Sesudah menjawab, dan hasilnya",
+   "kind": "title1",
+   "maxW": 2270,
+   "page": "bantuan"
   }
  },
  "designSystems": []

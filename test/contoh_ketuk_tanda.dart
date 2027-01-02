@@ -59,7 +59,7 @@ class _ContohKetukTandaState extends State<ContohKetukTanda> {
                   catatKata: (_) {},
                   terakhir: _ke == semua.length - 1,
                   teksAkhir: null,
-                  jawab: ({required benar}) => _benar = benar,
+                  jawab: ({required benar, tuntas = false}) => _benar = benar,
                   lanjut: () {
                     widget.lapor?.call(soal.id, !_benar);
                     setState(() => _ke = (_ke + 1) % semua.length);

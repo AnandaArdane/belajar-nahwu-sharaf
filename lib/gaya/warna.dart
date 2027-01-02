@@ -10,6 +10,9 @@ abstract final class Warna {
   static const unguSedang = Color(0xFF54255F);
   static const kuning = Color(0xFFFFCF33);
 
+  /// Garis pemisah di atas [kuning].
+  static const garisKuning = Color(0xFFE0AE0F);
+
   /// Latar pilihan dan kotak keterangan.
   static const lembut = Color(0xFFF6F0F8);
 

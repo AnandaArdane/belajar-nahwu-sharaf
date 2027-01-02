@@ -70,6 +70,9 @@ class _LayarLatihanState extends State<LayarLatihan> {
   /// Hasil soal yang sekarang. Kosong selama belum dijawab.
   bool? _benar;
 
+  /// Soal yang sekarang tidak perlu diulang, lihat [Giliran.jawab].
+  bool _tuntas = false;
+
   /// Lihat [Giliran.maju].
   int _maju = 0;
 
@@ -79,10 +82,13 @@ class _LayarLatihanState extends State<LayarLatihan> {
 
   Antrean _mulai() => Antrean(_latihan.idSoal.length);
 
-  void _jawab({required bool benar}) {
+  void _jawab({required bool benar, bool tuntas = false}) {
     if (_benar != null) return;
     widget.dijawab?.call(_latihan.idSoal[_antrean.sekarang], benar: benar);
-    setState(() => _benar = benar);
+    setState(() {
+      _benar = benar;
+      _tuntas = benar || tuntas;
+    });
   }
 
   void _catatSoal() {
@@ -106,21 +112,21 @@ class _LayarLatihanState extends State<LayarLatihan> {
   void _mulaiGiliran() {
     _giliran++;
     _benar = null;
+    _tuntas = false;
     _maju = 0;
   }
 
   void _lanjut() {
-    final benar = _benar;
-    if (benar == null || _selesai) return;
+    if (_benar == null || _selesai) return;
     _catatSoal();
-    if (benar && _antrean.terakhir && _ke == widget.latihan.length - 1) {
+    if (_tuntas && _antrean.terakhir && _ke == widget.latihan.length - 1) {
       // Soal terakhir tetap tampil sampai layar berikutnya dibuka.
       _selesai = true;
       widget.selesai(_keliru);
       return;
     }
     setState(() {
-      _antrean.lanjut(benar: benar);
+      _antrean.lanjut(benar: _tuntas);
       if (_antrean.habis) {
         _ke++;
         _antrean = _mulai();
@@ -142,7 +148,7 @@ class _LayarLatihanState extends State<LayarLatihan> {
     }
     return (
       nama: 'Soal selesai:',
-      maju: _antrean.selesai + (_benar == true ? 1 : 0),
+      maju: _antrean.selesai + (_tuntas ? 1 : 0),
       dari: _antrean.jumlah,
     );
   }

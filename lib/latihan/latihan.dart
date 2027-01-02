@@ -71,7 +71,10 @@ class Giliran {
 
   /// Dipanggil sekali, begitu jawabannya diketahui. Kemajuan bertambah kalau
   /// benar, dan soal yang keliru diulang di akhir.
-  final void Function({required bool benar}) jawab;
+  ///
+  /// [tuntas] diisi kalau bagian yang keliru sudah diulang di dalam soalnya.
+  /// Soalnya tetap dicatat pernah keliru, tetapi tidak diulang lagi.
+  final void Function({required bool benar, bool tuntas}) jawab;
 
   /// Membuka soal berikutnya, setelah [jawab].
   final VoidCallback lanjut;
