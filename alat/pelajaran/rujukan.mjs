@@ -793,6 +793,22 @@ function fiilKhusus(nama, k, r) {
   return fiil.length > 1 ? null : fiil.length === 1 && FIIL_KHUSUS[nama].test(fiil[0].lema);
 }
 
+/** Mudhaf ilaih yang lolos saringan. null untuk kata mabni, kata berdhamir, dan yang berlabel Poss tetapi disisihkan. */
+function isimMudhafIlaih(k, r) {
+  const potongan = r.potongan.get(k.lokasi);
+  const isim = inti(potongan).filter((p) => p.jenis === 'isim');
+  if (!isim.length) return false;
+  if (akhiranDhamir(potongan).length || isim.some((p) => MABNI.includes(p.kelas))) return null;
+  // Keterangan waktu yang tidak jar, misalnya إِذَا, jelas bukan mudhaf ilaih.
+  if (isim.some((p) => !MURAB.includes(p.kelas))) return isim.some((p) => p.bentuk.includes('irab=jar')) ? null : false;
+  // Sumber mencatat مَعَ sebagai huruf jar, sedangkan kitab menyebutnya zharaf yang menjadi mudhaf.
+  const a = sebelum(k, r);
+  if (a && inti(r.potongan.get(a.lokasi)).some((p) => /^مَع\d?$/u.test(p.lema))) return null;
+  const i = r.irab.get(k.lokasi);
+  if (i) return i.kedudukan === 'mudhaf-ilaih';
+  return berlabel(k, r, 'Poss') || !r.label.has(k.lokasi) ? null : false;
+}
+
 // Huruf yang menempel di depan isim, untuk 10.12: wawu sumpah, dan lam yang menguatkan.
 const DEPAN = { sumpah: (p) => sumpah(p), penguat: (p) => p.kelas === 'EMPH' && p.peran === 'awalan' };
 
@@ -1088,6 +1104,7 @@ export function penuhi(syarat, k, r) {
   if (syarat.startsWith('isim=') && DARI_FIIL.includes(syarat.slice(5))) return isimBerkedudukan(syarat.slice(5), k, r);
   if (syarat.startsWith('isim=') && Object.hasOwn(PELENGKAP, syarat.slice(5))) return berpelengkap(syarat.slice(5), k, r);
   if (syarat === 'isim=adad') return bilangan(k, r);
+  if (syarat === 'isim=mudhaf-ilaih') return isimMudhafIlaih(k, r);
   // Isim yang didahului wawu sumpah atau lam penguat, untuk latihan buru.
   const depan = /^isim=(sumpah|penguat)$/.exec(syarat)?.[1];
   if (depan) return inti(r.potongan.get(k.lokasi)).every((p) => p.jenis === 'isim') && r.potongan.get(k.lokasi).some(DEPAN[depan]);

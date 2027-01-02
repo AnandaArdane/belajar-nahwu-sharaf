@@ -1,0 +1,624 @@
+{
+  "format": 1,
+  "id": "11.4",
+  "judul": "Bedah an-Nashr dan al-'Ashr",
+  "pendek": "An-Nashr dan al-'Ashr",
+  "gambaran": "Di dua surah ini satu kalimat melewati beberapa ayat: ada syarat dan jawabnya, lalu sumpah dan pengecualiannya.",
+  "poin": ["Syarat yang dijawab di ayat 3", "Hal yang mirip maf'ul bih", "Pengecualian yang melewati ayat"],
+  "warna": "netral",
+  "kata": {"lokasi": "110:1:1-2", "teks": "إِذَا جَآءَ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "An-Nashr",
+          "kata": {"lokasi": "110:1:1", "teks": "إِذَا"},
+          "arti": "Diawali syarat: apabila.",
+          "isi": "Jawabnya baru datang di ayat 3: maka bertasbihlah."
+        },
+        {
+          "nama": "Al-'Ashr",
+          "kata": {"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ", "bagian": ["وَ", "ٱلْعَصْرِ"], "tandai": [0]},
+          "arti": "Diawali sumpah: demi masa.",
+          "isi": "Yang ditegaskan dengan sumpah itu ada di ayat 2."
+        }
+      ],
+      "catatan": "Karena di sini satu kalimat melewati beberapa ayat. Jangan berhenti membedah di akhir ayat."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "An-Nashr",
+          "baris": [
+            {
+              "teks": "Fa'il dan ma'thuf",
+              "ket": "Pertolongan, dan kemenangan",
+              "kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ", "bagian": ["وَ", "ٱلْفَتْحُ"], "tandai": [0]}
+            },
+            {
+              "teks": "Hal",
+              "ket": "Berbondong-bondong",
+              "kata": {"lokasi": "110:2:7", "teks": "أَفْوَاجًا", "bagian": ["أَفْوَا", "جًا"], "tandai": [1]}
+            }
+          ]
+        },
+        {
+          "judul": "Al-'Ashr",
+          "baris": [
+            {"teks": "Khabar إِنَّ", "ket": "Benar-benar dalam kerugian", "kata": {"lokasi": "103:2:3-4", "teks": "لَفِى خُسْرٍ"}},
+            {"teks": "Istitsna'", "ket": "Kecuali orang-orang yang", "kata": {"lokasi": "103:3:1-2", "teks": "إِلَّا ٱلَّذِينَ"}}
+          ]
+        }
+      ],
+      "awas": "أَفْوَاجًا bukan {mafulbih|maf'ul bih}. Yang dilihat adalah manusia. Ini keadaan mereka saat masuk."
+    },
+    "dalam": {
+      "judul": "Yang halus di dua surah ini",
+      "isi": "Bagian ini sering terlewat.",
+      "baris": [
+        {
+          "teks": "Kalimat menjadi hal",
+          "ket": "Mereka masuk. Ini juga keadaan manusia",
+          "kata": {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ"}
+        },
+        {
+          "teks": "“Manusia” berarti semua manusia",
+          "ket": "Karena itu bisa dikecualikan",
+          "kata": {"lokasi": "103:2:2", "teks": "ٱلْإِنسَـٰنَ"}
+        },
+        {
+          "teks": "Nashab dengan kasrah",
+          "ket": "Amal-amal saleh. Jamak muannats salim",
+          "kata": {"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ", "bagian": ["ٱلصَّـٰلِحَـٰ", "تِ"], "tandai": [1]}
+        },
+        {"teks": "Mabni, di tempat nashab", "ket": "Orang-orang yang", "kata": {"lokasi": "103:3:2", "teks": "ٱلَّذِينَ"}}
+      ],
+      "rujukan": "I'rab an-Nashr, mawdoo3.com. I'rab al-Quran wa Bayanuh"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Kalau kamu berkata “kalau hujan reda...” lalu diam, pendengar akan menunggu. An-Nashr juga membuat kita menunggu: “apabila” di ayat 1 baru dijawab di ayat 3.",
+          "Jadi bacalah tiga ayatnya sebagai satu kalimat."
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Membaca kalimat yang melewati ayat",
+        "isi": "Contohnya surah an-Nashr.",
+        "baris": [
+          {
+            "teks": "Temukan pembukanya",
+            "ket": "Apabila",
+            "kata": [{"lokasi": "110:1:1", "teks": "إِذَا"}]
+          },
+          {
+            "teks": "Kumpulkan isi syaratnya",
+            "ket": "Datang pertolongan, dan engkau melihat manusia",
+            "kata": [
+              {"lokasi": "110:1:2", "teks": "جَآءَ"},
+              {"lokasi": "110:2:1", "teks": "وَرَأَيْتَ"}
+            ]
+          },
+          {
+            "teks": "Cari jawabnya",
+            "ket": "Ditandai fa': maka bertasbihlah",
+            "kata": [{"lokasi": "110:3:1", "teks": "فَسَبِّحْ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "An-Nashr ayat 1",
+        "isi": "Apabila telah datang pertolongan Allah dan kemenangan.",
+        "ayat": {"lokasi": "110:1:1-5", "teks": "إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ"},
+        "baris": [
+          {"arti": "apabila. Zharaf yang berarti syarat, mabni", "baca": "idzaa", "kata": {"lokasi": "110:1:1", "teks": "إِذَا"}},
+          {"arti": "telah datang. Madhi, mabni", "baca": "jaa-a", "kata": {"lokasi": "110:1:2", "teks": "جَآءَ"}},
+          {"arti": "pertolongan. Fa'il, rafa'. Juga mudhaf", "baca": "nashru", "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}},
+          {"arti": "Allah. Mudhaf ilaih, jar", "baca": "allaahi", "kata": {"lokasi": "110:1:4", "teks": "ٱللَّهِ"}},
+          {
+            "arti": "dan kemenangan. Ma'thuf, rafa'",
+            "baca": "wal-fathu",
+            "kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ", "bagian": ["وَ", "ٱلْفَتْحُ"], "tandai": [0]}
+          }
+        ],
+        "penutup": "Kalimatnya belum selesai. Apabila itu terjadi, lalu apa?"
+      },
+      {
+        "jenis": "bedah",
+        "judul": "An-Nashr ayat 2, bagian pertama",
+        "isi": "Dan engkau melihat manusia, mereka masuk.",
+        "ayat": {"lokasi": "110:2:1-3", "teks": "وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ"},
+        "baris": [
+          {"arti": "dan engkau melihat. Madhi, pelakunya engkau", "baca": "wa-ra-aita", "kata": {"lokasi": "110:2:1", "teks": "وَرَأَيْتَ"}},
+          {"arti": "manusia. Maf'ul bih, nashab", "baca": "an-naasa", "kata": {"lokasi": "110:2:2", "teks": "ٱلنَّاسَ"}},
+          {"arti": "mereka masuk. Mudhari', rafa' dengan nun", "baca": "yadkhuluuna", "kata": {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ"}}
+        ],
+        "penutup": "Kalimat “mereka masuk” di tempat {nashab|nashab}, sebagai hal: keadaan manusia saat dilihat."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "An-Nashr ayat 2, bagian kedua",
+        "isi": "Ke dalam agama Allah, berbondong-bondong.",
+        "ayat": {"lokasi": "110:2:4-7", "teks": "فِى دِينِ ٱللَّهِ أَفْوَاجًا"},
+        "baris": [
+          {"arti": "ke dalam. Huruf jar", "baca": "fii", "kata": {"lokasi": "110:2:4", "teks": "فِى"}},
+          {"arti": "agama. Majrur, jar. Juga mudhaf", "baca": "diini", "kata": {"lokasi": "110:2:5", "teks": "دِينِ"}},
+          {"arti": "Allah. Mudhaf ilaih, jar", "baca": "allaahi", "kata": {"lokasi": "110:2:6", "teks": "ٱللَّهِ"}},
+          {"arti": "berbondong-bondong. Hal, nashab", "baca": "afwaajan", "kata": {"lokasi": "110:2:7", "teks": "أَفْوَاجًا"}}
+        ],
+        "penutup": "Hal menjelaskan keadaan mereka saat masuk. Yang dilihat tetap manusia."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "An-Nashr ayat 3",
+        "isi": "Maka bertasbihlah dengan memuji Tuhanmu, dan mohonlah ampun kepada-Nya.",
+        "ayat": {"lokasi": "110:3:1-4", "teks": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ"},
+        "baris": [
+          {
+            "arti": "maka bertasbihlah. Fa' jawab, lalu amr",
+            "baca": "fa-sabbih",
+            "kata": {"lokasi": "110:3:1", "teks": "فَسَبِّحْ", "bagian": ["فَ", "سَبِّحْ"], "tandai": [0]}
+          },
+          {"arti": "dengan memuji. Jar majrur. Juga mudhaf", "baca": "bi-hamdi", "kata": {"lokasi": "110:3:2", "teks": "بِحَمْدِ"}},
+          {"arti": "Tuhanmu. Mudhaf ilaih, jar", "baca": "rabbika", "kata": {"lokasi": "110:3:3", "teks": "رَبِّكَ"}},
+          {
+            "arti": "dan mohonlah ampun. Amr dan maf'ul bihnya",
+            "baca": "wastaghfirhu",
+            "kata": {"lokasi": "110:3:4", "teks": "وَٱسْتَغْفِرْهُ"}
+          }
+        ],
+        "penutup": "Inilah jawab dari “apabila” di ayat 1. Tandanya fa' di depan."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Akhir an-Nashr ayat 3",
+        "isi": "Sungguh, Dia Maha Penerima tobat.",
+        "ayat": {"lokasi": "110:3:5-7", "teks": "إِنَّهُۥ كَانَ تَوَّابًۢا"},
+        "baris": [
+          {"arti": "sungguh, Dia. Inna dan isimnya", "baca": "innahuu", "kata": {"lokasi": "110:3:5", "teks": "إِنَّهُۥ"}},
+          {"arti": "adalah. Isimnya Dia, tersembunyi", "baca": "kaana", "kata": {"lokasi": "110:3:6", "teks": "كَانَ"}},
+          {
+            "arti": "Maha Penerima tobat. Khabar kaana, nashab",
+            "baca": "tawwaaban",
+            "kata": {"lokasi": "110:3:7", "teks": "تَوَّابًۢا", "bagian": ["تَوَّا", "بًۢا"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Kalimat kaana dan khabarnya menjadi {khabar|khabar} inna."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Al-'Ashr ayat 1 dan 2",
+        "isi": "Ayat 1, demi masa: wawu sumpah, lalu {isim|isim} yang {jar|jar}. Ini ayat 2, yang ditegaskan: manusia dalam kerugian.",
+        "ayat": {"lokasi": "103:2:1-4", "teks": "إِنَّ ٱلْإِنسَـٰنَ لَفِى خُسْرٍ"},
+        "baris": [
+          {"arti": "sungguh. Inna", "baca": "inna", "kata": {"lokasi": "103:2:1", "teks": "إِنَّ"}},
+          {"arti": "manusia. Isim inna, nashab", "baca": "al-insaana", "kata": {"lokasi": "103:2:2", "teks": "ٱلْإِنسَـٰنَ"}},
+          {
+            "arti": "benar-benar dalam. Lam penguat, huruf jar",
+            "baca": "la-fii",
+            "kata": {"lokasi": "103:2:3", "teks": "لَفِى", "bagian": ["لَ", "فِى"], "tandai": [0]}
+          },
+          {"arti": "kerugian. Majrur, jar", "baca": "khusrin", "kata": {"lokasi": "103:2:4", "teks": "خُسْرٍ"}}
+        ],
+        "penutup": "“Dalam kerugian” adalah {khabar|khabar} inna. Lam di depannya menguatkan."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Al-'Ashr ayat 3, bagian pertama",
+        "isi": "Kecuali orang-orang yang beriman dan mengerjakan amal saleh.",
+        "ayat": {"lokasi": "103:3:1-5", "teks": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ"},
+        "baris": [
+          {
+            "arti": "kecuali orang-orang yang. Di tempat nashab",
+            "baca": "illalladziina",
+            "kata": {"lokasi": "103:3:1-2", "teks": "إِلَّا ٱلَّذِينَ"}
+          },
+          {"arti": "beriman. Shilah", "baca": "aamanuu", "kata": {"lokasi": "103:3:3", "teks": "ءَامَنُوا۟"}},
+          {
+            "arti": "dan mengerjakan. 'Athaf",
+            "baca": "wa-'amiluu",
+            "kata": {"lokasi": "103:3:4", "teks": "وَعَمِلُوا۟", "bagian": ["وَ", "عَمِلُوا۟"], "tandai": [0]}
+          },
+          {
+            "arti": "amal saleh. Maf'ul bih, nashab dengan kasrah",
+            "baca": "ash-shaalihaati",
+            "kata": {"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ", "bagian": ["ٱلصَّـٰلِحَـٰ", "تِ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Dikecualikan dari “manusia” di ayat 2, jadi dua ayat ini satu kalimat."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Al-'Ashr ayat 3, bagian kedua",
+        "isi": "Dan saling menasihati dengan kebenaran, dan saling menasihati dengan kesabaran.",
+        "ayat": {"lokasi": "103:3:6-9", "teks": "وَتَوَاصَوْا۟ بِٱلْحَقِّ وَتَوَاصَوْا۟ بِٱلصَّبْرِ"},
+        "baris": [
+          {
+            "arti": "dan saling menasihati. 'Athaf",
+            "baca": "wa-tawaashau",
+            "kata": {"lokasi": "103:3:6", "teks": "وَتَوَاصَوْا۟", "bagian": ["وَ", "تَوَاصَوْا۟"], "tandai": [0]}
+          },
+          {
+            "arti": "dengan kebenaran. Jar majrur",
+            "baca": "bil-haqqi",
+            "kata": {"lokasi": "103:3:7", "teks": "بِٱلْحَقِّ", "bagian": ["بِ", "ٱلْحَقِّ"], "tandai": [0]}
+          },
+          {
+            "arti": "dan saling menasihati. 'Athaf lagi",
+            "baca": "wa-tawaashau",
+            "kata": {"lokasi": "103:3:8", "teks": "وَتَوَاصَوْا۟", "bagian": ["وَ", "تَوَاصَوْا۟"], "tandai": [0]}
+          },
+          {
+            "arti": "dengan kesabaran. Jar majrur",
+            "baca": "bish-shabri",
+            "kata": {"lokasi": "103:3:9", "teks": "بِٱلصَّبْرِ", "bagian": ["بِ", "ٱلصَّبْرِ"], "tandai": [0]}
+          }
+        ],
+        "penutup": "Dua-duanya {mathuf|ma'thuf} ke “beriman”, jadi masih bagian dari {shilah|shilah}."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {"salah": "Akhir ayat selalu akhir kalimat", "benar": "Belum tentu. Di surah al-'Ashr, pengecualiannya baru ada di ayat 3."},
+          {
+            "salah": "ٱلصَّـٰلِحَـٰتِ berakhir i, jadi {jar|jar}",
+            "benar": "Ia {nashab|nashab}. Jamak {muannats|muannats} salim memakai {kasrah|kasrah} untuk nashab."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba bedah dua surah ini",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata yang nashab.",
+          "ajak": "Lihat akhir katanya.",
+          "ubin": [
+            {"kata": {"lokasi": "110:2:2", "teks": "ٱلنَّاسَ"}},
+            {"kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}},
+            {"kata": {"lokasi": "110:2:7", "teks": "أَفْوَاجًا"}},
+            {"kata": {"lokasi": "110:2:5", "teks": "دِينِ"}},
+            {"kata": {"lokasi": "103:2:2", "teks": "ٱلْإِنسَـٰنَ"}},
+            {"kata": {"lokasi": "103:2:4", "teks": "خُسْرٍ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari maf'ul bih, hal, atau isim inna.",
+          "nama": "Nashab",
+          "isi": "Benar. Kata ini maf'ul bih, hal, atau isim إِنَّ."
+        },
+        {
+          "minta": "Di mana jawab dari إِذَا?",
+          "ajak": "Apabila itu terjadi, maka apa?",
+          "ubin": [
+            {"kata": {"lokasi": "110:1:2", "teks": "جَآءَ"}},
+            {"kata": {"lokasi": "110:2:1", "teks": "وَرَأَيْتَ"}},
+            {"kata": {"lokasi": "110:3:1", "teks": "فَسَبِّحْ"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. Cari yang diawali fa'.",
+          "nama": "Jawabnya",
+          "kata": {"lokasi": "110:3:1", "teks": "فَسَبِّحْ"},
+          "isi": "Benar. Fa' di depannya menandai jawab: maka bertasbihlah."
+        },
+        {
+          "minta": "Pada وَٱلْفَتْحُ, kemenangan, mengapa berakhir u?",
+          "ajak": "Kata apa yang disambungnya?",
+          "ubin": [
+            {"teks": "ikut kata di depannya"},
+            {"teks": "karena mubtada"},
+            {"teks": "karena khabar"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Ada wawu di depannya.",
+          "nama": "Ma'thuf",
+          "kata": {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ"},
+          "isi": "Benar. Ada wawu 'athaf, jadi i'rabnya ikut pertolongan."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Baca sampai kalimatnya selesai",
+      "isi": "An-Nashr membuka syarat di ayat 1, dan jawabnya baru ada di ayat 3.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "apabila datang", "kata": {"lokasi": "110:1:1-2", "teks": "إِذَا جَآءَ"}},
+          {"label": "maka bertasbihlah", "kata": {"lokasi": "110:3:1", "teks": "فَسَبِّحْ", "bagian": ["فَ", "سَبِّحْ"], "tandai": [0]}}
+        ]
+      }
+    },
+    {
+      "judul": "Maf'ul bih atau hal?",
+      "isi": "Apa yang dilihat? Manusia. Bagaimana keadaan mereka? Berbondong-bondong.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "manusia, maf'ul bih", "kata": {"lokasi": "110:2:2", "teks": "ٱلنَّاسَ", "bagian": ["ٱلنَّا", "سَ"], "tandai": [1]}},
+          {"label": "hal, nashab", "kata": {"lokasi": "110:2:7", "teks": "أَفْوَاجًا", "bagian": ["أَفْوَا", "جًا"], "tandai": [1]}}
+        ]
+      }
+    },
+    {
+      "judul": "Cari asal pengecualiannya",
+      "isi": "Orang yang beriman dikecualikan dari manusia di ayat 2. Jadi ayat 3 belum kalimat baru.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "manusia", "kata": {"lokasi": "103:2:2", "teks": "ٱلْإِنسَـٰنَ"}},
+          {"label": "kecuali yang", "kata": {"lokasi": "103:3:1-2", "teks": "إِلَّا ٱلَّذِينَ"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang nashab?",
+    "rujukan": "al-Ajurrumiyyah, bab manshubat",
+    "benar": "{kunci} nashab.",
+    "salah": "Bukan {pilihan}.",
+    "lulus": "Kamu bisa membedah kalimat yang melewati beberapa ayat. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "110:1:3", "teks": "نَصْرُ", "alasan": "Fa'il dari datang, jadi rafa'."},
+          {"lokasi": "110:2:5", "teks": "دِينِ", "alasan": "Ada fii di depannya, jadi jar."},
+          {"lokasi": "110:2:2", "teks": "ٱلنَّاسَ"},
+          {"lokasi": "103:2:4", "teks": "خُسْرٍ", "alasan": "Ada fii di depannya, jadi jar."}
+        ],
+        "jawab": 2,
+        "alasan": "Yang dilihat, jadi maf'ul bih."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "110:2:7", "teks": "أَفْوَاجًا"},
+          {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ", "alasan": "Ma'thuf ke pertolongan, jadi rafa'."},
+          {"lokasi": "110:2:6", "teks": "ٱللَّهِ", "alasan": "Mudhaf ilaih, jadi jar."},
+          {"lokasi": "103:1:1", "teks": "وَٱلْعَصْرِ", "alasan": "Ada wawu sumpah, jadi jar."}
+        ],
+        "jawab": 0,
+        "alasan": "Keadaan manusia saat masuk, jadi hal."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "110:1:3", "teks": "نَصْرُ", "alasan": "Fa'il dari datang, jadi rafa'."},
+          {"lokasi": "103:2:2", "teks": "ٱلْإِنسَـٰنَ"},
+          {"lokasi": "103:3:7", "teks": "بِٱلْحَقِّ", "alasan": "Ada huruf jar yang menempel."},
+          {"lokasi": "110:3:3", "teks": "رَبِّكَ", "alasan": "Mudhaf ilaih, jadi jar."}
+        ],
+        "jawab": 1,
+        "alasan": "Isim inna."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "103:3:9", "teks": "بِٱلصَّبْرِ", "alasan": "Ada huruf jar yang menempel."},
+          {"lokasi": "103:2:4", "teks": "خُسْرٍ", "alasan": "Ada fii di depannya, jadi jar."},
+          {"lokasi": "110:1:5", "teks": "وَٱلْفَتْحُ", "alasan": "Ma'thuf, jadi rafa'."},
+          {"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ"}
+        ],
+        "jawab": 3,
+        "alasan": "Maf'ul bih. Tandanya kasrah, karena jamak muannats salim."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "110:3:2", "teks": "بِحَمْدِ", "alasan": "Ada huruf jar yang menempel."},
+          {"lokasi": "110:2:5", "teks": "دِينِ", "alasan": "Ada fii di depannya, jadi jar."},
+          {"lokasi": "110:3:7", "teks": "تَوَّابًۢا"},
+          {"lokasi": "110:1:4", "teks": "ٱللَّهِ", "alasan": "Mudhaf ilaih, jadi jar."}
+        ],
+        "jawab": 2,
+        "alasan": "Khabar kaana."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Yang khusus di dua surah ini",
+    "baris": [
+      {"kata": {"lokasi": "110:1:1", "teks": "إِذَا"}, "teks": "Syarat, dijawab di ayat 3"},
+      {"kata": {"lokasi": "110:2:7", "teks": "أَفْوَاجًا"}, "teks": "Hal, bukan maf'ul bih"},
+      {"kata": {"lokasi": "103:2:2", "teks": "ٱلْإِنسَـٰنَ"}, "teks": "Isim inna, semua manusia"},
+      {"kata": {"lokasi": "103:3:1-2", "teks": "إِلَّا ٱلَّذِينَ"}, "teks": "Dikecualikan dari manusia"}
+    ],
+    "isi": "Akhir ayat belum tentu akhir kalimat. Cari dulu jawab, {khabar|khabar}, atau pengecualiannya di ayat sesudahnya."
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru hal",
+      "syarat": ["isim=hal"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "110:2", "kata": ["وَرَأَيْتَ", "ٱلنَّاسَ", "يَدْخُلُونَ", "فِى", "دِينِ", "ٱللَّهِ", "أَفْوَاجًا"]}],
+          "petunjuk": "Ketuk hal-nya. Ada satu.",
+          "jawab": ["110:2:7"],
+          "umpan": {
+            "110:2:1": "Artinya dan kamu lihat. Itu fi'il.",
+            "110:2:2": "Artinya manusia. Itu maf'ul bih.",
+            "110:2:3": "Artinya masuk. Itu fi'il. Yang dicari isim.",
+            "110:2:4": "Artinya di dalam. Itu huruf jar.",
+            "110:2:5": "Artinya agama. Itu majrur.",
+            "110:2:6": "Artinya Allah. Itu mudhaf ilaih.",
+            "110:2:7": "Benar, artinya berbondong-bondong."
+          },
+          "alasan": "Masuk dalam keadaan bagaimana? Berbondong-bondong.",
+          "arti": {"ayat": "110:2", "teks": "dan kamu lihat manusia masuk agama Allah dengan berbondong-bondong,"}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru isim inna",
+      "syarat": ["isim=isim-inna"],
+      "soal": [
+        {
+          "id": "inna-1",
+          "ayat": [{"lokasi": "103:2", "kata": ["إِنَّ", "ٱلْإِنسَـٰنَ", "لَفِى", "خُسْرٍ"]}],
+          "petunjuk": "Ketuk isim inna. Ada satu.",
+          "jawab": ["103:2:2"],
+          "umpan": {
+            "103:2:1": "Artinya sungguh. Itu inna.",
+            "103:2:2": "Benar, artinya manusia.",
+            "103:2:3": "Artinya benar-benar di dalam. Itu huruf.",
+            "103:2:4": "Artinya kerugian. Itu majrur."
+          },
+          "alasan": "Artinya semua manusia, karena itu ada pengecualian sesudahnya.",
+          "arti": {"ayat": "103:2", "teks": "Sesungguhnya manusia itu benar-benar dalam kerugian,"}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru isim majrur",
+      "syarat": ["isim=majrur"],
+      "soal": [
+        {
+          "id": "majrur-1",
+          "ayat": [
+            {
+              "lokasi": "103:3",
+              "kata": [
+                "إِلَّا",
+                "ٱلَّذِينَ",
+                "ءَامَنُوا۟",
+                "وَعَمِلُوا۟",
+                "ٱلصَّـٰلِحَـٰتِ",
+                "وَتَوَاصَوْا۟",
+                "بِٱلْحَقِّ",
+                "وَتَوَاصَوْا۟",
+                "بِٱلصَّبْرِ"
+              ]
+            }
+          ],
+          "petunjuk": "Ketuk isim yang jar karena huruf jar. Ada dua.",
+          "jawab": ["103:3:7", "103:3:9"],
+          "umpan": {
+            "103:3:1": "Artinya kecuali. Itu huruf.",
+            "103:3:2": "Artinya orang-orang yang. Itu mabni.",
+            "103:3:3": "Artinya beriman. Itu fi'il.",
+            "103:3:4": "Artinya dan mengerjakan. Itu fi'il.",
+            "103:3:5": "Artinya amal saleh. Itu nashab, maf'ul bih.",
+            "103:3:6": "Artinya dan saling menasihati. Itu fi'il.",
+            "103:3:7": "Benar, artinya dengan kebenaran. Cari lagi.",
+            "103:3:8": "Artinya dan saling menasihati. Itu fi'il.",
+            "103:3:9": "Benar, artinya dengan kesabaran. Cari lagi."
+          },
+          "alasan": "Amal saleh juga berakhir i, tetapi ia nashab."
+        }
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {
+          "id": "kenapa-1",
+          "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ", "bagian": ["نَصْ", "رُ"], "tandai": [1]},
+          "ayat": {"lokasi": "110:1", "kata": ["إِذَا", "جَآءَ", "نَصْرُ", "ٱللَّهِ", "وَٱلْفَتْحُ"]},
+          "pilihan": ["kedudukan=maful-bih", "kedudukan=fail", "kedudukan=mudhaf-ilaih"],
+          "jawab": 1,
+          "petunjuk": "Apa yang datang?",
+          "alasan": "جَآءَ berarti datang. Yang datang pertolongan, jadi {kata} fa'il, rafa'."
+        },
+        {
+          "id": "kenapa-2",
+          "kata": {"lokasi": "110:2:6", "teks": "ٱللَّهِ", "bagian": ["ٱللَّ", "هِ"], "tandai": [1]},
+          "ayat": {"lokasi": "110:2:4-6", "kata": ["فِى", "دِينِ", "ٱللَّهِ"]},
+          "pilihan": ["kedudukan=majrur", "kedudukan=mudhaf-ilaih", "kedudukan=fail"],
+          "jawab": 1,
+          "petunjuk": "Agama siapa?",
+          "alasan": "دِينِ berarti agama, dan ia mudhaf. Agama Allah, jadi {kata} mudhaf ilaih, jar."
+        },
+        {
+          "id": "kenapa-3",
+          "kata": {"lokasi": "103:2:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْإِنسَـٰ", "نَ"], "tandai": [1]},
+          "ayat": {"lokasi": "103:2", "kata": ["إِنَّ", "ٱلْإِنسَـٰنَ", "لَفِى", "خُسْرٍ"]},
+          "pilihan": ["kedudukan=mubtada", "kedudukan=isim-inna", "kedudukan=maful-bih"],
+          "jawab": 1,
+          "petunjuk": "Kata apa yang ada di depannya?",
+          "alasan": "Didahului إِنَّ, jadi {kata} nashab sebagai isimnya."
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["raayta", "hamd", "haqq", "afwaj", "khusr"],
+          "kata": ["khusr", "haqq", "afwaj", "raayta", "hamd"],
+          "ingat": {
+            "raayta": "Pelakunya kamu.",
+            "hamd": "Seakar dengan alhamdulillah.",
+            "haqq": "Seakar dengan kata hak.",
+            "afwaj": "Hal di an-Nashr ayat 2.",
+            "khusr": "Ada di al-'Ashr ayat 2."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "110:1", "kata": ["إِذَا", "جَآءَ", "نَصْرُ", "ٱللَّهِ", "وَٱلْفَتْحُ"]},
+        {"lokasi": "110:2", "kata": ["وَرَأَيْتَ", "ٱلنَّاسَ", "يَدْخُلُونَ", "فِى", "دِينِ", "ٱللَّهِ", "أَفْوَاجًا"]},
+        {"lokasi": "110:3", "kata": ["فَسَبِّحْ", "بِحَمْدِ", "رَبِّكَ", "وَٱسْتَغْفِرْهُ ۚ", "إِنَّهُۥ", "كَانَ", "تَوَّابًۢا"]},
+        {"lokasi": "103:2", "kata": ["إِنَّ", "ٱلْإِنسَـٰنَ", "لَفِى", "خُسْرٍ"]},
+        {
+          "lokasi": "103:3",
+          "kata": [
+            "إِلَّا",
+            "ٱلَّذِينَ",
+            "ءَامَنُوا۟",
+            "وَعَمِلُوا۟",
+            "ٱلصَّـٰلِحَـٰتِ",
+            "وَتَوَاصَوْا۟",
+            "بِٱلْحَقِّ",
+            "وَتَوَاصَوْا۟",
+            "بِٱلصَّبْرِ"
+          ]
+        }
+      ],
+      "soal": [
+        {"id": "ayat-1", "nyala": "110:1:3", "pilihan": ["fath", "nashr", "din", "hamd"], "jawab": 1, "alasan": "Fa'il dari datang."},
+        {"id": "ayat-2", "nyala": "110:2:7", "pilihan": ["azwaj", "sajidin", "qalil", "afwaj"], "jawab": 3, "alasan": "Hal, nashab."},
+        {
+          "id": "ayat-3",
+          "nyala": "110:3:7",
+          "pilihan": ["tawwab", "ghafur", "rahim", "wadud"],
+          "jawab": 0,
+          "alasan": "Khabar kaana, nashab."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "103:2:4",
+          "pilihan": ["fitnah", "adzab", "khusr", "khawf"],
+          "jawab": 2,
+          "alasan": "Majrur, karena ada huruf jar."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "103:3:7",
+          "pilihan": ["shabr", "haqq", "din", "ilm"],
+          "jawab": 1,
+          "alasan": "Huruf jar menempel di depannya."
+        }
+      ]
+    }
+  ]
+}

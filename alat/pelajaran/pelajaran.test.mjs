@@ -1204,3 +1204,15 @@ test('wawu sumpah, lam penguat, dan fi\'il khusus dikenali dari sumbernya', () =
     assert.deepEqual([cek('fiil=hampir', l), cek('fiil=pujian', l)], [hampir, pujian], l);
   }
 });
+
+test('mudhaf ilaih di Tahap 11 dikenali, dan yang meragukan ditolak', () => {
+  const cek = (lokasi) => penuhi('isim=mudhaf-ilaih', r.kata.get(lokasi), r);
+  assert.equal(cek('113:1:4'), true); // ٱلْفَلَقِ
+  assert.equal(cek('1:4:2'), true); // يَوْمِ, sekaligus mudhaf
+  assert.equal(cek('113:1:3'), false); // بِرَبِّ, majrur
+  assert.equal(cek('113:3:4'), false); // إِذَا
+  assert.equal(cek('113:3:5'), false); // وَقَبَ, fi'il
+  assert.equal(cek('113:2:3'), null); // مَا, mabni
+  assert.equal(cek('110:3:3'), null); // رَبِّكَ, kata gantinya juga mudhaf ilaih
+  assert.equal(cek('94:5:3'), null); // ٱلْعُسْرِ sesudah مَعَ
+});

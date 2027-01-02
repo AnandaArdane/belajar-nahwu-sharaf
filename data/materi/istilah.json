@@ -916,6 +916,18 @@
       "pelajaran": "10.11",
       "arti": "Benda yang dihitung, disebut sesudah bilangannya.",
       "contoh": [{"kata": {"teks": "لَيَالٍ", "lokasi": "69:7:4"}, "label": "malam"}]
+    },
+    "dhamirfashl": {
+      "nama": "Dhamir fashl",
+      "pelajaran": "11.3",
+      "arti": "Kata ganti di antara yang dibicarakan dan beritanya. Gunanya menegaskan: dialah, bukan yang lain.",
+      "contoh": [{"kata": {"teks": "هُوَ ٱلْأَبْتَرُ", "lokasi": "108:3:3-4"}, "label": "dialah yang terputus"}]
+    },
+    "dhamirsyan": {
+      "nama": "Dhamir sya'n",
+      "pelajaran": "11.3",
+      "arti": "Kata ganti yang membuka berita penting. Beritanya adalah kalimat sesudahnya.",
+      "contoh": [{"kata": {"teks": "هُوَ ٱللَّهُ أَحَدٌ", "lokasi": "112:1:2-4"}, "label": "Dialah Allah, Maha Esa"}]
     }
   }
 }

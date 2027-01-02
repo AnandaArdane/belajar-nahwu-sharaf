@@ -176,6 +176,18 @@
         {"judul": "Satu huruf, banyak tugas", "pelajaran": ["10.12"]},
         {"judul": "Hampir, semoga, pujian, dan celaan", "pelajaran": ["10.13"]}
       ]
+    },
+    {
+      "nomor": 11,
+      "nama": "Membedah surah",
+      "isi": "Mengurai surah pendek kata demi kata",
+      "sesi": [
+        {"judul": "Urutan bertanya", "pelajaran": ["11.1"]},
+        {"judul": "Bedah al-Fatihah", "pelajaran": ["11.2"]},
+        {"judul": "Bedah al-Ikhlas dan al-Kautsar", "pelajaran": ["11.3"]},
+        {"judul": "Bedah an-Nashr dan al-'Ashr", "pelajaran": ["11.4"]},
+        {"judul": "Bedah mandiri", "pelajaran": ["11.5"]}
+      ]
     }
   ]
 }
