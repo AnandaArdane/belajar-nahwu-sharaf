@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "id": "5.4",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru isim yang akhirnya fathah",
+      "syarat": ["akhir=fathah"],
+      "soal": [
+        {"id":"bank-buru-5-4-102-2","ayat":[{"lokasi":"102:2","kata":["حَتَّىٰ","زُرْتُمُ","ٱلْمَقَابِرَ"]}],"petunjuk":"Ketuk isim yang huruf terakhirnya fathah. Ada satu.","jawab":["102:2:3"],"umpan":{"102:2:1":"Kata ini berarti sampai. Itu huruf.","102:2:2":"Kata ini berarti kalian mengunjungi. Itu fi'il dan pelakunya.","102:2:3":"Benar, akhirnya fathah. Kuburan itulah yang dikunjungi."},"alasan":"Kuburan dikenai perbuatan, jadi nashab. Tandanya fathah.","arti":{"ayat":"102:2","teks":"sampai kamu masuk ke dalam kubur."},"rujukan":"I'rabul Qur'an, ad-Da'as 102:2"},
+        {"id":"bank-buru-5-4-89-12","ayat":[{"lokasi":"89:12","kata":["فَأَكْثَرُوا۟","فِيهَا","ٱلْفَسَادَ"]}],"petunjuk":"Ketuk isim yang huruf terakhirnya fathah. Ada satu.","jawab":["89:12:3"],"umpan":{"89:12:1":"Kata ini berarti lalu mereka memperbanyak. Itu fi'il dan pelakunya.","89:12:2":"Kata ini berarti di dalamnya. Itu huruf jar dan kata ganti.","89:12:3":"Benar, akhirnya fathah. Kerusakan itulah yang diperbanyak."},"alasan":"Kerusakan dikenai perbuatan, jadi nashab. Tandanya fathah.","arti":{"ayat":"89:12","teks":"lalu mereka berbuat banyak kerusakan dalam negeri itu,"},"rujukan":"I'rabul Qur'an, ad-Da'as 89:12"},
+        {"id":"bank-buru-5-4-88-11","ayat":[{"lokasi":"88:11","kata":["لَّا","تَسْمَعُ","فِيهَا","لَـٰغِيَةً"]}],"petunjuk":"Ketuk isim yang huruf terakhirnya fathah. Ada satu.","jawab":["88:11:4"],"umpan":{"88:11:1":"Kata ini berarti tidak. Itu huruf.","88:11:2":"Kata ini berarti mendengar. Itu fi'il mudhari'.","88:11:3":"Kata ini berarti di dalamnya. Itu huruf jar dan kata ganti.","88:11:4":"Benar, akhirnya fathah tanwin. Perkataan sia-sia itulah yang didengar."},"alasan":"Yang didengar dikenai perbuatan, jadi nashab. Tandanya fathah.","arti":{"ayat":"88:11","teks":"tidak kamu dengar di dalamnya perkataan yang tidak berguna."},"rujukan":"I'rabul Qur'an, ad-Da'as 88:11"},
+        {"id":"bank-buru-5-4-80-27","ayat":[{"lokasi":"80:27","kata":["فَأَنۢبَتْنَا","فِيهَا","حَبًّا"]}],"petunjuk":"Ketuk isim yang huruf terakhirnya fathah. Ada satu.","jawab":["80:27:3"],"umpan":{"80:27:1":"Kata ini berarti lalu Kami tumbuhkan. Itu fi'il dan pelakunya.","80:27:2":"Kata ini berarti di dalamnya. Itu huruf jar dan kata ganti.","80:27:3":"Benar, akhirnya fathah tanwin. Biji-bijian itulah yang ditumbuhkan."},"alasan":"Biji-bijian dikenai perbuatan, jadi nashab. Tandanya fathah.","arti":{"ayat":"80:27","teks":"lalu Kami tumbuhkan biji-bijian di bumi itu,"},"rujukan":"I'rabul Qur'an, ad-Da'as 80:27"}
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-5-4-84-11-3","kata":{"lokasi":"84:11:3","teks":"ثُبُورًا","bagian":["ثُبُو","رًا"],"tandai":[1]},"ayat":{"lokasi":"84:11","kata":["فَسَوْفَ","يَدْعُوا۟","ثُبُورًا"]},"pilihan":["kedudukan=pelaku","kedudukan=majrur","kedudukan=dikenai"],"jawab":2,"petunjuk":"Apa yang diserukan orang itu?","alasan":"Yang diserukan adalah celaka, jadi {kata} dikenai perbuatan يَدْعُوا۟. I'rabnya nashab, tandanya fathah.","rujukan":"I'rabul Qur'an, ad-Da'as 84:11"},
+        {"id":"bank-kenapa-5-4-70-1-2","kata":{"lokasi":"70:1:2","teks":"سَآئِلٌۢ","bagian":["سَآئِ","لٌۢ"],"tandai":[1]},"ayat":{"lokasi":"70:1","kata":["سَأَلَ","سَآئِلٌۢ","بِعَذَابٍ","وَاقِعٍ"]},"pilihan":["kedudukan=pelaku","kedudukan=majrur","kedudukan=dikenai"],"jawab":0,"petunjuk":"Siapa yang meminta?","alasan":"Yang meminta seorang peminta, jadi {kata} pelaku dari سَأَلَ. I'rabnya rafa', tandanya dhammah.","rujukan":"I'rabul Qur'an, ad-Da'as 70:1"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-malik-5-4","arti":"yang menguasai","pilihan":["tilka","alima","malik","akala"],"jawab":2},
+        {"id":"bank-arab-ghayr-5-4","arti":"bukan","pilihan":["rabb","ghayr","rabbi","nar"],"jawab":1},
+        {"id":"bank-arab-dhallin-5-4","arti":"yang sesat","pilihan":["dhallin","ayna","yadkhulun","yasjudan"],"jawab":0},
+        {"id":"bank-arab-audzu-5-4","arti":"berlindung","pilihan":["audzu","awlad","hadza","abudu"],"jawab":0},
+        {"id":"bank-arab-falaq-5-4","arti":"subuh","pilihan":["qala","falaq","qul","faala"],"jawab":1},
+        {"id":"bank-arab-syarr-5-4","arti":"kejahatan","pilihan":["farasy","isyrabu","ard","syarr"],"jawab":3},
+        {"id":"bank-arab-maa-5-4","arti":"air","pilihan":["sama","jaa","mal","maa"],"jawab":3},
+        {"id":"bank-arab-hathab-5-4","arti":"kayu bakar","pilihan":["hathab","misbah","kitab","qalb"],"jawab":0},
+        {"id":"bank-arab-afwaj-5-4","arti":"berbondong-bondong","pilihan":["afwaj","amwal","awlad","wajada"],"jawab":0}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "id": "5.8",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru jamak muannats salim",
+      "syarat": ["isim=muannats-salim"],
+      "soal": [
+        {"id":"bank-buru-5-8-78-14","ayat":[{"lokasi":"78:14","kata":["وَأَنزَلْنَا","مِنَ","ٱلْمُعْصِرَٰتِ","مَآءً","ثَجَّاجًا"]}],"petunjuk":"Ketuk jamak muannats salim. Ada satu.","jawab":["78:14:3"],"umpan":{"78:14:1":"Artinya dan Kami turunkan. Itu fi'il dan pelakunya.","78:14:2":"Artinya dari. Itu huruf jar.","78:14:3":"Benar, artinya awan-awan. Jar, dan tandanya kasrah.","78:14:4":"Artinya air. Ini bukan jamak -at. Nashabnya fathah.","78:14:5":"Artinya yang tercurah deras. Ini bukan jamak -at."},"alasan":"Huruf مِنَ membuat jamak ini jar. Tanda jarnya kasrah, seperti biasa.","arti":{"ayat":"78:14","teks":"dan Kami turunkan dari awan air yang banyak tercurah,"},"rujukan":"I'rabul Qur'an, ad-Da'as 78:14"},
+        {"id":"bank-buru-5-8-74-40","ayat":[{"lokasi":"74:40","kata":["فِى","جَنَّـٰتٍ","يَتَسَآءَلُونَ"]}],"petunjuk":"Ketuk jamak muannats salim. Ada satu.","jawab":["74:40:2"],"umpan":{"74:40:1":"Artinya di dalam. Itu huruf jar.","74:40:2":"Benar, artinya surga-surga. Jar, dan tandanya kasrah.","74:40:3":"Artinya mereka saling bertanya. Itu fi'il mudhari'."},"alasan":"Huruf فِى membuat jamak ini jar. Tanda jarnya kasrah, seperti biasa.","arti":{"ayat":"74:40","teks":"berada di dalam surga, mereka tanya menanya,"},"rujukan":"I'rabul Qur'an, ad-Da'as 74:40"},
+        {"id":"bank-buru-5-8-55-70","ayat":[{"lokasi":"55:70","kata":["فِيهِنَّ","خَيْرَٰتٌ","حِسَانٌ"]}],"petunjuk":"Ketuk jamak muannats salim. Ada satu.","jawab":["55:70:2"],"umpan":{"55:70:1":"Artinya di dalamnya. Itu huruf jar dan kata ganti.","55:70:2":"Benar, artinya perempuan-perempuan yang baik. Rafa', dan tandanya dhammah.","55:70:3":"Artinya yang cantik-cantik. Jamak, tetapi tidak berakhiran -at."},"alasan":"Rafa'nya jamak ini dhammah, seperti biasa. Yang berbeda cuma nashabnya.","arti":{"ayat":"55:70","teks":"Di dalam surga itu ada bidadari-bidadari yang baik-baik lagi cantik-cantik."},"rujukan":"I'rabul Qur'an, ad-Da'as 55:70"},
+        {"id":"bank-buru-5-8-68-34","ayat":[{"lokasi":"68:34","kata":["إِنَّ","لِلْمُتَّقِينَ","عِندَ","رَبِّهِمْ","جَنَّـٰتِ","ٱلنَّعِيمِ"]}],"petunjuk":"Ketuk jamak muannats salim. Ada satu.","jawab":["68:34:5"],"umpan":{"68:34:1":"Artinya sesungguhnya. Itu huruf.","68:34:2":"Artinya bagi orang-orang yang bertakwa. Itu jamak -in, tandanya ya'.","68:34:3":"Artinya di sisi. Ini bukan jamak -at.","68:34:4":"Artinya Tuhan mereka. Ini bukan jamak -at.","68:34:5":"Benar, artinya surga-surga. Kasrahnya tanda nashab.","68:34:6":"Artinya kenikmatan. Akhirnya kasrah, karena mudhaf ilaih."},"alasan":"Tidak ada huruf jar sebelum kata surga-surga. Kasrahnya pengganti fathah.","arti":{"ayat":"68:34","teks":"Sesungguhnya bagi orang-orang yang bertakwa (disediakan) surga-surga yang penuh kenikmatan di sisi Tuhan-nya."},"rujukan":"I'rabul Qur'an, ad-Da'as 68:34"}
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-5-8-80-27-3","kata":{"lokasi":"80:27:3","teks":"حَبًّا","bagian":["حَ","بًّا"],"tandai":[1]},"ayat":{"lokasi":"80:27","kata":["فَأَنۢبَتْنَا","فِيهَا","حَبًّا"]},"pilihan":["kedudukan=dikenai","kedudukan=mudhaf-ilaih","kedudukan=pelaku"],"jawab":0,"petunjuk":"Apa yang ditumbuhkan?","alasan":"Yang ditumbuhkan biji-bijian, jadi {kata} dikenai perbuatan فَأَنۢبَتْنَا. I'rabnya nashab.","rujukan":"I'rabul Qur'an, ad-Da'as 80:27"},
+        {"id":"bank-kenapa-5-8-97-2-5","kata":{"lokasi":"97:2:5","teks":"ٱلْقَدْرِ","bagian":["ٱلْقَدْ","رِ"],"tandai":[1]},"ayat":{"lokasi":"97:2","kata":["وَمَآ","أَدْرَىٰكَ","مَا","لَيْلَةُ","ٱلْقَدْرِ"]},"pilihan":["kedudukan=pelaku","kedudukan=mudhaf-ilaih","kedudukan=majrur"],"jawab":1,"petunjuk":"Malam apa?","alasan":"Malam kemuliaan, jadi {kata} mudhaf ilaih dari لَيْلَةُ. I'rabnya jar.","rujukan":"I'rabul Qur'an, ad-Da'as 97:2"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-maa-5-8","arti":"air","pilihan":["amin","amanu","athama","maa"],"jawab":3},
+        {"id":"bank-arab-hathab-5-8","arti":"kayu bakar","pilihan":["hathab","kalb","kutub","nahnu"],"jawab":0},
+        {"id":"bank-arab-afwaj-5-8","arti":"berbondong-bondong","pilihan":["afwaj","ulaika","jaa","aflaha"],"jawab":0},
+        {"id":"bank-arab-laylah-5-8","arti":"malam","pilihan":["rihlah","yasalu","yalid","laylah"],"jawab":3},
+        {"id":"bank-arab-qadr-5-8","arti":"kemuliaan","pilihan":["qadr","shudur","qalb","qalam"],"jawab":0},
+        {"id":"bank-arab-syahr-5-8","arti":"bulan","pilihan":["syahr","farasy","isyrabu","allah"],"jawab":0},
+        {"id":"bank-arab-uqad-5-8","arti":"buhul-buhul","pilihan":["waddaa","abd","alaq","uqad"],"jawab":3},
+        {"id":"bank-arab-mushirat-5-8","arti":"awan","pilihan":["anamta","ashr","mushirat","tamurin"],"jawab":2},
+        {"id":"bank-arab-ayat-5-8","arti":"ayat-ayat","pilihan":["syita","anta","antum","ayat"],"jawab":3},
+        {"id":"bank-arab-zhulumat-5-8","arti":"kegelapan","pilihan":["ilm","zhulumat","qalam","amwal"],"jawab":1}
+      ]
+    }
+  ]
+}

@@ -249,7 +249,10 @@ void main() {
   testWidgets('semua latihan berburu di data bisa diselesaikan', (
     tester,
   ) async {
-    for (final berkas in Directory('data/pelajaran').listSync()) {
+    for (final berkas in [
+      ...Directory('data/pelajaran').listSync(),
+      ...Directory('data/bank').listSync(),
+    ]) {
       if (!berkas.path.endsWith('.json')) continue;
       final json = _berkas(berkas.path);
       json['latihan'] = [

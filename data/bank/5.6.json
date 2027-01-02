@@ -1,0 +1,34 @@
+{
+  "format": 1,
+  "id": "5.6",
+  "latihan": [
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-5-6-114-5-5","kata":{"lokasi":"114:5:5","teks":"ٱلنَّاسِ","bagian":["ٱلنَّا","سِ"],"tandai":[1]},"ayat":{"lokasi":"114:5","kata":["ٱلَّذِى","يُوَسْوِسُ","فِى","صُدُورِ","ٱلنَّاسِ"]},"pilihan":["kedudukan=majrur","kedudukan=mudhaf-ilaih","kedudukan=pelaku"],"jawab":1,"petunjuk":"Dada siapa?","alasan":"Dada milik manusia, jadi {kata} mudhaf ilaih dari صُدُورِ. I'rabnya jar.","rujukan":"I'rabul Qur'an, ad-Da'as 114:5"},
+        {"id":"bank-kenapa-5-6-106-2-3","kata":{"lokasi":"106:2:3","teks":"ٱلشِّتَآءِ","bagian":["ٱلشِّتَآ","ءِ"],"tandai":[1]},"ayat":{"lokasi":"106:2","kata":["إِۦلَـٰفِهِمْ","رِحْلَةَ","ٱلشِّتَآءِ","وَٱلصَّيْفِ"]},"pilihan":["kedudukan=mudhaf-ilaih","kedudukan=majrur","kedudukan=dikenai"],"jawab":0,"petunjuk":"Bepergian di musim apa?","alasan":"Perjalanan musim dingin, jadi {kata} mudhaf ilaih dari رِحْلَةَ. I'rabnya jar.","rujukan":"I'rabul Qur'an, ad-Da'as 106:2"},
+        {"id":"bank-kenapa-5-6-97-5-5","kata":{"lokasi":"97:5:5","teks":"ٱلْفَجْرِ","bagian":["ٱلْفَجْ","رِ"],"tandai":[1]},"ayat":{"lokasi":"97:5","kata":["سَلَـٰمٌ","هِىَ","حَتَّىٰ","مَطْلَعِ","ٱلْفَجْرِ"]},"pilihan":["kedudukan=mudhaf-ilaih","kedudukan=pelaku","kedudukan=majrur"],"jawab":0,"petunjuk":"Terbitnya apa?","alasan":"Yang terbit itu fajar, dan مَطْلَعِ digabung dengannya. Jadi {kata} mudhaf ilaih, i'rabnya jar.","rujukan":"I'rabul Qur'an, ad-Da'as 97:5"},
+        {"id":"bank-kenapa-5-6-106-3-2","kata":{"lokasi":"106:3:2","teks":"رَبَّ","bagian":["رَ","بَّ"],"tandai":[1]},"ayat":{"lokasi":"106:3","kata":["فَلْيَعْبُدُوا۟","رَبَّ","هَـٰذَا","ٱلْبَيْتِ"]},"pilihan":["kedudukan=mudhaf-ilaih","kedudukan=dikenai","kedudukan=pelaku"],"jawab":1,"petunjuk":"Siapa yang disembah?","alasan":"Yang disembah Tuhan pemilik rumah ini, jadi {kata} dikenai perbuatan فَلْيَعْبُدُوا۟. I'rabnya nashab.","rujukan":"I'rabul Qur'an, ad-Da'as 106:3"},
+        {"id":"bank-kenapa-5-6-95-4-6","kata":{"lokasi":"95:4:6","teks":"تَقْوِيمٍ","bagian":["تَقْوِي","مٍ"],"tandai":[1]},"ayat":{"lokasi":"95:4","kata":["لَقَدْ","خَلَقْنَا","ٱلْإِنسَـٰنَ","فِىٓ","أَحْسَنِ","تَقْوِيمٍ"]},"pilihan":["kedudukan=dikenai","kedudukan=mudhaf-ilaih","kedudukan=majrur"],"jawab":1,"petunjuk":"Sebaik-baik apa?","alasan":"Sebaik-baik bentuk, jadi {kata} mudhaf ilaih dari أَحْسَنِ. I'rabnya jar.","rujukan":"I'rabul Qur'an, ad-Da'as 95:4"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-audzu-5-6","arti":"berlindung","pilihan":["kulu","athama","audzu","waddaa"],"jawab":2},
+        {"id":"bank-arab-falaq-5-6","arti":"subuh","pilihan":["alaq","yaqulu","aflaha","falaq"],"jawab":3},
+        {"id":"bank-arab-syarr-5-6","arti":"kejahatan","pilihan":["ard","syarr","rabbuka","rabbi"],"jawab":1},
+        {"id":"bank-arab-maa-5-6","arti":"air","pilihan":["amwal","maa","antum","syita"],"jawab":1},
+        {"id":"bank-arab-hathab-5-6","arti":"kayu bakar","pilihan":["rabbuka","rabb","hathab","rabbi"],"jawab":2},
+        {"id":"bank-arab-afwaj-5-6","arti":"berbondong-bondong","pilihan":["firawn","kafirun","afwaj","jibal"],"jawab":2},
+        {"id":"bank-arab-laylah-5-6","arti":"malam","pilihan":["khalifah","laylah","yaqulu","yalamu"],"jawab":1},
+        {"id":"bank-arab-qadr-5-6","arti":"kemuliaan","pilihan":["iqra","quraysh","qadr","shudur"],"jawab":2},
+        {"id":"bank-arab-syahr-5-6","arti":"bulan","pilihan":["syarr","quraysh","syahr","syajarah"],"jawab":2}
+      ]
+    }
+  ]
+}

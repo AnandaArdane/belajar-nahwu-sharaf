@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "id": "6.10",
+  "latihan": [
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-6-10-96-6-3","kata":{"lokasi":"96:6:3","teks":"ٱلْإِنسَـٰنَ","bagian":["ٱلْإِنسَـٰ","نَ"],"tandai":[1]},"ayat":{"lokasi":"96:6","kata":["كَلَّآ","إِنَّ","ٱلْإِنسَـٰنَ","لَيَطْغَىٰٓ"]},"pilihan":["kedudukan=maful-bih","kedudukan=isim-inna","kedudukan=khabar-inna"],"jawab":1,"petunjuk":"Lihat kata tepat sebelum {kata}.","alasan":"إِنَّ membuat yang dibicarakan nashab. Yang dibicarakan manusia, jadi {kata} isim inna.","rujukan":"I'rabul Qur'an, ad-Da'as 96:6"},
+        {"id":"bank-kenapa-6-10-94-5-4","kata":{"lokasi":"94:5:4","teks":"يُسْرًا","bagian":["يُسْ","رًا"],"tandai":[1]},"ayat":{"lokasi":"94:5","kata":["فَإِنَّ","مَعَ","ٱلْعُسْرِ","يُسْرًا"]},"pilihan":["kedudukan=isim-inna","kedudukan=khabar-inna","kedudukan=khabar-kana"],"jawab":0,"petunjuk":"Bersama kesulitan ada apa?","alasan":"فَإِنَّ membuat yang dibicarakan nashab. Khabarnya maju ke depan, jadi {kata} isim inna.","rujukan":"I'rabul Qur'an, ad-Da'as 94:5"},
+        {"id":"bank-kenapa-6-10-85-12-2","kata":{"lokasi":"85:12:2","teks":"بَطْشَ","bagian":["بَطْ","شَ"],"tandai":[1]},"ayat":{"lokasi":"85:12","kata":["إِنَّ","بَطْشَ","رَبِّكَ","لَشَدِيدٌ"]},"pilihan":["kedudukan=fail","kedudukan=isim-inna","kedudukan=maful-bih"],"jawab":1,"petunjuk":"Lihat kata tepat sebelum {kata}.","alasan":"إِنَّ membuat yang dibicarakan nashab. Yang dibicarakan azab Tuhanmu, jadi {kata} isim inna.","rujukan":"I'rabul Qur'an, ad-Da'as 85:12"},
+        {"id":"bank-kenapa-6-10-80-11-3","kata":{"lokasi":"80:11:3","teks":"تَذْكِرَةٌ","bagian":["تَذْكِرَ","ةٌ"],"tandai":[1]},"ayat":{"lokasi":"80:11","kata":["كَلَّآ","إِنَّهَا","تَذْكِرَةٌ"]},"pilihan":["kedudukan=khabar-inna","kedudukan=isim-inna","kedudukan=mubtada"],"jawab":0,"petunjuk":"Ini yang dibicarakan, atau beritanya?","alasan":"إِنَّهَا memuat isimnya, yaitu kata ganti. Beritanya peringatan, jadi {kata} khabar inna.","rujukan":"I'rabul Qur'an, ad-Da'as 80:11"},
+        {"id":"bank-kenapa-6-10-100-7-4","kata":{"lokasi":"100:7:4","teks":"لَشَهِيدٌ","bagian":["لَشَهِي","دٌ"],"tandai":[1]},"ayat":{"lokasi":"100:7","kata":["وَإِنَّهُۥ","عَلَىٰ","ذَٰلِكَ","لَشَهِيدٌ"]},"pilihan":["kedudukan=isim-kana","kedudukan=isim-inna","kedudukan=khabar-inna"],"jawab":2,"petunjuk":"Ini yang dibicarakan, atau beritanya?","alasan":"وَإِنَّهُۥ memuat isimnya, yaitu kata ganti. Beritanya menyaksikan, jadi {kata} khabar inna.","rujukan":"I'rabul Qur'an, ad-Da'as 100:7"},
+        {"id":"bank-kenapa-6-10-88-25-3","kata":{"lokasi":"88:25:3","teks":"إِيَابَهُمْ","bagian":["إِيَا","بَ","هُمْ"],"tandai":[1]},"ayat":{"lokasi":"88:25","kata":["إِنَّ","إِلَيْنَآ","إِيَابَهُمْ"]},"pilihan":["kedudukan=maful-bih","kedudukan=khabar-inna","kedudukan=isim-inna"],"jawab":2,"petunjuk":"Kepada Kami-lah apa?","alasan":"إِنَّ membuat yang dibicarakan nashab. Khabarnya maju ke depan, jadi {kata} isim inna.","rujukan":"I'rabul Qur'an, ad-Da'as 88:25"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-nasyrah-6-10","arti":"melapangkan","pilihan":["nahnu","rihlah","nasyrah","farasy"],"jawab":2},
+        {"id":"bank-arab-wizr-6-10","arti":"beban","pilihan":["wa","yawm","wajada","wizr"],"jawab":3},
+        {"id":"bank-arab-anqadha-6-10","arti":"memberatkan","pilihan":["nar","lisan","anqadha","anta"],"jawab":2},
+        {"id":"bank-arab-zhahr-6-10","arti":"punggung","pilihan":["nar","rajul","huwa","zhahr"],"jawab":3},
+        {"id":"bank-arab-maqabir-6-10","arti":"kubur","pilihan":["abtar","tamurin","qalb","maqabir"],"jawab":3},
+        {"id":"bank-arab-kutiba-6-10","arti":"diwajibkan","pilihan":["kalb","tilka","kutiba","bayt"],"jawab":2},
+        {"id":"bank-arab-shiyam-6-10","arti":"berpuasa","pilihan":["shiyam","amwal","yawm","rahim"],"jawab":0},
+        {"id":"bank-arab-butsirat-6-10","arti":"dibongkar","pilihan":["abtar","tabudun","kitab","butsirat"],"jawab":3},
+        {"id":"bank-arab-futihat-6-10","arti":"dibuka","pilihan":["aflaha","futihat","tuhadditsu","shuhuf"],"jawab":1},
+        {"id":"bank-arab-suyyirat-6-10","arti":"dijalankan","pilihan":["quraysh","bayt","mustaqim","suyyirat"],"jawab":3},
+        {"id":"bank-arab-yusr-6-10","arti":"kemudahan","pilihan":["suyyirat","yasalu","yusr","ghayr"],"jawab":2},
+        {"id":"bank-arab-usr-6-10","arti":"kesulitan","pilihan":["ashr","usr","rafaa","khusr"],"jawab":1},
+        {"id":"bank-arab-abrar-6-10","arti":"orang-orang berbakti","pilihan":["abrar","rabbuna","isyrabu","maqabir"],"jawab":0},
+        {"id":"bank-arab-fujjar-6-10","arti":"orang-orang yang durhaka","pilihan":["fujjar","farasy","akhraja","hijarah"],"jawab":0},
+        {"id":"bank-arab-abtar-6-10","arti":"yang terputus","pilihan":["rabbuna","sarab","tawwab","abtar"],"jawab":3}
+      ]
+    }
+  ]
+}

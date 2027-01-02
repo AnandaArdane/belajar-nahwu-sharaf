@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "id": "5.1",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru isim yang akhirnya kasrah",
+      "syarat": ["akhir=kasrah"],
+      "soal": [
+        {"id":"bank-buru-5-1-97-1","ayat":[{"lokasi":"97:1","kata":["إِنَّآ","أَنزَلْنَـٰهُ","فِى","لَيْلَةِ","ٱلْقَدْرِ"]}],"petunjuk":"Ketuk isim yang huruf terakhirnya kasrah. Ada dua.","jawab":["97:1:4","97:1:5"],"umpan":{"97:1:1":"Kata ini berarti sesungguhnya Kami. Itu huruf dan kata ganti.","97:1:2":"Kata ini berarti Kami menurunkannya. Itu fi'il madhi.","97:1:3":"Kata ini berarti pada. Itu huruf jar.","97:1:4":"Benar, akhirnya kasrah karena ada huruf jar di depannya.","97:1:5":"Benar, akhirnya kasrah. Kata ini menjelaskan malam apa."},"alasan":"Huruf فِى membuat akhir isim sesudahnya kasrah. Jadi فِى itu 'amilnya.","arti":{"ayat":"97:1","teks":"Sesungguhnya Kami telah menurunkannya (Al-Qur`ān) pada malam kemuliaan."},"rujukan":"I'rabul Qur'an, ad-Da'as 97:1"},
+        {"id":"bank-buru-5-1-85-4","ayat":[{"lokasi":"85:4","kata":["قُتِلَ","أَصْحَـٰبُ","ٱلْأُخْدُودِ"]}],"petunjuk":"Ketuk isim yang huruf terakhirnya kasrah. Ada satu.","jawab":["85:4:3"],"umpan":{"85:4:1":"Kata ini berarti dibinasakan. Itu fi'il madhi.","85:4:2":"Kata ini berarti orang-orang yang punya. Itu isim, tetapi akhirnya dhammah.","85:4:3":"Benar, akhirnya kasrah. Kata ini menjelaskan orang-orang parit."},"alasan":"Ada dua isim di ayat ini. Yang akhirnya kasrah cuma yang terakhir.","arti":{"ayat":"85:4","teks":"Binasa dan terlaknatlah orang-orang yang membuat parit,"},"rujukan":"I'rabul Qur'an, ad-Da'as 85:4"},
+        {"id":"bank-buru-5-1-83-22","ayat":[{"lokasi":"83:22","kata":["إِنَّ","ٱلْأَبْرَارَ","لَفِى","نَعِيمٍ"]}],"petunjuk":"Ketuk isim yang huruf terakhirnya kasrah. Ada satu.","jawab":["83:22:4"],"umpan":{"83:22:1":"Kata ini berarti sesungguhnya. Itu huruf.","83:22:2":"Kata ini berarti orang-orang yang berbakti. Itu isim, tetapi akhirnya fathah.","83:22:3":"Kata ini berarti benar-benar di dalam. Itu huruf jar yang didahului huruf lam.","83:22:4":"Benar, akhirnya kasrah karena ada huruf jar di depannya."},"alasan":"Huruf فِى membuat akhir isim sesudahnya kasrah. Jadi فِى itu 'amilnya.","arti":{"ayat":"83:22","teks":"Sesungguhnya orang yang berbakti itu benar-benar berada dalam kenikmatan yang besar (surga),"},"rujukan":"I'rabul Qur'an, ad-Da'as 83:22"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-kayfa-5-1","arti":"bagaimana","pilihan":["miskin","kitab","kayfa","yawm"],"jawab":2},
+        {"id":"bank-arab-ayna-5-1","arti":"di mana","pilihan":["din","ayna","kana","dhallin"],"jawab":1},
+        {"id":"bank-arab-mata-5-1","arti":"kapan","pilihan":["qalam","man","ism","mata"],"jawab":3},
+        {"id":"bank-arab-ayy-5-1","arti":"yang mana","pilihan":["anta","ayy","ana","hadza"],"jawab":1},
+        {"id":"bank-arab-kana-5-1","arti":"adalah","pilihan":["ana","akala","ayna","kana"],"jawab":3},
+        {"id":"bank-arab-huda-5-1","arti":"petunjuk","pilihan":["allah","wajada","rabbi","huda"],"jawab":3},
+        {"id":"bank-arab-ihdi-5-1","arti":"tunjukilah","pilihan":["hiya","ihdi","hum","allah"],"jawab":1},
+        {"id":"bank-arab-ghawa-5-1","arti":"keliru","pilihan":["wajada","rabbi","ghawa","huwa"],"jawab":2},
+        {"id":"bank-arab-sama-5-1","arti":"langit","pilihan":["amwal","nas","ism","sama"],"jawab":3},
+        {"id":"bank-arab-alaq-5-1","arti":"segumpal darah","pilihan":["alaq","ilm","qalb","qalam"],"jawab":0},
+        {"id":"bank-arab-miskin-5-1","arti":"orang miskin","pilihan":["miskin","alamin","amin","mustaqim"],"jawab":0},
+        {"id":"bank-arab-qiyamah-5-1","arti":"kiamat","pilihan":["qalam","yaqulu","qiyamah","yawm"],"jawab":2}
+      ]
+    }
+  ]
+}

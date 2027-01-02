@@ -6,7 +6,7 @@ Soal tambahan untuk latihan setelah pelajaran selesai. Satu pelajaran satu berka
 { "format": 1, "id": "1.3", "latihan": [] }
 ```
 
-Isi `latihan` sama bentuknya dengan `latihan` di [berkas pelajaran](../pelajaran/README.md), jadi layarnya tidak perlu dibuat dua kali. Jenis yang dipakai sekarang `arti-ayat`, `pasang-arti`, `pilih-arab`, dan `cari-arti`.
+Isi `latihan` sama bentuknya dengan `latihan` di [berkas pelajaran](../pelajaran/README.md), jadi layarnya tidak perlu dibuat dua kali. Jenis yang dipakai sekarang `arti-ayat`, `pasang-arti`, `pilih-arab`, dan `cari-arti` di Tahap 1, lalu `buru`, `kenapa`, `kembar`, dan `pilih-arab` di Tahap 5–7.
 
 ## Aturan tambahan
 
@@ -16,6 +16,26 @@ Isi `latihan` sama bentuknya dengan `latihan` di [berkas pelajaran](../pelajaran
 - Kunci `arti-ayat` selalu ditulis `{ "teks": …, "dari": […], "kutipan": … }`. `kutipan` disalin dari terjemahan ayatnya dan juga tampil di `alasan`.
 - Satu ayat ditulis sekali di setiap latihan, paling panjang 36 huruf tanpa harakat dan spasi, dan setiap ayat dipakai.
 - Tanda waqaf ikut di kata sebelumnya, dipisah spasi, sama persis dengan datanya. Potongan ayat sebaiknya berhenti di tanda waqaf atau di akhir ayat.
+
+## Soal i'rab
+
+`buru`, `kenapa`, dan `kembar` bentuknya sama dengan di pelajaran, ditambah bidang wajib `rujukan` di setiap soal:
+
+```json
+"rujukan": "I'rabul Qur'an, ad-Da'as 97:1"
+```
+
+Isinya nama kitab, lalu surah dan ayat yang ditanyakan. Pertanyaan yang sudah ada di pelajaran, penutup, atau berkas bank lain tidak ditanyakan lagi. Jawabannya harus lolos dua pencocokan:
+
+1. Data Quranic Treebank yang sudah disaring, diperiksa mesin.
+2. Kitab i'rab, dibaca satu per satu sebelum soalnya dibuat. Kalau kitabnya tidak menyebut kata itu, menyebut i'rab lain, atau tidak bisa dibuka, soalnya tidak dipakai.
+
+| Kitab | Dibaca di |
+| --- | --- |
+| I'rabul Qur'an, Ahmad Ubaid ad-Da'as, Ahmad Muhammad Humaidan, dan Ismail Mahmud al-Qasim (Damaskus: Dar al-Munir dan Dar al-Farabi, 1425 H) | `quranpedia.net/surah/1/{surah}/book/316` dan `tafsir.app/iraab-daas/{surah}/{ayat}` |
+| al-Jadwal fi I'rabil Qur'an, Mahmud Shafi | `tafsir.app/aljadwal/{surah}/{ayat}` |
+
+Contoh yang tidak dipakai: بِٱسْمِ di 96:1, karena ad-Da'as menganggap بِ di sana tambahan, jadi jawabannya bukan hanya majrur.
 
 ## Memeriksa
 
@@ -35,16 +55,46 @@ Yang tidak bisa diperiksa mesin: apakah kutipannya memang menerjemahkan kata yan
 | --- | --- | --- | --- | --- |
 | 1.1 | 1 | 59 | 21 | 60 |
 | 1.2 | 5 | 127 | 52 | 192 |
-| 1.3 | 6 | 169 | 72 | 367 |
-| 1.4 | 6 | 99 | 40 | 472 |
-| 1.5 | 6 | 158 | 67 | 636 |
-| 1.6 | 6 | 210 | 80 | 852 |
-| 1.7 | 6 | 45 | 16 | 903 |
-| 1.8 | 6 | 70 | 25 | 979 |
-| 1.9 | 6 | 117 | 32 | 1102 |
-| 1.10 | 6 | 32 | 13 | 1140 |
+| 1.3 | 6 | 167 | 70 | 365 |
+| 1.4 | 6 | 99 | 40 | 470 |
+| 1.5 | 6 | 157 | 66 | 633 |
+| 1.6 | 6 | 200 | 70 | 839 |
+| 1.7 | 6 | 45 | 16 | 890 |
+| 1.8 | 6 | 70 | 25 | 966 |
+| 1.9 | 6 | 115 | 30 | 1087 |
+| 1.10 | 6 | 32 | 13 | 1125 |
+| 5.1 | 8 | 15 | 12 | 1148 |
+| 5.2 | 8 | 15 | 11 | 1171 |
+| 5.3 | 11 | 17 | 11 | 1199 |
+| 5.4 | 8 | 15 | 9 | 1222 |
+| 5.5 | 8 | 17 | 11 | 1247 |
+| 5.6 | 11 | 14 | 9 | 1272 |
+| 5.7 | 8 | 17 | 11 | 1297 |
+| 5.8 | 8 | 16 | 10 | 1321 |
+| 5.9 | 8 | 20 | 14 | 1349 |
+| 5.10 | 8 | 19 | 13 | 1376 |
+| 5.11 | 8 | 20 | 14 | 1404 |
+| 5.12 | 9 | 20 | 14 | 1433 |
+| 5.13 | 8 | 23 | 17 | 1464 |
+| 6.1 | 9 | 19 | 15 | 1492 |
+| 6.2 | 12 | 21 | 15 | 1525 |
+| 6.3 | 9 | 21 | 15 | 1555 |
+| 6.4 | 9 | 21 | 15 | 1585 |
+| 6.5 | 9 | 21 | 15 | 1615 |
+| 6.6 | 12 | 21 | 15 | 1648 |
+| 6.7 | 11 | 21 | 15 | 1680 |
+| 6.8 | 12 | 21 | 15 | 1713 |
+| 6.9 | 9 | 22 | 16 | 1744 |
+| 6.10 | 12 | 21 | 15 | 1777 |
+| 6.11 | 9 | 21 | 15 | 1807 |
+| 6.12 | 9 | 21 | 15 | 1837 |
+| 7.1 | 9 | 20 | 15 | 1866 |
+| 7.2 | 9 | 20 | 15 | 1895 |
+| 7.3 | 9 | 20 | 15 | 1924 |
+| 7.4 | 9 | 20 | 15 | 1953 |
+| 7.5 | 9 | 20 | 15 | 1982 |
 
-Kolom “Dari arti ke kata Arab” sudah termasuk di kolom “Di bank”.
+Kolom “Dari arti ke kata Arab” sudah termasuk di kolom “Di bank”. Tahap 2–4 belum punya bank soal, dan “Tersedia sampai di sini” hanya menjumlahkan pelajaran yang punya bank.
 
 1.7 dan 1.10 paling sedikit karena kata barunya jarang ada di potongan ayat yang pendek. Karena itu 1.10 juga menanyakan kata dari pelajaran sebelumnya yang berakhiran kata ganti, misalnya قَلْبُهُۥ. Pengecohnya memakai akhiran yang sama, jadi yang diuji tetap arti katanya. Satu kata ditanyakan paling banyak 28 kali di seluruh bank, dan gabungan kata paling banyak 18 kali, supaya latihannya tidak dikuasai beberapa kata yang sering muncul.
 

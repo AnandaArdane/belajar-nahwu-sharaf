@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "id": "5.2",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru isim yang mabni",
+      "syarat": ["isim=mabni"],
+      "soal": [
+        {"id":"bank-buru-5-2-104-7","ayat":[{"lokasi":"104:7","kata":["ٱلَّتِى","تَطَّلِعُ","عَلَى","ٱلْأَفْـِٔدَةِ"]}],"petunjuk":"Ketuk isim yang akhirnya selalu tetap. Ada satu.","jawab":["104:7:1"],"umpan":{"104:7:1":"Benar, ini kata “yang”. Akhirnya selalu tetap.","104:7:2":"Kata ini berarti naik sampai ke. Itu fi'il mudhari'.","104:7:3":"Kata ini berarti atas. Itu huruf jar.","104:7:4":"Kata ini berarti hati. Itu isim biasa, jadi mu'rab."},"alasan":"Huruf dan fi'il bukan yang dicari di sini. Di antara dua isimnya, yang mabni kata “yang”.","arti":{"ayat":"104:7","teks":"yang (membakar) sampai ke hati."},"rujukan":"I'rabul Qur'an, ad-Da'as 104:7"},
+        {"id":"bank-buru-5-2-96-4","ayat":[{"lokasi":"96:4","kata":["ٱلَّذِى","عَلَّمَ","بِٱلْقَلَمِ"]}],"petunjuk":"Ketuk isim yang akhirnya selalu tetap. Ada satu.","jawab":["96:4:1"],"umpan":{"96:4:1":"Benar, ini kata “yang”. Akhirnya selalu tetap.","96:4:2":"Kata ini berarti mengajar. Itu fi'il madhi.","96:4:3":"Kata ini berarti dengan pena. Itu isim biasa, jadi mu'rab."},"alasan":"Kata “yang” harus dihafal, karena akhirnya tidak menunjukkan tugasnya.","arti":{"ayat":"96:4","teks":"Yang mengajar (manusia) dengan perantaran kalam."},"rujukan":"I'rabul Qur'an, ad-Da'as 96:4"},
+        {"id":"bank-buru-5-2-90-18","ayat":[{"lokasi":"90:18","kata":["أُو۟لَـٰٓئِكَ","أَصْحَـٰبُ","ٱلْمَيْمَنَةِ"]}],"petunjuk":"Ketuk isim yang akhirnya selalu tetap. Ada satu.","jawab":["90:18:1"],"umpan":{"90:18:1":"Benar, ini kata tunjuk. Artinya mereka itu.","90:18:2":"Kata ini berarti golongan. Itu isim biasa, jadi mu'rab.","90:18:3":"Kata ini berarti kanan. Itu isim biasa, jadi mu'rab."},"alasan":"Kata tunjuk harus dihafal, karena akhirnya tidak menunjukkan tugasnya.","arti":{"ayat":"90:18","teks":"Mereka (orang-orang yang beriman dan saling berpesan itu) adalah golongan kanan."},"rujukan":"I'rabul Qur'an, ad-Da'as 90:18"},
+        {"id":"bank-buru-5-2-109-5","ayat":[{"lokasi":"109:5","kata":["وَلَآ","أَنتُمْ","عَـٰبِدُونَ","مَآ","أَعْبُدُ"]}],"petunjuk":"Ketuk isim yang akhirnya selalu tetap. Ada dua.","jawab":["109:5:2","109:5:4"],"umpan":{"109:5:1":"Kata ini berarti dan tidak. Itu huruf.","109:5:2":"Benar, ini kata ganti. Artinya kalian.","109:5:3":"Kata ini berarti para penyembah. Itu isim biasa, jadi mu'rab.","109:5:4":"Benar, artinya apa yang. Akhirnya selalu tetap.","109:5:5":"Kata ini berarti aku menyembah. Itu fi'il mudhari'."},"alasan":"Semua kata ganti mabni. Kata yang berarti “apa yang” juga mabni.","arti":{"ayat":"109:5","teks":"dan kamu tidak pernah (pula) menjadi penyembah Tuhan yang aku sembah."},"rujukan":"I'rabul Qur'an, ad-Da'as 109:5"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-nashr-5-2","arti":"pertolongan","pilihan":["nashr","firawn","kafirun","yurdhina"],"jawab":0},
+        {"id":"bank-arab-hasada-5-2","arti":"dengki","pilihan":["ism","hasada","wajada","syams"],"jawab":1},
+        {"id":"bank-arab-masjid-5-2","arti":"masjid","pilihan":["yasjudan","masjid","hasada","sama"],"jawab":1},
+        {"id":"bank-arab-abd-5-2","arti":"hamba","pilihan":["kitab","ilm","abd","qalb"],"jawab":2},
+        {"id":"bank-arab-maghdhub-5-2","arti":"yang dimurkai","pilihan":["ubudu","isyrabu","numin","maghdhub"],"jawab":3},
+        {"id":"bank-arab-malik-5-2","arti":"yang menguasai","pilihan":["malik","kalb","amal","dzalika"],"jawab":0},
+        {"id":"bank-arab-ghayr-5-2","arti":"bukan","pilihan":["yawm","ard","rabbuka","ghayr"],"jawab":3},
+        {"id":"bank-arab-dhallin-5-2","arti":"yang sesat","pilihan":["amin","yurdhina","dhallin","alladzina"],"jawab":2},
+        {"id":"bank-arab-audzu-5-2","arti":"berlindung","pilihan":["amilu","ubudu","audzu","amwal"],"jawab":2},
+        {"id":"bank-arab-falaq-5-2","arti":"subuh","pilihan":["qalb","qalam","khalaqa","falaq"],"jawab":3},
+        {"id":"bank-arab-syarr-5-2","arti":"kejahatan","pilihan":["rabb","syarr","quraysh","syajarah"],"jawab":1}
+      ]
+    }
+  ]
+}

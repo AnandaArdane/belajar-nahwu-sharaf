@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "id": "5.7",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru isim yang tandanya huruf",
+      "syarat": ["tanda=huruf"],
+      "soal": [
+        {"id":"bank-buru-5-7-83-33","ayat":[{"lokasi":"83:33","kata":["وَمَآ","أُرْسِلُوا۟","عَلَيْهِمْ","حَـٰفِظِينَ"]}],"petunjuk":"Ketuk isim yang tandanya huruf. Ada satu.","jawab":["83:33:4"],"umpan":{"83:33:1":"Artinya padahal tidak. Itu huruf.","83:33:2":"Artinya mereka dikirim. Itu fi'il.","83:33:3":"Artinya atas mereka. Itu huruf jar dan kata ganti.","83:33:4":"Benar, artinya para penjaga. Tandanya ya', dan i'rabnya nashab."},"alasan":"Jamak ini nashab, jadi tandanya ya'. Nunnya cuma tambahan.","arti":{"ayat":"83:33","teks":"padahal orang-orang yang berdosa itu tidak dikirim untuk penjaga bagi orang-orang mukmin."},"rujukan":"I'rabul Qur'an, ad-Da'as 83:33"},
+        {"id":"bank-buru-5-7-82-10","ayat":[{"lokasi":"82:10","kata":["وَإِنَّ","عَلَيْكُمْ","لَحَـٰفِظِينَ"]}],"petunjuk":"Ketuk isim yang tandanya huruf. Ada satu.","jawab":["82:10:3"],"umpan":{"82:10:1":"Artinya dan sesungguhnya. Itu huruf.","82:10:2":"Artinya atas kalian. Itu huruf jar dan kata ganti.","82:10:3":"Benar, artinya para pengawas. Tandanya ya', dan i'rabnya nashab."},"alasan":"Jamak ini nashab, jadi tandanya ya'. Huruf lam di depannya cuma penguat.","arti":{"ayat":"82:10","teks":"Padahal sesungguhnya bagi kamu ada (malaikat-malaikat) yang mengawasi (pekerjaanmu),"},"rujukan":"I'rabul Qur'an, ad-Da'as 82:10"},
+        {"id":"bank-buru-5-7-83-10","ayat":[{"lokasi":"83:10","kata":["وَيْلٌ","يَوْمَئِذٍ","لِّلْمُكَذِّبِينَ"]}],"petunjuk":"Ketuk isim yang tandanya huruf. Ada satu.","jawab":["83:10:3"],"umpan":{"83:10:1":"Artinya celaka. Akhirnya dhammah, tanda asli.","83:10:2":"Artinya pada hari itu. Tandanya bukan huruf.","83:10:3":"Benar, artinya bagi para pendusta. Tandanya ya', dan i'rabnya jar."},"alasan":"Huruf لِ di depannya membuat jamak ini jar. Tandanya ya'.","arti":{"ayat":"83:10","teks":"Kecelakaan yang besarlah pada hari itu bagi orang-orang yang mendustakan,"},"rujukan":"I'rabul Qur'an, ad-Da'as 83:10"},
+        {"id":"bank-buru-5-7-83-4","ayat":[{"lokasi":"83:4","kata":["أَلَا","يَظُنُّ","أُو۟لَـٰٓئِكَ","أَنَّهُم","مَّبْعُوثُونَ"]}],"petunjuk":"Ketuk isim yang tandanya huruf. Ada satu.","jawab":["83:4:5"],"umpan":{"83:4:1":"Artinya tidakkah. Itu huruf.","83:4:2":"Artinya menyangka. Itu fi'il mudhari'.","83:4:3":"Artinya mereka itu. Ini kata tunjuk, jadi mabni.","83:4:4":"Artinya bahwa mereka. Itu huruf dan kata ganti.","83:4:5":"Benar, artinya orang-orang yang dibangkitkan. Tandanya wawu, jadi rafa'."},"alasan":"Jamak ini rafa', jadi tandanya wawu.","arti":{"ayat":"83:4","teks":"Tidaklah orang-orang itu menyangka bahwa sesungguhnya mereka akan dibangkitkan,"},"rujukan":"I'rabul Qur'an, ad-Da'as 83:4"}
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-5-7-113-3-3","kata":{"lokasi":"113:3:3","teks":"غَاسِقٍ","bagian":["غَاسِ","قٍ"],"tandai":[1]},"ayat":{"lokasi":"113:3","kata":["وَمِن","شَرِّ","غَاسِقٍ","إِذَا","وَقَبَ"]},"pilihan":["kedudukan=mudhaf-ilaih","kedudukan=majrur","kedudukan=dikenai"],"jawab":0,"petunjuk":"Kejahatan apa?","alasan":"Kejahatan malam yang gelap, jadi {kata} mudhaf ilaih dari شَرِّ. I'rabnya jar.","rujukan":"I'rabul Qur'an, ad-Da'as 113:3"},
+        {"id":"bank-kenapa-5-7-100-8-3","kata":{"lokasi":"100:8:3","teks":"ٱلْخَيْرِ","bagian":["ٱلْخَيْ","رِ"],"tandai":[1]},"ayat":{"lokasi":"100:8","kata":["وَإِنَّهُۥ","لِحُبِّ","ٱلْخَيْرِ","لَشَدِيدٌ"]},"pilihan":["kedudukan=mudhaf-ilaih","kedudukan=majrur","kedudukan=pelaku"],"jawab":0,"petunjuk":"Cinta kepada apa?","alasan":"Cinta harta, jadi {kata} mudhaf ilaih dari لِحُبِّ. I'rabnya jar.","rujukan":"I'rabul Qur'an, ad-Da'as 100:8"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-khusr-5-7","arti":"kerugian","pilihan":["rabb","rabbi","khusr","nar"],"jawab":2},
+        {"id":"bank-arab-ju-5-7","arti":"lapar","pilihan":["amilu","ubudu","afwaj","ju"],"jawab":3},
+        {"id":"bank-arab-nimah-5-7","arti":"nikmat","pilihan":["jinnah","alim","nimah","ayn"],"jawab":2},
+        {"id":"bank-arab-tin-5-7","arti":"tin","pilihan":["bayt","ayna","tin","syafatayn"],"jawab":2},
+        {"id":"bank-arab-sijjil-5-7","arti":"tanah yang terbakar","pilihan":["rasul","rajul","lisan","sijjil"],"jawab":3},
+        {"id":"bank-arab-ihn-5-7","arti":"bulu","pilihan":["ihn","firawn","alamin","anamta"],"jawab":0},
+        {"id":"bank-arab-hatta-5-7","arti":"sampai","pilihan":["min","bi","hatta","li"],"jawab":2},
+        {"id":"bank-arab-syafatayn-5-7","arti":"dua buah bibir","pilihan":["fitnah","tin","muttaqin","syafatayn"],"jawab":3},
+        {"id":"bank-arab-sahun-5-7","arti":"orang-orang yang lalai","pilihan":["sahun","nas","insan","lisan"],"jawab":0},
+        {"id":"bank-arab-muttaqin-5-7","arti":"orang-orang yang bertakwa","pilihan":["mustaqim","tamurin","alamin","muttaqin"],"jawab":3},
+        {"id":"bank-arab-awwalin-5-7","arti":"orang-orang yang dahulu","pilihan":["awwalin","ulaika","dhallin","yadkhulun"],"jawab":0}
+      ]
+    }
+  ]
+}

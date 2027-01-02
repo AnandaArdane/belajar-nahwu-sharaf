@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "id": "7.5",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru nun taukid",
+      "syarat": ["fiil=taukid"],
+      "soal": [
+        {"id":"bank-buru-7-5-104-4","ayat":[{"lokasi":"104:4","kata":["كَلَّا ۖ","لَيُنۢبَذَنَّ","فِى","ٱلْحُطَمَةِ"]}],"petunjuk":"Ketuk fi'il dengan nun taukid. Ada satu.","jawab":["104:4:2"],"umpan":{"104:4:1":"Artinya sekali-kali tidak. Itu huruf.","104:4:2":"Benar, artinya dia benar-benar akan dilemparkan. Di akhirnya ada nun bertasydid.","104:4:3":"Artinya di dalam. Itu huruf jar.","104:4:4":"Ini nama neraka. Itu isim."},"alasan":"Fi'ilnya mudhari' majhul. Nun taukid membuat artinya lebih tegas.","rujukan":"I'rabul Qur'an, ad-Da'as 104:4"},
+        {"id":"bank-buru-7-5-102-8","ayat":[{"lokasi":"102:8","kata":["ثُمَّ","لَتُسْـَٔلُنَّ","يَوْمَئِذٍ","عَنِ","ٱلنَّعِيمِ"]}],"petunjuk":"Ketuk fi'il dengan nun taukid. Ada satu.","jawab":["102:8:2"],"umpan":{"102:8:1":"Artinya kemudian. Itu huruf.","102:8:2":"Benar, artinya kalian benar-benar akan ditanya. Di akhirnya ada nun bertasydid.","102:8:3":"Artinya pada hari itu. Itu isim.","102:8:4":"Artinya tentang. Itu huruf jar.","102:8:5":"Artinya kenikmatan. Itu isim."},"alasan":"Huruf lam di depan dan nun di belakang sama-sama menegaskan.","arti":{"ayat":"102:8","teks":"kemudian kamu pasti akan ditanyai pada hari itu tentang kenikmatan (yang kamu megah-megahkan di dunia itu)."},"rujukan":"I'rabul Qur'an, ad-Da'as 102:8"},
+        {"id":"bank-buru-7-5-84-19","ayat":[{"lokasi":"84:19","kata":["لَتَرْكَبُنَّ","طَبَقًا","عَن","طَبَقٍ"]}],"petunjuk":"Ketuk fi'il dengan nun taukid. Ada satu.","jawab":["84:19:1"],"umpan":{"84:19:1":"Benar, artinya kalian benar-benar akan melalui. Di akhirnya ada nun bertasydid.","84:19:2":"Artinya tingkat. Itu isim.","84:19:3":"Artinya dari. Itu huruf jar. Nunnya huruf asli.","84:19:4":"Artinya tingkat. Itu isim."},"alasan":"Huruf lam di depan dan nun di belakang sama-sama menegaskan.","arti":{"ayat":"84:19","teks":"sesungguhnya kamu melalui tingkat demi tingkat (dalam kehidupan),"},"rujukan":"I'rabul Qur'an, ad-Da'as 84:19"},
+        {"id":"bank-buru-7-5-38-82","ayat":[{"lokasi":"38:82","kata":["قَالَ","فَبِعِزَّتِكَ","لَأُغْوِيَنَّهُمْ","أَجْمَعِينَ"]}],"petunjuk":"Ketuk fi'il dengan nun taukid. Ada satu.","jawab":["38:82:3"],"umpan":{"38:82:1":"Artinya dia berkata. Itu fi'il madhi.","38:82:2":"Artinya maka demi kemuliaan-Mu. Itu sumpah.","38:82:3":"Benar, artinya aku benar-benar akan menyesatkan mereka. Sesudah nunnya ada kata ganti.","38:82:4":"Artinya semuanya. Itu isim, dan nunnya bukan nun taukid."},"alasan":"Nun taukid sering muncul sesudah sumpah. Ini ucapan Iblis.","arti":{"ayat":"38:82","teks":"Iblis menjawab, \"Demi kekuasaan Engkau aku akan menyesatkan mereka semuanya,"},"rujukan":"I'rabul Qur'an, ad-Da'as 38:82"},
+        {"id":"bank-buru-7-5-15-92","ayat":[{"lokasi":"15:92","kata":["فَوَرَبِّكَ","لَنَسْـَٔلَنَّهُمْ","أَجْمَعِينَ"]}],"petunjuk":"Ketuk fi'il dengan nun taukid. Ada satu.","jawab":["15:92:2"],"umpan":{"15:92:1":"Artinya maka demi Tuhanmu. Itu sumpah.","15:92:2":"Benar, artinya Kami benar-benar akan menanyai mereka. Sesudah nunnya ada kata ganti.","15:92:3":"Artinya semuanya. Itu isim, dan nunnya bukan nun taukid."},"alasan":"Nun taukid sering muncul sesudah sumpah.","arti":{"ayat":"15:92","teks":"Maka demi Tuhan-mu, Kami pasti akan menanyai mereka semua,"},"rujukan":"I'rabul Qur'an, ad-Da'as 15:92"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-kay-7-5","arti":"supaya","pilihan":["bi","li","kay","la"],"jawab":2},
+        {"id":"bank-arab-nusabbih-7-5","arti":"bertasbih","pilihan":["rabbuna","lisan","nusabbih","nahnu"],"jawab":2},
+        {"id":"bank-arab-yahsabu-7-5","arti":"mengira","pilihan":["yahsabu","hathab","sijjil","ahsan"],"jawab":0},
+        {"id":"bank-arab-izham-7-5","arti":"tulang belulang","pilihan":["izham","ilm","amwal","yalamu"],"jawab":0},
+        {"id":"bank-arab-habb-7-5","arti":"biji-bijian","pilihan":["yahsabu","misbah","habb","tuhibbun"],"jawab":2},
+        {"id":"bank-arab-taqhar-7-5","arti":"berlaku sewenang-wenang","pilihan":["qadr","syahr","taqhar","zhahr"],"jawab":2},
+        {"id":"bank-arab-sail-7-5","arti":"orang yang minta-minta","pilihan":["sail","arsala","libas","ulaika"],"jawab":0},
+        {"id":"bank-arab-yaqdhi-7-5","arti":"melaksanakan","pilihan":["qiyamah","anqadha","yaqdhi","yurdhina"],"jawab":2},
+        {"id":"bank-arab-yanzhur-7-5","arti":"memperhatikan","pilihan":["yanzhur","rabbuna","quraysh","nar"],"jawab":0},
+        {"id":"bank-arab-thaam-7-5","arti":"makanan","pilihan":["maun","thaam","ilm","amwal"],"jawab":1},
+        {"id":"bank-arab-tarawunna-7-5","arti":"benar-benar akan melihat","pilihan":["tutsirun","tukrimun","tarawunna","tanshuru"],"jawab":2},
+        {"id":"bank-arab-tusalunna-7-5","arti":"pasti akan ditanyai","pilihan":["lisan","tanazzala","tusalunna","tarawunna"],"jawab":2},
+        {"id":"bank-arab-naim-7-5","arti":"kenikmatan","pilihan":["yamnau","alamin","yalamu","naim"],"jawab":3},
+        {"id":"bank-arab-yunbadzanna-7-5","arti":"akan dilemparkan","pilihan":["alladzina","yunbadzanna","alamin","yadkhulun"],"jawab":1},
+        {"id":"bank-arab-nashiyah-7-5","arti":"ubun-ubun","pilihan":["amin","ayna","dhallin","nashiyah"],"jawab":3}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "id": "7.2",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru af'al khamsah",
+      "syarat": ["fiil=khamsah"],
+      "soal": [
+        {"id":"bank-buru-7-2-106-3","ayat":[{"lokasi":"106:3","kata":["فَلْيَعْبُدُوا۟","رَبَّ","هَـٰذَا","ٱلْبَيْتِ"]}],"petunjuk":"Ketuk af'al khamsah. Ada satu.","jawab":["106:3:1"],"umpan":{"106:3:1":"Benar, artinya maka hendaklah mereka menyembah. Wawunya ada, nunnya dibuang.","106:3:2":"Artinya Tuhan. Itu isim, maf'ul bihnya.","106:3:3":"Artinya ini. Itu kata tunjuk.","106:3:4":"Artinya rumah. Itu isim."},"alasan":"Akhirnya wawu pelaku. Nunnya dibuang, tetapi ia tetap af'al khamsah.","arti":{"ayat":"106:3","teks":"Maka hendaklah mereka menyembah Tuhan pemilik rumah ini (Kakbah)."},"rujukan":"I'rabul Qur'an, ad-Da'as 106:3"},
+        {"id":"bank-buru-7-2-89-17","ayat":[{"lokasi":"89:17","kata":["كَلَّا ۖ","بَل","لَّا","تُكْرِمُونَ","ٱلْيَتِيمَ"]}],"petunjuk":"Ketuk af'al khamsah. Ada satu.","jawab":["89:17:4"],"umpan":{"89:17:1":"Artinya sekali-kali tidak. Itu huruf.","89:17:2":"Artinya bahkan. Itu huruf.","89:17:3":"Artinya tidak. Itu huruf.","89:17:4":"Benar, artinya kalian memuliakan. Nunnya ada, jadi rafa'.","89:17:5":"Artinya anak yatim. Itu isim, maf'ul bihnya."},"alasan":"Kata tidak di depannya bukan nashib, jadi nunnya tetap ada.","arti":{"ayat":"89:17","teks":"Sekali-kali tidak (demikian), sebenarnya kamu tidak memuliakan anak yatim,"},"rujukan":"I'rabul Qur'an, ad-Da'as 89:17"},
+        {"id":"bank-buru-7-2-84-20","ayat":[{"lokasi":"84:20","kata":["فَمَا","لَهُمْ","لَا","يُؤْمِنُونَ"]}],"petunjuk":"Ketuk af'al khamsah. Ada satu.","jawab":["84:20:4"],"umpan":{"84:20:1":"Artinya maka mengapa. Itu kata tanya.","84:20:2":"Artinya mereka. Itu huruf jar dan kata ganti.","84:20:3":"Artinya tidak. Itu huruf.","84:20:4":"Benar, artinya mereka beriman. Nunnya ada, jadi rafa'."},"alasan":"Kata tidak di depannya bukan nashib, jadi nunnya tetap ada.","arti":{"ayat":"84:20","teks":"Mengapa mereka tidak mau beriman?"},"rujukan":"I'rabul Qur'an, ad-Da'as 84:20"},
+        {"id":"bank-buru-7-2-84-22","ayat":[{"lokasi":"84:22","kata":["بَلِ","ٱلَّذِينَ","كَفَرُوا۟","يُكَذِّبُونَ"]}],"petunjuk":"Ketuk af'al khamsah. Ada satu.","jawab":["84:22:4"],"umpan":{"84:22:1":"Artinya bahkan. Itu huruf.","84:22:2":"Artinya orang-orang yang. Itu isim. Nunnya bukan tanda rafa'.","84:22:3":"Artinya mereka kafir. Ada wawunya, tetapi ini fi'il madhi.","84:22:4":"Benar, artinya mereka mendustakan. Nunnya ada, jadi rafa'."},"alasan":"Ada dua fi'il berwawu. Af'al khamsah cuma yang mudhari'.","arti":{"ayat":"84:22","teks":"bahkan orang-orang kafir itu mendustakan(nya)."},"rujukan":"I'rabul Qur'an, ad-Da'as 84:22"},
+        {"id":"bank-buru-7-2-87-16","ayat":[{"lokasi":"87:16","kata":["بَلْ","تُؤْثِرُونَ","ٱلْحَيَوٰةَ","ٱلدُّنْيَا"]}],"petunjuk":"Ketuk af'al khamsah. Ada satu.","jawab":["87:16:2"],"umpan":{"87:16:1":"Artinya bahkan. Itu huruf.","87:16:2":"Benar, artinya kalian mengutamakan. Nunnya ada, jadi rafa'.","87:16:3":"Artinya kehidupan. Itu isim, maf'ul bihnya.","87:16:4":"Artinya dunia. Itu na'atnya."},"alasan":"Pelakunya kalian. Tandanya wawu dan nun di akhir mudhari'.","arti":{"ayat":"87:16","teks":"Tetapi kamu (orang-orang kafir) memilih kehidupan duniawi."},"rujukan":"I'rabul Qur'an, ad-Da'as 87:16"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-yusr-7-2","arti":"kemudahan","pilihan":["yusr","usr","rahim","rasul"],"jawab":0},
+        {"id":"bank-arab-usr-7-2","arti":"kesulitan","pilihan":["mara","arsala","usr","rufiat"],"jawab":2},
+        {"id":"bank-arab-abrar-7-2","arti":"orang-orang berbakti","pilihan":["rabbuka","rabb","rabbi","abrar"],"jawab":3},
+        {"id":"bank-arab-fujjar-7-2","arti":"orang-orang yang durhaka","pilihan":["rabbuna","fujjar","syajarah","nar"],"jawab":1},
+        {"id":"bank-arab-abtar-7-2","arti":"yang terputus","pilihan":["takatsur","maqabir","butsirat","abtar"],"jawab":3},
+        {"id":"bank-arab-ruh-7-2","arti":"malaikat Jibril","pilihan":["ruh","rasul","rihlah","shudur"],"jawab":0},
+        {"id":"bank-arab-zaytun-7-2","arti":"zaitun","pilihan":["awwalin","tanazzala","zaytun","tuhibbun"],"jawab":2},
+        {"id":"bank-arab-maghrib-7-2","arti":"barat","pilihan":["rahman","maghrib","rabbuka","rabbuna"],"jawab":1},
+        {"id":"bank-arab-nabat-7-2","arti":"tumbuh-tumbuhan","pilihan":["naba","nabat","nushibat","tawwab"],"jawab":1},
+        {"id":"bank-arab-fajr-7-2","arti":"fajar","pilihan":["syajarah","farasy","fajr","akhraja"],"jawab":2},
+        {"id":"bank-arab-tutsirun-7-2","arti":"memilih","pilihan":["tukrimun","firawn","kafirun","tutsirun"],"jawab":3},
+        {"id":"bank-arab-tukrimun-7-2","arti":"memuliakan","pilihan":["kafirun","tukrimun","tamurin","tutsirun"],"jawab":1},
+        {"id":"bank-arab-tuhibbun-7-2","arti":"mencintai","pilihan":["tabudun","nushibat","tuhibbun","tawwab"],"jawab":2},
+        {"id":"bank-arab-tukhsiru-7-2","arti":"mengurangi","pilihan":["tukhsiru","rasul","tamurin","isyrabu"],"jawab":0},
+        {"id":"bank-arab-mizan-7-2","arti":"neraca","pilihan":["amin","tamurin","mizan","alamin"],"jawab":2}
+      ]
+    }
+  ]
+}

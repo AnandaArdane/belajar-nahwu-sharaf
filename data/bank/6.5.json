@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "id": "6.5",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru fi'il muta'addi",
+      "syarat": ["fiil=mutaaddi"],
+      "soal": [
+        {"id":"bank-buru-6-5-94-3","ayat":[{"lokasi":"94:3","kata":["ٱلَّذِىٓ","أَنقَضَ","ظَهْرَكَ"]}],"petunjuk":"Ketuk fi'il muta'addi. Ada satu.","jawab":["94:3:2"],"umpan":{"94:3:1":"Artinya yang. Itu isim.","94:3:2":"Benar, artinya memberatkan. Memberatkan apa? Punggung.","94:3:3":"Artinya punggungmu. Itu isim, yang diberatkan."},"alasan":"Punggung dikenai perbuatan, jadi nashab.","arti":{"ayat":"94:3","teks":"yang memberatkan punggungmu?"},"rujukan":"I'rabul Qur'an, ad-Da'as 94:3"},
+        {"id":"bank-buru-6-5-92-3","ayat":[{"lokasi":"92:3","kata":["وَمَا","خَلَقَ","ٱلذَّكَرَ","وَٱلْأُنثَىٰٓ"]}],"petunjuk":"Ketuk fi'il muta'addi. Ada satu.","jawab":["92:3:2"],"umpan":{"92:3:1":"Artinya dan yang. Itu bukan fi'il.","92:3:2":"Benar, artinya menciptakan. Menciptakan siapa? Laki-laki dan perempuan.","92:3:3":"Artinya laki-laki. Itu isim, yang diciptakan.","92:3:4":"Artinya dan perempuan. Itu isim, juga diciptakan."},"alasan":"Laki-laki dikenai perbuatan, jadi nashab.","arti":{"ayat":"92:3","teks":"dan penciptaan laki-laki dan perempuan,"},"rujukan":"I'rabul Qur'an, ad-Da'as 92:3"},
+        {"id":"bank-buru-6-5-98-2","ayat":[{"lokasi":"98:2","kata":["رَسُولٌ","مِّنَ","ٱللَّهِ","يَتْلُوا۟","صُحُفًا","مُّطَهَّرَةً"]}],"petunjuk":"Ketuk fi'il muta'addi. Ada satu.","jawab":["98:2:4"],"umpan":{"98:2:1":"Artinya seorang rasul. Itu isim, dan yang membacakan.","98:2:2":"Artinya dari. Itu huruf jar.","98:2:3":"Ini nama Allah. Itu majrur karena huruf jar.","98:2:4":"Benar, artinya membacakan. Membacakan apa? Lembaran-lembaran.","98:2:5":"Artinya lembaran-lembaran. Itu isim, yang dibacakan.","98:2:6":"Artinya yang disucikan. Itu na'atnya."},"alasan":"Lembaran-lembaran dikenai perbuatan, jadi nashab.","arti":{"ayat":"98:2","teks":"(yaitu) seorang rasul dari Allah (Muhammad) yang membacakan lembaran-lembaran yang disucikan (Al-Qur`ān),"},"rujukan":"I'rabul Qur'an, ad-Da'as 98:2"},
+        {"id":"bank-buru-6-5-102-2","ayat":[{"lokasi":"102:2","kata":["حَتَّىٰ","زُرْتُمُ","ٱلْمَقَابِرَ"]}],"petunjuk":"Ketuk fi'il muta'addi. Ada satu.","jawab":["102:2:2"],"umpan":{"102:2:1":"Artinya sampai. Itu huruf.","102:2:2":"Benar, artinya kalian mengunjungi. Mengunjungi apa? Kuburan.","102:2:3":"Artinya kuburan. Itu isim, yang dikunjungi."},"alasan":"Kuburan dikenai perbuatan, jadi nashab.","arti":{"ayat":"102:2","teks":"sampai kamu masuk ke dalam kubur."},"rujukan":"I'rabul Qur'an, ad-Da'as 102:2"}
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {"id":"bank-kenapa-6-5-90-6-3","kata":{"lokasi":"90:6:3","teks":"مَالًا","bagian":["مَا","لًا"],"tandai":[1]},"ayat":{"lokasi":"90:6","kata":["يَقُولُ","أَهْلَكْتُ","مَالًا","لُّبَدًا"]},"pilihan":["kedudukan=fail","kedudukan=dikenai","kedudukan=khabar"],"jawab":1,"petunjuk":"Apa yang dihabiskan?","alasan":"أَهْلَكْتُ berarti aku menghabiskan. Yang dihabiskan harta, jadi {kata} dikenai perbuatan.","rujukan":"I'rabul Qur'an, ad-Da'as 90:6"},
+        {"id":"bank-kenapa-6-5-89-13-3","kata":{"lokasi":"89:13:3","teks":"رَبُّكَ","bagian":["رَ","بُّ","كَ"],"tandai":[1]},"ayat":{"lokasi":"89:13","kata":["فَصَبَّ","عَلَيْهِمْ","رَبُّكَ","سَوْطَ","عَذَابٍ"]},"pilihan":["kedudukan=mubtada","kedudukan=dikenai","kedudukan=fail"],"jawab":2,"petunjuk":"Siapa yang menimpakan azab?","alasan":"فَصَبَّ berarti maka menimpakan. Yang menimpakan {kata}, Tuhanmu, jadi ia fa'ilnya.","rujukan":"I'rabul Qur'an, ad-Da'as 89:13"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-shulh-6-5","arti":"perdamaian","pilihan":["shulh","ashhab","misbah","ilm"],"jawab":0},
+        {"id":"bank-arab-khayr-6-5","arti":"lebih baik","pilihan":["khalifah","yurdhina","akhirah","khayr"],"jawab":3},
+        {"id":"bank-arab-akhraja-6-5","arti":"mengeluarkan","pilihan":["rajul","akhraja","jibal","iqra"],"jawab":1},
+        {"id":"bank-arab-atsqal-6-5","arti":"beban-beban berat","pilihan":["khalaqa","lisan","atsqal","jibal"],"jawab":2},
+        {"id":"bank-arab-wayl-6-5","arti":"kecelakaan","pilihan":["awwalin","wayl","amwal","awlad"],"jawab":1},
+        {"id":"bank-arab-maradh-6-5","arti":"penyakit","pilihan":["mara","yurdhina","maradh","maghdhub"],"jawab":2},
+        {"id":"bank-arab-adzab-6-5","arti":"siksa","pilihan":["rabbuna","jibal","hadza","adzab"],"jawab":3},
+        {"id":"bank-arab-habl-6-5","arti":"tali","pilihan":["balagha","habl","hathab","shulh"],"jawab":1},
+        {"id":"bank-arab-jid-6-5","arti":"leher","pilihan":["usjud","yalid","jid","kayd"],"jawab":2},
+        {"id":"bank-arab-masad-6-5","arti":"sabut","pilihan":["syams","usjud","hasada","masad"],"jawab":3},
+        {"id":"bank-arab-jamaa-6-5","arti":"mengumpulkan","pilihan":["jamaa","ilm","alim","amal"],"jawab":0},
+        {"id":"bank-arab-addada-6-5","arti":"menghitung-hitung","pilihan":["waddaa","addada","abd","uqad"],"jawab":1},
+        {"id":"bank-arab-yaduu-6-5","arti":"menghardik","pilihan":["yaduu","ayn","din","yalid"],"jawab":0},
+        {"id":"bank-arab-yamnau-6-5","arti":"enggan","pilihan":["alamin","yalamu","ayn","yamnau"],"jawab":3},
+        {"id":"bank-arab-maun-6-5","arti":"barang berguna","pilihan":["amilu","maun","anamta","amanu"],"jawab":1}
+      ]
+    }
+  ]
+}

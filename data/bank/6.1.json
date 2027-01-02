@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "id": "6.1",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru fi'il pembukanya",
+      "syarat": ["jenis=fiil"],
+      "soal": [
+        {"id":"bank-buru-6-1-54-23","ayat":[{"lokasi":"54:23","kata":["كَذَّبَتْ","ثَمُودُ","بِٱلنُّذُرِ"]}],"petunjuk":"Ketuk fi'il yang membuka kalimat ini.","jawab":["54:23:1"],"umpan":{"54:23:1":"Benar, artinya mendustakan. Kalimatnya dibuka dengan perbuatan.","54:23:2":"Artinya kaum Tsamud. Itu isim, pelakunya.","54:23:3":"Artinya peringatan-peringatan. Itu isim yang didahului huruf jar."},"alasan":"Kata pertamanya fi'il, jadi ini jumlah fi'liyyah. Pelakunya kaum Tsamud.","arti":{"ayat":"54:23","teks":"Kaum Ṡamūd pun telah mendustakan ancaman-ancaman (itu)."},"rujukan":"I'rabul Qur'an, ad-Da'as 54:23"},
+        {"id":"bank-buru-6-1-70-1","ayat":[{"lokasi":"70:1","kata":["سَأَلَ","سَآئِلٌۢ","بِعَذَابٍ","وَاقِعٍ"]}],"petunjuk":"Ketuk fi'il yang membuka kalimat ini.","jawab":["70:1:1"],"umpan":{"70:1:1":"Benar, artinya meminta. Kalimatnya dibuka dengan perbuatan.","70:1:2":"Artinya seorang peminta. Itu isim, pelakunya.","70:1:3":"Artinya azab. Itu isim yang didahului huruf jar.","70:1:4":"Artinya yang terjadi. Itu isim, na'atnya azab."},"alasan":"Kata pertamanya fi'il, jadi ini jumlah fi'liyyah. Pelakunya seorang peminta.","arti":{"ayat":"70:1","teks":"Seseorang peminta telah meminta kedatangan azab yang bakal terjadi,"},"rujukan":"I'rabul Qur'an, ad-Da'as 70:1"},
+        {"id":"bank-buru-6-1-56-17","ayat":[{"lokasi":"56:17","kata":["يَطُوفُ","عَلَيْهِمْ","وِلْدَٰنٌ","مُّخَلَّدُونَ"]}],"petunjuk":"Ketuk fi'il yang membuka kalimat ini.","jawab":["56:17:1"],"umpan":{"56:17:1":"Benar, artinya berkeliling. Kalimatnya dibuka dengan perbuatan.","56:17:2":"Artinya di sekitar mereka. Itu huruf jar dan kata ganti.","56:17:3":"Artinya anak-anak muda. Itu isim, pelakunya.","56:17:4":"Artinya yang tetap muda. Itu isim, na'atnya."},"alasan":"Kata pertamanya fi'il, jadi ini jumlah fi'liyyah. Pelakunya anak-anak muda.","arti":{"ayat":"56:17","teks":"Mereka dikelilingi oleh anak-anak muda yang tetap muda,"},"rujukan":"I'rabul Qur'an, ad-Da'as 56:17"},
+        {"id":"bank-buru-6-1-88-4","ayat":[{"lokasi":"88:4","kata":["تَصْلَىٰ","نَارًا","حَامِيَةً"]}],"petunjuk":"Ketuk fi'il yang membuka kalimat ini.","jawab":["88:4:1"],"umpan":{"88:4:1":"Benar, artinya memasuki. Kalimatnya dibuka dengan perbuatan.","88:4:2":"Artinya api. Itu isim, yang dimasuki.","88:4:3":"Artinya yang sangat panas. Itu isim, na'atnya api."},"alasan":"Kata pertamanya fi'il, jadi ini jumlah fi'liyyah. Mudhari' juga bisa jadi pembuka.","arti":{"ayat":"88:4","teks":"memasuki api yang sangat panas (neraka),"},"rujukan":"I'rabul Qur'an, ad-Da'as 88:4"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-jahannam-6-1","arti":"Jahanam","pilihan":["amin","numin","jahannam","masjid"],"jawab":2},
+        {"id":"bank-arab-dhayf-6-1","arti":"tamu-tamu","pilihan":["tadhlil","yawm","dhayf","ard"],"jawab":2},
+        {"id":"bank-arab-shuhuf-6-1","arti":"kitab-kitab","pilihan":["ashhab","shuhuf","misbah","nahnu"],"jawab":1},
+        {"id":"bank-arab-ahsan-6-1","arti":"yang lebih baik","pilihan":["ahsan","nar","anta","antum"],"jawab":0},
+        {"id":"bank-arab-masajid-6-1","arti":"masjid-masjid","pilihan":["masajid","syams","yasjudan","hasada"],"jawab":0},
+        {"id":"bank-arab-hamiyah-6-1","arti":"yang sangat panas","pilihan":["hijarah","qiyamah","hamiyah","hayah"],"jawab":2},
+        {"id":"bank-arab-aliyah-6-1","arti":"yang tinggi","pilihan":["ulaika","amilu","aliyah","dhallin"],"jawab":2},
+        {"id":"bank-arab-naba-6-1","arti":"berita","pilihan":["anta","ana","ayna","naba"],"jawab":3},
+        {"id":"bank-arab-thayr-6-1","arti":"burung","pilihan":["rahim","quraysh","thayr","yurdhina"],"jawab":2},
+        {"id":"bank-arab-makul-6-1","arti":"yang dimakan","pilihan":["kulu","awlad","makul","akala"],"jawab":2},
+        {"id":"bank-arab-shulh-6-1","arti":"perdamaian","pilihan":["shulh","shalihat","shuhuf","alhamd"],"jawab":0},
+        {"id":"bank-arab-khayr-6-1","arti":"lebih baik","pilihan":["ghayr","khusr","thayr","khayr"],"jawab":3},
+        {"id":"bank-arab-akhraja-6-1","arti":"mengeluarkan","pilihan":["hijarah","akhraja","ard","rabbuna"],"jawab":1},
+        {"id":"bank-arab-atsqal-6-1","arti":"beban-beban berat","pilihan":["qala","qalb","atsqal","qalam"],"jawab":2},
+        {"id":"bank-arab-wayl-6-1","arti":"kecelakaan","pilihan":["yaqulu","wayl","yulad","yawm"],"jawab":1}
+      ]
+    }
+  ]
+}

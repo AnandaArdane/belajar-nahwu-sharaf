@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "id": "7.4",
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru syarat dan jawabnya",
+      "syarat": ["fiil=syarat"],
+      "soal": [
+        {"id":"bank-buru-7-4-65-2-25-30","ayat":[{"lokasi":"65:2:25-30","kata":["وَمَن","يَتَّقِ","ٱللَّهَ","يَجْعَل","لَّهُۥ","مَخْرَجًا"]}],"petunjuk":"Ketuk fi'il syarat dan jawabnya. Ada dua.","jawab":["65:2:26","65:2:28"],"umpan":{"65:2:25":"Artinya dan siapa pun. Itu kata syaratnya.","65:2:26":"Benar, artinya bertakwa. Ini syaratnya, huruf akhirnya dibuang.","65:2:27":"Ini nama Allah. Itu maf'ul bih.","65:2:28":"Benar, artinya Dia menjadikan. Ini jawabnya, akhirnya sukun.","65:2:29":"Artinya baginya. Itu huruf jar dan kata ganti.","65:2:30":"Artinya jalan keluar. Itu isim, maf'ul bihnya."},"alasan":"Siapa pun yang apa? Yang bertakwa. Maka apa? Allah memberinya jalan keluar.","rujukan":"I'rabul Qur'an, ad-Da'as 65:2"},
+        {"id":"bank-buru-7-4-9-50-1-4","ayat":[{"lokasi":"9:50:1-4","kata":["إِن","تُصِبْكَ","حَسَنَةٌ","تَسُؤْهُمْ ۖ"]}],"petunjuk":"Ketuk fi'il syarat dan jawabnya. Ada dua.","jawab":["9:50:2","9:50:4"],"umpan":{"9:50:1":"Artinya jika. Itu kata syaratnya.","9:50:2":"Benar, artinya menimpamu. Ini syaratnya, huruf ba' sukun.","9:50:3":"Artinya kebaikan. Itu isim, fa'ilnya.","9:50:4":"Benar, artinya membuat mereka tidak senang. Ini jawabnya, hamzahnya sukun."},"alasan":"Jika apa? Jika kamu mendapat kebaikan. Maka apa? Mereka tidak senang.","rujukan":"I'rabul Qur'an, ad-Da'as 9:50"},
+        {"id":"bank-buru-7-4-42-24-7-12","ayat":[{"lokasi":"42:24:7-12","kata":["فَإِن","يَشَإِ","ٱللَّهُ","يَخْتِمْ","عَلَىٰ","قَلْبِكَ ۗ"]}],"petunjuk":"Ketuk fi'il syarat dan jawabnya. Ada dua.","jawab":["42:24:8","42:24:10"],"umpan":{"42:24:7":"Artinya maka jika. Itu kata syaratnya.","42:24:8":"Benar, artinya menghendaki. Ini syaratnya, sukunnya dibaca i supaya bisa disambung.","42:24:9":"Ini nama Allah. Itu fa'ilnya.","42:24:10":"Benar, artinya Dia mengunci. Ini jawabnya, akhirnya sukun.","42:24:11":"Artinya atas. Itu huruf jar.","42:24:12":"Artinya hatimu. Itu majrur karena huruf jar."},"alasan":"Jika apa? Jika Allah menghendaki. Maka apa? Dia mengunci hatimu.","rujukan":"I'rabul Qur'an, ad-Da'as 42:24"},
+        {"id":"bank-buru-7-4-2-197-16-21","ayat":[{"lokasi":"2:197:16-21","kata":["وَمَا","تَفْعَلُوا۟","مِنْ","خَيْرٍ","يَعْلَمْهُ","ٱللَّهُ ۗ"]}],"petunjuk":"Ketuk fi'il syarat dan jawabnya. Ada dua.","jawab":["2:197:17","2:197:20"],"umpan":{"2:197:16":"Artinya dan apa pun. Itu kata syaratnya.","2:197:17":"Benar, artinya kalian kerjakan. Ini syaratnya, nunnya dibuang.","2:197:18":"Artinya dari. Itu huruf jar.","2:197:19":"Artinya kebaikan. Itu majrur karena huruf jar.","2:197:20":"Benar, artinya mengetahuinya. Ini jawabnya, huruf mim sukun.","2:197:21":"Ini nama Allah. Itu fa'ilnya."},"alasan":"Apa pun yang apa? Yang kalian kerjakan. Maka apa? Allah mengetahuinya.","rujukan":"I'rabul Qur'an, ad-Da'as 2:197"},
+        {"id":"bank-buru-7-4-3-161-6-12","ayat":[{"lokasi":"3:161:6-12","kata":["وَمَن","يَغْلُلْ","يَأْتِ","بِمَا","غَلَّ","يَوْمَ","ٱلْقِيَـٰمَةِ ۚ"]}],"petunjuk":"Ketuk fi'il syarat dan jawabnya. Ada dua.","jawab":["3:161:7","3:161:8"],"umpan":{"3:161:6":"Artinya dan siapa pun. Itu kata syaratnya.","3:161:7":"Benar, artinya berkhianat. Ini syaratnya, akhirnya sukun.","3:161:8":"Benar, artinya dia datang. Ini jawabnya, huruf akhirnya dibuang.","3:161:9":"Artinya dengan apa yang. Itu bukan fi'il.","3:161:10":"Artinya dia khianati. Itu fi'il madhi, dan bukan jawabnya.","3:161:11":"Artinya hari. Itu isim.","3:161:12":"Artinya kiamat. Itu mudhaf ilaih."},"alasan":"Siapa pun yang apa? Yang berkhianat. Maka apa? Dia datang membawa hasil khianatnya.","rujukan":"I'rabul Qur'an, ad-Da'as 3:161"}
+      ]
+    },
+    {
+      "jenis": "pilih-arab",
+      "judul": "Mana kata Arabnya?",
+      "benar": "{kata} berarti {arti}, misalnya di {letak}.",
+      "salah": "{pilihan} berarti {artinya}.",
+      "soal": [
+        {"id":"bank-arab-ruh-7-4","arti":"malaikat Jibril","pilihan":["hayah","ghafur","ruh","nasyrah"],"jawab":2},
+        {"id":"bank-arab-zaytun-7-4","arti":"zaitun","pilihan":["zaytun","mizan","nastain","tabudun"],"jawab":0},
+        {"id":"bank-arab-maghrib-7-4","arti":"barat","pilihan":["rabb","rabbi","balagha","maghrib"],"jawab":3},
+        {"id":"bank-arab-nabat-7-4","arti":"tumbuh-tumbuhan","pilihan":["abtar","subat","anamta","nabat"],"jawab":3},
+        {"id":"bank-arab-fajr-7-4","arti":"fajar","pilihan":["fajr","ghafur","rufiat","makhraj"],"jawab":0},
+        {"id":"bank-arab-tutsirun-7-4","arti":"memilih","pilihan":["kafirun","tutsirun","tabudun","tamurin"],"jawab":1},
+        {"id":"bank-arab-tukrimun-7-4","arti":"memuliakan","pilihan":["tanshuru","rahman","firawn","tukrimun"],"jawab":3},
+        {"id":"bank-arab-tuhibbun-7-4","arti":"mencintai","pilihan":["tuhibbun","zaytun","nabat","nusabbih"],"jawab":0},
+        {"id":"bank-arab-tukhsiru-7-4","arti":"mengurangi","pilihan":["isyrabu","khusr","tukhsiru","sahun"],"jawab":2},
+        {"id":"bank-arab-mizan-7-4","arti":"neraca","pilihan":["mizan","antum","anamta","ayna"],"jawab":0},
+        {"id":"bank-arab-tanshuru-7-4","arti":"menolong","pilihan":["tanshuru","tamurin","tutsirun","tukrimun"],"jawab":0},
+        {"id":"bank-arab-yamal-7-4","arti":"mengerjakan","pilihan":["yalamu","alamin","ilm","yamal"],"jawab":3},
+        {"id":"bank-arab-mitsqal-7-4","arti":"seberat","pilihan":["mitsqal","atsqal","qalam","amwal"],"jawab":0},
+        {"id":"bank-arab-dzarrah-7-4","arti":"zarah","pilihan":["udzkur","dzikr","dzarrah","syajarah"],"jawab":2},
+        {"id":"bank-arab-makhraj-7-4","arti":"jalan keluar","pilihan":["akhraja","makhraj","rahim","rahman"],"jawab":1}
+      ]
+    }
+  ]
+}

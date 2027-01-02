@@ -15,6 +15,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'muat_huruf.dart';
 import 'tanda_uji.dart';
+import 'uji_bank.dart';
 
 // Isi papan Kenapa di desain.
 const _desain = 'test/data/latihan/kenapa-desain.json';
@@ -151,29 +152,33 @@ void main() {
   });
 
   // Teks yang tidak muat akan melempar galat dan menggagalkan tes.
-  testWidgets('semua contoh bisa diselesaikan di layar kecil', (tester) async {
-    final latihan = await baca(tester, _berkas(_contoh));
+  testWidgets('contoh dan bank bisa diselesaikan di layar kecil', (
+    tester,
+  ) async {
     final materi = (await tester.runAsync(() => pemuat.materi))!;
-    final List soal = _berkas(_contoh)['latihan'][0]['soal'];
-    for (final skala in [1.0, 1.5, 2.0]) {
-      var selesai = false;
-      await pasang(
-        tester,
-        latihan,
-        ukuran: const Size(320, 568),
-        skala: skala,
-        selesai: (_) => selesai = true,
-      );
-      for (final Json s in soal) {
-        final nama = materi.sebutanSyarat(s['pilihan'][s['jawab']]);
-        await ketuk(tester, 'Karena $nama');
-        expect(find.text('Benar'), findsOneWidget);
-        final tombol = find.byType(Tombol);
-        expect(tester.getRect(tombol).bottom, lessThanOrEqualTo(548));
-        await tester.tap(tombol);
-        await tester.pumpAndSettle();
+    for (final berkas in denganLatihan('kenapa', _contoh)) {
+      final latihan = await baca(tester, berkas);
+      final List soal = berkas['latihan'][0]['soal'];
+      for (final skala in [1.0, 1.5, 2.0]) {
+        var selesai = false;
+        await pasang(
+          tester,
+          latihan,
+          ukuran: const Size(320, 568),
+          skala: skala,
+          selesai: (_) => selesai = true,
+        );
+        for (final Json s in soal) {
+          final nama = materi.sebutanSyarat(s['pilihan'][s['jawab']]);
+          await ketuk(tester, 'Karena $nama');
+          expect(find.text('Benar'), findsOneWidget);
+          final tombol = find.byType(Tombol);
+          expect(tester.getRect(tombol).bottom, lessThanOrEqualTo(548));
+          await tester.tap(tombol);
+          await tester.pumpAndSettle();
+        }
+        expect(selesai, isTrue);
       }
-      expect(selesai, isTrue);
     }
   });
 
