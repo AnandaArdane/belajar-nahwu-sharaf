@@ -1,0 +1,484 @@
+{
+  "format": 1,
+  "id": "8.8",
+  "judul": "Wazan اِنْفَعَلَ dan اِفْتَعَلَ",
+  "pendek": "Wazan اِنْفَعَلَ, اِفْتَعَلَ",
+  "gambaran": "Keduanya diawali alif. Yang pertama punya nun tambahan, yang kedua punya ta' sesudah huruf akar pertama.",
+  "poin": ["Nun tambahan di depan", "Ta' sesudah huruf akar pertama", "Nun yang ternyata huruf akar"],
+  "warna": "fiil",
+  "kata": {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ", "bagian": ["ٱن", "فَطَرَتْ"], "tandai": [0]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Wazan اِنْفَعَلَ",
+          "kata": {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ", "bagian": ["ٱن", "فَطَرَتْ"], "tandai": [0]},
+          "arti": "Ada alif dan nun di depan akarnya.",
+          "isi": "Artinya terbelah. Mirip awalan “ter-”."
+        },
+        {
+          "nama": "Wazan اِفْتَعَلَ",
+          "kata": {"lokasi": "82:2:3", "teks": "ٱنتَثَرَتْ", "bagian": ["ٱ", "ن", "تَ", "ثَرَتْ"], "tandai": [0, 2]},
+          "arti": "Ada alif di depan, dan ta' sesudah huruf akar pertama.",
+          "isi": "Artinya jatuh berserakan. Akarnya ن ث ر."
+        }
+      ],
+      "catatan": "Karena keduanya sekilas mirip. Kalau salah menebak tambahannya, akarnya ikut salah."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Cara membedakannya",
+          "baris": [
+            {
+              "teks": "اِنْفَعَلَ: nun tambahan",
+              "ket": "Terbelah. Akarnya ش ق ق",
+              "kata": {"lokasi": "84:1:3", "teks": "ٱنشَقَّتْ", "bagian": ["ٱ", "ن", "شَقَّتْ"], "tandai": [1]}
+            },
+            {
+              "teks": "اِفْتَعَلَ: ta' tambahan",
+              "ket": "Telah dekat. Akarnya ق ر ب",
+              "kata": {"lokasi": "54:1:1", "teks": "ٱقْتَرَبَتِ", "bagian": ["ٱقْ", "تَ", "رَبَتِ"], "tandai": [1]}
+            },
+            {
+              "teks": "اِنْفَعَلَ selalu lazim",
+              "ket": "Tidak ada yang dikenai",
+              "kata": {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ", "bagian": ["ٱ", "ن", "فَطَرَتْ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "nun di ٱنتَثَرَتْ bukan tambahan, tetapi huruf akar. Lihat ada ta' sesudahnya: ن ث ر."
+    },
+    "dalam": {
+      "judul": "Apa artinya?",
+      "isi": "Yang pertama sederhana, yang kedua lebih beragam.",
+      "baris": [
+        {
+          "teks": "اِنْفَعَلَ: akibat",
+          "ket": "Terbelah",
+          "kata": {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ", "bagian": ["ٱن", "فَطَرَتْ"], "tandai": [0]}
+        },
+        {
+          "teks": "اِفْتَعَلَ: akibat juga",
+          "ket": "Jatuh berserakan",
+          "kata": {"lokasi": "82:2:3", "teks": "ٱنتَثَرَتْ", "bagian": ["ٱ", "ن", "تَ", "ثَرَتْ"], "tandai": [0, 2]}
+        },
+        {
+          "teks": "اِفْتَعَلَ: bisa muta'addi",
+          "ket": "Mengujinya",
+          "kata": {"lokasi": "89:15:5", "teks": "ٱبْتَلَىٰهُ", "bagian": ["ٱ", "بْ", "تَ", "لَىٰهُ"], "tandai": [0, 2]}
+        },
+        {
+          "teks": "Alif di depannya hamzah washal",
+          "ket": "Tidak dibaca kalau disambung: wansyaqqa",
+          "kata": {"lokasi": "54:1:3", "teks": "وَٱنشَقَّ", "bagian": ["وَ", "ٱ", "نشَقَّ"], "tandai": [1]}
+        }
+      ],
+      "rujukan": "Syadza al-'Arf, bab makna wazan. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "“Aku memecahkan gelas” berbeda dengan “gelasnya pecah”. Kalimat kedua tidak menyebut siapa pelakunya. Yang diceritakan cuma akibatnya. {wazan|Wazan} اِنْفَعَلَ dipakai untuk kalimat seperti yang kedua."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kenapa diawali i-?",
+        "isi": [
+          "Di kedua {wazan|wazan} ini, huruf pertama sesudah alif itu mati. Bahasa Arab tidak memulai kata dengan huruf mati, jadi dipasang alif berbunyi i untuk membantu.",
+          "Begitu ada huruf lain di depan, alif itu tidak diperlukan lagi. Karena itu {mudhari|mudhari}'nya langsung ya-, dan pelakunya langsung mu-."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Cirinya satu per satu",
+        "isi": ["Mashdarnya mudah dikenali: diawali i-, lalu ada aa panjang sebelum huruf terakhir."],
+        "baris": [
+          {
+            "teks": "In- di depan",
+            "ket": "Artinya menjadi. Nunnya tambahan",
+            "kata": [{"bentuk": "اِنْفَعَلَ"}]
+          },
+          {
+            "teks": "Ta' di urutan ketiga",
+            "ket": "Ta' disisipkan sesudah huruf akar pertama",
+            "kata": [{"bentuk": "اِفْتَعَلَ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Dua wazan, satu alif di depan",
+        "isi": "Lihat alif di depannya. Alif itu hilang di {mudhari|mudhari'} dan di kata pelakunya.",
+        "grup": [
+          {
+            "nama": "Dari akar ك س ر, pecah",
+            "baris": [
+              {"nama": "Madhi", "arti": "telah pecah", "kata": {"bentuk": "اِنْكَسَرَ"}, "baca": "inkasara"},
+              {"nama": "Mudhari'", "arti": "sedang/akan pecah", "kata": {"bentuk": "يَنْكَسِرُ"}, "baca": "yankasiru"},
+              {"nama": "Nama perbuatannya", "arti": "pecahnya", "kata": {"bentuk": "اِنْكِسَار"}, "baca": "inkisaar"},
+              {"nama": "Pelaku", "arti": "yang pecah", "kata": {"bentuk": "مُنْكَسِر"}, "baca": "munkasir"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Dua wazan, satu alif di depan",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Dari akar ق ر ب, dekat",
+            "baris": [
+              {"nama": "Madhi", "arti": "telah mendekat", "kata": {"bentuk": "اِقْتَرَبَ"}, "baca": "iqtaraba"},
+              {"nama": "Mudhari'", "arti": "sedang/akan mendekat", "kata": {"bentuk": "يَقْتَرِبُ"}, "baca": "yaqtaribu"},
+              {"nama": "Nama perbuatannya", "arti": "mendekatnya", "kata": {"bentuk": "اِقْتِرَاب"}, "baca": "iqtiraab"},
+              {"nama": "Pelaku", "arti": "yang mendekat", "kata": {"bentuk": "مُقْتَرِب"}, "baca": "muqtarib"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Membedakan dua wazan ini",
+        "isi": "Keduanya diawali alif. Lihat huruf sesudahnya.",
+        "baris": [
+          {"teks": "Lewati alif di depan", "ket": "Alif itu cuma untuk membantu mulai membaca"},
+          {
+            "teks": "Cari ta' sesudah satu huruf",
+            "ket": "Kalau ada, wazannya اِفْتَعَلَ",
+            "kata": [{"bentuk": "اِقْتَرَبَ"}]
+          },
+          {
+            "teks": "Kalau tidak ada ta', cari nun",
+            "ket": "Kalau nunnya langsung sesudah alif, wazannya اِنْفَعَلَ",
+            "kata": [{"bentuk": "اِنْشَقَّ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Qamar ayat 1",
+        "isi": "Ayat ini memuat kedua {wazan|wazan} sekaligus.",
+        "ayat": {"lokasi": "54:1", "teks": "ٱقْتَرَبَتِ ٱلسَّاعَةُ وَٱنشَقَّ ٱلْقَمَرُ"},
+        "baris": [
+          {
+            "arti": "telah dekat. Ta'-nya tambahan",
+            "baca": "iqtarabati",
+            "kata": {"lokasi": "54:1:1", "teks": "ٱقْتَرَبَتِ", "bagian": ["ٱقْ", "تَ", "رَبَتِ"], "tandai": [1]}
+          },
+          {"arti": "saat itu, yaitu hari Kiamat", "baca": "as-saa'atu", "kata": {"lokasi": "54:1:2", "teks": "ٱلسَّاعَةُ"}},
+          {
+            "arti": "dan telah terbelah. Nunnya tambahan",
+            "baca": "wansyaqqa",
+            "kata": {"lokasi": "54:1:3", "teks": "وَٱنشَقَّ", "bagian": ["وَٱ", "ن", "شَقَّ"], "tandai": [1]}
+          },
+          {"arti": "bulan", "baca": "al-qamaru", "kata": {"lokasi": "54:1:4", "teks": "ٱلْقَمَرُ"}}
+        ],
+        "penutup": "Yang pertama ada ta' sesudah huruf akarnya. Yang kedua cuma nun di depan."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Kalau ada nun sesudah alif, pasti {wazan|wazan} اِنْفَعَلَ",
+            "benar": "Di ٱنتَثَرَتْ, sesudah nun masih ada ta'. Jadi nunnya huruf akar, dan wazannya اِفْتَعَلَ."
+          },
+          {
+            "salah": "Infa'ala sama dengan {majhul|majhul}",
+            "benar": "Mirip, tetapi berbeda. {majhul|Majhul} menyimpan pelaku yang tidak disebut: gelas itu dipecahkan. Infa'ala cuma menyebut akibat: gelas itu pecah."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari nun tambahannya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu yang berwazan اِنْفَعَلَ.",
+          "ajak": "Cek juga ada ta' atau tidak.",
+          "ubin": [
+            {"kata": {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ"}, "teks": "terbelah"},
+            {"kata": {"lokasi": "82:2:3", "teks": "ٱنتَثَرَتْ"}, "teks": "berserakan"},
+            {"kata": {"lokasi": "84:1:3", "teks": "ٱنشَقَّتْ"}, "teks": "terbelah"},
+            {"kata": {"lokasi": "54:1:1", "teks": "ٱقْتَرَبَتِ"}, "teks": "telah dekat"},
+            {"kata": {"lokasi": "91:12:2", "teks": "ٱنۢبَعَثَ"}, "teks": "bangkit"},
+            {"kata": {"lokasi": "89:15:5", "teks": "ٱبْتَلَىٰهُ"}, "teks": "mengujinya"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari nun yang bukan huruf akar.",
+          "nama": "Wazan اِنْفَعَلَ",
+          "isi": "Benar. Nun-nya tambahan, dan tiga huruf sesudahnya adalah akarnya."
+        },
+        {
+          "minta": "Apa akar ٱنتَثَرَتْ?",
+          "ajak": "Buang alif dan ta'-nya.",
+          "ubin": [
+            {"teks": "ن ث ر"},
+            {"teks": "ت ث ر"},
+            {"teks": "ن ت ر"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Ta' sesudah nun adalah tambahan.",
+          "nama": "Akarnya ن ث ر",
+          "kata": {"lokasi": "82:2:3", "teks": "ٱنتَثَرَتْ"},
+          "isi": "Benar. Ta' sesudah nun adalah tambahan, jadi wazannya اِفْتَعَلَ."
+        },
+        {
+          "minta": "Apa akar اِجْتَمَعَ, artinya berkumpul?",
+          "ajak": "Buang alif dan ta'-nya.",
+          "ubin": [
+            {"teks": "ج م ع"},
+            {"teks": "ت م ع"},
+            {"teks": "ج ت م"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Ta' sesudah ج adalah tambahan.",
+          "nama": "Akarnya ج م ع",
+          "kata": {"bentuk": "اِجْتَمَعَ"},
+          "isi": "Benar. Ta' sesudah ج adalah tambahan, jadi wazannya اِفْتَعَلَ."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Nun sesudah alif",
+      "isi": "{wazan|Wazan} اِنْفَعَلَ menceritakan akibat: sesuatu terbelah. Yang membelahnya tidak dibicarakan.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "terbelah", "kata": {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ", "bagian": ["ٱن", "فَطَرَتْ"], "tandai": [0]}},
+          {
+            "label": "bangkit",
+            "kata": {"lokasi": "91:12:2", "teks": "ٱنۢبَعَثَ", "bagian": ["ٱنۢ", "بَعَثَ"], "tandai": [0], "dari": ["inbaatsa"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Ta' sesudah huruf akar pertama",
+      "isi": "{wazan|Wazan} اِفْتَعَلَ menyisipkan ta' di dalam akarnya. Artinya lebih beragam, dan boleh punya yang dikenai.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "telah dekat",
+            "kata": {"lokasi": "54:1:1", "teks": "ٱقْتَرَبَتِ", "bagian": ["ٱ", "قْ", "تَ", "رَبَتِ"], "tandai": [0, 2], "dari": ["iqtaraba"]}
+          },
+          {
+            "label": "mengujinya",
+            "kata": {"lokasi": "89:15:5", "teks": "ٱبْتَلَىٰهُ", "bagian": ["ٱ", "بْ", "تَ", "لَىٰهُ"], "tandai": [0, 2], "dari": ["ibtala"]}
+          },
+          {
+            "label": "menjauhi",
+            "kata": {"lokasi": "53:32:2", "teks": "يَجْتَنِبُونَ", "bagian": ["يَجْ", "تَ", "نِبُونَ"], "tandai": [1], "dari": ["yajtanib"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Nun yang menipu",
+      "isi": "Ada nun sesudah alif, tetapi sesudahnya masih ada ta'. Jadi nun ini huruf akar, dan wazannya اِفْتَعَلَ. Akarnya ن ث ر.",
+      "visual": {
+        "jenis": "kata",
+        "kata": {"lokasi": "82:2:3", "teks": "ٱنتَثَرَتْ", "bagian": ["ٱ", "ن", "تَ", "ثَرَ", "تْ"], "tandai": [1, 3], "dari": ["intatsara"]}
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana wazan اِنْفَعَلَ?",
+    "syarat": "fiil=wazan7",
+    "benar": "Wazan {kunci} اِنْفَعَلَ.",
+    "salah": "Wazan {pilihan} bukan اِنْفَعَلَ.",
+    "lulus": "Kamu bisa membedakan nun dan ta' tambahan. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "82:2:3", "teks": "ٱنتَثَرَتْ", "alasan": "Sesudah nun ada ta' tambahan."},
+          {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ"},
+          {"lokasi": "54:1:1", "teks": "ٱقْتَرَبَتِ", "alasan": "Tambahannya ta', bukan nun."},
+          {"lokasi": "2:22:9", "teks": "مِنَ", "alasan": "Nunnya huruf akar: ن ز ل."}
+        ],
+        "jawab": 1,
+        "alasan": "Nunnya tambahan."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "91:12:2", "teks": "ٱنۢبَعَثَ"},
+          {"lokasi": "89:15:5", "teks": "ٱبْتَلَىٰهُ", "alasan": "Tambahannya ta', bukan nun."},
+          {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "alasan": "Nunnya berarti kami."},
+          {"lokasi": "3:77:19", "teks": "يَنظُرُ", "alasan": "Nunnya huruf akar: ن ظ ر."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya bangkit."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "3:162:2", "teks": "ٱتَّبَعَ", "alasan": "Tambahannya ta', bukan nun."},
+          {"lokasi": "2:176:4", "teks": "نَزَّلَ", "alasan": "Nunnya huruf akar: ن ز ل."},
+          {"lokasi": "7:27:7", "teks": "أَخْرَجَ", "alasan": "Tambahannya hamzah di depan."},
+          {"lokasi": "84:1:3", "teks": "ٱنشَقَّتْ"}
+        ],
+        "jawab": 3,
+        "alasan": "Akarnya ش ق ق."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "2:176:9", "teks": "ٱخْتَلَفُوا۟", "alasan": "Tambahannya ta', bukan nun."},
+          {"lokasi": "81:18:3", "teks": "تَنَفَّسَ", "alasan": "Nunnya huruf akar: ن ف س."},
+          {"lokasi": "81:2:3", "teks": "ٱنكَدَرَتْ"},
+          {"lokasi": "49:12:4", "teks": "ٱجْتَنِبُوا۟", "alasan": "Tambahannya ta', bukan nun."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya berjatuhan."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "53:32:2", "teks": "يَجْتَنِبُونَ", "alasan": "Tambahannya ta', bukan nun."},
+          {"lokasi": "84:9:1", "teks": "وَيَنقَلِبُ"},
+          {"lokasi": "30:5:3", "teks": "يَنصُرُ", "alasan": "Nunnya huruf akar: ن ص ر."},
+          {"lokasi": "51:55:3", "teks": "ٱلذِّكْرَىٰ", "alasan": "Nunnya huruf akar: ن ف ع."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya dan dia akan kembali."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Nun di depan, atau ta' di dalam",
+    "baris": [
+      {"kata": {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ", "bagian": ["ٱن", "فَطَرَتْ"], "tandai": [0]}, "teks": "اِنْفَعَلَ: terbelah"},
+      {
+        "kata": {"lokasi": "54:1:1", "teks": "ٱقْتَرَبَتِ", "bagian": ["ٱ", "قْ", "تَ", "رَبَتِ"], "tandai": [0, 2], "dari": ["iqtaraba"]},
+        "teks": "اِفْتَعَلَ: telah dekat"
+      }
+    ],
+    "isi": "Lewati alif di depan. Kalau sesudah satu huruf ada ta' tambahan, wazannya اِفْتَعَلَ. Kalau cuma nun, wazannya اِنْفَعَلَ.",
+    "selain": {
+      "kata": {"lokasi": "82:2:3", "teks": "ٱنتَثَرَتْ", "bagian": ["ٱ", "ن", "تَ", "ثَرَتْ"], "tandai": [0, 2]},
+      "teks": "Nunnya huruf akar, jadi اِفْتَعَلَ."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua wazan اِفْتَعَلَ",
+      "syarat": ["fiil=wazan8"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "54:1", "kata": ["ٱقْتَرَبَتِ", "ٱلسَّاعَةُ", "وَٱنشَقَّ", "ٱلْقَمَرُ"]}],
+          "petunjuk": "Ketuk yang berwazan اِفْتَعَلَ. Ada satu.",
+          "jawab": ["54:1:1"],
+          "umpan": {
+            "54:1:1": "Benar, artinya telah dekat.",
+            "54:1:2": "Kata ini berarti saat itu. Itu isim, karena diawali ال.",
+            "54:1:3": "Kata ini berarti dan terbelah. Nunnya tambahan, jadi اِنْفَعَلَ.",
+            "54:1:4": "Kata ini berarti bulan. Itu isim, karena diawali ال."
+          },
+          "alasan": "Ta' sesudah ق adalah tambahan. Akarnya ق ر ب.",
+          "arti": {"ayat": "54:1", "teks": "Telah dekat (datangnya) saat itu dan telah terbelah bulan."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "82:2", "kata": ["وَإِذَا", "ٱلْكَوَاكِبُ", "ٱنتَثَرَتْ"]}],
+          "petunjuk": "Ketuk yang berwazan اِفْتَعَلَ. Ada satu.",
+          "jawab": ["82:2:3"],
+          "umpan": {
+            "82:2:1": "Kata ini berarti dan apabila.",
+            "82:2:2": "Kata ini berarti bintang-bintang. Itu isim, karena diawali ال.",
+            "82:2:3": "Benar, artinya jatuh berserakan."
+          },
+          "alasan": "Nunnya huruf akar. Yang tambahan adalah ta' sesudahnya.",
+          "arti": {"ayat": "82:2", "teks": "dan apabila bintang-bintang jatuh berserakan,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "92:5", "kata": ["فَأَمَّا", "مَنْ", "أَعْطَىٰ", "وَٱتَّقَىٰ"]}],
+          "petunjuk": "Ketuk yang berwazan اِفْتَعَلَ. Ada satu.",
+          "jawab": ["92:5:4"],
+          "umpan": {
+            "92:5:1": "Kata ini berarti adapun. Itu huruf.",
+            "92:5:2": "Kata ini berarti orang yang. Itu isim.",
+            "92:5:3": "Kata ini berarti memberikan. Tambahannya hamzah di depan.",
+            "92:5:4": "Benar, artinya dan bertakwa."
+          },
+          "alasan": "Akarnya و ق ي. Wawunya melebur ke ta', jadi ta'-nya dobel.",
+          "arti": {"ayat": "92:5", "teks": "Adapun orang yang memberikan (hartanya di jalan Allah) dan bertakwa,"}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["iqtaraba", "insyaqqa", "inbaatsa", "ibtala", "intatsara"],
+          "kata": ["intatsara", "ibtala", "iqtaraba", "insyaqqa", "inbaatsa"],
+          "ingat": {
+            "iqtaraba": "Akarnya ق ر ب, seakar dengan karib.",
+            "insyaqqa": "Nunnya tambahan. Akarnya ش ق ق.",
+            "inbaatsa": "Nunnya tambahan. Akarnya ب ع ث.",
+            "ibtala": "Akarnya ب ل و, seakar dengan bala.",
+            "intatsara": "Nunnya huruf akar: ن ث ر."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "54:1:1-2", "kata": ["ٱقْتَرَبَتِ", "ٱلسَّاعَةُ"]},
+        {"lokasi": "82:2", "kata": ["وَإِذَا", "ٱلْكَوَاكِبُ", "ٱنتَثَرَتْ"]},
+        {"lokasi": "91:12", "kata": ["إِذِ", "ٱنۢبَعَثَ", "أَشْقَىٰهَا"]},
+        {"lokasi": "89:15:3-6", "kata": ["إِذَا", "مَا", "ٱبْتَلَىٰهُ", "رَبُّهُۥ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "54:1:1",
+          "pilihan": ["jaa", "iqtaraba", "intatsara", "balagha"],
+          "jawab": 1,
+          "alasan": "Ta'-nya tambahan. Akarnya ق ر ب."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "82:2:3",
+          "pilihan": ["intatsara", "infathara", "tsaqulat", "inbaatsa"],
+          "jawab": 0,
+          "alasan": "Yang diceritakan adalah bintang-bintang."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "91:12:2",
+          "pilihan": ["ibtala", "iqtaraba", "dakhala", "inbaatsa"],
+          "jawab": 3,
+          "alasan": "Nunnya tambahan. Akarnya ب ع ث."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "89:15:5",
+          "pilihan": ["atha", "nada", "ibtala", "hada"],
+          "jawab": 2,
+          "alasan": "Akhiran -hu berarti nya: mengujinya."
+        }
+      ]
+    }
+  ]
+}

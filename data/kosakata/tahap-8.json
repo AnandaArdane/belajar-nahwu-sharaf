@@ -1,0 +1,199 @@
+{
+  "format": 1,
+  "tahap": 8,
+  "kata": [
+    {"id": "katib", "ar": "كَاتِب", "pelajaran": "8.1", "arti": [
+      {"arti": "penulis", "lokasi": "2:282:17", "kutipan": "seorang penulis"}
+    ]},
+    {"id": "maktub", "ar": "مَكْتُوب", "pelajaran": "8.1", "arti": [
+      {"arti": "tertulis", "lokasi": "7:157:8", "kutipan": "mereka dapati tertulis"}
+    ]},
+    {"id": "hasid", "ar": "حَاسِد", "pelajaran": "8.1", "arti": [
+      {"arti": "orang yang dengki", "lokasi": "113:5:3", "kutipan": "dari kejahatan orang yang dengki"}
+    ]},
+    {"id": "allama", "ar": "عَلَّمَ", "pelajaran": "8.1", "arti": [
+      {"arti": "mengajarkan", "lokasi": "55:2:1", "kutipan": "mengajarkan Al-Qur`ān"}
+    ]},
+    {"id": "kadzdzaba", "ar": "كَذَّبَ", "pelajaran": "8.1", "arti": [
+      {"arti": "mendustakan", "lokasi": "75:32:2", "kutipan": "ia mendustakan"}
+    ]},
+    {"id": "yaktub", "ar": "يَكْتُبُ", "pelajaran": "8.2", "arti": [
+      {"arti": "menulis", "lokasi": "2:79:3", "kutipan": "yang menulis Alkitab"}
+    ]},
+    {"id": "yaghfir", "ar": "يَغْفِرُ", "pelajaran": "8.2", "arti": [
+      {"arti": "memberi ampun", "lokasi": "3:129:8", "kutipan": "Dia memberi ampun"}
+    ]},
+    {"id": "yandzur", "ar": "يَنظُرُ", "pelajaran": "8.2", "arti": [
+      {"arti": "melihat", "lokasi": "3:77:19", "kutipan": "akan melihat"}
+    ]},
+    {"id": "yarits", "ar": "يَرِثُ", "pelajaran": "8.2", "arti": [
+      {"arti": "mewarisi", "lokasi": "19:6:1", "kutipan": "yang akan mewarisi aku"}
+    ]},
+    {"id": "infathara", "ar": "ٱنفَطَرَ", "pelajaran": "8.3", "arti": [
+      {"arti": "terbelah", "lokasi": "82:1:3", "kutipan": "Apabila langit terbelah"}
+    ]},
+    {"id": "istaghfara", "ar": "ٱسْتَغْفَرَ", "pelajaran": "8.3", "arti": [
+      {"arti": "meminta ampun", "lokasi": "38:24:28", "kutipan": "ia meminta ampun"}
+    ]},
+    {"id": "waswasa", "ar": "وَسْوَسَ", "pelajaran": "8.3", "arti": [
+      {"arti": "membisikkan", "lokasi": "7:20:1", "kutipan": "setan membisikkan pikiran"}
+    ]},
+    {"id": "zulzila", "ar": "زُلْزِلَ", "pelajaran": "8.3", "arti": [
+      {"arti": "diguncangkan", "lokasi": "99:1:2", "kutipan": "bumi diguncangkan"}
+    ]},
+    {"id": "atha", "ar": "أَعْطَىٰ", "pelajaran": "8.4", "arti": [
+      {"arti": "memberikan", "lokasi": "92:5:3", "kutipan": "orang yang memberikan"}
+    ]},
+    {"id": "ahlaka", "ar": "أَهْلَكَ", "pelajaran": "8.4", "arti": [
+      {"arti": "membinasakan", "lokasi": "53:50:2", "kutipan": "telah membinasakan"}
+    ]},
+    {"id": "anzala", "ar": "أَنزَلَ", "pelajaran": "8.4", "arti": [
+      {"arti": "menurunkan", "lokasi": "2:22:8", "kutipan": "Dia menurunkan"}
+    ]},
+    {"id": "atsarna", "ar": "أَثَرْنَ", "pelajaran": "8.4", "arti": [
+      {"arti": "menerbangkan", "lokasi": "100:4:1", "kutipan": "maka ia menerbangkan debu"}
+    ]},
+    {"id": "adhhaka", "ar": "أَضْحَكَ", "pelajaran": "8.4", "arti": [
+      {"arti": "menjadikan orang tertawa", "lokasi": "53:43:3", "kutipan": "menjadikan orang tertawa"}
+    ]},
+    {"id": "sabbaha", "ar": "سَبَّحَ", "pelajaran": "8.5", "arti": [
+      {"arti": "bertasbih", "lokasi": "57:1:1", "kutipan": "bertasbih kepada Allah"}
+    ]},
+    {"id": "nazzala", "ar": "نَزَّلَ", "pelajaran": "8.5", "arti": [
+      {"arti": "menurunkan", "lokasi": "2:176:4", "kutipan": "telah menurunkan"}
+    ]},
+    {"id": "dzakkir", "ar": "ذَكِّرْ", "pelajaran": "8.5", "arti": [
+      {"arti": "memberi peringatan", "lokasi": "51:55:1", "kutipan": "memberi peringatan"}
+    ]},
+    {"id": "sakhkhara", "ar": "سَخَّرَ", "pelajaran": "8.5", "arti": [
+      {"arti": "menundukkan", "lokasi": "16:14:3", "kutipan": "yang menundukkan lautan"}
+    ]},
+    {"id": "ghallaqa", "ar": "غَلَّقَ", "pelajaran": "8.5", "arti": [
+      {"arti": "menutup", "lokasi": "12:23:8", "kutipan": "dia menutup pintu-pintu"}
+    ]},
+    {"id": "yatasaalun", "ar": "يَتَسَآءَلُونَ", "pelajaran": "8.6", "arti": [
+      {"arti": "saling bertanya-tanya", "lokasi": "78:1:2", "kutipan": "saling bertanya-tanya"}
+    ]},
+    {"id": "tawashaw", "ar": "تَوَاصَوْا۟", "pelajaran": "8.6", "arti": [
+      {"arti": "nasihat menasihati", "lokasi": "103:3:6", "kutipan": "nasihat menasihati"}
+    ]},
+    {"id": "nada", "ar": "نَادَىٰ", "pelajaran": "8.6", "arti": [
+      {"arti": "memanggil", "lokasi": "11:42:7", "kutipan": "memanggil anaknya"}
+    ]},
+    {"id": "yuhafizhun", "ar": "يُحَافِظُونَ", "pelajaran": "8.6", "arti": [
+      {"arti": "memelihara", "lokasi": "23:9:5", "kutipan": "yang memelihara salatnya"}
+    ]},
+    {"id": "sariu", "ar": "سَارِعُوٓا۟", "pelajaran": "8.6", "arti": [
+      {"arti": "bersegeralah", "lokasi": "3:133:1", "kutipan": "bersegeralah kamu"}
+    ]},
+    {"id": "yatadzakkar", "ar": "يَتَذَكَّرُ", "pelajaran": "8.7", "arti": [
+      {"arti": "ingatlah", "lokasi": "89:23:5", "kutipan": "pada hari itu ingatlah manusia"},
+      {"arti": "teringat", "lokasi": "79:35:2", "kutipan": "manusia teringat"}
+    ]},
+    {"id": "tanaffasa", "ar": "تَنَفَّسَ", "pelajaran": "8.7", "arti": [
+      {"arti": "mulai menyingsing", "lokasi": "81:18:3", "kutipan": "fajarnya mulai menyingsing"}
+    ]},
+    {"id": "tawakkaltu", "ar": "تَوَكَّلْتُ", "pelajaran": "8.7", "arti": [
+      {"arti": "bertawakkal", "lokasi": "9:129:11", "kutipan": "aku bertawakkal"}
+    ]},
+    {"id": "tawalla", "ar": "تَوَلَّىٰ", "pelajaran": "8.7", "arti": [
+      {"arti": "berpaling", "lokasi": "80:1:2", "kutipan": "bermuka masam dan berpaling"}
+    ]},
+    {"id": "yatazakka", "ar": "يَتَزَكَّىٰ", "pelajaran": "8.7", "arti": [
+      {"arti": "membersihkan", "lokasi": "92:18:4", "kutipan": "untuk membersihkannya"}
+    ]},
+    {"id": "insyaqqa", "ar": "ٱنشَقَّ", "pelajaran": "8.8", "arti": [
+      {"arti": "terbelah", "lokasi": "84:1:3", "kutipan": "Apabila langit terbelah"}
+    ]},
+    {"id": "iqtaraba", "ar": "ٱقْتَرَبَ", "pelajaran": "8.8", "arti": [
+      {"arti": "telah dekat", "lokasi": "54:1:1", "kutipan": "Telah dekat"}
+    ]},
+    {"id": "intatsara", "ar": "ٱنتَثَرَ", "pelajaran": "8.8", "arti": [
+      {"arti": "jatuh berserakan", "lokasi": "82:2:3", "kutipan": "bintang-bintang jatuh berserakan"}
+    ]},
+    {"id": "inbaatsa", "ar": "ٱنۢبَعَثَ", "pelajaran": "8.8", "arti": [
+      {"arti": "bangkit", "lokasi": "91:12:2", "kutipan": "ketika bangkit"}
+    ]},
+    {"id": "ibtala", "ar": "ٱبْتَلَىٰ", "pelajaran": "8.8", "arti": [
+      {"arti": "menguji", "lokasi": "89:15:5", "kutipan": "Tuhan-nya mengujinya"}
+    ]},
+    {"id": "yajtanib", "ar": "يَجْتَنِبُ", "pelajaran": "8.8", "arti": [
+      {"arti": "menjauhi", "lokasi": "53:32:2", "kutipan": "yang menjauhi"}
+    ]},
+    {"id": "istaghna", "ar": "ٱسْتَغْنَىٰ", "pelajaran": "8.9", "arti": [
+      {"arti": "merasa dirinya cukup", "lokasi": "92:8:4", "kutipan": "merasa dirinya cukup"}
+    ]},
+    {"id": "istakbara", "ar": "ٱسْتَكْبَرَ", "pelajaran": "8.9", "arti": [
+      {"arti": "menyombongkan diri", "lokasi": "74:23:3", "kutipan": "menyombongkan diri"}
+    ]},
+    {"id": "yastaghfirun", "ar": "يَسْتَغْفِرُونَ", "pelajaran": "8.9", "arti": [
+      {"arti": "memohon ampun", "lokasi": "51:18:3", "kutipan": "mereka memohon ampun"}
+    ]},
+    {"id": "tabyadhdhu", "ar": "تَبْيَضُّ", "pelajaran": "8.9", "arti": [
+      {"arti": "putih berseri", "lokasi": "3:106:2", "kutipan": "muka yang putih berseri"}
+    ]},
+    {"id": "taswaddu", "ar": "تَسْوَدُّ", "pelajaran": "8.9", "arti": [
+      {"arti": "hitam muram", "lokasi": "3:106:4", "kutipan": "muka yang hitam muram"}
+    ]},
+    {"id": "ithaam", "ar": "إِطْعَـٰم", "pelajaran": "8.10", "arti": [
+      {"arti": "memberi makan", "lokasi": "90:14:2", "kutipan": "memberi makan pada hari kelaparan"}
+    ]},
+    {"id": "taqwim", "ar": "تَقْوِيم", "pelajaran": "8.10", "arti": [
+      {"arti": "bentuk", "lokasi": "95:4:6", "kutipan": "bentuk yang sebaik-baiknya"}
+    ]},
+    {"id": "istighfar", "ar": "ٱسْتِغْفَار", "pelajaran": "8.10", "arti": [
+      {"arti": "permintaan ampun", "lokasi": "9:114:3", "kutipan": "permintaan ampun dari Ibrāhīm"}
+    ]},
+    {"id": "syahid", "ar": "شَاهِد", "pelajaran": "8.11", "arti": [
+      {"arti": "yang menyaksikan", "lokasi": "85:3:1", "kutipan": "yang menyaksikan"}
+    ]},
+    {"id": "masyhud", "ar": "مَشْهُود", "pelajaran": "8.11", "arti": [
+      {"arti": "yang disaksikan", "lokasi": "85:3:2", "kutipan": "yang disaksikan"}
+    ]},
+    {"id": "mudzakkir", "ar": "مُذَكِّر", "pelajaran": "8.11", "arti": [
+      {"arti": "yang memberi peringatan", "lokasi": "88:21:4", "kutipan": "orang yang memberi peringatan"}
+    ]},
+    {"id": "mahfuzh", "ar": "مَّحْفُوظ", "pelajaran": "8.11", "arti": [
+      {"arti": "tersimpan", "lokasi": "85:22:3", "kutipan": "yang (tersimpan)"}
+    ]},
+    {"id": "muriyat", "ar": "مُورِيَٰت", "pelajaran": "8.11", "arti": [
+      {"arti": "yang mencetuskan", "lokasi": "100:2:1", "kutipan": "kuda yang mencetuskan api"}
+    ]},
+    {"id": "mughirat", "ar": "مُغِيرَٰت", "pelajaran": "8.11", "arti": [
+      {"arti": "yang menyerang", "lokasi": "100:3:1", "kutipan": "kuda yang menyerang"}
+    ]},
+    {"id": "mashfufah", "ar": "مَصْفُوفَة", "pelajaran": "8.11", "arti": [
+      {"arti": "tersusun", "lokasi": "88:15:2", "kutipan": "sandaran yang tersusun"}
+    ]},
+    {"id": "karim", "ar": "كَرِيم", "pelajaran": "8.12", "arti": [
+      {"arti": "Maha Pemurah", "lokasi": "82:6:6", "kutipan": "Maha Pemurah"}
+    ]},
+    {"id": "ajul", "ar": "عَجُول", "pelajaran": "8.12", "arti": [
+      {"arti": "tergesa-gesa", "lokasi": "17:11:8", "kutipan": "bersifat tergesa-gesa"}
+    ]},
+    {"id": "ama", "ar": "أَعْمَىٰ", "pelajaran": "8.12", "arti": [
+      {"arti": "buta", "lokasi": "80:2:3", "kutipan": "seorang buta"}
+    ]},
+    {"id": "asyadd", "ar": "أَشَدّ", "pelajaran": "8.13", "arti": [
+      {"arti": "lebih berat", "lokasi": "20:127:11", "kutipan": "lebih berat"}
+    ]},
+    {"id": "abqa", "ar": "أَبْقَىٰ", "pelajaran": "8.13", "arti": [
+      {"arti": "lebih kekal", "lokasi": "87:17:3", "kutipan": "lebih kekal"}
+    ]},
+    {"id": "akbar", "ar": "أَكْبَر", "pelajaran": "8.13", "arti": [
+      {"arti": "lebih besar", "lokasi": "2:217:22", "kutipan": "lebih besar"}
+    ]},
+    {"id": "aktsar", "ar": "أَكْثَر", "pelajaran": "8.13", "arti": [
+      {"arti": "lebih banyak", "lokasi": "18:34:9", "kutipan": "lebih banyak"}
+    ]},
+    {"id": "masyrab", "ar": "مَشْرَب", "pelajaran": "8.14", "arti": [
+      {"arti": "tempat minum", "lokasi": "2:60:18", "kutipan": "tempat minumnya"}
+    ]},
+    {"id": "mawa", "ar": "مَأْوَىٰ", "pelajaran": "8.14", "arti": [
+      {"arti": "tempat tinggal", "lokasi": "79:39:4", "kutipan": "tempat tinggal"}
+    ]},
+    {"id": "masyriq", "ar": "مَشْرِق", "pelajaran": "8.14", "arti": [
+      {"arti": "timur", "lokasi": "2:115:2", "kutipan": "timur dan barat"}
+    ]}
+  ]
+}

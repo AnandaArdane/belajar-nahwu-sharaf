@@ -1,0 +1,468 @@
+{
+  "format": 1,
+  "id": "8.4",
+  "judul": "Wazan أَفْعَلَ",
+  "gambaran": "Wazan ini punya hamzah tambahan di depan. Sering berarti membuat sesuatu terjadi, seperti keluar menjadi mengeluarkan.",
+  "poin": ["Hamzah tambahan di depan", "Mudhari'nya diawali yu-", "Hamzah yang selalu dibaca"],
+  "warna": "fiil",
+  "kata": {"lokasi": "7:27:7", "teks": "أَخْرَجَ", "bagian": ["أَ", "خْرَجَ"], "tandai": [0]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Wazan أَفْعَلَ",
+          "kata": {"lokasi": "99:2:1", "teks": "وَأَخْرَجَتِ", "bagian": ["وَ", "أَ", "خْرَجَتِ"], "tandai": [1]},
+          "arti": "Ada hamzah tambahan di depan akarnya.",
+          "isi": "Sering berarti membuat sesuatu terjadi. Keluar menjadi mengeluarkan."
+        }
+      ],
+      "catatan": "Karena satu hamzah mengubah siapa yang bergerak. “Keluar” cukup pelaku, sedangkan “mengeluarkan” butuh yang dikeluarkan."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Ciri setiap bentuknya",
+          "baris": [
+            {
+              "teks": "Madhi: diawali a-",
+              "ket": "Kami memberimu",
+              "kata": {"lokasi": "108:1:2", "teks": "أَعْطَيْنَـٰكَ", "bagian": ["أَ", "عْطَيْنَـٰكَ"], "tandai": [0]}
+            },
+            {
+              "teks": "Mudhari': diawali yu-",
+              "ket": "Mengeluarkan",
+              "kata": {"lokasi": "6:95:6", "teks": "يُخْرِجُ", "bagian": ["يُ", "خْرِجُ"], "tandai": [0]}
+            },
+            {
+              "teks": "Amr: hamzahnya a-",
+              "ket": "Keluarkanlah",
+              "kata": {"lokasi": "14:5:6", "teks": "أَخْرِجْ", "bagian": ["أَ", "خْرِجْ"], "tandai": [0]}
+            }
+          ]
+        }
+      ],
+      "awas": "يُوثِقُ mirip {majhul|majhul} karena awalnya u. Tetapi huruf sebelum akhirnya berbunyi i, jadi artinya mengikat, bukan diikat."
+    },
+    "dalam": {
+      "judul": "Artinya tidak cuma satu",
+      "isi": "Ini yang sering muncul.",
+      "baris": [
+        {
+          "teks": "Membuat terjadi",
+          "ket": "Keluar, lalu mengeluarkan",
+          "kata": {"lokasi": "99:2:1", "teks": "وَأَخْرَجَتِ", "bagian": ["وَ", "أَ", "خْرَجَتِ"], "tandai": [1]}
+        },
+        {
+          "teks": "Tidak ada yang dikenai",
+          "ket": "Beruntung",
+          "kata": {"lokasi": "91:9:2", "teks": "أَفْلَحَ", "bagian": ["أَ", "فْلَحَ"], "tandai": [0]}
+        },
+        {
+          "teks": "Hamzahnya hilang di mudhari'",
+          "ket": "Di sini cuma ya' yang tampak. Mengutus",
+          "kata": {"lokasi": "7:57:3", "teks": "يُرْسِلُ", "bagian": ["يُ", "رْسِلُ"], "tandai": [0]}
+        }
+      ],
+      "rujukan": "Syadza al-'Arf, bab makna wazan. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Bandingkan “masuk” dengan “memasukkan”. Yang masuk bergerak sendiri. Yang memasukkan membuat sesuatu masuk. Di bahasa Indonesia tandanya me- dan -kan. Di {wazan|wazan} ini, tandanya hamzah di depan."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kenapa bentuknya banyak?",
+        "isi": [
+          "Setelah mendapat hamzah, kata ini diperlakukan seperti kata kerja lain. Ia punya bentuk untuk yang sudah terjadi, yang sedang terjadi, dan perintah. Ia juga punya kata bendanya.",
+          "Supaya tidak bingung, hafalkan tanda di depannya. Hamzahnya tidak selalu tampak, karena di {mudhari|mudhari'} tempatnya sudah dipakai huruf lain."
+        ],
+        "baris": [
+          {
+            "teks": "a- di depan",
+            "ket": "Madhi dan amr. Bedanya di akhir: -a atau mati",
+            "kata": [{"bentuk": "أَ"}]
+          },
+          {
+            "teks": "yu- di depan",
+            "ket": "Mudhari'. Berbunyi u, bukan a",
+            "kata": [{"bentuk": "يُـ"}]
+          },
+          {
+            "teks": "i- di depan, aa sebelum akhir",
+            "ket": "{mashdar|Mashdar}, nama perbuatannya",
+            "kata": [{"bentuk": "إِ"}]
+          },
+          {
+            "teks": "mu- di depan",
+            "ket": "Orang atau benda. Bunyi i untuk pelaku, a untuk yang dikenai",
+            "kata": [{"bentuk": "مُـ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Semua bentuknya",
+        "isi": "Semuanya dari akar خ ر ج, artinya keluar. Lihat awalannya dulu, baru bunyi sebelum akhirnya.",
+        "grup": [
+          {
+            "baris": [
+              {"nama": "Madhi", "arti": "dia telah mengeluarkan", "kata": {"lokasi": "7:27:7", "teks": "أَخْرَجَ"}, "baca": "akhraja"},
+              {
+                "nama": "Mudhari'",
+                "arti": "dia sedang/akan mengeluarkan",
+                "kata": {"lokasi": "6:95:6", "teks": "يُخْرِجُ"},
+                "baca": "yukhriju"
+              },
+              {"nama": "Amr", "arti": "keluarkanlah", "kata": {"lokasi": "14:5:6", "teks": "أَخْرِجْ"}, "baca": "akhrij"},
+              {"nama": "Nama perbuatannya", "arti": "pengeluaran", "kata": {"bentuk": "إِخْرَاج"}, "baca": "ikhraaj"},
+              {"nama": "Pelaku", "arti": "yang mengeluarkan", "kata": {"bentuk": "مُخْرِج"}, "baca": "mukhrij"},
+              {"nama": "Yang dikenai", "arti": "yang dikeluarkan", "kata": {"bentuk": "مُخْرَج"}, "baca": "mukhraj"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Mengubah keluar menjadi mengeluarkan",
+        "isi": "Lihat perubahannya satu per satu.",
+        "baris": [
+          {
+            "teks": "Mulai dari akarnya",
+            "ket": "Kharaja, artinya keluar",
+            "kata": [{"bentuk": "خَرَجَ"}]
+          },
+          {
+            "teks": "Beri hamzah di depan",
+            "ket": "Bunyinya a-",
+            "kata": [{"bentuk": "أَ"}]
+          },
+          {
+            "teks": "Matikan huruf akar pertama",
+            "ket": "Kha menjadi kh. Hasilnya akhraja, mengeluarkan",
+            "kata": [{"lokasi": "7:27:7", "teks": "أَخْرَجَ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Kautsar ayat 1",
+        "isi": "Cari hamzah tambahannya.",
+        "ayat": {"lokasi": "108:1", "teks": "إِنَّآ أَعْطَيْنَـٰكَ ٱلْكَوْثَرَ"},
+        "baris": [
+          {"arti": "sungguh, Kami", "baca": "innaa", "kata": {"lokasi": "108:1:1", "teks": "إِنَّآ"}},
+          {
+            "arti": "Kami telah memberimu. Hamzahnya tambahan",
+            "baca": "a'thainaaka",
+            "kata": {"lokasi": "108:1:2", "teks": "أَعْطَيْنَـٰكَ", "bagian": ["أَ", "عْطَيْنَـٰكَ"], "tandai": [0]}
+          },
+          {"arti": "al-Kautsar, yang diberikan", "baca": "al-kautsara", "kata": {"lokasi": "108:1:3", "teks": "ٱلْكَوْثَرَ"}}
+        ],
+        "penutup": "Yang memberi adalah Kami, dan yang diberi adalah kamu. Dua-duanya menempel di belakang."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Hamzah di depan {fiil|fi'il} selalu tanda {wazan|wazan} ini",
+            "benar": "Tidak. Di أَعْبُدُ, hamzahnya berarti aku: aku menyembah. Bedanya, kata itu {mudhari|mudhari'}."
+          },
+          {
+            "salah": "Yu- selalu berarti di-",
+            "benar": "Lihat huruf sebelum akhir. Kalau berbunyi i, seperti yukhriju, artinya mengeluarkan. Kalau berbunyi a, yukhraju, artinya dikeluarkan."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari hamzah tambahannya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu fi'il madhi yang berwazan أَفْعَلَ.",
+          "ajak": "Lihat huruf paling depan.",
+          "ubin": [
+            {"kata": {"lokasi": "99:2:1", "teks": "وَأَخْرَجَتِ"}, "teks": "mengeluarkan"},
+            {"kata": {"lokasi": "28:21:1", "teks": "فَخَرَجَ"}, "teks": "maka dia keluar"},
+            {"kata": {"lokasi": "108:1:2", "teks": "أَعْطَيْنَـٰكَ"}, "teks": "Kami memberimu"},
+            {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}, "teks": "menciptakan"},
+            {"kata": {"lokasi": "91:9:2", "teks": "أَفْلَحَ"}, "teks": "beruntung"},
+            {"kata": {"lokasi": "96:13:3", "teks": "كَذَّبَ"}, "teks": "mendustakan"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari hamzah yang bukan huruf akar.",
+          "nama": "Wazan أَفْعَلَ",
+          "isi": "Benar. Hamzah di depan akarnya adalah tambahan."
+        },
+        {
+          "minta": "Mana yang mudhari' dari wazan أَفْعَلَ?",
+          "ajak": "Lihat harakat huruf depannya.",
+          "ubin": [
+            {"kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}, "teks": "kami menyembah"},
+            {"kata": {"lokasi": "89:26:2", "teks": "يُوثِقُ"}, "teks": "mengikat"},
+            {"kata": {"lokasi": "102:3:3", "teks": "تَعْلَمُونَ"}, "teks": "kalian mengetahui"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Cari yang awalnya berbunyi u.",
+          "nama": "Mudhari'",
+          "kata": {"lokasi": "89:26:2", "teks": "يُوثِقُ"},
+          "isi": "Benar. Awalnya yu-, dan huruf sebelum akhirnya berbunyi i."
+        },
+        {
+          "minta": "Yukhriju artinya mengeluarkan. Apa arti يُخْرَجُ, yukhraju?",
+          "ajak": "Bandingkan: yukhriju, yukhraju.",
+          "ubin": [
+            {"teks": "dikeluarkan"},
+            {"teks": "mengeluarkan"},
+            {"teks": "keluarkanlah"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Dengarkan bunyi sebelum akhirnya: ra.",
+          "nama": "Dikeluarkan",
+          "kata": {"bentuk": "يُخْرَجُ"},
+          "isi": "Benar. Huruf sebelum akhirnya berbunyi a, jadi ini majhul."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Hamzah di depan",
+      "isi": "Akar ه ل ك artinya binasa. Dengan hamzah tambahan, artinya menjadi membinasakan. Ada yang melakukannya kepada yang lain.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "mengeluarkan", "kata": {"lokasi": "7:27:7", "teks": "أَخْرَجَ", "bagian": ["أَ", "خْرَجَ"], "tandai": [0]}},
+          {
+            "label": "membinasakan",
+            "kata": {"lokasi": "53:50:2", "teks": "أَهْلَكَ", "bagian": ["أَ", "هْلَكَ"], "tandai": [0], "dari": ["ahlaka"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Mudhari'nya diawali yu-",
+      "isi": "Di {mudhari|mudhari'}, hamzah itu dibuang dan huruf depannya berbunyi u. Huruf sebelum akhirnya berbunyi i.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "mengutus, madhi", "kata": {"lokasi": "9:33:3", "teks": "أَرْسَلَ", "bagian": ["أَ", "رْسَلَ"], "tandai": [0]}},
+          {"label": "mengutus, mudhari'", "kata": {"lokasi": "7:57:3", "teks": "يُرْسِلُ", "bagian": ["يُ", "رْسِلُ"], "tandai": [0]}}
+        ]
+      }
+    },
+    {
+      "judul": "Hamzahnya selalu dibaca",
+      "isi": "Di {amr|amr} pun hamzahnya tetap berbunyi a, juga kalau disambung: wa-ahsinuu, dan berbuat baiklah.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "keluarkanlah", "kata": {"lokasi": "14:5:6", "teks": "أَخْرِجْ", "bagian": ["أَ", "خْرِجْ"], "tandai": [0]}},
+          {
+            "label": "dan berbuat baiklah",
+            "kata": {"lokasi": "2:195:10", "teks": "وَأَحْسِنُوٓا۟", "bagian": ["وَ", "أَ", "حْسِنُوٓا۟"], "tandai": [1]}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana wazan أَفْعَلَ?",
+    "syarat": "fiil=wazan4",
+    "benar": "Wazan {kunci} أَفْعَلَ.",
+    "salah": "Wazan {pilihan} bukan أَفْعَلَ.",
+    "lulus": "Kamu bisa mengenali hamzah tambahan. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "9:33:3", "teks": "أَرْسَلَ"},
+          {"lokasi": "109:2:2", "teks": "أَعْبُدُ", "alasan": "Hamzahnya berarti aku."},
+          {"lokasi": "55:2:1", "teks": "عَلَّمَ", "alasan": "Yang dobel huruf tengahnya."},
+          {"lokasi": "5:3:17", "teks": "أَكَلَ", "alasan": "Hamzahnya huruf akar. Artinya makan."}
+        ],
+        "jawab": 0,
+        "alasan": "Hamzahnya tambahan."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "2:79:3", "teks": "يَكْتُبُونَ", "alasan": "Awalnya ya-, bukan yu-."},
+          {"lokasi": "107:1:3", "teks": "يُكَذِّبُ", "alasan": "Huruf tengahnya dobel."},
+          {"lokasi": "6:95:6", "teks": "يُخْرِجُ"},
+          {"lokasi": "3:47:13", "teks": "يَخْلُقُ", "alasan": "Awalnya ya-, bukan yu-."}
+        ],
+        "jawab": 2,
+        "alasan": "Awalnya yu-, lalu bunyi i."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "96:1:1", "teks": "ٱقْرَأْ", "alasan": "Hamzahnya di akhir. Artinya bacalah."},
+          {"lokasi": "14:5:6", "teks": "أَخْرِجْ"},
+          {"lokasi": "87:1:1", "teks": "سَبِّحِ", "alasan": "Huruf tengahnya dobel."},
+          {"lokasi": "28:21:1", "teks": "فَخَرَجَ", "alasan": "Artinya maka dia keluar."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya keluarkanlah."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ", "alasan": "Tambahannya alif dan nun."},
+          {"lokasi": "96:2:1", "teks": "خَلَقَ", "alasan": "Tidak ada tambahannya."},
+          {"lokasi": "110:3:4", "teks": "وَٱسْتَغْفِرْهُ", "alasan": "Tambahannya alif, sin, dan ta'."},
+          {"lokasi": "91:9:2", "teks": "أَفْلَحَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya beruntung."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "4:124:12", "teks": "يَدْخُلُونَ", "alasan": "Awalnya ya-, bukan yu-."},
+          {"lokasi": "83:11:2", "teks": "يُكَذِّبُونَ", "alasan": "Huruf tengahnya dobel."},
+          {"lokasi": "2:3:8", "teks": "يُنفِقُونَ"},
+          {"lokasi": "2:57:18", "teks": "يَظْلِمُونَ", "alasan": "Awalnya ya-, bukan yu-."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya mereka berinfak."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Tiga bentuk, satu wazan",
+    "baris": [
+      {"kata": {"lokasi": "7:27:7", "teks": "أَخْرَجَ", "bagian": ["أَ", "خْرَجَ"], "tandai": [0]}, "teks": "Madhi, diawali a-"},
+      {"kata": {"lokasi": "6:95:6", "teks": "يُخْرِجُ", "bagian": ["يُ", "خْرِجُ"], "tandai": [0]}, "teks": "Mudhari', diawali yu-"},
+      {"kata": {"lokasi": "14:5:6", "teks": "أَخْرِجْ", "bagian": ["أَ", "خْرِجْ"], "tandai": [0]}, "teks": "Amr, hamzahnya berbunyi a"}
+    ],
+    "isi": "{wazan|Wazan} أَفْعَلَ sering berarti membuat sesuatu terjadi: keluar menjadi mengeluarkan. Cocokkan lagi dengan arti ayatnya.",
+    "selain": {
+      "kata": {"lokasi": "91:9:2", "teks": "أَفْلَحَ", "bagian": ["أَ", "فْلَحَ"], "tandai": [0]},
+      "teks": "Beruntung. Tidak ada yang dikenai."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua wazan أَفْعَلَ",
+      "syarat": ["fiil=wazan4"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "53:43", "kata": ["وَأَنَّهُۥ", "هُوَ", "أَضْحَكَ", "وَأَبْكَىٰ"]}],
+          "petunjuk": "Ketuk fi'ilnya. Ada dua.",
+          "jawab": ["53:43:3", "53:43:4"],
+          "umpan": {
+            "53:43:1": "Kata ini berarti dan bahwa Dia. Itu bukan perbuatan.",
+            "53:43:2": "Kata ini berarti Dia. Kata ganti termasuk isim.",
+            "53:43:3": "Benar, artinya menjadikan tertawa. Cari lagi.",
+            "53:43:4": "Benar, artinya dan menjadikan menangis. Cari lagi."
+          },
+          "alasan": "Tertawa menjadi membuat tertawa. Menangis menjadi membuat menangis.",
+          "arti": {"ayat": "53:43", "teks": "dan bahwasanya Dia-lah yang menjadikan orang tertawa dan menangis,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "92:5", "kata": ["فَأَمَّا", "مَنْ", "أَعْطَىٰ", "وَٱتَّقَىٰ"]}],
+          "petunjuk": "Ketuk yang berwazan أَفْعَلَ. Ada satu.",
+          "jawab": ["92:5:3"],
+          "umpan": {
+            "92:5:1": "Kata ini berarti adapun. Itu huruf.",
+            "92:5:2": "Kata ini berarti orang yang. Itu isim.",
+            "92:5:3": "Benar, artinya memberikan.",
+            "92:5:4": "Kata ini berarti dan bertakwa. Ada ta' tambahan yang dobel."
+          },
+          "alasan": "Hamzah di depannya tambahan.",
+          "arti": {"ayat": "92:5", "teks": "Adapun orang yang memberikan (hartanya di jalan Allah) dan bertakwa,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "99:2", "kata": ["وَأَخْرَجَتِ", "ٱلْأَرْضُ", "أَثْقَالَهَا"]}],
+          "petunjuk": "Ketuk yang berwazan أَفْعَلَ. Ada satu.",
+          "jawab": ["99:2:1"],
+          "umpan": {
+            "99:2:1": "Benar, artinya dan mengeluarkan.",
+            "99:2:2": "Kata ini berarti bumi. Itu isim, karena diawali ال.",
+            "99:2:3": "Kata ini berarti beban-bebannya. Hamzahnya ada, tetapi ini isim."
+          },
+          "alasan": "Kata terakhir juga diawali hamzah, tetapi isinya benda, bukan perbuatan.",
+          "arti": {"ayat": "99:2", "teks": "dan bumi telah mengeluarkan beban-beban berat (yang dikandung)nya,"}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["arsala", "atha", "anzala", "ahlaka", "adhhaka"],
+          "kata": ["ahlaka", "anzala", "adhhaka", "arsala", "atha"],
+          "ingat": {
+            "arsala": "Seakar dengan rasul, yang diutus.",
+            "atha": "Ada di al-Lail ayat 5.",
+            "anzala": "Akarnya ن ز ل, turun.",
+            "ahlaka": "Akarnya ه ل ك, binasa.",
+            "adhhaka": "Akarnya ض ح ك, tertawa."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "53:50", "kata": ["وَأَنَّهُۥٓ", "أَهْلَكَ", "عَادًا", "ٱلْأُولَىٰ"]},
+        {"lokasi": "9:33:1-4", "kata": ["هُوَ", "ٱلَّذِىٓ", "أَرْسَلَ", "رَسُولَهُۥ"]},
+        {"lokasi": "92:5", "kata": ["فَأَمَّا", "مَنْ", "أَعْطَىٰ", "وَٱتَّقَىٰ"]},
+        {"lokasi": "53:43", "kata": ["وَأَنَّهُۥ", "هُوَ", "أَضْحَكَ", "وَأَبْكَىٰ"]},
+        {"lokasi": "100:4", "kata": ["فَأَثَرْنَ", "بِهِۦ", "نَقْعًا"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "53:50:2",
+          "pilihan": ["khalaqa", "arsala", "ahlaka", "adhhaka"],
+          "jawab": 2,
+          "alasan": "Binasa menjadi membinasakan."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "9:33:3",
+          "pilihan": ["arsala", "anzala", "atha", "jaa"],
+          "jawab": 0,
+          "alasan": "Kata sesudahnya berarti rasul-Nya, yang diutus."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "92:5:3",
+          "pilihan": ["ahlaka", "atha", "akhlada", "balagha"],
+          "jawab": 1,
+          "alasan": "Huruf akarnya ع ط و."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "53:43:3",
+          "pilihan": ["istaghfara", "akhraja", "arsala", "adhhaka"],
+          "jawab": 3,
+          "alasan": "Tertawa menjadi membuat tertawa."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "100:4:1",
+          "pilihan": ["anzala", "atsarna", "ahlaka", "akhraja"],
+          "jawab": 1,
+          "alasan": "Akarnya ث و ر, beterbangan. Yang diterbangkan adalah debu."
+        }
+      ]
+    }
+  ]
+}

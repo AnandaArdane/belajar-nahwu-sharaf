@@ -1,0 +1,521 @@
+{
+  "format": 1,
+  "id": "8.6",
+  "judul": "Wazan فَاعَلَ dan تَفَاعَلَ",
+  "pendek": "Wazan فَاعَلَ dan تَفَاعَلَ",
+  "gambaran": "Alif sesudah huruf akar pertama sering berarti ada dua pihak. Kalau ditambah ta' di depan, keduanya menjadi pelaku.",
+  "poin": ["Alif di tengah", "Ta' di depan dan alif di tengah", "Tidak selalu berarti saling"],
+  "warna": "fiil",
+  "kata": {"lokasi": "78:1:2", "teks": "يَتَسَآءَلُونَ", "bagian": ["يَ", "تَ", "سَ", "آ", "ءَلُونَ"], "tandai": [1, 3]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Wazan فَاعَلَ",
+          "kata": {"lokasi": "18:34:7", "teks": "يُحَاوِرُهُۥٓ", "bagian": ["يُحَ", "ا", "وِرُهُۥٓ"], "tandai": [1]},
+          "arti": "Ada alif sesudah huruf akar pertama.",
+          "isi": "Artinya dia bercakap-cakap dengannya. Yang satu pelaku, yang lain objek."
+        },
+        {
+          "nama": "Wazan تَفَاعَلَ",
+          "kata": {"lokasi": "78:1:2", "teks": "يَتَسَآءَلُونَ", "bagian": ["يَ", "تَ", "سَ", "آ", "ءَلُونَ"], "tandai": [1, 3]},
+          "arti": "Ada ta' di depan dan alif di tengah.",
+          "isi": "Artinya mereka saling bertanya. Semuanya pelaku."
+        }
+      ],
+      "catatan": "Karena dua {wazan|wazan} ini sering berarti saling. Kamu jadi tahu perbuatannya dilakukan dua pihak."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Cara membedakannya",
+          "baris": [
+            {
+              "teks": "فَاعَلَ: alif saja",
+              "ket": "Mudhari'nya diawali yu-",
+              "kata": {"lokasi": "18:34:7", "teks": "يُحَاوِرُهُۥٓ", "bagian": ["يُ", "حَا", "وِرُهُۥٓ"], "tandai": [1]}
+            },
+            {
+              "teks": "تَفَاعَلَ: ta' dan alif",
+              "ket": "Dan mereka saling menasihati",
+              "kata": {"lokasi": "103:3:6", "teks": "وَتَوَاصَوْا۟", "bagian": ["وَ", "تَ", "وَ", "ا", "صَوْا۟"], "tandai": [1, 3]}
+            },
+            {
+              "teks": "Mudhari'nya diawali ya-",
+              "ket": "Mereka saling bertanya",
+              "kata": {"lokasi": "78:1:2", "teks": "يَتَسَآءَلُونَ", "bagian": ["يَ", "تَسَآءَلُونَ"], "tandai": [0]}
+            }
+          ]
+        }
+      ],
+      "awas": "tidak selalu “saling”. وَسَارِعُوٓا۟ artinya bersegeralah. Cocokkan dengan ayatnya."
+    },
+    "dalam": {
+      "judul": "Siapa pelakunya?",
+      "isi": "Kejadiannya bisa sama, tetapi cara menyebutnya berbeda.",
+      "baris": [
+        {
+          "teks": "Satu pelaku, satu objek",
+          "ket": "Dia bercakap-cakap dengannya",
+          "kata": {"lokasi": "18:34:7", "teks": "يُحَاوِرُهُۥٓ", "bagian": ["يُحَ", "ا", "وِرُهُۥٓ"], "tandai": [1]}
+        },
+        {
+          "teks": "Semua jadi pelaku",
+          "ket": "Mereka saling bertanya",
+          "kata": {"lokasi": "78:1:2", "teks": "يَتَسَآءَلُونَ", "bagian": ["يَ", "تَ", "سَ", "آ", "ءَلُونَ"], "tandai": [1, 3]}
+        },
+        {
+          "teks": "Bukan saling",
+          "ket": "Bersegeralah",
+          "kata": {"lokasi": "3:133:1", "teks": "وَسَارِعُوٓا۟", "bagian": ["وَسَ", "ا", "رِعُوٓا۟"], "tandai": [1]}
+        },
+        {
+          "teks": "Bukan saling juga",
+          "ket": "Mahasuci, atau Maha Berkah",
+          "kata": {"lokasi": "55:78:1", "teks": "تَبَـٰرَكَ", "bagian": ["تَ", "بَـٰرَكَ"], "tandai": [0]}
+        }
+      ],
+      "rujukan": "Syadza al-'Arf, bab makna wazan. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Bandingkan dua kalimat ini. “Ali menyurati Umar”: Ali pelakunya, Umar yang disurati. “Ali dan Umar saling menyurati”: dua-duanya pelaku.",
+          "Kalimat pertama mirip {wazan|wazan} فَاعَلَ, dan kalimat kedua mirip wazan تَفَاعَلَ."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa beda dua kata ini?",
+        "isi": [
+          "Keduanya punya aa panjang sesudah huruf akar pertama. Itu tanda ada dua pihak yang terlibat.",
+          "Tanpa ta- di depan, satu pihak melakukannya kepada pihak lain: aku menyurati dia. Dengan ta- di depan, keduanya saling melakukan: kami saling menyurati."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Cirinya satu per satu",
+        "isi": [
+          "Bentuk {mudhari|mudhari}'nya juga berbeda. Kata yang tidak diawali ta- memakai yu-. Kata yang diawali ta- memakai ya-, dan ta-nya tetap ada."
+        ],
+        "baris": [
+          {
+            "teks": "Tanpa ta-",
+            "ket": "Mudhari'nya diawali yu-",
+            "kata": [{"bentuk": "يُـ"}]
+          },
+          {
+            "teks": "Dengan ta-",
+            "ket": "Mudhari'nya diawali yata-",
+            "kata": [{"bentuk": "يَتَـ"}]
+          },
+          {
+            "teks": "{mashdar|Mashdar} tanpa ta-",
+            "ket": "Diberi mu- di depan dan -ah di akhir",
+            "kata": [{"bentuk": "مُفَاعَلَة"}]
+          },
+          {
+            "teks": "{mashdar|Mashdar} dengan ta-",
+            "ket": "Huruf sebelum akhirnya berbunyi u",
+            "kata": [{"bentuk": "تَفَاعُل"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Dua wazan, dua cara bercerita",
+        "isi": "Semuanya dari akar ك ت ب, menulis. Bandingkan awalannya.",
+        "grup": [
+          {
+            "nama": "Menyurati",
+            "baris": [
+              {"nama": "Madhi", "arti": "dia menyurati", "kata": {"bentuk": "كَاتَبَ"}, "baca": "kaataba"},
+              {"nama": "Mudhari'", "arti": "dia sedang/akan menyurati", "kata": {"bentuk": "يُكَاتِبُ"}, "baca": "yukaatibu"},
+              {"nama": "Amr", "arti": "suratilah", "kata": {"bentuk": "كَاتِبْ"}, "baca": "kaatib"},
+              {"nama": "Nama perbuatannya", "arti": "surat-menyurat", "kata": {"bentuk": "مُكَاتَبَة"}, "baca": "mukaatabah"},
+              {"nama": "Pelaku", "arti": "yang menyurati", "kata": {"bentuk": "مُكَاتِب"}, "baca": "mukaatib"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Dua wazan, dua cara bercerita",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Saling menyurati",
+            "baris": [
+              {"nama": "Madhi", "arti": "mereka saling menyurati", "kata": {"bentuk": "تَكَاتَبُوا"}, "baca": "takaatabuu"},
+              {"nama": "Mudhari'", "arti": "mereka akan saling menyurati", "kata": {"bentuk": "يَتَكَاتَبُونَ"}, "baca": "yatakaatabuuna"},
+              {"nama": "Amr", "arti": "saling menyuratilah", "kata": {"bentuk": "تَكَاتَبُوا"}, "baca": "takaatabuu"},
+              {"nama": "Nama perbuatannya", "arti": "saling menyurati", "kata": {"bentuk": "تَكَاتُب"}, "baca": "takaatub"},
+              {"nama": "Pelaku", "arti": "yang saling menyurati", "kata": {"bentuk": "مُتَكَاتِبُونَ"}, "baca": "mutakaatibuuna"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Dari menulis ke saling menulis",
+        "isi": "Tambahannya satu per satu.",
+        "baris": [
+          {
+            "teks": "Mulai dari akarnya",
+            "ket": "Kataba, menulis",
+            "kata": [{"lokasi": "2:187:28", "teks": "كَتَبَ"}]
+          },
+          {
+            "teks": "Panjangkan huruf pertama",
+            "ket": "Kaataba, menyurati seseorang",
+            "kata": [{"bentuk": "كَاتَبَ"}]
+          },
+          {
+            "teks": "Tambah ta- di depan",
+            "ket": "Takaataba, saling menyurati",
+            "kata": [{"bentuk": "تَكَاتَبَ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-'Ashr ayat 3",
+        "isi": "Cari ta' dan alifnya.",
+        "ayat": {"lokasi": "103:3:6-7", "teks": "وَتَوَاصَوْا۟ بِٱلْحَقِّ"},
+        "baris": [
+          {
+            "arti": "dan mereka saling menasihati",
+            "baca": "wa-tawaashaw",
+            "kata": {"lokasi": "103:3:6", "teks": "وَتَوَاصَوْا۟", "bagian": ["وَ", "تَ", "وَ", "ا", "صَوْا۟"], "tandai": [1, 3]}
+          },
+          {"arti": "dengan kebenaran", "baca": "bil-haqqi", "kata": {"lokasi": "103:3:7", "teks": "بِٱلْحَقِّ"}}
+        ],
+        "penutup": "Semuanya menasihati, dan semuanya dinasihati. Karena itu artinya saling."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Alif panjang selalu tanda {wazan|wazan} ini",
+            "benar": "Lihat tempatnya. Alif harus sesudah huruf akar pertama. Di وَقَالَ, alifnya pengganti huruf akar tengah."
+          },
+          {
+            "salah": "Kaatib selalu berarti penulis",
+            "benar": "Kaatib dengan akhir mati bisa berarti “suratilah”. Artinya ditentukan kalimatnya."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari yang semuanya pelaku",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu fi'il dari wazan تَفَاعَلَ.",
+          "ajak": "Lihat ta' dan alifnya.",
+          "ubin": [
+            {"kata": {"lokasi": "78:1:2", "teks": "يَتَسَآءَلُونَ"}},
+            {"kata": {"lokasi": "18:34:7", "teks": "يُحَاوِرُهُۥٓ"}},
+            {"kata": {"lokasi": "103:3:6", "teks": "وَتَوَاصَوْا۟"}},
+            {"kata": {"lokasi": "3:133:1", "teks": "وَسَارِعُوٓا۟"}},
+            {"kata": {"lokasi": "83:30:4", "teks": "يَتَغَامَزُونَ"}},
+            {"kata": {"lokasi": "55:2:1", "teks": "عَلَّمَ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari ta' tambahan, lalu alif.",
+          "nama": "Wazan تَفَاعَلَ",
+          "isi": "Benar. Ada ta' tambahan, lalu alif sesudah huruf akar pertama."
+        },
+        {
+          "minta": "Apa arti وَسَارِعُوٓا۟ di ayatnya?",
+          "ajak": "Wazan ini tidak selalu saling.",
+          "ubin": [
+            {"teks": "saling mengejarlah"},
+            {"teks": "bersegeralah"},
+            {"teks": "kejarlah dia"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Baca lagi bagian Awas di halaman ciri.",
+          "nama": "Bersegeralah",
+          "kata": {"lokasi": "3:133:1", "teks": "وَسَارِعُوٓا۟"},
+          "isi": "Benar. Wazannya فَاعَلَ, tetapi di sini tidak berarti saling."
+        },
+        {
+          "minta": "Mana yang artinya “mereka saling bertanya”?",
+          "ajak": "Lihat ta' dan alifnya.",
+          "ubin": [
+            {"kata": {"lokasi": "78:1:2", "teks": "يَتَسَآءَلُونَ"}},
+            {"kata": {"lokasi": "18:34:7", "teks": "يُحَاوِرُهُۥٓ"}},
+            {"kata": {"lokasi": "107:1:3", "teks": "يُكَذِّبُ"}}
+          ],
+          "benar": [0],
+          "salah": "Belum. Cari ta' dan alif sesudah huruf akar pertama.",
+          "nama": "Saling bertanya",
+          "kata": {"lokasi": "78:1:2", "teks": "يَتَسَآءَلُونَ"},
+          "isi": "Benar. Ada ta', lalu alif sesudah huruf akar pertama, yaitu س."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Satu pihak kepada yang lain",
+      "isi": "{wazan|Wazan} فَاعَلَ punya alif sesudah huruf akar pertama. Satu pihak menjadi pelaku, dan pihak lain yang dikenai.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "memanggil",
+            "kata": {"lokasi": "19:3:2", "teks": "نَادَىٰ", "bagian": ["نَ", "ا", "دَىٰ"], "tandai": [1], "dari": ["nada"]}
+          },
+          {
+            "label": "bercakap-cakap",
+            "kata": {"lokasi": "18:34:7", "teks": "يُحَاوِرُهُۥٓ", "bagian": ["يُحَ", "ا", "وِرُهُۥٓ"], "tandai": [1]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Semuanya menjadi pelaku",
+      "isi": "{wazan|Wazan} تَفَاعَلَ mendapat ta' di depan. Semua pihak melakukan perbuatan yang sama.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "saling bertanya-tanya",
+            "kata": {
+              "lokasi": "78:1:2",
+              "teks": "يَتَسَآءَلُونَ",
+              "bagian": ["يَ", "تَ", "سَ", "آ", "ءَلُونَ"],
+              "tandai": [1, 3],
+              "dari": ["yatasaalun"]
+            }
+          },
+          {
+            "label": "saling menasihati",
+            "kata": {
+              "lokasi": "103:3:6",
+              "teks": "وَتَوَاصَوْا۟",
+              "bagian": ["وَ", "تَ", "وَ", "ا", "صَوْا۟"],
+              "tandai": [1, 3],
+              "dari": ["tawashaw"]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Tidak selalu saling",
+      "isi": "Arti {wazan|wazan} cuma kecenderungan. Kata ini berwazan فَاعَلَ, tetapi artinya bersegeralah. Lihat juga terjemahan ayatnya.",
+      "visual": {
+        "jenis": "kata",
+        "kata": {"lokasi": "3:133:1", "teks": "وَسَارِعُوٓا۟", "bagian": ["وَسَ", "ا", "رِعُوٓا۟"], "tandai": [1], "dari": ["sariu"]}
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana wazan تَفَاعَلَ?",
+    "syarat": "fiil=wazan6",
+    "benar": "Wazan {kunci} تَفَاعَلَ.",
+    "salah": "Wazan {pilihan} bukan تَفَاعَلَ.",
+    "lulus": "Kamu bisa membedakan dua wazan ini. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "3:133:1", "teks": "وَسَارِعُوٓا۟", "alasan": "Ada alif, tetapi tidak ada ta'."},
+          {"lokasi": "78:1:2", "teks": "يَتَسَآءَلُونَ"},
+          {"lokasi": "107:1:3", "teks": "يُكَذِّبُ", "alasan": "Yang dobel huruf tengahnya."},
+          {"lokasi": "2:77:5", "teks": "يَعْلَمُ", "alasan": "Tidak ada tambahannya."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya saling bertanya."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "19:3:2", "teks": "نَادَىٰ", "alasan": "Ada alif, tetapi tidak ada ta'."},
+          {"lokasi": "55:2:1", "teks": "عَلَّمَ", "alasan": "Yang dobel huruf tengahnya."},
+          {"lokasi": "7:27:7", "teks": "أَخْرَجَ", "alasan": "Tambahannya hamzah di depan."},
+          {"lokasi": "103:3:6", "teks": "وَتَوَاصَوْا۟"}
+        ],
+        "jawab": 3,
+        "alasan": "Ta' dan alifnya tambahan."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "83:30:4", "teks": "يَتَغَامَزُونَ"},
+          {"lokasi": "23:9:5", "teks": "يُحَافِظُونَ", "alasan": "Ada alif, tetapi tidak ada ta'."},
+          {"lokasi": "102:3:3", "teks": "تَعْلَمُونَ", "alasan": "Ta'-nya berarti kalian."},
+          {"lokasi": "2:79:3", "teks": "يَكْتُبُونَ", "alasan": "Tidak ada tambahannya."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya saling mengedip."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "18:34:7", "teks": "يُحَاوِرُهُۥٓ", "alasan": "Ada alif, tetapi tidak ada ta'."},
+          {"lokasi": "83:11:2", "teks": "يُكَذِّبُونَ", "alasan": "Yang dobel huruf tengahnya."},
+          {"lokasi": "68:23:3", "teks": "يَتَخَـٰفَتُونَ"},
+          {"lokasi": "2:3:8", "teks": "يُنفِقُونَ", "alasan": "Tambahannya hamzah, yang hilang."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya saling berbisik."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "57:21:1", "teks": "سَابِقُوٓا۟", "alasan": "Ada alif, tetapi tidak ada ta'."},
+          {"lokasi": "55:78:1", "teks": "تَبَـٰرَكَ"},
+          {"lokasi": "111:1:1", "teks": "تَبَّتْ", "alasan": "Ta'-nya huruf akar: ت ب ب."},
+          {"lokasi": "57:1:1", "teks": "سَبَّحَ", "alasan": "Yang dobel huruf tengahnya."}
+        ],
+        "jawab": 1,
+        "alasan": "Di sini artinya Maha Berkah."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Dua pihak dalam satu kata",
+    "baris": [
+      {
+        "kata": {"lokasi": "19:3:2", "teks": "نَادَىٰ", "bagian": ["نَ", "ا", "دَىٰ"], "tandai": [1], "dari": ["nada"]},
+        "teks": "فَاعَلَ: satu pihak memanggil yang lain"
+      },
+      {
+        "kata": {
+          "lokasi": "78:1:2",
+          "teks": "يَتَسَآءَلُونَ",
+          "bagian": ["يَ", "تَ", "سَ", "آ", "ءَلُونَ"],
+          "tandai": [1, 3],
+          "dari": ["yatasaalun"]
+        },
+        "teks": "تَفَاعَلَ: saling bertanya"
+      }
+    ],
+    "isi": "Alif sesudah huruf akar pertama sering berarti ada dua pihak. Dengan ta' di depan, keduanya menjadi pelaku.",
+    "selain": {
+      "kata": {"lokasi": "3:133:1", "teks": "وَسَارِعُوٓا۟", "bagian": ["وَسَ", "ا", "رِعُوٓا۟"], "tandai": [1]},
+      "teks": "Bersegeralah. Di sini bukan saling."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru wazan فَاعَلَ dan تَفَاعَلَ",
+      "syarat": ["fiil=wazan3", "fiil=wazan6"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "23:9", "kata": ["وَٱلَّذِينَ", "هُمْ", "عَلَىٰ", "صَلَوَٰتِهِمْ", "يُحَافِظُونَ"]}],
+          "petunjuk": "Ketuk salah satu dari dua wazan itu. Ada satu.",
+          "jawab": ["23:9:5"],
+          "umpan": {
+            "23:9:1": "Kata ini berarti dan orang-orang yang. Itu isim.",
+            "23:9:2": "Kata ini berarti mereka. Kata ganti termasuk isim.",
+            "23:9:3": "Kata ini berarti atas. Itu huruf.",
+            "23:9:4": "Kata ini berarti salat mereka, jadi isim.",
+            "23:9:5": "Benar, artinya memelihara. Wazannya فَاعَلَ."
+          },
+          "alasan": "Alifnya sesudah ح, huruf akar pertama. Tidak ada ta' tambahan.",
+          "arti": {"ayat": "23:9", "teks": "dan orang-orang yang memelihara salatnya."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "83:30", "kata": ["وَإِذَا", "مَرُّوا۟", "بِهِمْ", "يَتَغَامَزُونَ"]}],
+          "petunjuk": "Ketuk salah satu dari dua wazan itu. Ada satu.",
+          "jawab": ["83:30:4"],
+          "umpan": {
+            "83:30:1": "Kata ini berarti dan apabila.",
+            "83:30:2": "Kata ini berarti mereka lewat. Dobelnya karena huruf akarnya kembar.",
+            "83:30:3": "Kata ini berarti di hadapan mereka.",
+            "83:30:4": "Benar, artinya saling mengedip. Wazannya تَفَاعَلَ."
+          },
+          "alasan": "Ada ta' sesudah ya', lalu alif sesudah huruf akar pertama.",
+          "arti": {
+            "ayat": "83:30",
+            "teks": "Dan apabila orang-orang yang beriman lalu di hadapan mereka, mereka saling mengedip-ngedipkan matanya."
+          }
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "68:23", "kata": ["فَٱنطَلَقُوا۟", "وَهُمْ", "يَتَخَـٰفَتُونَ"]}],
+          "petunjuk": "Ketuk salah satu dari dua wazan itu. Ada satu.",
+          "jawab": ["68:23:3"],
+          "umpan": {
+            "68:23:1": "Kata ini berarti maka mereka pergi. Tambahannya alif dan nun.",
+            "68:23:2": "Kata ini berarti sedang mereka. Kata ganti termasuk isim.",
+            "68:23:3": "Benar, artinya saling berbisik. Wazannya تَفَاعَلَ."
+          },
+          "alasan": "Semuanya berbisik, dan semuanya dibisiki.",
+          "arti": {"ayat": "68:23", "teks": "Maka pergilah mereka saling berbisik-bisikan."}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["nada", "tawashaw", "sariu", "yuhafizhun", "yatasaalun"],
+          "kata": ["sariu", "nada", "yatasaalun", "tawashaw", "yuhafizhun"],
+          "ingat": {
+            "nada": "Wazannya فَاعَلَ. Ada di kisah Nabi Nuh.",
+            "tawashaw": "Ada di ayat terakhir al-'Ashr.",
+            "sariu": "Wazannya فَاعَلَ, tetapi bukan saling.",
+            "yuhafizhun": "Akarnya ح ف ظ, menjaga.",
+            "yatasaalun": "Ada di ayat pertama an-Naba."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "11:42:7-9", "kata": ["وَنَادَىٰ", "نُوحٌ", "ٱبْنَهُۥ"]},
+        {"lokasi": "23:9", "kata": ["وَٱلَّذِينَ", "هُمْ", "عَلَىٰ", "صَلَوَٰتِهِمْ", "يُحَافِظُونَ"]},
+        {"lokasi": "103:3:6-7", "kata": ["وَتَوَاصَوْا۟", "بِٱلْحَقِّ"]},
+        {"lokasi": "3:133:1-3", "kata": ["وَسَارِعُوٓا۟", "إِلَىٰ", "مَغْفِرَةٍ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "11:42:7",
+          "pilihan": ["nada", "yaqulu", "hada", "arsala"],
+          "jawab": 0,
+          "alasan": "Satu pihak memanggil, pihak lain dipanggil."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "23:9:5",
+          "pilihan": ["yatasaalun", "tawashaw", "yuhafizhun", "amilu"],
+          "jawab": 2,
+          "alasan": "Yang dijaga adalah salat mereka."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "103:3:6",
+          "pilihan": ["sariu", "tawashaw", "yatasaalun", "nada"],
+          "jawab": 1,
+          "alasan": "Ta' dan alifnya menunjukkan saling."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "3:133:1",
+          "pilihan": ["tawashaw", "udkhuli", "isyrabu", "sariu"],
+          "jawab": 3,
+          "alasan": "Wazannya فَاعَلَ, tetapi artinya bukan saling."
+        }
+      ]
+    }
+  ]
+}

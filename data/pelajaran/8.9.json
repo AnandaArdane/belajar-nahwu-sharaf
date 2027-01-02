@@ -1,0 +1,480 @@
+{
+  "format": 1,
+  "id": "8.9",
+  "judul": "Wazan اِسْتَفْعَلَ dan اِفْعَلَّ",
+  "pendek": "Wazan اِسْتَفْعَلَ, اِفْعَلَّ",
+  "gambaran": "Yang pertama punya alif, sin, dan ta' di depan, sering berarti meminta. Yang kedua untuk warna atau cacat.",
+  "poin": ["Alif, sin, dan ta' di depan", "Huruf terakhir yang dobel", "Tidak selalu berarti meminta"],
+  "warna": "fiil",
+  "kata": {"lokasi": "110:3:4", "teks": "وَٱسْتَغْفِرْهُ", "bagian": ["وَ", "ٱسْتَ", "غْفِرْهُ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "اِسْتَفْعَلَ",
+          "kata": {"lokasi": "110:3:4", "teks": "وَٱسْتَغْفِرْهُ", "bagian": ["وَ", "ٱسْتَ", "غْفِرْهُ"], "tandai": [1]},
+          "arti": "Ada alif, sin, dan ta' di depan akarnya.",
+          "isi": "Artinya dan mohonlah ampun kepada-Nya. Sering berarti meminta."
+        },
+        {
+          "nama": "اِفْعَلَّ",
+          "kata": {"lokasi": "3:106:2", "teks": "تَبْيَضُّ", "bagian": ["تَبْيَ", "ضُّ"], "tandai": [1]},
+          "arti": "Ada alif di depan, dan huruf akhirnya ditasydid.",
+          "isi": "Artinya menjadi putih. Ini {mudhari|mudhari'}, jadi alifnya tidak tampak."
+        }
+      ],
+      "catatan": "Karena “memohon pertolongan” di al-Fatihah memakai {wazan|wazan} yang pertama."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Cara mengenalinya",
+          "baris": [
+            {
+              "teks": "اِسْتَفْعَلَ: cari sin dan ta'",
+              "ket": "Kami memohon pertolongan",
+              "kata": {"lokasi": "1:5:4", "teks": "نَسْتَعِينُ", "bagian": ["نَ", "سْتَ", "عِينُ"], "tandai": [1]}
+            },
+            {
+              "teks": "اِفْعَلَّ: dobel di akhir",
+              "ket": "Dan menjadi hitam",
+              "kata": {"lokasi": "3:106:4", "teks": "وَتَسْوَدُّ", "bagian": ["وَتَسْوَ", "دُّ"], "tandai": [1]}
+            },
+            {
+              "teks": "اِفْعَلَّ: warna atau cacat",
+              "ket": "Menjadi hitam, bentuk madhi",
+              "kata": {"lokasi": "3:106:8", "teks": "ٱسْوَدَّتْ", "bagian": ["ٱ", "سْوَدَّ", "تْ"], "tandai": [0, 2]}
+            }
+          ]
+        }
+      ],
+      "awas": "tidak semua اِسْتَفْعَلَ berarti meminta. ٱسْتَكْبَرَ artinya menyombongkan diri."
+    },
+    "dalam": {
+      "judul": "Arti اِسْتَفْعَلَ",
+      "isi": "Ini yang sering. Cocokkan dengan ayatnya.",
+      "baris": [
+        {
+          "teks": "Meminta",
+          "ket": "Dan mohonlah ampun",
+          "kata": {"lokasi": "110:3:4", "teks": "وَٱسْتَغْفِرْهُ", "bagian": ["وَ", "ٱسْتَ", "غْفِرْهُ"], "tandai": [1]}
+        },
+        {
+          "teks": "Merasa, atau menganggap",
+          "ket": "Merasa dirinya cukup",
+          "kata": {"lokasi": "96:7:3", "teks": "ٱسْتَغْنَىٰٓ", "bagian": ["ٱسْتَ", "غْنَىٰٓ"], "tandai": [0]}
+        },
+        {
+          "teks": "Menguatkan arti",
+          "ket": "Menyombongkan diri",
+          "kata": {"lokasi": "38:74:3", "teks": "ٱسْتَكْبَرَ", "bagian": ["ٱسْتَ", "كْبَرَ"], "tandai": [0]}
+        }
+      ],
+      "rujukan": "Syadza al-'Arf, bab makna wazan. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Kata “istighfar” pasti sering kamu dengar. Artinya meminta ampun. Bagian ist- itulah yang membawa arti meminta. Kata dasarnya ampun, yaitu غ ف ر."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Dua tambahan yang berbeda",
+        "isi": [
+          "Yang pertama mendapat tiga huruf di depan: alif, sin, dan ta'. Artinya sering meminta, seperti meminta ampun.",
+          "Yang kedua mendapat alif di depan, lalu huruf terakhirnya didobelkan. {wazan|Wazan} ini dipakai untuk warna, misalnya menjadi merah."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Cirinya satu per satu",
+        "isi": ["Alif di depan keduanya cuma pembantu, sama seperti di pelajaran 8.8. Ia hilang setelah ada ya- atau mu-."],
+        "baris": [
+          {
+            "teks": "Ista-",
+            "ket": "Meminta",
+            "kata": [{"bentuk": "اِسْتَفْعَلَ"}]
+          },
+          {
+            "teks": "Huruf akhir didobelkan",
+            "ket": "Menjadi berwarna",
+            "kata": [{"bentuk": "اِفْعَلَّ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Meminta ampun, dan memerah",
+        "isi": "Cari sin dan ta' di kelompok pertama, lalu huruf dobel di kelompok kedua.",
+        "grup": [
+          {
+            "nama": "Dari akar غ ف ر, ampun",
+            "baris": [
+              {"nama": "Madhi", "arti": "telah meminta ampun", "kata": {"bentuk": "اِسْتَغْفَرَ"}, "baca": "istaghfara"},
+              {"nama": "Mudhari'", "arti": "sedang/akan meminta ampun", "kata": {"bentuk": "يَسْتَغْفِرُ"}, "baca": "yastaghfiru"},
+              {"nama": "Nama perbuatannya", "arti": "permintaan ampun", "kata": {"bentuk": "اِسْتِغْفَار"}, "baca": "istighfaar"},
+              {"nama": "Pelaku", "arti": "yang meminta ampun", "kata": {"bentuk": "مُسْتَغْفِر"}, "baca": "mustaghfir"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Meminta ampun, dan memerah",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Dari akar ح م ر, merah",
+            "baris": [
+              {"nama": "Madhi", "arti": "telah memerah", "kata": {"bentuk": "اِحْمَرَّ"}, "baca": "ihmarra"},
+              {"nama": "Mudhari'", "arti": "sedang/akan memerah", "kata": {"bentuk": "يَحْمَرُّ"}, "baca": "yahmarru"},
+              {"nama": "Nama perbuatannya", "arti": "memerahnya", "kata": {"bentuk": "اِحْمِرَار"}, "baca": "ihmiraar"},
+              {"nama": "Yang memerah", "arti": "yang menjadi merah", "kata": {"bentuk": "مُحْمَرّ"}, "baca": "muhmarr"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Membongkar نَسْتَعِينُ",
+        "isi": "Artinya kami memohon pertolongan, dibaca nasta'iinu.",
+        "baris": [
+          {"teks": "Lepaskan huruf depannya", "ket": "Nun di depan artinya kami"},
+          {"teks": "Cari sin dan ta'", "ket": "Keduanya tambahan, dan di sini berarti meminta"},
+          {
+            "teks": "Ambil sisanya",
+            "ket": "Tersisa ع dan ن dengan ya' di tengah. Akarnya ع و ن, menolong",
+            "kata": [{"bentuk": "أَعَانَ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Fatihah ayat 5",
+        "isi": "Kata terakhirnya kamu baca setiap salat.",
+        "ayat": {"lokasi": "1:5:3-4", "teks": "وَإِيَّاكَ نَسْتَعِينُ"},
+        "baris": [
+          {"arti": "dan hanya kepada Engkau", "baca": "wa-iyyaaka", "kata": {"lokasi": "1:5:3", "teks": "وَإِيَّاكَ"}},
+          {
+            "arti": "kami memohon pertolongan. Sin dan ta' tambahan",
+            "baca": "nasta'iinu",
+            "kata": {"lokasi": "1:5:4", "teks": "نَسْتَعِينُ", "bagian": ["نَ", "سْتَ", "عِينُ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Yang dimintai cuma Allah. Karena itu kata “kepada Engkau” disebut lebih dulu."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Setiap sin dan ta' berurutan adalah tambahan",
+            "benar": "Hitung dulu akarnya. Kalau sesudah keduanya masih ada tiga huruf akar, barulah keduanya tambahan."
+          },
+          {
+            "salah": "Istakbara artinya meminta besar",
+            "benar": "Artinya menyombongkan diri. Arti {wazan|wazan} cuma kecenderungan, jadi cocokkan dengan terjemahannya."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari sin dan ta'-nya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu fi'il dari wazan اِسْتَفْعَلَ.",
+          "ajak": "Cari sin, lalu ta'.",
+          "ubin": [
+            {"kata": {"lokasi": "110:3:4", "teks": "وَٱسْتَغْفِرْهُ"}, "teks": "mohonlah ampun"},
+            {"kata": {"lokasi": "3:106:2", "teks": "تَبْيَضُّ"}, "teks": "menjadi putih"},
+            {"kata": {"lokasi": "1:5:4", "teks": "نَسْتَعِينُ"}, "teks": "kami memohon pertolongan"},
+            {"kata": {"lokasi": "82:2:3", "teks": "ٱنتَثَرَتْ"}, "teks": "berserakan"},
+            {"kata": {"lokasi": "96:7:3", "teks": "ٱسْتَغْنَىٰٓ"}, "teks": "merasa cukup"},
+            {"kata": {"lokasi": "89:15:5", "teks": "ٱبْتَلَىٰهُ"}, "teks": "mengujinya"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari sin dan ta' di depan akarnya.",
+          "nama": "اِسْتَفْعَلَ",
+          "isi": "Benar. Sin dan ta'-nya tambahan di depan akar."
+        },
+        {
+          "minta": "Mana yang wazannya khusus warna atau cacat?",
+          "ajak": "Lihat huruf terakhirnya.",
+          "ubin": [
+            {"kata": {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ"}},
+            {"kata": {"lokasi": "3:106:2", "teks": "تَبْيَضُّ"}},
+            {"kata": {"lokasi": "1:5:4", "teks": "نَسْتَعِينُ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Cari huruf terakhir yang dobel.",
+          "nama": "Warna",
+          "kata": {"lokasi": "3:106:2", "teks": "تَبْيَضُّ"},
+          "isi": "Benar. Akarnya ب ي ض, tentang warna putih, dan huruf akhirnya ditasydid."
+        },
+        {
+          "minta": "Istighfaar. Bagian mana yang membawa arti memohon?",
+          "ajak": "Buang dulu akarnya.",
+          "ubin": [
+            {"teks": "ist-"},
+            {"teks": "gh-f"},
+            {"teks": "-aar"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Ampun adalah غ ف ر. Yang meminta bagian lain.",
+          "nama": "Alif, sin, ta'",
+          "kata": {"bentuk": "اِسْتِغْفَار"},
+          "isi": "Benar. Sisanya, غ ف ر, membawa arti ampun."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Sin dan ta' di depan",
+      "isi": "Akar غ ف ر artinya ampun. Dengan alif, sin, dan ta' di depan, artinya menjadi meminta ampun. Di {mudhari|mudhari'}, alifnya hilang.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "mohonlah ampun",
+            "kata": {"lokasi": "110:3:4", "teks": "وَٱسْتَغْفِرْهُ", "bagian": ["وَ", "ٱسْتَ", "غْفِرْهُ"], "tandai": [1]}
+          },
+          {
+            "label": "mereka memohon ampun",
+            "kata": {"lokasi": "51:18:3", "teks": "يَسْتَغْفِرُونَ", "bagian": ["يَ", "سْتَ", "غْفِرُونَ"], "tandai": [1], "dari": ["yastaghfirun"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Tidak selalu meminta",
+      "isi": "Bisa juga berarti merasa, atau menguatkan artinya. Lihat terjemahan ayatnya dulu.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "merasa dirinya cukup",
+            "kata": {"lokasi": "96:7:3", "teks": "ٱسْتَغْنَىٰٓ", "bagian": ["ٱسْتَ", "غْنَىٰٓ"], "tandai": [0], "dari": ["istaghna"]}
+          },
+          {
+            "label": "menyombongkan diri",
+            "kata": {"lokasi": "38:74:3", "teks": "ٱسْتَكْبَرَ", "bagian": ["ٱسْتَ", "كْبَرَ"], "tandai": [0], "dari": ["istakbara"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Huruf akhir yang dobel",
+      "isi": "{wazan|Wazan} اِفْعَلَّ dipakai untuk warna atau cacat. Artinya menjadi berwarna begitu.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "menjadi putih",
+            "kata": {"lokasi": "3:106:2", "teks": "تَبْيَضُّ", "bagian": ["تَبْيَ", "ضُّ"], "tandai": [1], "dari": ["tabyadhdhu"]}
+          },
+          {
+            "label": "dan menjadi hitam",
+            "kata": {"lokasi": "3:106:4", "teks": "وَتَسْوَدُّ", "bagian": ["وَتَسْوَ", "دُّ"], "tandai": [1], "dari": ["taswaddu"]}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana wazan اِسْتَفْعَلَ?",
+    "syarat": "fiil=wazan10",
+    "benar": "Wazan {kunci} اِسْتَفْعَلَ.",
+    "salah": "Wazan {pilihan} bukan اِسْتَفْعَلَ.",
+    "lulus": "Kamu bisa mengenali sin dan ta'-nya. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "alasan": "Tidak ada tambahannya."},
+          {"lokasi": "3:106:2", "teks": "تَبْيَضُّ", "alasan": "Yang dobel huruf akhirnya."},
+          {"lokasi": "1:5:4", "teks": "نَسْتَعِينُ"},
+          {"lokasi": "82:2:3", "teks": "ٱنتَثَرَتْ", "alasan": "Ada ta', tetapi tidak ada sin."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya kami memohon pertolongan."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "54:1:1", "teks": "ٱقْتَرَبَتِ", "alasan": "Ada ta', tetapi tidak ada sin."},
+          {"lokasi": "96:7:3", "teks": "ٱسْتَغْنَىٰٓ"},
+          {"lokasi": "57:1:1", "teks": "سَبَّحَ", "alasan": "Sinnya huruf akar: س ب ح."},
+          {"lokasi": "9:33:3", "teks": "أَرْسَلَ", "alasan": "Sinnya huruf akar: ر س ل."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya merasa cukup."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "38:74:3", "teks": "ٱسْتَكْبَرَ"},
+          {"lokasi": "2:81:3", "teks": "كَسَبَ", "alasan": "Sinnya huruf akar: ك س ب."},
+          {"lokasi": "89:15:5", "teks": "ٱبْتَلَىٰهُ", "alasan": "Ada ta', tetapi tidak ada sin."},
+          {"lokasi": "3:106:8", "teks": "ٱسْوَدَّتْ", "alasan": "Warna hitam. Akhirnya dobel."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya menyombongkan diri."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "3:129:8", "teks": "يَغْفِرُ", "alasan": "Tidak ada tambahannya."},
+          {"lokasi": "2:79:24", "teks": "يَكْسِبُونَ", "alasan": "Sinnya huruf akar: ك س ب."},
+          {"lokasi": "83:30:4", "teks": "يَتَغَامَزُونَ", "alasan": "Ada ta', tetapi tidak ada sin."},
+          {"lokasi": "51:18:3", "teks": "يَسْتَغْفِرُونَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya mereka memohon ampun."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "3:133:1", "teks": "وَسَارِعُوٓا۟", "alasan": "Sinnya huruf akar: س ر ع."},
+          {"lokasi": "2:21:3", "teks": "ٱعْبُدُوا۟", "alasan": "Tidak ada tambahannya."},
+          {"lokasi": "11:3:2", "teks": "ٱسْتَغْفِرُوا۟"},
+          {"lokasi": "49:12:4", "teks": "ٱجْتَنِبُوا۟", "alasan": "Ada ta', tetapi tidak ada sin."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya mohonlah ampun, kalian."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Meminta, atau berwarna",
+    "baris": [
+      {
+        "kata": {"lokasi": "110:3:4", "teks": "وَٱسْتَغْفِرْهُ", "bagian": ["وَ", "ٱسْتَ", "غْفِرْهُ"], "tandai": [1]},
+        "teks": "اِسْتَفْعَلَ: dan mohonlah ampun"
+      },
+      {
+        "kata": {"lokasi": "3:106:2", "teks": "تَبْيَضُّ", "bagian": ["تَبْيَ", "ضُّ"], "tandai": [1], "dari": ["tabyadhdhu"]},
+        "teks": "اِفْعَلَّ: menjadi putih"
+      }
+    ],
+    "isi": "Sin dan ta' tambahan sering berarti meminta. Huruf akhir yang dobel di {wazan|wazan} اِفْعَلَّ dipakai untuk warna atau cacat.",
+    "selain": {
+      "kata": {"lokasi": "38:74:3", "teks": "ٱسْتَكْبَرَ", "bagian": ["ٱسْتَ", "كْبَرَ"], "tandai": [0]},
+      "teks": "Menyombongkan diri. Bukan meminta."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru dua wazan ini",
+      "syarat": ["fiil=wazan10", "fiil=wazan9"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "1:5", "kata": ["إِيَّاكَ", "نَعْبُدُ", "وَإِيَّاكَ", "نَسْتَعِينُ"]}],
+          "petunjuk": "Ketuk اِسْتَفْعَلَ atau اِفْعَلَّ. Ada satu.",
+          "jawab": ["1:5:4"],
+          "umpan": {
+            "1:5:1": "Kata ini berarti hanya kepada Engkau. Itu isim.",
+            "1:5:2": "Kata ini berarti kami menyembah. Tidak ada tambahannya.",
+            "1:5:3": "Kata ini berarti dan hanya kepada Engkau. Itu isim.",
+            "1:5:4": "Benar, artinya kami memohon pertolongan."
+          },
+          "alasan": "Nun di depan berarti kami. Sin dan ta' yang membawa arti memohon.",
+          "arti": {"ayat": "1:5", "teks": "Hanya kepada Engkau-lah kami menyembah dan hanya kepada Engkau-lah kami memohon pertolongan."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "3:106:1-5", "kata": ["يَوْمَ", "تَبْيَضُّ", "وُجُوهٌ", "وَتَسْوَدُّ", "وُجُوهٌ ۚ"]}],
+          "petunjuk": "Ketuk اِسْتَفْعَلَ atau اِفْعَلَّ. Ada dua.",
+          "jawab": ["3:106:2", "3:106:4"],
+          "umpan": {
+            "3:106:1": "Kata ini berarti pada hari. Itu isim.",
+            "3:106:2": "Benar, artinya menjadi putih. Cari lagi.",
+            "3:106:3": "Kata ini berarti wajah-wajah. Itu isim, karena bertanwin.",
+            "3:106:4": "Benar, artinya dan menjadi hitam. Cari lagi.",
+            "3:106:5": "Kata ini berarti wajah-wajah. Itu isim, karena bertanwin."
+          },
+          "alasan": "Keduanya tentang warna, dan huruf akhirnya dobel."
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "74:23", "kata": ["ثُمَّ", "أَدْبَرَ", "وَٱسْتَكْبَرَ"]}],
+          "petunjuk": "Ketuk اِسْتَفْعَلَ atau اِفْعَلَّ. Ada satu.",
+          "jawab": ["74:23:3"],
+          "umpan": {
+            "74:23:1": "Kata ini berarti kemudian. Itu huruf.",
+            "74:23:2": "Kata ini berarti berpaling. Tambahannya hamzah di depan.",
+            "74:23:3": "Benar, artinya dan menyombongkan diri."
+          },
+          "alasan": "Alif, sin, dan ta'-nya tambahan. Akarnya ك ب ر.",
+          "arti": {"ayat": "74:23", "teks": "kemudian dia berpaling (dari kebenaran) dan menyombongkan diri,"}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["tabyadhdhu", "istaghna", "yastaghfirun", "taswaddu", "istakbara"],
+          "kata": ["istakbara", "taswaddu", "istaghna", "tabyadhdhu", "yastaghfirun"],
+          "ingat": {
+            "tabyadhdhu": "Akarnya ب ي ض, tentang warna putih.",
+            "istaghna": "Ada di al-'Alaq ayat 7.",
+            "yastaghfirun": "Seakar dengan istigfar.",
+            "taswaddu": "Akarnya س و د, tentang warna hitam.",
+            "istakbara": "Seakar dengan takabur."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "51:18", "kata": ["وَبِٱلْأَسْحَارِ", "هُمْ", "يَسْتَغْفِرُونَ"]},
+        {"lokasi": "74:23", "kata": ["ثُمَّ", "أَدْبَرَ", "وَٱسْتَكْبَرَ"]},
+        {"lokasi": "3:106:1-3", "kata": ["يَوْمَ", "تَبْيَضُّ", "وُجُوهٌ"]},
+        {"lokasi": "92:8", "kata": ["وَأَمَّا", "مَنۢ", "بَخِلَ", "وَٱسْتَغْنَىٰ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "51:18:3",
+          "pilihan": ["nabudu", "istakbara", "yastaghfirun", "yasalu"],
+          "jawab": 2,
+          "alasan": "Sin dan ta'-nya membawa arti meminta."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "74:23:3",
+          "pilihan": ["istakbara", "istaghna", "dakhala", "tawalla"],
+          "jawab": 0,
+          "alasan": "Di sini tidak berarti meminta."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "3:106:2",
+          "pilihan": ["taswaddu", "tabyadhdhu", "insyaqqa", "tsaqulat"],
+          "jawab": 1,
+          "alasan": "Akarnya ب ي ض, tentang warna putih."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "92:8:4",
+          "pilihan": ["istakbara", "atha", "aflaha", "istaghna"],
+          "jawab": 3,
+          "alasan": "Akarnya غ ن ي, kaya atau cukup."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,531 @@
+{
+  "format": 1,
+  "id": "8.11",
+  "judul": "Isim fa'il dan isim maf'ul",
+  "pendek": "Isim fa'il, isim maf'ul",
+  "gambaran": "Isim fa'il menyebut pelaku, seperti penulis. Isim maf'ul menyebut yang dikenai, seperti yang ditulis.",
+  "poin": ["Dua pola dari tiga huruf", "Awalan mu- dari yang mazid", "Satu harakat yang membedakan"],
+  "warna": "isim",
+  "kata": {"lokasi": "85:3:1", "teks": "وَشَاهِدٍ", "bagian": ["وَشَ", "ا", "هِدٍ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Isim fa'il",
+          "kata": {"lokasi": "85:3:1", "teks": "وَشَاهِدٍ", "bagian": ["وَشَ", "ا", "هِدٍ"], "tandai": [1]},
+          "arti": "Isim untuk pelaku perbuatan.",
+          "isi": "Artinya dan yang menyaksikan. Wawu di depannya berarti dan."
+        },
+        {
+          "nama": "Isim maf'ul",
+          "kata": {"lokasi": "85:3:2", "teks": "وَمَشْهُودٍ", "bagian": ["وَ", "مَ", "شْهُ", "و", "دٍ"], "tandai": [1, 3]},
+          "arti": "Isim untuk yang dikenai perbuatan.",
+          "isi": "Artinya dan yang disaksikan."
+        }
+      ],
+      "catatan": "Karena “yang memberi” dan “yang diberi” sangat berbeda, padahal di tulisan kadang cuma berbeda satu {harakat|harakat}."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Dari tiga huruf",
+          "baris": [
+            {
+              "teks": "Pelaku: فَاعِل",
+              "ket": "Orang yang dengki",
+              "kata": {"lokasi": "113:5:3", "teks": "حَاسِدٍ", "bagian": ["حَ", "ا", "سِدٍ"], "tandai": [1]}
+            },
+            {
+              "teks": "Yang dikenai: مَفْعُول",
+              "ket": "Tertulis",
+              "kata": {"lokasi": "7:157:8", "teks": "مَكْتُوبًا", "bagian": ["مَ", "كْتُ", "و", "بًا"], "tandai": [0, 2]}
+            }
+          ]
+        },
+        {
+          "judul": "Dari yang mazid: diawali mu-",
+          "baris": [
+            {
+              "teks": "Pelaku: sebelum akhir i",
+              "ket": "Para pemberi peringatan",
+              "kata": {"lokasi": "37:72:4", "teks": "مُّنذِرِينَ", "bagian": ["مُّن", "ذِ", "رِينَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Yang dikenai: sebelum akhir a",
+              "ket": "Yang diberi peringatan",
+              "kata": {"lokasi": "37:73:5", "teks": "ٱلْمُنذَرِينَ", "bagian": ["ٱلْمُن", "ذَ", "رِينَ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "“sebelum akhir” dihitung tanpa akhiran jamak. Di kata ketiga dan keempat, lihat huruf ذ, bukan ن terakhir."
+    },
+    "dalam": {
+      "judul": "Dari mudhari'nya",
+      "isi": "Untuk yang {mazid|mazid}, mulai dari {mudhari|mudhari}'nya.",
+      "baris": [
+        {
+          "teks": "1. Ambil mudhari'nya",
+          "ket": "Mengutus",
+          "kata": {"lokasi": "7:57:3", "teks": "يُرْسِلُ", "bagian": ["يُ", "رْ", "سِ", "لُ"], "tandai": [0, 2]}
+        },
+        {
+          "teks": "2. Ganti depannya dengan mu-",
+          "ket": "Para pengutus",
+          "kata": {"lokasi": "28:45:18", "teks": "مُرْسِلِينَ", "bagian": ["مُ", "رْ", "سِ", "لِينَ"], "tandai": [0, 2]}
+        },
+        {
+          "teks": "3. Ubah i menjadi a",
+          "ket": "Para utusan, yang diutus",
+          "kata": {"lokasi": "2:252:9", "teks": "ٱلْمُرْسَلِينَ", "bagian": ["ٱلْ", "مُ", "رْ", "سَ", "لِينَ"], "tandai": [1, 3]}
+        },
+        {
+          "teks": "Kadang butuh huruf jar",
+          "ket": "Yang dimurkai. Di ayat ada “atas mereka”",
+          "kata": {"lokasi": "1:7:6-7", "teks": "ٱلْمَغْضُوبِ عَلَيْهِمْ", "bagian": ["ٱلْمَغْضُوبِ", " عَلَيْهِمْ"], "tandai": [0]}
+        }
+      ],
+      "rujukan": "Syadza al-'Arf, bab isim fa'il dan isim maf'ul. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "“Penulis” dan “tulisan”, “pemberi” dan “yang diberi”. Dalam setiap perbuatan ada dua sisi: yang melakukan, dan yang dikenai. {isimfail|Isim fa'il} untuk sisi pertama, dan {isimmaful|isim maf'ul} untuk sisi kedua."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Dua sisi dari satu perbuatan",
+        "isi": [
+          "Dari satu kata kerja bisa dibuat dua kata: orang yang melakukan, dan yang dikenai. Dari “menulis” ada “penulis”, dan ada “yang ditulis”.",
+          "Cara membuatnya tergantung fi'ilnya. Kalau cuma tiga huruf, bentuknya memakai dua {wazan|wazan} khusus. Kalau sudah ada huruf tambahan, keduanya diawali mu-, dan yang membedakan cuma satu {harakat|harakat}."
+        ],
+        "baris": [
+          {
+            "teks": "Tiga huruf, pelaku",
+            "ket": "Aa panjang sesudah huruf pertama",
+            "kata": [{"bentuk": "فَاعِل"}]
+          },
+          {
+            "teks": "Tiga huruf, yang dikenai",
+            "ket": "Ma- di depan, uu sebelum akhir",
+            "kata": [{"bentuk": "مَفْعُول"}]
+          },
+          {
+            "teks": "Ada tambahan, pelaku",
+            "ket": "Mu- di depan, bunyi i sebelum akhir",
+            "kata": [{"bentuk": "مُفَعِّل"}]
+          },
+          {
+            "teks": "Ada tambahan, yang dikenai",
+            "ket": "Mu- di depan, bunyi a sebelum akhir",
+            "kata": [{"bentuk": "مُفَعَّل"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Pelaku, dan yang dikenai",
+        "isi": "Baca baris yang sama di kedua kelompok, supaya bedanya terdengar.",
+        "grup": [
+          {
+            "nama": "Pelaku",
+            "baris": [
+              {"nama": "Menulis", "arti": "penulis", "kata": {"bentuk": "كَاتِب"}, "baca": "kaatib"},
+              {"nama": "Mengajarkan", "arti": "pengajar", "kata": {"bentuk": "مُعَلِّم"}, "baca": "mu'allim"},
+              {"nama": "Mengutus", "arti": "yang mengutus", "kata": {"bentuk": "مُرْسِل"}, "baca": "mursil"},
+              {"nama": "Mengajak bicara", "arti": "yang mengajak bicara", "kata": {"bentuk": "مُخَاطِب"}, "baca": "mukhaathib"},
+              {"nama": "Memakai", "arti": "yang memakai", "kata": {"bentuk": "مُسْتَخْدِم"}, "baca": "mustakhdim"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Pelaku, dan yang dikenai",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Yang dikenai",
+            "baris": [
+              {"nama": "Menulis", "arti": "yang ditulis, tertulis", "kata": {"bentuk": "مَكْتُوب"}, "baca": "maktuub"},
+              {"nama": "Mengajarkan", "arti": "yang diajari", "kata": {"bentuk": "مُعَلَّم"}, "baca": "mu'allam"},
+              {"nama": "Mengutus", "arti": "yang diutus", "kata": {"bentuk": "مُرْسَل"}, "baca": "mursal"},
+              {"nama": "Mengajak bicara", "arti": "yang diajak bicara", "kata": {"bentuk": "مُخَاطَب"}, "baca": "mukhaathab"},
+              {"nama": "Memakai", "arti": "yang dipakai", "kata": {"bentuk": "مُسْتَخْدَم"}, "baca": "mustakhdam"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Menentukan pelaku atau yang dikenai",
+        "isi": "Lihat bentuk depannya dulu.",
+        "baris": [
+          {
+            "teks": "Ada alif sesudah huruf pertama?",
+            "ket": "Itu pelaku, dari tiga huruf",
+            "kata": [{"bentuk": "كَاتِب"}]
+          },
+          {
+            "teks": "Diawali ma- dan ada wawu?",
+            "ket": "Itu yang dikenai, dari tiga huruf",
+            "kata": [{"bentuk": "مَكْتُوب"}]
+          },
+          {
+            "teks": "Diawali mu-?",
+            "ket": "Lihat bunyi sebelum akhir: i berarti pelaku, a berarti yang dikenai",
+            "kata": [
+              {"bentuk": "مُعَلِّم"},
+              {"bentuk": "مُعَلَّم"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Buruj ayat 3",
+        "isi": "Dua kata dari akar yang sama: ش ه د, menyaksikan.",
+        "ayat": {"lokasi": "85:3", "teks": "وَشَاهِدٍ وَمَشْهُودٍ"},
+        "baris": [
+          {
+            "arti": "dan yang menyaksikan. Polanya فَاعِل",
+            "baca": "wa-syaahidin",
+            "kata": {"lokasi": "85:3:1", "teks": "وَشَاهِدٍ", "bagian": ["وَشَ", "ا", "هِدٍ"], "tandai": [1]}
+          },
+          {
+            "arti": "dan yang disaksikan. Polanya مَفْعُول",
+            "baca": "wa-masyhuudin",
+            "kata": {"lokasi": "85:3:2", "teks": "وَمَشْهُودٍ", "bagian": ["وَ", "مَ", "شْهُ", "و", "دٍ"], "tandai": [1, 3]}
+          }
+        ],
+        "penutup": "Satu akar, dua sisi: yang melakukan dan yang dikenai."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Semua kata berawalan mu- adalah pelaku",
+            "benar": "Dengarkan bunyi sebelum akhirnya. Mursil artinya yang mengutus, tetapi mursal artinya yang diutus."
+          },
+          {
+            "salah": "{isimfail|Isim fa'il} sama dengan {fail|fa'il}",
+            "benar": "{isimfail|Isim fa'il} adalah bentuk kata. {fail|Fa'il} adalah tugas di kalimat. حَاسِدٍ isim fa'il, tetapi di ayatnya ia menjadi {mudhafilaih|mudhaf ilaih}."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba bedakan pelaku dan yang dikenai",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu isim fa'il, yaitu pelaku.",
+          "ajak": "Cari pelakunya.",
+          "ubin": [
+            {"kata": {"lokasi": "113:5:3", "teks": "حَاسِدٍ"}},
+            {"kata": {"lokasi": "7:157:8", "teks": "مَكْتُوبًا"}},
+            {"kata": {"lokasi": "2:195:14", "teks": "ٱلْمُحْسِنِينَ"}},
+            {"kata": {"lokasi": "1:7:6", "teks": "ٱلْمَغْضُوبِ"}},
+            {"kata": {"lokasi": "37:72:4", "teks": "مُّنذِرِينَ"}},
+            {"kata": {"lokasi": "37:73:5", "teks": "ٱلْمُنذَرِينَ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari pola فَاعِل, atau mu- dengan bunyi i.",
+          "nama": "Isim fa'il",
+          "isi": "Benar. Polanya فَاعِل, atau mu- dengan bunyi i sebelum akhir."
+        },
+        {
+          "minta": "Mana yang artinya “orang-orang yang diberi peringatan”?",
+          "ajak": "Dengarkan huruf ذ.",
+          "ubin": [
+            {"kata": {"lokasi": "37:72:4", "teks": "مُّنذِرِينَ"}},
+            {"kata": {"lokasi": "37:73:5", "teks": "ٱلْمُنذَرِينَ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Yang dikenai berbunyi a sebelum akhirnya.",
+          "nama": "Yang diperingati",
+          "kata": {"lokasi": "37:73:5", "teks": "ٱلْمُنذَرِينَ"},
+          "isi": "Benar. Huruf ذ berbunyi a, jadi mereka yang dikenai."
+        },
+        {
+          "minta": "Mursal artinya yang diutus. Apa arti مُرْسِل, mursil?",
+          "ajak": "Bandingkan: mursal, mursil.",
+          "ubin": [
+            {"teks": "yang mengutus"},
+            {"teks": "yang diutus"},
+            {"teks": "mengutus"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Bunyi i berarti pelaku.",
+          "nama": "Yang mengutus",
+          "kata": {"bentuk": "مُرْسِل"},
+          "isi": "Benar. Bunyi sebelum akhirnya i, jadi pelaku."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Dari tiga huruf",
+      "isi": "Pelaku memakai pola فَاعِل, dengan alif sesudah huruf pertama. Yang dikenai memakai pola مَفْعُول, diawali ma-.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "yang menyaksikan",
+            "kata": {"lokasi": "85:3:1", "teks": "وَشَاهِدٍ", "bagian": ["وَشَ", "ا", "هِدٍ"], "tandai": [1], "dari": ["syahid"]}
+          },
+          {
+            "label": "yang disaksikan",
+            "kata": {"lokasi": "85:3:2", "teks": "وَمَشْهُودٍ", "bagian": ["وَ", "مَ", "شْهُ", "و", "دٍ"], "tandai": [1, 3], "dari": ["masyhud"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Yang mazid diawali mu-",
+      "isi": "Kalau fi'ilnya punya huruf tambahan, pelaku dan yang dikenai sama-sama diawali mu-. Lihat bunyi sebelum akhirnya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "pelaku, i",
+            "kata": {"lokasi": "88:21:4", "teks": "مُذَكِّرٌ", "bagian": ["مُ", "ذَ", "كِّ", "رٌ"], "tandai": [0, 2], "dari": ["mudzakkir"]}
+          },
+          {
+            "label": "yang dikenai, a",
+            "kata": {"lokasi": "36:27:7", "teks": "ٱلْمُكْرَمِينَ", "bagian": ["ٱلْ", "مُ", "كْ", "رَ", "مِينَ"], "tandai": [1, 3]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Satu harakat membedakan",
+      "isi": "Dua kata ini tulisannya hampir sama. Yang pertama memberi peringatan, yang kedua diberi peringatan. Bedanya di huruf ذ.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "pemberi peringatan",
+            "kata": {"lokasi": "26:194:5", "teks": "ٱلْمُنذِرِينَ", "bagian": ["ٱلْمُن", "ذِ", "رِينَ"], "tandai": [1]}
+          },
+          {
+            "label": "yang diperingatkan",
+            "kata": {"lokasi": "37:73:5", "teks": "ٱلْمُنذَرِينَ", "bagian": ["ٱلْمُن", "ذَ", "رِينَ"], "tandai": [1]}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana isim fa'il?",
+    "rujukan": "Syadza al-'Arf, bab isim fa'il",
+    "benar": "{kunci} isim fa'il.",
+    "salah": "{pilihan} bukan isim fa'il.",
+    "lulus": "Kamu bisa membedakan pelaku dan yang dikenai. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "85:3:2", "teks": "وَمَشْهُودٍ", "alasan": "Polanya مَفْعُول: yang disaksikan."},
+          {"lokasi": "110:1:3", "teks": "نَصْرُ", "alasan": "Ini mashdar: pertolongan."},
+          {"lokasi": "85:3:1", "teks": "وَشَاهِدٍ"},
+          {"lokasi": "96:2:1", "teks": "خَلَقَ", "alasan": "Ini fi'il: menciptakan."}
+        ],
+        "jawab": 2,
+        "alasan": "Polanya فَاعِل: yang menyaksikan."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "88:21:4", "teks": "مُذَكِّرٌ"},
+          {"lokasi": "36:27:7", "teks": "ٱلْمُكْرَمِينَ", "alasan": "Ranya berbunyi a: yang dimuliakan."},
+          {"lokasi": "1:7:6", "teks": "ٱلْمَغْضُوبِ", "alasan": "Polanya مَفْعُول: yang dimurkai."},
+          {"lokasi": "55:2:1", "teks": "عَلَّمَ", "alasan": "Ini fi'il: mengajarkan."}
+        ],
+        "jawab": 0,
+        "alasan": "Kafnya berbunyi i: pemberi peringatan."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "2:252:9", "teks": "ٱلْمُرْسَلِينَ", "alasan": "Sinnya berbunyi a: yang diutus."},
+          {"lokasi": "2:58:20", "teks": "ٱلْمُحْسِنِينَ"},
+          {"lokasi": "7:157:8", "teks": "مَكْتُوبًا", "alasan": "Polanya مَفْعُول: tertulis."},
+          {"lokasi": "90:14:2", "teks": "إِطْعَـٰمٌ", "alasan": "Ini mashdar: memberi makan."}
+        ],
+        "jawab": 1,
+        "alasan": "Sinnya berbunyi i: berbuat baik."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "88:15:2", "teks": "مَصْفُوفَةٌ", "alasan": "Polanya مَفْعُول: tersusun."},
+          {"lokasi": "73:4:6", "teks": "تَرْتِيلًا", "alasan": "Ini mashdar: perlahan-lahan."},
+          {"lokasi": "51:18:3", "teks": "يَسْتَغْفِرُونَ", "alasan": "Ini fi'il: mereka memohon ampun."},
+          {"lokasi": "80:39:1", "teks": "ضَاحِكَةٌ"}
+        ],
+        "jawab": 3,
+        "alasan": "Polanya فَاعِل, untuk perempuan."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "37:73:5", "teks": "ٱلْمُنذَرِينَ", "alasan": "Dzalnya berbunyi a: yang dikenai."},
+          {"lokasi": "101:5:4", "teks": "ٱلْمَنفُوشِ", "alasan": "Polanya مَفْعُول: dihamburkan."},
+          {"lokasi": "26:194:5", "teks": "ٱلْمُنذِرِينَ"},
+          {"lokasi": "102:1:2", "teks": "ٱلتَّكَاثُرُ", "alasan": "Ini mashdar: bermegah-megahan."}
+        ],
+        "jawab": 2,
+        "alasan": "Dzalnya berbunyi i: memperingatkan."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Pelaku dan yang dikenai",
+    "baris": [
+      {
+        "kata": {"lokasi": "85:3:1", "teks": "وَشَاهِدٍ", "bagian": ["وَشَ", "ا", "هِدٍ"], "tandai": [1], "dari": ["syahid"]},
+        "teks": "Pelaku, pola فَاعِل"
+      },
+      {
+        "kata": {"lokasi": "85:3:2", "teks": "وَمَشْهُودٍ", "bagian": ["وَ", "مَ", "شْهُ", "و", "دٍ"], "tandai": [1, 3], "dari": ["masyhud"]},
+        "teks": "Yang dikenai, pola مَفْعُول"
+      },
+      {
+        "kata": {"lokasi": "88:21:4", "teks": "مُذَكِّرٌ", "bagian": ["مُ", "ذَ", "كِّ", "رٌ"], "tandai": [0, 2], "dari": ["mudzakkir"]},
+        "teks": "Pelaku mazid: mu-, lalu bunyi i"
+      },
+      {
+        "kata": {"lokasi": "36:27:7", "teks": "ٱلْمُكْرَمِينَ", "bagian": ["ٱلْ", "مُ", "كْ", "رَ", "مِينَ"], "tandai": [1, 3]},
+        "teks": "Yang dikenai, mazid: mu-, lalu bunyi a"
+      }
+    ],
+    "isi": "Yang dari {mazid|mazid} dibedakan oleh bunyi sebelum akhirnya. Hitung tanpa akhiran jamak."
+  },
+  "latihan": [
+    {
+      "jenis": "akar",
+      "judul": "Temukan tiga huruf akarnya",
+      "petunjuk": "Lepaskan dulu huruf tambahannya.",
+      "penjelasan": "Akarnya {akar}. Di al-Quran ada {seakar} kata dari akar ini.",
+      "soal": [
+        {
+          "id": "akar-1",
+          "kata": {"lokasi": "85:3:1", "teks": "وَشَاهِدٍ"},
+          "huruf": ["و", "ش", "ا", "ه", "د"],
+          "akar": "ش ه د",
+          "seakar": 160
+        },
+        {
+          "id": "akar-2",
+          "kata": {"lokasi": "85:3:2", "teks": "وَمَشْهُودٍ"},
+          "huruf": ["و", "م", "ش", "ه", "و", "د"],
+          "akar": "ش ه د",
+          "seakar": 160
+        },
+        {
+          "id": "akar-3",
+          "kata": {"lokasi": "26:194:5", "teks": "ٱلْمُنذِرِينَ"},
+          "huruf": ["ا", "ل", "م", "ن", "ذ", "ر", "ي", "ن"],
+          "akar": "ن ذ ر",
+          "seakar": 130
+        },
+        {
+          "id": "akar-4",
+          "kata": {"lokasi": "1:7:6", "teks": "ٱلْمَغْضُوبِ"},
+          "huruf": ["ا", "ل", "م", "غ", "ض", "و", "ب"],
+          "akar": "غ ض ب",
+          "seakar": 24
+        },
+        {
+          "id": "akar-5",
+          "kata": {"lokasi": "36:27:7", "teks": "ٱلْمُكْرَمِينَ"},
+          "huruf": ["ا", "ل", "م", "ك", "ر", "م", "ي", "ن"],
+          "akar": "ك ر م",
+          "seakar": 47
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["syahid", "mashfufah", "mudzakkir", "masyhud", "mahfuzh"],
+          "kata": ["mahfuzh", "masyhud", "syahid", "mudzakkir", "mashfufah"],
+          "ingat": {
+            "syahid": "Polanya فَاعِل, pola untuk pelaku.",
+            "mashfufah": "Seakar dengan saf, barisan.",
+            "mudzakkir": "Diawali mu-, dan kafnya berbunyi i.",
+            "masyhud": "Polanya مَفْعُول, pola yang dikenai.",
+            "mahfuzh": "Seakar dengan hafal. Ada di al-Buruj."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "85:3", "kata": ["وَشَاهِدٍ", "وَمَشْهُودٍ"]},
+        {"lokasi": "88:21", "kata": ["فَذَكِّرْ", "إِنَّمَآ", "أَنتَ", "مُذَكِّرٌ"]},
+        {"lokasi": "85:22", "kata": ["فِى", "لَوْحٍ", "مَّحْفُوظٍۭ"]},
+        {"lokasi": "88:15", "kata": ["وَنَمَارِقُ", "مَصْفُوفَةٌ"]},
+        {"lokasi": "100:2", "kata": ["فَٱلْمُورِيَـٰتِ", "قَدْحًا"]},
+        {"lokasi": "100:3", "kata": ["فَٱلْمُغِيرَٰتِ", "صُبْحًا"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "85:3:1",
+          "pilihan": ["masyhud", "katib", "syahid", "mudzakkir"],
+          "jawab": 2,
+          "alasan": "Alif sesudah syin menunjukkan pelakunya."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "88:21:4",
+          "pilihan": ["mudzakkir", "syahid", "mahfuzh", "hasid"],
+          "jawab": 0,
+          "alasan": "Diawali mu-, dan kafnya berbunyi i."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "85:22:3",
+          "pilihan": ["mashfufah", "maktub", "masyhud", "mahfuzh"],
+          "jawab": 3,
+          "alasan": "Polanya مَفْعُول, jadi yang dikenai."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "88:15:2",
+          "pilihan": ["mahfuzh", "mashfufah", "maktub", "masyhud"],
+          "jawab": 1,
+          "alasan": "Polanya مَفْعُول, dengan ة di akhir."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "100:2:1",
+          "pilihan": ["mudzakkir", "masyhud", "muriyat", "syahid"],
+          "jawab": 2,
+          "alasan": "Akarnya و ر ي, untuk api yang tercetus. Ranya berbunyi i."
+        },
+        {
+          "id": "ayat-6",
+          "nyala": "100:3:1",
+          "pilihan": ["mughirat", "mudzakkir", "syahid", "hasid"],
+          "jawab": 0,
+          "alasan": "Akarnya غ ي ر, untuk serangan. Diawali mu-, jadi pelaku."
+        }
+      ]
+    }
+  ]
+}

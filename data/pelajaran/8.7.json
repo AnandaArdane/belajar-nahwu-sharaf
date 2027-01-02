@@ -1,0 +1,464 @@
+{
+  "format": 1,
+  "id": "8.7",
+  "judul": "Wazan تَفَعَّلَ",
+  "gambaran": "Wazan ini punya ta' di depan dan tasydid di tengah. Sering menjadi pasangan فَعَّلَ: mengajarkan, lalu belajar.",
+  "poin": ["Ta' di depan, tasydid di tengah", "Pasangan dari فَعَّلَ", "Satu ta' yang bisa dibuang"],
+  "warna": "fiil",
+  "kata": {"lokasi": "81:18:3", "teks": "تَنَفَّسَ", "bagian": ["تَ", "نَ", "فَّ", "سَ"], "tandai": [0, 2]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Wazan تَفَعَّلَ",
+          "kata": {"lokasi": "89:23:5", "teks": "يَتَذَكَّرُ", "bagian": ["يَ", "تَ", "ذَ", "كَّ", "رُ"], "tandai": [1, 3]},
+          "arti": "Ada ta' di depan, dan huruf tengahnya ditasydid.",
+          "isi": "Artinya mengingat, atau mengambil pelajaran."
+        }
+      ],
+      "catatan": "Karena {wazan|wazan} ini sering menjadi pasangan فَعَّلَ: yang satu mengajarkan, yang lain belajar."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Cirinya",
+          "baris": [
+            {
+              "teks": "Ta' di depan",
+              "ket": "Bernapas, atau mulai terang",
+              "kata": {"lokasi": "81:18:3", "teks": "تَنَفَّسَ", "bagian": ["تَ", "نَفَّسَ"], "tandai": [0]}
+            },
+            {
+              "teks": "Tasydid di tengah",
+              "ket": "Huruf tengah akarnya dobel",
+              "kata": {"lokasi": "81:18:3", "teks": "تَنَفَّسَ", "bagian": ["تَنَ", "فَّ", "سَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Mudhari'nya yata-",
+              "ket": "Mengingat",
+              "kata": {"lokasi": "89:23:5", "teks": "يَتَذَكَّرُ", "bagian": ["يَتَ", "ذَكَّرُ"], "tandai": [0]}
+            }
+          ]
+        }
+      ],
+      "awas": "satu ta' bisa dibuang di {mudhari|mudhari'}. تَنَزَّلُ asalnya dua ta'. Akhirnya berbunyi u, jadi ini mudhari', bukan {madhi|madhi}."
+    },
+    "dalam": {
+      "judul": "Apa saja artinya?",
+      "isi": "Bayangkan ada yang memberi, lalu ada yang menerima.",
+      "baris": [
+        {
+          "teks": "Akibat dari فَعَّلَ",
+          "ket": "Dari mengingatkan, menjadi teringat",
+          "kata": {"lokasi": "79:35:2", "teks": "يَتَذَكَّرُ", "bagian": ["يَ", "تَ", "ذَ", "كَّ", "رُ"], "tandai": [1, 3]}
+        },
+        {
+          "teks": "Berusaha",
+          "ket": "Membersihkan diri",
+          "kata": {"lokasi": "92:18:4", "teks": "يَتَزَكَّىٰ", "bagian": ["يَ", "تَ", "زَ", "كَّ", "ىٰ"], "tandai": [1, 3]}
+        },
+        {
+          "teks": "Sedikit demi sedikit",
+          "ket": "Meneguknya pelan-pelan",
+          "kata": {"lokasi": "14:17:1", "teks": "يَتَجَرَّعُهُۥ", "bagian": ["يَ", "تَ", "جَ", "رَّ", "عُهُۥ"], "tandai": [1, 3]}
+        }
+      ],
+      "rujukan": "Syadza al-'Arf, bab makna wazan. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Bayangkan guru dan murid. Guru mengajarkan, lalu murid belajar. Kejadiannya sama, cuma dilihat dari sisi yang menerima. Kalau فَعَّلَ adalah sisi guru, تَفَعَّلَ adalah sisi murid."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Bagaimana membedakan bentuknya?",
+        "isi": [
+          "Kata ini punya dua ciri yang selalu terbawa: ta- di depan, dan huruf tengah yang didobelkan.",
+          "Karena cirinya selalu ada, yang perlu dilihat cuma bunyi huruf sesudah {tasydid|tasydid} dan huruf paling depan."
+        ],
+        "baris": [
+          {
+            "teks": "Sesudah tasydid berbunyi a",
+            "ket": "Kata kerja: madhi, mudhari', dan amr",
+            "kata": [{"bentuk": "تَفَعَّلَ"}]
+          },
+          {
+            "teks": "Sesudah tasydid berbunyi u",
+            "ket": "{mashdar|Mashdar}, nama perbuatannya",
+            "kata": [{"bentuk": "تَفَعُّل"}]
+          },
+          {
+            "teks": "Diawali mu-, lalu bunyi i",
+            "ket": "Pelakunya",
+            "kata": [{"bentuk": "مُتَفَعِّل"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Semua bentuknya",
+        "isi": "Semuanya dari akar ع ل م, mengetahui. Dengarkan bunyi sesudah huruf yang dobel.",
+        "grup": [
+          {
+            "baris": [
+              {"nama": "Madhi", "arti": "dia telah belajar", "kata": {"bentuk": "تَعَلَّمَ"}, "baca": "ta'allama"},
+              {"nama": "Mudhari'", "arti": "dia sedang/akan belajar", "kata": {"bentuk": "يَتَعَلَّمُ"}, "baca": "yata'allamu"},
+              {"nama": "Amr", "arti": "belajarlah", "kata": {"bentuk": "تَعَلَّمْ"}, "baca": "ta'allam"},
+              {"nama": "Nama perbuatannya", "arti": "pembelajaran", "kata": {"bentuk": "تَعَلُّم"}, "baca": "ta'allum"},
+              {"nama": "Pelaku", "arti": "pelajar", "kata": {"bentuk": "مُتَعَلِّم"}, "baca": "muta'allim"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Dari mengajarkan ke belajar",
+        "isi": "Kamu sudah tahu kata pertamanya.",
+        "baris": [
+          {
+            "teks": "Mulai dari mengajarkan",
+            "ket": "'Allama",
+            "kata": [{"bentuk": "عَلَّمَ"}]
+          },
+          {
+            "teks": "Tambah ta- di depan",
+            "ket": "Ta'allama, artinya belajar",
+            "kata": [{"bentuk": "تَعَلَّمَ"}]
+          },
+          {
+            "teks": "Jadikan mudhari'",
+            "ket": "Tambah ya- lagi di depan: yata'allamu",
+            "kata": [{"bentuk": "يَتَعَلَّمُ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Qadr ayat 4",
+        "isi": "Kata pertamanya kehilangan satu ta'.",
+        "ayat": {"lokasi": "97:4:1-4", "teks": "تَنَزَّلُ ٱلْمَلَـٰٓئِكَةُ وَٱلرُّوحُ فِيهَا"},
+        "baris": [
+          {
+            "arti": "turun. Asalnya تَتَنَزَّلُ",
+            "baca": "tanazzalu",
+            "kata": {"lokasi": "97:4:1", "teks": "تَنَزَّلُ", "bagian": ["تَ", "نَ", "زَّ", "لُ"], "tandai": [0, 2]}
+          },
+          {"arti": "para malaikat, pelakunya", "baca": "al-malaa-ikatu", "kata": {"lokasi": "97:4:2", "teks": "ٱلْمَلَـٰٓئِكَةُ"}},
+          {"arti": "dan Ruh, yaitu malaikat Jibril", "baca": "war-ruuhu", "kata": {"lokasi": "97:4:3", "teks": "وَٱلرُّوحُ"}},
+          {"arti": "pada malam itu", "baca": "fiihaa", "kata": {"lokasi": "97:4:4", "teks": "فِيهَا"}}
+        ],
+        "penutup": "Akhir kata pertama berbunyi u, dan itu tanda {mudhari|mudhari'}."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Ta' di depan selalu berarti kamu",
+            "benar": "Di تَعَلَّمَ, ta' adalah tambahan {wazan|wazan}. Di تَعْلَمُ, ta' berarti kamu mengetahui. Lihat ada {tasydid|tasydid} atau tidak."
+          },
+          {
+            "salah": "Ta'allama artinya diajari",
+            "benar": "Artinya belajar, jadi pelakunya melakukan sesuatu. Diajari adalah عُلِّمَ, bentuk {majhul|majhul}."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari ta' dan tasydidnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu mudhari' dari wazan تَفَعَّلَ.",
+          "ajak": "Cari dua tandanya sekaligus.",
+          "ubin": [
+            {"kata": {"lokasi": "89:23:5", "teks": "يَتَذَكَّرُ"}, "teks": "mengingat"},
+            {"kata": {"lokasi": "107:1:3", "teks": "يُكَذِّبُ"}, "teks": "mendustakan"},
+            {"kata": {"lokasi": "97:4:1", "teks": "تَنَزَّلُ"}, "teks": "turun"},
+            {"kata": {"lokasi": "78:1:2", "teks": "يَتَسَآءَلُونَ"}, "teks": "saling bertanya"},
+            {"kata": {"lokasi": "2:102:52", "teks": "وَيَتَعَلَّمُونَ"}, "teks": "mereka mempelajari"},
+            {"kata": {"lokasi": "2:102:14", "teks": "يُعَلِّمُونَ"}, "teks": "mereka mengajarkan"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari ta' tambahan dan huruf tengah yang dobel.",
+          "nama": "Wazan تَفَعَّلَ",
+          "isi": "Benar. Huruf tengahnya ditasydid, dan ada ta' tambahan di depan akarnya."
+        },
+        {
+          "minta": "تَنَزَّلُ termasuk fi'il apa?",
+          "ajak": "Lihat harakat huruf terakhir.",
+          "ubin": [
+            {"teks": "madhi"},
+            {"teks": "mudhari'"},
+            {"teks": "amr"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Dengarkan huruf terakhirnya: lu.",
+          "nama": "Mudhari'",
+          "kata": {"lokasi": "97:4:1", "teks": "تَنَزَّلُ"},
+          "isi": "Benar. Satu ta'-nya dibuang. Akhirnya dhammah, dan itu tanda mudhari'."
+        },
+        {
+          "minta": "Mana yang artinya “belajar”?",
+          "ajak": "Bandingkan tiga bentuk ini.",
+          "ubin": [
+            {"kata": {"lokasi": "2:60:15", "teks": "عَلِمَ"}},
+            {"kata": {"bentuk": "عَلَّمَ"}},
+            {"kata": {"bentuk": "تَعَلَّمَ"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. Cari yang punya ta' dan tasydid.",
+          "nama": "Belajar",
+          "kata": {"bentuk": "تَعَلَّمَ"},
+          "isi": "Benar. Yang pertama mengetahui, yang kedua mengajarkan."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Dua tanda sekaligus",
+      "isi": "Ada ta' di depan akarnya, dan huruf tengahnya dobel. Kalau cuma dobel tanpa ta' tambahan, wazannya فَعَّلَ.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "memberi peringatan",
+            "kata": {"lokasi": "88:21:1", "teks": "فَذَكِّرْ", "bagian": ["فَذَ", "كِّ", "رْ"], "tandai": [1]}
+          },
+          {
+            "label": "teringat",
+            "kata": {
+              "lokasi": "79:35:2",
+              "teks": "يَتَذَكَّرُ",
+              "bagian": ["يَ", "تَ", "ذَ", "كَّ", "رُ"],
+              "tandai": [1, 3],
+              "dari": ["yatadzakkar"]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Yang menerima",
+      "isi": "{wazan|Wazan} فَعَّلَ bercerita tentang yang memberi. Wazan ini bercerita tentang yang menerima, atau yang berusaha.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "bertawakal",
+            "kata": {"lokasi": "9:129:11", "teks": "تَوَكَّلْتُ", "bagian": ["تَ", "وَ", "كَّ", "لْتُ"], "tandai": [0, 2], "dari": ["tawakkaltu"]}
+          },
+          {
+            "label": "berpaling",
+            "kata": {"lokasi": "75:32:3", "teks": "وَتَوَلَّىٰ", "bagian": ["وَ", "تَ", "وَ", "لَّ", "ىٰ"], "tandai": [1, 3], "dari": ["tawalla"]}
+          },
+          {
+            "label": "membersihkan diri",
+            "kata": {"lokasi": "92:18:4", "teks": "يَتَزَكَّىٰ", "bagian": ["يَ", "تَ", "زَ", "كَّ", "ىٰ"], "tandai": [1, 3], "dari": ["yatazakka"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Satu ta' bisa hilang",
+      "isi": "{mudhari|Mudhari'} yang diawali ta' punya dua ta' berurutan. Supaya ringan, satu boleh dibuang. Lihat akhirnya: u berarti mudhari'.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "97:4:1", "teks": "تَنَزَّلُ", "bagian": ["تَ", "نَ", "زَّ", "لُ"], "tandai": [0, 2]}}
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana wazan تَفَعَّلَ?",
+    "syarat": "fiil=wazan5",
+    "benar": "Wazan {kunci} تَفَعَّلَ.",
+    "salah": "Wazan {pilihan} bukan تَفَعَّلَ.",
+    "lulus": "Kamu bisa mengenali ta' dan tasydidnya. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "107:1:3", "teks": "يُكَذِّبُ", "alasan": "Dobel, tetapi tanpa ta' tambahan."},
+          {"lokasi": "78:1:2", "teks": "يَتَسَآءَلُونَ", "alasan": "Huruf tengahnya tidak dobel."},
+          {"lokasi": "89:23:5", "teks": "يَتَذَكَّرُ"},
+          {"lokasi": "102:3:3", "teks": "تَعْلَمُونَ", "alasan": "Ta'-nya berarti kalian."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya mengingat."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "81:18:3", "teks": "تَنَفَّسَ"},
+          {"lokasi": "55:2:1", "teks": "عَلَّمَ", "alasan": "Dobel, tetapi tanpa ta' tambahan."},
+          {"lokasi": "111:1:1", "teks": "تَبَّتْ", "alasan": "Ta'-nya huruf akar: ت ب ب."},
+          {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ", "alasan": "Tambahannya alif dan nun."}
+        ],
+        "jawab": 0,
+        "alasan": "Ta'-nya tambahan, dan ف dobel."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "57:1:1", "teks": "سَبَّحَ", "alasan": "Dobel, tetapi tanpa ta' tambahan."},
+          {"lokasi": "103:3:6", "teks": "وَتَوَاصَوْا۟", "alasan": "Huruf tengahnya tidak dobel."},
+          {"lokasi": "7:27:7", "teks": "أَخْرَجَ", "alasan": "Tambahannya hamzah di depan."},
+          {"lokasi": "9:129:11", "teks": "تَوَكَّلْتُ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya aku bertawakal."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ", "alasan": "Ta'-nya berarti kalian."},
+          {"lokasi": "97:4:1", "teks": "تَنَزَّلُ"},
+          {"lokasi": "2:176:4", "teks": "نَزَّلَ", "alasan": "Dobel, tetapi tanpa ta' tambahan."},
+          {"lokasi": "2:22:9", "teks": "مِنَ", "alasan": "Tambahannya hamzah di depan."}
+        ],
+        "jawab": 1,
+        "alasan": "Asalnya dua ta', satu dibuang."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "83:11:2", "teks": "يُكَذِّبُونَ", "alasan": "Dobel, tetapi tanpa ta' tambahan."},
+          {"lokasi": "83:30:4", "teks": "يَتَغَامَزُونَ", "alasan": "Huruf tengahnya tidak dobel."},
+          {"lokasi": "7:176:30", "teks": "يَتَفَكَّرُونَ"},
+          {"lokasi": "2:79:3", "teks": "يَكْتُبُونَ", "alasan": "Tidak ada tambahannya."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya mereka berpikir."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Ta' di depan, dobel di tengah",
+    "baris": [
+      {
+        "kata": {"lokasi": "81:18:3", "teks": "تَنَفَّسَ", "bagian": ["تَ", "نَ", "فَّ", "سَ"], "tandai": [0, 2], "dari": ["tanaffasa"]},
+        "teks": "Madhi, diawali ta'"
+      },
+      {
+        "kata": {"lokasi": "89:23:5", "teks": "يَتَذَكَّرُ", "bagian": ["يَ", "تَ", "ذَ", "كَّ", "رُ"], "tandai": [1, 3], "dari": ["yatadzakkar"]},
+        "teks": "Mudhari', diawali yata-"
+      },
+      {
+        "kata": {"lokasi": "97:4:1", "teks": "تَنَزَّلُ", "bagian": ["تَ", "نَ", "زَّ", "لُ"], "tandai": [0, 2]},
+        "teks": "Mudhari' yang satu ta'-nya dibuang"
+      }
+    ],
+    "isi": "{wazan|Wazan} تَفَعَّلَ sering menjadi akibat dari فَعَّلَ: mengingatkan, lalu teringat. Bisa juga berarti berusaha.",
+    "selain": {
+      "kata": {"lokasi": "102:3:3", "teks": "تَعْلَمُونَ", "bagian": ["تَ", "عْلَمُونَ"], "tandai": [0]},
+      "teks": "Ta' ini berarti kalian, bukan tambahan."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua wazan تَفَعَّلَ",
+      "syarat": ["fiil=wazan5"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "80:1", "kata": ["عَبَسَ", "وَتَوَلَّىٰٓ"]}],
+          "petunjuk": "Ketuk yang berwazan تَفَعَّلَ. Ada satu.",
+          "jawab": ["80:1:2"],
+          "umpan": {"80:1:1": "Kata ini berarti bermuka masam. Tidak ada tambahannya.", "80:1:2": "Benar, artinya dan berpaling."},
+          "alasan": "Ada ta' sesudah “dan”, dan huruf lamnya dobel.",
+          "arti": {"ayat": "80:1", "teks": "Dia (Muhammad) bermuka masam dan berpaling,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "92:18", "kata": ["ٱلَّذِى", "يُؤْتِى", "مَالَهُۥ", "يَتَزَكَّىٰ"]}],
+          "petunjuk": "Ketuk yang berwazan تَفَعَّلَ. Ada satu.",
+          "jawab": ["92:18:4"],
+          "umpan": {
+            "92:18:1": "Kata ini berarti yang. Itu isim.",
+            "92:18:2": "Kata ini berarti memberikan. Huruf tengahnya tidak dobel.",
+            "92:18:3": "Kata ini berarti hartanya, jadi isim.",
+            "92:18:4": "Benar, artinya membersihkan diri."
+          },
+          "alasan": "Ada ta' sesudah ya', dan huruf kafnya dobel.",
+          "arti": {"ayat": "92:18", "teks": "yang menafkahkan hartanya (di jalan Allah) untuk membersihkannya,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "75:32", "kata": ["وَلَـٰكِن", "كَذَّبَ", "وَتَوَلَّىٰ"]}],
+          "petunjuk": "Ketuk yang berwazan تَفَعَّلَ. Ada satu.",
+          "jawab": ["75:32:3"],
+          "umpan": {
+            "75:32:1": "Kata ini berarti tetapi. Itu huruf.",
+            "75:32:2": "Kata ini berarti mendustakan. Dobel, tetapi tanpa ta' tambahan.",
+            "75:32:3": "Benar, artinya dan berpaling."
+          },
+          "alasan": "Dua fi'ilnya sama-sama dobel. Yang ada ta'-nya berwazan تَفَعَّلَ.",
+          "arti": {"ayat": "75:32", "teks": "tetapi ia mendustakan (rasul) dan berpaling (dari kebenaran),"}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["tawalla", "yatadzakkar", "tanaffasa", "yatazakka", "tawakkaltu"],
+          "kata": ["tanaffasa", "tawakkaltu", "tawalla", "yatadzakkar", "yatazakka"],
+          "ingat": {
+            "tawalla": "Ada di ayat pertama surah 'Abasa.",
+            "yatadzakkar": "Akarnya ذ ك ر, ingat.",
+            "tanaffasa": "Seakar dengan napas. Tentang subuh.",
+            "yatazakka": "Seakar dengan zakat.",
+            "tawakkaltu": "Akhiran -tu berarti aku."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "80:1", "kata": ["عَبَسَ", "وَتَوَلَّىٰٓ"]},
+        {"lokasi": "81:18", "kata": ["وَٱلصُّبْحِ", "إِذَا", "تَنَفَّسَ"]},
+        {"lokasi": "9:129:10-11", "kata": ["عَلَيْهِ", "تَوَكَّلْتُ ۖ"]},
+        {"lokasi": "89:23:4-6", "kata": ["يَوْمَئِذٍ", "يَتَذَكَّرُ", "ٱلْإِنسَـٰنُ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "80:1:2",
+          "pilihan": ["dakhala", "tawalla", "istaghfara", "yatazakka"],
+          "jawab": 1,
+          "alasan": "Ta'-nya tambahan, dan lamnya dobel."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "81:18:3",
+          "pilihan": ["tabbat", "infathara", "tawalla", "tanaffasa"],
+          "jawab": 3,
+          "alasan": "Subuh seperti menarik napas: mulai terang."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "9:129:11",
+          "pilihan": ["tawakkaltu", "yatadzakkar", "tawalla", "amanu"],
+          "jawab": 0,
+          "alasan": "Akhiran -tu berarti aku."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "89:23:5",
+          "pilihan": ["yalamu", "yasalu", "yatadzakkar", "yatazakka"],
+          "jawab": 2,
+          "alasan": "Ada ta' sesudah ya', dan kafnya dobel."
+        }
+      ]
+    }
+  ]
+}

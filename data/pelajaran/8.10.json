@@ -1,0 +1,417 @@
+{
+  "format": 1,
+  "id": "8.10",
+  "judul": "Mashdar",
+  "gambaran": "Mashdar adalah nama sebuah perbuatan, seperti pertolongan dan pemberian. Termasuk isim, jadi tidak punya waktu.",
+  "poin": ["Nama sebuah perbuatan", "Yang dihafal", "Yang punya pola tetap"],
+  "warna": "isim",
+  "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Mashdar",
+          "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"},
+          "arti": "Kata benda dari sebuah perbuatan.",
+          "isi": "Artinya pertolongan, dari menolong. Mirip “per-an” atau “pe-an”."
+        }
+      ],
+      "catatan": "Karena {mashdar|mashdar} menyebut perbuatannya saja, tanpa waktu dan pelaku. Kata ini sangat sering muncul di al-Quran."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Dari tiga huruf: dihafal",
+          "baris": [
+            {"teks": "Polanya bermacam-macam", "ket": "Pertolongan", "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}},
+            {"teks": "Contoh lain", "ket": "Makan, sebagai nama perbuatan", "kata": {"lokasi": "89:19:3", "teks": "أَكْلًا"}}
+          ]
+        },
+        {
+          "judul": "Dari yang mazid: ada polanya",
+          "baris": [
+            {"teks": "أَفْعَلَ menjadi إِفْعَال", "ket": "Memberi makan", "kata": {"lokasi": "90:14:2", "teks": "إِطْعَـٰمٌ"}},
+            {"teks": "فَعَّلَ menjadi تَفْعِيل", "ket": "Bentuk", "kata": {"lokasi": "95:4:6", "teks": "تَقْوِيمٍ"}}
+          ]
+        }
+      ],
+      "awas": "{mashdar|mashdar} adalah {isim|isim}, bukan {fiil|fi'il}. Jadi ia bisa diberi ال, bertanwin, dan berubah akhirnya seperti isim lain."
+    },
+    "dalam": {
+      "judul": "Pola yang lain",
+      "isi": "Tidak perlu dihafal sekaligus. Cukup dikenali.",
+      "baris": [
+        {"teks": "Dari تَفَاعَلَ", "ket": "Bermegah-megahan", "kata": {"lokasi": "102:1:2", "teks": "ٱلتَّكَاثُرُ"}},
+        {"teks": "Dari اِنْفَعَلَ", "ket": "Putus", "kata": {"lokasi": "2:256:20", "teks": "ٱنفِصَامَ"}},
+        {"teks": "Dari اِفْتَعَلَ", "ket": "Mencari", "kata": {"lokasi": "2:207:6", "teks": "ٱبْتِغَآءَ"}},
+        {"teks": "Dari اِسْتَفْعَلَ", "ket": "Permintaan ampun", "kata": {"lokasi": "9:114:3", "teks": "ٱسْتِغْفَارُ"}}
+      ],
+      "rujukan": "Syadza al-'Arf, bab mashdar. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "“Menolong” adalah kata kerja, sedangkan “pertolongan” adalah kata benda. Artinya berdekatan, tetapi tempatnya di kalimat berbeda.",
+          "Kamu bisa berkata “pertolongan itu datang”, tetapi tidak “menolong itu datang”. {mashdar|Mashdar} adalah bentuk “pertolongan”."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kenapa mashdar mazid bisa ditebak?",
+        "isi": [
+          "Kalau akarnya cuma tiga huruf tanpa tambahan, mashdarnya harus dihafal. Kalau sudah ada tambahan, setiap {wazan|wazan} punya pola {mashdar|mashdar} sendiri.",
+          "Jadi cukup kenali {wazan|wazan} fi'ilnya, lalu pakai polanya. Kamu sudah mengenal banyak contohnya, karena bahasa Indonesia meminjam kata-kata ini."
+        ],
+        "baris": [
+          {
+            "teks": "Af'ala",
+            "ket": "Mashdarnya if'aal",
+            "kata": [{"bentuk": "إِفْعَال"}]
+          },
+          {
+            "teks": "Fa''ala",
+            "ket": "Mashdarnya taf'iil",
+            "kata": [{"bentuk": "تَفْعِيل"}]
+          },
+          {
+            "teks": "Faa'ala",
+            "ket": "Mashdarnya fi'aal atau mufaa'alah",
+            "kata": [{"bentuk": "فِعَال"}]
+          },
+          {
+            "teks": "Tafa''ala",
+            "ket": "Mashdarnya tafa''ul",
+            "kata": [{"bentuk": "تَفَعُّل"}]
+          },
+          {
+            "teks": "Ifta'ala",
+            "ket": "Mashdarnya ifti'aal",
+            "kata": [{"bentuk": "اِفْتِعَال"}]
+          },
+          {
+            "teks": "Istaf'ala",
+            "ket": "Mashdarnya istif'aal",
+            "kata": [{"bentuk": "اِسْتِفْعَال"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Mashdar yang sudah kamu kenal",
+        "isi": "Kata Arab di setiap baris adalah {mashdar|mashdar}. Kebanyakan sudah menjadi kata Indonesia.",
+        "grup": [
+          {
+            "baris": [
+              {"nama": "Dari أَسْلَمَ", "arti": "islam, berserah diri", "kata": {"bentuk": "إِسْلَام"}, "baca": "islaam"},
+              {"nama": "Dari فَسَّرَ", "arti": "tafsir", "kata": {"bentuk": "تَفْسِير"}, "baca": "tafsiir"},
+              {"nama": "Dari جَاهَدَ", "arti": "jihad", "kata": {"bentuk": "جِهَاد"}, "baca": "jihaad"},
+              {"nama": "Dari تَكَبَّرَ", "arti": "takabur", "kata": {"bentuk": "تَكَبُّر"}, "baca": "takabbur"},
+              {"nama": "Dari اِعْتَكَفَ", "arti": "iktikaf", "kata": {"bentuk": "اِعْتِكَاف"}, "baca": "i'tikaaf"},
+              {"nama": "Dari اِسْتَغْفَرَ", "arti": "istigfar", "kata": {"bentuk": "اِسْتِغْفَار"}, "baca": "istighfaar"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Mencari mashdar",
+        "isi": "Lihat dulu fi'ilnya mujarrad atau {mazid|mazid}.",
+        "baris": [
+          {
+            "teks": "Akarnya saja, tanpa tambahan",
+            "ket": "Mashdarnya dihafal, atau dilihat di kamus",
+            "kata": [
+              {"bentuk": "نَصَرَ"},
+              {"bentuk": "نَصْر"}
+            ]
+          },
+          {
+            "teks": "Ada tambahan",
+            "ket": "Mashdarnya mengikuti pola wazannya",
+            "kata": [
+              {"bentuk": "أَطْعَمَ"},
+              {"bentuk": "إِطْعَام"}
+            ]
+          },
+          {"teks": "Periksa artinya", "ket": "Coba ucapkan dengan “per-an”, “pe-an”, atau “hal me-”"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: an-Nashr ayat 1",
+        "isi": "Ada satu {mashdar|mashdar} sesudah kata “datang”.",
+        "ayat": {"lokasi": "110:1:1-4", "teks": "إِذَا جَآءَ نَصْرُ ٱللَّهِ"},
+        "baris": [
+          {"arti": "apabila", "baca": "idzaa", "kata": {"lokasi": "110:1:1", "teks": "إِذَا"}},
+          {"arti": "telah datang, fi'ilnya", "baca": "jaa-a", "kata": {"lokasi": "110:1:2", "teks": "جَآءَ"}},
+          {"arti": "pertolongan, mashdarnya", "baca": "nashru", "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}},
+          {"arti": "Allah. Pertolongan siapa?", "baca": "allaahi", "kata": {"lokasi": "110:1:4", "teks": "ٱللَّهِ"}}
+        ],
+        "penutup": "Yang datang adalah pertolongan. Nama perbuatan bisa menjadi pelaku, sedangkan {fiil|fi'il} tidak bisa."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "{mashdar|Mashdar} termasuk {fiil|fi'il} karena artinya perbuatan",
+            "benar": "{mashdar|Mashdar} adalah {isim|isim}. Ia menyebut nama perbuatannya, tanpa waktu dan tanpa pelaku."
+          },
+          {
+            "salah": "{mashdar|Mashdar} tiga huruf bisa dibuat sendiri",
+            "benar": "Banyak yang harus dihafal. Dari نَصَرَ menjadi نَصْر, tetapi dari خَرَجَ menjadi خُرُوج."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari nama perbuatannya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu mashdar.",
+          "ajak": "Ucapkan dengan “per-an”.",
+          "ubin": [
+            {"kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}, "teks": "pertolongan"},
+            {"kata": {"lokasi": "113:5:3", "teks": "حَاسِدٍ"}, "teks": "pendengki"},
+            {"kata": {"lokasi": "90:14:2", "teks": "إِطْعَـٰمٌ"}, "teks": "memberi makan"},
+            {"kata": {"lokasi": "99:2:1", "teks": "وَأَخْرَجَتِ"}, "teks": "mengeluarkan"},
+            {"kata": {"lokasi": "102:1:2", "teks": "ٱلتَّكَاثُرُ"}, "teks": "bermegah-megahan"},
+            {"kata": {"lokasi": "1:5:4", "teks": "نَسْتَعِينُ"}, "teks": "kami memohon pertolongan"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari nama perbuatan, bukan pelaku atau fi'ilnya.",
+          "nama": "Mashdar",
+          "isi": "Benar. Kata ini nama perbuatannya, tanpa waktu dan pelaku."
+        },
+        {
+          "minta": "Apa mashdar dari أَخْرَجَ, mengeluarkan?",
+          "ajak": "Lihat wazan fi'ilnya dulu.",
+          "ubin": [
+            {"kata": {"bentuk": "خُرُوج"}},
+            {"kata": {"bentuk": "إِخْرَاج"}},
+            {"kata": {"bentuk": "تَخْرِيج"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Ingat: أَفْعَلَ menjadi إِفْعَال.",
+          "nama": "Mengeluarkan",
+          "kata": {"bentuk": "إِخْرَاج"},
+          "isi": "Benar. Wazan أَفْعَلَ mashdarnya إِفْعَال. Yang pertama dari خَرَجَ, yang ketiga dari خَرَّجَ."
+        },
+        {
+          "minta": "Tafsir berasal dari تَفْسِير. Apa fi'ilnya?",
+          "ajak": "Cari yang huruf tengahnya dobel.",
+          "ubin": [
+            {"kata": {"bentuk": "فَسَّرَ"}},
+            {"kata": {"bentuk": "فَسَرَ"}},
+            {"kata": {"bentuk": "تَفَسَّرَ"}}
+          ],
+          "benar": [0],
+          "salah": "Belum. Pola تَفْعِيل berasal dari فَعَّلَ.",
+          "nama": "Fassara",
+          "kata": {"bentuk": "فَسَّرَ"},
+          "isi": "Benar. Mashdar berpola تَفْعِيل berasal dari wazan فَعَّلَ."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Nama perbuatannya",
+      "isi": "{fiil|Fi'il} menceritakan kejadian dan waktunya. {mashdar|Mashdar} cuma menyebut nama perbuatannya, jadi termasuk {isim|isim}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "fi'il: dia menolongnya", "kata": {"lokasi": "9:40:4", "teks": "نَصَرَهُ", "bagian": ["نَ", "صَرَهُ"], "tandai": [1]}},
+          {"label": "mashdar: pertolongan", "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}}
+        ]
+      }
+    },
+    {
+      "judul": "Tiga huruf dihafal",
+      "isi": "{mashdar|Mashdar} dari {fiil|fi'il} tiga huruf polanya bermacam-macam. Hafalkan bersama fi'ilnya, atau lihat di kamus.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "makan", "kata": {"lokasi": "89:19:3", "teks": "أَكْلًا"}},
+          {"label": "pertolongan", "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}},
+          {"label": "melepaskan", "kata": {"lokasi": "90:13:1", "teks": "فَكُّ"}}
+        ]
+      }
+    },
+    {
+      "judul": "Yang mazid punya pola",
+      "isi": "Kalau fi'ilnya punya tambahan, mashdarnya mengikuti wazannya. Cukup kenali wazannya, lalu pakai polanya.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "memberi makan", "kata": {"lokasi": "90:14:2", "teks": "إِطْعَـٰمٌ", "dari": ["ithaam"]}},
+          {"label": "perlahan-lahan", "kata": {"lokasi": "73:4:6", "teks": "تَرْتِيلًا"}},
+          {"label": "permintaan ampun", "kata": {"lokasi": "9:114:3", "teks": "ٱسْتِغْفَارُ", "dari": ["istighfar"]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana mashdar?",
+    "rujukan": "Syadza al-'Arf, bab mashdar",
+    "benar": "{kunci} adalah mashdar.",
+    "salah": "{pilihan} bukan mashdar.",
+    "lulus": "Kamu bisa mengenali nama perbuatan. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "30:5:3", "teks": "يَنصُرُ", "alasan": "Ini fi'il: menolong."},
+          {"lokasi": "110:1:3", "teks": "نَصْرُ"},
+          {"lokasi": "113:5:3", "teks": "حَاسِدٍ", "alasan": "Ini pelakunya: orang yang dengki."},
+          {"lokasi": "112:1:4", "teks": "أَحَدٌ", "alasan": "Artinya satu. Bukan nama perbuatan."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya pertolongan."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "5:3:17", "teks": "أَكَلَ", "alasan": "Ini fi'il: makan."},
+          {"lokasi": "7:157:8", "teks": "مَكْتُوبًا", "alasan": "Artinya tertulis. Bukan nama perbuatan."},
+          {"lokasi": "7:27:7", "teks": "أَخْرَجَ", "alasan": "Ini fi'il: mengeluarkan."},
+          {"lokasi": "90:14:2", "teks": "إِطْعَـٰمٌ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya memberi makan. Polanya إِفْعَال."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "9:114:3", "teks": "ٱسْتِغْفَارُ"},
+          {"lokasi": "51:18:3", "teks": "يَسْتَغْفِرُونَ", "alasan": "Ini fi'il: mereka memohon ampun."},
+          {"lokasi": "110:3:4", "teks": "وَٱسْتَغْفِرْهُ", "alasan": "Ini fi'il: mohonlah ampun."},
+          {"lokasi": "2:173:24", "teks": "غَفُورٌ", "alasan": "Artinya Maha Pengampun, jadi sifat."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya permintaan ampun."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "78:1:2", "teks": "يَتَسَآءَلُونَ", "alasan": "Ini fi'il: mereka saling bertanya."},
+          {"lokasi": "103:3:6", "teks": "وَتَوَاصَوْا۟", "alasan": "Ini fi'il: mereka saling menasihati."},
+          {"lokasi": "102:1:2", "teks": "ٱلتَّكَاثُرُ"},
+          {"lokasi": "18:34:9", "teks": "أَكْثَرُ", "alasan": "Artinya lebih banyak. Bukan perbuatan."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya bermegah-megahan."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "88:21:4", "teks": "مُذَكِّرٌ", "alasan": "Ini pelakunya: yang mengingatkan."},
+          {"lokasi": "73:4:6", "teks": "تَرْتِيلًا"},
+          {"lokasi": "55:2:1", "teks": "عَلَّمَ", "alasan": "Ini fi'il: mengajarkan."},
+          {"lokasi": "107:1:3", "teks": "يُكَذِّبُ", "alasan": "Ini fi'il: mendustakan."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya perlahan-lahan. Polanya تَفْعِيل."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Nama sebuah perbuatan",
+    "baris": [
+      {"kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"}, "teks": "Dari tiga huruf, dihafal: pertolongan"},
+      {"kata": {"lokasi": "90:14:2", "teks": "إِطْعَـٰمٌ", "dari": ["ithaam"]}, "teks": "Pola إِفْعَال: memberi makan"},
+      {"kata": {"lokasi": "95:4:6", "teks": "تَقْوِيمٍ", "dari": ["taqwim"]}, "teks": "Pola تَفْعِيل: bentuk"}
+    ],
+    "isi": "{mashdar|Mashdar} adalah {isim|isim} yang menyebut nama perbuatan, tanpa waktu dan pelaku. Yang dari {mazid|mazid} mengikuti {wazan|wazan} fi'ilnya.",
+    "selain": {"kata": {"lokasi": "30:5:3", "teks": "يَنصُرُ"}, "teks": "Fi'il: menolong. Ada waktunya."}
+  },
+  "latihan": [
+    {
+      "jenis": "akar",
+      "judul": "Temukan tiga huruf akarnya",
+      "petunjuk": "Lepaskan dulu huruf tambahannya.",
+      "penjelasan": "Akarnya {akar}. Di al-Quran ada {seakar} kata dari akar ini.",
+      "soal": [
+        {"id": "akar-1", "kata": {"lokasi": "90:14:2", "teks": "إِطْعَـٰمٌ"}, "huruf": ["إ", "ط", "ع", "م"], "akar": "ط ع م", "seakar": 48},
+        {
+          "id": "akar-2",
+          "kata": {"lokasi": "9:114:3", "teks": "ٱسْتِغْفَارُ"},
+          "huruf": ["ا", "س", "ت", "غ", "ف", "ا", "ر"],
+          "akar": "غ ف ر",
+          "seakar": 234
+        },
+        {
+          "id": "akar-3",
+          "kata": {"lokasi": "102:1:2", "teks": "ٱلتَّكَاثُرُ"},
+          "huruf": ["ا", "ل", "ت", "ك", "ا", "ث", "ر"],
+          "akar": "ك ث ر",
+          "seakar": 167
+        },
+        {
+          "id": "akar-4",
+          "kata": {"lokasi": "73:4:6", "teks": "تَرْتِيلًا"},
+          "huruf": ["ت", "ر", "ت", "ي", "ل", "ا"],
+          "akar": "ر ت ل",
+          "seakar": 4
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["nashr", "ithaam", "takatsur", "taqwim", "istighfar"],
+          "kata": ["taqwim", "istighfar", "nashr", "takatsur", "ithaam"],
+          "ingat": {
+            "nashr": "Ada di surah yang dinamai dengannya.",
+            "ithaam": "Akarnya ط ع م, seakar dengan makanan.",
+            "takatsur": "Seakar dengan kata banyak.",
+            "taqwim": "Ada di at-Tin ayat 4.",
+            "istighfar": "Kata Indonesianya istigfar."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "110:1:1-4", "kata": ["إِذَا", "جَآءَ", "نَصْرُ", "ٱللَّهِ"]},
+        {"lokasi": "95:4", "kata": ["لَقَدْ", "خَلَقْنَا", "ٱلْإِنسَـٰنَ", "فِىٓ", "أَحْسَنِ", "تَقْوِيمٍ"]},
+        {"lokasi": "102:1", "kata": ["أَلْهَىٰكُمُ", "ٱلتَّكَاثُرُ"]},
+        {"lokasi": "90:14", "kata": ["أَوْ", "إِطْعَـٰمٌ", "فِى", "يَوْمٍ", "ذِى", "مَسْغَبَةٍ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "110:1:3",
+          "pilihan": ["fath", "nashr", "ithaam", "istighfar"],
+          "jawab": 1,
+          "alasan": "Mashdar dari menolong."
+        },
+        {"id": "ayat-2", "nyala": "95:4:6", "pilihan": ["amal", "ilm", "nashr", "taqwim"], "jawab": 3, "alasan": "Polanya تَفْعِيل."},
+        {
+          "id": "ayat-3",
+          "nyala": "102:1:2",
+          "pilihan": ["takatsur", "istighfar", "khawf", "fitnah"],
+          "jawab": 0,
+          "alasan": "Ta' dan alifnya tambahan. Polanya تَفَاعُل."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "90:14:2",
+          "pilihan": ["taqwim", "takatsur", "ithaam", "nashr"],
+          "jawab": 2,
+          "alasan": "Polanya إِفْعَال."
+        }
+      ]
+    }
+  ]
+}

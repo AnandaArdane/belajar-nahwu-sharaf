@@ -23,7 +23,7 @@ import 'ketuk_teori.dart';
 import 'materi_uji.dart';
 import 'muat_huruf.dart';
 
-/// Memainkan setiap sesi di Tahap 1 sampai 7, dari halaman awal sampai selesai,
+/// Memainkan setiap sesi di Tahap 1 sampai 8, dari halaman awal sampai selesai,
 /// lalu penutup setiap tahap, langsung dari berkasnya. Berkas baru ikut
 /// dimainkan tanpa mengubah tes ini. Sesi 2.2 dan 2.3 dimainkan di
 /// `sesi_test.dart`.
@@ -42,7 +42,7 @@ void main() {
   };
   final sesiSemua = [
     for (final Json t in bacaJson('data/materi/jalur.json')['tahap'])
-      if (t['nomor'] <= 7)
+      if (t['nomor'] <= 8)
         for (final Json s in t['sesi'])
           if (List<String>.from(s['pelajaran']) case final id
               when !id.contains('2.2') && id.every(berkas.containsKey))

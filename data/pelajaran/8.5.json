@@ -1,0 +1,439 @@
+{
+  "format": 1,
+  "id": "8.5",
+  "judul": "Wazan فَعَّلَ",
+  "gambaran": "Huruf tengah wazan ini dobel. Mengetahui menjadi mengajarkan, cukup dengan satu tasydid di tengah.",
+  "poin": ["Tasydid di huruf tengah", "Tiga arti yang sering", "Bedanya dengan tasydid lain"],
+  "warna": "fiil",
+  "kata": {"lokasi": "55:2:1", "teks": "عَلَّمَ", "bagian": ["عَ", "لَّ", "مَ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Wazan فَعَّلَ",
+          "kata": {"lokasi": "55:2:1", "teks": "عَلَّمَ", "bagian": ["عَ", "لَّ", "مَ"], "tandai": [1]},
+          "arti": "Huruf tengah akarnya ditasydid.",
+          "isi": "Artinya mengajarkan. Asalnya mengetahui, lalu menjadi membuat orang lain tahu."
+        }
+      ],
+      "catatan": "Karena {tasydid|tasydid} di tengah mengubah arti. Mengetahui dan mengajarkan cuma berbeda satu tasydid."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Ciri setiap bentuknya",
+          "baris": [
+            {
+              "teks": "Madhi: tasydid di tengah",
+              "ket": "Mengajarkan",
+              "kata": {"lokasi": "55:2:1", "teks": "عَلَّمَ", "bagian": ["عَ", "لَّ", "مَ"], "tandai": [1]}
+            },
+            {
+              "teks": "Mudhari': yu- dan tasydid",
+              "ket": "Mendustakan",
+              "kata": {"lokasi": "107:1:3", "teks": "يُكَذِّبُ", "bagian": ["يُ", "كَ", "ذِّ", "بُ"], "tandai": [0, 2]}
+            },
+            {
+              "teks": "Amr: tasydidnya tetap",
+              "ket": "Sucikanlah",
+              "kata": {"lokasi": "87:1:1", "teks": "سَبِّحِ", "bagian": ["سَ", "بِّ", "حِ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "{tasydid|tasydid} di akhir itu soal lain. وَتَبَّ ditasydid karena dua huruf akarnya kembar: ت ب ب."
+    },
+    "dalam": {
+      "judul": "Apa saja artinya?",
+      "isi": "Ini tiga yang sering.",
+      "baris": [
+        {
+          "teks": "Membuat terjadi",
+          "ket": "Mengetahui, lalu mengajarkan",
+          "kata": {"lokasi": "55:2:1", "teks": "عَلَّمَ", "bagian": ["عَ", "لَّ", "مَ"], "tandai": [1]}
+        },
+        {
+          "teks": "Banyak atau berulang",
+          "ket": "Dan menutup. Pintunya banyak",
+          "kata": {"lokasi": "12:23:8", "teks": "وَغَلَّقَتِ", "bagian": ["وَغَ", "لَّ", "قَتِ"], "tandai": [1]}
+        },
+        {
+          "teks": "Menganggap",
+          "ket": "Menganggap dusta: mendustakan",
+          "kata": {"lokasi": "75:32:2", "teks": "كَذَّبَ", "bagian": ["كَ", "ذَّ", "بَ"], "tandai": [1]}
+        }
+      ],
+      "rujukan": "Syadza al-'Arf, bab makna wazan. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Di bahasa Indonesia, “tahu” bisa menjadi “memberi tahu”. Orangnya jadi dua: yang memberi tahu, dan yang diberi tahu. {wazan|Wazan} ini melakukan hal serupa, cukup dengan menekan huruf tengahnya."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa yang tetap, dan apa yang berganti?",
+        "isi": [
+          "Ciri {wazan|wazan} ini adalah huruf tengah yang didobelkan. Ciri itu terbawa ke hampir semua bentuknya, jadi mudah dikenali.",
+          "Yang berganti adalah awalannya dan bunyi sesudah huruf yang didobelkan. Awalannya sama dengan pelajaran 8.4: yu- untuk {mudhari|mudhari'} dan mu- untuk orangnya.",
+          "Mashdarnya berbeda. Tasydidnya hilang, lalu kata itu mendapat ta- di depan dan ii panjang sebelum huruf terakhir. Polanya taf'iil, seperti “tafsir” dan “takbir”."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Semua bentuknya",
+        "isi": "Semuanya dari akar ع ل م, artinya mengetahui. Cari tasydidnya, lalu lihat bunyi sesudahnya.",
+        "grup": [
+          {
+            "baris": [
+              {"nama": "Madhi", "arti": "dia telah mengajarkan", "kata": {"bentuk": "عَلَّمَ"}, "baca": "'allama"},
+              {"nama": "Mudhari'", "arti": "dia sedang/akan mengajarkan", "kata": {"bentuk": "يُعَلِّمُ"}, "baca": "yu'allimu"},
+              {"nama": "Amr", "arti": "ajarkanlah", "kata": {"bentuk": "عَلِّمْ"}, "baca": "'allim"},
+              {"nama": "Nama perbuatannya", "arti": "pengajaran", "kata": {"bentuk": "تَعْلِيم"}, "baca": "ta'liim"},
+              {"nama": "Pelaku", "arti": "pengajar, guru", "kata": {"bentuk": "مُعَلِّم"}, "baca": "mu'allim"},
+              {"nama": "Yang dikenai", "arti": "yang diajari", "kata": {"bentuk": "مُعَلَّم"}, "baca": "mu'allam"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Mengubah mengetahui menjadi mengajarkan",
+        "isi": "Yang berubah cuma huruf tengah.",
+        "baris": [
+          {
+            "teks": "Mulai dari akarnya",
+            "ket": "'Alima, artinya mengetahui",
+            "kata": [{"lokasi": "2:60:15", "teks": "عَلِمَ"}]
+          },
+          {
+            "teks": "Dobelkan huruf tengah",
+            "ket": "Lam menjadi dua, ditulis dengan tasydid",
+            "kata": [{"bentuk": "لَّ"}]
+          },
+          {
+            "teks": "Baca semuanya dengan a",
+            "ket": "'Allama, artinya mengajarkan",
+            "kata": [{"bentuk": "عَلَّمَ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: ar-Rahman ayat 2",
+        "isi": "Cuma dua kata. Cari huruf yang dobel.",
+        "ayat": {"lokasi": "55:2", "teks": "عَلَّمَ ٱلْقُرْءَانَ"},
+        "baris": [
+          {
+            "arti": "Dia telah mengajarkan. Lamnya dobel",
+            "baca": "'allama",
+            "kata": {"lokasi": "55:2:1", "teks": "عَلَّمَ", "bagian": ["عَ", "لَّ", "مَ"], "tandai": [1]}
+          },
+          {"arti": "al-Quran, yang diajarkan", "baca": "al-qur-aana", "kata": {"lokasi": "55:2:2", "teks": "ٱلْقُرْءَانَ"}}
+        ],
+        "penutup": "Pelakunya Dia, dan sudah tersimpan di dalam kata pertama."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Semua {tasydid|tasydid} adalah tanda {wazan|wazan} ini",
+            "benar": "Lihat hurufnya. Kalau yang ditasydid huruf tengah akar, benar. Di ٱلنَّاسِ, tasydidnya muncul karena ال bertemu nun."
+          },
+          {
+            "salah": "Mu'allim dan mu'allam sama saja",
+            "benar": "Berbeda. Bunyi i sebelum akhir berarti pelaku, dan bunyi a berarti yang dikenai."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari tasydid di tengah",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu fi'il yang berwazan فَعَّلَ, madhi atau mudhari'.",
+          "ajak": "Lihat tempat tasydidnya.",
+          "ubin": [
+            {"kata": {"lokasi": "55:2:1", "teks": "عَلَّمَ"}, "teks": "mengajarkan"},
+            {"kata": {"lokasi": "111:1:5", "teks": "وَتَبَّ"}, "teks": "dan binasa"},
+            {"kata": {"lokasi": "12:23:8", "teks": "وَغَلَّقَتِ"}, "teks": "dan menutup"},
+            {"kata": {"lokasi": "108:1:2", "teks": "أَعْطَيْنَـٰكَ"}, "teks": "Kami memberimu"},
+            {"kata": {"lokasi": "107:1:3", "teks": "يُكَذِّبُ"}, "teks": "mendustakan"},
+            {"kata": {"lokasi": "99:2:1", "teks": "وَأَخْرَجَتِ"}, "teks": "mengeluarkan"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari tasydid di huruf tengah akarnya.",
+          "nama": "Wazan فَعَّلَ",
+          "isi": "Benar. Yang ditasydid adalah huruf tengah akarnya."
+        },
+        {
+          "minta": "عَلِمَ artinya mengetahui. Apa arti عَلَّمَ?",
+          "ajak": "Pikirkan arti tasydidnya.",
+          "ubin": [
+            {"teks": "diketahui"},
+            {"teks": "mengajarkan"},
+            {"teks": "saling mengetahui"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Ingat: membuat orang lain mengetahui.",
+          "nama": "Mengajarkan",
+          "kata": {"lokasi": "55:2:1", "teks": "عَلَّمَ"},
+          "isi": "Benar. Membuat orang lain mengetahui berarti mengajarkan."
+        },
+        {
+          "minta": "Kadzdzaba, mendustakan. Mana mudhari'nya, yukadzdzibu?",
+          "ajak": "Bacaannya yukadzdzibu.",
+          "ubin": [
+            {"kata": {"bentuk": "كَذَّبَ"}},
+            {"kata": {"bentuk": "يُكَذِّبُ"}},
+            {"kata": {"bentuk": "كَذِّبْ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Cari yang awalnya yu-.",
+          "nama": "Mudhari'",
+          "kata": {"bentuk": "يُكَذِّبُ"},
+          "isi": "Benar. Awalnya yu-, dan dzal tetap ditasydid."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Huruf tengahnya dobel",
+      "isi": "Akar ع ل م artinya mengetahui. Setelah huruf tengahnya dobel, artinya menjadi mengajarkan, yaitu membuat orang lain tahu.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "mengetahui", "kata": {"lokasi": "2:60:15", "teks": "عَلِمَ", "bagian": ["عَ", "لِ", "مَ"], "tandai": [1]}},
+          {"label": "mengajarkan", "kata": {"lokasi": "55:2:1", "teks": "عَلَّمَ", "bagian": ["عَ", "لَّ", "مَ"], "tandai": [1]}}
+        ]
+      }
+    },
+    {
+      "judul": "Tasydidnya ikut terus",
+      "isi": "{mudhari|Mudhari}'nya diawali yu-, dan tasydidnya tetap ada. Di {amr|amr} juga begitu.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "mendustakan", "kata": {"lokasi": "75:32:2", "teks": "كَذَّبَ", "bagian": ["كَ", "ذَّ", "بَ"], "tandai": [1]}},
+          {
+            "label": "mudhari'nya",
+            "kata": {"lokasi": "107:1:3", "teks": "يُكَذِّبُ", "bagian": ["يُ", "كَ", "ذِّ", "بُ"], "tandai": [0, 2]}
+          },
+          {"label": "sucikanlah", "kata": {"lokasi": "87:1:1", "teks": "سَبِّحِ", "bagian": ["سَ", "بِّ", "حِ"], "tandai": [1]}}
+        ]
+      }
+    },
+    {
+      "judul": "Lihat tempat tasydidnya",
+      "isi": "{tasydid|Tasydid} di akhir bukan tanda {wazan|wazan} ini. Pada “binasa”, dua huruf akarnya memang kembar: ت ب ب.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "dan menutup",
+            "kata": {"lokasi": "12:23:8", "teks": "وَغَلَّقَتِ", "bagian": ["وَغَ", "لَّ", "قَتِ"], "tandai": [1], "dari": ["ghallaqa"]}
+          },
+          {"label": "binasa, bukan wazan ini", "kata": {"lokasi": "111:1:5", "teks": "وَتَبَّ", "bagian": ["وَتَ", "بَّ"], "tandai": [1]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana wazan فَعَّلَ?",
+    "syarat": "fiil=wazan2",
+    "benar": "Wazan {kunci} فَعَّلَ.",
+    "salah": "Wazan {pilihan} bukan فَعَّلَ.",
+    "lulus": "Kamu bisa mengenali tasydid di tengah. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "111:1:5", "teks": "وَتَبَّ", "alasan": "Dua huruf akarnya kembar."},
+          {"lokasi": "57:1:1", "teks": "سَبَّحَ"},
+          {"lokasi": "7:27:7", "teks": "أَخْرَجَ", "alasan": "Tambahannya hamzah di depan."},
+          {"lokasi": "96:2:1", "teks": "خَلَقَ", "alasan": "Tidak ada tambahannya."}
+        ],
+        "jawab": 1,
+        "alasan": "Huruf tengahnya ب, dobel."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "2:22:9", "teks": "مِنَ", "alasan": "Tambahannya hamzah di depan."},
+          {"lokasi": "17:105:4", "teks": "نَزَلَ", "alasan": "Tidak ada tambahannya."},
+          {"lokasi": "104:2:2", "teks": "جَمَعَ", "alasan": "Tidak ada tambahannya."},
+          {"lokasi": "2:176:4", "teks": "نَزَّلَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya menurunkan."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "83:11:2", "teks": "يُكَذِّبُونَ"},
+          {"lokasi": "2:3:8", "teks": "يُنفِقُونَ", "alasan": "Tidak ada huruf yang dobel."},
+          {"lokasi": "4:124:12", "teks": "يَدْخُلُونَ", "alasan": "Tidak ada huruf yang dobel."},
+          {"lokasi": "2:57:18", "teks": "يَظْلِمُونَ", "alasan": "Tidak ada huruf yang dobel."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya mereka mendustakan."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "3:181:2", "teks": "سَمِعَ", "alasan": "Tidak ada tambahannya."},
+          {"lokasi": "2:8:2", "teks": "ٱلنَّاسِ", "alasan": "Ini isim. Nun dobel karena bertemu ال."},
+          {"lokasi": "16:14:3", "teks": "سَخَّرَ"},
+          {"lokasi": "9:33:3", "teks": "أَرْسَلَ", "alasan": "Tambahannya hamzah di depan."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya menundukkan."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ", "alasan": "Tambahannya alif dan nun."},
+          {"lokasi": "2:173:2", "teks": "حَرَّمَ"},
+          {"lokasi": "96:7:3", "teks": "ٱسْتَغْنَىٰٓ", "alasan": "Tambahannya alif, sin, dan ta'."},
+          {"lokasi": "3:37:11", "teks": "دَخَلَ", "alasan": "Tidak ada tambahannya."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya mengharamkan."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Tasydid di huruf tengah",
+    "baris": [
+      {"kata": {"lokasi": "55:2:1", "teks": "عَلَّمَ", "bagian": ["عَ", "لَّ", "مَ"], "tandai": [1]}, "teks": "Madhi: mengajarkan"},
+      {
+        "kata": {"lokasi": "107:1:3", "teks": "يُكَذِّبُ", "bagian": ["يُ", "كَ", "ذِّ", "بُ"], "tandai": [0, 2]},
+        "teks": "Mudhari', diawali yu-: mendustakan"
+      },
+      {"kata": {"lokasi": "87:1:1", "teks": "سَبِّحِ", "bagian": ["سَ", "بِّ", "حِ"], "tandai": [1]}, "teks": "Amr: sucikanlah"}
+    ],
+    "isi": "{wazan|Wazan} فَعَّلَ sering berarti membuat terjadi, melakukan berulang, atau menganggap. Cirinya huruf tengah akar yang dobel.",
+    "selain": {
+      "kata": {"lokasi": "111:1:5", "teks": "وَتَبَّ", "bagian": ["وَتَ", "بَّ"], "tandai": [1]},
+      "teks": "Tasydid di akhir: huruf akarnya kembar."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua wazan فَعَّلَ",
+      "syarat": ["fiil=wazan2"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "96:5", "kata": ["عَلَّمَ", "ٱلْإِنسَـٰنَ", "مَا", "لَمْ", "يَعْلَمْ"]}],
+          "petunjuk": "Ketuk yang berwazan فَعَّلَ. Ada satu.",
+          "jawab": ["96:5:1"],
+          "umpan": {
+            "96:5:1": "Benar, artinya mengajarkan.",
+            "96:5:2": "Kata ini berarti manusia. Itu isim, karena diawali ال.",
+            "96:5:3": "Kata ini berarti apa yang.",
+            "96:5:4": "Kata ini berarti tidak. Itu huruf.",
+            "96:5:5": "Kata ini berarti mengetahui. Huruf tengahnya tidak dobel."
+          },
+          "alasan": "Dua katanya dari akar yang sama. Yang dobel berarti mengajarkan.",
+          "arti": {"ayat": "96:5", "teks": "Dia mengajarkan kepada manusia apa yang tidak diketahuinya."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "87:1", "kata": ["سَبِّحِ", "ٱسْمَ", "رَبِّكَ", "ٱلْأَعْلَى"]}],
+          "petunjuk": "Ketuk yang berwazan فَعَّلَ. Ada satu.",
+          "jawab": ["87:1:1"],
+          "umpan": {
+            "87:1:1": "Benar, artinya sucikanlah.",
+            "87:1:2": "Kata ini berarti nama, jadi isim.",
+            "87:1:3": "Kata ini berarti Tuhanmu, jadi isim.",
+            "87:1:4": "Kata ini berarti Yang Mahatinggi. Itu isim, karena diawali ال."
+          },
+          "alasan": "Huruf tengahnya dobel, dan huruf terakhirnya asalnya mati.",
+          "arti": {"ayat": "87:1", "teks": "Sucikanlah nama Tuhan-mu Yang Maha Tingi,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "107:1", "kata": ["أَرَءَيْتَ", "ٱلَّذِى", "يُكَذِّبُ", "بِٱلدِّينِ"]}],
+          "petunjuk": "Ketuk yang berwazan فَعَّلَ. Ada satu.",
+          "jawab": ["107:1:3"],
+          "umpan": {
+            "107:1:1": "Kata ini berarti tahukah kamu. Huruf tengahnya tidak dobel.",
+            "107:1:2": "Kata ini berarti yang. Itu isim.",
+            "107:1:3": "Benar, artinya mendustakan.",
+            "107:1:4": "Kata ini berarti agama. Dobelnya karena ال bertemu dal."
+          },
+          "alasan": "Awalnya yu-, dan dzalnya dobel.",
+          "arti": {"ayat": "107:1", "teks": "Tahukah kamu (orang) yang mendustakan agama?"}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["sabbaha", "dzakkir", "ghallaqa", "nazzala", "sakhkhara"],
+          "kata": ["nazzala", "sabbaha", "sakhkhara", "ghallaqa", "dzakkir"],
+          "ingat": {
+            "sabbaha": "Seakar dengan tasbih.",
+            "dzakkir": "Akarnya ذ ك ر, ingat.",
+            "ghallaqa": "Ada di kisah Yusuf. Pintunya banyak.",
+            "nazzala": "Akarnya ن ز ل, turun.",
+            "sakhkhara": "Di an-Nahl ayat 14, tentang lautan."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "57:1:1-3", "kata": ["سَبَّحَ", "لِلَّهِ", "مَا"]},
+        {"lokasi": "2:176:2-5", "kata": ["بِأَنَّ", "ٱللَّهَ", "نَزَّلَ", "ٱلْكِتَـٰبَ"]},
+        {"lokasi": "51:55", "kata": ["وَذَكِّرْ", "فَإِنَّ", "ٱلذِّكْرَىٰ", "تَنفَعُ", "ٱلْمُؤْمِنِينَ"]},
+        {"lokasi": "12:23:8-9", "kata": ["وَغَلَّقَتِ", "ٱلْأَبْوَٰبَ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "57:1:1",
+          "pilihan": ["khalaqa", "sabbaha", "nazzala", "qala"],
+          "jawab": 1,
+          "alasan": "Huruf tengahnya ب, dobel."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "2:176:4",
+          "pilihan": ["nazzala", "sakhkhara", "allama", "dzakkir"],
+          "jawab": 0,
+          "alasan": "Turun menjadi menurunkan."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "51:55:1",
+          "pilihan": ["sabbaha", "allama", "ghallaqa", "dzakkir"],
+          "jawab": 3,
+          "alasan": "Membuat orang ingat berarti memberi peringatan."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "12:23:8",
+          "pilihan": ["sakhkhara", "akhraja", "ghallaqa", "dakhala"],
+          "jawab": 2,
+          "alasan": "Huruf lamnya dobel, karena pintunya banyak."
+        }
+      ]
+    }
+  ]
+}

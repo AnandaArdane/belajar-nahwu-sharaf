@@ -121,6 +121,27 @@
         {"judul": "Syarat dan jawabnya", "pelajaran": ["7.4"]},
         {"judul": "Nun taukid", "pelajaran": ["7.5"]}
       ]
+    },
+    {
+      "nomor": 8,
+      "nama": "Wazan dan turunannya",
+      "isi": "Menebak arti dari akar dan wazannya",
+      "sesi": [
+        {"judul": "Wazan, timbangan kata", "pelajaran": ["8.1"]},
+        {"judul": "Enam bab tsulatsi mujarrad", "pelajaran": ["8.2"]},
+        {"judul": "Fi'il mazid dan ruba'i", "pelajaran": ["8.3"]},
+        {"judul": "Wazan أَفْعَلَ", "pelajaran": ["8.4"]},
+        {"judul": "Wazan فَعَّلَ", "pelajaran": ["8.5"]},
+        {"judul": "Wazan فَاعَلَ dan تَفَاعَلَ", "pelajaran": ["8.6"]},
+        {"judul": "Wazan تَفَعَّلَ", "pelajaran": ["8.7"]},
+        {"judul": "Wazan اِنْفَعَلَ dan اِفْتَعَلَ", "pelajaran": ["8.8"]},
+        {"judul": "Wazan اِسْتَفْعَلَ dan اِفْعَلَّ", "pelajaran": ["8.9"]},
+        {"judul": "Mashdar", "pelajaran": ["8.10"]},
+        {"judul": "Isim fa'il dan isim maf'ul", "pelajaran": ["8.11"]},
+        {"judul": "Sifat dan mubalaghah", "pelajaran": ["8.12"]},
+        {"judul": "Isim tafdhil", "pelajaran": ["8.13"]},
+        {"judul": "Isim makan, zaman, dan alat", "pelajaran": ["8.14"]}
+      ]
     }
   ]
 }

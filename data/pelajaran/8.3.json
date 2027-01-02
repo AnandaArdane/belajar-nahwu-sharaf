@@ -1,0 +1,482 @@
+{
+  "format": 1,
+  "id": "8.3",
+  "judul": "Fi'il mazid dan ruba'i",
+  "gambaran": "Akar tiga huruf bisa diberi huruf tambahan, dan artinya ikut berubah. Ada juga fi'il yang akarnya memang empat huruf.",
+  "poin": ["Mengenali huruf tambahan", "Tambahan yang mengubah arti", "Akar yang memang empat huruf"],
+  "warna": "fiil",
+  "kata": {"lokasi": "99:2:1", "teks": "وَأَخْرَجَتِ", "bagian": ["وَ", "أَ", "خْرَجَتِ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Mazid",
+          "kata": {"lokasi": "99:2:1", "teks": "وَأَخْرَجَتِ", "bagian": ["وَ", "أَ", "خْرَجَتِ"], "tandai": [1]},
+          "arti": "Fi'il yang diberi huruf tambahan.",
+          "isi": "Yang berwarna adalah tambahannya. Keluar menjadi mengeluarkan."
+        },
+        {
+          "nama": "Ruba'i",
+          "kata": {"lokasi": "114:5:2", "teks": "يُوَسْوِسُ", "bagian": ["يُ", "وَسْوِسُ"], "tandai": [1]},
+          "arti": "Fi'il yang akarnya memang empat huruf.",
+          "isi": "Artinya membisikkan. Akarnya و س و س."
+        }
+      ],
+      "catatan": "Karena satu akar bisa menjadi banyak kata. Kalau tahu mana yang tambahan, kamu bisa kembali ke arti dasarnya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Tambahannya bisa",
+          "baris": [
+            {
+              "teks": "Satu huruf",
+              "ket": "Dan mengeluarkan, dari keluar",
+              "kata": {"lokasi": "99:2:1", "teks": "وَأَخْرَجَتِ", "bagian": ["وَ", "أَ", "خْرَجَتِ"], "tandai": [1]}
+            },
+            {
+              "teks": "Dua huruf",
+              "ket": "Terbelah. Alif dan nun tambahan",
+              "kata": {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ", "bagian": ["ٱن", "فَطَرَتْ"], "tandai": [0]}
+            },
+            {
+              "teks": "Tiga huruf",
+              "ket": "Mohonlah ampun. Alif, sin, dan ta'",
+              "kata": {"lokasi": "110:3:4", "teks": "وَٱسْتَغْفِرْهُ", "bagian": ["وَ", "ٱسْتَ", "غْفِرْهُ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "arti {wazan|wazan} cuma kecenderungan, bukan rumus pasti. Selalu cocokkan dengan arti ayatnya."
+    },
+    "dalam": {
+      "judul": "Wazan yang akan dipelajari",
+      "isi": "Semuanya dari akar tiga huruf, kecuali yang terakhir.",
+      "baris": [
+        {
+          "teks": "Hamzah di depan",
+          "ket": "Wazan أَفْعَلَ, di 8.4",
+          "kata": {"lokasi": "7:27:7", "teks": "أَخْرَجَ", "bagian": ["أَ", "خْرَجَ"], "tandai": [0]}
+        },
+        {
+          "teks": "Tasydid di tengah",
+          "ket": "Wazan فَعَّلَ, di 8.5",
+          "kata": {"lokasi": "55:2:1", "teks": "عَلَّمَ", "bagian": ["عَ", "لَّ", "مَ"], "tandai": [1]}
+        },
+        {
+          "teks": "Ta' dan alif",
+          "ket": "Wazan تَفَاعَلَ, di 8.6",
+          "kata": {"lokasi": "78:1:2", "teks": "يَتَسَآءَلُونَ", "bagian": ["يَ", "تَ", "سَ", "آ", "ءَلُونَ"], "tandai": [1, 3]}
+        },
+        {
+          "teks": "Diawali alif, lebih panjang",
+          "ket": "Di 8.8 dan 8.9",
+          "kata": {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ", "bagian": ["ٱن", "فَطَرَتْ"], "tandai": [0]}
+        },
+        {"teks": "Akarnya empat huruf", "ket": "Diguncangkan. Wazannya فَعْلَلَ", "kata": {"lokasi": "99:1:2", "teks": "زُلْزِلَتِ"}}
+      ],
+      "rujukan": "Nuzhat ath-Tharf, syarah Bina' al-Af'al. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Bahasa Indonesia punya “keluar”, “mengeluarkan”, dan “dikeluarkan”. Kata dasarnya satu, lalu diberi awalan dan akhiran. Bahasa Arab juga menambah huruf ke akar.",
+          "Tambahannya bisa di depan, di tengah, atau berupa {tasydid|tasydid}."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa gunanya huruf tambahan?",
+        "isi": [
+          "Huruf tambahan mengubah arti, mirip awalan di bahasa kita. “Keluar” diberi me-kan, jadi “mengeluarkan”.",
+          "Di bahasa Arab, tambahannya bisa satu, dua, atau tiga huruf. Letaknya di depan, di tengah, atau berupa huruf yang didobelkan. Akarnya tetap bisa ditemukan di dalamnya."
+        ],
+        "baris": [
+          {
+            "teks": "Hamzah di depan",
+            "ket": "Sering berarti membuat jadi",
+            "kata": [{"bentuk": "أَ"}]
+          },
+          {
+            "teks": "Huruf tengah didobelkan",
+            "ket": "Sering berarti membuat jadi, atau berkali-kali",
+            "kata": [{"bentuk": "لَّ"}]
+          },
+          {
+            "teks": "In- di depan",
+            "ket": "Artinya menjadi, tanpa menyebut pelakunya",
+            "kata": [{"bentuk": "اِنْـ"}]
+          },
+          {
+            "teks": "Ista- di depan",
+            "ket": "Sering berarti meminta",
+            "kata": [{"bentuk": "اِسْتَـ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Dari akar ke mazid",
+        "isi": "Nama barisnya menyebut tambahannya. Cari akarnya di kata Arab, lalu sisanya adalah tambahan.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Hamzah di depan",
+                "arti": "keluar, jadi mengeluarkan",
+                "kata": {"lokasi": "7:27:7", "teks": "أَخْرَجَ"},
+                "baca": "akhraja"
+              },
+              {"nama": "Huruf tengah didobelkan", "arti": "mengetahui, jadi mengajarkan", "kata": {"bentuk": "عَلَّمَ"}, "baca": "'allama"},
+              {"nama": "Alif dan nun di depan", "arti": "memecahkan, jadi pecah", "kata": {"bentuk": "اِنْكَسَرَ"}, "baca": "inkasara"},
+              {
+                "nama": "Alif, sin, dan ta' di depan",
+                "arti": "mengampuni, jadi meminta ampun",
+                "kata": {"bentuk": "اِسْتَغْفَرَ"},
+                "baca": "istaghfara"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Mencari huruf tambahan",
+        "isi": "Contohnya وَٱسْتَغْفِرْهُ, artinya dan mohonlah ampun kepada-Nya.",
+        "baris": [
+          {
+            "teks": "Lepaskan yang menempel",
+            "ket": "Wawu di depan artinya dan. Di belakang, ـهُ artinya kepada-Nya",
+            "kata": [{"bentuk": "اِسْتَغْفِرْ"}]
+          },
+          {"teks": "Cari tiga huruf akarnya", "ket": "Maknanya ampun, jadi غ ف ر"},
+          {"teks": "Lihat sisanya", "ket": "Alif, sin, dan ta' tersisa. Itulah tambahannya"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: az-Zalzalah ayat 2",
+        "isi": "Akar خ ر ج artinya keluar. Di ayat ini ada tambahannya.",
+        "ayat": {"lokasi": "99:2:1-3", "teks": "وَأَخْرَجَتِ ٱلْأَرْضُ أَثْقَالَهَا"},
+        "baris": [
+          {
+            "arti": "dan mengeluarkan. Hamzahnya tambahan",
+            "baca": "wa-akhrajat",
+            "kata": {"lokasi": "99:2:1", "teks": "وَأَخْرَجَتِ", "bagian": ["وَ", "أَ", "خْرَجَتِ"], "tandai": [1]}
+          },
+          {"arti": "bumi, pelakunya", "baca": "al-ardhu", "kata": {"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ"}},
+          {"arti": "beban-beban beratnya, yang dikeluarkan", "baca": "atsqaalahaa", "kata": {"lokasi": "99:2:3", "teks": "أَثْقَالَهَا"}}
+        ],
+        "penutup": "Karena ada hamzah tambahan, bumi tidak keluar, tetapi mengeluarkan sesuatu."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Semua huruf di depan kata adalah tambahan {wazan|wazan}",
+            "benar": "Tidak. Di يُوَسْوِسُ, ya' cuma menunjukkan pelakunya dia. Di وَأَخْرَجَتِ, wawu artinya dan."
+          },
+          {
+            "salah": "{rubai|Ruba'i} berarti {fiil|fi'il} yang terlihat empat huruf",
+            "benar": "Yang dihitung huruf akarnya. أَخْرَجَ terlihat empat huruf, tetapi akarnya tiga, jadi ia {mazid|mazid}."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari tambahannya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu fi'il mazid.",
+          "ajak": "Cari huruf yang bukan akarnya.",
+          "ubin": [
+            {"kata": {"lokasi": "99:2:1", "teks": "وَأَخْرَجَتِ"}, "teks": "mengeluarkan"},
+            {"kata": {"lokasi": "96:2:1", "teks": "خَلَقَ"}, "teks": "menciptakan"},
+            {"kata": {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ"}, "teks": "terbelah"},
+            {"kata": {"lokasi": "28:21:1", "teks": "فَخَرَجَ"}, "teks": "maka dia keluar"},
+            {"kata": {"lokasi": "110:3:4", "teks": "وَٱسْتَغْفِرْهُ"}, "teks": "mohonlah ampun"},
+            {"kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}, "teks": "kami menyembah"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari kata yang hurufnya lebih dari tiga huruf akar.",
+          "nama": "Fi'il mazid",
+          "isi": "Benar. Ada huruf yang bukan bagian dari akarnya."
+        },
+        {
+          "minta": "Mana yang akarnya empat huruf?",
+          "ajak": "Ada bunyi yang diulang.",
+          "ubin": [
+            {"kata": {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ"}},
+            {"kata": {"lokasi": "114:5:2", "teks": "يُوَسْوِسُ"}},
+            {"kata": {"lokasi": "99:2:1", "teks": "وَأَخْرَجَتِ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Cari dua pasang huruf yang berulang.",
+          "nama": "Ruba'i",
+          "kata": {"lokasi": "114:5:2", "teks": "يُوَسْوِسُ"},
+          "isi": "Benar. Akarnya و س و س. Ya' di depan cuma huruf mudhara'ah."
+        },
+        {
+          "minta": "Dari كَسَرَ menjadi اِنْكَسَرَ. Huruf apa yang ditambahkan?",
+          "ajak": "Lihat huruf sebelum ك.",
+          "ubin": [
+            {"teks": "alif dan nun"},
+            {"teks": "nun dan kaf"},
+            {"teks": "sin dan ra'"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Huruf ك س ر masih utuh di belakang.",
+          "nama": "Alif dan nun",
+          "kata": {"bentuk": "اِنْكَسَرَ"},
+          "isi": "Benar. Akarnya ك س ر masih utuh di belakang."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Cari tambahannya",
+      "isi": "Akar خ ر ج artinya keluar. Setelah diberi hamzah di depan, artinya menjadi mengeluarkan.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "maka dia keluar", "kata": {"lokasi": "28:21:1", "teks": "فَخَرَجَ", "bagian": ["فَ", "خَرَجَ"], "tandai": [1]}},
+          {"label": "mengeluarkan", "kata": {"lokasi": "7:27:7", "teks": "أَخْرَجَ", "bagian": ["أَ", "خْرَجَ"], "tandai": [0]}}
+        ]
+      }
+    },
+    {
+      "judul": "Bisa satu, dua, atau tiga",
+      "isi": "Makin banyak tambahannya, makin panjang katanya. Akarnya tetap bisa ditemukan di dalamnya.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "mengajarkan, 1", "kata": {"lokasi": "55:2:1", "teks": "عَلَّمَ", "bagian": ["عَ", "لَّ", "مَ"], "tandai": [1]}},
+          {
+            "label": "terbelah, 2",
+            "kata": {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ", "bagian": ["ٱن", "فَطَرَتْ"], "tandai": [0], "dari": ["infathara"]}
+          },
+          {
+            "label": "mohonlah ampun, 3",
+            "kata": {"lokasi": "110:3:4", "teks": "وَٱسْتَغْفِرْهُ", "bagian": ["وَ", "ٱسْتَ", "غْفِرْهُ"], "tandai": [1]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Empat huruf yang asli",
+      "isi": "Ada {fiil|fi'il} yang akarnya memang empat huruf. Namanya {rubai|ruba'i}. Hurufnya sering berulang dua-dua.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "membisikkan", "kata": {"lokasi": "114:5:2", "teks": "يُوَسْوِسُ", "bagian": ["يُ", "وَسْوِسُ"], "tandai": [1]}},
+          {
+            "label": "diguncangkan",
+            "kata": {"lokasi": "99:1:2", "teks": "زُلْزِلَتِ", "bagian": ["زُلْزِلَ", "تِ"], "tandai": [0], "dari": ["zulzila"]}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana fi'il mazid?",
+    "syarat": "fiil=mazid",
+    "benar": "{kunci} fi'il mazid.",
+    "salah": "{pilihan} bukan mazid.",
+    "lulus": "Kamu bisa menemukan huruf tambahan. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "96:2:1", "teks": "خَلَقَ", "alasan": "Ketiga hurufnya akar."},
+          {"lokasi": "7:27:7", "teks": "أَخْرَجَ"},
+          {"lokasi": "3:37:11", "teks": "دَخَلَ", "alasan": "Ketiga hurufnya akar."},
+          {"lokasi": "110:1:3", "teks": "نَصْرُ", "alasan": "Artinya pertolongan, jadi isim."}
+        ],
+        "jawab": 1,
+        "alasan": "Hamzah di depannya tambahan."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "104:2:2", "teks": "جَمَعَ", "alasan": "Ketiga hurufnya akar."},
+          {"lokasi": "2:60:15", "teks": "عَلِمَ", "alasan": "Ketiga hurufnya akar."},
+          {"lokasi": "112:1:4", "teks": "أَحَدٌ", "alasan": "Ini isim, karena bertanwin."},
+          {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ"}
+        ],
+        "jawab": 3,
+        "alasan": "Alif dan nunnya tambahan."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "55:2:1", "teks": "عَلَّمَ"},
+          {"lokasi": "2:60:15", "teks": "عَلِمَ", "alasan": "Ketiga hurufnya akar."},
+          {"lokasi": "2:77:5", "teks": "يَعْلَمُ", "alasan": "Ya'-nya huruf mudhara'ah."},
+          {"lokasi": "2:102:9", "teks": "كَفَرَ", "alasan": "Ketiga hurufnya akar."}
+        ],
+        "jawab": 0,
+        "alasan": "Huruf lamnya dobel."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "109:2:2", "teks": "أَعْبُدُ", "alasan": "Hamzahnya berarti aku, bukan tambahan."},
+          {"lokasi": "2:81:3", "teks": "كَسَبَ", "alasan": "Ketiga hurufnya akar."},
+          {"lokasi": "110:3:4", "teks": "وَٱسْتَغْفِرْهُ"},
+          {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "alasan": "Nunnya berarti kami."}
+        ],
+        "jawab": 2,
+        "alasan": "Alif, sin, dan ta'-nya tambahan."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "102:3:3", "teks": "تَعْلَمُونَ", "alasan": "Ta'-nya berarti kalian."},
+          {"lokasi": "78:1:2", "teks": "يَتَسَآءَلُونَ"},
+          {"lokasi": "2:79:3", "teks": "يَكْتُبُونَ", "alasan": "Ya'-nya huruf mudhara'ah."},
+          {"lokasi": "106:3:4", "teks": "ٱلْبَيْتِ", "alasan": "Ini isim, karena diawali ال."}
+        ],
+        "jawab": 1,
+        "alasan": "Ta' dan alifnya tambahan."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Huruf tambahan di fi'il",
+    "baris": [
+      {"kata": {"lokasi": "7:27:7", "teks": "أَخْرَجَ", "bagian": ["أَ", "خْرَجَ"], "tandai": [0]}, "teks": "Satu tambahan: mengeluarkan"},
+      {
+        "kata": {"lokasi": "82:1:3", "teks": "ٱنفَطَرَتْ", "bagian": ["ٱن", "فَطَرَتْ"], "tandai": [0], "dari": ["infathara"]},
+        "teks": "Dua tambahan: terbelah"
+      },
+      {
+        "kata": {"lokasi": "110:3:4", "teks": "وَٱسْتَغْفِرْهُ", "bagian": ["وَ", "ٱسْتَ", "غْفِرْهُ"], "tandai": [1]},
+        "teks": "Tiga tambahan: mohonlah ampun"
+      },
+      {
+        "kata": {"lokasi": "114:5:2", "teks": "يُوَسْوِسُ", "bagian": ["يُ", "وَسْوِسُ"], "tandai": [1]},
+        "teks": "Ruba'i, empat huruf akar: membisikkan"
+      }
+    ],
+    "isi": "Lepaskan dulu kata yang menempel, lalu cari huruf akarnya. Sisanya adalah tambahan, dan tambahan itu sering mengubah arti."
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua fi'il mazid",
+      "syarat": ["fiil=mazid"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "82:1", "kata": ["إِذَا", "ٱلسَّمَآءُ", "ٱنفَطَرَتْ"]}],
+          "petunjuk": "Ketuk fi'il mazidnya. Ada satu.",
+          "jawab": ["82:1:3"],
+          "umpan": {
+            "82:1:1": "Kata ini berarti apabila. Itu bukan perbuatan.",
+            "82:1:2": "Kata ini berarti langit. Itu isim, karena diawali ال.",
+            "82:1:3": "Benar, artinya terbelah."
+          },
+          "alasan": "Alif dan nun di depannya tambahan. Akarnya ف ط ر.",
+          "arti": {"ayat": "82:1", "teks": "Apabila langit terbelah,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "110:3:1-4", "kata": ["فَسَبِّحْ", "بِحَمْدِ", "رَبِّكَ", "وَٱسْتَغْفِرْهُ ۚ"]}],
+          "petunjuk": "Ketuk fi'il mazidnya. Ada dua.",
+          "jawab": ["110:3:1", "110:3:4"],
+          "umpan": {
+            "110:3:1": "Benar, artinya maka bertasbihlah. Huruf tengahnya dobel. Cari lagi.",
+            "110:3:2": "Kata ini berarti dengan memuji. Itu isim yang ditempeli بِ.",
+            "110:3:3": "Kata ini berarti Tuhanmu, jadi isim.",
+            "110:3:4": "Benar, artinya dan mohonlah ampun. Cari lagi."
+          },
+          "alasan": "Yang pertama mendapat satu tambahan, yang kedua mendapat tiga.",
+          "arti": {
+            "ayat": "110:3",
+            "teks": "maka bertasbihlah dengan memuji Tuhan-mu dan mohonlah ampun kepada-Nya. Sesungguhnya Dia adalah Maha Penerima tobat."
+          }
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "96:5", "kata": ["عَلَّمَ", "ٱلْإِنسَـٰنَ", "مَا", "لَمْ", "يَعْلَمْ"]}],
+          "petunjuk": "Ketuk fi'il mazidnya. Ada satu.",
+          "jawab": ["96:5:1"],
+          "umpan": {
+            "96:5:1": "Benar, artinya mengajarkan.",
+            "96:5:2": "Kata ini berarti manusia. Itu isim, karena diawali ال.",
+            "96:5:3": "Kata ini berarti apa yang.",
+            "96:5:4": "Kata ini berarti tidak. Itu huruf.",
+            "96:5:5": "Kata ini berarti mengetahui. Ya'-nya huruf mudhara'ah, bukan tambahan."
+          },
+          "alasan": "Dua katanya seakar. Yang ada tambahannya berarti mengajarkan.",
+          "arti": {"ayat": "96:5", "teks": "Dia mengajarkan kepada manusia apa yang tidak diketahuinya."}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["akhraja", "waswasa", "istaghfara", "zulzila", "infathara"],
+          "kata": ["zulzila", "akhraja", "infathara", "waswasa", "istaghfara"],
+          "ingat": {
+            "akhraja": "Hamzah di depannya tambahan.",
+            "waswasa": "Ada di surah an-Nas. Akarnya empat huruf.",
+            "istaghfara": "Alif, sin, dan ta'-nya tambahan.",
+            "zulzila": "Ada di ayat pertama az-Zalzalah.",
+            "infathara": "Ada di ayat pertama al-Infithar."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "99:2", "kata": ["وَأَخْرَجَتِ", "ٱلْأَرْضُ", "أَثْقَالَهَا"]},
+        {"lokasi": "82:1", "kata": ["إِذَا", "ٱلسَّمَآءُ", "ٱنفَطَرَتْ"]},
+        {"lokasi": "114:5", "kata": ["ٱلَّذِى", "يُوَسْوِسُ", "فِى", "صُدُورِ", "ٱلنَّاسِ"]},
+        {"lokasi": "99:1", "kata": ["إِذَا", "زُلْزِلَتِ", "ٱلْأَرْضُ", "زِلْزَالَهَا"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "99:2:1",
+          "pilihan": ["akhraja", "dakhala", "zulzila", "khalaqa"],
+          "jawab": 0,
+          "alasan": "Hamzahnya membuat “keluar” menjadi “mengeluarkan”."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "82:1:3",
+          "pilihan": ["tabbat", "waswasa", "infathara", "akhraja"],
+          "jawab": 2,
+          "alasan": "Alif dan nunnya tambahan."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "114:5:2",
+          "pilihan": ["yaqulu", "waswasa", "yalamu", "istaghfara"],
+          "jawab": 1,
+          "alasan": "Akarnya empat huruf: و س و س."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "99:1:2",
+          "pilihan": ["infathara", "akhraja", "tsaqulat", "zulzila"],
+          "jawab": 3,
+          "alasan": "Akarnya empat huruf: ز ل ز ل."
+        }
+      ]
+    }
+  ]
+}

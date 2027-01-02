@@ -1,0 +1,471 @@
+{
+  "format": 1,
+  "id": "8.14",
+  "judul": "Isim makan, zaman, dan alat",
+  "pendek": "Isim makan, zaman, alat",
+  "gambaran": "Masjid artinya tempat sujud. Awalan ma- untuk tempat atau waktu sebuah perbuatan, dan mi- untuk alatnya.",
+  "poin": ["Ma- untuk tempat dan waktu", "Mi- untuk alat", "Kapan a, kapan i"],
+  "warna": "isim",
+  "kata": {"lokasi": "2:60:18", "teks": "مَّشْرَبَهُمْ", "bagian": ["مَّ", "شْرَبَهُمْ"], "tandai": [0]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Makan dan zaman",
+          "kata": {"lokasi": "2:60:18", "teks": "مَّشْرَبَهُمْ", "bagian": ["مَّ", "شْرَبَهُمْ"], "tandai": [0]},
+          "arti": "Isim untuk tempat, atau waktu, sebuah perbuatan.",
+          "isi": "Artinya tempat minum mereka. Dari minum."
+        },
+        {
+          "nama": "Isim alat",
+          "kata": {"lokasi": "55:7:4", "teks": "ٱلْمِيزَانَ", "bagian": ["ٱلْ", "مِ", "يزَانَ"], "tandai": [1]},
+          "arti": "Isim untuk alat.",
+          "isi": "Artinya timbangan. Dari menimbang."
+        }
+      ],
+      "catatan": "Karena mi- dan ma- di depan langsung memberi petunjuk: alat, atau tempat dan waktu."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Tempat atau waktu: diawali ma-",
+          "baris": [
+            {
+              "teks": "مَفْعَل",
+              "ket": "Tempat minum mereka",
+              "kata": {"lokasi": "2:60:18", "teks": "مَّشْرَبَهُمْ", "bagian": ["مَّ", "شْ", "رَ", "بَهُمْ"], "tandai": [0, 2]}
+            },
+            {
+              "teks": "مَفْعِل",
+              "ket": "Tempat terpencil",
+              "kata": {"lokasi": "11:42:12", "teks": "مَعْزِلٍ", "bagian": ["مَ", "عْ", "زِ", "لٍ"], "tandai": [0, 2]}
+            }
+          ]
+        },
+        {
+          "judul": "Alat: diawali mi-",
+          "baris": [
+            {
+              "teks": "مِفْعَال",
+              "ket": "Pelita",
+              "kata": {"lokasi": "24:35:9", "teks": "مِصْبَاحٌ", "bagian": ["مِ", "صْبَاحٌ"], "tandai": [0]}
+            },
+            {
+              "teks": "مِفْعَال juga",
+              "ket": "Timbangan",
+              "kata": {"lokasi": "55:7:4", "teks": "ٱلْمِيزَانَ", "bagian": ["ٱلْ", "مِ", "يزَانَ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "beberapa kata memang dihafal. ٱلْمَسْجِدِ berbunyi i, padahal sujud {mudhari|mudhari}'nya u. Begitu juga ٱلْمَشْرِقُ dan وَٱلْمَغْرِبُ."
+    },
+    "dalam": {
+      "judul": "Kapan a, kapan i?",
+      "isi": "Lihat huruf tengah {mudhari|mudhari}'nya.",
+      "baris": [
+        {
+          "teks": "Mudhari'nya u atau a: مَفْعَل",
+          "ket": "Tempat minum, dari yasyrabu",
+          "kata": {"lokasi": "2:60:18", "teks": "مَّشْرَبَهُمْ", "bagian": ["مَّشْ", "رَ", "بَهُمْ"], "tandai": [1]}
+        },
+        {
+          "teks": "Mudhari'nya i: مَفْعِل",
+          "ket": "Tempat terpencil, dari ya'zilu",
+          "kata": {"lokasi": "11:42:12", "teks": "مَعْزِلٍ", "bagian": ["مَعْ", "زِ", "لٍ"], "tandai": [1]}
+        },
+        {
+          "teks": "Akarnya diawali و: مَفْعِل",
+          "ket": "Waktu yang dijanjikan",
+          "kata": {"lokasi": "18:58:14", "teks": "مَّوْعِدٌ", "bagian": ["مَّوْ", "عِ", "دٌ"], "tandai": [1]}
+        },
+        {
+          "teks": "Diakhiri huruf 'illat: مَفْعَل",
+          "ket": "Tempat tinggal",
+          "kata": {"lokasi": "79:39:4", "teks": "ٱلْمَأْوَىٰ", "bagian": ["ٱلْمَأْ", "وَ", "ىٰ"], "tandai": [1]}
+        }
+      ],
+      "rujukan": "Syadza al-'Arf, bab isim zaman, makan, dan alat"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Kata “masjid” artinya tempat sujud, “majelis” tempat duduk, dan “madrasah” tempat belajar. Ketiganya diawali ma-. Jadi kamu sebenarnya sudah mengenal {isimmakan|isim makan} sejak kecil."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Dari perbuatan ke tempat dan alat",
+        "isi": [
+          "Bahasa Indonesia punya “tempat sujud” dan “alat membuka”, masing-masing dua kata. Bahasa Arab cukup menambah mim di depan akarnya.",
+          "Bunyi mimnya memberi petunjuk. Ma- biasanya untuk tempat atau waktu. Mi- biasanya untuk alat."
+        ],
+        "baris": [
+          {
+            "teks": "Maf'al dan maf'il",
+            "ket": "Tempat atau waktu",
+            "kata": [
+              {"bentuk": "مَفْعَل"},
+              {"bentuk": "مَفْعِل"}
+            ]
+          },
+          {
+            "teks": "Maf'alah",
+            "ket": "Tempat juga. Sebagian kata memakai ة di akhir",
+            "kata": [{"bentuk": "مَفْعَلَة"}]
+          },
+          {
+            "teks": "Mif'aal",
+            "ket": "Alat",
+            "kata": [{"bentuk": "مِفْعَال"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Tempat dan alat",
+        "isi": "Nama barisnya perbuatannya. Ma- untuk tempat, mi- untuk alat.",
+        "grup": [
+          {
+            "baris": [
+              {"nama": "Sujud", "arti": "tempat sujud", "kata": {"bentuk": "مَسْجِد"}, "baca": "masjid"},
+              {"nama": "Belajar", "arti": "tempat belajar", "kata": {"bentuk": "مَدْرَسَة"}, "baca": "madrasah"},
+              {"nama": "Menulis", "arti": "tempat menulis, kantor", "kata": {"bentuk": "مَكْتَب"}, "baca": "maktab"},
+              {"nama": "Membuka", "arti": "alat membuka, kunci", "kata": {"bentuk": "مِفْتَاح"}, "baca": "miftaah"},
+              {"nama": "Menimbang", "arti": "alat menimbang, timbangan", "kata": {"bentuk": "مِيزَان"}, "baca": "miizaan"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Membuat nama tempat",
+        "isi": "Contohnya dari minum dan duduk.",
+        "baris": [
+          {
+            "teks": "Ambil mudhari'nya",
+            "ket": "Yasyrabu, dia minum",
+            "kata": [{"lokasi": "76:6:2", "teks": "يَشْرَبُ"}]
+          },
+          {
+            "teks": "Ganti ya- dengan ma-",
+            "ket": "Masyrab",
+            "kata": [{"bentuk": "مَشْرَب"}]
+          },
+          {
+            "teks": "Periksa bunyi tengahnya",
+            "ket": "Ra berbunyi a, jadi tetap a. Kalau mudhari'nya berbunyi i, tetap i",
+            "kata": [
+              {"bentuk": "يَجْلِسُ"},
+              {"bentuk": "مَجْلِس"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: ar-Rahman ayat 7",
+        "isi": "Cari kata yang diawali mi-.",
+        "ayat": {"lokasi": "55:7", "teks": "وَٱلسَّمَآءَ رَفَعَهَا وَوَضَعَ ٱلْمِيزَانَ"},
+        "baris": [
+          {"arti": "dan langit", "baca": "was-samaa-a", "kata": {"lokasi": "55:7:1", "teks": "وَٱلسَّمَآءَ"}},
+          {"arti": "Dia meninggikannya", "baca": "rafa'ahaa", "kata": {"lokasi": "55:7:2", "teks": "رَفَعَهَا"}},
+          {"arti": "dan Dia meletakkan", "baca": "wa-wadha'a", "kata": {"lokasi": "55:7:3", "teks": "وَوَضَعَ"}},
+          {
+            "arti": "timbangan. Ini isim alat",
+            "baca": "al-miizaana",
+            "kata": {"lokasi": "55:7:4", "teks": "ٱلْمِيزَانَ", "bagian": ["ٱلْ", "مِ", "يزَانَ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Asalnya miwzaan, pola مِفْعَال. Wawu mati sesudah bunyi i berubah menjadi ya'."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Semua kata berawalan ma- adalah tempat",
+            "benar": "Lihat ada wawu atau tidak. مَكْتُوب artinya tertulis, sedangkan مَكْتَب artinya tempat menulis."
+          },
+          {"salah": "Masjid cuma berarti bangunan", "benar": "Asal artinya tempat sujud. Bangunannya dinamai dari perbuatan di dalamnya."}
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari tempatnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu isim makan.",
+          "ajak": "Lihat bunyi mimnya dulu.",
+          "ubin": [
+            {"kata": {"lokasi": "2:60:18", "teks": "مَّشْرَبَهُمْ"}, "teks": "tempat minum mereka"},
+            {"kata": {"lokasi": "55:7:4", "teks": "ٱلْمِيزَانَ"}, "teks": "timbangan"},
+            {"kata": {"lokasi": "11:42:12", "teks": "مَعْزِلٍ"}, "teks": "tempat terpencil"},
+            {"kata": {"lokasi": "24:35:9", "teks": "مِصْبَاحٌ"}, "teks": "lampu"},
+            {"kata": {"lokasi": "79:39:4", "teks": "ٱلْمَأْوَىٰ"}, "teks": "tempat tinggal"},
+            {"kata": {"lokasi": "7:157:8", "teks": "مَكْتُوبًا"}, "teks": "tertulis"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari awalan ma- yang artinya tempat.",
+          "nama": "Isim makan",
+          "isi": "Benar. Diawali ma-, dan artinya tempat."
+        },
+        {
+          "minta": "Sekarang tunjukkan isim alat.",
+          "ajak": "Cari bunyi mi-.",
+          "ubin": [
+            {"kata": {"lokasi": "2:60:18", "teks": "مَّشْرَبَهُمْ"}},
+            {"kata": {"lokasi": "11:42:12", "teks": "مَعْزِلٍ"}},
+            {"kata": {"lokasi": "55:7:4", "teks": "ٱلْمِيزَانَ"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. Alat diawali mi-.",
+          "nama": "Timbangan",
+          "kata": {"lokasi": "55:7:4", "teks": "ٱلْمِيزَانَ"},
+          "isi": "Benar. Akarnya و ز ن. Wawunya berubah menjadi ya' karena didahului bunyi i."
+        },
+        {
+          "minta": "Miftaah berasal dari fataha, membuka. Apa artinya?",
+          "ajak": "Ma- untuk tempat, mi- untuk apa?",
+          "ubin": [
+            {"teks": "tempat membuka"},
+            {"teks": "alat membuka, kunci"},
+            {"teks": "yang membuka"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Awalan mi- menunjukkan alat.",
+          "nama": "Kunci",
+          "kata": {"bentuk": "مِفْتَاح"},
+          "isi": "Benar. Diawali mi-, jadi alat."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Ma- untuk tempat dan waktu",
+      "isi": "Dari minum menjadi tempat minum, dan dari terbit menjadi tempat terbit. Cukup ditambah mim berbunyi a di depan akarnya.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "tempat minum mereka",
+            "kata": {"lokasi": "2:60:18", "teks": "مَّشْرَبَهُمْ", "bagian": ["مَّ", "شْرَبَهُمْ"], "tandai": [0], "dari": ["masyrab"]}
+          },
+          {"label": "tempat terbit", "kata": {"lokasi": "18:90:4", "teks": "مَطْلِعَ", "bagian": ["مَ", "طْلِعَ"], "tandai": [0]}},
+          {"label": "tempat duduk", "kata": {"lokasi": "54:55:2", "teks": "مَقْعَدِ", "bagian": ["مَ", "قْعَدِ"], "tandai": [0]}}
+        ]
+      }
+    },
+    {
+      "judul": "A atau i di tengahnya",
+      "isi": "Kalau {mudhari|mudhari}'nya berbunyi i, tempatnya juga i. Selain itu umumnya a. Masjid dan beberapa kata lain dihafal.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "tempat minum, a",
+            "kata": {"lokasi": "2:60:18", "teks": "مَّشْرَبَهُمْ", "bagian": ["مَّشْ", "رَ", "بَهُمْ"], "tandai": [1], "dari": ["masyrab"]}
+          },
+          {
+            "label": "tempat terpencil, i",
+            "kata": {"lokasi": "11:42:12", "teks": "مَعْزِلٍ", "bagian": ["مَعْ", "زِ", "لٍ"], "tandai": [1]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Mi- untuk alat",
+      "isi": "Mim berbunyi i biasanya menunjukkan alat. Mishbaah alat penerang, dan miizaan alat menimbang.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "pelita", "kata": {"lokasi": "24:35:9", "teks": "مِصْبَاحٌ", "bagian": ["مِ", "صْبَاحٌ"], "tandai": [0]}},
+          {"label": "timbangan", "kata": {"lokasi": "55:7:4", "teks": "ٱلْمِيزَانَ", "bagian": ["ٱلْ", "مِ", "يزَانَ"], "tandai": [1]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana isim makan?",
+    "rujukan": "Syadza al-'Arf, bab isim zaman dan makan",
+    "benar": "{kunci} isim makan.",
+    "salah": "{pilihan} bukan isim makan.",
+    "lulus": "Kamu bisa mengenali tempat dan alat. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "55:7:4", "teks": "ٱلْمِيزَانَ", "alasan": "Mimnya berbunyi i: timbangan."},
+          {"lokasi": "7:157:8", "teks": "مَكْتُوبًا", "alasan": "Ini isim maf'ul: tertulis."},
+          {"lokasi": "2:60:18", "teks": "مَّشْرَبَهُمْ"},
+          {"lokasi": "88:21:4", "teks": "مُذَكِّرٌ", "alasan": "Ini isim fa'il, diawali mu-."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya tempat minum mereka."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "11:42:12", "teks": "مَعْزِلٍ"},
+          {"lokasi": "24:35:9", "teks": "مِصْبَاحٌ", "alasan": "Mimnya berbunyi i: pelita."},
+          {"lokasi": "85:22:3", "teks": "مَّحْفُوظٍۭ", "alasan": "Ini isim maf'ul: tersimpan."},
+          {"lokasi": "110:1:3", "teks": "نَصْرُ", "alasan": "Ini mashdar: pertolongan."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya tempat terpencil."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "1:7:6", "teks": "ٱلْمَغْضُوبِ", "alasan": "Ini isim maf'ul: yang dimurkai."},
+          {"lokasi": "18:90:4", "teks": "مَطْلِعَ"},
+          {"lokasi": "36:27:7", "teks": "ٱلْمُكْرَمِينَ", "alasan": "Ini isim maf'ul, diawali mu-."},
+          {"lokasi": "4:40:5", "teks": "مِثْقَالَ", "alasan": "Mimnya berbunyi i: seberat."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya tempat terbit matahari."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "101:5:4", "teks": "ٱلْمَنفُوشِ", "alasan": "Ini isim maf'ul: dihamburkan."},
+          {"lokasi": "2:58:20", "teks": "ٱلْمُحْسِنِينَ", "alasan": "Ini isim fa'il, diawali mu-."},
+          {"lokasi": "11:84:16", "teks": "ٱلْمِكْيَالَ", "alasan": "Mimnya berbunyi i: takaran."},
+          {"lokasi": "2:144:13", "teks": "ٱلْمَسْجِدِ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya tempat sujud."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "84:9:4", "teks": "مَسْرُورًا", "alasan": "Ini isim maf'ul: gembira."},
+          {"lokasi": "113:5:3", "teks": "حَاسِدٍ", "alasan": "Ini isim fa'il: pendengki."},
+          {"lokasi": "79:39:4", "teks": "ٱلْمَأْوَىٰ"},
+          {"lokasi": "73:4:6", "teks": "تَرْتِيلًا", "alasan": "Ini mashdar: perlahan-lahan."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya tempat tinggal."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Tempat, waktu, dan alat",
+    "baris": [
+      {
+        "kata": {"lokasi": "2:60:18", "teks": "مَّشْرَبَهُمْ", "bagian": ["مَّ", "شْ", "رَ", "بَهُمْ"], "tandai": [0, 2], "dari": ["masyrab"]},
+        "teks": "مَفْعَل: tempat minum mereka"
+      },
+      {
+        "kata": {"lokasi": "11:42:12", "teks": "مَعْزِلٍ", "bagian": ["مَ", "عْ", "زِ", "لٍ"], "tandai": [0, 2]},
+        "teks": "مَفْعِل: tempat terpencil"
+      },
+      {
+        "kata": {"lokasi": "24:35:9", "teks": "مِصْبَاحٌ", "bagian": ["مِ", "صْبَاحٌ"], "tandai": [0]},
+        "teks": "مِفْعَال: pelita, alat penerang"
+      }
+    ],
+    "isi": "Ma- untuk tempat atau waktu, mi- untuk alat. Bunyi tengahnya mengikuti {mudhari|mudhari'}, kecuali beberapa kata yang dihafal.",
+    "selain": {
+      "kata": {"lokasi": "7:157:8", "teks": "مَكْتُوبًا", "bagian": ["مَكْتُ", "و", "بًا"], "tandai": [1]},
+      "teks": "Ada wawu: tertulis, jadi isim maf'ul."
+    }
+  },
+  "latihan": [
+    {
+      "jenis": "akar",
+      "judul": "Temukan tiga huruf akarnya",
+      "petunjuk": "Lepaskan dulu huruf tambahannya.",
+      "penjelasan": "Akarnya {akar}. Di al-Quran ada {seakar} kata dari akar ini.",
+      "soal": [
+        {
+          "id": "akar-1",
+          "kata": {"lokasi": "2:60:18", "teks": "مَّشْرَبَهُمْ"},
+          "huruf": ["م", "ش", "ر", "ب", "ه", "م"],
+          "akar": "ش ر ب",
+          "seakar": 39
+        },
+        {
+          "id": "akar-2",
+          "kata": {"lokasi": "2:144:13", "teks": "ٱلْمَسْجِدِ"},
+          "huruf": ["ا", "ل", "م", "س", "ج", "د"],
+          "akar": "س ج د",
+          "seakar": 92
+        },
+        {"id": "akar-3", "kata": {"lokasi": "18:90:4", "teks": "مَطْلِعَ"}, "huruf": ["م", "ط", "ل", "ع"], "akar": "ط ل ع", "seakar": 19},
+        {
+          "id": "akar-4",
+          "kata": {"lokasi": "24:35:9", "teks": "مِصْبَاحٌ"},
+          "huruf": ["م", "ص", "ب", "ا", "ح"],
+          "akar": "ص ب ح",
+          "seakar": 45
+        },
+        {"id": "akar-5", "kata": {"lokasi": "11:42:12", "teks": "مَعْزِلٍ"}, "huruf": ["م", "ع", "ز", "ل"], "akar": "ع ز ل", "seakar": 10}
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["mizan", "masyriq", "mawa", "masyrab", "maghrib"],
+          "kata": ["masyrab", "mizan", "maghrib", "mawa", "masyriq"],
+          "ingat": {
+            "mizan": "Diawali mi-, jadi alat.",
+            "masyriq": "Tempat matahari terbit.",
+            "mawa": "Ada di an-Nazi'at, untuk surga dan neraka.",
+            "masyrab": "Akarnya ش ر ب, minum.",
+            "maghrib": "Tempat matahari terbenam."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "55:9", "kata": ["وَأَقِيمُوا۟", "ٱلْوَزْنَ", "بِٱلْقِسْطِ", "وَلَا", "تُخْسِرُوا۟", "ٱلْمِيزَانَ"]},
+        {"lokasi": "79:39", "kata": ["فَإِنَّ", "ٱلْجَحِيمَ", "هِىَ", "ٱلْمَأْوَىٰ"]},
+        {"lokasi": "2:115:1-3", "kata": ["وَلِلَّهِ", "ٱلْمَشْرِقُ", "وَٱلْمَغْرِبُ ۚ"]},
+        {"lokasi": "2:60:15-18", "kata": ["عَلِمَ", "كُلُّ", "أُنَاسٍ", "مَّشْرَبَهُمْ ۖ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "55:9:6",
+          "pilihan": ["masyrab", "kitab", "bayt", "mizan"],
+          "jawab": 3,
+          "alasan": "Diawali mi-, jadi alat: alat menimbang."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "79:39:4",
+          "pilihan": ["mawa", "masyrab", "jannah", "balad"],
+          "jawab": 0,
+          "alasan": "Diawali ma-, jadi tempat."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "2:115:2",
+          "pilihan": ["maghrib", "ard", "masyriq", "syams"],
+          "jawab": 2,
+          "alasan": "Tempat matahari terbit."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "2:60:18",
+          "pilihan": ["mawa", "masyrab", "mizan", "maghrib"],
+          "jawab": 1,
+          "alasan": "Dari akar minum, diawali ma-."
+        }
+      ]
+    }
+  ]
+}
