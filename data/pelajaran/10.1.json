@@ -1,0 +1,432 @@
+{
+  "format": 1,
+  "id": "10.1",
+  "judul": "Maf'ul muthlaq",
+  "gambaran": "Maf'ul muthlaq mengulang fi'ilnya dengan mashdar yang nashab. Gunanya menguatkan, atau menjelaskan cara dan jumlahnya.",
+  "poin": ["Mashdar yang mengulang fi'ilnya", "Tiga gunanya", "Bedanya dengan maf'ul bih"],
+  "warna": "isim",
+  "kata": {"lokasi": "80:25:4", "teks": "صَبًّا"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Maf'ul muthlaq",
+          "kata": {"lokasi": "4:164:14", "teks": "تَكْلِيمًا"},
+          "arti": "Mashdar nashab dari fi'il yang sama, diulang untuk menguatkan.",
+          "isi": "Di ayatnya: Allah benar-benar berbicara kepada Musa."
+        }
+      ],
+      "catatan": "Karena bahasa Indonesia jarang mengulang seperti ini. Kalau tahu, kamu menangkap penekanannya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Cirinya",
+          "baris": [
+            {"teks": "Bentuknya mashdar", "ket": "Curahan, nama perbuatannya", "kata": {"lokasi": "80:25:4", "teks": "صَبًّا"}},
+            {
+              "teks": "Nashab",
+              "ket": "Berakhir -an",
+              "kata": {"lokasi": "80:25:4", "teks": "صَبًّا", "bagian": ["صَ", "بًّا"], "tandai": [1]}
+            },
+            {"teks": "Seakar dengan fi'ilnya", "ket": "Kami mencurahkan. Akarnya ص ب ب", "kata": {"lokasi": "80:25:2", "teks": "صَبَبْنَا"}}
+          ]
+        }
+      ],
+      "awas": "ini bukan {mafulbih|maf'ul bih}. Di صَبَبْنَا ٱلْمَآءَ صَبًّا, yang dicurahkan adalah air. صَبًّا nama perbuatannya."
+    },
+    "dalam": {
+      "judul": "Ada tiga gunanya",
+      "isi": "Lihat kata sesudah mashdarnya. Dari situ kelihatan gunanya.",
+      "baris": [
+        {"teks": "Menguatkan", "ket": "Mashdarnya sendirian", "kata": {"lokasi": "4:164:13-14", "teks": "مُوسَىٰ تَكْلِيمًا"}},
+        {"teks": "Menjelaskan caranya", "ket": "Dengan pemeriksaan yang mudah", "kata": {"lokasi": "84:8:3-4", "teks": "حِسَابًا يَسِيرًا"}},
+        {"teks": "Menjelaskan jumlahnya", "ket": "Dengan sekali benturan", "kata": {"lokasi": "69:14:5-6", "teks": "دَكَّةً وَٰحِدَةً"}},
+        {"teks": "Boleh mashdar lain yang semakna", "ket": "Kata lain yang searti, tidak harus seakar"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab mashdar"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Di bahasa Indonesia kita berkata “dia tidur nyenyak sekali”. Bahasa Arab bisa mengulang katanya: “dia tidur dengan tidur yang nyenyak”.",
+          "Terdengar aneh di bahasa Indonesia, tetapi di bahasa Arab ini cara biasa untuk menguatkan."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kenapa katanya diulang?",
+        "isi": [
+          "“Aku memukul pukulan” terdengar aneh di bahasa Indonesia. Di bahasa Arab itu wajar, dan gunanya jelas.",
+          "Kata kedua adalah {mashdar|mashdar} dari {fiil|fi'il} yang sama. Ia {nashab|nashab}, jadi biasanya berakhir -an. Gunanya ditentukan oleh ada atau tidaknya keterangan."
+        ],
+        "baris": [
+          {"teks": "Mashdar saja", "ket": "Menguatkan: benar-benar"},
+          {"teks": "Mashdar dan sifatnya", "ket": "Menjelaskan cara: dengan keras"},
+          {"teks": "Mashdar berbentuk bilangan", "ket": "Menjelaskan jumlah: dua kali"}
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Tiga guna, satu kata kerja",
+        "isi": "Kata depannya selalu “aku memukul”. Yang berganti adalah kata sesudahnya.",
+        "grup": [
+          {
+            "baris": [
+              {"nama": "Menguatkan", "arti": "aku benar-benar memukul", "kata": {"bentuk": "ضَرَبْتُ ضَرْبًا"}, "baca": "dharabtu dharban"},
+              {
+                "nama": "Menjelaskan cara",
+                "arti": "aku memukul dengan keras",
+                "kata": {"bentuk": "ضَرَبْتُ ضَرْبًا شَدِيدًا"},
+                "baca": "... dharban syadiidan"
+              },
+              {
+                "nama": "Menjelaskan jumlah",
+                "arti": "aku memukul dua kali",
+                "kata": {"bentuk": "ضَرَبْتُ ضَرْبَتَيْنِ"},
+                "baca": "dharabtu dharbatain"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Mengenali maf'ul muthlaq",
+        "isi": "Contohnya صَبَبْنَا ٱلْمَآءَ صَبًّا.",
+        "baris": [
+          {
+            "teks": "Cari fi'ilnya",
+            "ket": "Kami mencurahkan. Akarnya ص ب ب",
+            "kata": [{"lokasi": "80:25:2", "teks": "صَبَبْنَا"}]
+          },
+          {
+            "teks": "Cari mashdar seakar sesudahnya",
+            "ket": "Shabban, curahan. Akarnya sama",
+            "kata": [{"lokasi": "80:25:4", "teks": "صَبًّا"}]
+          },
+          {"teks": "Cek akhirnya", "ket": "Berakhir -an, jadi nashab"},
+          {"teks": "Tentukan gunanya", "ket": "Tidak ada keterangan lain sesudahnya, jadi gunanya menguatkan"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: 'Abasa ayat 25",
+        "isi": "Di ayat ini ada dua {isim|isim} yang {nashab|nashab}. Cari bedanya.",
+        "ayat": {"lokasi": "80:25:1-4", "teks": "أَنَّا صَبَبْنَا ٱلْمَآءَ صَبًّا"},
+        "baris": [
+          {"arti": "sungguh, Kami", "baca": "annaa", "kata": {"lokasi": "80:25:1", "teks": "أَنَّا"}},
+          {
+            "arti": "Kami mencurahkan",
+            "baca": "shababnaa",
+            "kata": {"lokasi": "80:25:2", "teks": "صَبَبْنَا", "bagian": ["صَبَبْ", "نَا"], "tandai": [1]}
+          },
+          {"arti": "air. Maf'ul bih", "baca": "al-maa-a", "kata": {"lokasi": "80:25:3", "teks": "ٱلْمَآءَ"}},
+          {"arti": "curahan. Maf'ul muthlaq", "baca": "shabban", "kata": {"lokasi": "80:25:4", "teks": "صَبًّا"}}
+        ],
+        "penutup": "Yang dicurahkan adalah air, jadi {mafulbih|maf'ul bih}. Kata terakhir cuma mengulang perbuatannya."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "{mafulmuthlaq|Maf'ul muthlaq} adalah benda yang dikenai",
+            "benar": "Yang dikenai adalah {mafulbih|maf'ul bih}. {mafulmuthlaq|Maf'ul muthlaq} adalah nama perbuatannya sendiri."
+          },
+          {
+            "salah": "Artinya harus diterjemahkan kata demi kata",
+            "benar": "Tidak perlu. Cukup terjemahkan dengan “benar-benar” atau “dengan ...”."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari perbuatan yang diulang",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu maf'ul muthlaq di ayatnya.",
+          "ajak": "Ingat cerita di ayatnya.",
+          "ubin": [
+            {"kata": {"lokasi": "4:164:14", "teks": "تَكْلِيمًا"}, "teks": "perkataan"},
+            {"kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ"}, "teks": "manusia"},
+            {"kata": {"lokasi": "80:25:4", "teks": "صَبًّا"}, "teks": "curahan"},
+            {"kata": {"lokasi": "28:21:3", "teks": "خَآئِفًا"}, "teks": "takut"},
+            {"kata": {"lokasi": "84:8:3", "teks": "حِسَابًا"}, "teks": "pemeriksaan"},
+            {"kata": {"lokasi": "2:48:2", "teks": "يَوْمًا"}, "teks": "akan hari itu"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang mengulang perbuatannya.",
+          "nama": "Maf'ul muthlaq",
+          "isi": "Benar. Ada mashdar yang seakar dengan fi'ilnya."
+        },
+        {
+          "minta": "Mana yang menjelaskan caranya, bukan cuma menguatkan?",
+          "ajak": "Lihat kata terakhirnya.",
+          "ubin": [
+            {"kata": {"lokasi": "4:164:13-14", "teks": "مُوسَىٰ تَكْلِيمًا"}},
+            {"kata": {"lokasi": "73:10:6-7", "teks": "هَجْرًا جَمِيلًا"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Cari yang punya sifat sesudah mashdarnya.",
+          "nama": "Caranya",
+          "kata": {"lokasi": "73:10:6-7", "teks": "هَجْرًا جَمِيلًا"},
+          "isi": "Benar. Artinya jauhilah mereka dengan cara yang baik. Ada sifat sesudah mashdarnya."
+        },
+        {
+          "minta": "Pada صَبَبْنَا ٱلْمَآءَ صَبًّا, mana maf'ul bih-nya?",
+          "ajak": "Cari bendanya, bukan perbuatannya.",
+          "ubin": [
+            {"kata": {"lokasi": "80:25:2", "teks": "صَبَبْنَا"}},
+            {"kata": {"lokasi": "80:25:3", "teks": "ٱلْمَآءَ"}},
+            {"kata": {"lokasi": "80:25:4", "teks": "صَبًّا"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Tanyakan: apa yang dicurahkan?",
+          "nama": "Air",
+          "kata": {"lokasi": "80:25:3", "teks": "ٱلْمَآءَ"},
+          "isi": "Benar. Air adalah benda yang dicurahkan. Kata terakhir adalah maf'ul muthlaq."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Cari mashdar yang seakar",
+      "isi": "Lihat fi'ilnya, lalu cari {mashdar|mashdar} seakar sesudahnya. Di sini akarnya sama-sama ص ب ر, bersabar.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "maka bersabarlah", "kata": {"lokasi": "70:5:1", "teks": "فَٱصْبِرْ"}},
+          {"label": "kesabaran", "kata": {"lokasi": "70:5:2", "teks": "صَبْرًا", "dari": ["shabr"]}}
+        ]
+      }
+    },
+    {
+      "judul": "Tentukan gunanya",
+      "isi": "Kalau mashdarnya sendirian, gunanya menguatkan. Kalau diikuti sifat, ia menjelaskan caranya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "benar-benar berjalan", "kata": {"lokasi": "52:10:3", "teks": "سَيْرًا"}},
+          {"label": "pemeriksaan yang mudah", "kata": {"lokasi": "84:8:3-4", "teks": "حِسَابًا يَسِيرًا", "dari": ["hisab", "yasir"]}}
+        ]
+      }
+    },
+    {
+      "judul": "Bukan maf'ul bih",
+      "isi": "{mafulbih|Maf'ul bih} adalah yang dikenai. Di 'Abasa ayat 26, yang dibelah adalah bumi, sedangkan kata terakhir nama perbuatannya.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "Kami belah", "kata": {"lokasi": "80:26:2", "teks": "شَقَقْنَا"}},
+          {"label": "bumi, maf'ul bih", "kata": {"lokasi": "80:26:3", "teks": "ٱلْأَرْضَ"}},
+          {"label": "belahan, maf'ul muthlaq", "kata": {"lokasi": "80:26:4", "teks": "شَقًّا"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana maf'ul muthlaq?",
+    "syarat": "isim=maful-muthlaq",
+    "benar": "{kunci} memuatnya.",
+    "salah": "Bukan {pilihan}.",
+    "lulus": "Kamu bisa menemukan mashdar yang mengulang fi'ilnya. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "104:2:2-3", "teks": "جَمَعَ مَالًا", "alasan": "Yang dikumpulkan adalah harta, jadi maf'ul bih."},
+          {"lokasi": "70:5:1-2", "teks": "فَٱصْبِرْ صَبْرًا"},
+          {"lokasi": "110:2:1-2", "teks": "وَرَأَيْتَ ٱلنَّاسَ", "alasan": "Yang dilihat adalah manusia, jadi maf'ul bih."},
+          {"lokasi": "1:6:1-2", "teks": "ٱهْدِنَا ٱلصِّرَٰطَ", "alasan": "Yang diminta adalah jalan, jadi maf'ul bih kedua."}
+        ],
+        "jawab": 1,
+        "alasan": "Dua-duanya dari akar ص ب ر."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "alasan": "Yang diciptakan adalah manusia, jadi maf'ul bih."},
+          {"lokasi": "107:7:1-2", "teks": "وَيَمْنَعُونَ ٱلْمَاعُونَ", "alasan": "Yang dicegah adalah bantuan, jadi maf'ul bih."},
+          {"lokasi": "86:16:1-2", "teks": "وَأَكِيدُ كَيْدًا"},
+          {"lokasi": "97:4:1-2", "teks": "تَنَزَّلُ ٱلْمَلَـٰٓئِكَةُ", "alasan": "Malaikat adalah pelakunya, jadi fa'il."}
+        ],
+        "jawab": 2,
+        "alasan": "Mengulang fi'ilnya, akarnya ك ي د."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "84:8:2-3", "teks": "يُحَاسَبُ حِسَابًا"},
+          {"lokasi": "93:6:2-3", "teks": "يَجِدْكَ يَتِيمًا", "alasan": "Mendapatimu yatim. Yatim maf'ul bih kedua."},
+          {"lokasi": "107:2:3-4", "teks": "يَدُعُّ ٱلْيَتِيمَ", "alasan": "Yang dihardik anak yatim, jadi maf'ul bih."},
+          {"lokasi": "102:1:1-2", "teks": "أَلْهَىٰكُمُ ٱلتَّكَاثُرُ", "alasan": "Bermegah-megahan adalah pelakunya, jadi fa'il."}
+        ],
+        "jawab": 0,
+        "alasan": "Diperiksa dengan pemeriksaan. Akarnya ح س ب."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "108:1:2-3", "teks": "أَعْطَيْنَـٰكَ ٱلْكَوْثَرَ", "alasan": "Al-Kautsar yang diberikan, jadi maf'ul bih kedua."},
+          {"lokasi": "56:1:2-3", "teks": "وَقَعَتِ ٱلْوَاقِعَةُ", "alasan": "Akarnya sama, tetapi berakhir u. Ini fa'il."},
+          {"lokasi": "90:6:3-4", "teks": "مَالًا لُّبَدًا", "alasan": "Yang dihabiskan adalah harta, jadi maf'ul bih."},
+          {"lokasi": "73:10:5-6", "teks": "وَٱهْجُرْهُمْ هَجْرًا"}
+        ],
+        "jawab": 3,
+        "alasan": "Jauhilah dengan cara menjauh. Akarnya ه ج ر."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "70:1:1-2", "teks": "سَأَلَ سَآئِلٌۢ", "alasan": "Akarnya sama, tetapi berakhir un. Ini fa'il."},
+          {"lokasi": "56:35:2-3", "teks": "أَنشَأْنَـٰهُنَّ إِنشَآءً"},
+          {"lokasi": "78:10:1-2", "teks": "وَجَعَلْنَا ٱلَّيْلَ", "alasan": "Yang dijadikan adalah malam, jadi maf'ul bih."},
+          {"lokasi": "99:2:1-2", "teks": "وَأَخْرَجَتِ ٱلْأَرْضُ", "alasan": "Bumi adalah pelakunya, jadi fa'il."}
+        ],
+        "jawab": 1,
+        "alasan": "Menciptakan dengan penciptaan. Akarnya ن ش أ."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Maf'ul muthlaq",
+    "baris": [
+      {"kata": {"lokasi": "80:25:4", "teks": "صَبًّا"}, "teks": "Mashdar seakar fi'ilnya, nashab"},
+      {"kata": {"lokasi": "52:10:3", "teks": "سَيْرًا"}, "teks": "Sendirian: menguatkan"},
+      {"kata": {"lokasi": "84:8:3-4", "teks": "حِسَابًا يَسِيرًا", "dari": ["hisab", "yasir"]}, "teks": "Dengan sifat: menjelaskan cara"},
+      {"kata": {"lokasi": "69:14:5-6", "teks": "دَكَّةً وَٰحِدَةً"}, "teks": "Sekali: menjelaskan jumlah"}
+    ],
+    "isi": "Tanyakan: kata {nashab|nashab} ini benda yang dikenai, atau nama perbuatannya? Kalau nama perbuatannya, ia {mafulmuthlaq|maf'ul muthlaq}."
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua maf'ul muthlaq",
+      "syarat": ["isim=maful-muthlaq"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "52:10", "kata": ["وَتَسِيرُ", "ٱلْجِبَالُ", "سَيْرًا"]}],
+          "petunjuk": "Ketuk maf'ul muthlaqnya. Ada satu.",
+          "jawab": ["52:10:3"],
+          "umpan": {
+            "52:10:1": "Artinya dan berjalan. Itu fi'ilnya.",
+            "52:10:2": "Artinya gunung-gunung. Itu fa'ilnya.",
+            "52:10:3": "Benar, artinya perjalanan. Seakar dengan berjalan."
+          },
+          "alasan": "Mashdarnya sendirian, jadi gunanya menguatkan.",
+          "arti": {"ayat": "52:10", "teks": "dan gunung benar-benar berjalan."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "84:8", "kata": ["فَسَوْفَ", "يُحَاسَبُ", "حِسَابًا", "يَسِيرًا"]}],
+          "petunjuk": "Ketuk maf'ul muthlaqnya. Ada satu.",
+          "jawab": ["84:8:3"],
+          "umpan": {
+            "84:8:1": "Artinya maka kelak. Itu huruf.",
+            "84:8:2": "Artinya diperiksa. Itu fi'ilnya.",
+            "84:8:3": "Benar, artinya pemeriksaan. Seakar dengan diperiksa.",
+            "84:8:4": "Artinya mudah. Itu na'at, sifat pemeriksaannya."
+          },
+          "alasan": "Ada sifat sesudahnya, jadi gunanya menjelaskan cara.",
+          "arti": {"ayat": "84:8", "teks": "maka dia akan diperiksa dengan pemeriksaan yang mudah,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "89:20", "kata": ["وَتُحِبُّونَ", "ٱلْمَالَ", "حُبًّا", "جَمًّا"]}],
+          "petunjuk": "Ketuk maf'ul muthlaqnya. Ada satu.",
+          "jawab": ["89:20:3"],
+          "umpan": {
+            "89:20:1": "Artinya dan kalian mencintai. Itu fi'ilnya.",
+            "89:20:2": "Artinya harta. Itu yang dicintai, maf'ul bih.",
+            "89:20:3": "Benar, artinya kecintaan. Seakar dengan mencintai.",
+            "89:20:4": "Artinya berlebihan. Itu na'at."
+          },
+          "alasan": "Cinta yang bagaimana? Yang berlebihan.",
+          "arti": {"ayat": "89:20", "teks": "dan kamu mencintai harta benda dengan kecintaan yang berlebihan."}
+        },
+        {
+          "id": "buru-4",
+          "ayat": [{"lokasi": "80:26", "kata": ["ثُمَّ", "شَقَقْنَا", "ٱلْأَرْضَ", "شَقًّا"]}],
+          "petunjuk": "Ketuk maf'ul muthlaqnya. Ada satu.",
+          "jawab": ["80:26:4"],
+          "umpan": {
+            "80:26:1": "Artinya kemudian. Itu huruf.",
+            "80:26:2": "Artinya Kami belah. Itu fi'ilnya.",
+            "80:26:3": "Artinya bumi. Itu yang dibelah, maf'ul bih.",
+            "80:26:4": "Benar, artinya belahan. Seakar dengan membelah."
+          },
+          "alasan": "Ada dua isim nashab. Yang mengulang fi'ilnya adalah maf'ul muthlaq.",
+          "arti": {"ayat": "80:26", "teks": "kemudian Kami belah bumi dengan sebaik-baiknya,"}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["shabr", "jamil", "hisab", "yasir", "turats"],
+          "kata": ["hisab", "turats", "shabr", "yasir", "jamil"],
+          "ingat": {
+            "shabr": "Sama dengan kata sabar di bahasa Indonesia.",
+            "jamil": "Sifat dari kesabaran di al-Ma'arij ayat 5.",
+            "hisab": "Seakar dengan kata hisab di bahasa Indonesia.",
+            "yasir": "Seakar dengan yusr, kemudahan.",
+            "turats": "Ada di al-Fajr ayat 19."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "70:5", "kata": ["فَٱصْبِرْ", "صَبْرًا", "جَمِيلًا"]},
+        {"lokasi": "70:5", "kata": ["فَٱصْبِرْ", "صَبْرًا", "جَمِيلًا"]},
+        {"lokasi": "84:8", "kata": ["فَسَوْفَ", "يُحَاسَبُ", "حِسَابًا", "يَسِيرًا"]},
+        {"lokasi": "84:8", "kata": ["فَسَوْفَ", "يُحَاسَبُ", "حِسَابًا", "يَسِيرًا"]},
+        {"lokasi": "89:19", "kata": ["وَتَأْكُلُونَ", "ٱلتُّرَاثَ", "أَكْلًا", "لَّمًّا"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "70:5:2",
+          "pilihan": ["hisab", "shabr", "yasir", "turats"],
+          "jawab": 1,
+          "alasan": "Mengulang fi'il di depannya."
+        },
+        {"id": "ayat-2", "nyala": "70:5:3", "pilihan": ["jamil", "yasir", "shabr", "karim"], "jawab": 0, "alasan": "Na'at dari kesabaran."},
+        {
+          "id": "ayat-3",
+          "nyala": "84:8:3",
+          "pilihan": ["turats", "jamil", "hisab", "shabr"],
+          "jawab": 2,
+          "alasan": "Mengulang fi'il di depannya."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "84:8:4",
+          "pilihan": ["hisab", "jamil", "azhim", "yasir"],
+          "jawab": 3,
+          "alasan": "Na'at dari pemeriksaan."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "89:19:2",
+          "pilihan": ["turats", "hisab", "mal", "thaam"],
+          "jawab": 0,
+          "alasan": "Yang dimakan, jadi maf'ul bih."
+        }
+      ]
+    }
+  ]
+}

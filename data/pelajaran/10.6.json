@@ -1,0 +1,438 @@
+{
+  "format": 1,
+  "id": "10.6",
+  "judul": "Istitsna'",
+  "gambaran": "Istitsna' mengecualikan sesuatu, misalnya dengan إِلَّا. Bunyi akhir kata sesudahnya ditentukan oleh kalimat di depannya.",
+  "poin": ["Kelompok dan yang dikecualikan", "Tiga keadaan sesudah إِلَّا", "“Tidak ... kecuali” berarti hanya"],
+  "warna": "isim",
+  "kata": {"lokasi": "73:2:3-4", "teks": "إِلَّا قَلِيلًا"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Istitsna'",
+          "kata": {"lokasi": "2:249:27-28", "teks": "إِلَّا قَلِيلًا"},
+          "arti": "Mengecualikan sesuatu dengan kata seperti إِلَّا.",
+          "isi": "Mereka minum, kecuali sedikit."
+        }
+      ],
+      "catatan": "Karena {irab|i'rab} sesudah إِلَّا berubah-ubah. Ada tiga keadaan, dan semuanya bisa dilihat dari kalimat di depannya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Lihat kalimat di depannya",
+          "baris": [
+            {
+              "teks": "Lengkap, tanpa “tidak”",
+              "ket": "Selalu nashab: kecuali sedikit",
+              "kata": {"lokasi": "73:2:3-4", "teks": "إِلَّا قَلِيلًا"}
+            },
+            {
+              "teks": "Lengkap, ada “tidak”",
+              "ket": "Boleh ikut kelompoknya, boleh nashab",
+              "kata": {"lokasi": "4:66:14-15", "teks": "إِلَّا قَلِيلٌ"}
+            },
+            {
+              "teks": "Kelompok tidak disebut",
+              "ket": "Ikut kebutuhan kalimat: khabar",
+              "kata": {"lokasi": "3:144:3-4", "teks": "إِلَّا رَسُولٌ"}
+            }
+          ]
+        }
+      ],
+      "awas": "“tidak ... kecuali” sering berarti “hanya”. Coba buang dua-duanya: Muhammad seorang rasul."
+    },
+    "dalam": {
+      "judul": "Kata selain إِلَّا",
+      "isi": "Di kitab al-Ajurrumiyyah ada delapan kata.",
+      "baris": [
+        {
+          "teks": "Yang artinya selain",
+          "ket": "Sesudahnya selalu jar: bukan yang dimurkai",
+          "kata": {"lokasi": "1:7:5-6", "teks": "غَيْرِ ٱلْمَغْضُوبِ"}
+        },
+        {"teks": "Yang artinya kecuali", "ket": "Ada tiga. Sesudahnya nashab atau jar"},
+        {"teks": "Kata “selain” sendiri", "ket": "I'rabnya seperti isim sesudah إِلَّا"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab istitsna'. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "“Semua datang, kecuali Budi.” Kalimat ini punya tiga bagian: kelompoknya (semua), kata “kecuali”, dan yang dikeluarkan dari kelompok (Budi). {istitsna|Istitsna'} bekerja dengan tiga bagian yang sama."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Dua pertanyaan sebelum menjawab",
+        "isi": [
+          "Kata sesudah إِلَّا tidak selalu berakhir sama. Untuk menentukannya, periksa kalimat sebelumnya dengan dua pertanyaan.",
+          "Pertama, apakah kelompoknya disebut. Di “orang-orang itu berdiri, kecuali Zaid”, kelompoknya adalah orang-orang itu. Kedua, apakah ada kata “tidak”."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Cirinya satu per satu",
+        "isi": [
+          "Kalau kelompoknya tidak disebut, إِلَّا seperti tidak ada. “Tidak berdiri kecuali Zaid” artinya cuma Zaid yang berdiri. Jadi Zaid pelakunya."
+        ],
+        "baris": [
+          {
+            "teks": "Orang-orang itu",
+            "ket": "Kelompoknya",
+            "kata": [{"bentuk": "الْقَوْمُ"}]
+          },
+          {
+            "teks": "Tidak berdiri",
+            "ket": "Ada “tidak”",
+            "kata": [{"bentuk": "مَا قَامَ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Tiga keadaan",
+        "isi": "Cari “orang-orang itu” dan “tidak” di setiap contoh. Setelah itu, lihat akhir kata Zaid.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Lengkap, tanpa “tidak”",
+                "arti": "kaum itu berdiri, kecuali Zaid",
+                "kata": {"bentuk": "قَامَ الْقَوْمُ إِلَّا زَيْدًا"},
+                "baca": "Zaidan, nashab"
+              },
+              {
+                "nama": "Lengkap, ada “tidak”",
+                "arti": "kaum itu tidak berdiri, kecuali Zaid",
+                "kata": {"bentuk": "مَا قَامَ الْقَوْمُ إِلَّا زَيْدٌ"},
+                "baca": "Zaidun atau Zaidan"
+              },
+              {
+                "nama": "Kelompok tidak disebut",
+                "arti": "cuma Zaid yang berdiri",
+                "kata": {"bentuk": "مَا قَامَ إِلَّا زَيْدٌ"},
+                "baca": "Zaidun, fa'il"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Menentukan bunyi akhir sesudah إِلَّا",
+        "isi": "Periksa kalimat di depannya.",
+        "baris": [
+          {
+            "teks": "Apakah kelompoknya disebut?",
+            "ket": "Kalau tidak disebut, tutup إِلَّا dengan jari. Baca i'rabnya seperti kalimat biasa"
+          },
+          {"teks": "Kelompoknya disebut, tanpa “tidak”?", "ket": "Wajib nashab"},
+          {"teks": "Kelompoknya disebut, ada “tidak”?", "ket": "Boleh nashab, boleh ikut i'rab kelompoknya"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: Ali Imran ayat 144",
+        "isi": "Ini awal ayatnya. Cari kelompoknya: disebut atau tidak?",
+        "ayat": {"lokasi": "3:144:1-4", "teks": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ"},
+        "baris": [
+          {"arti": "dan tidak", "baca": "wa maa", "kata": {"lokasi": "3:144:1", "teks": "وَمَا"}},
+          {"arti": "Muhammad. Mubtada", "baca": "muhammadun", "kata": {"lokasi": "3:144:2", "teks": "مُحَمَّدٌ"}},
+          {"arti": "kecuali, jadi “hanyalah”", "baca": "illaa", "kata": {"lokasi": "3:144:3", "teks": "إِلَّا"}},
+          {"arti": "seorang rasul. Khabar", "baca": "rasuulun", "kata": {"lokasi": "3:144:4", "teks": "رَسُولٌ"}}
+        ],
+        "penutup": "Kelompoknya tidak disebut. Jadi baca seperti kalimat biasa: Muhammad seorang rasul."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {"salah": "Sesudah إِلَّا selalu {nashab|nashab}", "benar": "Cuma wajib kalau kalimatnya positif dan kelompoknya disebut."},
+          {
+            "salah": "“Tidak ... kecuali” artinya menolak",
+            "benar": "Justru menegaskan. “Tidak ada yang datang kecuali Zaid” berarti Zaid datang."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba lihat kalimat di depannya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu yang akhirnya nashab karena istitsna'.",
+          "ajak": "Lihat akhir kata sesudah إِلَّا.",
+          "ubin": [
+            {"kata": {"lokasi": "2:249:27-28", "teks": "إِلَّا قَلِيلًا"}},
+            {"kata": {"lokasi": "4:66:14-15", "teks": "إِلَّا قَلِيلٌ"}},
+            {"kata": {"lokasi": "2:34:7-8", "teks": "إِلَّآ إِبْلِيسَ"}},
+            {"kata": {"lokasi": "3:144:3-4", "teks": "إِلَّا رَسُولٌ"}},
+            {"kata": {"lokasi": "70:22:1-2", "teks": "إِلَّا ٱلْمُصَلِّينَ"}},
+            {"kata": {"lokasi": "2:163:6-7", "teks": "إِلَّا هُوَ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang akhirnya a, tanpa kata “tidak”.",
+          "nama": "Nashab",
+          "isi": "Benar. Kalimat di depannya positif dan lengkap."
+        },
+        {
+          "minta": "Pada وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ, kenapa رَسُولٌ rafa'?",
+          "ajak": "Muhammad seorang rasul. Rasul menjadi apa?",
+          "ubin": [
+            {"teks": "karena menjadi khabar"},
+            {"teks": "karena menjadi fa'il"},
+            {"teks": "sesudah “kecuali” selalu"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Buang “tidak” dan “kecuali” dulu.",
+          "nama": "Khabar",
+          "kata": {"lokasi": "3:144:4", "teks": "رَسُولٌ"},
+          "isi": "Benar. Muhammad mubtada, dan rasul khabarnya."
+        },
+        {
+          "minta": "Cuma Zaid yang berdiri. Mengapa Zaid rafa'?",
+          "ajak": "Tutup “tidak” dan “kecuali”.",
+          "ubin": [
+            {"teks": "karena fa'il"},
+            {"teks": "karena maf'ul bih"},
+            {"teks": "karena mubtada"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Siapa yang berdiri?",
+          "nama": "Fa'il",
+          "kata": {"lokasi": "33:37:28", "teks": "زَيْدٌ"},
+          "isi": "Benar. Tutup “tidak” dan “kecuali”. Tersisa: Zaid berdiri."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Lengkap, tanpa “tidak”",
+      "isi": "Kelompoknya disebut, dan tidak ada kata “tidak”. Yang dikecualikan wajib {nashab|nashab}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "kecuali Iblis", "kata": {"lokasi": "2:34:7-8", "teks": "إِلَّآ إِبْلِيسَ"}},
+          {"label": "kecuali sedikit", "kata": {"lokasi": "73:2:3-4", "teks": "إِلَّا قَلِيلًا", "dari": ["qalil"]}}
+        ]
+      }
+    },
+    {
+      "judul": "Lengkap, ada “tidak”",
+      "isi": "Mereka tidak melakukannya, kecuali sedikit. Ia boleh ikut {irab|i'rab} kelompoknya, yaitu mereka yang {rafa|rafa'}. Boleh juga {nashab|nashab}.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "4:66:14-15", "teks": "إِلَّا قَلِيلٌ", "dari": ["qalil"]}}
+    },
+    {
+      "judul": "Kelompoknya tidak disebut",
+      "isi": "Tutup “tidak” dan إِلَّا, lalu baca seperti kalimat biasa. Artinya menjadi hanya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "hanyalah rasul, khabar", "kata": {"lokasi": "3:144:3-4", "teks": "إِلَّا رَسُولٌ"}},
+          {"label": "hanya kebaikan, khabar", "kata": {"lokasi": "55:60:4-5", "teks": "إِلَّا ٱلْإِحْسَـٰنُ", "dari": ["ihsan"]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana istitsna' nashab?",
+    "syarat": "isim=mustatsna",
+    "benar": "{kunci} nashab.",
+    "salah": "Bukan {pilihan}.",
+    "lulus": "Kamu bisa membaca akhir kata sesudah إِلَّا. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "3:144:3-4", "teks": "إِلَّا رَسُولٌ", "alasan": "Kelompoknya tidak disebut. Ini khabar."},
+          {"lokasi": "73:2:3-4", "teks": "إِلَّا قَلِيلًا"},
+          {"lokasi": "55:60:4-5", "teks": "إِلَّا ٱلْإِحْسَـٰنُ", "alasan": "Kelompoknya tidak disebut. Ini khabar."},
+          {"lokasi": "19:4:8-9", "teks": "ٱلرَّأْسُ شَيْبًا", "alasan": "Nashab karena tamyiz, tidak ada إِلَّا."}
+        ],
+        "jawab": 1,
+        "alasan": "Kelompoknya malam hari. Kalimatnya lengkap."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "36:17:3-4", "teks": "إِلَّا ٱلْبَلَـٰغُ", "alasan": "Kewajiban kami hanyalah menyampaikan. Rafa'."},
+          {"lokasi": "36:15:4-5", "teks": "إِلَّا بَشَرٌ", "alasan": "Kalian hanyalah manusia. Khabar, rafa'."},
+          {"lokasi": "2:34:7-8", "teks": "إِلَّآ إِبْلِيسَ"},
+          {"lokasi": "26:46:2-3", "teks": "ٱلسَّحَرَةُ سَـٰجِدِينَ", "alasan": "Nashab karena hal, tidak ada إِلَّا."}
+        ],
+        "jawab": 2,
+        "alasan": "Mereka bersujud, kecuali Iblis. Kalimatnya lengkap."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "7:83:3-4", "teks": "إِلَّا ٱمْرَأَتَهُۥ"},
+          {"lokasi": "92:15:3-4", "teks": "إِلَّا ٱلْأَشْقَى", "alasan": "Hanya yang paling celaka yang masuk. Ini fa'il."},
+          {"lokasi": "3:144:3-4", "teks": "إِلَّا رَسُولٌ", "alasan": "Kelompoknya tidak disebut. Ini khabar."},
+          {"lokasi": "17:31:4-5", "teks": "خَشْيَةَ إِمْلَـٰقٍ", "alasan": "Nashab karena maf'ul li ajlih."}
+        ],
+        "jawab": 0,
+        "alasan": "Mereka diselamatkan, kecuali istrinya."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "55:60:4-5", "teks": "إِلَّا ٱلْإِحْسَـٰنُ", "alasan": "Kelompoknya tidak disebut. Ini khabar."},
+          {"lokasi": "36:15:4-5", "teks": "إِلَّا بَشَرٌ", "alasan": "Kalian hanyalah manusia. Khabar, rafa'."},
+          {"lokasi": "4:96:6-7", "teks": "ٱللَّهُ غَفُورًا", "alasan": "Nashab karena khabar kana."},
+          {"lokasi": "26:77:4-5", "teks": "إِلَّا رَبَّ"}
+        ],
+        "jawab": 3,
+        "alasan": "Semuanya musuhku, kecuali Tuhan semesta alam."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "36:17:3-4", "teks": "إِلَّا ٱلْبَلَـٰغُ", "alasan": "Kewajiban kami hanyalah menyampaikan. Rafa'."},
+          {"lokasi": "70:22:1-2", "teks": "إِلَّا ٱلْمُصَلِّينَ"},
+          {"lokasi": "92:15:3-4", "teks": "إِلَّا ٱلْأَشْقَى", "alasan": "Hanya yang paling celaka yang masuk. Ini fa'il."},
+          {"lokasi": "78:12:1-2", "teks": "وَبَنَيْنَا فَوْقَكُمْ", "alasan": "Nashab karena zharaf."}
+        ],
+        "jawab": 1,
+        "alasan": "Manusia berkeluh kesah, kecuali yang shalat."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Sesudah إِلَّا",
+    "baris": [
+      {"kata": {"lokasi": "73:2:3-4", "teks": "إِلَّا قَلِيلًا", "dari": ["qalil"]}, "teks": "Lengkap, tanpa “tidak”: nashab"},
+      {"kata": {"lokasi": "4:66:14-15", "teks": "إِلَّا قَلِيلٌ", "dari": ["qalil"]}, "teks": "Lengkap, ada “tidak”: boleh dua"},
+      {"kata": {"lokasi": "3:144:3-4", "teks": "إِلَّا رَسُولٌ"}, "teks": "Kelompok tak disebut: ikut kalimat"}
+    ],
+    "isi": "Cari kelompoknya dulu. Kalau tidak disebut, tutup “tidak” dan إِلَّا, lalu baca i'rabnya seperti kalimat biasa.",
+    "selain": {"kata": {"lokasi": "1:7:5-6", "teks": "غَيْرِ ٱلْمَغْضُوبِ"}, "teks": "Sesudah “selain”: selalu jar."}
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru yang dikecualikan",
+      "syarat": ["isim=mustatsna"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "73:2", "kata": ["قُمِ", "ٱلَّيْلَ", "إِلَّا", "قَلِيلًا"]}],
+          "petunjuk": "Ketuk yang dikecualikan. Ada satu.",
+          "jawab": ["73:2:4"],
+          "umpan": {
+            "73:2:1": "Artinya bangunlah. Itu fi'il.",
+            "73:2:2": "Artinya malam hari. Ini kelompoknya.",
+            "73:2:3": "Artinya kecuali. Ini kata pengecualiannya.",
+            "73:2:4": "Benar, artinya sedikit."
+          },
+          "alasan": "Kalimatnya lengkap dan tanpa “tidak”, jadi nashab.",
+          "arti": {"ayat": "73:2", "teks": "bangunlah (untuk salat) di malam hari, kecuali sedikit (darinya),"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "26:77", "kata": ["فَإِنَّهُمْ", "عَدُوٌّ", "لِّىٓ", "إِلَّا", "رَبَّ", "ٱلْعَـٰلَمِينَ"]}],
+          "petunjuk": "Ketuk yang dikecualikan. Ada satu.",
+          "jawab": ["26:77:5"],
+          "umpan": {
+            "26:77:1": "Artinya maka sungguh, mereka. Ini kelompoknya.",
+            "26:77:2": "Artinya musuh. Itu khabar.",
+            "26:77:3": "Artinya bagiku. Itu huruf jar dan kata ganti.",
+            "26:77:4": "Artinya kecuali. Ini kata pengecualiannya.",
+            "26:77:5": "Benar, artinya Tuhan.",
+            "26:77:6": "Artinya semesta alam. Itu mudhaf ilaih."
+          },
+          "alasan": "Yang disembah kaumnya adalah musuh Nabi Ibrahim, kecuali Allah.",
+          "arti": {"ayat": "26:77", "teks": "karena sesungguhnya apa yang kamu sembah itu adalah musuhku, kecuali Tuhan Semesta Alam,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "74:39", "kata": ["إِلَّآ", "أَصْحَـٰبَ", "ٱلْيَمِينِ"]}],
+          "petunjuk": "Ketuk yang dikecualikan. Ada satu.",
+          "jawab": ["74:39:2"],
+          "umpan": {
+            "74:39:1": "Artinya kecuali. Ini kata pengecualiannya.",
+            "74:39:2": "Benar, artinya golongan. Ini mudhaf.",
+            "74:39:3": "Artinya kanan. Itu mudhaf ilaih."
+          },
+          "alasan": "Kelompoknya ada di ayat sebelumnya: tiap-tiap diri.",
+          "arti": {"ayat": "74:39", "teks": "kecuali golongan kanan,"}
+        },
+        {
+          "id": "buru-4",
+          "ayat": [{"lokasi": "26:171", "kata": ["إِلَّا", "عَجُوزًا", "فِى", "ٱلْغَـٰبِرِينَ"]}],
+          "petunjuk": "Ketuk yang dikecualikan. Ada satu.",
+          "jawab": ["26:171:2"],
+          "umpan": {
+            "26:171:1": "Artinya kecuali. Ini kata pengecualiannya.",
+            "26:171:2": "Benar, artinya seorang perempuan tua.",
+            "26:171:3": "Artinya di dalam. Itu huruf jar.",
+            "26:171:4": "Artinya yang tinggal. Itu isim majrur."
+          },
+          "alasan": "Kelompoknya keluarga Nabi Luth, di ayat sebelumnya.",
+          "arti": {"ayat": "26:171", "teks": "kecuali seorang perempuan tua (istrinya) yang termasuk dalam golongan yang tinggal."}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["qalil", "ajuz", "mushallin", "ihsan", "aduww"],
+          "kata": ["ihsan", "ajuz", "aduww", "qalil", "mushallin"],
+          "ingat": {
+            "qalil": "Lawan dari banyak.",
+            "ajuz": "Ada di asy-Syu'ara' ayat 171.",
+            "mushallin": "Seakar dengan kata salat.",
+            "ihsan": "Muncul dua kali di ar-Rahman ayat 60.",
+            "aduww": "Ada di asy-Syu'ara' ayat 77."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "73:2", "kata": ["قُمِ", "ٱلَّيْلَ", "إِلَّا", "قَلِيلًا"]},
+        {"lokasi": "26:171", "kata": ["إِلَّا", "عَجُوزًا", "فِى", "ٱلْغَـٰبِرِينَ"]},
+        {"lokasi": "55:60", "kata": ["هَلْ", "جَزَآءُ", "ٱلْإِحْسَـٰنِ", "إِلَّا", "ٱلْإِحْسَـٰنُ"]},
+        {"lokasi": "70:22", "kata": ["إِلَّا", "ٱلْمُصَلِّينَ"]},
+        {"lokasi": "26:77", "kata": ["فَإِنَّهُمْ", "عَدُوٌّ", "لِّىٓ", "إِلَّا", "رَبَّ", "ٱلْعَـٰلَمِينَ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "73:2:4",
+          "pilihan": ["qalil", "laylah", "khayr", "aktsar"],
+          "jawab": 0,
+          "alasan": "Istitsna', jadi nashab."
+        },
+        {"id": "ayat-2", "nyala": "26:171:2", "pilihan": ["untsa", "aduww", "ajuz", "ab"], "jawab": 2, "alasan": "Istitsna', jadi nashab."},
+        {"id": "ayat-3", "nyala": "55:60:5", "pilihan": ["jannah", "ihsan", "amal", "fitnah"], "jawab": 1, "alasan": "Khabar, jadi rafa'."},
+        {
+          "id": "ayat-4",
+          "nyala": "70:22:2",
+          "pilihan": ["sajidin", "muttaqin", "abrar", "mushallin"],
+          "jawab": 3,
+          "alasan": "Istitsna'. Tandanya ya'."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "26:77:2",
+          "pilihan": ["aduww", "rabb", "wadud", "dhayf"],
+          "jawab": 0,
+          "alasan": "Khabar inna, jadi rafa'."
+        }
+      ]
+    }
+  ]
+}

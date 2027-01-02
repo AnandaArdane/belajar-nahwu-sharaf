@@ -1,0 +1,222 @@
+{
+  "format": 1,
+  "tahap": 10,
+  "kata": [
+    {"id": "shabr", "ar": "صَبْر", "pelajaran": "10.1", "arti": [
+      {"arti": "sabar", "lokasi": "70:5:2", "kutipan": "dengan sabar yang baik"}
+    ]},
+    {"id": "jamil", "ar": "جَمِيل", "pelajaran": "10.1", "arti": [
+      {"arti": "baik", "lokasi": "70:5:3", "kutipan": "sabar yang baik"}
+    ]},
+    {"id": "hisab", "ar": "حِسَاب", "pelajaran": "10.1", "arti": [
+      {"arti": "pemeriksaan", "lokasi": "84:8:3", "kutipan": "pemeriksaan yang mudah"}
+    ]},
+    {"id": "yasir", "ar": "يَسِير", "pelajaran": "10.1", "arti": [
+      {"arti": "mudah", "lokasi": "84:8:4", "kutipan": "pemeriksaan yang mudah"}
+    ]},
+    {"id": "turats", "ar": "تُرَاث", "pelajaran": "10.1", "arti": [
+      {"arti": "harta pusaka", "lokasi": "89:19:2", "kutipan": "memakan harta pusaka"}
+    ]},
+    {"id": "tahta", "ar": "تَحْتَ", "pelajaran": "10.2", "arti": [
+      {"arti": "di bawah", "lokasi": "48:18:8", "kutipan": "di bawah pohon"}
+    ]},
+    {"id": "fawqa", "ar": "فَوْقَ", "pelajaran": "10.2", "arti": [
+      {"arti": "di atas", "lokasi": "78:12:2", "kutipan": "di atas kamu"}
+    ]},
+    {"id": "inda", "ar": "عِندَ", "pelajaran": "10.2", "arti": [
+      {"arti": "di sisi", "lokasi": "54:55:4", "kutipan": "di sisi Tuhan"}
+    ]},
+    {"id": "bayna", "ar": "بَيْنَ", "pelajaran": "10.2", "arti": [
+      {"arti": "antara", "lokasi": "55:20:1", "kutipan": "antara keduanya"}
+    ]},
+    {"id": "bada", "ar": "بَعْدَ", "pelajaran": "10.2", "arti": [
+      {"arti": "sesudah", "lokasi": "79:30:2", "kutipan": "sesudah itu"}
+    ]},
+    {"id": "isya", "ar": "عِشَآء", "pelajaran": "10.2", "arti": [
+      {"arti": "sore hari", "lokasi": "12:16:3", "kutipan": "pada sore hari"}
+    ]},
+    {"id": "khaif", "ar": "خَآئِف", "pelajaran": "10.3", "arti": [
+      {"arti": "rasa takut", "lokasi": "28:21:3", "kutipan": "dengan rasa takut"}
+    ]},
+    {"id": "dhaif", "ar": "ضَعِيف", "pelajaran": "10.3", "arti": [
+      {"arti": "lemah", "lokasi": "4:28:8", "kutipan": "bersifat lemah"}
+    ]},
+    {"id": "sajidin", "ar": "سَـٰجِدِين", "pelajaran": "10.3", "arti": [
+      {"arti": "bersujud", "lokasi": "26:46:3", "kutipan": "sambil bersujud"}
+    ]},
+    {"id": "masrur", "ar": "مَسْرُور", "pelajaran": "10.3", "arti": [
+      {"arti": "gembira", "lokasi": "84:9:4", "kutipan": "dengan gembira"}
+    ]},
+    {"id": "azwaj", "ar": "أَزْوَٰج", "pelajaran": "10.3", "arti": [
+      {"arti": "berpasang-pasangan", "lokasi": "78:8:2", "kutipan": "berpasang-pasangan"}
+    ]},
+    {"id": "qaim", "ar": "قَآئِم", "pelajaran": "10.3", "arti": [
+      {"arti": "berdiri", "lokasi": "62:11:9", "kutipan": "sedang berdiri"}
+    ]},
+    {"id": "kawkab", "ar": "كَوْكَب", "pelajaran": "10.4", "arti": [
+      {"arti": "bintang", "lokasi": "12:4:10", "kutipan": "sebelas bintang"}
+    ]},
+    {"id": "syayb", "ar": "شَيْب", "pelajaran": "10.4", "arti": [
+      {"arti": "uban", "lokasi": "19:4:9", "kutipan": "ditumbuhi uban"}
+    ]},
+    {"id": "dzira", "ar": "ذِرَاع", "pelajaran": "10.4", "arti": [
+      {"arti": "hasta", "lokasi": "69:32:6", "kutipan": "tujuh puluh hasta"}
+    ]},
+    {"id": "qawl", "ar": "قَوْل", "pelajaran": "10.4", "arti": [
+      {"arti": "perkataan", "lokasi": "41:33:3", "kutipan": "lebih baik perkataannya"}
+    ]},
+    {"id": "jadal", "ar": "جَدَل", "pelajaran": "10.4", "arti": [
+      {"arti": "membantah", "lokasi": "18:54:14", "kutipan": "paling banyak membantah"}
+    ]},
+    {"id": "imlaq", "ar": "إِمْلَـٰق", "pelajaran": "10.5", "arti": [
+      {"arti": "kemiskinan", "lokasi": "17:31:5", "kutipan": "takut kemiskinan"}
+    ]},
+    {"id": "mawt", "ar": "مَوْت", "pelajaran": "10.5", "arti": [
+      {"arti": "mati", "lokasi": "2:19:16", "kutipan": "takut akan mati"}
+    ]},
+    {"id": "mataa", "ar": "مَتَـٰع", "pelajaran": "10.5", "arti": [
+      {"arti": "kesenangan", "lokasi": "79:33:1", "kutipan": "untuk kesenanganmu"}
+    ]},
+    {"id": "jaza", "ar": "جَزَآء", "pelajaran": "10.5", "arti": [
+      {"arti": "balasan", "lokasi": "56:24:1", "kutipan": "Sebagai balasan"}
+    ]},
+    {"id": "mardhat", "ar": "مَرْضَات", "pelajaran": "10.5", "arti": [
+      {"arti": "keridaan", "lokasi": "2:207:7", "kutipan": "mencari keridaan Allah"}
+    ]},
+    {"id": "shawaiq", "ar": "صَوَٰعِق", "pelajaran": "10.5", "arti": [
+      {"arti": "petir", "lokasi": "2:19:14", "kutipan": "petir"}
+    ]},
+    {"id": "qalil", "ar": "قَلِيل", "pelajaran": "10.6", "arti": [
+      {"arti": "sedikit", "lokasi": "73:2:4", "kutipan": "kecuali sedikit"}
+    ]},
+    {"id": "ajuz", "ar": "عَجُوز", "pelajaran": "10.6", "arti": [
+      {"arti": "perempuan tua", "lokasi": "26:171:2", "kutipan": "seorang perempuan tua"}
+    ]},
+    {"id": "mushallin", "ar": "مُصَلِّين", "pelajaran": "10.6", "arti": [
+      {"arti": "yang mengerjakan salat", "lokasi": "70:22:2", "kutipan": "yang mengerjakan salat"}
+    ]},
+    {"id": "ihsan", "ar": "إِحْسَـٰن", "pelajaran": "10.6", "arti": [
+      {"arti": "kebaikan", "lokasi": "55:60:5", "kutipan": "kecuali kebaikan"}
+    ]},
+    {"id": "aduww", "ar": "عَدُوّ", "pelajaran": "10.6", "arti": [
+      {"arti": "musuh", "lokasi": "26:77:2", "kutipan": "adalah musuhku"}
+    ]},
+    {"id": "rayb", "ar": "رَيْب", "pelajaran": "10.7", "arti": [
+      {"arti": "keraguan", "lokasi": "2:2:4", "kutipan": "tidak ada keraguan padanya"}
+    ]},
+    {"id": "ikrah", "ar": "إِكْرَاه", "pelajaran": "10.7", "arti": [
+      {"arti": "paksaan", "lokasi": "2:256:2", "kutipan": "Tidak ada paksaan"}
+    ]},
+    {"id": "syarik", "ar": "شَرِيك", "pelajaran": "10.7", "arti": [
+      {"arti": "sekutu", "lokasi": "6:163:2", "kutipan": "Tiada sekutu"}
+    ]},
+    {"id": "wazar", "ar": "وَزَر", "pelajaran": "10.7", "arti": [
+      {"arti": "tempat berlindung", "lokasi": "75:11:3", "kutipan": "Tidak ada tempat berlindung"}
+    ]},
+    {"id": "dhayr", "ar": "ضَيْر", "pelajaran": "10.7", "arti": [
+      {"arti": "kemudaratan", "lokasi": "26:50:3", "kutipan": "Tidak ada kemudaratan"}
+    ]},
+    {"id": "isyrah", "ar": "ٱشْرَحْ", "pelajaran": "10.8", "arti": [
+      {"arti": "lapangkanlah", "lokasi": "20:25:3", "kutipan": "lapangkanlah untukku"}
+    ]},
+    {"id": "ighfir", "ar": "ٱغْفِرْ", "pelajaran": "10.8", "arti": [
+      {"arti": "ampunilah", "lokasi": "7:151:3", "kutipan": "ampunilah aku"}
+    ]},
+    {"id": "uqnuti", "ar": "ٱقْنُتِى", "pelajaran": "10.8", "arti": [
+      {"arti": "taatlah", "lokasi": "3:43:2", "kutipan": "taatlah kepada Tuhan-mu"}
+    ]},
+    {"id": "alqi", "ar": "أَلْقِ", "pelajaran": "10.8", "arti": [
+      {"arti": "lemparkanlah", "lokasi": "20:19:2", "kutipan": "Lemparkanlah ia"}
+    ]},
+    {"id": "nafs", "ar": "نَفْس", "pelajaran": "10.8", "arti": [
+      {"arti": "jiwa", "lokasi": "89:27:2", "kutipan": "jiwa yang tenang"}
+    ]},
+    {"id": "muthmainnah", "ar": "مُطْمَئِنَّة", "pelajaran": "10.8", "arti": [
+      {"arti": "yang tenang", "lokasi": "89:27:3", "kutipan": "jiwa yang tenang"}
+    ]},
+    {"id": "asma", "ar": "أَسْمَآء", "pelajaran": "10.9", "arti": [
+      {"arti": "nama-nama", "lokasi": "2:31:3", "kutipan": "nama-nama"}
+    ]},
+    {"id": "junud", "ar": "جُنُود", "pelajaran": "10.9", "arti": [
+      {"arti": "bala tentara", "lokasi": "26:95:1", "kutipan": "bala tentara iblis"}
+    ]},
+    {"id": "ajmaun", "ar": "أَجْمَعُون", "pelajaran": "10.9", "arti": [
+      {"arti": "semuanya", "lokasi": "26:95:3", "kutipan": "bala tentara iblis semuanya"}
+    ]},
+    {"id": "najja", "ar": "نَجَّيْنَـٰهُ", "pelajaran": "10.9", "arti": [
+      {"arti": "Kami selamatkan ia", "lokasi": "26:170:1", "kutipan": "Kami selamatkan ia"}
+    ]},
+    {"id": "ahl", "ar": "أَهْل", "pelajaran": "10.9", "arti": [
+      {"arti": "keluarga", "lokasi": "26:170:2", "kutipan": "beserta keluarganya"}
+    ]},
+    {"id": "kawakib", "ar": "كَوَاكِب", "pelajaran": "10.10", "arti": [
+      {"arti": "bintang-bintang", "lokasi": "37:6:6", "kutipan": "yaitu bintang-bintang"}
+    ]},
+    {"id": "zinah", "ar": "زِينَة", "pelajaran": "10.10", "arti": [
+      {"arti": "hiasan", "lokasi": "37:6:5", "kutipan": "dengan hiasan"}
+    ]},
+    {"id": "dzakar", "ar": "ذَكَر", "pelajaran": "10.10", "arti": [
+      {"arti": "laki-laki", "lokasi": "53:45:4", "kutipan": "laki-laki dan perempuan"}
+    ]},
+    {"id": "qital", "ar": "قِتَال", "pelajaran": "10.10", "arti": [
+      {"arti": "berperang", "lokasi": "2:217:5", "kutipan": "berperang"}
+    ]},
+    {"id": "sulthan", "ar": "سُلْطَـٰن", "pelajaran": "10.10", "arti": [
+      {"arti": "bukti", "lokasi": "23:45:7", "kutipan": "bukti yang nyata"}
+    ]},
+    {"id": "sab", "ar": "سَبْع", "pelajaran": "10.11", "arti": [
+      {"arti": "tujuh", "lokasi": "69:7:3", "kutipan": "tujuh malam"}
+    ]},
+    {"id": "tsamaniyah", "ar": "ثَمَـٰنِيَة", "pelajaran": "10.11", "arti": [
+      {"arti": "delapan", "lokasi": "69:7:5", "kutipan": "delapan hari"}
+    ]},
+    {"id": "sabun", "ar": "سَبْعُون", "pelajaran": "10.11", "arti": [
+      {"arti": "tujuh puluh", "lokasi": "69:32:5", "kutipan": "tujuh puluh hasta"}
+    ]},
+    {"id": "tsalatsin", "ar": "ثَلَـٰثِين", "pelajaran": "10.11", "arti": [
+      {"arti": "tiga puluh", "lokasi": "7:142:3", "kutipan": "tiga puluh malam"}
+    ]},
+    {"id": "alf", "ar": "أَلْف", "pelajaran": "10.11", "arti": [
+      {"arti": "seribu", "lokasi": "97:3:5", "kutipan": "seribu bulan"}
+    ]},
+    {"id": "najah", "ar": "نَعْجَة", "pelajaran": "10.11", "arti": [
+      {"arti": "kambing betina", "lokasi": "38:23:7", "kutipan": "ekor kambing betina"}
+    ]},
+    {"id": "qamar", "ar": "قَمَر", "pelajaran": "10.12", "arti": [
+      {"arti": "bulan", "lokasi": "74:32:2", "kutipan": "demi bulan"}
+    ]},
+    {"id": "thur", "ar": "طُور", "pelajaran": "10.12", "arti": [
+      {"arti": "bukit", "lokasi": "95:2:1", "kutipan": "demi bukit"}
+    ]},
+    {"id": "kanud", "ar": "كَنُود", "pelajaran": "10.12", "arti": [
+      {"arti": "sangat ingkar", "lokasi": "100:6:4", "kutipan": "sangat ingkar"}
+    ]},
+    {"id": "syadid", "ar": "شَدِيد", "pelajaran": "10.12", "arti": [
+      {"arti": "keras", "lokasi": "85:12:4", "kutipan": "benar-benar keras"}
+    ]},
+    {"id": "qadir", "ar": "قَادِر", "pelajaran": "10.12", "arti": [
+      {"arti": "kuasa", "lokasi": "86:8:4", "kutipan": "benar-benar kuasa"}
+    ]},
+    {"id": "hafizhin", "ar": "حَـٰفِظِين", "pelajaran": "10.12", "arti": [
+      {"arti": "yang mengawasi", "lokasi": "82:10:3", "kutipan": "yang mengawasi"}
+    ]},
+    {"id": "yakadu", "ar": "يَكَادُ", "pelajaran": "10.13", "arti": [
+      {"arti": "hampir", "lokasi": "43:52:10", "kutipan": "hampir tidak dapat menjelaskan"}
+    ]},
+    {"id": "asa", "ar": "عَسَىٰ", "pelajaran": "10.13", "arti": [
+      {"arti": "mudah-mudahan", "lokasi": "17:8:1", "kutipan": "Mudah-mudahan Tuhan-mu"}
+    ]},
+    {"id": "nima", "ar": "نِعْمَ", "pelajaran": "10.13", "arti": [
+      {"arti": "sebaik-baik", "lokasi": "38:30:4", "kutipan": "sebaik-baik hamba"}
+    ]},
+    {"id": "bisa", "ar": "بِئْسَ", "pelajaran": "10.13", "arti": [
+      {"arti": "seburuk-buruk", "lokasi": "67:6:6", "kutipan": "seburuk-buruk tempat kembali"}
+    ]},
+    {"id": "barq", "ar": "بَرْق", "pelajaran": "10.13", "arti": [
+      {"arti": "kilat", "lokasi": "2:20:2", "kutipan": "kilat itu menyambar"}
+    ]},
+    {"id": "mashir", "ar": "مَصِير", "pelajaran": "10.13", "arti": [
+      {"arti": "tempat kembali", "lokasi": "67:6:7", "kutipan": "seburuk-buruk tempat kembali"}
+    ]}
+  ]
+}

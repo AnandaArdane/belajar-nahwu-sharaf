@@ -1,0 +1,478 @@
+{
+  "format": 1,
+  "id": "10.8",
+  "judul": "Munada",
+  "gambaran": "Munada adalah isim yang dipanggil. Satu nama berakhir u, sedangkan panggilan yang berupa mudhaf berakhir a.",
+  "poin": ["Panggilan yang berakhir u", "Panggilan yang berakhir a", "Panggilan tanpa huruf panggil"],
+  "warna": "isim",
+  "kata": {"lokasi": "11:48:2", "teks": "يَـٰنُوحُ"},
+  "teori": {
+    "arti": {
+      "kartu": [{"nama": "Munada", "kata": {"lokasi": "11:48:2", "teks": "يَـٰنُوحُ"}, "arti": "Isim yang dipanggil.", "isi": "Artinya wahai Nuh."}],
+      "catatan": "Karena al-Quran penuh dengan panggilan dan doa. Huruf panggilnya kadang tidak ditulis."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Akhirnya u, mabni",
+          "baris": [
+            {
+              "teks": "Nama",
+              "ket": "Wahai Nuh",
+              "kata": {"lokasi": "11:48:2", "teks": "يَـٰنُوحُ", "bagian": ["يَـٰنُو", "حُ"], "tandai": [1]}
+            },
+            {
+              "teks": "Benda yang dituju langsung",
+              "ket": "Wahai bumi",
+              "kata": {"lokasi": "11:44:2", "teks": "يَـٰٓأَرْضُ", "bagian": ["يَـٰٓأَرْ", "ضُ"], "tandai": [1]}
+            }
+          ]
+        },
+        {
+          "judul": "Akhirnya a, nashab",
+          "baris": [
+            {"teks": "Mudhaf", "ket": "Wahai Ahli Kitab", "kata": {"lokasi": "3:64:2-3", "teks": "يَـٰٓأَهْلَ ٱلْكِتَـٰبِ"}},
+            {"teks": "Mudhaf juga", "ket": "Wahai Tuhan kami", "kata": {"lokasi": "2:127:8", "teks": "رَبَّنَا"}}
+          ]
+        }
+      ],
+      "awas": "رَبِّ, wahai Tuhanku, berakhir i tetapi bukan {jar|jar}. Asalnya ada ya' yang berarti “ku”, lalu dibuang."
+    },
+    "dalam": {
+      "judul": "Yang lain",
+      "isi": "Di kitab al-Ajurrumiyyah, ada lima jenis {munada|munada}.",
+      "baris": [
+        {
+          "teks": "Isim yang memakai ال",
+          "ket": "Butuh penyambung: wahai jiwa",
+          "kata": {"lokasi": "89:27:1-2", "teks": "يَـٰٓأَيَّتُهَا ٱلنَّفْسُ"}
+        },
+        {"teks": "Tanpa huruf panggil", "ket": "Wahai Yusuf", "kata": {"lokasi": "12:29:1", "teks": "يُوسُفُ"}},
+        {"teks": "Nakirah yang tidak tertentu", "ket": "Siapa saja. Jadi nashab dan bertanwin"},
+        {"teks": "Mirip mudhaf", "ket": "Punya pelengkap. Jadi nashab"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab munada. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Kalau memanggil satu orang, kita cukup berkata “Nuh!”. Kalau orangnya dijelaskan dengan kata lain, panggilannya lebih panjang: “anak Pak Ahmad!”.",
+          "Di bahasa Arab, panggilan pendek berakhir u, dan panggilan yang berupa {mudhaf|mudhaf} berakhir a."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kenapa akhir panggilan berbeda?",
+        "isi": [
+          "Di bahasa Arab, orang yang dipanggil disebut {munada|munada}. Bunyi akhirnya tergantung bentuk panggilannya.",
+          "Kalau cuma satu nama, akhirnya u tanpa {tanwin|tanwin}. Kalau dua kata yang digabung, seperti “utusan Allah”, kata pertamanya {nashab|nashab}."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Cirinya satu per satu",
+        "isi": [
+          "{nashab|Nashab} tidak selalu berbunyi a. Untuk jamak seperti “anak-anak”, tandanya ya'. Ada juga nama yang berakhir aa panjang, sehingga harakatnya tidak terdengar."
+        ],
+        "baris": [
+          {
+            "teks": "Satu nama",
+            "ket": "Berakhir u",
+            "kata": [{"bentuk": "آدَمُ"}]
+          },
+          {
+            "teks": "Mudhaf",
+            "ket": "Berakhir a",
+            "kata": [{"lokasi": "4:157:8", "teks": "رَسُولَ"}]
+          },
+          {
+            "teks": "Mudhaf yang jamak",
+            "ket": "Berakhir ii, nunnya dibuang",
+            "kata": [{"bentuk": "بَنِي"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Contoh panggilan",
+        "isi": "Lihat dulu panggilannya satu kata atau {mudhaf|mudhaf}, baru lihat bunyi akhirnya.",
+        "grup": [
+          {
+            "nama": "Satu nama",
+            "baris": [
+              {"nama": "Berakhir u", "arti": "wahai Adam", "kata": {"bentuk": "يَا آدَمُ"}, "baca": "yaa aadamu"},
+              {"nama": "Dhammahnya tersembunyi", "arti": "wahai Musa", "kata": {"bentuk": "يَا مُوسَىٰ"}, "baca": "yaa muusaa"}
+            ]
+          },
+          {
+            "nama": "Mudhaf",
+            "baris": [
+              {"nama": "Berakhir a", "arti": "wahai utusan Allah", "kata": {"bentuk": "يَا رَسُولَ اللَّهِ"}, "baca": "yaa rasuulallaahi"},
+              {
+                "nama": "Jamak, tandanya ya'",
+                "arti": "wahai anak cucu Adam",
+                "kata": {"bentuk": "يَا بَنِي آدَمَ"},
+                "baca": "yaa banii aadama"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Menentukan akhir munada",
+        "isi": "Sesudah يَا, periksa kata yang dipanggil.",
+        "baris": [
+          {
+            "teks": "Apakah ia mudhaf?",
+            "ket": "Kalau ya, nashab. Wahai hamba Allah",
+            "kata": [{"bentuk": "يَا عَبْدَ اللَّهِ"}]
+          },
+          {
+            "teks": "Apakah namanya atau orangnya tertentu?",
+            "ket": "Kalau ya, berakhir u tanpa tanwin",
+            "kata": [{"bentuk": "يَا زَيْدُ"}]
+          },
+          {
+            "teks": "Apakah siapa saja, tidak tertentu?",
+            "ket": "Kalau ya, nashab dan bertanwin",
+            "kata": [{"bentuk": "يَا رَجُلًا"}]
+          },
+          {
+            "teks": "Apakah memakai ال?",
+            "ket": "Selipkan ayyuhaa, atau ayyatuhaa untuk perempuan",
+            "kata": [{"bentuk": "يَا أَيُّهَا النَّاسُ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Fajr ayat 27",
+        "isi": "Cari yang dipanggil, lalu sifatnya.",
+        "ayat": {"lokasi": "89:27:1-3", "teks": "يَـٰٓأَيَّتُهَا ٱلنَّفْسُ ٱلْمُطْمَئِنَّةُ"},
+        "baris": [
+          {"arti": "wahai, untuk perempuan", "baca": "yaa ayyatuhaa", "kata": {"lokasi": "89:27:1", "teks": "يَـٰٓأَيَّتُهَا"}},
+          {"arti": "jiwa. Yang dipanggil", "baca": "an-nafsu", "kata": {"lokasi": "89:27:2", "teks": "ٱلنَّفْسُ"}},
+          {"arti": "yang tenang. Na'at", "baca": "al-muthma-innatu", "kata": {"lokasi": "89:27:3", "teks": "ٱلْمُطْمَئِنَّةُ"}}
+        ],
+        "penutup": "{isim|Isim} yang memakai ال tidak bisa langsung dipanggil, jadi diberi penyambung di depannya."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "{munada|Munada} yang berakhir u berarti {rafa|rafa'}",
+            "benar": "Bunyi u-nya tetap, jadi disebut {mabni|mabni} dengan {dhammah|dhammah}. Tempatnya {nashab|nashab}."
+          },
+          {
+            "salah": "Semua panggilan memakai يَا",
+            "benar": "Kadang dihapus. Banyak doa langsung dimulai dengan rabbanaa, artinya wahai Tuhan kami."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba dengarkan akhirnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu munada yang mabni dengan dhammah.",
+          "ajak": "Cari panggilan satu nama.",
+          "ubin": [
+            {"kata": {"lokasi": "11:48:2", "teks": "يَـٰنُوحُ"}},
+            {"kata": {"lokasi": "3:64:2-3", "teks": "يَـٰٓأَهْلَ ٱلْكِتَـٰبِ"}},
+            {"kata": {"lokasi": "11:44:2", "teks": "يَـٰٓأَرْضُ"}},
+            {"kata": {"lokasi": "2:127:8", "teks": "رَبَّنَا"}},
+            {"kata": {"lokasi": "12:29:1", "teks": "يُوسُفُ"}},
+            {"kata": {"lokasi": "7:151:2", "teks": "رَبِّ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang berakhir u.",
+          "nama": "Mabni dhammah",
+          "isi": "Benar. Ia bukan mudhaf, dan yang dipanggil sudah tertentu."
+        },
+        {
+          "minta": "“Wahai Tuhan kami” berbunyi a di huruf ba'. Kenapa?",
+          "ajak": "Hitung: satu kata atau gabungan?",
+          "ubin": [
+            {"teks": "mudhaf, jadi nashab"},
+            {"teks": "karena nama orang"},
+            {"teks": "karena huruf jar"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Ada “kami” di belakangnya.",
+          "nama": "Nashab",
+          "kata": {"lokasi": "2:127:8", "teks": "رَبَّنَا"},
+          "isi": "Benar. Tuhan kami adalah dua kata yang digabung, jadi mudhaf."
+        },
+        {
+          "minta": "Wahai utusan Allah. Mengapa kata “utusan” berakhir a?",
+          "ajak": "Utusan Allah adalah gabungan dua isim.",
+          "ubin": [
+            {"teks": "karena mudhaf"},
+            {"teks": "karena nama orang"},
+            {"teks": "karena nakirah"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Utusan siapa?",
+          "nama": "Mudhaf",
+          "isi": "Benar. Utusan siapa? Utusan Allah. Munada yang mudhaf selalu nashab."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Satu nama: berakhir u",
+      "isi": "Nama orang, atau benda yang dituju langsung, berakhir u tanpa {tanwin|tanwin}. Bunyi u-nya tetap, jadi disebut {mabni|mabni}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "wahai Nuh", "kata": {"lokasi": "11:48:2", "teks": "يَـٰنُوحُ", "bagian": ["يَـٰنُو", "حُ"], "tandai": [1]}},
+          {"label": "wahai bumi", "kata": {"lokasi": "11:44:2", "teks": "يَـٰٓأَرْضُ", "bagian": ["يَـٰٓأَرْ", "ضُ"], "tandai": [1]}}
+        ]
+      }
+    },
+    {
+      "judul": "Mudhaf: berakhir a",
+      "isi": "Kalau yang dipanggil berupa {mudhaf|mudhaf}, ia {nashab|nashab}. “Tuhan kami” dan “Ahli Kitab” adalah mudhaf.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "wahai Ahli Kitab", "kata": {"lokasi": "3:64:2-3", "teks": "يَـٰٓأَهْلَ ٱلْكِتَـٰبِ"}},
+          {"label": "wahai Tuhan kami", "kata": {"lokasi": "2:127:8", "teks": "رَبَّنَا"}}
+        ]
+      }
+    },
+    {
+      "judul": "Tanpa huruf panggil",
+      "isi": "Huruf panggilnya sering tidak disebut, terutama di dalam doa. Kamu mengenalinya dari artinya.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "wahai Yusuf", "kata": {"lokasi": "12:29:1", "teks": "يُوسُفُ"}},
+          {"label": "wahai Tuhan kami", "kata": {"lokasi": "44:12:1", "teks": "رَّبَّنَا"}},
+          {"label": "wahai Tuhanku", "kata": {"lokasi": "7:151:2", "teks": "رَبِّ"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang memuat munada?",
+    "syarat": "isim=munada",
+    "benar": "{kunci} memuat munada.",
+    "salah": "Bukan {pilihan}.",
+    "lulus": "Kamu bisa menemukan siapa yang dipanggil. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "71:1:2-3", "teks": "أَرْسَلْنَا نُوحًا", "alasan": "Kami mengutus Nuh. Nuh maf'ul bih."},
+          {"lokasi": "71:21:1-2", "teks": "قَالَ نُوحٌ", "alasan": "Nuh berkata. Nuh fa'il."},
+          {"lokasi": "11:46:1-2", "teks": "قَالَ يَـٰنُوحُ"},
+          {"lokasi": "54:9:3-4", "teks": "قَوْمُ نُوحٍ", "alasan": "Kaum Nuh. Nuh mudhaf ilaih."}
+        ],
+        "jawab": 2,
+        "alasan": "Wahai Nuh. Satu nama, jadi berakhir u."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "3:64:2-3", "teks": "يَـٰٓأَهْلَ ٱلْكِتَـٰبِ"},
+          {"lokasi": "98:1:6-7", "teks": "أَهْلِ ٱلْكِتَـٰبِ", "alasan": "Ahli Kitab di sini majrur."},
+          {"lokasi": "105:1:6-7", "teks": "بِأَصْحَـٰبِ ٱلْفِيلِ", "alasan": "Pasukan gajah. Di sini majrur."},
+          {"lokasi": "59:20:6-7", "teks": "ٱلْجَنَّةِ أَصْحَـٰبُ", "alasan": "Penghuni surga. Di sini mubtada."}
+        ],
+        "jawab": 0,
+        "alasan": "Wahai Ahli Kitab. Mudhaf, jadi nashab."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "1:2:3-4", "teks": "رَبِّ ٱلْعَـٰلَمِينَ", "alasan": "Tuhan semesta alam. Ikut lafal Allah yang jar."},
+          {"lokasi": "106:3:2-3", "teks": "رَبَّ هَـٰذَا", "alasan": "Menyembah Tuhan rumah ini. Maf'ul bih."},
+          {"lokasi": "113:1:3-4", "teks": "بِرَبِّ ٱلْفَلَقِ", "alasan": "Ada huruf jar di depannya."},
+          {"lokasi": "20:25:1-2", "teks": "قَالَ رَبِّ"}
+        ],
+        "jawab": 3,
+        "alasan": "Wahai Tuhanku. Ya'-nya dibuang."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "103:2:1-2", "teks": "إِنَّ ٱلْإِنسَـٰنَ", "alasan": "Sungguh, manusia. Itu isim inna."},
+          {"lokasi": "82:6:1-2", "teks": "يَـٰٓأَيُّهَا ٱلْإِنسَـٰنُ"},
+          {"lokasi": "96:2:1-2", "teks": "خَلَقَ ٱلْإِنسَـٰنَ", "alasan": "Menciptakan manusia. Maf'ul bih."},
+          {"lokasi": "99:3:1-2", "teks": "وَقَالَ ٱلْإِنسَـٰنُ", "alasan": "Manusia berkata. Itu fa'il."}
+        ],
+        "jawab": 1,
+        "alasan": "Wahai manusia. Ada ال, jadi butuh penyambung."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "12:4:2-3", "teks": "قَالَ يُوسُفُ", "alasan": "Yusuf berkata. Itu fa'il."},
+          {"lokasi": "12:11:7-8", "teks": "عَلَىٰ يُوسُفَ", "alasan": "Ada huruf jar di depannya."},
+          {"lokasi": "12:46:1-2", "teks": "يُوسُفُ أَيُّهَا"},
+          {"lokasi": "12:84:6-7", "teks": "يُوسُفَ وَٱبْيَضَّتْ", "alasan": "Ada huruf jar di depannya."}
+        ],
+        "jawab": 2,
+        "alasan": "Wahai Yusuf, tanpa huruf panggil."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Munada",
+    "baris": [
+      {"kata": {"lokasi": "11:48:2", "teks": "يَـٰنُوحُ", "bagian": ["يَـٰنُو", "حُ"], "tandai": [1]}, "teks": "Nama: u, mabni"},
+      {"kata": {"lokasi": "3:64:2-3", "teks": "يَـٰٓأَهْلَ ٱلْكِتَـٰبِ"}, "teks": "Mudhaf: a, nashab"},
+      {"kata": {"lokasi": "89:27:1-2", "teks": "يَـٰٓأَيَّتُهَا ٱلنَّفْسُ", "dari": ["nafs"]}, "teks": "Dengan ال: ada penyambung"},
+      {"kata": {"lokasi": "12:29:1", "teks": "يُوسُفُ"}, "teks": "Huruf panggilnya boleh hilang"}
+    ],
+    "isi": "Lihat dulu panggilannya: satu nama, {mudhaf|mudhaf}, atau memakai ال. Dari situ bunyi akhirnya bisa ditebak.",
+    "selain": {"kata": {"lokasi": "7:151:2", "teks": "رَبِّ"}, "teks": "Berakhir i, tetapi bukan jar."}
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua munada",
+      "syarat": ["isim=munada"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "3:43", "kata": ["يَـٰمَرْيَمُ", "ٱقْنُتِى", "لِرَبِّكِ", "وَٱسْجُدِى", "وَٱرْكَعِى", "مَعَ", "ٱلرَّٰكِعِينَ"]}],
+          "petunjuk": "Ketuk munadanya. Ada satu.",
+          "jawab": ["3:43:1"],
+          "umpan": {
+            "3:43:1": "Benar, artinya wahai Maryam.",
+            "3:43:2": "Artinya taatlah. Itu fi'il.",
+            "3:43:3": "Artinya kepada Tuhanmu. Itu jar.",
+            "3:43:4": "Artinya dan sujudlah. Itu fi'il.",
+            "3:43:5": "Artinya dan rukuklah. Itu fi'il.",
+            "3:43:6": "Artinya bersama. Itu zharaf.",
+            "3:43:7": "Artinya orang-orang yang rukuk. Itu mudhaf ilaih."
+          },
+          "alasan": "Satu nama, jadi berakhir u.",
+          "arti": {"ayat": "3:43", "teks": "Hai Maryam, taatlah kepada Tuhan-mu, sujud dan rukuklah bersama orang-orang yang rukuk."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "20:25", "kata": ["قَالَ", "رَبِّ", "ٱشْرَحْ", "لِى", "صَدْرِى"]}],
+          "petunjuk": "Ketuk munadanya. Ada satu.",
+          "jawab": ["20:25:2"],
+          "umpan": {
+            "20:25:1": "Artinya dia berkata. Itu fi'il.",
+            "20:25:2": "Benar, artinya wahai Tuhanku.",
+            "20:25:3": "Artinya lapangkanlah. Itu fi'il.",
+            "20:25:4": "Artinya untukku. Itu huruf jar dan kata ganti.",
+            "20:25:5": "Artinya dadaku. Itu maf'ul bih."
+          },
+          "alasan": "Tidak ada huruf panggilnya, tetapi artinya panggilan.",
+          "arti": {"ayat": "20:25", "teks": "Berkata Musa, \"Ya Tuhan-ku, lapangkanlah untukku dadaku,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "11:44:1-6", "kata": ["وَقِيلَ", "يَـٰٓأَرْضُ", "ٱبْلَعِى", "مَآءَكِ", "وَيَـٰسَمَآءُ", "أَقْلِعِى"]}],
+          "petunjuk": "Ketuk munadanya. Ada dua.",
+          "jawab": ["11:44:2", "11:44:5"],
+          "umpan": {
+            "11:44:1": "Artinya dan dikatakan. Itu fi'il.",
+            "11:44:2": "Benar, artinya wahai bumi. Cari lagi.",
+            "11:44:3": "Artinya telanlah. Itu fi'il.",
+            "11:44:4": "Artinya airmu. Itu maf'ul bih.",
+            "11:44:5": "Benar, artinya dan wahai langit. Cari lagi.",
+            "11:44:6": "Artinya berhentilah. Itu fi'il."
+          },
+          "alasan": "Bumi dan langit dipanggil langsung, jadi berakhir u."
+        },
+        {
+          "id": "buru-4",
+          "ayat": [{"lokasi": "44:12", "kata": ["رَّبَّنَا", "ٱكْشِفْ", "عَنَّا", "ٱلْعَذَابَ", "إِنَّا", "مُؤْمِنُونَ"]}],
+          "petunjuk": "Ketuk munadanya. Ada satu.",
+          "jawab": ["44:12:1"],
+          "umpan": {
+            "44:12:1": "Benar, artinya wahai Tuhan kami.",
+            "44:12:2": "Artinya lenyapkanlah. Itu fi'il.",
+            "44:12:3": "Artinya dari kami. Itu huruf jar dan kata ganti.",
+            "44:12:4": "Artinya azab itu. Itu maf'ul bih.",
+            "44:12:5": "Artinya sungguh, kami. Itu huruf dan kata ganti.",
+            "44:12:6": "Artinya orang-orang beriman. Itu khabar inna."
+          },
+          "alasan": "Mudhaf, jadi nashab.",
+          "arti": {"ayat": "44:12", "teks": "(Mereka berdoa), \"Ya Tuhan kami, lenyapkanlah dari kami azab itu. Sesungguhnya kami akan beriman.\""}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["isyrah", "ighfir", "uqnuti", "alqi", "nafs"],
+          "kata": ["nafs", "alqi", "isyrah", "uqnuti", "ighfir"],
+          "ingat": {
+            "isyrah": "Seakar dengan nama surah asy-Syarh.",
+            "ighfir": "Seakar dengan istighfar.",
+            "uqnuti": "Seakar dengan qunut.",
+            "alqi": "Perintah kepada Nabi Musa tentang tongkatnya.",
+            "nafs": "Bentuk jamaknya juga sering muncul di al-Quran."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "20:25", "kata": ["قَالَ", "رَبِّ", "ٱشْرَحْ", "لِى", "صَدْرِى"]},
+        {"lokasi": "3:43", "kata": ["يَـٰمَرْيَمُ", "ٱقْنُتِى", "لِرَبِّكِ", "وَٱسْجُدِى", "وَٱرْكَعِى", "مَعَ", "ٱلرَّٰكِعِينَ"]},
+        {"lokasi": "20:19", "kata": ["قَالَ", "أَلْقِهَا", "يَـٰمُوسَىٰ"]},
+        {"lokasi": "7:151:1-5", "kata": ["قَالَ", "رَبِّ", "ٱغْفِرْ", "لِى", "وَلِأَخِى"]},
+        {"lokasi": "89:27", "kata": ["يَـٰٓأَيَّتُهَا", "ٱلنَّفْسُ", "ٱلْمُطْمَئِنَّةُ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "20:25:3",
+          "pilihan": ["isyrah", "ighfir", "ihdi", "hab"],
+          "jawab": 0,
+          "alasan": "Perintah yang dipakai untuk meminta."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "3:43:2",
+          "pilihan": ["udkhuli", "uqnuti", "iqra", "alqi"],
+          "jawab": 1,
+          "alasan": "Perintah untuk perempuan."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "20:19:2",
+          "pilihan": ["qul", "udzkur", "alqi", "ishthabir"],
+          "jawab": 2,
+          "alasan": "Perintah kepada Nabi Musa."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "7:151:3",
+          "pilihan": ["isyrah", "hab", "qina", "ighfir"],
+          "jawab": 3,
+          "alasan": "Doa Nabi Musa sesudah memanggil Tuhannya."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "89:27:3",
+          "pilihan": ["aliyah", "muthmainnah", "hamiyah", "qiyamah"],
+          "jawab": 1,
+          "alasan": "Na'at dari jiwa."
+        }
+      ]
+    }
+  ]
+}

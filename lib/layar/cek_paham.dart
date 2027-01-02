@@ -215,6 +215,7 @@ class _LayarCekPahamState extends State<LayarCekPaham> {
             ukuran: 38,
             tinggi: 1.7,
             huruf: _hurufPilihan,
+            satuBaris: true,
           ),
         ),
       ),

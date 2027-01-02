@@ -1,0 +1,202 @@
+{
+  "format": 1,
+  "tahap": 10,
+  "judul": "al-Fajr 17–30",
+  "hasil": {
+    "isi": "Kamu sudah bisa membedakan isim nashab di surah ini menurut tugasnya.",
+    "ayat": [
+      {
+        "lokasi": "89:17",
+        "kata": ["كَلَّا ۖ", "بَل", "لَّا", "تُكْرِمُونَ", "ٱلْيَتِيمَ"],
+        "tandai": [],
+        "arti": "Sekali-kali tidak (demikian), sebenarnya kamu tidak memuliakan anak yatim,"
+      },
+      {
+        "lokasi": "89:18",
+        "kata": ["وَلَا", "تَحَـٰٓضُّونَ", "عَلَىٰ", "طَعَامِ", "ٱلْمِسْكِينِ"],
+        "tandai": [3],
+        "arti": "dan kamu tidak saling mengajak memberi makan orang miskin,"
+      },
+      {
+        "lokasi": "89:19",
+        "kata": ["وَتَأْكُلُونَ", "ٱلتُّرَاثَ", "أَكْلًا", "لَّمًّا"],
+        "tandai": [1, 2],
+        "arti": "dan kamu memakan harta pusaka dengan cara mencampurbaurkan (yang halal dan yang batil),"
+      },
+      {
+        "lokasi": "89:20",
+        "kata": ["وَتُحِبُّونَ", "ٱلْمَالَ", "حُبًّا", "جَمًّا"],
+        "tandai": [1, 2],
+        "arti": "dan kamu mencintai harta benda dengan kecintaan yang berlebihan."
+      },
+      {
+        "lokasi": "89:21",
+        "kata": ["كَلَّآ", "إِذَا", "دُكَّتِ", "ٱلْأَرْضُ", "دَكًّا", "دَكًّا"],
+        "tandai": [],
+        "arti": "Jangan (berbuat demikian). Apabila bumi digoncangkan berturut-turut,"
+      },
+      {
+        "lokasi": "89:22",
+        "kata": ["وَجَآءَ", "رَبُّكَ", "وَٱلْمَلَكُ", "صَفًّا", "صَفًّا"],
+        "tandai": [3, 4],
+        "arti": "dan datanglah Tuhan-mu; sedang malaikat berbaris-baris."
+      },
+      {
+        "lokasi": "89:23",
+        "kata": ["وَجِا۟ىٓءَ", "يَوْمَئِذٍۭ", "بِجَهَنَّمَ ۚ", "يَوْمَئِذٍ", "يَتَذَكَّرُ", "ٱلْإِنسَـٰنُ", "وَأَنَّىٰ", "لَهُ", "ٱلذِّكْرَىٰ"],
+        "tandai": [],
+        "arti": "Dan pada hari itu diperlihatkan neraka Jahanam; dan pada hari itu ingatlah manusia, akan tetapi tidak berguna lagi mengingat itu baginya."
+      },
+      {
+        "lokasi": "89:24",
+        "kata": ["يَقُولُ", "يَـٰلَيْتَنِى", "قَدَّمْتُ", "لِحَيَاتِى"],
+        "tandai": [],
+        "arti": "Dia mengatakan, \"Alangkah baiknya kiranya aku dahulu mengerjakan (amal saleh) untuk hidupku ini.\""
+      },
+      {
+        "lokasi": "89:25",
+        "kata": ["فَيَوْمَئِذٍ", "لَّا", "يُعَذِّبُ", "عَذَابَهُۥٓ", "أَحَدٌ"],
+        "tandai": [],
+        "arti": "Maka pada hari itu, tiada seorang pun yang menyiksa seperti siksa-Nya,"
+      },
+      {
+        "lokasi": "89:26",
+        "kata": ["وَلَا", "يُوثِقُ", "وَثَاقَهُۥٓ", "أَحَدٌ"],
+        "tandai": [],
+        "arti": "dan tiada seorang pun yang mengikat seperti ikatan-Nya."
+      },
+      {"lokasi": "89:27", "kata": ["يَـٰٓأَيَّتُهَا", "ٱلنَّفْسُ", "ٱلْمُطْمَئِنَّةُ"], "tandai": [0, 2], "arti": "Hai jiwa yang tenang."},
+      {
+        "lokasi": "89:28",
+        "kata": ["ٱرْجِعِىٓ", "إِلَىٰ", "رَبِّكِ", "رَاضِيَةً", "مَّرْضِيَّةً"],
+        "tandai": [3, 4],
+        "arti": "Kembalilah kepada Tuhan-mu dengan hati yang puas lagi diridai-Nya."
+      },
+      {"lokasi": "89:29", "kata": ["فَٱدْخُلِى", "فِى", "عِبَـٰدِى"], "tandai": [], "arti": "Maka masuklah ke dalam jemaah hamba-hamba-Ku,"},
+      {"lokasi": "89:30", "kata": ["وَٱدْخُلِى", "جَنَّتِى"], "tandai": [], "arti": "masuklah ke dalam surga-Ku."}
+    ]
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru maf'ul muthlaq",
+      "syarat": ["isim=maful-muthlaq"],
+      "soal": [
+        {
+          "id": "tutup-1",
+          "ayat": [{"lokasi": "89:19", "kata": ["وَتَأْكُلُونَ", "ٱلتُّرَاثَ", "أَكْلًا", "لَّمًّا"]}],
+          "petunjuk": "Ketuk maf'ul muthlaqnya. Ada satu.",
+          "jawab": ["89:19:3"],
+          "umpan": {
+            "89:19:1": "Artinya dan kalian memakan. Itu fi'ilnya.",
+            "89:19:2": "Artinya harta pusaka. Itu yang dimakan, maf'ul bih.",
+            "89:19:3": "Benar, artinya cara memakan. Seakar dengan memakan.",
+            "89:19:4": "Artinya mencampur semuanya. Itu na'at."
+          },
+          "alasan": "Ada tiga isim nashab. Yang mengulang fi'ilnya adalah maf'ul muthlaq.",
+          "arti": {"ayat": "89:19", "teks": "dan kamu memakan harta pusaka dengan cara mencampurbaurkan (yang halal dan yang batil),"}
+        },
+        {
+          "id": "tutup-2",
+          "ayat": [{"lokasi": "89:20", "kata": ["وَتُحِبُّونَ", "ٱلْمَالَ", "حُبًّا", "جَمًّا"]}],
+          "petunjuk": "Ketuk maf'ul muthlaqnya. Ada satu.",
+          "jawab": ["89:20:3"],
+          "umpan": {
+            "89:20:1": "Artinya dan kalian mencintai. Itu fi'ilnya.",
+            "89:20:2": "Artinya harta. Itu yang dicintai, maf'ul bih.",
+            "89:20:3": "Benar, artinya kecintaan. Seakar dengan mencintai.",
+            "89:20:4": "Artinya berlebihan. Itu na'at."
+          },
+          "alasan": "Sifat sesudahnya menjelaskan cara mencintainya.",
+          "arti": {"ayat": "89:20", "teks": "dan kamu mencintai harta benda dengan kecintaan yang berlebihan."}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru hal",
+      "syarat": ["isim=hal"],
+      "soal": [
+        {
+          "id": "tutup-3",
+          "ayat": [{"lokasi": "89:22", "kata": ["وَجَآءَ", "رَبُّكَ", "وَٱلْمَلَكُ", "صَفًّا", "صَفًّا"]}],
+          "petunjuk": "Ketuk hal-nya. Katanya diulang, jadi ada dua.",
+          "jawab": ["89:22:4", "89:22:5"],
+          "umpan": {
+            "89:22:1": "Artinya dan datang. Itu fi'il.",
+            "89:22:2": "Artinya Tuhanmu. Itu fa'il.",
+            "89:22:3": "Artinya dan malaikat. Itu ma'thuf.",
+            "89:22:4": "Benar, artinya berbaris. Cari lagi.",
+            "89:22:5": "Benar, artinya berbaris. Cari lagi."
+          },
+          "alasan": "Bagaimana keadaan para malaikat? Berbaris-baris.",
+          "arti": {"ayat": "89:22", "teks": "dan datanglah Tuhan-mu; sedang malaikat berbaris-baris."}
+        },
+        {
+          "id": "tutup-4",
+          "ayat": [{"lokasi": "89:28", "kata": ["ٱرْجِعِىٓ", "إِلَىٰ", "رَبِّكِ", "رَاضِيَةً", "مَّرْضِيَّةً"]}],
+          "petunjuk": "Ketuk hal-nya. Ada dua.",
+          "jawab": ["89:28:4", "89:28:5"],
+          "umpan": {
+            "89:28:1": "Artinya kembalilah. Itu fi'il amr.",
+            "89:28:2": "Artinya kepada. Itu huruf jar.",
+            "89:28:3": "Artinya Tuhanmu. Itu isim majrur.",
+            "89:28:4": "Benar, artinya dengan puas. Cari lagi.",
+            "89:28:5": "Benar, artinya dalam keadaan diridai. Cari lagi."
+          },
+          "alasan": "Kembali dalam keadaan bagaimana? Puas dan diridai.",
+          "arti": {"ayat": "89:28", "teks": "Kembalilah kepada Tuhan-mu dengan hati yang puas lagi diridai-Nya."}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru munada",
+      "syarat": ["isim=munada"],
+      "soal": [
+        {
+          "id": "tutup-5",
+          "ayat": [{"lokasi": "89:27", "kata": ["يَـٰٓأَيَّتُهَا", "ٱلنَّفْسُ", "ٱلْمُطْمَئِنَّةُ"]}],
+          "petunjuk": "Ketuk kata panggilannya. Ada satu.",
+          "jawab": ["89:27:1"],
+          "umpan": {
+            "89:27:1": "Benar, artinya wahai, untuk perempuan.",
+            "89:27:2": "Artinya jiwa. Ia yang dituju panggilan ini.",
+            "89:27:3": "Artinya yang tenang. Itu na'at."
+          },
+          "alasan": "Jiwa memakai ال, jadi butuh penyambung di depannya.",
+          "arti": {"ayat": "89:27", "teks": "Hai jiwa yang tenang."}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "89:19", "kata": ["وَتَأْكُلُونَ", "ٱلتُّرَاثَ", "أَكْلًا", "لَّمًّا"]},
+        {"lokasi": "89:20", "kata": ["وَتُحِبُّونَ", "ٱلْمَالَ", "حُبًّا", "جَمًّا"]},
+        {"lokasi": "89:27", "kata": ["يَـٰٓأَيَّتُهَا", "ٱلنَّفْسُ", "ٱلْمُطْمَئِنَّةُ"]},
+        {"lokasi": "89:18", "kata": ["وَلَا", "تَحَـٰٓضُّونَ", "عَلَىٰ", "طَعَامِ", "ٱلْمِسْكِينِ"]}
+      ],
+      "soal": [
+        {"id": "tutup-6", "nyala": "89:19:2", "pilihan": ["jannah", "turats", "mawt", "nafs"], "jawab": 1, "alasan": "Maf'ul bih dari memakan."},
+        {"id": "tutup-7", "nyala": "89:20:2", "pilihan": ["mal", "maa", "nafs", "awlad"], "jawab": 0, "alasan": "Maf'ul bih dari mencintai."},
+        {
+          "id": "tutup-8",
+          "nyala": "89:27:3",
+          "pilihan": ["aliyah", "hamiyah", "muthmainnah", "bayyinah"],
+          "jawab": 2,
+          "alasan": "Na'at dari jiwa, sama-sama rafa'."
+        },
+        {
+          "id": "tutup-9",
+          "nyala": "89:18:4",
+          "pilihan": ["libas", "mal", "habl", "thaam"],
+          "jawab": 3,
+          "alasan": "Ada huruf jar di depannya, jadi jar."
+        }
+      ]
+    }
+  ]
+}

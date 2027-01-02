@@ -1,0 +1,445 @@
+{
+  "format": 1,
+  "id": "10.9",
+  "judul": "Taukid",
+  "gambaran": "Taukid adalah kata penguat, seperti “semuanya”. I'rabnya ikut kata yang dikuatkan.",
+  "poin": ["Kata yang dipakai untuk menguatkan", "Dhamir yang kembali", "Bedanya dengan “setiap”"],
+  "warna": "isim",
+  "kata": {"lokasi": "15:30:2-3", "teks": "ٱلْمَلَـٰٓئِكَةُ كُلُّهُمْ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Taukid",
+          "kata": {"lokasi": "15:30:3", "teks": "كُلُّهُمْ"},
+          "arti": "Kata penguat. I'rabnya ikut kata yang dikuatkan.",
+          "isi": "Artinya semuanya. Para malaikat bersujud, semuanya."
+        }
+      ],
+      "catatan": "Karena {taukid|taukid} menutup celah salah paham. Tidak ada satu malaikat pun yang tertinggal."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Cirinya",
+          "baris": [
+            {
+              "teks": "Kata khususnya sedikit",
+              "ket": "Misalnya kull dan ajma'uun",
+              "kata": {"lokasi": "15:30:3-4", "teks": "كُلُّهُمْ أَجْمَعُونَ"}
+            },
+            {
+              "teks": "Ada dhamir yang kembali",
+              "ket": "Mereka semua",
+              "kata": {"lokasi": "15:30:3", "teks": "كُلُّهُمْ", "bagian": ["كُلُّ", "هُمْ"], "tandai": [1]}
+            },
+            {"teks": "I'rabnya ikut", "ket": "Sama-sama rafa'", "kata": {"lokasi": "15:30:2-3", "teks": "ٱلْمَلَـٰٓئِكَةُ كُلُّهُمْ"}}
+          ]
+        }
+      ],
+      "awas": "kata ini tidak selalu {taukid|taukid}. كُلِّ أَمْرٍ, segala urusan, adalah {idhafah|idhafah} biasa. Tidak ada dhamirnya."
+    },
+    "dalam": {
+      "judul": "Lihat i'rabnya ikut berubah",
+      "isi": "Kata yang sama, tiga akhir yang berbeda.",
+      "baris": [
+        {"teks": "Rafa'", "ket": "Para malaikat semuanya", "kata": {"lokasi": "15:30:2-3", "teks": "ٱلْمَلَـٰٓئِكَةُ كُلُّهُمْ"}},
+        {"teks": "Nashab", "ket": "Nama-nama semuanya", "kata": {"lokasi": "2:31:3-4", "teks": "ٱلْأَسْمَآءَ كُلَّهَا"}},
+        {"teks": "Jar", "ket": "Kitab-kitab semuanya", "kata": {"lokasi": "3:119:7-8", "teks": "بِٱلْكِتَـٰبِ كُلِّهِۦ"}},
+        {"teks": "Ada yang mengulang katanya", "ket": "Jauh, jauh sekali", "kata": {"lokasi": "23:36:1-2", "teks": "هَيْهَاتَ هَيْهَاتَ"}}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab taukid. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "“Semua orang datang, semuanya!” Kata terakhir tidak menambah informasi baru. Gunanya supaya pendengar tidak ragu: benar-benar semua, tanpa kecuali."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Bagian apa saja di dalam taukid?",
+        "isi": [
+          "{taukid|Taukid} biasanya terdiri dari dua bagian: kata penguat, lalu kata ganti yang menempel di belakangnya.",
+          "Kata ganti itu menunjuk orang atau benda yang dikuatkan. Untuk Zaid dipakai -hu, untuk para malaikat dipakai -hum. Akhir kata penguatnya ikut {irab|i'rab} kata yang dikuatkan."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Cirinya satu per satu",
+        "isi": ["أَجْمَعُونَ berbeda. Ia tidak memerlukan kata ganti."],
+        "baris": [
+          {
+            "teks": "Nafs dan 'ain",
+            "ket": "Dirinya sendiri, bukan orang lain",
+            "kata": [
+              {"bentuk": "نَفْس"},
+              {"bentuk": "عَيْن"}
+            ]
+          },
+          {
+            "teks": "Kull",
+            "ket": "Seluruhnya",
+            "kata": [{"bentuk": "كُلّ"}]
+          },
+          {
+            "teks": "Ajma'uun",
+            "ket": "Semuanya",
+            "kata": [{"lokasi": "15:30:4", "teks": "أَجْمَعُونَ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Kata penguat",
+        "isi": "Kata penguatnya paling belakang. Cocokkan bunyi akhirnya dengan kata yang dikuatkan.",
+        "grup": [
+          {
+            "baris": [
+              {"nama": "Nafs", "arti": "Zaid sendiri yang datang", "kata": {"bentuk": "جَاءَ زَيْدٌ نَفْسُهُ"}, "baca": "zaidun nafsuhu"},
+              {
+                "nama": "'Ain",
+                "arti": "aku melihat Zaid sendiri",
+                "kata": {"bentuk": "رَأَيْتُ زَيْدًا عَيْنَهُ"},
+                "baca": "zaidan 'ainahu"
+              },
+              {
+                "nama": "Kull",
+                "arti": "aku membaca kitab itu seluruhnya",
+                "kata": {"bentuk": "قَرَأْتُ الْكِتَابَ كُلَّهُ"},
+                "baca": "al-kitaaba kullahu"
+              },
+              {
+                "nama": "Ajma'uun",
+                "arti": "kaum itu datang semuanya",
+                "kata": {"bentuk": "جَاءَ الْقَوْمُ أَجْمَعُونَ"},
+                "baca": "al-qaumu ajma'uuna"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Memeriksa taukid",
+        "isi": "Contohnya ٱلْمَلَـٰٓئِكَةُ كُلُّهُمْ.",
+        "baris": [
+          {
+            "teks": "Cari kata penguatnya",
+            "ket": "Kulluhum, semuanya",
+            "kata": [{"lokasi": "15:30:3", "teks": "كُلُّهُمْ"}]
+          },
+          {"teks": "Cari kata gantinya", "ket": "Hum, artinya mereka. Siapa mereka? Para malaikat"},
+          {"teks": "Cocokkan i'rabnya", "ket": "Malaikat berakhir u, kullu juga berakhir u"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Hijr ayat 30",
+        "isi": "Ada dua kata penguat di ayat ini. Lihat akhirnya.",
+        "ayat": {"lokasi": "15:30:1-4", "teks": "فَسَجَدَ ٱلْمَلَـٰٓئِكَةُ كُلُّهُمْ أَجْمَعُونَ"},
+        "baris": [
+          {"arti": "maka bersujud", "baca": "fa-sajada", "kata": {"lokasi": "15:30:1", "teks": "فَسَجَدَ"}},
+          {"arti": "para malaikat. Fa'il", "baca": "al-malaa-ikatu", "kata": {"lokasi": "15:30:2", "teks": "ٱلْمَلَـٰٓئِكَةُ"}},
+          {"arti": "semuanya. Taukid", "baca": "kulluhum", "kata": {"lokasi": "15:30:3", "teks": "كُلُّهُمْ"}},
+          {
+            "arti": "bersama-sama. Taukid lagi",
+            "baca": "ajma'uuna",
+            "kata": {"lokasi": "15:30:4", "teks": "أَجْمَعُونَ", "bagian": ["أَجْمَعُ", "ونَ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Semuanya {rafa|rafa'}, karena yang dikuatkan rafa'."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "كُلّ di depan {isim|isim} juga {taukid|taukid}",
+            "benar": "Kalau ia di depan, misalnya “setiap jiwa”, ia {mudhaf|mudhaf}. {taukid|Taukid} selalu di belakang yang dikuatkan, dan punya kata ganti."
+          },
+          {"salah": "نَفْس selalu berarti jiwa", "benar": "Sebagai {taukid|taukid}, artinya sendiri atau orangnya langsung."}
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari penguatnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu كُلّ yang menjadi taukid.",
+          "ajak": "Cari kata ganti di belakangnya.",
+          "ubin": [
+            {"kata": {"lokasi": "15:30:2-3", "teks": "ٱلْمَلَـٰٓئِكَةُ كُلُّهُمْ"}},
+            {"kata": {"lokasi": "97:4:8-9", "teks": "كُلِّ أَمْرٍ"}},
+            {"kata": {"lokasi": "2:31:3-4", "teks": "ٱلْأَسْمَآءَ كُلَّهَا"}},
+            {"kata": {"lokasi": "2:60:16-17", "teks": "كُلُّ أُنَاسٍ"}},
+            {"kata": {"lokasi": "3:119:7-8", "teks": "بِٱلْكِتَـٰبِ كُلِّهِۦ"}},
+            {"kata": {"lokasi": "2:281:9-10", "teks": "كُلُّ نَفْسٍ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang ada kata gantinya.",
+          "nama": "Taukid",
+          "isi": "Benar. Ada dhamir yang kembali ke kata di depannya."
+        },
+        {
+          "minta": "Kenapa كُلَّهَا nashab?",
+          "ajak": "Apa i'rab kata nama-nama?",
+          "ubin": [
+            {"teks": "karena ikut nama-nama"},
+            {"teks": "karena menjadi hal"},
+            {"teks": "karena selalu nashab"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Lihat kata di depannya.",
+          "nama": "Ikut nashab",
+          "kata": {"lokasi": "2:31:3-4", "teks": "ٱلْأَسْمَآءَ كُلَّهَا"},
+          "isi": "Benar. Nama-nama adalah maf'ul bih, jadi penguatnya ikut nashab."
+        },
+        {
+          "minta": "Aku membaca kitab itu seluruhnya. Kenapa kulla berakhir a?",
+          "ajak": "Apa i'rab kata kitab di kalimat itu?",
+          "ubin": [
+            {"teks": "ikut kata kitab"},
+            {"teks": "karena fa'il"},
+            {"teks": "karena hal"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Ia ikut kata di depannya.",
+          "nama": "Ikut kitab",
+          "kata": {"bentuk": "كُلَّهُ"},
+          "isi": "Benar. Kitab maf'ul bih yang nashab, jadi taukidnya ikut nashab."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Kata penguat",
+      "isi": "Kata kull, nafs, dan 'ain diberi dhamir yang kembali ke kata di depannya. Hum di sini artinya para malaikat.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "15:30:2-3", "teks": "ٱلْمَلَـٰٓئِكَةُ كُلُّهُمْ"}}
+    },
+    {
+      "judul": "I'rabnya ikut",
+      "isi": "Yang dikuatkan {nashab|nashab}, taukidnya nashab. Yang dikuatkan {jar|jar}, taukidnya jar.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "nama-nama semuanya", "kata": {"lokasi": "2:31:3-4", "teks": "ٱلْأَسْمَآءَ كُلَّهَا", "dari": ["asma"]}},
+          {"label": "kitab-kitab semuanya", "kata": {"lokasi": "3:119:7-8", "teks": "بِٱلْكِتَـٰبِ كُلِّهِۦ"}}
+        ]
+      }
+    },
+    {
+      "judul": "Kalau berarti “setiap”",
+      "isi": "Kalau di depan {isim|isim} dan tanpa dhamir, kata kull menjadi {mudhaf|mudhaf}. Artinya setiap, dan itu bukan {taukid|taukid}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "tiap-tiap diri", "kata": {"lokasi": "74:38:1-2", "teks": "كُلُّ نَفْسٍۭ"}},
+          {"label": "pasangan, semuanya", "kata": {"lokasi": "36:36:4-5", "teks": "ٱلْأَزْوَٰجَ كُلَّهَا"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang memuat taukid?",
+    "syarat": "isim=taukid",
+    "benar": "{kunci} memuat taukid.",
+    "salah": "Bukan {pilihan}.",
+    "lulus": "Kamu bisa membedakan “semuanya” dan “setiap”. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "97:4:8-9", "teks": "كُلِّ أَمْرٍ", "alasan": "Segala urusan. Tanpa dhamir, jadi mudhaf."},
+          {"lokasi": "15:30:2-3", "teks": "ٱلْمَلَـٰٓئِكَةُ كُلُّهُمْ"},
+          {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ", "alasan": "Pertolongan Allah. Itu idhafah."},
+          {"lokasi": "89:27:2-3", "teks": "ٱلنَّفْسُ ٱلْمُطْمَئِنَّةُ", "alasan": "Jiwa yang tenang. Itu na'at."}
+        ],
+        "jawab": 1,
+        "alasan": "Para malaikat, semuanya. Sama-sama rafa'."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "74:38:1-2", "teks": "كُلُّ نَفْسٍۭ", "alasan": "Tiap-tiap diri. Tanpa dhamir, jadi mudhaf."},
+          {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ", "alasan": "Jalan yang lurus. Itu na'at."},
+          {"lokasi": "95:1:1-2", "teks": "وَٱلتِّينِ وَٱلزَّيْتُونِ", "alasan": "Tin dan zaitun. Itu ma'thuf."},
+          {"lokasi": "2:31:3-4", "teks": "ٱلْأَسْمَآءَ كُلَّهَا"}
+        ],
+        "jawab": 3,
+        "alasan": "Nama-nama, semuanya. Sama-sama nashab."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "54:42:2-3", "teks": "بِـَٔايَـٰتِنَا كُلِّهَا"},
+          {"lokasi": "97:4:2-3", "teks": "ٱلْمَلَـٰٓئِكَةُ وَٱلرُّوحُ", "alasan": "Malaikat dan Ruh. Itu ma'thuf."},
+          {"lokasi": "2:281:9-10", "teks": "كُلُّ نَفْسٍ", "alasan": "Tiap-tiap diri. Tanpa dhamir, jadi mudhaf."},
+          {"lokasi": "73:5:4-5", "teks": "قَوْلًا ثَقِيلًا", "alasan": "Perkataan yang berat. Itu na'at."}
+        ],
+        "jawab": 0,
+        "alasan": "Ayat-ayat Kami, semuanya. Sama-sama jar."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "75:2:3-4", "teks": "بِٱلنَّفْسِ ٱللَّوَّامَةِ", "alasan": "Jiwa yang menyesali. Itu na'at."},
+          {"lokasi": "2:60:16-17", "teks": "كُلُّ أُنَاسٍ", "alasan": "Tiap-tiap suku. Tanpa dhamir, jadi mudhaf."},
+          {"lokasi": "36:36:4-5", "teks": "ٱلْأَزْوَٰجَ كُلَّهَا"},
+          {"lokasi": "97:3:1-2", "teks": "لَيْلَةُ ٱلْقَدْرِ", "alasan": "Malam kemuliaan. Itu idhafah."}
+        ],
+        "jawab": 2,
+        "alasan": "Pasangan-pasangan, semuanya. Sama-sama nashab."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "83:6:3-4", "teks": "ٱلنَّاسُ لِرَبِّ", "alasan": "Untuk Tuhan semesta alam. Itu idhafah."},
+          {"lokasi": "26:95:2-3", "teks": "إِبْلِيسَ أَجْمَعُونَ"},
+          {"lokasi": "97:4:8-9", "teks": "كُلِّ أَمْرٍ", "alasan": "Segala urusan. Tanpa dhamir, jadi mudhaf."},
+          {"lokasi": "106:2:3-4", "teks": "ٱلشِّتَآءِ وَٱلصَّيْفِ", "alasan": "Musim dingin dan panas. Itu ma'thuf."}
+        ],
+        "jawab": 1,
+        "alasan": "Bala tentara Iblis, semuanya."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Taukid",
+    "baris": [
+      {"kata": {"lokasi": "15:30:2-3", "teks": "ٱلْمَلَـٰٓئِكَةُ كُلُّهُمْ"}, "teks": "Ikut rafa'"},
+      {"kata": {"lokasi": "2:31:3-4", "teks": "ٱلْأَسْمَآءَ كُلَّهَا", "dari": ["asma"]}, "teks": "Ikut nashab"},
+      {"kata": {"lokasi": "3:119:7-8", "teks": "بِٱلْكِتَـٰبِ كُلِّهِۦ"}, "teks": "Ikut jar"},
+      {"kata": {"lokasi": "26:95:3", "teks": "أَجْمَعُونَ", "dari": ["ajmaun"]}, "teks": "Yang ini tanpa dhamir"}
+    ],
+    "isi": "{taukid|Taukid} ada di belakang yang dikuatkan dan i'rabnya ikut. Kata kull harus punya dhamir yang kembali.",
+    "selain": {"kata": {"lokasi": "74:38:1-2", "teks": "كُلُّ نَفْسٍۭ"}, "teks": "Tanpa dhamir: setiap, mudhaf."}
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua taukid",
+      "syarat": ["isim=taukid"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "15:30", "kata": ["فَسَجَدَ", "ٱلْمَلَـٰٓئِكَةُ", "كُلُّهُمْ", "أَجْمَعُونَ"]}],
+          "petunjuk": "Ketuk taukidnya. Ada dua.",
+          "jawab": ["15:30:3", "15:30:4"],
+          "umpan": {
+            "15:30:1": "Artinya maka bersujud. Itu fi'il.",
+            "15:30:2": "Artinya para malaikat. Itu fa'il, yang dikuatkan.",
+            "15:30:3": "Benar, artinya semuanya. Cari lagi.",
+            "15:30:4": "Benar, artinya bersama-sama. Cari lagi."
+          },
+          "alasan": "Dua taukid bertumpuk untuk menguatkan para malaikat.",
+          "arti": {"ayat": "15:30", "teks": "Maka bersujudlah para malaikat itu semuanya bersama-sama,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "26:95", "kata": ["وَجُنُودُ", "إِبْلِيسَ", "أَجْمَعُونَ"]}],
+          "petunjuk": "Ketuk taukidnya. Ada satu.",
+          "jawab": ["26:95:3"],
+          "umpan": {
+            "26:95:1": "Artinya dan bala tentara. Ini yang dikuatkan.",
+            "26:95:2": "Artinya Iblis. Itu mudhaf ilaih.",
+            "26:95:3": "Benar, artinya semuanya."
+          },
+          "alasan": "Yang dikuatkan rafa', jadi taukidnya berakhir wawu dan nun.",
+          "arti": {"ayat": "26:95", "teks": "dan bala tentara iblis semuanya."}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "54:42:1-3", "kata": ["كَذَّبُوا۟", "بِـَٔايَـٰتِنَا", "كُلِّهَا"]}],
+          "petunjuk": "Ketuk taukidnya. Ada satu.",
+          "jawab": ["54:42:3"],
+          "umpan": {
+            "54:42:1": "Artinya mereka mendustakan. Itu fi'il.",
+            "54:42:2": "Artinya ayat-ayat Kami. Ini yang dikuatkan.",
+            "54:42:3": "Benar, artinya semuanya."
+          },
+          "alasan": "Yang dikuatkan jar, jadi taukidnya ikut jar."
+        },
+        {
+          "id": "buru-4",
+          "ayat": [{"lokasi": "26:170", "kata": ["فَنَجَّيْنَـٰهُ", "وَأَهْلَهُۥٓ", "أَجْمَعِينَ"]}],
+          "petunjuk": "Ketuk taukidnya. Ada satu.",
+          "jawab": ["26:170:3"],
+          "umpan": {
+            "26:170:1": "Artinya lalu Kami menyelamatkannya. Itu fi'il.",
+            "26:170:2": "Artinya dan keluarganya. Ini yang dikuatkan.",
+            "26:170:3": "Benar, artinya semuanya."
+          },
+          "alasan": "Yang dikuatkan nashab, jadi tandanya ya'.",
+          "arti": {"ayat": "26:170", "teks": "Lalu, Kami selamatkan ia beserta keluarganya semua,"}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["asma", "junud", "ajmaun", "najja", "ahl"],
+          "kata": ["ahl", "ajmaun", "asma", "najja", "junud"],
+          "ingat": {
+            "asma": "Yang diajarkan kepada Nabi Adam.",
+            "junud": "Pasukan Iblis.",
+            "ajmaun": "Seakar dengan jamaah.",
+            "najja": "Wazannya فَعَّلَ.",
+            "ahl": "Bisa juga berarti penduduk atau pemilik."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "2:31:1-4", "kata": ["وَعَلَّمَ", "ءَادَمَ", "ٱلْأَسْمَآءَ", "كُلَّهَا"]},
+        {"lokasi": "26:95", "kata": ["وَجُنُودُ", "إِبْلِيسَ", "أَجْمَعُونَ"]},
+        {"lokasi": "26:95", "kata": ["وَجُنُودُ", "إِبْلِيسَ", "أَجْمَعُونَ"]},
+        {"lokasi": "26:170", "kata": ["فَنَجَّيْنَـٰهُ", "وَأَهْلَهُۥٓ", "أَجْمَعِينَ"]},
+        {"lokasi": "26:170", "kata": ["فَنَجَّيْنَـٰهُ", "وَأَهْلَهُۥٓ", "أَجْمَعِينَ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "2:31:3",
+          "pilihan": ["ayat", "asma", "kutub", "abwab"],
+          "jawab": 1,
+          "alasan": "Maf'ul bih yang dikuatkan."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "26:95:1",
+          "pilihan": ["junud", "ashhab", "fujjar", "jinnah"],
+          "jawab": 0,
+          "alasan": "Yang dikuatkan oleh “semuanya”."
+        },
+        {"id": "ayat-3", "nyala": "26:95:3", "pilihan": ["qalil", "ahad", "afwaj", "ajmaun"], "jawab": 3, "alasan": "Taukid, ikut rafa'."},
+        {
+          "id": "ayat-4",
+          "nyala": "26:170:2",
+          "pilihan": ["qawm", "awlad", "ahl", "dhayf"],
+          "jawab": 2,
+          "alasan": "Yang dikuatkan oleh “semuanya”."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "26:170:1",
+          "pilihan": ["najja", "akhraja", "anzala", "ahlaka"],
+          "jawab": 0,
+          "alasan": "Fi'il wazan فَعَّلَ."
+        }
+      ]
+    }
+  ]
+}

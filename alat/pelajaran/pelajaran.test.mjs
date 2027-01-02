@@ -151,7 +151,10 @@ test('istilah yang belum sampai hanya boleh muncul sebagai tautan di penjelasan'
   const p = salin(berkas['2.3']);
   p.latihan[0].soal[0].alasan = 'Diawali ال, seperti isim setelah {hurufjar|huruf jar}.';
   assert.deepEqual(periksaPelajaran(p, r), []);
-  ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {munada|munada}.'; }, /belum punya ringkasan/);
+  const kosong = salin(r.istilah);
+  delete kosong.istilah.munada.arti;
+  delete kosong.istilah.munada.contoh;
+  ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {munada|munada}.'; }, /belum punya ringkasan/, { ...r, istilah: kosong });
   ditolak('2.2', (p) => { p.langkah[0].isi = 'Lihat {isim|isim.'; }, /tidak berpasangan/);
 });
 
@@ -1142,4 +1145,62 @@ test('nama wazan harus pola ف ع ل dan punya rujukan', () => {
   assert.deepEqual(dengan({ 'أَفْعَلَ': "Syadza al-'Arf" }), []);
   assert.ok(dengan({ 'أَخْرَجَ': "Syadza al-'Arf" }).some((m) => /bukan pola/.test(m)));
   assert.ok(dengan({ 'أَفْعَلَ': '' }).some((m) => /rujukannya belum diisi/.test(m)));
+});
+
+test('kartu dan istilah memakai bentuk kitab hanya kalau alasannya ditulis di tanpaAyat', () => {
+  assert.deepEqual(periksaPelajaran(pelajaran['10.5.json'], r), []);
+  const tanpa = { ...r, bentuk: { ...r.bentuk, tanpaAyat: {} } };
+  assert.match(periksaPelajaran(pelajaran['10.5.json'], tanpa).join('\n'), /cuma boleh di uraian/);
+  assert.match(periksaMateri(tanpa).join('\n'), /istilah\.mafulmaah\S* bentuk contoh cuma boleh di uraian/);
+  assert.match(periksaMateri({ ...r, bentuk: { ...r.bentuk, tanpaAyat: { 'وَالْجَيْشَ': '' } } }).join('\n'), /alasannya belum diisi/);
+  assert.match(periksaMateri({ ...r, bentuk: { ...r.bentuk, tanpaAyat: { 'زَيْدَنِ': 'x' } } }).join('\n'), /belum ada di bentuk/);
+});
+
+test('pelengkap kalimat di Tahap 10 mengikuti label sumber, dan yang meragukan tidak dipakai', () => {
+  const uji = (syarat, hasil, ...lokasi) => {
+    for (const l of lokasi) assert.equal(penuhi(`isim=${syarat}`, r.kata.get(l), r), hasil, `${syarat} ${l} ${r.kata.get(l).teks}`);
+  };
+  uji('maful-muthlaq', true, '80:25:4', '89:19:3');
+  uji('maful-muthlaq', false, '80:25:3', '110:1:3');
+  uji('zharaf', true, '82:15:2', '78:12:2');
+  uji('zharaf', false, '2:48:2', '1:4:2'); // akan hari itu, dan hari pembalasan yang jar
+  uji('hal', true, '28:21:3', '110:2:7');
+  uji('hal', false, '1:6:3');
+  uji('tamyiz', true, '12:4:10', '19:4:9');
+  uji('tamyiz', false, '28:21:3');
+  uji('maful-liajlih', true, '2:19:15');
+  uji('mustatsna', true, '73:2:4', '2:34:8');
+  uji('mustatsna', false, '3:144:4'); // إِلَّا رَسُولٌ, khabar
+  uji('isim-la', true, '2:2:4');
+  uji('munada', true, '11:48:2', '12:29:1');
+  uji('munada', false, '71:21:2');
+  uji('badal', true, '7:142:15');
+  // Kedua penguat di 15:30, walaupun sumber memberi label lain ke أَجْمَعُونَ. كُلّ tanpa dhamir bukan penguat.
+  uji('taukid', true, '15:30:3', '15:30:4');
+  uji('taukid', false, '97:4:8', '74:38:1');
+  uji('adad', true, '69:7:3', '97:3:5', '74:30:2');
+  uji('adad', null, '112:1:4'); // أَحَدٌ
+  uji('adad', false, '69:7:4');
+});
+
+test('pilihan dua kata di Tahap 10 memenuhi syarat kalau salah satu katanya memenuhi', () => {
+  const masalah = (ayat, a, b) => {
+    const p = salin(pelajaran['10.3.json']);
+    const teks = [a, b].map((n) => r.kata.get(`${ayat}:${n}`).teks).join(' ');
+    p.cek.soal[0].pilihan[0] = { lokasi: `${ayat}:${a}-${b}`, teks, alasan: 'x' };
+    return periksaPelajaran(p, r).join('\n');
+  };
+  assert.match(masalah('62:11', 8, 9), /juga memenuhi isim=hal/);
+  assert.doesNotMatch(masalah('104:2', 2, 3), /juga memenuhi/);
+});
+
+test('wawu sumpah, lam penguat, dan fi\'il khusus dikenali dari sumbernya', () => {
+  const cek = (syarat, lokasi) => penuhi(syarat, r.kata.get(lokasi), r);
+  assert.equal(cek('isim=sumpah', '95:1:1'), true); // وَٱلتِّينِ
+  assert.equal(cek('isim=sumpah', '95:1:2'), false); // وَٱلزَّيْتُونِ, wawunya menyambung
+  assert.equal(cek('isim=penguat', '85:12:4'), true); // لَشَدِيدٌ
+  assert.equal(cek('isim=penguat', '100:6:3'), false); // لِرَبِّهِۦ, lamnya huruf jar
+  for (const [l, hampir, pujian] of [['2:20:1', true, false], ['17:8:1', true, false], ['38:30:4', false, true], ['67:6:6', false, true], ['96:2:1', false, false]]) {
+    assert.deepEqual([cek('fiil=hampir', l), cek('fiil=pujian', l)], [hampir, pujian], l);
+  }
 });

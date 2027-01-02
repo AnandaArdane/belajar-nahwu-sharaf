@@ -1,0 +1,495 @@
+{
+  "format": 1,
+  "id": "10.13",
+  "judul": "Fi'il khusus: كَادَ، عَسَىٰ، نِعْمَ، بِئْسَ",
+  "pendek": "Fi'il khusus",
+  "gambaran": "Empat fi'il ini butuh pelengkap: hampir apa, semoga apa, sebaik-baik apa, dan seburuk-buruk apa.",
+  "poin": ["Khabar yang berupa mudhari'", "Kata untuk memuji dan mencela", "Isim rafa' sesudahnya"],
+  "warna": "fiil",
+  "kata": {"lokasi": "2:20:1", "teks": "يَكَادُ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Hampir, semoga",
+          "kata": {"lokasi": "2:20:1", "teks": "يَكَادُ"},
+          "arti": "Fi'il yang bekerja seperti kana, tetapi khabarnya fi'il mudhari'.",
+          "isi": "Artinya hampir. Yang berarti semoga adalah عَسَىٰ."
+        },
+        {
+          "nama": "Puji dan cela",
+          "kata": {"lokasi": "38:30:4", "teks": "نِعْمَ"},
+          "arti": "Fi'il untuk memuji dan mencela.",
+          "isi": "Artinya sebaik-baik. Untuk mencela dipakai بِئْسَ, seburuk-buruk."
+        }
+      ],
+      "catatan": "Karena empat kata ini sering muncul, tetapi tidak berperilaku seperti {fiil|fi'il} biasa."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Hampir dan semoga",
+          "baris": [
+            {"teks": "Hampir", "ket": "Hampir saja kilat", "kata": {"lokasi": "2:20:1-2", "teks": "يَكَادُ ٱلْبَرْقُ"}},
+            {"teks": "Semoga", "ket": "Semoga Tuhan kalian", "kata": {"lokasi": "17:8:1-2", "teks": "عَسَىٰ رَبُّكُمْ"}}
+          ]
+        },
+        {
+          "judul": "Memuji dan mencela",
+          "baris": [
+            {"teks": "Sebaik-baik", "ket": "Sebaik-baik hamba", "kata": {"lokasi": "38:30:4-5", "teks": "نِعْمَ ٱلْعَبْدُ"}},
+            {
+              "teks": "Seburuk-buruk",
+              "ket": "Dan seburuk-buruk tempat kembali",
+              "kata": {"lokasi": "67:6:6-7", "teks": "وَبِئْسَ ٱلْمَصِيرُ"}
+            }
+          ]
+        }
+      ],
+      "awas": "نِعْمَ dan بِئْسَ tidak punya {mudhari|mudhari'} dan {amr|amr}. Di sini cukup mengenalinya."
+    },
+    "dalam": {
+      "judul": "Lihat bagian-bagiannya",
+      "isi": "Kata sesudah fi'ilnya sama-sama {rafa|rafa'}, tetapi namanya berbeda.",
+      "baris": [
+        {"teks": "Yang hampir", "ket": "Kilat. Isimnya, rafa'", "kata": {"lokasi": "2:20:2", "teks": "ٱلْبَرْقُ"}},
+        {"teks": "Hampir apa?", "ket": "Menyambar. Biasanya tanpa “an”", "kata": {"lokasi": "2:20:3", "teks": "يَخْطَفُ"}},
+        {"teks": "Semoga apa?", "ket": "Merahmati kalian. Biasanya dengan “an”", "kata": {"lokasi": "17:8:3-4", "teks": "أَن يَرْحَمَكُمْ"}},
+        {"teks": "Sebaik-baik apa?", "ket": "Hamba. Fa'il, rafa'", "kata": {"lokasi": "38:30:5", "teks": "ٱلْعَبْدُ"}}
+      ],
+      "rujukan": "dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Ada kata kerja yang tidak berdiri sendiri, misalnya “hampir”. Kalau seseorang cuma berkata “dia hampir”, kamu pasti bertanya: hampir apa? Kaada dan 'asaa seperti itu.",
+          "Keduanya selalu menunggu kata kerja lain."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa yang datang sesudahnya?",
+        "isi": [
+          "Empat kata ini tidak cukup diikuti pelaku. Masing-masing menunggu bagian lain supaya kalimatnya lengkap.",
+          "“Kilat hampir” belum selesai. Hampir apa? Jawabannya {fiil|fi'il} {mudhari|mudhari'}. “Semoga” juga begitu, dan mudhari'nya biasanya didahului أَنْ."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Cirinya satu per satu",
+        "isi": ["“Sebaik-baik” dan “seburuk-buruk” menunggu dua {isim|isim}: jenisnya dulu, lalu siapa atau apa yang dimaksud."],
+        "baris": [
+          {
+            "teks": "Hampir dan semoga",
+            "ket": "Isim, lalu mudhari'",
+            "kata": [
+              {"lokasi": "9:117:16", "teks": "كَادَ"},
+              {"lokasi": "7:129:12", "teks": "عَسَىٰ"}
+            ]
+          },
+          {
+            "teks": "Pujian dan celaan",
+            "ket": "Jenisnya, lalu yang dimaksud",
+            "kata": [
+              {"lokasi": "8:40:7", "teks": "نِعْمَ"},
+              {"lokasi": "11:99:7", "teks": "بِئْسَ"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Empat kata dan kalimatnya",
+        "isi": "Kata khususnya di depan, lalu isimnya, lalu pelengkapnya.",
+        "grup": [
+          {
+            "nama": "Hampir dan semoga",
+            "baris": [
+              {
+                "nama": "Hampir",
+                "arti": "kilat hampir menyambar",
+                "kata": {"lokasi": "2:20:1-3", "teks": "يَكَادُ ٱلْبَرْقُ يَخْطَفُ"},
+                "baca": "yakaadu ... yakhthafu"
+              },
+              {
+                "nama": "Semoga",
+                "arti": "semoga Tuhan kalian merahmati",
+                "kata": {"lokasi": "17:8:1-4", "teks": "عَسَىٰ رَبُّكُمْ أَن يَرْحَمَكُمْ"},
+                "baca": "'asaa ... an yarhamakum"
+              }
+            ]
+          },
+          {
+            "nama": "Memuji dan mencela",
+            "baris": [
+              {
+                "nama": "Sebaik-baik",
+                "arti": "sebaik-baik orang adalah Zaid",
+                "kata": {"bentuk": "نِعْمَ الرَّجُلُ زَيْدٌ"},
+                "baca": "ni'ma ar-rajulu zaidun"
+              },
+              {
+                "nama": "Seburuk-buruk",
+                "arti": "seburuk-buruk pelayan adalah Said",
+                "kata": {"bentuk": "بِئْسَ خَادِمُ الْقَوْمِ سَعِيدٌ"},
+                "baca": "bi'sa ... sa'iidun"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Membaca kalimat كَادَ",
+        "isi": "Contohnya يَكَادُ ٱلْبَرْقُ يَخْطَفُ.",
+        "baris": [
+          {
+            "teks": "Cari kaada atau yakaadu",
+            "ket": "Hampir",
+            "kata": [{"lokasi": "2:20:1", "teks": "يَكَادُ"}]
+          },
+          {
+            "teks": "Cari siapa yang hampir",
+            "ket": "Kilat, rafa'",
+            "kata": [{"lokasi": "2:20:2", "teks": "ٱلْبَرْقُ"}]
+          },
+          {
+            "teks": "Cari hampir apa",
+            "ket": "Menyambar. Bentuknya mudhari'",
+            "kata": [{"lokasi": "2:20:3", "teks": "يَخْطَفُ"}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Baqarah ayat 20",
+        "isi": "Ini awal ayatnya. Cari: siapa yang hampir, dan hampir apa?",
+        "ayat": {"lokasi": "2:20:1-4", "teks": "يَكَادُ ٱلْبَرْقُ يَخْطَفُ أَبْصَـٰرَهُمْ"},
+        "baris": [
+          {"arti": "hampir", "baca": "yakaadu", "kata": {"lokasi": "2:20:1", "teks": "يَكَادُ"}},
+          {"arti": "kilat. Isimnya, rafa'", "baca": "al-barqu", "kata": {"lokasi": "2:20:2", "teks": "ٱلْبَرْقُ"}},
+          {"arti": "menyambar. Awal khabarnya", "baca": "yakhthafu", "kata": {"lokasi": "2:20:3", "teks": "يَخْطَفُ"}},
+          {"arti": "penglihatan mereka. Maf'ul bih", "baca": "abshaarahum", "kata": {"lokasi": "2:20:4", "teks": "أَبْصَـٰرَهُمْ"}}
+        ],
+        "penutup": "Khabarnya berupa {fiil|fi'il} {mudhari|mudhari'}. Tanpa {khabar|khabar} itu, kalimatnya belum selesai."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {"salah": "Hampir menyambar berarti sudah menyambar", "benar": "Belum terjadi. Kaada menyatakan nyaris."},
+          {
+            "salah": "Sesudah نِعْمَ cuma perlu satu {isim|isim}",
+            "benar": "Biasanya ada dua: jenisnya (sebaik-baik orang), lalu orangnya (Zaid). Yang kedua boleh tidak disebut kalau sudah jelas."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari pujian dan celaan",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu fi'il yang memuji atau mencela.",
+          "ajak": "Dua kata memuji atau mencela.",
+          "ubin": [
+            {"kata": {"lokasi": "38:30:4", "teks": "نِعْمَ"}},
+            {"kata": {"lokasi": "2:20:1", "teks": "يَكَادُ"}},
+            {"kata": {"lokasi": "49:11:29", "teks": "بِئْسَ"}},
+            {"kata": {"lokasi": "17:8:1", "teks": "عَسَىٰ"}},
+            {"kata": {"lokasi": "3:173:16", "teks": "وَنِعْمَ"}},
+            {"kata": {"lokasi": "4:96:5", "teks": "وَكَانَ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang berarti sebaik-baik atau seburuk-buruk.",
+          "nama": "Puji dan cela",
+          "isi": "Benar. Kata ini نِعْمَ atau بِئْسَ."
+        },
+        {
+          "minta": "Hampir saja kilat menyambar. Mana khabarnya?",
+          "ajak": "Khabarnya berupa fi'il.",
+          "ubin": [
+            {"kata": {"lokasi": "2:20:1", "teks": "يَكَادُ"}},
+            {"kata": {"lokasi": "2:20:2", "teks": "ٱلْبَرْقُ"}},
+            {"kata": {"lokasi": "2:20:3", "teks": "يَخْطَفُ"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. Hampir apa?",
+          "nama": "Khabar",
+          "kata": {"lokasi": "2:20:3", "teks": "يَخْطَفُ"},
+          "isi": "Benar. Khabarnya berupa fi'il mudhari': hampir, kilat itu menyambar."
+        },
+        {
+          "minta": "Sebaik-baik orang adalah Zaid. Siapa yang dipuji?",
+          "ajak": "Cari namanya.",
+          "ubin": [
+            {"kata": {"lokasi": "8:40:7", "teks": "نِعْمَ"}},
+            {"kata": {"bentuk": "الرَّجُلُ"}},
+            {"kata": {"lokasi": "33:37:28", "teks": "زَيْدٌ"}}
+          ],
+          "benar": [2],
+          "salah": "Belum. “Orang” itu jenisnya.",
+          "nama": "Zaid",
+          "kata": {"lokasi": "33:37:28", "teks": "زَيْدٌ"},
+          "isi": "Benar. “Orang” adalah jenisnya, yaitu fa'il. Yang dimaksud adalah Zaid."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Hampir dan semoga",
+      "isi": "Dua-duanya menunggu {isim|isim} yang {rafa|rafa'} dan {fiil|fi'il} {mudhari|mudhari'}. Kilat hampir. Hampir apa? Menyambar.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "hampir", "kata": {"lokasi": "2:20:1", "teks": "يَكَادُ", "dari": ["yakadu"]}},
+          {"label": "kilat, rafa'", "kata": {"lokasi": "2:20:2", "teks": "ٱلْبَرْقُ", "dari": ["barq"]}},
+          {"label": "menyambar, mudhari'", "kata": {"lokasi": "2:20:3", "teks": "يَخْطَفُ"}}
+        ]
+      }
+    },
+    {
+      "judul": "Semoga biasanya dengan “an”",
+      "isi": "Sesudah kata semoga, {mudhari|mudhari}'nya biasanya didahului huruf yang menashabkannya. Sesudah kata hampir, biasanya tidak.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "semoga Tuhan kalian", "kata": {"lokasi": "17:8:1-2", "teks": "عَسَىٰ رَبُّكُمْ", "dari": ["asa"]}},
+          {"label": "merahmati kalian", "kata": {"lokasi": "17:8:3-4", "teks": "أَن يَرْحَمَكُمْ"}}
+        ]
+      }
+    },
+    {
+      "judul": "Memuji dan mencela",
+      "isi": "{isim|Isim} sesudahnya {fail|fa'il}, jadi {rafa|rafa'}. Yang dipuji disebut sesudahnya, atau tidak disebut kalau sudah jelas.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "sebaik-baik hamba", "kata": {"lokasi": "38:30:4-5", "teks": "نِعْمَ ٱلْعَبْدُ", "dari": ["nima"]}},
+          {"label": "tempat kembali terburuk", "kata": {"lokasi": "67:6:6-7", "teks": "وَبِئْسَ ٱلْمَصِيرُ", "dari": ["bisa", "mashir"]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana pujian atau celaan?",
+    "syarat": "fiil=pujian",
+    "benar": "{kunci} pujian atau celaan.",
+    "salah": "Bukan {pilihan}.",
+    "lulus": "Kamu bisa mengenali empat fi'il khusus ini. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "2:20:1", "teks": "يَكَادُ", "alasan": "Artinya hampir."},
+          {"lokasi": "38:30:4", "teks": "نِعْمَ"},
+          {"lokasi": "17:8:1", "teks": "عَسَىٰ", "alasan": "Artinya semoga."},
+          {"lokasi": "96:2:1", "teks": "خَلَقَ", "alasan": "Artinya menciptakan. Fi'il biasa."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya sebaik-baik, untuk memuji."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "68:32:1", "teks": "عَسَىٰ", "alasan": "Artinya semoga."},
+          {"lokasi": "4:96:5", "teks": "وَكَانَ", "alasan": "Artinya dan adalah. Itu kana."},
+          {"lokasi": "53:2:2", "teks": "ضَلَّ", "alasan": "Artinya sesat. Fi'il biasa."},
+          {"lokasi": "49:11:29", "teks": "بِئْسَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya seburuk-buruk, untuk mencela."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "3:173:16", "teks": "وَنِعْمَ"},
+          {"lokasi": "19:90:1", "teks": "تَكَادُ", "alasan": "Artinya hampir. Untuk perempuan."},
+          {"lokasi": "110:1:2", "teks": "جَآءَ", "alasan": "Artinya datang. Fi'il biasa."},
+          {"lokasi": "17:8:1", "teks": "عَسَىٰ", "alasan": "Artinya semoga."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya dan sebaik-baik, untuk memuji."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "112:4:2", "teks": "يَكُن", "alasan": "Artinya ada. Itu kana yang jazm."},
+          {"lokasi": "2:20:1", "teks": "يَكَادُ", "alasan": "Artinya hampir."},
+          {"lokasi": "77:23:2", "teks": "فَنِعْمَ"},
+          {"lokasi": "111:1:5", "teks": "وَتَبَّ", "alasan": "Artinya binasa. Fi'il biasa."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya maka sebaik-baik, untuk memuji."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "104:2:2", "teks": "جَمَعَ", "alasan": "Artinya mengumpulkan. Fi'il biasa."},
+          {"lokasi": "67:6:6", "teks": "وَبِئْسَ"},
+          {"lokasi": "68:32:1", "teks": "عَسَىٰ", "alasan": "Artinya semoga."},
+          {"lokasi": "19:90:1", "teks": "تَكَادُ", "alasan": "Artinya hampir. Untuk perempuan."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya dan seburuk-buruk, untuk mencela."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Empat fi'il khusus",
+    "baris": [
+      {"kata": {"lokasi": "2:20:1-2", "teks": "يَكَادُ ٱلْبَرْقُ", "dari": ["yakadu", "barq"]}, "teks": "Hampir: lalu isim rafa'"},
+      {"kata": {"lokasi": "17:8:1-2", "teks": "عَسَىٰ رَبُّكُمْ", "dari": ["asa"]}, "teks": "Semoga: lalu isim rafa'"},
+      {"kata": {"lokasi": "38:30:4-5", "teks": "نِعْمَ ٱلْعَبْدُ", "dari": ["nima"]}, "teks": "Memuji: lalu fa'il"},
+      {"kata": {"lokasi": "67:6:6-7", "teks": "وَبِئْسَ ٱلْمَصِيرُ", "dari": ["bisa", "mashir"]}, "teks": "Mencela: lalu fa'il"}
+    ],
+    "isi": "Hampir dan semoga menunggu {khabar|khabar} berupa {mudhari|mudhari'}. Pujian dan celaan menunggu jenisnya, lalu siapa yang dimaksud."
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru hampir dan semoga",
+      "syarat": ["fiil=hampir"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "2:20:1-4", "kata": ["يَكَادُ", "ٱلْبَرْقُ", "يَخْطَفُ", "أَبْصَـٰرَهُمْ ۖ"]}],
+          "petunjuk": "Ketuk fi'il khususnya. Ada satu.",
+          "jawab": ["2:20:1"],
+          "umpan": {
+            "2:20:1": "Benar, artinya hampir.",
+            "2:20:2": "Artinya kilat. Itu isim.",
+            "2:20:3": "Artinya menyambar. Itu khabarnya, fi'il biasa.",
+            "2:20:4": "Artinya penglihatan mereka. Itu isim."
+          },
+          "alasan": "Hampir apa? Menyambar. Belum terjadi."
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "17:8:1-4", "kata": ["عَسَىٰ", "رَبُّكُمْ", "أَن", "يَرْحَمَكُمْ ۚ"]}],
+          "petunjuk": "Ketuk fi'il khususnya. Ada satu.",
+          "jawab": ["17:8:1"],
+          "umpan": {
+            "17:8:1": "Benar, artinya semoga.",
+            "17:8:2": "Artinya Tuhan kalian. Itu isim.",
+            "17:8:3": "Ini huruf yang menashabkan mudhari'.",
+            "17:8:4": "Artinya merahmati kalian. Itu khabarnya, fi'il biasa."
+          },
+          "alasan": "Semoga apa? Merahmati kalian."
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "19:90:1-4", "kata": ["تَكَادُ", "ٱلسَّمَـٰوَٰتُ", "يَتَفَطَّرْنَ", "مِنْهُ"]}],
+          "petunjuk": "Ketuk fi'il khususnya. Ada satu.",
+          "jawab": ["19:90:1"],
+          "umpan": {
+            "19:90:1": "Benar, artinya hampir.",
+            "19:90:2": "Artinya langit. Itu isim.",
+            "19:90:3": "Artinya pecah. Itu khabarnya, fi'il biasa.",
+            "19:90:4": "Artinya karena itu. Itu huruf jar dan kata ganti."
+          },
+          "alasan": "Diawali ta', karena kata langit di sini muannats."
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru pujian dan celaan",
+      "syarat": ["fiil=pujian"],
+      "soal": [
+        {
+          "id": "pujian-1",
+          "ayat": [{"lokasi": "77:23", "kata": ["فَقَدَرْنَا", "فَنِعْمَ", "ٱلْقَـٰدِرُونَ"]}],
+          "petunjuk": "Ketuk fi'il yang memuji. Ada satu.",
+          "jawab": ["77:23:2"],
+          "umpan": {
+            "77:23:1": "Artinya lalu Kami tentukan. Itu fi'il biasa.",
+            "77:23:2": "Benar, artinya maka sebaik-baik.",
+            "77:23:3": "Artinya yang menentukan. Itu isim."
+          },
+          "alasan": "Yang menentukan adalah fa'ilnya, rafa' dengan wawu.",
+          "arti": {"ayat": "77:23", "teks": "lalu Kami tentukan (bentuknya), maka Kami-lah sebaik-baik yang menentukan."}
+        },
+        {
+          "id": "pujian-2",
+          "ayat": [{"lokasi": "67:6", "kata": ["وَلِلَّذِينَ", "كَفَرُوا۟", "بِرَبِّهِمْ", "عَذَابُ", "جَهَنَّمَ ۖ", "وَبِئْسَ", "ٱلْمَصِيرُ"]}],
+          "petunjuk": "Ketuk fi'il yang mencela. Ada satu.",
+          "jawab": ["67:6:6"],
+          "umpan": {
+            "67:6:1": "Artinya dan bagi orang-orang yang. Itu bukan perbuatan.",
+            "67:6:2": "Artinya mereka kafir. Itu fi'il biasa.",
+            "67:6:3": "Artinya kepada Tuhan mereka. Itu jar.",
+            "67:6:4": "Artinya azab. Itu isim.",
+            "67:6:5": "Artinya Jahanam. Itu isim.",
+            "67:6:6": "Benar, artinya dan seburuk-buruk.",
+            "67:6:7": "Artinya tempat kembali. Itu isim."
+          },
+          "alasan": "Yang dicela sudah disebut sebelumnya: Jahanam.",
+          "arti": {
+            "ayat": "67:6",
+            "teks": "Dan orang-orang yang kafir kepada Tuhan-nya, memperoleh azab Jahanam. Dan itulah seburuk-buruk tempat kembali."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["yakadu", "asa", "nima", "bisa", "barq"],
+          "kata": ["bisa", "yakadu", "barq", "nima", "asa"],
+          "ingat": {
+            "yakadu": "Nyaris terjadi, tetapi belum.",
+            "asa": "Dipakai untuk berharap.",
+            "nima": "Dipakai untuk memuji.",
+            "bisa": "Dipakai untuk mencela.",
+            "barq": "Ada di al-Baqarah ayat 20."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "2:20:1-4", "kata": ["يَكَادُ", "ٱلْبَرْقُ", "يَخْطَفُ", "أَبْصَـٰرَهُمْ ۖ"]},
+        {"lokasi": "17:8:1-4", "kata": ["عَسَىٰ", "رَبُّكُمْ", "أَن", "يَرْحَمَكُمْ ۚ"]},
+        {"lokasi": "38:30:1-5", "kata": ["وَوَهَبْنَا", "لِدَاوُۥدَ", "سُلَيْمَـٰنَ ۚ", "نِعْمَ", "ٱلْعَبْدُ ۖ"]},
+        {"lokasi": "67:6", "kata": ["وَلِلَّذِينَ", "كَفَرُوا۟", "بِرَبِّهِمْ", "عَذَابُ", "جَهَنَّمَ ۖ", "وَبِئْسَ", "ٱلْمَصِيرُ"]},
+        {"lokasi": "43:52:9-11", "kata": ["وَلَا", "يَكَادُ", "يُبِينُ"]}
+      ],
+      "soal": [
+        {"id": "ayat-1", "nyala": "2:20:2", "pilihan": ["barq", "syams", "nar", "sama"], "jawab": 0, "alasan": "Isimnya, jadi rafa'."},
+        {
+          "id": "ayat-2",
+          "nyala": "17:8:1",
+          "pilihan": ["yakadu", "nima", "asa", "bisa"],
+          "jawab": 2,
+          "alasan": "Semoga apa? Merahmati kalian."
+        },
+        {"id": "ayat-3", "nyala": "38:30:4", "pilihan": ["bisa", "nima", "asa", "yakadu"], "jawab": 1, "alasan": "Memuji Nabi Sulaiman."},
+        {
+          "id": "ayat-4",
+          "nyala": "67:6:7",
+          "pilihan": ["jannah", "bayt", "maghrib", "mashir"],
+          "jawab": 3,
+          "alasan": "Fa'il dari seburuk-buruk."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "43:52:10",
+          "pilihan": ["yakadu", "asa", "bisa", "nima"],
+          "jawab": 0,
+          "alasan": "Hampir tidak bisa menjelaskan."
+        }
+      ]
+    }
+  ]
+}

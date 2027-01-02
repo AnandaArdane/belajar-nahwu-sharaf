@@ -1,0 +1,426 @@
+{
+  "format": 1,
+  "id": "10.7",
+  "judul": "Lā nafiyah lil jins",
+  "gambaran": "Kata لَا ini berarti tidak ada sama sekali. Isim sesudahnya nakirah dan berakhir a, tanpa tanwin.",
+  "poin": ["Meniadakan semua jenisnya", "Syarat isim sesudahnya", "Kapan isimnya rafa'"],
+  "warna": "huruf",
+  "kata": {"lokasi": "2:2:3-4", "teks": "لَا رَيْبَ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "La nafiyah",
+          "kata": {"lokasi": "2:256:1-2", "teks": "لَآ إِكْرَاهَ"},
+          "arti": "Kata “tidak ada” yang meniadakan semua jenisnya.",
+          "isi": "Tidak ada paksaan. Bukan cuma satu paksaan, tetapi semuanya."
+        }
+      ],
+      "catatan": "Karena kalimat tauhid memakainya: tidak ada tuhan yang berhak disembah selain Dia."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Syarat isimnya",
+          "baris": [
+            {"teks": "Nakirah", "ket": "Paksaan, tanpa ال", "kata": {"lokasi": "2:256:2", "teks": "إِكْرَاهَ"}},
+            {"teks": "Langsung sesudah لَا", "ket": "Tidak ada pemisah", "kata": {"lokasi": "2:256:1-2", "teks": "لَآ إِكْرَاهَ"}},
+            {
+              "teks": "Berakhir a, tanpa tanwin",
+              "ket": "Keraguan",
+              "kata": {"lokasi": "2:2:4", "teks": "رَيْبَ", "bagian": ["رَيْ", "بَ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "لَا di depan {fiil|fi'il} berbeda. لَآ أَعْبُدُ artinya aku tidak menyembah. Ia tidak mengubah apa-apa."
+    },
+    "dalam": {
+      "judul": "Kalau syaratnya tidak lengkap",
+      "isi": "Ia tidak bekerja lagi, dan isimnya {rafa|rafa'}.",
+      "baris": [
+        {"teks": "Ada pemisah", "ket": "Tidak ada di dalamnya", "kata": {"lokasi": "37:47:1-2", "teks": "لَا فِيهَا"}},
+        {"teks": "Diulang, boleh rafa'", "ket": "Tidak ada kekhawatiran", "kata": {"lokasi": "10:62:5-6", "teks": "لَا خَوْفٌ"}},
+        {
+          "teks": "Isimnya ma'rifah",
+          "ket": "Tidaklah matahari. Rafa', dan diulang",
+          "kata": {"lokasi": "36:40:1-2", "teks": "لَا ٱلشَّمْسُ"}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab لا. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "“Tidak ada orang di rumah.” Kalimat ini berarti nol, bukan satu pun. Berbeda dengan “bukan satu orang, tetapi dua”.",
+          "{lanafiyah|La nafiyah lil jins} dipakai untuk arti yang pertama: habis, tidak ada sama sekali."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Satu tulisan, tiga tugas",
+        "isi": [
+          "Kata لَا bisa berarti tidak ada, tidak, atau jangan. Tulisannya selalu sama, jadi petunjuknya ada di kata sesudahnya.",
+          "Kalau sesudahnya {isim|isim} {nakirah|nakirah} yang berakhir a tanpa {tanwin|tanwin}, artinya tidak ada sama sekali. Kalau sesudahnya {fiil|fi'il} {mudhari|mudhari'}, lihat huruf akhirnya."
+        ],
+        "baris": [
+          {"teks": "Isim berakhir a", "ket": "Tidak ada sama sekali"},
+          {"teks": "Mudhari' berakhir u", "ket": "Tidak. Cuma memberi tahu"},
+          {"teks": "Mudhari' berakhir mati", "ket": "Jangan. Melarang"}
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Tiga tugas satu kata",
+        "isi": "Tulisannya sama. Lihat akhir kata sesudahnya.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Tidak ada sama sekali",
+                "arti": "tidak ada seorang laki-laki pun",
+                "kata": {"bentuk": "لَا رَجُلَ"},
+                "baca": "laa rajula"
+              },
+              {
+                "nama": "Tidak, di depan mudhari'",
+                "arti": "dia tidak mengetahui",
+                "kata": {"bentuk": "لَا يَعْلَمُ"},
+                "baca": "laa ya'lamu"
+              },
+              {"nama": "Jangan", "arti": "jangan bersedih", "kata": {"bentuk": "لَا تَحْزَنْ"}, "baca": "laa tahzan"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Memeriksa لَا رَيْبَ",
+        "isi": "Artinya tidak ada keraguan.",
+        "baris": [
+          {
+            "teks": "Apakah sesudah لَا ada isim?",
+            "ket": "Ya, keraguan",
+            "kata": [{"lokasi": "2:2:4", "teks": "رَيْبَ"}]
+          },
+          {"teks": "Apakah isimnya nakirah?", "ket": "Ya, tidak ada ال"},
+          {"teks": "Apakah langsung sesudah لَا?", "ket": "Ya, tidak ada pemisah"},
+          {"teks": "Semua ya?", "ket": "Isimnya berakhir a, tanpa tanwin: laa raiba"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Baqarah ayat 2",
+        "isi": "Ini potongan ayatnya. Lihat akhir kata kedua.",
+        "ayat": {"lokasi": "2:2:3-5", "teks": "لَا رَيْبَ فِيهِ"},
+        "baris": [
+          {"arti": "tidak ada", "baca": "laa", "kata": {"lokasi": "2:2:3", "teks": "لَا"}},
+          {
+            "arti": "keraguan. Isimnya",
+            "baca": "raiba",
+            "kata": {"lokasi": "2:2:4", "teks": "رَيْبَ", "bagian": ["رَيْ", "بَ"], "tandai": [1]}
+          },
+          {"arti": "padanya. Khabarnya", "baca": "fiihi", "kata": {"lokasi": "2:2:5", "teks": "فِيهِ"}}
+        ],
+        "penutup": "Isimnya {nakirah|nakirah}, langsung di belakang, dan tanpa {tanwin|tanwin}. Syaratnya lengkap."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Isimnya tidak bertanwin karena {marifah|ma'rifah}",
+            "benar": "Isimnya justru {nakirah|nakirah}. Tanwinnya hilang karena لَا ini."
+          },
+          {
+            "salah": "لَا di لَآ أَعْبُدُ juga meniadakan semua jenis",
+            "benar": "Sesudahnya {fiil|fi'il}, jadi artinya cuma tidak: aku tidak menyembah."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari yang meniadakan semuanya",
+      "ronde": [
+        {
+          "minta": "Mana yang isimnya berakhir a tanpa tanwin?",
+          "ajak": "Dengarkan akhir kata sesudahnya.",
+          "ubin": [
+            {"kata": {"lokasi": "2:2:3-4", "teks": "لَا رَيْبَ"}},
+            {"kata": {"lokasi": "37:47:1-2", "teks": "لَا فِيهَا"}},
+            {"kata": {"lokasi": "2:256:1-2", "teks": "لَآ إِكْرَاهَ"}},
+            {"kata": {"lokasi": "109:2:1-2", "teks": "لَآ أَعْبُدُ"}},
+            {"kata": {"lokasi": "2:163:4-5", "teks": "لَّآ إِلَـٰهَ"}},
+            {"kata": {"lokasi": "10:62:5-6", "teks": "لَا خَوْفٌ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari isim yang berakhir a tanpa tanwin.",
+          "nama": "Tidak ada",
+          "isi": "Benar. Isimnya nakirah, dan langsung sesudah لَا."
+        },
+        {
+          "minta": "Tidak ada di dalamnya yang memabukkan. Kenapa isimnya rafa'?",
+          "ajak": "Apa yang ada di antara keduanya?",
+          "ubin": [
+            {"teks": "karena ma'rifah"},
+            {"teks": "karena ada pemisah"},
+            {"teks": "karena fa'il"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Lihat kata di tengahnya.",
+          "nama": "Ada pemisah",
+          "kata": {"lokasi": "37:47:1-3", "teks": "لَا فِيهَا غَوْلٌ"},
+          "isi": "Benar. فِيهَا berada di antara keduanya."
+        },
+        {
+          "minta": "“Jangan bersedih.” Apakah ini la nafiyah lil jins?",
+          "ajak": "Lihat jenis kata sesudahnya.",
+          "ubin": [
+            {"teks": "ya, karena ada laa"},
+            {"teks": "bukan, sesudahnya fi'il"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Sesudahnya isim atau fi'il?",
+          "nama": "Bukan",
+          "kata": {"bentuk": "لَا تَحْزَنْ"},
+          "isi": "Benar. La nafiyah lil jins butuh isim nakirah sesudahnya."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Tidak ada sama sekali",
+      "isi": "Ada tiga syarat: isimnya {nakirah|nakirah}, letaknya langsung di belakang, dan tidak ada {hurufjar|huruf jar}. Hasilnya berakhir a tanpa {tanwin|tanwin}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "tidak ada keraguan", "kata": {"lokasi": "2:2:3-4", "teks": "لَا رَيْبَ", "dari": ["rayb"]}},
+          {"label": "tidak ada paksaan", "kata": {"lokasi": "2:256:1-2", "teks": "لَآ إِكْرَاهَ", "dari": ["ikrah"]}}
+        ]
+      }
+    },
+    {
+      "judul": "Kalau ada pemisah",
+      "isi": "Di ash-Shaffat ayat 47, ada “di dalamnya” di antara keduanya. Jadi isimnya kembali {rafa|rafa'} dan bertanwin.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "tidak ada", "kata": {"lokasi": "37:47:1", "teks": "لَا"}},
+          {"label": "di dalamnya", "kata": {"lokasi": "37:47:2", "teks": "فِيهَا"}},
+          {"label": "yang memabukkan", "kata": {"lokasi": "37:47:3", "teks": "غَوْلٌ"}}
+        ]
+      }
+    },
+    {
+      "judul": "Di depan fi'il",
+      "isi": "Kalau sesudahnya {fiil|fi'il}, artinya tidak atau jangan. Itu bukan {lanafiyah|la nafiyah lil jins}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "aku tidak menyembah", "kata": {"lokasi": "109:2:1-2", "teks": "لَآ أَعْبُدُ"}},
+          {"label": "jangan patuhi dia", "kata": {"lokasi": "96:19:2-3", "teks": "لَا تُطِعْهُ"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana la nafiyah lil jins?",
+    "syarat": "isim=isim-la",
+    "benar": "{kunci} la nafiyah lil jins.",
+    "salah": "Bukan {pilihan}.",
+    "lulus": "Kamu bisa membaca “tidak ada” yang meniadakan semuanya. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "109:2:1-2", "teks": "لَآ أَعْبُدُ", "alasan": "Sesudahnya fi'il. Artinya tidak."},
+          {"lokasi": "2:2:3-4", "teks": "لَا رَيْبَ"},
+          {"lokasi": "96:19:2-3", "teks": "لَا تُطِعْهُ", "alasan": "Sesudahnya fi'il. Artinya jangan."},
+          {"lokasi": "37:47:1-2", "teks": "لَا فِيهَا", "alasan": "Ada pemisah di antaranya."}
+        ],
+        "jawab": 1,
+        "alasan": "Tidak ada keraguan. Berakhir a, tanpa tanwin."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "10:62:5-6", "teks": "لَا خَوْفٌ", "alasan": "Diulang, dan di sini rafa'."},
+          {"lokasi": "36:40:1-2", "teks": "لَا ٱلشَّمْسُ", "alasan": "Isimnya ma'rifah, jadi rafa'."},
+          {"lokasi": "91:15:1-2", "teks": "وَلَا يَخَافُ", "alasan": "Sesudahnya fi'il."},
+          {"lokasi": "2:256:1-2", "teks": "لَآ إِكْرَاهَ"}
+        ],
+        "jawab": 3,
+        "alasan": "Tidak ada paksaan. Berakhir a, tanpa tanwin."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "75:11:2-3", "teks": "لَا وَزَرَ"},
+          {"lokasi": "52:23:4-5", "teks": "لَّا لَغْوٌ", "alasan": "Diulang, dan di sini rafa'."},
+          {"lokasi": "109:3:1-2", "teks": "وَلَآ أَنتُمْ", "alasan": "Isimnya kata ganti, jadi ma'rifah."},
+          {"lokasi": "90:1:1-2", "teks": "لَآ أُقْسِمُ", "alasan": "Sesudahnya fi'il."}
+        ],
+        "jawab": 0,
+        "alasan": "Tidak ada tempat berlindung."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "37:47:1-2", "teks": "لَا فِيهَا", "alasan": "Ada pemisah di antaranya."},
+          {"lokasi": "109:2:1-2", "teks": "لَآ أَعْبُدُ", "alasan": "Sesudahnya fi'il. Artinya tidak."},
+          {"lokasi": "6:163:1-2", "teks": "لَا شَرِيكَ"},
+          {"lokasi": "10:62:5-6", "teks": "لَا خَوْفٌ", "alasan": "Diulang, dan di sini rafa'."}
+        ],
+        "jawab": 2,
+        "alasan": "Tidak ada sekutu bagi-Nya."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "36:40:1-2", "teks": "لَا ٱلشَّمْسُ", "alasan": "Isimnya ma'rifah, jadi rafa'."},
+          {"lokasi": "3:2:2-3", "teks": "لَآ إِلَـٰهَ"},
+          {"lokasi": "52:23:4-5", "teks": "لَّا لَغْوٌ", "alasan": "Diulang, dan di sini rafa'."},
+          {"lokasi": "96:19:2-3", "teks": "لَا تُطِعْهُ", "alasan": "Sesudahnya fi'il. Artinya jangan."}
+        ],
+        "jawab": 1,
+        "alasan": "Tidak ada tuhan yang berhak disembah selain Dia."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Tidak ada sama sekali",
+    "baris": [
+      {"kata": {"lokasi": "2:2:3-4", "teks": "لَا رَيْبَ", "dari": ["rayb"]}, "teks": "Syarat lengkap: a tanpa tanwin"},
+      {"kata": {"lokasi": "37:47:1-2", "teks": "لَا فِيهَا"}, "teks": "Ada pemisah: isimnya rafa'"},
+      {"kata": {"lokasi": "10:62:5-6", "teks": "لَا خَوْفٌ"}, "teks": "Diulang: boleh juga rafa'"}
+    ],
+    "isi": "Lihat kata sesudahnya. {isim|Isim} {nakirah|nakirah} yang langsung di belakang dan berakhir a tanpa {tanwin|tanwin} berarti tidak ada sama sekali.",
+    "selain": {"kata": {"lokasi": "109:2:1-2", "teks": "لَآ أَعْبُدُ"}, "teks": "Di depan fi'il: cuma tidak."}
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru isim yang ditiadakan",
+      "syarat": ["isim=isim-la"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "75:11", "kata": ["كَلَّا", "لَا", "وَزَرَ"]}],
+          "petunjuk": "Ketuk isim yang ditiadakan. Ada satu.",
+          "jawab": ["75:11:3"],
+          "umpan": {
+            "75:11:1": "Artinya sekali-kali tidak. Itu huruf.",
+            "75:11:2": "Artinya tidak ada. Ini kata yang meniadakan.",
+            "75:11:3": "Benar, artinya tempat berlindung."
+          },
+          "alasan": "Nakirah, langsung di belakang, dan berakhir a tanpa tanwin.",
+          "arti": {"ayat": "75:11", "teks": "sekali-kali tidak! Tidak ada tempat berlindung!"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "6:163:1-3", "kata": ["لَا", "شَرِيكَ", "لَهُۥ ۖ"]}],
+          "petunjuk": "Ketuk isim yang ditiadakan. Ada satu.",
+          "jawab": ["6:163:2"],
+          "umpan": {
+            "6:163:1": "Artinya tidak ada. Ini kata yang meniadakan.",
+            "6:163:2": "Benar, artinya sekutu.",
+            "6:163:3": "Artinya bagi-Nya. Itu khabarnya."
+          },
+          "alasan": "Tidak ada satu pun sekutu bagi Allah."
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "3:2", "kata": ["ٱللَّهُ", "لَآ", "إِلَـٰهَ", "إِلَّا", "هُوَ", "ٱلْحَىُّ", "ٱلْقَيُّومُ"]}],
+          "petunjuk": "Ketuk isim yang ditiadakan. Ada satu.",
+          "jawab": ["3:2:3"],
+          "umpan": {
+            "3:2:1": "Artinya Allah. Itu mubtada.",
+            "3:2:2": "Artinya tidak ada. Ini kata yang meniadakan.",
+            "3:2:3": "Benar, artinya tuhan.",
+            "3:2:4": "Artinya kecuali. Itu huruf.",
+            "3:2:5": "Artinya Dia. Itu kata ganti.",
+            "3:2:6": "Artinya Yang Mahahidup. Itu isim.",
+            "3:2:7": "Artinya Yang terus mengurus. Itu isim."
+          },
+          "alasan": "Inilah kalimat tauhid.",
+          "arti": {
+            "ayat": "3:2",
+            "teks": "Allah, tidak ada Tuhan (yang berhak disembah) melainkan Dia. Yang hidup kekal lagi terus menerus mengurus makhluk-Nya."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["rayb", "ikrah", "syarik", "wazar", "dhayr"],
+          "kata": ["wazar", "rayb", "dhayr", "syarik", "ikrah"],
+          "ingat": {
+            "rayb": "Ada di awal al-Baqarah.",
+            "ikrah": "Ada di al-Baqarah ayat 256.",
+            "syarik": "Seakar dengan syirik.",
+            "wazar": "Ada di al-Qiyamah ayat 11.",
+            "dhayr": "Ada di asy-Syu'ara' ayat 50."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "2:2:1-5", "kata": ["ذَٰلِكَ", "ٱلْكِتَـٰبُ", "لَا", "رَيْبَ ۛ", "فِيهِ ۛ"]},
+        {"lokasi": "2:256:1-4", "kata": ["لَآ", "إِكْرَاهَ", "فِى", "ٱلدِّينِ ۖ"]},
+        {"lokasi": "6:163:1-3", "kata": ["لَا", "شَرِيكَ", "لَهُۥ ۖ"]},
+        {"lokasi": "75:11", "kata": ["كَلَّا", "لَا", "وَزَرَ"]},
+        {"lokasi": "26:50:1-3", "kata": ["قَالُوا۟", "لَا", "ضَيْرَ ۖ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "2:2:4",
+          "pilihan": ["syarik", "rayb", "khawf", "huda"],
+          "jawab": 1,
+          "alasan": "Isimnya. Khabarnya “padanya”."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "2:256:2",
+          "pilihan": ["ikrah", "dhayr", "fitnah", "rayb"],
+          "jawab": 0,
+          "alasan": "Isimnya. Tanpa tanwin."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "6:163:2",
+          "pilihan": ["kufuw", "aduww", "syarik", "wazar"],
+          "jawab": 2,
+          "alasan": "Isimnya. Khabarnya “bagi-Nya”."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "75:11:3",
+          "pilihan": ["bayt", "masjid", "makhraj", "wazar"],
+          "jawab": 3,
+          "alasan": "Isimnya. Tanpa tanwin."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "26:50:3",
+          "pilihan": ["ikrah", "dhayr", "khusr", "adzab"],
+          "jawab": 1,
+          "alasan": "Isimnya. Khabarnya tidak disebut."
+        }
+      ]
+    }
+  ]
+}

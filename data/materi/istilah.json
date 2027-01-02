@@ -645,11 +645,36 @@
         {"kata": {"teks": "إِطْعَـٰمٌ", "lokasi": "90:14:2"}, "label": "pemberian makan"}
       ]
     },
-    "tamyiz": {"nama": "Tamyiz", "pelajaran": "10.4"},
-    "istitsna": {"nama": "Istitsna'", "pelajaran": "10.6"},
-    "munada": {"nama": "Munada", "pelajaran": "10.8"},
-    "taukid": {"nama": "Taukid", "pelajaran": "10.9"},
-    "badal": {"nama": "Badal", "pelajaran": "10.10"},
+    "tamyiz": {
+      "nama": "Tamyiz",
+      "pelajaran": "10.4",
+      "arti": "Isim nashab yang memperjelas sesuatu yang masih samar. Sebelas apa? Sebelas bintang.",
+      "contoh": [{"kata": {"teks": "كَوْكَبًا", "lokasi": "12:4:10"}, "label": "bintang"}]
+    },
+    "istitsna": {
+      "nama": "Istitsna'",
+      "pelajaran": "10.6",
+      "arti": "Mengecualikan sesuatu, mirip kata “kecuali”.",
+      "contoh": [{"kata": {"teks": "إِلَّا", "lokasi": "103:3:1"}, "label": "kecuali"}]
+    },
+    "munada": {
+      "nama": "Munada",
+      "pelajaran": "10.8",
+      "arti": "Isim yang dipanggil, misalnya sesudah kata “wahai”.",
+      "contoh": [{"kata": {"teks": "يَـٰنُوحُ", "lokasi": "11:46:2"}, "label": "wahai Nuh"}]
+    },
+    "taukid": {
+      "nama": "Taukid",
+      "pelajaran": "10.9",
+      "arti": "Kata penguat, misalnya “semuanya”. Bunyi akhirnya ikut kata yang dikuatkan.",
+      "contoh": [{"kata": {"teks": "ٱلْمَلَـٰٓئِكَةُ كُلُّهُمْ", "lokasi": "15:30:2-3"}, "label": "para malaikat semuanya"}]
+    },
+    "badal": {
+      "nama": "Badal",
+      "pelajaran": "10.10",
+      "arti": "Kata yang menyebut lagi kata sebelumnya dengan lebih jelas. Bunyi akhirnya sama.",
+      "contoh": [{"kata": {"teks": "لِأَخِيهِ هَـٰرُونَ", "lokasi": "7:142:14-15"}, "label": "kepada saudaranya, Harun"}]
+    },
     "sharaf": {
       "nama": "Sharaf",
       "pelajaran": "1.2",
@@ -833,6 +858,64 @@
       "pelajaran": "9.7",
       "arti": "Mengganti satu huruf dengan huruf lain supaya mudah diucapkan.",
       "contoh": [{"kata": {"lokasi": "2:132:9", "teks": "ٱصْطَفَىٰ"}, "label": "ط asalnya ta'"}]
+    },
+    "isimkada": {
+      "nama": "Isim كَادَ",
+      "pelajaran": "10.13",
+      "arti": "Kata yang dibicarakan sesudah كَادَ, artinya hampir. Ini mubtada, dan tetap rafa'.",
+      "contoh": [{"kata": {"teks": "يَكَادُ ٱلْبَرْقُ", "lokasi": "2:20:1-2"}, "label": "hampir saja kilat"}]
+    },
+    "mafulmuthlaq": {
+      "nama": "Maf'ul muthlaq",
+      "pelajaran": "10.1",
+      "arti": "Mashdar nashab dari fi'il yang sama. Gunanya menguatkan, atau menjelaskan cara dan jumlahnya.",
+      "contoh": [{"kata": {"lokasi": "80:25:4", "teks": "صَبًّا"}, "label": "curahan"}]
+    },
+    "zharaf": {
+      "nama": "Zharaf",
+      "pelajaran": "10.2",
+      "arti": "Keterangan waktu atau tempat yang nashab. Menjawab “kapan?” atau “di mana?”.",
+      "contoh": [
+        {"kata": {"teks": "لَيْلًا", "lokasi": "71:5:6"}, "label": "pada malam hari"},
+        {"kata": {"teks": "تَحْتَ", "lokasi": "48:18:8"}, "label": "di bawah"}
+      ]
+    },
+    "hal": {
+      "nama": "Hal",
+      "pelajaran": "10.3",
+      "umum": true,
+      "arti": "Isim nashab yang menjelaskan keadaan saat perbuatan terjadi. Menjawab “dalam keadaan bagaimana?”.",
+      "contoh": [{"kata": {"teks": "خَآئِفًا", "lokasi": "28:21:3"}, "label": "dalam keadaan takut"}]
+    },
+    "mafulliajlih": {
+      "nama": "Maf'ul li ajlih",
+      "pelajaran": "10.5",
+      "arti": "Mashdar nashab yang menjelaskan alasan perbuatan. Menjawab “kenapa?”.",
+      "contoh": [{"kata": {"teks": "حَذَرَ ٱلْمَوْتِ", "lokasi": "2:19:15-16"}, "label": "karena takut mati"}]
+    },
+    "mafulmaah": {
+      "nama": "Maf'ul ma'ah",
+      "pelajaran": "10.5",
+      "arti": "Isim nashab sesudah wawu yang berarti bersama, bukan dan.",
+      "contoh": [{"kata": {"bentuk": "وَالْجَيْشَ"}, "label": "bersama pasukan"}]
+    },
+    "lanafiyah": {
+      "nama": "La nafiyah lil jins",
+      "pelajaran": "10.7",
+      "arti": "Kata “tidak ada” yang meniadakan semuanya, bukan cuma satu. Isim sesudahnya berakhir a tanpa tanwin.",
+      "contoh": [{"kata": {"teks": "لَآ إِكْرَاهَ", "lokasi": "2:256:1-2"}, "label": "tidak ada paksaan"}]
+    },
+    "adad": {
+      "nama": "'Adad",
+      "pelajaran": "10.11",
+      "arti": "Kata bilangan, misalnya tujuh atau sebelas.",
+      "contoh": [{"kata": {"teks": "سَبْعَ", "lokasi": "69:7:3"}, "label": "tujuh"}]
+    },
+    "madud": {
+      "nama": "Ma'dud",
+      "pelajaran": "10.11",
+      "arti": "Benda yang dihitung, disebut sesudah bilangannya.",
+      "contoh": [{"kata": {"teks": "لَيَالٍ", "lokasi": "69:7:4"}, "label": "malam"}]
     }
   }
 }

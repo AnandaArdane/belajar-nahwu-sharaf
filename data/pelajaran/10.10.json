@@ -1,0 +1,403 @@
+{
+  "format": 1,
+  "id": "10.10",
+  "judul": "Badal",
+  "gambaran": "Badal menyebut lagi kata sebelumnya dengan lebih jelas, seperti “saudaranya, Harun”. I'rabnya sama.",
+  "poin": ["Menyebut lagi hal yang sama", "Bedanya dengan na'at", "Tiga jenis badal"],
+  "warna": "isim",
+  "kata": {"lokasi": "7:142:14-15", "teks": "لِأَخِيهِ هَـٰرُونَ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Badal",
+          "kata": {"lokasi": "1:7:1", "teks": "صِرَٰطَ"},
+          "arti": "Kata yang memperjelas kata sebelumnya. I'rabnya sama.",
+          "isi": "Jalan yang lurus itu jalan siapa? Jalan orang-orang yang diberi nikmat."
+        }
+      ],
+      "catatan": "Karena kalau tahu ini {badal|badal}, kamu tidak mencari {amil|'amil} baru. Ia ikut kata yang digantikan."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Cirinya",
+          "baris": [
+            {
+              "teks": "Menunjuk hal yang sama",
+              "ket": "Kepada saudaranya, Harun",
+              "kata": {"lokasi": "7:142:14-15", "teks": "لِأَخِيهِ هَـٰرُونَ"}
+            },
+            {
+              "teks": "I'rabnya ikut",
+              "ket": "Sama-sama nashab: hamba-Nya, Zakaria",
+              "kata": {"lokasi": "19:2:4-5", "teks": "عَبْدَهُۥ زَكَرِيَّآ"}
+            },
+            {"teks": "Kata pertama bisa dilepas", "ket": "Maknanya masih nyambung", "kata": {"lokasi": "7:142:15", "teks": "هَـٰرُونَ"}}
+          ]
+        }
+      ],
+      "awas": "{naat|na'at} memberi sifat, misalnya ٱلْمُسْتَقِيمَ. {badal|Badal} menyebut bendanya lagi, misalnya صِرَٰطَ."
+    },
+    "dalam": {
+      "judul": "Jenisnya",
+      "isi": "Di kitab al-Ajurrumiyyah ada empat. Yang keempat, meralat salah ucap, tidak kita latih.",
+      "baris": [
+        {"teks": "Sama persis", "ket": "Hiasan, yaitu bintang-bintang", "kata": {"lokasi": "37:6:5-6", "teks": "بِزِينَةٍ ٱلْكَوَاكِبِ"}},
+        {"teks": "Sebagian", "ket": "Roti itu, sepertiganya"},
+        {
+          "teks": "Yang terkait dengannya",
+          "ket": "Bulan haram, yaitu berperang",
+          "kata": {"lokasi": "2:217:4-5", "teks": "ٱلْحَرَامِ قِتَالٍ"}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab badal. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "“Saudaraku, Ahmad, sudah datang.” Saudaraku dan Ahmad adalah orang yang sama. Kata kedua menyebut lagi orangnya dengan lebih jelas. Coba hilangkan salah satunya, kalimatnya masih benar."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa arti “pengikut”?",
+        "isi": [
+          "Sebagian kata tidak punya {irab|i'rab} sendiri. Ia mengikuti kata di depannya: kalau yang depan {rafa|rafa'}, ia juga rafa'. Kata seperti ini disebut pengikut, dan jenisnya ada empat.",
+          "Karena bunyi akhirnya selalu ikut, cara membedakannya adalah gunanya. Tanyakan: kata kedua ini memberi sifat, menambah, menguatkan, atau menyebut lagi hal yang sama?"
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Empat pengikut",
+        "isi": "Semuanya ikut kata di depannya. Bedakan dari gunanya.",
+        "grup": [
+          {
+            "baris": [
+              {"nama": "Na'at", "arti": "rumah yang besar", "kata": {"bentuk": "الْبَيْتُ الْكَبِيرُ"}, "baca": "memberi sifat"},
+              {"nama": "Ma'thuf", "arti": "rumah dan kebun", "kata": {"bentuk": "الْبَيْتُ وَالْحَدِيقَةُ"}, "baca": "menambah"},
+              {"nama": "Taukid", "arti": "rumah itu seluruhnya", "kata": {"bentuk": "الْبَيْتُ كُلُّهُ"}, "baca": "menguatkan"},
+              {"nama": "Badal", "arti": "saudaramu, Ahmad", "kata": {"bentuk": "أَخُوكَ أَحْمَدُ"}, "baca": "menyebut lagi"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Memeriksa badal",
+        "isi": "Contohnya ٱلصِّرَٰطَ sampai صِرَٰطَ.",
+        "baris": [
+          {"teks": "Temukan dua kata yang berdekatan maknanya", "ket": "Jalan yang lurus, lalu jalan orang-orang"},
+          {"teks": "Hapus yang pertama", "ket": "“Tunjukilah kami jalan orang-orang yang Engkau beri nikmat”. Masih benar"},
+          {
+            "teks": "Cocokkan i'rabnya",
+            "ket": "Dua-duanya berakhir a",
+            "kata": [
+              {"lokasi": "1:6:2", "teks": "ٱلصِّرَٰطَ"},
+              {"lokasi": "1:7:1", "teks": "صِرَٰطَ"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: awal al-Fatihah ayat 7",
+        "isi": "Di ayat 6 kita minta ditunjuki jalan yang lurus. Jalan yang mana? Ini jawabannya.",
+        "ayat": {"lokasi": "1:7:1-4", "teks": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ"},
+        "baris": [
+          {"arti": "jalan. Badal", "baca": "shiraatha", "kata": {"lokasi": "1:7:1", "teks": "صِرَٰطَ"}},
+          {"arti": "orang-orang yang", "baca": "alladziina", "kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"}},
+          {"arti": "Engkau beri nikmat", "baca": "an'amta", "kata": {"lokasi": "1:7:3", "teks": "أَنْعَمْتَ"}},
+          {"arti": "kepada mereka", "baca": "'alaihim", "kata": {"lokasi": "1:7:4", "teks": "عَلَيْهِمْ"}}
+        ],
+        "penutup": "Jalan di sini adalah jalan di ayat 6, disebut lagi dengan lebih jelas. Dua-duanya {nashab|nashab}."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "{badal|Badal} harus kata yang sama persis",
+            "benar": "Boleh berbeda. Di لِأَخِيهِ هَـٰرُونَ, yang pertama “saudaranya” dan yang kedua “Harun”."
+          },
+          {
+            "salah": "Semua pengikut disebut {naat|na'at}",
+            "benar": "Ada empat: {naat|na'at}, {athaf|'athaf}, {taukid|taukid}, dan {badal|badal}. Lihat gunanya."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari penggantinya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu badal di ayatnya.",
+          "ajak": "Ingat kata di depannya di ayat.",
+          "ubin": [
+            {"kata": {"lokasi": "1:7:1", "teks": "صِرَٰطَ"}, "teks": "jalan"},
+            {"kata": {"lokasi": "1:6:3", "teks": "ٱلْمُسْتَقِيمَ"}, "teks": "yang lurus"},
+            {"kata": {"lokasi": "7:142:15", "teks": "هَـٰرُونَ"}, "teks": "Harun"},
+            {"kata": {"lokasi": "15:30:3", "teks": "كُلُّهُمْ"}, "teks": "semuanya"},
+            {"kata": {"lokasi": "96:16:1", "teks": "نَاصِيَةٍ"}, "teks": "ubun-ubun"},
+            {"kata": {"lokasi": "28:21:3", "teks": "خَآئِفًا"}, "teks": "takut"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang menyebut lagi kata sebelumnya.",
+          "nama": "Badal",
+          "isi": "Benar. Kata ini menyebut lagi yang sebelumnya dengan lebih jelas."
+        },
+        {
+          "minta": "Tentang bulan haram, yaitu berperang di dalamnya. Jenis apa?",
+          "ajak": "Apa hubungan perang dan bulan itu?",
+          "ubin": [
+            {"teks": "sama persis"},
+            {"teks": "sebagian"},
+            {"teks": "yang terkait"}
+          ],
+          "benar": [2],
+          "salah": "Belum. Berperang bukan bulan, dan bukan bagian bulan.",
+          "nama": "Yang terkait",
+          "kata": {"lokasi": "2:217:5", "teks": "قِتَالٍ"},
+          "isi": "Benar. Berperang bukan bulan, dan bukan bagian bulan, tetapi terjadi di dalamnya."
+        },
+        {
+          "minta": "Saudaramu, Ahmad, datang. Apa tugas kata Ahmad?",
+          "ajak": "Apakah Ahmad itu sifat?",
+          "ubin": [
+            {"teks": "na'at"},
+            {"teks": "badal"},
+            {"teks": "taukid"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Ahmad dan saudaramu orang yang sama.",
+          "nama": "Badal",
+          "kata": {"lokasi": "61:6:24", "teks": "أَحْمَدُ"},
+          "isi": "Benar. Ahmad dan saudaramu adalah orang yang sama."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Hal yang sama, disebut lagi",
+      "isi": "Saudaranya dan Harun adalah orang yang sama. Kata kedua memperjelas kata pertama, jadi {badal|badal}.",
+      "visual": {"jenis": "kata", "kata": {"lokasi": "7:142:14-15", "teks": "لِأَخِيهِ هَـٰرُونَ"}}
+    },
+    {
+      "judul": "Coba lepas kata pertama",
+      "isi": "Kalau kata pertama dilepas, kalimatnya masih benar: hamba-Nya, Zakaria, atau cukup Zakaria.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "hamba-Nya, Zakaria", "kata": {"lokasi": "19:2:4-5", "teks": "عَبْدَهُۥ زَكَرِيَّآ"}},
+          {
+            "label": "hiasan: bintang-bintang",
+            "kata": {"lokasi": "37:6:5-6", "teks": "بِزِينَةٍ ٱلْكَوَاكِبِ", "dari": ["kawakib", "zinah"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Bukan na'at",
+      "isi": "{naat|Na'at} memberi sifat: lurus adalah sifat jalan. {badal|Badal} menyebut bendanya, bukan sifatnya.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "jalan yang lurus, na'at", "kata": {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"}},
+          {"label": "saudaranya, Harun: badal", "kata": {"lokasi": "23:45:4-5", "teks": "وَأَخَاهُ هَـٰرُونَ"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang memuat badal?",
+    "syarat": "isim=badal",
+    "benar": "{kunci} memuat badal.",
+    "salah": "Bukan {pilihan}.",
+    "lulus": "Kamu bisa membedakan empat pengikut. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ", "alasan": "Yang lurus adalah sifat, jadi na'at."},
+          {"lokasi": "95:1:1-2", "teks": "وَٱلتِّينِ وَٱلزَّيْتُونِ", "alasan": "Tin dan zaitun, jadi ma'thuf."},
+          {"lokasi": "7:142:14-15", "teks": "لِأَخِيهِ هَـٰرُونَ"},
+          {"lokasi": "15:30:2-3", "teks": "ٱلْمَلَـٰٓئِكَةُ كُلُّهُمْ", "alasan": "Semuanya, jadi taukid."}
+        ],
+        "jawab": 2,
+        "alasan": "Saudaranya, yaitu Harun. Orang yang sama."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "19:2:4-5", "teks": "عَبْدَهُۥ زَكَرِيَّآ"},
+          {"lokasi": "73:5:4-5", "teks": "قَوْلًا ثَقِيلًا", "alasan": "Yang berat adalah sifat, jadi na'at."},
+          {"lokasi": "97:3:1-2", "teks": "لَيْلَةُ ٱلْقَدْرِ", "alasan": "Malam kemuliaan, jadi idhafah."},
+          {"lokasi": "2:31:3-4", "teks": "ٱلْأَسْمَآءَ كُلَّهَا", "alasan": "Semuanya, jadi taukid."}
+        ],
+        "jawab": 0,
+        "alasan": "Hamba-Nya, yaitu Zakaria. Orang yang sama."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "106:2:3-4", "teks": "ٱلشِّتَآءِ وَٱلصَّيْفِ", "alasan": "Musim dingin dan panas, jadi ma'thuf."},
+          {"lokasi": "37:117:2-3", "teks": "ٱلْكِتَـٰبَ ٱلْمُسْتَبِينَ", "alasan": "Yang sangat jelas adalah sifat, jadi na'at."},
+          {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ", "alasan": "Hari pembalasan, jadi idhafah."},
+          {"lokasi": "37:6:5-6", "teks": "بِزِينَةٍ ٱلْكَوَاكِبِ"}
+        ],
+        "jawab": 3,
+        "alasan": "Hiasan, yaitu bintang-bintang."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "97:4:2-3", "teks": "ٱلْمَلَـٰٓئِكَةُ وَٱلرُّوحُ", "alasan": "Malaikat dan Ruh, jadi ma'thuf."},
+          {"lokasi": "53:45:3-4", "teks": "ٱلزَّوْجَيْنِ ٱلذَّكَرَ"},
+          {"lokasi": "36:36:4-5", "teks": "ٱلْأَزْوَٰجَ كُلَّهَا", "alasan": "Semuanya, jadi taukid."},
+          {"lokasi": "75:2:3-4", "teks": "بِٱلنَّفْسِ ٱللَّوَّامَةِ", "alasan": "Yang menyesali adalah sifat, jadi na'at."}
+        ],
+        "jawab": 1,
+        "alasan": "Sepasang, yaitu laki-laki dan perempuan."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "54:42:2-3", "teks": "بِـَٔايَـٰتِنَا كُلِّهَا", "alasan": "Semuanya, jadi taukid."},
+          {"lokasi": "110:1:3-4", "teks": "نَصْرُ ٱللَّهِ", "alasan": "Pertolongan Allah, jadi idhafah."},
+          {"lokasi": "23:45:4-5", "teks": "وَأَخَاهُ هَـٰرُونَ"},
+          {"lokasi": "36:4:2-3", "teks": "صِرَٰطٍ مُّسْتَقِيمٍ", "alasan": "Yang lurus adalah sifat, jadi na'at."}
+        ],
+        "jawab": 2,
+        "alasan": "Saudaranya, yaitu Harun. Orang yang sama."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Empat pengikut",
+    "baris": [
+      {"kata": {"lokasi": "1:6:2-3", "teks": "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"}, "teks": "Na'at: memberi sifat"},
+      {"kata": {"lokasi": "97:4:2-3", "teks": "ٱلْمَلَـٰٓئِكَةُ وَٱلرُّوحُ"}, "teks": "Ma'thuf: menambah dengan “dan”"},
+      {"kata": {"lokasi": "15:30:2-3", "teks": "ٱلْمَلَـٰٓئِكَةُ كُلُّهُمْ"}, "teks": "Taukid: menguatkan"},
+      {"kata": {"lokasi": "7:142:14-15", "teks": "لِأَخِيهِ هَـٰرُونَ"}, "teks": "Badal: menyebut lagi"}
+    ],
+    "isi": "I'rabnya sama-sama ikut kata di depannya. Tanyakan gunanya, lalu kamu tahu namanya."
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua badal",
+      "syarat": ["isim=badal"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "19:2", "kata": ["ذِكْرُ", "رَحْمَتِ", "رَبِّكَ", "عَبْدَهُۥ", "زَكَرِيَّآ"]}],
+          "petunjuk": "Ketuk badalnya. Ada satu.",
+          "jawab": ["19:2:5"],
+          "umpan": {
+            "19:2:1": "Artinya penjelasan. Itu khabar.",
+            "19:2:2": "Artinya rahmat. Itu mudhaf ilaih.",
+            "19:2:3": "Artinya Tuhanmu. Itu mudhaf ilaih.",
+            "19:2:4": "Artinya hamba-Nya. Ini yang disebut lagi.",
+            "19:2:5": "Benar, artinya Zakaria. Ia hamba yang dimaksud."
+          },
+          "alasan": "Hamba-Nya siapa? Zakaria.",
+          "arti": {"ayat": "19:2", "teks": "(Yang dibacakan ini adalah) penjelasan tentang rahmat Tuhan kamu kepada hamba-Nya, Zakariyyā,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "37:6", "kata": ["إِنَّا", "زَيَّنَّا", "ٱلسَّمَآءَ", "ٱلدُّنْيَا", "بِزِينَةٍ", "ٱلْكَوَاكِبِ"]}],
+          "petunjuk": "Ketuk badalnya. Ada satu.",
+          "jawab": ["37:6:6"],
+          "umpan": {
+            "37:6:1": "Artinya sungguh, Kami. Itu huruf dan kata ganti.",
+            "37:6:2": "Artinya Kami menghias. Itu fi'il.",
+            "37:6:3": "Artinya langit. Itu maf'ul bih.",
+            "37:6:4": "Artinya yang terdekat. Itu na'at.",
+            "37:6:5": "Artinya dengan hiasan. Ini yang disebut lagi.",
+            "37:6:6": "Benar, artinya bintang-bintang."
+          },
+          "alasan": "Hiasan apa? Bintang-bintang. Dua-duanya jar.",
+          "arti": {"ayat": "37:6", "teks": "Sesungguhnya Kami telah menghias langit yang terdekat dengan hiasan, yaitu bintang-bintang,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "53:45", "kata": ["وَأَنَّهُۥ", "خَلَقَ", "ٱلزَّوْجَيْنِ", "ٱلذَّكَرَ", "وَٱلْأُنثَىٰ"]}],
+          "petunjuk": "Ketuk badalnya. Ada satu.",
+          "jawab": ["53:45:4"],
+          "umpan": {
+            "53:45:1": "Artinya dan bahwa Dia. Itu huruf dan kata ganti.",
+            "53:45:2": "Artinya menciptakan. Itu fi'il.",
+            "53:45:3": "Artinya sepasang. Ini yang disebut lagi.",
+            "53:45:4": "Benar, artinya laki-laki.",
+            "53:45:5": "Artinya dan perempuan. Ada wawu di depannya, jadi ma'thuf."
+          },
+          "alasan": "Sepasang itu dirinci: laki-laki dan perempuan.",
+          "arti": {"ayat": "53:45", "teks": "dan bahwasanya Dia-lah yang menciptakan berpasang-pasangan laki-laki dan perempuan."}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["kawakib", "zinah", "dzakar", "qital", "sulthan"],
+          "kata": ["sulthan", "kawakib", "qital", "zinah", "dzakar"],
+          "ingat": {
+            "kawakib": "Jamak dari bintang yang dilihat Nabi Yusuf.",
+            "zinah": "Yang membuat sesuatu tampak indah.",
+            "dzakar": "Lawan dari perempuan.",
+            "qital": "Ada di al-Baqarah ayat 217.",
+            "sulthan": "Bisa juga berarti kekuasaan."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "37:6", "kata": ["إِنَّا", "زَيَّنَّا", "ٱلسَّمَآءَ", "ٱلدُّنْيَا", "بِزِينَةٍ", "ٱلْكَوَاكِبِ"]},
+        {"lokasi": "37:6", "kata": ["إِنَّا", "زَيَّنَّا", "ٱلسَّمَآءَ", "ٱلدُّنْيَا", "بِزِينَةٍ", "ٱلْكَوَاكِبِ"]},
+        {"lokasi": "53:45", "kata": ["وَأَنَّهُۥ", "خَلَقَ", "ٱلزَّوْجَيْنِ", "ٱلذَّكَرَ", "وَٱلْأُنثَىٰ"]},
+        {"lokasi": "2:217:1-6", "kata": ["يَسْـَٔلُونَكَ", "عَنِ", "ٱلشَّهْرِ", "ٱلْحَرَامِ", "قِتَالٍ", "فِيهِ ۖ"]},
+        {
+          "lokasi": "23:45",
+          "kata": ["ثُمَّ", "أَرْسَلْنَا", "مُوسَىٰ", "وَأَخَاهُ", "هَـٰرُونَ", "بِـَٔايَـٰتِنَا", "وَسُلْطَـٰنٍ", "مُّبِينٍ"]
+        }
+      ],
+      "soal": [
+        {"id": "ayat-1", "nyala": "37:6:6", "pilihan": ["jibal", "kawakib", "abwab", "sama"], "jawab": 1, "alasan": "Badal dari hiasan."},
+        {
+          "id": "ayat-2",
+          "nyala": "37:6:5",
+          "pilihan": ["zinah", "nar", "bisath", "habl"],
+          "jawab": 0,
+          "alasan": "Ada huruf jar di depannya."
+        },
+        {"id": "ayat-3", "nyala": "53:45:4", "pilihan": ["abd", "ab", "dzakar", "akh"], "jawab": 2, "alasan": "Badal dari sepasang."},
+        {
+          "id": "ayat-4",
+          "nyala": "2:217:5",
+          "pilihan": ["shiyam", "shulh", "rihlah", "qital"],
+          "jawab": 3,
+          "alasan": "Badal dari bulan haram."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "23:45:7",
+          "pilihan": ["sulthan", "qalam", "kitab", "habl"],
+          "jawab": 0,
+          "alasan": "Ma'thuf ke ayat-ayat Kami."
+        }
+      ]
+    }
+  ]
+}

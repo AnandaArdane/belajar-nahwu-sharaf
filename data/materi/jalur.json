@@ -156,6 +156,26 @@
         {"judul": "Mudha'af dan idgham", "pelajaran": ["9.6"]},
         {"judul": "Ibdal pada اِفْتَعَلَ", "pelajaran": ["9.7"]}
       ]
+    },
+    {
+      "nomor": 10,
+      "nama": "Pelengkap kalimat",
+      "isi": "Waktu, keadaan, alasan, dan panggilan",
+      "sesi": [
+        {"judul": "Maf'ul muthlaq", "pelajaran": ["10.1"]},
+        {"judul": "Zharaf zaman dan makan", "pelajaran": ["10.2"]},
+        {"judul": "Hal", "pelajaran": ["10.3"]},
+        {"judul": "Tamyiz", "pelajaran": ["10.4"]},
+        {"judul": "Maf'ul li ajlih dan maf'ul ma'ah", "pelajaran": ["10.5"]},
+        {"judul": "Istitsna'", "pelajaran": ["10.6"]},
+        {"judul": "Lā nafiyah lil jins", "pelajaran": ["10.7"]},
+        {"judul": "Munada", "pelajaran": ["10.8"]},
+        {"judul": "Taukid", "pelajaran": ["10.9"]},
+        {"judul": "Badal", "pelajaran": ["10.10"]},
+        {"judul": "'Adad dan ma'dud", "pelajaran": ["10.11"]},
+        {"judul": "Satu huruf, banyak tugas", "pelajaran": ["10.12"]},
+        {"judul": "Hampir, semoga, pujian, dan celaan", "pelajaran": ["10.13"]}
+      ]
     }
   ]
 }

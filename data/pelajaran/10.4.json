@@ -1,0 +1,388 @@
+{
+  "format": 1,
+  "id": "10.4",
+  "judul": "Tamyiz",
+  "gambaran": "Tamyiz memperjelas sesuatu yang masih samar. Sebelas apa? Sebelas bintang. Ia nakirah dan nashab.",
+  "poin": ["Jawaban “berapa apa?” dan “apanya?”", "Sesudah bilangan dan “lebih”", "Bedanya dengan hal"],
+  "warna": "isim",
+  "kata": {"lokasi": "12:4:10", "teks": "كَوْكَبًا"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Tamyiz",
+          "kata": {"lokasi": "12:4:10", "teks": "كَوْكَبًا"},
+          "arti": "Isim nakirah nashab yang memperjelas sesuatu yang masih samar.",
+          "isi": "Sebelas apa? Sebelas bintang."
+        }
+      ],
+      "catatan": "Karena “sebelas” saja belum jelas. {tamyiz|Tamyiz} menjawab pertanyaan yang muncul di kepala pendengar."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Cirinya",
+          "baris": [
+            {"teks": "Sesudah bilangan", "ket": "Tujuh puluh hasta", "kata": {"lokasi": "69:32:5-6", "teks": "سَبْعُونَ ذِرَاعًا"}},
+            {"teks": "Sesudah “lebih”", "ket": "Lebih banyak hartanya darimu", "kata": {"lokasi": "18:34:10-11", "teks": "مِنكَ مَالًا"}},
+            {"teks": "Memperjelas kalimat", "ket": "Kepala dipenuhi uban", "kata": {"lokasi": "19:4:8-9", "teks": "ٱلرَّأْسُ شَيْبًا"}}
+          ]
+        }
+      ],
+      "awas": "hal menjawab “bagaimana?”, sedangkan {tamyiz|tamyiz} menjawab “apanya?” atau “berapa apa?”."
+    },
+    "dalam": {
+      "judul": "Apa yang samar?",
+      "isi": "Di kitab al-Ajurrumiyyah, {tamyiz|tamyiz} menjelaskan bendanya, sedangkan hal menjelaskan keadaannya.",
+      "baris": [
+        {"teks": "Satu kata yang samar", "ket": "Tujuh puluh apa? Hasta", "kata": {"lokasi": "69:32:5-6", "teks": "سَبْعُونَ ذِرَاعًا"}},
+        {"teks": "Takaran juga samar", "ket": "Satu liter apa? Misalnya susu"},
+        {"teks": "Satu kalimat yang samar", "ket": "Kepala dipenuhi apa? Uban", "kata": {"lokasi": "19:4:8-9", "teks": "ٱلرَّأْسُ شَيْبًا"}},
+        {"teks": "Selalu nakirah", "ket": "Sama seperti hal"}
+      ],
+      "rujukan": "al-Ajurrumiyyah, bab tamyiz. dorar.net"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Kalau kasir berkata “dua puluh”, kamu akan bertanya: dua puluh apa? Ribu, kilo, atau butir? Kata yang menjawabnya adalah {tamyiz|tamyiz}. Tanpa kata itu, pendengar masih menebak."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kenapa butuh kata penjelas?",
+        "isi": [
+          "“Aku punya dua puluh” belum jelas. Dua puluh apa? Kata yang menjawabnya disebut {tamyiz|tamyiz}.",
+          "{tamyiz|Tamyiz} datang sesudah kata yang samar. Ia {nakirah|nakirah} dan {nashab|nashab}, jadi biasanya berakhir -an.",
+          "Yang samar bisa satu kata, seperti bilangan. Bisa juga satu kalimat, misalnya “Zaid baik”. Baiknya di mana? Hatinya."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Yang biasanya samar",
+        "isi": "Kata terakhir adalah tamyiznya. Coba tutup kata itu, kalimatnya jadi samar.",
+        "grup": [
+          {
+            "baris": [
+              {"nama": "Bilangan", "arti": "dua puluh kitab", "kata": {"bentuk": "عِشْرُونَ كِتَابًا"}, "baca": "'isyruuna kitaaban"},
+              {"nama": "Takaran", "arti": "sekilo beras", "kata": {"bentuk": "كِيلُو أَرُزًّا"}, "baca": "kiiluu aruzzan"},
+              {"nama": "Perbandingan", "arti": "lebih banyak hartanya", "kata": {"bentuk": "أَكْثَرُ مَالًا"}, "baca": "aktsaru maalan"},
+              {"nama": "Kalimat", "arti": "Zaid baik hatinya", "kata": {"bentuk": "طَابَ زَيْدٌ نَفْسًا"}, "baca": "... nafsan"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Mencari tamyiz",
+        "isi": "Contohnya أَحَدَ عَشَرَ كَوْكَبًا.",
+        "baris": [
+          {
+            "teks": "Cari bagian yang samar",
+            "ket": "Sebelas",
+            "kata": [{"lokasi": "12:4:8-9", "teks": "أَحَدَ عَشَرَ"}]
+          },
+          {"teks": "Tanya “apanya?” atau “berapa apa?”", "ket": "Sebelas apa?"},
+          {
+            "teks": "Cari jawabannya",
+            "ket": "Bintang",
+            "kata": [{"lokasi": "12:4:10", "teks": "كَوْكَبًا"}]
+          },
+          {"teks": "Cek bentuknya", "ket": "Nakirah, tunggal, dan berakhir -an"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: Yusuf ayat 4",
+        "isi": "Ini potongan ayatnya. Cari bagian yang samar, lalu penjelasnya.",
+        "ayat": {"lokasi": "12:4:6-10", "teks": "إِنِّى رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا"},
+        "baris": [
+          {"arti": "sungguh, aku", "baca": "innii", "kata": {"lokasi": "12:4:6", "teks": "إِنِّى"}},
+          {"arti": "aku melihat, dalam mimpi", "baca": "ra-aitu", "kata": {"lokasi": "12:4:7", "teks": "رَأَيْتُ"}},
+          {"arti": "sebelas. Dua kata jadi satu", "baca": "ahada 'asyara", "kata": {"lokasi": "12:4:8-9", "teks": "أَحَدَ عَشَرَ"}},
+          {"arti": "bintang. Tamyiz", "baca": "kaukaban", "kata": {"lokasi": "12:4:10", "teks": "كَوْكَبًا"}}
+        ],
+        "penutup": "Tanpa kata terakhir, pendengar masih bertanya: sebelas apa?"
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "{tamyiz|Tamyiz} dan hal sama karena keduanya {nakirah|nakirah} {nashab|nashab}",
+            "benar": "Ubah menjadi pertanyaan. Hal menjawab “bagaimana?”. {tamyiz|Tamyiz} menjawab “apanya?”."
+          },
+          {
+            "salah": "Sebelas bintang harus memakai bentuk jamak",
+            "benar": "Dalam bahasa Arab, sesudah 11 sampai 99 dipakai bentuk tunggal."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba tanya “apanya?”",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu tamyiz di ayatnya.",
+          "ajak": "Ingat mana yang tadinya samar.",
+          "ubin": [
+            {"kata": {"lokasi": "12:4:10", "teks": "كَوْكَبًا"}, "teks": "bintang"},
+            {"kata": {"lokasi": "28:21:3", "teks": "خَآئِفًا"}, "teks": "takut"},
+            {"kata": {"lokasi": "19:4:9", "teks": "شَيْبًا"}, "teks": "uban"},
+            {"kata": {"lokasi": "110:2:7", "teks": "أَفْوَاجًا"}, "teks": "berkelompok"},
+            {"kata": {"lokasi": "18:34:11", "teks": "مَالًا"}, "teks": "harta"},
+            {"kata": {"lokasi": "71:5:6", "teks": "لَيْلًا"}, "teks": "pada malam hari"}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang menjawab “berapa apa?” atau “apanya?”.",
+          "nama": "Tamyiz",
+          "isi": "Benar. Tanpa kata ini, pendengar masih bertanya “apa?”."
+        },
+        {
+          "minta": "Pada أَكْثَرُ مِنكَ مَالًا, apanya yang lebih banyak?",
+          "ajak": "Apa arti kata terakhirnya?",
+          "ubin": [
+            {"teks": "hartanya"},
+            {"teks": "orangnya"},
+            {"teks": "waktunya"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Baca kata terakhirnya.",
+          "nama": "Hartanya",
+          "kata": {"lokasi": "18:34:11", "teks": "مَالًا"},
+          "isi": "Benar. “Lebih banyak darimu” masih samar. Kata harta memperjelasnya."
+        },
+        {
+          "minta": "عِشْرُونَ كِتَابًا artinya dua puluh kitab. Apa tugas kata kedua?",
+          "ajak": "Kata kedua menjelaskan bilangannya.",
+          "ubin": [
+            {"teks": "hal"},
+            {"teks": "tamyiz"},
+            {"teks": "mudhaf ilaih"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Dua puluh apa?",
+          "nama": "Tamyiz",
+          "kata": {"bentuk": "كِتَابًا"},
+          "isi": "Benar. Dua puluh apa? Kitab."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Cari yang samar",
+      "isi": "“Tujuh puluh” belum jelas. Tujuh puluh apa? Kata yang menjawabnya adalah {tamyiz|tamyiz}. Ia {nakirah|nakirah} dan {nashab|nashab}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "tujuh puluh", "kata": {"lokasi": "69:32:5", "teks": "سَبْعُونَ"}},
+          {"label": "hasta", "kata": {"lokasi": "69:32:6", "teks": "ذِرَاعًا", "dari": ["dzira"]}}
+        ]
+      }
+    },
+    {
+      "judul": "Sesudah “lebih”",
+      "isi": "Kata “lebih” juga samar: lebih apanya? Di tiga contoh ini, kata keduanya menjawab “apanya?”.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "lebih banyak hartanya", "kata": {"lokasi": "18:34:11", "teks": "مَالًا"}},
+          {"label": "lebih baik perkataannya", "kata": {"lokasi": "41:33:2-3", "teks": "أَحْسَنُ قَوْلًا", "dari": ["qawl"]}},
+          {"label": "lebih besar cintanya", "kata": {"lokasi": "2:165:14-15", "teks": "أَشَدُّ حُبًّا"}}
+        ]
+      }
+    },
+    {
+      "judul": "Hal atau tamyiz?",
+      "isi": "Dua-duanya {nakirah|nakirah} dan {nashab|nashab}. Hal menjawab “bagaimana?”. {tamyiz|Tamyiz} menjawab “apanya?” atau “berapa apa?”.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "takut, hal", "kata": {"lokasi": "28:21:3", "teks": "خَآئِفًا"}},
+          {"label": "uban, tamyiz", "kata": {"lokasi": "19:4:9", "teks": "شَيْبًا", "dari": ["syayb"]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang memuat tamyiz?",
+    "syarat": "isim=tamyiz",
+    "benar": "{kunci} memuat tamyiz.",
+    "salah": "Bukan {pilihan}.",
+    "lulus": "Kamu bisa menemukan kata yang memperjelas. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "4:28:7-8", "teks": "ٱلْإِنسَـٰنُ ضَعِيفًا", "alasan": "Menjawab “bagaimana?”, jadi hal."},
+          {"lokasi": "97:3:5-6", "teks": "أَلْفِ شَهْرٍ", "alasan": "Sesudah bilangan, tetapi jar: mudhaf ilaih."},
+          {"lokasi": "69:32:5-6", "teks": "سَبْعُونَ ذِرَاعًا"},
+          {"lokasi": "104:2:2-3", "teks": "جَمَعَ مَالًا", "alasan": "Yang dikumpulkan, jadi maf'ul bih."}
+        ],
+        "jawab": 2,
+        "alasan": "Tujuh puluh apa? Hasta."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "19:4:8-9", "teks": "ٱلرَّأْسُ شَيْبًا"},
+          {"lokasi": "26:46:2-3", "teks": "ٱلسَّحَرَةُ سَـٰجِدِينَ", "alasan": "Menjawab “bagaimana?”, jadi hal."},
+          {"lokasi": "70:5:1-2", "teks": "فَٱصْبِرْ صَبْرًا", "alasan": "Mengulang fi'ilnya, jadi maf'ul muthlaq."},
+          {"lokasi": "12:16:2-3", "teks": "أَبَاهُمْ عِشَآءً", "alasan": "Menjawab “kapan?”, jadi zharaf."}
+        ],
+        "jawab": 0,
+        "alasan": "Kepala dipenuhi apa? Uban."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "73:5:4-5", "teks": "قَوْلًا ثَقِيلًا", "alasan": "Perkataan yang berat. Itu na'at."},
+          {"lokasi": "110:2:1-2", "teks": "وَرَأَيْتَ ٱلنَّاسَ", "alasan": "Yang dilihat, jadi maf'ul bih."},
+          {"lokasi": "78:18:5-6", "teks": "فَتَأْتُونَ أَفْوَاجًا", "alasan": "Menjawab “bagaimana?”, jadi hal."},
+          {"lokasi": "41:33:2-3", "teks": "أَحْسَنُ قَوْلًا"}
+        ],
+        "jawab": 3,
+        "alasan": "Lebih baik apanya? Perkataannya."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "69:7:3-4", "teks": "سَبْعَ لَيَالٍ", "alasan": "Sesudah bilangan, tetapi jar: mudhaf ilaih."},
+          {"lokasi": "7:142:3-4", "teks": "ثَلَـٰثِينَ لَيْلَةً"},
+          {"lokasi": "62:11:8-9", "teks": "وَتَرَكُوكَ قَآئِمًا", "alasan": "Menjawab “bagaimana?”, jadi hal."},
+          {"lokasi": "78:12:1-2", "teks": "وَبَنَيْنَا فَوْقَكُمْ", "alasan": "Menjawab “di mana?”, jadi zharaf."}
+        ],
+        "jawab": 1,
+        "alasan": "Tiga puluh apa? Malam."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "86:16:1-2", "teks": "وَأَكِيدُ كَيْدًا", "alasan": "Mengulang fi'ilnya, jadi maf'ul muthlaq."},
+          {"lokasi": "19:80:4-5", "teks": "وَيَأْتِينَا فَرْدًا", "alasan": "Menjawab “bagaimana?”, jadi hal."},
+          {"lokasi": "79:27:2-3", "teks": "أَشَدُّ خَلْقًا"},
+          {"lokasi": "4:96:6-7", "teks": "ٱللَّهُ غَفُورًا", "alasan": "Ada kana di depannya, jadi khabar kana."}
+        ],
+        "jawab": 2,
+        "alasan": "Lebih sulit apanya? Penciptaannya."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Tamyiz",
+    "baris": [
+      {"kata": {"lokasi": "69:32:5-6", "teks": "سَبْعُونَ ذِرَاعًا", "dari": ["dzira"]}, "teks": "Sesudah bilangan: berapa apa?"},
+      {"kata": {"lokasi": "41:33:2-3", "teks": "أَحْسَنُ قَوْلًا", "dari": ["qawl"]}, "teks": "Sesudah “lebih”: apanya?"},
+      {"kata": {"lokasi": "19:4:8-9", "teks": "ٱلرَّأْسُ شَيْبًا", "dari": ["syayb"]}, "teks": "Memperjelas kalimat"}
+    ],
+    "isi": "Cari kata yang samar, lalu tanyakan “apanya?” atau “berapa apa?”. Jawabannya yang {nakirah|nakirah} dan {nashab|nashab} adalah {tamyiz|tamyiz}.",
+    "selain": {"kata": {"lokasi": "28:21:3", "teks": "خَآئِفًا"}, "teks": "Menjawab “bagaimana?”: hal."}
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru semua tamyiz",
+      "syarat": ["isim=tamyiz"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "69:32:3-6", "kata": ["سِلْسِلَةٍ", "ذَرْعُهَا", "سَبْعُونَ", "ذِرَاعًا"]}],
+          "petunjuk": "Ketuk tamyiznya. Ada satu.",
+          "jawab": ["69:32:6"],
+          "umpan": {
+            "69:32:3": "Artinya rantai. Itu isim majrur.",
+            "69:32:4": "Artinya panjangnya. Itu mubtada.",
+            "69:32:5": "Artinya tujuh puluh. Ini yang masih samar.",
+            "69:32:6": "Benar, artinya hasta. Tujuh puluh apa? Hasta."
+          },
+          "alasan": "Bilangan tujuh puluh diperjelas dengan hasta."
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "79:27", "kata": ["ءَأَنتُمْ", "أَشَدُّ", "خَلْقًا", "أَمِ", "ٱلسَّمَآءُ ۚ", "بَنَىٰهَا"]}],
+          "petunjuk": "Ketuk tamyiznya. Ada satu.",
+          "jawab": ["79:27:3"],
+          "umpan": {
+            "79:27:1": "Artinya apakah kalian. Itu kata ganti.",
+            "79:27:2": "Artinya lebih sulit. Ini yang masih samar.",
+            "79:27:3": "Benar, artinya penciptaannya. Lebih sulit apanya?",
+            "79:27:4": "Artinya ataukah. Itu huruf.",
+            "79:27:5": "Artinya langit. Itu isim yang dibandingkan.",
+            "79:27:6": "Artinya Dia membangunnya. Itu fi'il."
+          },
+          "alasan": "“Lebih sulit” diperjelas dengan penciptaannya.",
+          "arti": {"ayat": "79:27", "teks": "Apakah kamu yang lebih sulit penciptaanya ataukah langit? Allah telah membangunnya,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "18:34:8-13", "kata": ["أَنَا۠", "أَكْثَرُ", "مِنكَ", "مَالًا", "وَأَعَزُّ", "نَفَرًا"]}],
+          "petunjuk": "Ketuk tamyiznya. Ada dua.",
+          "jawab": ["18:34:11", "18:34:13"],
+          "umpan": {
+            "18:34:8": "Artinya aku. Itu kata ganti.",
+            "18:34:9": "Artinya lebih banyak. Ini yang masih samar.",
+            "18:34:10": "Artinya darimu. Itu huruf jar dan kata ganti.",
+            "18:34:11": "Benar, artinya hartanya. Cari lagi.",
+            "18:34:12": "Artinya dan lebih kuat. Ini juga masih samar.",
+            "18:34:13": "Benar, artinya pengikutnya. Cari lagi."
+          },
+          "alasan": "Ada dua kata yang samar, jadi ada dua tamyiz."
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["kawkab", "syayb", "dzira", "qawl", "jadal"],
+          "kata": ["dzira", "jadal", "kawkab", "qawl", "syayb"],
+          "ingat": {
+            "kawkab": "Yang dilihat Nabi Yusuf dalam mimpi.",
+            "syayb": "Rambut yang memutih.",
+            "dzira": "Ukuran panjang dari siku sampai ujung jari.",
+            "qawl": "Seakar dengan qala, berkata.",
+            "jadal": "Ada di al-Kahfi ayat 54."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "12:4:6-10", "kata": ["إِنِّى", "رَأَيْتُ", "أَحَدَ", "عَشَرَ", "كَوْكَبًا"]},
+        {"lokasi": "69:32:3-6", "kata": ["سِلْسِلَةٍ", "ذَرْعُهَا", "سَبْعُونَ", "ذِرَاعًا"]},
+        {"lokasi": "19:4:7-9", "kata": ["وَٱشْتَعَلَ", "ٱلرَّأْسُ", "شَيْبًا"]},
+        {"lokasi": "41:33:1-3", "kata": ["وَمَنْ", "أَحْسَنُ", "قَوْلًا"]},
+        {"lokasi": "18:54:10-14", "kata": ["وَكَانَ", "ٱلْإِنسَـٰنُ", "أَكْثَرَ", "شَىْءٍ", "جَدَلًا"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "12:4:10",
+          "pilihan": ["syayb", "kawkab", "sama", "laylah"],
+          "jawab": 1,
+          "alasan": "Tamyiz sesudah sebelas."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "69:32:6",
+          "pilihan": ["dzira", "kawkab", "syahr", "habl"],
+          "jawab": 0,
+          "alasan": "Tamyiz sesudah tujuh puluh."
+        },
+        {"id": "ayat-3", "nyala": "19:4:9", "pilihan": ["nar", "dzira", "syayb", "izham"], "jawab": 2, "alasan": "Kepala dipenuhi apa?"},
+        {"id": "ayat-4", "nyala": "41:33:3", "pilihan": ["amal", "jadal", "ilm", "qawl"], "jawab": 3, "alasan": "Lebih baik apanya?"},
+        {"id": "ayat-5", "nyala": "18:54:14", "pilihan": ["jadal", "qawl", "mal", "dzikr"], "jawab": 0, "alasan": "Paling banyak apanya?"}
+      ]
+    }
+  ]
+}

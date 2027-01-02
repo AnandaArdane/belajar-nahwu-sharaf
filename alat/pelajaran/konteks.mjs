@@ -204,6 +204,7 @@ export class Konteks {
   /**
    * Kata Arab di layar: { lokasi, teks } dari ayat, atau { kosakata }.
    * Di uraian teori boleh juga { bentuk }, yaitu bentuk contoh yang terdaftar di bentuk.json dengan rujukannya.
+   * `contohBentuk: 'tanpaAyat'` hanya menerima bentuk yang alasannya ditulis di `tanpaAyat` di berkas itu.
    * `bagian` memotong tulisannya, dan `tandai` menyebut nomor bagian yang diwarnai.
    */
   kata(w, di, { maks, boleh = [], bebas = false, contohBentuk = false } = {}) {
@@ -218,7 +219,7 @@ export class Konteks {
     let hasil;
     let teks;
     if (contoh) {
-      if (!contohBentuk) this.catat(di, 'bentuk contoh cuma boleh di uraian');
+      if (!contohBentuk || (contohBentuk === 'tanpaAyat' && !Object.hasOwn(this.r.bentuk.tanpaAyat ?? {}, w.bentuk))) this.catat(di, 'bentuk contoh cuma boleh di uraian');
       else if (!this.bentukAda(w.bentuk)) this.catat(di, `bentuk ${w.bentuk} belum ada di bentuk.json`);
       teks = w.bentuk;
       hasil = [];
