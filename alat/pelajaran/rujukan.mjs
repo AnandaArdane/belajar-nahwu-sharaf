@@ -1,6 +1,6 @@
 // Membaca semua data yang dirujuk berkas pelajaran, dan menjawab pertanyaan tentangnya.
 import { readdirSync, readFileSync } from 'node:fs';
-import { KOLOM_LOLOS as KOLOM_FIIL } from '../irab-fiil/saring.mjs';
+import { KOLOM_LOLOS as KOLOM_FIIL, KOLOM_SISIH as KOLOM_FIIL_SISIH } from '../irab-fiil/saring.mjs';
 import { KOLOM_LOLOS, KOLOM_SISIH } from '../irab-isim/saring.mjs';
 import { bacaTabel } from '../kata/periksa.mjs';
 import { bacaTsv } from '../kata/tabel.mjs';
@@ -66,6 +66,10 @@ export function bacaRujukan() {
     // Mudhari' yang lolos saringan. Lihat alat/irab-fiil/README.md.
     irabFiil: new Map(
       bacaTsv(readFileSync(new URL('data/olahan/irab-fiil.tsv', akar), 'utf8'), KOLOM_FIIL).map((i) => [i.lokasi.slice(0, i.lokasi.lastIndexOf(':')), i]),
+    ),
+    // Label dan alasan untuk mudhari' yang tidak lolos, misalnya fi'il syarat.
+    sisihFiil: new Map(
+      bacaTsv(readFileSync(new URL('data/olahan/irab-fiil-disisihkan.tsv', akar), 'utf8'), KOLOM_FIIL_SISIH).map((i) => [i.lokasi.slice(0, i.lokasi.lastIndexOf(':')), i]),
     ),
     // Banyaknya kata untuk setiap akar.
     seakar,
@@ -199,6 +203,7 @@ const FRASA = {
   'susunan=athaf': ([a, b], r) => mathufBersama(a, b, r),
   'fiil=nashab': (kata, r) => amilBersama('nashab', kata, r),
   'fiil=jazm': (kata, r) => amilBersama('jazm', kata, r),
+  'susunan=syarat': ([a, b], r) => syaratBersama(a, b, r),
   'nashab=kasrah': ([, b], r) => nashabKasrah(b, r),
   'fiil=tanda': ([a, b], r) => (penandaFiil(a, r) && b.jenis === 'fiil' ? true : gabung([a, b].map((k) => bertandaFiil(k, r)))),
 };
@@ -518,6 +523,58 @@ function afalKhamsah(k, r) {
   if (i) return i.khamsah === 'ya';
   if (/jins=pr;jumlah=banyak|orang=1|orang=3;jins=\w+;jumlah=satu|orang=2;jins=lk;jumlah=satu/.test(bentuk)) return false;
   return null;
+}
+
+/** إِنْ, مَنْ, مَا, dan kata lain yang berarti jika atau siapa saja yang. لَوْ juga termasuk, tetapi tidak menjazmkan. */
+const kataSyarat = (k, r) => inti(r.potongan.get(k.lokasi)).some((p) => p.kelas === 'COND');
+const disisihkanJazm = (k, r, alasan) => {
+  const s = r.sisihFiil.get(k.lokasi);
+  return s?.label === 'jazm' && s.alasan === alasan;
+};
+
+/**
+ * Mudhari' yang jazm karena kata syarat: fi'il syarat tepat sesudah kata syaratnya, atau jawab pertama sesudahnya yang
+ * tidak diawali huruf. null untuk yang hanya mungkin jawab, misalnya ma'thuf وَيُثَبِّتْ, dan untuk amr seperti di `fiil=jazm`.
+ */
+function fiilSyarat(k, r) {
+  const potongan = r.potongan.get(k.lokasi);
+  const fiil = inti(potongan).filter((p) => p.jenis === 'fiil');
+  if (!fiil.length) return false;
+  if (fiil.length > 1 || fiil[0].bentuk.includes('waktu=amr')) return null;
+  if (!fiil[0].bentuk.includes('waktu=mudhari')) return false;
+  if (disisihkanJazm(k, r, 'syarat')) return true;
+  const [surah, ayat, nomor] = k.lokasi.split(':');
+  const depan = Array.from({ length: nomor - 1 }, (_, i) => r.kata.get(`${surah}:${ayat}:${i + 1}`));
+  const lolos = r.irabFiil.get(k.lokasi);
+  // Di وَمَن لَّمْ يَحْكُم, yang menjazmkan لَمْ, tetapi fi'ilnya tetap syarat.
+  if (lolos) return lolos.irab === 'jazm' && depan.some((x) => kataSyarat(x, r)) ? null : false;
+  if (!disisihkanJazm(k, r, 'tanpa-amil') || menyambung(potongan)) return null;
+  const syarat = depan.findLastIndex((x) => disisihkanJazm(x, r, 'syarat'));
+  const antara = depan.slice(syarat + 1);
+  // Di أَوْ تُخْفُوهُ, fi'ilnya ma'thuf.
+  if (depan.length && r.potongan.get(depan.at(-1).lokasi).some((p) => p.peran === 'inti' && hurufBertugas('athaf', p))) return null;
+  return syarat >= 0 && !antara.some((x) => x.jenis.includes('fiil') || kataSyarat(x, r)) ? true : null;
+}
+
+/** Kata syarat dan mudhari' jazm sesudahnya: فَمَن يَعْمَلْ. false untuk إِذَا dan لَوْ, dan untuk mudhari' yang jelas bukan syarat. */
+function syaratBersama(a, b, r) {
+  if (kataSyarat(a, r) && !potonganLema(a, r, 'لَو')) return disisihkanJazm(b, r, 'syarat') ? true : null;
+  const ya = fiilSyarat(b, r);
+  return ya === false ? false : null;
+}
+
+/**
+ * Fi'il yang bersambung nun taukid. Sumber melewatkan beberapa, misalnya لَـَٔاتِيَنَّهُم, jadi mudhari' dan amr tanpa tanda
+ * di sumber tetapi memuat nun bertasydid atau berakhiran tanwin bernilai null.
+ */
+function bertaukid(k, r) {
+  const potongan = r.potongan.get(k.lokasi);
+  const fiil = inti(potongan).filter((p) => p.jenis === 'fiil');
+  if (!fiil.length) return false;
+  if (potongan.some((p) => p.peran === 'akhiran' && p.kelas === 'EMPH')) return true;
+  if (!/waktu=(mudhari|amr)/.test(fiil[0].bentuk)) return false;
+  const akhir = k.teks.normalize('NFD').slice(1);
+  return /ن[\u064B-\u0650]?\u0651/u.test(akhir) || /\u064B/u.test(akhir) ? null : false;
 }
 
 const fiilDikenai = new WeakMap();
@@ -926,6 +983,8 @@ export function penuhi(syarat, k, r) {
   if (syarat === 'fiil=mutaaddi') return mutaaddi(k, r);
   if (syarat === 'fiil=nashab' || syarat === 'fiil=jazm') return mudhariBerirab(syarat.slice(5), k, r);
   if (syarat === 'fiil=khamsah') return afalKhamsah(k, r);
+  if (syarat === 'fiil=syarat') return fiilSyarat(k, r);
+  if (syarat === 'fiil=taukid') return bertaukid(k, r);
   if (syarat === 'isim=naat') return isimNaat(k, r);
   if (syarat === 'tempat=jar') return tempatJar(k, r);
   if (syarat === 'nashab=kasrah') return nashabKasrah(k, r);

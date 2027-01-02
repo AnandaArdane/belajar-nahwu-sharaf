@@ -1,0 +1,175 @@
+{
+  "format": 1,
+  "tahap": 7,
+  "judul": "al-Ikhlas dan az-Zalzalah",
+  "hasil": {
+    "isi": "Kamu sudah bisa menjelaskan kenapa mudhari' di dua surah ini rafa', nashab, atau jazm.",
+    "ayat": [
+      {"lokasi": "112:1", "kata": ["قُلْ", "هُوَ", "ٱللَّهُ", "أَحَدٌ"], "tandai": [], "arti": "Katakanlah, \"Dia-lah Allah, Yang Maha Esa."},
+      {"lokasi": "112:2", "kata": ["ٱللَّهُ", "ٱلصَّمَدُ"], "tandai": [], "arti": "Allah adalah Tuhan yang bergantung kepada-Nya segala sesuatu."},
+      {"lokasi": "112:3", "kata": ["لَمْ", "يَلِدْ", "وَلَمْ", "يُولَدْ"], "tandai": [1, 3], "arti": "Dia tiada beranak dan tiada pula diperanakkan,"},
+      {"lokasi": "112:4", "kata": ["وَلَمْ", "يَكُن", "لَّهُۥ", "كُفُوًا", "أَحَدٌۢ"], "tandai": [1, 3], "arti": "dan tidak ada seorang pun yang setara dengan Dia\"."},
+      {"lokasi": "99:1", "kata": ["إِذَا", "زُلْزِلَتِ", "ٱلْأَرْضُ", "زِلْزَالَهَا"], "tandai": [], "arti": "Apabila bumi diguncangkan dengan guncangan (yang dahsyat),"},
+      {"lokasi": "99:2", "kata": ["وَأَخْرَجَتِ", "ٱلْأَرْضُ", "أَثْقَالَهَا"], "tandai": [], "arti": "dan bumi telah mengeluarkan beban-beban berat (yang dikandung)nya,"},
+      {"lokasi": "99:3", "kata": ["وَقَالَ", "ٱلْإِنسَـٰنُ", "مَا", "لَهَا"], "tandai": [], "arti": "dan manusia bertanya, \"Mengapa bumi (jadi begini)?\","},
+      {"lokasi": "99:4", "kata": ["يَوْمَئِذٍ", "تُحَدِّثُ", "أَخْبَارَهَا"], "tandai": [1], "arti": "pada hari itu bumi menceritakan beritanya,"},
+      {"lokasi": "99:5", "kata": ["بِأَنَّ", "رَبَّكَ", "أَوْحَىٰ", "لَهَا"], "tandai": [], "arti": "karena sesungguhnya Tuhan-mu telah memerintahkan (yang sedemikian itu) kepadanya."},
+      {"lokasi": "99:6", "kata": ["يَوْمَئِذٍ", "يَصْدُرُ", "ٱلنَّاسُ", "أَشْتَاتًا", "لِّيُرَوْا۟", "أَعْمَـٰلَهُمْ"], "tandai": [1, 4], "arti": "Pada hari itu manusia ke luar dari kuburnya dalam keadaan bermacam-macam, supaya diperlihatkan kepada mereka (balasan) pekerjaan mereka,"},
+      {"lokasi": "99:7", "kata": ["فَمَن", "يَعْمَلْ", "مِثْقَالَ", "ذَرَّةٍ", "خَيْرًا", "يَرَهُۥ"], "tandai": [1, 3, 5], "arti": "Barang siapa yang mengerjakan kebaikan seberat zarah pun, niscaya dia akan melihat (balasan)nya."},
+      {"lokasi": "99:8", "kata": ["وَمَن", "يَعْمَلْ", "مِثْقَالَ", "ذَرَّةٍ", "شَرًّا", "يَرَهُۥ"], "tandai": [1, 3, 5], "arti": "Dan barang siapa yang mengerjakan kejahatan sebesar zarah pun, niscaya dia akan melihat (balasan)nya pula."}
+    ]
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru mudhari' jazm",
+      "syarat": ["fiil=jazm"],
+      "soal": [
+        {
+          "id": "tutup-1",
+          "ayat": [{"lokasi": "112:3", "kata": ["لَمْ", "يَلِدْ", "وَلَمْ", "يُولَدْ"]}],
+          "petunjuk": "Ketuk mudhari' yang jazm. Ada dua.",
+          "jawab": ["112:3:2", "112:3:4"],
+          "umpan": {
+            "112:3:1": "Artinya tidak. Itu jazimnya.",
+            "112:3:2": "Benar, artinya beranak. Jazm dengan sukun.",
+            "112:3:3": "Artinya dan tidak. Itu jazimnya.",
+            "112:3:4": "Benar, artinya diperanakkan. Jazm dengan sukun, dan majhul."
+          },
+          "alasan": "Setiap mudhari' di sini jazm karena kata “tidak” di depannya.",
+          "arti": {"ayat": "112:3", "teks": "Dia tiada beranak dan tiada pula diperanakkan,"}
+        },
+        {
+          "id": "tutup-2",
+          "ayat": [{"lokasi": "112:4", "kata": ["وَلَمْ", "يَكُن", "لَّهُۥ", "كُفُوًا", "أَحَدٌۢ"]}],
+          "petunjuk": "Ketuk mudhari' yang jazm. Ada satu.",
+          "jawab": ["112:4:2"],
+          "umpan": {
+            "112:4:1": "Artinya dan tidak. Itu jazimnya.",
+            "112:4:2": "Benar, artinya ada. Jazm dengan sukun di huruf nun.",
+            "112:4:3": "Artinya dengan Dia. Itu huruf jar dan kata ganti.",
+            "112:4:4": "Artinya setara. Itu khabar kana, nashab.",
+            "112:4:5": "Artinya seorang pun. Itu isim kana, rafa'."
+          },
+          "alasan": "Nunnya huruf asli dari kana, bukan akhiran. Yang sukun huruf itu sendiri.",
+          "arti": {"ayat": "112:4", "teks": "dan tidak ada seorang pun yang setara dengan Dia\"."}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru mudhari'",
+      "syarat": ["waktu=mudhari"],
+      "soal": [
+        {
+          "id": "tutup-3",
+          "ayat": [{"lokasi": "99:4", "kata": ["يَوْمَئِذٍ", "تُحَدِّثُ", "أَخْبَارَهَا"]}],
+          "petunjuk": "Ketuk mudhari'-nya. Ada satu. Apa i'rabnya?",
+          "jawab": ["99:4:2"],
+          "umpan": {
+            "99:4:1": "Artinya pada hari itu. Itu isim.",
+            "99:4:2": "Benar, artinya menceritakan. Rafa' dengan dhammah, karena tanpa pengubah.",
+            "99:4:3": "Artinya beritanya. Itu maf'ul bih."
+          },
+          "alasan": "Di depannya tidak ada nashib atau jazim, jadi rafa'.",
+          "arti": {"ayat": "99:4", "teks": "pada hari itu bumi menceritakan beritanya,"}
+        },
+        {
+          "id": "tutup-4",
+          "ayat": [
+            {"lokasi": "99:6", "kata": ["يَوْمَئِذٍ", "يَصْدُرُ", "ٱلنَّاسُ", "أَشْتَاتًا", "لِّيُرَوْا۟", "أَعْمَـٰلَهُمْ"]}
+          ],
+          "petunjuk": "Ketuk mudhari'-nya. Ada dua. Apa i'rabnya?",
+          "jawab": ["99:6:2", "99:6:5"],
+          "umpan": {
+            "99:6:1": "Artinya pada hari itu. Itu isim.",
+            "99:6:2": "Benar, artinya ke luar. Rafa' dengan dhammah, karena tanpa pengubah.",
+            "99:6:3": "Artinya manusia. Itu fa'il.",
+            "99:6:4": "Artinya bermacam-macam. Itu isim.",
+            "99:6:5": "Benar, artinya supaya diperlihatkan kepada mereka. Nashab, jadi nunnya dibuang.",
+            "99:6:6": "Artinya pekerjaan mereka. Itu isim dan kata ganti."
+          },
+          "alasan": "Yang kedua didahului lam yang berarti supaya. Lam itu nashib.",
+          "arti": {
+            "ayat": "99:6",
+            "teks": "Pada hari itu manusia ke luar dari kuburnya dalam keadaan bermacam-macam, supaya diperlihatkan kepada mereka (balasan) pekerjaan mereka,"
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru syarat dan jawabnya",
+      "syarat": ["fiil=syarat"],
+      "soal": [
+        {
+          "id": "tutup-5",
+          "ayat": [{"lokasi": "99:8", "kata": ["وَمَن", "يَعْمَلْ", "مِثْقَالَ", "ذَرَّةٍ", "شَرًّا", "يَرَهُۥ"]}],
+          "petunjuk": "Ketuk fi'il syarat dan jawabnya. Ada dua.",
+          "jawab": ["99:8:2", "99:8:6"],
+          "umpan": {
+            "99:8:1": "Artinya dan siapa saja yang. Itu kata syaratnya.",
+            "99:8:2": "Benar, artinya mengerjakan. Ini syaratnya, jazm dengan sukun.",
+            "99:8:3": "Artinya seberat. Itu maf'ul bih.",
+            "99:8:4": "Artinya zarah. Itu mudhaf ilaih.",
+            "99:8:5": "Artinya kejahatan. Itu isim.",
+            "99:8:6": "Benar, artinya dia melihatnya. Ini jawabnya, huruf 'illat di akhirnya dibuang."
+          },
+          "alasan": "Dua-duanya jazm karena satu kata syarat. Tandanya saja yang berbeda.",
+          "arti": {
+            "ayat": "99:8",
+            "teks": "Dan barang siapa yang mengerjakan kejahatan sebesar zarah pun, niscaya dia akan melihat (balasan)nya pula."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "112:3", "kata": ["لَمْ", "يَلِدْ", "وَلَمْ", "يُولَدْ"]},
+        {"lokasi": "112:4", "kata": ["وَلَمْ", "يَكُن", "لَّهُۥ", "كُفُوًا", "أَحَدٌۢ"]},
+        {"lokasi": "99:4", "kata": ["يَوْمَئِذٍ", "تُحَدِّثُ", "أَخْبَارَهَا"]},
+        {"lokasi": "99:7", "kata": ["فَمَن", "يَعْمَلْ", "مِثْقَالَ", "ذَرَّةٍ", "خَيْرًا", "يَرَهُۥ"]}
+      ],
+      "soal": [
+        {
+          "id": "tutup-6",
+          "nyala": "112:3:4",
+          "pilihan": ["yalid", "yulad", "khuliqa", "yaqdhi"],
+          "jawab": 1,
+          "alasan": "Ini jazm dan majhul."
+        },
+        {
+          "id": "tutup-7",
+          "nyala": "112:4:4",
+          "pilihan": ["ahad", "muhith", "kufuw", "khayr"],
+          "jawab": 2,
+          "alasan": "Ini khabar kana, jadi nashab."
+        },
+        {
+          "id": "tutup-8",
+          "nyala": "99:4:2",
+          "pilihan": ["tuhadditsu", "yasalu", "yanzhur", "yalamu"],
+          "jawab": 0,
+          "alasan": "Rafa', karena tidak ada pengubah di depannya."
+        },
+        {
+          "id": "tutup-9",
+          "nyala": "99:7:2",
+          "pilihan": ["yaqdhi", "yanzhur", "yamnau", "yamal"],
+          "jawab": 3,
+          "alasan": "Ini syaratnya, jadi jazm."
+        },
+        {
+          "id": "tutup-10",
+          "nyala": "99:7:4",
+          "pilihan": ["habb", "dzarrah", "thaam", "ashf"],
+          "jawab": 1,
+          "alasan": "Ini ukuran yang sangat kecil. Jar karena mudhaf ilaih."
+        }
+      ]
+    }
+  ]
+}

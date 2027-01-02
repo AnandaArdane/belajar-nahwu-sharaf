@@ -1,0 +1,500 @@
+{
+  "format": 1,
+  "id": "7.5",
+  "judul": "Nun taukid",
+  "gambaran": "Satu nun di akhir fi'il bisa menambah arti “pasti”. Di depannya sering ada lam yang dibaca la-.",
+  "poin": ["Nun yang berarti pasti", "Bunyi -anna atau -unna", "Mabni atau mu'rab?"],
+  "warna": "fiil",
+  "kata": {"lokasi": "104:4:2", "teks": "لَيُنۢبَذَنَّ", "bagian": ["لَيُنۢبَذَ", "نَّ"], "tandai": [1]},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Nun taukid",
+          "kata": {"lokasi": "104:4:2", "teks": "لَيُنۢبَذَنَّ", "bagian": ["لَيُنۢبَذَ", "نَّ"], "tandai": [1]},
+          "arti": "Nun di akhir fi'il untuk menguatkan.",
+          "isi": "Artinya dia pasti akan dilemparkan. Nun bertasydid ini berarti sungguh atau pasti."
+        }
+      ],
+      "catatan": "Karena satu nun ini membuat janji atau ancaman terdengar jauh lebih tegas."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Ciri nun taukid",
+          "baris": [
+            {
+              "teks": "Nun bertasydid",
+              "ket": "Yang paling sering",
+              "kata": {"lokasi": "104:4:2", "teks": "لَيُنۢبَذَنَّ", "bagian": ["لَيُنۢبَذَ", "نَّ"], "tandai": [1]}
+            },
+            {
+              "teks": "Sering ada lam di depan",
+              "ket": "Dibaca la-, sama-sama menguatkan",
+              "kata": {"lokasi": "104:4:2", "teks": "لَيُنۢبَذَنَّ", "bagian": ["لَ", "يُنۢبَذَنَّ"], "tandai": [0]}
+            },
+            {
+              "teks": "Hanya di mudhari' dan amr",
+              "ket": "Tidak pernah di madhi",
+              "kata": {"lokasi": "102:6:1", "teks": "لَتَرَوُنَّ"}
+            }
+          ]
+        }
+      ],
+      "awas": "Ini berbeda dari nun untuk para perempuan. Nun itu tidak bertasydid, dan menunjukkan pelaku."
+    },
+    "dalam": {
+      "judul": "Mu'rab atau mabni?",
+      "isi": "Lihat apa yang ada di antara {fiil|fi'il} dan nun-nya.",
+      "baris": [
+        {
+          "teks": "Nun langsung menempel: mabni",
+          "ket": "Huruf sebelum nun berbunyi a",
+          "kata": {"lokasi": "104:4:2", "teks": "لَيُنۢبَذَنَّ", "bagian": ["لَيُنۢبَ", "ذَنَّ"], "tandai": [1]}
+        },
+        {
+          "teks": "Ada wawu pelaku: mu'rab",
+          "ket": "Kalian pasti akan melihat",
+          "kata": {"lokasi": "102:6:1", "teks": "لَتَرَوُنَّ", "bagian": ["لَتَرَ", "وُنَّ"], "tandai": [1]}
+        },
+        {
+          "teks": "Nun yang ringan",
+          "ket": "Tanpa tasydid. Ditulis seperti tanwin",
+          "kata": {"lokasi": "96:15:5", "teks": "لَنَسْفَعًۢا", "bagian": ["لَنَسْفَ", "عًۢا"], "tandai": [1]}
+        }
+      ],
+      "rujukan": "Jami' ad-Durus, bab mudhari'. Syadza al-'Arf"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "“Aku datang” dan “Aku pasti datang, sungguh!” Isinya sama, tekanannya beda.",
+          "{nuntaukid|Nun taukid} adalah stempel “pasti” yang ditempel di ujung {fiil|fi'il}."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Apa yang ditambahkan nun taukid?",
+        "isi": [
+          "{nuntaukid|Nun taukid} artinya nun penguat. Nun ini ditambahkan di ujung {mudhari|mudhari'} atau {amr|amr}, dan artinya “sungguh” atau “pasti”.",
+          "Ada dua macam. Yang bertasydid dibaca -nna, dan yang ringan dibaca -n. Di depannya sering ada lam yang dibaca la-, dan artinya juga menguatkan.",
+          "Huruf sebelum nun memberi tahu pelakunya. Kalau berbunyi u, pelakunya kalian atau mereka. Kalau berbunyi a, misalnya dia, aku, atau kami."
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Diberi stempel",
+        "isi": "Contohnya kata menulis. Baris pertama belum diberi nun. Lihat huruf sebelum nun di baris lainnya.",
+        "grup": [
+          {
+            "baris": [
+              {
+                "nama": "Biasa",
+                "arti": "Dia akan menulis",
+                "kata": {"lokasi": "4:81:14", "teks": "يَكْتُبُ", "bagian": ["يَكْتُ", "بُ"], "tandai": [1]},
+                "baca": "yaktubu"
+              },
+              {
+                "nama": "Dengan nun bertasydid",
+                "arti": "Sungguh, dia pasti menulis",
+                "kata": {"bentuk": "لَيَكْتُبَنَّ", "bagian": ["لَيَكْتُبَ", "نَّ"], "tandai": [1]},
+                "baca": "la-yaktubanna"
+              },
+              {
+                "nama": "Dengan nun ringan",
+                "arti": "Sungguh, dia pasti menulis",
+                "kata": {"bentuk": "لَيَكْتُبَنْ", "bagian": ["لَيَكْتُبَ", "نْ"], "tandai": [1]},
+                "baca": "la-yaktuban"
+              },
+              {
+                "nama": "Banyak orang",
+                "arti": "Sungguh, mereka pasti menulis",
+                "kata": {"bentuk": "لَيَكْتُبُنَّ", "bagian": ["لَيَكْتُبُ", "نَّ"], "tandai": [1]},
+                "baca": "la-yaktubunna"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "-anna atau -unna?",
+        "isi": "Satu {harakat|harakat} membedakan pelakunya.",
+        "baris": [
+          {
+            "teks": "-anna: dia, aku, atau kami",
+            "ket": "Dia pasti dilemparkan",
+            "kata": [{"lokasi": "104:4:2", "teks": "لَيُنۢبَذَنَّ", "bagian": ["لَيُنۢبَ", "ذَنَّ"], "tandai": [1]}]
+          },
+          {
+            "teks": "-unna: kalian atau mereka",
+            "ket": "Kalian pasti akan melihat",
+            "kata": [{"lokasi": "102:6:1", "teks": "لَتَرَوُنَّ", "bagian": ["لَتَرَ", "وُنَّ"], "tandai": [1]}]
+          }
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: at-Takatsur ayat 8",
+        "isi": "Ada stempel “pasti” di tengah.",
+        "ayat": {"lokasi": "102:8", "teks": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَئِذٍ عَنِ ٱلنَّعِيمِ"},
+        "baris": [
+          {"arti": "kemudian", "baca": "tsumma", "kata": {"lokasi": "102:8:1", "teks": "ثُمَّ"}},
+          {
+            "arti": "kalian pasti akan ditanya",
+            "baca": "la-tus-alunna",
+            "kata": {"lokasi": "102:8:2", "teks": "لَتُسْـَٔلُنَّ", "bagian": ["لَتُسْـَٔ", "لُنَّ"], "tandai": [1]}
+          },
+          {
+            "arti": "pada hari itu",
+            "baca": "yauma-idzin",
+            "kata": {"lokasi": "102:8:3", "teks": "يَوْمَئِذٍ"}
+          },
+          {"arti": "tentang", "baca": "'ani", "kata": {"lokasi": "102:8:4", "teks": "عَنِ"}},
+          {"arti": "kenikmatan", "baca": "an-na'iimi", "kata": {"lokasi": "102:8:5", "teks": "ٱلنَّعِيمِ"}}
+        ],
+        "penutup": "Bunyinya -unna, jadi yang ditanya banyak: kalian. Lam di depan ikut menguatkan."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "{nuntaukid|Nun taukid} sama dengan nun para perempuan",
+            "benar": "يَكْتُبْنَ: para perempuan menulis, tanpa {tasydid|tasydid}. يَكْتُبَنَّ: pasti menulis, bertasydid."
+          },
+          {
+            "salah": "Huruf lam di depannya adalah لِـ, untuk",
+            "benar": "Dibaca la-, artinya sungguh, bukan li-."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba cari penguatnya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu fi'il yang ada nun taukidnya.",
+          "ajak": "Ada tiga yang benar. Cukup satu.",
+          "ubin": [
+            {"kata": {"lokasi": "104:4:2", "teks": "لَيُنۢبَذَنَّ"}},
+            {"kata": {"lokasi": "2:233:2", "teks": "يُرْضِعْنَ"}},
+            {"kata": {"lokasi": "102:6:1", "teks": "لَتَرَوُنَّ"}},
+            {"kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ"}},
+            {"kata": {"lokasi": "96:15:5", "teks": "لَنَسْفَعًۢا"}},
+            {"kata": {"lokasi": "12:51:9", "teks": "قُلْنَ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari nun di akhir yang berarti pasti.",
+          "nama": "Nun taukid",
+          "isi": "Benar. Nun di akhirnya menguatkan arti fi'il."
+        },
+        {
+          "minta": "Mana yang mabni karena nun langsung menempel?",
+          "ajak": "Lihat bunyi sebelum nunnya.",
+          "ubin": [
+            {"kata": {"lokasi": "104:4:2", "teks": "لَيُنۢبَذَنَّ"}},
+            {"kata": {"lokasi": "102:6:1", "teks": "لَتَرَوُنَّ"}},
+            {"kata": {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ"}},
+            {"kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}}
+          ],
+          "benar": [0],
+          "salah": "Belum. Cari yang berbunyi -anna.",
+          "nama": "Mabni",
+          "kata": {"lokasi": "104:4:2", "teks": "لَيُنۢبَذَنَّ"},
+          "isi": "Benar. Huruf sebelum nun berbunyi a, dan tidak ada wawu pelaku di antaranya."
+        },
+        {
+          "minta": "لَيَأْكُلُنَّ artinya apa?",
+          "ajak": "Bunyinya -unna, dan di depannya la-.",
+          "ubin": [{"teks": "dia pasti makan"}, {"teks": "mereka pasti makan"}, {"teks": "kamu pasti makan"}],
+          "benar": [1],
+          "salah": "Belum. Bunyinya -unna. Siapa pelakunya?",
+          "nama": "Mereka pasti",
+          "kata": {"bentuk": "لَيَأْكُلُنَّ", "bagian": ["لَيَأْكُ", "لُنَّ"], "tandai": [1]},
+          "isi": "Benar. Bunyi -unna menunjukkan pelakunya banyak."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Nun yang berarti pasti",
+      "isi": "{nuntaukid|Nun taukid} ada di akhir {mudhari|mudhari'} atau {amr|amr}, dan artinya “pasti” atau “sungguh”. Lam yang dibaca la- di depannya ikut menguatkan.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {
+            "label": "pasti dilemparkan",
+            "kata": {"lokasi": "104:4:2", "teks": "لَيُنۢبَذَنَّ", "bagian": ["لَيُنۢبَذَ", "نَّ"], "tandai": [1], "dari": ["yunbadzanna"]}
+          },
+          {
+            "label": "pasti melihat",
+            "kata": {"lokasi": "102:6:1", "teks": "لَتَرَوُنَّ", "bagian": ["لَتَرَوُ", "نَّ"], "tandai": [1], "dari": ["tarawunna"]}
+          },
+          {
+            "label": "pasti ditanyai",
+            "kata": {"lokasi": "102:8:2", "teks": "لَتُسْـَٔلُنَّ", "bagian": ["لَتُسْـَٔلُ", "نَّ"], "tandai": [1], "dari": ["tusalunna"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "-anna atau -unna?",
+      "isi": "Lihat bunyi sebelum nunnya. Kalau -unna, pelakunya kalian atau mereka. Kalau -anna, misalnya dia, aku, atau kami.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "-anna: dia",
+            "kata": {"lokasi": "104:4:2", "teks": "لَيُنۢبَذَنَّ", "bagian": ["لَيُنۢبَ", "ذَنَّ"], "tandai": [1], "dari": ["yunbadzanna"]}
+          },
+          {
+            "label": "-unna: kalian",
+            "kata": {"lokasi": "102:8:2", "teks": "لَتُسْـَٔلُنَّ", "bagian": ["لَتُسْـَٔ", "لُنَّ"], "tandai": [1], "dari": ["tusalunna"]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Mabni atau mu'rab?",
+      "isi": "Kalau nunnya langsung menempel, {mudhari|mudhari'} itu {mabni|mabni} dan berbunyi a. Kalau ada pelaku di antaranya, misalnya wawu, ia tetap {murab|mu'rab}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "mabni",
+            "kata": {"lokasi": "104:4:2", "teks": "لَيُنۢبَذَنَّ", "bagian": ["لَيُنۢبَ", "ذَنَّ"], "tandai": [1], "dari": ["yunbadzanna"]}
+          },
+          {
+            "label": "mu'rab, ada wawu",
+            "kata": {"lokasi": "102:6:1", "teks": "لَتَرَوُنَّ", "bagian": ["لَتَرَ", "وُنَّ"], "tandai": [1], "dari": ["tarawunna"]}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana nun taukid?",
+    "syarat": "fiil=taukid",
+    "benar": "Di {kunci} ada nun taukid.",
+    "salah": "Di {pilihan} tidak ada nun taukid.",
+    "lulus": "Kamu sudah bisa mengenali nun taukid. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "103:2:1", "teks": "إِنَّ", "alasan": "Ini huruf, bukan fi'il."},
+          {"lokasi": "104:4:2", "teks": "لَيُنۢبَذَنَّ"},
+          {"lokasi": "109:2:4", "teks": "تَعْبُدُونَ", "alasan": "Ini nun tanda rafa'."},
+          {"lokasi": "112:4:2", "teks": "يَكُن", "alasan": "Nunnya huruf asli."}
+        ],
+        "jawab": 1,
+        "alasan": "Artinya benar-benar akan dilemparkan. Bunyinya -anna."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "102:6:1", "teks": "لَتَرَوُنَّ"},
+          {"lokasi": "2:233:2", "teks": "يُرْضِعْنَ", "alasan": "Ini nun para perempuan, pelakunya."},
+          {"lokasi": "84:14:2", "teks": "ظَنَّ", "alasan": "Ini madhi. Nunnya huruf asli."},
+          {"lokasi": "99:4:2", "teks": "تُحَدِّثُ", "alasan": "Tidak ada tambahan di akhirnya."}
+        ],
+        "jawab": 0,
+        "alasan": "Artinya kalian benar-benar akan melihat. Bunyinya -unna."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "12:51:9", "teks": "قُلْنَ", "alasan": "Ini nun para perempuan, pelakunya."},
+          {"lokasi": "1:5:4", "teks": "نَسْتَعِينُ", "alasan": "Nunnya huruf asli."},
+          {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ", "alasan": "Ini nun tanda rafa'."},
+          {"lokasi": "84:19:1", "teks": "لَتَرْكَبُنَّ"}
+        ],
+        "jawab": 3,
+        "alasan": "Artinya sungguh, kalian akan melalui. Bunyinya -unna."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "107:7:1", "teks": "وَيَمْنَعُونَ", "alasan": "Ini nun tanda rafa'."},
+          {"lokasi": "108:1:2", "teks": "أَعْطَيْنَـٰكَ", "alasan": "Ini madhi. “Kami” itu pelakunya."},
+          {"lokasi": "102:8:2", "teks": "لَتُسْـَٔلُنَّ"},
+          {"lokasi": "2:55:5", "teks": "نُّؤْمِنَ", "alasan": "Nunnya huruf asli, akhirnya nashab."}
+        ],
+        "jawab": 2,
+        "alasan": "Artinya kalian pasti akan ditanyai. Bunyinya -unna."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "82:12:1", "teks": "يَعْلَمُونَ", "alasan": "Ini nun tanda rafa'."},
+          {"lokasi": "96:15:5", "teks": "لَنَسْفَعًۢا"},
+          {"lokasi": "99:2:1", "teks": "وَأَخْرَجَتِ", "alasan": "Ini madhi, tanpa nun."},
+          {"lokasi": "114:6:3", "teks": "وَٱلنَّاسِ", "alasan": "Ini isim, bukan fi'il."}
+        ],
+        "jawab": 1,
+        "alasan": "Ini nun yang ringan. Di mushaf ditulis seperti tanwin."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Nun taukid",
+    "baris": [
+      {
+        "kata": {"lokasi": "104:4:2", "teks": "لَيُنۢبَذَنَّ", "bagian": ["لَيُنۢبَ", "ذَنَّ"], "tandai": [1], "dari": ["yunbadzanna"]},
+        "teks": "-anna: dia, mabni"
+      },
+      {
+        "kata": {"lokasi": "102:6:1", "teks": "لَتَرَوُنَّ", "bagian": ["لَتَرَ", "وُنَّ"], "tandai": [1], "dari": ["tarawunna"]},
+        "teks": "-unna: kalian, mu'rab"
+      },
+      {
+        "kata": {"lokasi": "96:15:5", "teks": "لَنَسْفَعًۢا", "bagian": ["لَنَسْفَ", "عًۢا"], "tandai": [1], "dari": []},
+        "teks": "Nun ringan, seperti tanwin"
+      }
+    ],
+    "isi": "Lihat ujung fi'ilnya, lalu lam di depannya. Nun yang berarti “pasti” selalu ada di akhir {mudhari|mudhari'} atau {amr|amr}.",
+    "selain": {"kata": {"lokasi": "2:233:2", "teks": "يُرْضِعْنَ"}, "teks": "Ini nun para perempuan, tidak bertasydid."}
+  },
+  "latihan": [
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["yunbadzanna", "tarawunna", "tusalunna", "naim", "nashiyah"],
+          "kata": ["naim", "tusalunna", "nashiyah", "yunbadzanna", "tarawunna"],
+          "ingat": {
+            "yunbadzanna": "Ada di al-Humazah ayat 4, tentang pengumpul harta.",
+            "tarawunna": "Ada di at-Takatsur ayat 6, tentang neraka.",
+            "tusalunna": "Ada di at-Takatsur ayat 8. Seakar dengan سَأَلَ, bertanya.",
+            "naim": "Kata terakhir at-Takatsur. Seakar dengan kata nikmat.",
+            "nashiyah": "Kata terakhir al-'Alaq ayat 15, bagian dari kepala."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru nun taukid",
+      "syarat": ["fiil=taukid"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "102:7", "kata": ["ثُمَّ", "لَتَرَوُنَّهَا", "عَيْنَ", "ٱلْيَقِينِ"]}],
+          "petunjuk": "Ketuk fi'il dengan nun taukid. Ada satu.",
+          "jawab": ["102:7:2"],
+          "umpan": {
+            "102:7:1": "Artinya kemudian. Itu huruf.",
+            "102:7:2": "Benar, artinya kalian benar-benar akan melihatnya. Sesudah nunnya ada kata ganti -ha.",
+            "102:7:3": "Artinya mata. Itu isim.",
+            "102:7:4": "Artinya yakin. Itu isim, dan nunnya huruf asli."
+          },
+          "alasan": "Nun taukid bisa diikuti kata ganti, jadi tidak selalu di ujung tulisan.",
+          "arti": {"ayat": "102:7", "teks": "dan sesungguhnya kamu benar-benar akan melihatnya dengan ainul yakin."}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [
+            {"lokasi": "7:6", "kata": ["فَلَنَسْـَٔلَنَّ", "ٱلَّذِينَ", "أُرْسِلَ", "إِلَيْهِمْ", "وَلَنَسْـَٔلَنَّ", "ٱلْمُرْسَلِينَ"]}
+          ],
+          "petunjuk": "Ketuk fi'il dengan nun taukid. Ada dua.",
+          "jawab": ["7:6:1", "7:6:5"],
+          "umpan": {
+            "7:6:1": "Benar, artinya maka sungguh Kami akan menanyai. Bunyinya -anna, pelakunya Kami.",
+            "7:6:2": "Artinya orang-orang yang. Itu isim.",
+            "7:6:3": "Artinya diutus. Itu madhi.",
+            "7:6:4": "Artinya kepada mereka. Itu huruf jar dan kata ganti.",
+            "7:6:5": "Benar, artinya dan sungguh Kami akan menanyai. Bunyinya -anna.",
+            "7:6:6": "Artinya para rasul. Itu isim, dan nunnya akhiran jamak."
+          },
+          "alasan": "Dua-duanya diawali lam yang dibaca la- dan diakhiri -anna.",
+          "arti": {
+            "ayat": "7:6",
+            "teks": "Maka sesungguhnya Kami akan menanyai umat-umat yang telah diutus rasul-rasul kepada mereka dan sesungguhnya Kami akan menanyai (pula) rasul-rasul (Kami),"
+          }
+        },
+        {
+          "id": "buru-3",
+          "ayat": [
+            {"lokasi": "96:15", "kata": ["كَلَّا", "لَئِن", "لَّمْ", "يَنتَهِ", "لَنَسْفَعًۢا", "بِٱلنَّاصِيَةِ"]}
+          ],
+          "petunjuk": "Ketuk fi'il dengan nun taukid. Ada satu.",
+          "jawab": ["96:15:5"],
+          "umpan": {
+            "96:15:1": "Artinya sekali-kali jangan. Itu huruf.",
+            "96:15:2": "Artinya sungguh jika. Itu huruf.",
+            "96:15:3": "Artinya tidak. Itu huruf.",
+            "96:15:4": "Artinya berhenti. Itu mudhari' jazm, ya' di akhirnya dibuang.",
+            "96:15:5": "Benar, artinya sungguh Kami akan menarik. Nunnya ringan, ditulis seperti tanwin.",
+            "96:15:6": "Artinya pada ubun-ubun. Itu huruf jar dan majrurnya."
+          },
+          "alasan": "Isim bisa bertanwin, fi'il tidak. Jadi yang mirip tanwin di fi'il ini nun taukid.",
+          "arti": {
+            "ayat": "96:15",
+            "teks": "Ketahuilah, sungguh jika dia tidak berhenti (berbuat demikian), niscaya Kami tarik ubun-ubunnya,"
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "102:6", "kata": ["لَتَرَوُنَّ", "ٱلْجَحِيمَ"]},
+        {"lokasi": "102:8", "kata": ["ثُمَّ", "لَتُسْـَٔلُنَّ", "يَوْمَئِذٍ", "عَنِ", "ٱلنَّعِيمِ"]},
+        {"lokasi": "104:4", "kata": ["كَلَّا ۖ", "لَيُنۢبَذَنَّ", "فِى", "ٱلْحُطَمَةِ"]},
+        {"lokasi": "96:15", "kata": ["كَلَّا", "لَئِن", "لَّمْ", "يَنتَهِ", "لَنَسْفَعًۢا", "بِٱلنَّاصِيَةِ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "102:6:1",
+          "pilihan": ["tusalunna", "yanzhur", "tarawunna", "yunbadzanna"],
+          "jawab": 2,
+          "alasan": "Bunyinya -unna, jadi pelakunya kalian."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "102:8:2",
+          "pilihan": ["tusalunna", "tarawunna", "tabudun", "yunbadzanna"],
+          "jawab": 0,
+          "alasan": "Bunyinya -unna, jadi yang ditanya banyak."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "102:8:5",
+          "pilihan": ["jannah", "adzab", "thaam", "naim"],
+          "jawab": 3,
+          "alasan": "Jar karena huruf yang berarti “tentang”."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "104:4:2",
+          "pilihan": ["tarawunna", "yunbadzanna", "tusalunna", "khuliqa"],
+          "jawab": 1,
+          "alasan": "Bunyinya -anna. Pelakunya tidak disebut, jadi ini majhul."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "96:15:6",
+          "pilihan": [
+            {"teks": "pada lidah", "dari": ["bi", "lisan"]},
+            {"teks": "pada leher", "dari": ["bi", "jid"]},
+            {"teks": "pada ubun-ubun", "dari": ["bi", "nashiyah"], "kutipan": "ubun-ubunnya"},
+            {"teks": "pada mata", "dari": ["bi", "ayn"]}
+          ],
+          "jawab": 2,
+          "alasan": "Di depannya ada huruf jar yang menempel."
+        }
+      ]
+    }
+  ]
+}
