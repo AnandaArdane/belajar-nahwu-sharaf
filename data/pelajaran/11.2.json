@@ -1,0 +1,520 @@
+{
+  "format": 1,
+  "id": "11.2",
+  "judul": "Bedah al-Fatihah",
+  "gambaran": "Kembali ke surah pertama. Sekarang setiap katanya bisa kamu jelaskan: jenisnya, kedudukannya, dan tandanya.",
+  "poin": ["Tujuh ayat, satu per satu", "Maf'ul bih yang didahulukan", "Kata yang punya dua i'rab sah"],
+  "warna": "netral",
+  "kata": {"lokasi": "1:6:1-2", "teks": "ٱهْدِنَا ٱلصِّرَٰطَ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Bedah surah",
+          "kata": {"lokasi": "1:6:1-2", "teks": "ٱهْدِنَا ٱلصِّرَٰطَ"},
+          "arti": "Menyebut i'rab setiap kata dalam satu surah.",
+          "isi": "Sekarang semua kata al-Fatihah sudah bisa kamu jelaskan."
+        }
+      ],
+      "catatan": "Karena surah ini kamu baca setiap hari. Mulai sekarang kamu tahu alasan setiap bunyi akhirnya."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Ayat 2 dan 4",
+          "baris": [
+            {"teks": "Mubtada, lalu khabar", "ket": "Segala puji bagi Allah", "kata": {"lokasi": "1:2:1-2", "teks": "ٱلْحَمْدُ لِلَّهِ"}},
+            {"teks": "Mudhaf ilaih bertingkat", "ket": "Hari, lalu pembalasan", "kata": {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ"}}
+          ]
+        },
+        {
+          "judul": "Ayat 5 dan 6",
+          "baris": [
+            {
+              "teks": "Maf'ul bih di depan",
+              "ket": "Hanya Engkau yang kami sembah",
+              "kata": {"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ"}
+            },
+            {
+              "teks": "Dua maf'ul bih, lalu na'at",
+              "ket": "Kami, jalan, dan yang lurus",
+              "kata": {"lokasi": "1:6:1-2", "teks": "ٱهْدِنَا ٱلصِّرَٰطَ"}
+            }
+          ]
+        }
+      ],
+      "awas": "ٱهْدِنَا adalah {amr|amr}, jadi {mabni|mabni}. Huruf akhirnya dibuang, dan نَا di belakangnya adalah objek."
+    },
+    "dalam": {
+      "judul": "Ayat 7, yang perlu diperhatikan",
+      "isi": "Ayat ini memakai hampir semua pelajaran.",
+      "baris": [
+        {"teks": "Badal", "ket": "Jalan yang itu juga", "kata": {"lokasi": "1:7:1", "teks": "صِرَٰطَ"}},
+        {"teks": "Mudhaf ilaih, mabni", "ket": "Orang-orang yang", "kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"}},
+        {"teks": "Na'at atau badal", "ket": "Bukan. Jar, dan para ahli menyebut keduanya", "kata": {"lokasi": "1:7:5", "teks": "غَيْرِ"}},
+        {"teks": "Ma'thuf", "ket": "Orang-orang yang sesat. Jar dengan ya'", "kata": {"lokasi": "1:7:9", "teks": "ٱلضَّآلِّينَ"}},
+        {"teks": "Kalau ada dua jawaban", "ket": "Keduanya sah, jadi tidak ditanyakan di latihan"}
+      ],
+      "rujukan": "al-Ajurrumiyyah. I'rab al-Fatihah, mawdoo3.com"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Kamu membaca al-Fatihah paling sedikit tujuh belas kali sehari dalam shalat wajib. Sekarang kita pelankan, dan berhenti di setiap kata.",
+          "Kamu akan melihat bahwa hampir semua pelajaran dari Tahap 2 sampai 10 ada di sini."
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Cara membaca halaman ini",
+        "isi": "Jangan dihafal sekaligus.",
+        "baris": [
+          {"teks": "Baca ayatnya dan artinya", "ket": "Pastikan kamu tahu maksudnya"},
+          {"teks": "Tutup penjelasannya", "ket": "Coba tebak dulu tugas setiap katanya"},
+          {"teks": "Buka dan cocokkan", "ket": "Kalau keliru, kembali ke pelajaran yang membahasnya"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Ayat 1",
+        "isi": "Dengan nama Allah, Yang Maha Pengasih, Maha Penyayang.",
+        "ayat": {"lokasi": "1:1:1-4", "teks": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ"},
+        "baris": [
+          {
+            "arti": "dengan nama. Jar karena bi-. Juga mudhaf",
+            "baca": "bismi",
+            "kata": {"lokasi": "1:1:1", "teks": "بِسْمِ", "bagian": ["بِ", "سْمِ"], "tandai": [0]}
+          },
+          {"arti": "Allah. Mudhaf ilaih, jar", "baca": "allaahi", "kata": {"lokasi": "1:1:2", "teks": "ٱللَّهِ"}},
+          {"arti": "Yang Maha Pengasih. Na'at, jar", "baca": "ar-rahmaani", "kata": {"lokasi": "1:1:3", "teks": "ٱلرَّحْمَـٰنِ"}},
+          {"arti": "Maha Penyayang. Na'at kedua, jar", "baca": "ar-rahiimi", "kata": {"lokasi": "1:1:4", "teks": "ٱلرَّحِيمِ"}}
+        ],
+        "penutup": "Dua sifat terakhir ikut {jar|jar}, karena menjelaskan nama Allah yang jar."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Ayat 2",
+        "isi": "Segala puji bagi Allah, Tuhan semesta alam.",
+        "ayat": {"lokasi": "1:2:1-4", "teks": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ"},
+        "baris": [
+          {"arti": "segala puji. Mubtada, rafa'", "baca": "al-hamdu", "kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ"}},
+          {"arti": "bagi Allah. Jar majrur, menjadi khabar", "baca": "lillaahi", "kata": {"lokasi": "1:2:2", "teks": "لِلَّهِ"}},
+          {"arti": "Tuhan. Na'at atau badal, jar. Juga mudhaf", "baca": "rabbi", "kata": {"lokasi": "1:2:3", "teks": "رَبِّ"}},
+          {
+            "arti": "semesta alam. Mudhaf ilaih, jar dengan ya'",
+            "baca": "al-'aalamiina",
+            "kata": {"lokasi": "1:2:4", "teks": "ٱلْعَـٰلَمِينَ"}
+          }
+        ],
+        "penutup": "Kata ketiga boleh disebut {naat|na'at}, boleh juga {badal|badal}. Dua-duanya {jar|jar}."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Ayat 3 dan 4",
+        "isi": "Ayat 3 mengulang dua sifat Allah dari ayat 1, tetap {jar|jar}. Ini ayat 4: Pemilik hari pembalasan.",
+        "ayat": {"lokasi": "1:4:1-3", "teks": "مَـٰلِكِ يَوْمِ ٱلدِّينِ"},
+        "baris": [
+          {"arti": "Pemilik. Na'at atau badal, jar. Juga mudhaf", "baca": "maaliki", "kata": {"lokasi": "1:4:1", "teks": "مَـٰلِكِ"}},
+          {"arti": "hari. Mudhaf ilaih, jar. Sekaligus mudhaf", "baca": "yaumi", "kata": {"lokasi": "1:4:2", "teks": "يَوْمِ"}},
+          {"arti": "pembalasan. Mudhaf ilaih, jar", "baca": "ad-diini", "kata": {"lokasi": "1:4:3", "teks": "ٱلدِّينِ"}}
+        ],
+        "penutup": "Idhafahnya berantai: pemilik hari, lalu hari pembalasan."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Ayat 5",
+        "isi": "Hanya Engkau yang kami sembah, dan hanya kepada Engkau kami memohon pertolongan.",
+        "ayat": {"lokasi": "1:5:1-4", "teks": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ"},
+        "baris": [
+          {"arti": "hanya Engkau. Maf'ul bih di depan", "baca": "iyyaaka", "kata": {"lokasi": "1:5:1", "teks": "إِيَّاكَ"}},
+          {"arti": "kami menyembah. Mudhari', rafa'", "baca": "na'budu", "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}},
+          {
+            "arti": "dan hanya Engkau. 'Athaf, lalu maf'ul bih",
+            "baca": "wa-iyyaaka",
+            "kata": {"lokasi": "1:5:3", "teks": "وَإِيَّاكَ", "bagian": ["وَ", "إِيَّاكَ"], "tandai": [0]}
+          },
+          {"arti": "kami memohon pertolongan. Mudhari', rafa'", "baca": "nasta'iinu", "kata": {"lokasi": "1:5:4", "teks": "نَسْتَعِينُ"}}
+        ],
+        "penutup": "Maf'ul bihnya di depan supaya artinya “hanya Engkau”. Ia {mabni|mabni}, di tempat {nashab|nashab}."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Ayat 6",
+        "isi": "Tunjukilah kami jalan yang lurus.",
+        "ayat": {"lokasi": "1:6:1-3", "teks": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"},
+        "baris": [
+          {"arti": "tunjukilah kami. Amr, lalu maf'ul bih pertama", "baca": "ihdinaa", "kata": {"lokasi": "1:6:1", "teks": "ٱهْدِنَا"}},
+          {"arti": "jalan. Maf'ul bih kedua, nashab", "baca": "ash-shiraatha", "kata": {"lokasi": "1:6:2", "teks": "ٱلصِّرَٰطَ"}},
+          {"arti": "yang lurus. Na'at, ikut nashab", "baca": "al-mustaqiima", "kata": {"lokasi": "1:6:3", "teks": "ٱلْمُسْتَقِيمَ"}}
+        ],
+        "penutup": "{fiil|Fi'il} ini punya dua {mafulbih|maf'ul bih}: kami yang ditunjuki, dan jalan yang ditunjukkan."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Ayat 7, bagian pertama",
+        "isi": "Jalan orang-orang yang Engkau beri nikmat.",
+        "ayat": {"lokasi": "1:7:1-4", "teks": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ"},
+        "baris": [
+          {"arti": "jalan. Badal, nashab. Juga mudhaf", "baca": "shiraatha", "kata": {"lokasi": "1:7:1", "teks": "صِرَٰطَ"}},
+          {"arti": "orang-orang yang. Mudhaf ilaih, mabni", "baca": "alladziina", "kata": {"lokasi": "1:7:2", "teks": "ٱلَّذِينَ"}},
+          {"arti": "Engkau beri nikmat. Awal shilah", "baca": "an'amta", "kata": {"lokasi": "1:7:3", "teks": "أَنْعَمْتَ"}},
+          {"arti": "kepada mereka. Huruf jar dan kata ganti", "baca": "'alaihim", "kata": {"lokasi": "1:7:4", "teks": "عَلَيْهِمْ"}}
+        ],
+        "penutup": "Jalan di ayat ini sama dengan jalan yang lurus di ayat 6, jadi badalnya."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Ayat 7, bagian kedua",
+        "isi": "Bukan yang dimurkai, dan bukan yang sesat.",
+        "ayat": {"lokasi": "1:7:5-9", "teks": "غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ"},
+        "baris": [
+          {"arti": "bukan. Na'at atau badal, jar. Juga mudhaf", "baca": "ghairi", "kata": {"lokasi": "1:7:5", "teks": "غَيْرِ"}},
+          {"arti": "yang dimurkai. Mudhaf ilaih, jar", "baca": "al-maghdhuubi", "kata": {"lokasi": "1:7:6", "teks": "ٱلْمَغْضُوبِ"}},
+          {
+            "arti": "dan bukan. Wawu 'athaf dan huruf nafi",
+            "baca": "wa-laa",
+            "kata": {"lokasi": "1:7:8", "teks": "وَلَا", "bagian": ["وَ", "لَا"], "tandai": [0]}
+          },
+          {
+            "arti": "yang sesat. Ma'thuf, jar dengan ya'",
+            "baca": "adh-dhaalliina",
+            "kata": {"lokasi": "1:7:9", "teks": "ٱلضَّآلِّينَ", "bagian": ["ٱلضَّآلِّ", "ينَ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Kata terakhir {jar|jar} karena {athaf|'athaf}. Tandanya ya', sama seperti semesta alam."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "إِيَّاكَ adalah {mubtada|mubtada} karena di depan",
+            "benar": "Artinya “Engkau yang kami sembah”. Engkau dikenai perbuatan, jadi {mafulbih|maf'ul bih} walaupun di depan."
+          },
+          {
+            "salah": "ٱلدِّينِ menjelaskan pemilik",
+            "benar": "Pemilik hari, lalu hari pembalasan. Setiap kata dimiliki kata sebelumnya, berantai."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba bedah al-Fatihah",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu kata yang nashab.",
+          "ajak": "Lihat ayat 6 dan awal ayat 7.",
+          "ubin": [
+            {"kata": {"lokasi": "1:6:2", "teks": "ٱلصِّرَٰطَ"}},
+            {"kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ"}},
+            {"kata": {"lokasi": "1:6:3", "teks": "ٱلْمُسْتَقِيمَ"}},
+            {"kata": {"lokasi": "1:4:2", "teks": "يَوْمِ"}},
+            {"kata": {"lokasi": "1:7:1", "teks": "صِرَٰطَ"}},
+            {"kata": {"lokasi": "1:7:6", "teks": "ٱلْمَغْضُوبِ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang berkaitan dengan tunjukilah.",
+          "nama": "Nashab",
+          "isi": "Benar. Kata ini berkaitan dengan “tunjukilah”: maf'ul bih, sifatnya, atau badalnya."
+        },
+        {
+          "minta": "Apa kedudukan إِيَّاكَ?",
+          "ajak": "Engkau yang kami sembah.",
+          "ubin": [
+            {"teks": "mubtada"},
+            {"teks": "maf'ul bih"},
+            {"teks": "fa'il"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Siapa yang disembah?",
+          "nama": "Maf'ul bih",
+          "kata": {"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ"},
+          "isi": "Benar. Ia didahulukan supaya artinya “hanya Engkau”."
+        },
+        {
+          "minta": "Pada يَوْمِ, hari, apa dua tugasnya sekaligus?",
+          "ajak": "Lihat kata sebelum dan sesudahnya.",
+          "ubin": [
+            {"teks": "mudhaf ilaih dan mudhaf"},
+            {"teks": "mubtada dan khabar"},
+            {"teks": "na'at dan badal"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Hari apa? Pemilik apa?",
+          "nama": "Berantai",
+          "kata": {"lokasi": "1:4:1-3", "teks": "مَـٰلِكِ يَوْمِ ٱلدِّينِ"},
+          "isi": "Benar. Ia mudhaf ilaih untuk kata pertama, dan mudhaf untuk kata ketiga."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Mulai dari susunan pokoknya",
+      "isi": "Ayat 2 memakai {mubtada|mubtada} dan {khabar|khabar}. Ayat 5 memakai {fiil|fi'il}, dan maf'ul bihnya didahulukan.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "mubtada dan khabar", "kata": {"lokasi": "1:2:1-2", "teks": "ٱلْحَمْدُ لِلَّهِ"}},
+          {"label": "maf'ul bih, lalu fi'il", "kata": {"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ"}}
+        ]
+      }
+    },
+    {
+      "judul": "Lalu cari idhafahnya",
+      "isi": "Pemilik apa? Hari. Hari apa? Pembalasan. Kata yang di tengah punya dua tugas sekaligus.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "pemilik, mudhaf", "kata": {"lokasi": "1:4:1", "teks": "مَـٰلِكِ"}},
+          {"label": "hari, dua tugas", "kata": {"lokasi": "1:4:2", "teks": "يَوْمِ"}},
+          {"label": "pembalasan, jar", "kata": {"lokasi": "1:4:3", "teks": "ٱلدِّينِ"}}
+        ]
+      }
+    },
+    {
+      "judul": "Terakhir, cari pengikutnya",
+      "isi": "{naat|Na'at}, {badal|badal}, dan {mathuf|ma'thuf} mengikuti {irab|i'rab} kata sebelumnya. Jalan {nashab|nashab}, jadi dua kata ini ikut nashab.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {
+            "label": "yang lurus, na'at",
+            "kata": {"lokasi": "1:6:3", "teks": "ٱلْمُسْتَقِيمَ", "bagian": ["ٱلْمُسْتَقِي", "مَ"], "tandai": [1]}
+          },
+          {"label": "jalan, badal", "kata": {"lokasi": "1:7:1", "teks": "صِرَٰطَ", "bagian": ["صِرَٰ", "طَ"], "tandai": [1]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana pasangan idhafah?",
+    "rujukan": "al-Ajurrumiyyah, bab makhfudhat",
+    "benar": "{kunci} idhafah.",
+    "salah": "Bukan {pilihan}.",
+    "lulus": "Kamu bisa menjelaskan setiap kata al-Fatihah. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "1:2:1-2", "teks": "ٱلْحَمْدُ لِلَّهِ", "alasan": "Mubtada dan khabarnya."},
+          {"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ", "alasan": "Maf'ul bih dan fi'ilnya."},
+          {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ"},
+          {"lokasi": "1:6:1-2", "teks": "ٱهْدِنَا ٱلصِّرَٰطَ", "alasan": "Fi'il dan maf'ul bihnya."}
+        ],
+        "jawab": 2,
+        "alasan": "Hari apa? Pembalasan."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "1:1:1-2", "teks": "بِسْمِ ٱللَّهِ"},
+          {"lokasi": "1:5:3-4", "teks": "وَإِيَّاكَ نَسْتَعِينُ", "alasan": "Maf'ul bih dan fi'ilnya."},
+          {"lokasi": "1:3:1-2", "teks": "ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ", "alasan": "Dua sifat Allah yang berurutan."},
+          {"lokasi": "1:7:3-4", "teks": "أَنْعَمْتَ عَلَيْهِمْ", "alasan": "Fi'il, lalu huruf jar."}
+        ],
+        "jawab": 0,
+        "alasan": "Nama siapa? Allah."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "1:7:8-9", "teks": "وَلَا ٱلضَّآلِّينَ", "alasan": "Huruf nafi dan ma'thuf."},
+          {"lokasi": "1:2:3-4", "teks": "رَبِّ ٱلْعَـٰلَمِينَ"},
+          {"lokasi": "1:2:1-2", "teks": "ٱلْحَمْدُ لِلَّهِ", "alasan": "Mubtada dan khabarnya."},
+          {"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ", "alasan": "Maf'ul bih dan fi'ilnya."}
+        ],
+        "jawab": 1,
+        "alasan": "Tuhan siapa? Semesta alam."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "1:6:1-2", "teks": "ٱهْدِنَا ٱلصِّرَٰطَ", "alasan": "Fi'il dan maf'ul bihnya."},
+          {"lokasi": "1:3:1-2", "teks": "ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ", "alasan": "Dua sifat Allah yang berurutan."},
+          {"lokasi": "1:7:3-4", "teks": "أَنْعَمْتَ عَلَيْهِمْ", "alasan": "Fi'il, lalu huruf jar."},
+          {"lokasi": "1:4:1-2", "teks": "مَـٰلِكِ يَوْمِ"}
+        ],
+        "jawab": 3,
+        "alasan": "Pemilik apa? Hari."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "1:5:3-4", "teks": "وَإِيَّاكَ نَسْتَعِينُ", "alasan": "Maf'ul bih dan fi'ilnya."},
+          {"lokasi": "1:2:1-2", "teks": "ٱلْحَمْدُ لِلَّهِ", "alasan": "Mubtada dan khabarnya."},
+          {"lokasi": "1:7:5-6", "teks": "غَيْرِ ٱلْمَغْضُوبِ"},
+          {"lokasi": "1:7:8-9", "teks": "وَلَا ٱلضَّآلِّينَ", "alasan": "Huruf nafi dan ma'thuf."}
+        ],
+        "jawab": 2,
+        "alasan": "Bukan siapa? Yang dimurkai."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Al-Fatihah dalam empat susunan",
+    "baris": [
+      {"kata": {"lokasi": "1:2:1-2", "teks": "ٱلْحَمْدُ لِلَّهِ"}, "teks": "Ayat 2: mubtada dan khabar"},
+      {"kata": {"lokasi": "1:4:2-3", "teks": "يَوْمِ ٱلدِّينِ"}, "teks": "Ayat 4: idhafah berantai"},
+      {"kata": {"lokasi": "1:5:1-2", "teks": "إِيَّاكَ نَعْبُدُ"}, "teks": "Ayat 5: maf'ul bih di depan"},
+      {"kata": {"lokasi": "1:6:1-2", "teks": "ٱهْدِنَا ٱلصِّرَٰطَ"}, "teks": "Ayat 6: amr dan dua maf'ul bih"}
+    ],
+    "isi": "Sebagian kata punya dua {irab|i'rab} yang sah. Yang penting, alasannya ada."
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru maf'ul bih",
+      "syarat": ["isim=maful-bih"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "1:5", "kata": ["إِيَّاكَ", "نَعْبُدُ", "وَإِيَّاكَ", "نَسْتَعِينُ"]}],
+          "petunjuk": "Ketuk maf'ul bihnya. Ada dua.",
+          "jawab": ["1:5:1", "1:5:3"],
+          "umpan": {
+            "1:5:1": "Benar, artinya hanya Engkau. Cari lagi.",
+            "1:5:2": "Artinya kami menyembah. Itu fi'ilnya.",
+            "1:5:3": "Benar, artinya dan hanya Engkau. Cari lagi.",
+            "1:5:4": "Artinya kami memohon pertolongan. Itu fi'ilnya."
+          },
+          "alasan": "Engkau yang disembah dan dimintai pertolongan, walaupun disebut di depan.",
+          "arti": {"ayat": "1:5", "teks": "Hanya kepada Engkau-lah kami menyembah dan hanya kepada Engkau-lah kami memohon pertolongan."}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru mudhaf ilaih",
+      "syarat": ["isim=mudhaf-ilaih"],
+      "soal": [
+        {
+          "id": "idhafah-1",
+          "ayat": [{"lokasi": "1:1", "kata": ["بِسْمِ", "ٱللَّهِ", "ٱلرَّحْمَـٰنِ", "ٱلرَّحِيمِ"]}],
+          "petunjuk": "Ketuk mudhaf ilaihnya. Ada satu.",
+          "jawab": ["1:1:2"],
+          "umpan": {
+            "1:1:1": "Artinya dengan nama. Itu majrur, sekaligus mudhaf.",
+            "1:1:2": "Benar, artinya Allah. Nama siapa? Allah.",
+            "1:1:3": "Artinya Yang Maha Pengasih. Itu na'at.",
+            "1:1:4": "Artinya Maha Penyayang. Itu na'at."
+          },
+          "alasan": "Jar karena menjadi pemilik nama."
+        },
+        {
+          "id": "idhafah-2",
+          "ayat": [{"lokasi": "1:4", "kata": ["مَـٰلِكِ", "يَوْمِ", "ٱلدِّينِ"]}],
+          "petunjuk": "Ketuk mudhaf ilaihnya. Ada dua.",
+          "jawab": ["1:4:2", "1:4:3"],
+          "umpan": {
+            "1:4:1": "Artinya yang menguasai. Itu mudhaf yang pertama.",
+            "1:4:2": "Benar, artinya hari. Cari lagi.",
+            "1:4:3": "Benar, artinya pembalasan. Cari lagi."
+          },
+          "alasan": "Hari menjadi mudhaf ilaih, sekaligus mudhaf untuk pembalasan.",
+          "arti": {"ayat": "1:4", "teks": "Yang menguasai hari pembalasan."}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru na'at",
+      "syarat": ["isim=naat"],
+      "soal": [
+        {
+          "id": "naat-1",
+          "ayat": [{"lokasi": "1:6", "kata": ["ٱهْدِنَا", "ٱلصِّرَٰطَ", "ٱلْمُسْتَقِيمَ"]}],
+          "petunjuk": "Ketuk na'atnya. Ada satu.",
+          "jawab": ["1:6:3"],
+          "umpan": {
+            "1:6:1": "Artinya tunjukilah kami. Itu fi'il amr dan maf'ul bih pertamanya.",
+            "1:6:2": "Artinya jalan. Itu maf'ul bih kedua.",
+            "1:6:3": "Benar, artinya yang lurus."
+          },
+          "alasan": "Na'at ikut nashab, karena jalannya nashab.",
+          "arti": {"ayat": "1:6", "teks": "Tunjukilah kami jalan yang lurus,"}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru yang tandanya huruf",
+      "syarat": ["tanda=huruf"],
+      "soal": [
+        {
+          "id": "huruf-1",
+          "ayat": [{"lokasi": "1:2", "kata": ["ٱلْحَمْدُ", "لِلَّهِ", "رَبِّ", "ٱلْعَـٰلَمِينَ"]}],
+          "petunjuk": "Ketuk isim yang tandanya ya'. Ada satu.",
+          "jawab": ["1:2:4"],
+          "umpan": {
+            "1:2:1": "Artinya segala puji. Tandanya dhammah.",
+            "1:2:2": "Artinya bagi Allah. Tandanya kasrah.",
+            "1:2:3": "Artinya Tuhan. Tandanya kasrah.",
+            "1:2:4": "Benar, artinya semesta alam. Jar dengan ya'."
+          },
+          "alasan": "Bentuknya seperti jamak mudzakkar salim, jadi tandanya ya'.",
+          "arti": {"ayat": "1:2", "teks": "Segala puji bagi Allah, Tuhan semesta alam."}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "1:4", "kata": ["مَـٰلِكِ", "يَوْمِ", "ٱلدِّينِ"]},
+        {"lokasi": "1:5", "kata": ["إِيَّاكَ", "نَعْبُدُ", "وَإِيَّاكَ", "نَسْتَعِينُ"]},
+        {"lokasi": "1:6", "kata": ["ٱهْدِنَا", "ٱلصِّرَٰطَ", "ٱلْمُسْتَقِيمَ"]},
+        {
+          "lokasi": "1:7",
+          "kata": ["صِرَٰطَ", "ٱلَّذِينَ", "أَنْعَمْتَ", "عَلَيْهِمْ", "غَيْرِ", "ٱلْمَغْضُوبِ", "عَلَيْهِمْ", "وَلَا", "ٱلضَّآلِّينَ"]
+        },
+        {
+          "lokasi": "1:7",
+          "kata": ["صِرَٰطَ", "ٱلَّذِينَ", "أَنْعَمْتَ", "عَلَيْهِمْ", "غَيْرِ", "ٱلْمَغْضُوبِ", "عَلَيْهِمْ", "وَلَا", "ٱلضَّآلِّينَ"]
+        }
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "1:4:1",
+          "pilihan": ["rabb", "malik", "rahim", "alim"],
+          "jawab": 1,
+          "alasan": "Na'at atau badal, dan mudhaf untuk hari."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "1:5:4",
+          "pilihan": ["nabudu", "tuhadditsu", "nastain", "numin"],
+          "jawab": 2,
+          "alasan": "Mudhari' yang rafa', pelakunya kami."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "1:6:3",
+          "pilihan": ["mustaqim", "azhim", "karim", "amin"],
+          "jawab": 0,
+          "alasan": "Na'at, ikut nashab seperti jalan."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "1:7:3",
+          "pilihan": ["hada", "atha", "allama", "anamta"],
+          "jawab": 3,
+          "alasan": "Awal shilah untuk orang-orang yang."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "1:7:9",
+          "pilihan": ["kafirun", "dhallin", "sahun", "hasid"],
+          "jawab": 1,
+          "alasan": "Ma'thuf, jar dengan ya'."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,525 @@
+{
+  "format": 1,
+  "id": "11.3",
+  "judul": "Bedah al-Ikhlas dan al-Kautsar",
+  "pendek": "Al-Ikhlas dan al-Kautsar",
+  "gambaran": "Dua surah pendek, tujuh ayat. Ada khabar yang didahulukan, dua maf'ul bih, dan kata ganti yang menegaskan.",
+  "poin": ["Dua surah, ayat demi ayat", "Kata ganti yang menegaskan", "Dua i'rab yang sama-sama sah"],
+  "warna": "netral",
+  "kata": {"lokasi": "108:3:3-4", "teks": "هُوَ ٱلْأَبْتَرُ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Dhamir fashl",
+          "kata": {"lokasi": "108:3:3-4", "teks": "هُوَ ٱلْأَبْتَرُ"},
+          "arti": "Kata ganti di antara yang dibicarakan dan beritanya.",
+          "isi": "Artinya dialah yang terputus. Gunanya menegaskan: dia, bukan kamu."
+        },
+        {
+          "nama": "Dhamir sya'n",
+          "kata": {"lokasi": "112:1:2-4", "teks": "هُوَ ٱللَّهُ أَحَدٌ"},
+          "arti": "Kata ganti yang membuka berita penting.",
+          "isi": "Beritanya kalimat sesudahnya: Allah Maha Esa. Ini salah satu i'rabnya."
+        }
+      ],
+      "catatan": "Karena dua surah ini pendek, tetapi hampir setiap katanya punya pelajaran sendiri."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Al-Ikhlas",
+          "baris": [
+            {"teks": "Jazm", "ket": "Tidak beranak", "kata": {"lokasi": "112:3:1-2", "teks": "لَمْ يَلِدْ"}},
+            {"teks": "Khabar didahulukan", "ket": "Setara. Isimnya di belakang", "kata": {"lokasi": "112:4:4-5", "teks": "كُفُوًا أَحَدٌۢ"}}
+          ]
+        },
+        {
+          "judul": "Al-Kautsar",
+          "baris": [
+            {"teks": "Dua maf'ul bih", "ket": "Kamu, dan al-Kautsar", "kata": {"lokasi": "108:1:3", "teks": "ٱلْكَوْثَرَ"}},
+            {"teks": "Amr, huruf akhirnya dibuang", "ket": "Maka shalatlah", "kata": {"lokasi": "108:2:1", "teks": "فَصَلِّ"}}
+          ]
+        }
+      ],
+      "awas": "هُوَ ٱللَّهُ أَحَدٌ punya lebih dari satu {irab|i'rab} yang sah. Yang berbeda belum tentu salah."
+    },
+    "dalam": {
+      "judul": "Dua cara membaca ayat pertama",
+      "isi": "Artinya sama-sama menegaskan keesaan Allah.",
+      "baris": [
+        {
+          "teks": "Cara pertama",
+          "ket": "“Dia” mubtada, lalu kalimat ini khabarnya",
+          "kata": {"lokasi": "112:1:3-4", "teks": "ٱللَّهُ أَحَدٌ"}
+        },
+        {"teks": "Cara kedua", "ket": "“Dia” mubtada, dan “Allah” khabarnya", "kata": {"lokasi": "112:1:2-3", "teks": "هُوَ ٱللَّهُ"}},
+        {"teks": "Maha Esa di cara kedua", "ket": "Badal, atau khabar kedua", "kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ"}},
+        {"teks": "Di al-Kautsar juga ada dua", "ket": "Dhamir fashl, atau mubtada kedua", "kata": {"lokasi": "108:3:3", "teks": "هُوَ"}}
+      ],
+      "rujukan": "I'rab al-Ikhlas dan al-Kautsar, surahquran.org, mawdoo3.com"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Dalam percakapan kita juga menekankan dengan kata ganti: “Ali, dialah yang benar.” Tanpa “dialah”, kalimatnya tetap jadi, tetapi tekanannya hilang.",
+          "Di al-Kautsar, kata هُوَ melakukan hal yang sama."
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Membedah ayat pendek",
+        "isi": "Ikuti urutan dari 11.1.",
+        "baris": [
+          {"teks": "Cari fi'ilnya", "ket": "Kalau ada fi'il, cari pelaku dan yang dikenai"},
+          {"teks": "Kalau tidak ada fi'il", "ket": "Cari mubtada dan khabar"},
+          {"teks": "Periksa huruf di depan", "ket": "لَمْ membuat jazm, dan إِنَّ membuat nashab"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Al-Ikhlas ayat 1",
+        "isi": "Katakanlah, Dialah Allah Yang Maha Esa.",
+        "ayat": {"lokasi": "112:1:1-4", "teks": "قُلْ هُوَ ٱللَّهُ أَحَدٌ"},
+        "baris": [
+          {"arti": "katakanlah. Amr, mabni. Wawunya hilang", "baca": "qul", "kata": {"lokasi": "112:1:1", "teks": "قُلْ"}},
+          {"arti": "Dia. Mubtada, sebagai dhamir sya'n", "baca": "huwa", "kata": {"lokasi": "112:1:2", "teks": "هُوَ"}},
+          {"arti": "Allah. Mubtada kedua, rafa'", "baca": "allaahu", "kata": {"lokasi": "112:1:3", "teks": "ٱللَّهُ"}},
+          {"arti": "Maha Esa. Khabar, rafa'", "baca": "ahadun", "kata": {"lokasi": "112:1:4", "teks": "أَحَدٌ"}}
+        ],
+        "penutup": "Ini cara pertama. Cara kedua: “Dia” {mubtada|mubtada} dan “Allah” khabarnya. Dua-duanya sah."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Al-Ikhlas ayat 2",
+        "isi": "Allah tempat bergantung segala sesuatu.",
+        "ayat": {"lokasi": "112:2:1-2", "teks": "ٱللَّهُ ٱلصَّمَدُ"},
+        "baris": [
+          {"arti": "Allah. Mubtada, rafa'", "baca": "allaahu", "kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ"}},
+          {"arti": "tempat bergantung. Khabar, rafa'", "baca": "ash-shamadu", "kata": {"lokasi": "112:2:2", "teks": "ٱلصَّمَدُ"}}
+        ],
+        "penutup": "Dua-duanya {rafa|rafa'}, dan dua-duanya {marifah|ma'rifah}. Yang pertama dibicarakan, yang kedua beritanya."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Al-Ikhlas ayat 3",
+        "isi": "Dia tidak beranak, dan tidak diperanakkan.",
+        "ayat": {"lokasi": "112:3:1-4", "teks": "لَمْ يَلِدْ وَلَمْ يُولَدْ"},
+        "baris": [
+          {"arti": "tidak. Huruf yang menjazmkan", "baca": "lam", "kata": {"lokasi": "112:3:1", "teks": "لَمْ"}},
+          {
+            "arti": "beranak. Mudhari' ma'lum, jazm",
+            "baca": "yalid",
+            "kata": {"lokasi": "112:3:2", "teks": "يَلِدْ", "bagian": ["يَلِ", "دْ"], "tandai": [1]}
+          },
+          {
+            "arti": "dan tidak. 'Athaf, lalu huruf jazm",
+            "baca": "wa-lam",
+            "kata": {"lokasi": "112:3:3", "teks": "وَلَمْ", "bagian": ["وَ", "لَمْ"], "tandai": [0]}
+          },
+          {
+            "arti": "diperanakkan. Mudhari' majhul, jazm",
+            "baca": "yuulad",
+            "kata": {"lokasi": "112:3:4", "teks": "يُولَدْ", "bagian": ["يُولَ", "دْ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Yang pertama {malum|ma'lum}, yang kedua {majhul|majhul}. Akarnya sama: و ل د."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Al-Ikhlas ayat 4",
+        "isi": "Dan tidak ada seorang pun yang setara dengan-Nya.",
+        "ayat": {"lokasi": "112:4:1-5", "teks": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ"},
+        "baris": [
+          {"arti": "dan tidak ada. Mudhari' kaana, jazm", "baca": "wa-lam yakun", "kata": {"lokasi": "112:4:1-2", "teks": "وَلَمْ يَكُن"}},
+          {"arti": "dengan-Nya. Huruf jar dan kata ganti", "baca": "lahuu", "kata": {"lokasi": "112:4:3", "teks": "لَّهُۥ"}},
+          {
+            "arti": "setara. Khabar kaana, nashab",
+            "baca": "kufuwan",
+            "kata": {"lokasi": "112:4:4", "teks": "كُفُوًا", "bagian": ["كُفُ", "وًا"], "tandai": [1]}
+          },
+          {
+            "arti": "seorang pun. Isim kaana, rafa'",
+            "baca": "ahadun",
+            "kata": {"lokasi": "112:4:5", "teks": "أَحَدٌۢ", "bagian": ["أَحَ", "دٌۢ"], "tandai": [1]}
+          }
+        ],
+        "penutup": "Susunan biasanya: seorang pun, lalu setara. Di sini khabarnya didahulukan."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Al-Kautsar ayat 1",
+        "isi": "Sungguh, Kami telah memberimu al-Kautsar.",
+        "ayat": {"lokasi": "108:1:1-3", "teks": "إِنَّآ أَعْطَيْنَـٰكَ ٱلْكَوْثَرَ"},
+        "baris": [
+          {"arti": "sungguh, Kami. Inna dan isimnya", "baca": "innaa", "kata": {"lokasi": "108:1:1", "teks": "إِنَّآ"}},
+          {
+            "arti": "Kami memberimu. Fa'il dan maf'ul bih pertama",
+            "baca": "a'thainaaka",
+            "kata": {"lokasi": "108:1:2", "teks": "أَعْطَيْنَـٰكَ"}
+          },
+          {"arti": "al-Kautsar. Maf'ul bih kedua, nashab", "baca": "al-kautsara", "kata": {"lokasi": "108:1:3", "teks": "ٱلْكَوْثَرَ"}}
+        ],
+        "penutup": "Kami pelakunya, kamu yang diberi, dan al-Kautsar yang diberikan."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Al-Kautsar ayat 2",
+        "isi": "Maka shalatlah untuk Tuhanmu, dan berkurbanlah.",
+        "ayat": {"lokasi": "108:2:1-3", "teks": "فَصَلِّ لِرَبِّكَ وَٱنْحَرْ"},
+        "baris": [
+          {"arti": "maka shalatlah. Amr tanpa huruf akhirnya", "baca": "fa-shalli", "kata": {"lokasi": "108:2:1", "teks": "فَصَلِّ"}},
+          {
+            "arti": "untuk Tuhanmu. Jar majrur, lalu mudhaf ilaih",
+            "baca": "li-rabbika",
+            "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِ", "رَبِّكَ"], "tandai": [0]}
+          },
+          {"arti": "dan berkurbanlah. Amr, mabni dengan sukun", "baca": "wanhar", "kata": {"lokasi": "108:2:3", "teks": "وَٱنْحَرْ"}}
+        ],
+        "penutup": "Dua {amr|amr}, dua-duanya {mabni|mabni}. Yang pertama {naqish|naqish}, jadi huruf akhirnya dibuang."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Al-Kautsar ayat 3",
+        "isi": "Sungguh, pembencimu, dialah yang terputus.",
+        "ayat": {"lokasi": "108:3:1-4", "teks": "إِنَّ شَانِئَكَ هُوَ ٱلْأَبْتَرُ"},
+        "baris": [
+          {"arti": "sungguh. Inna, menashabkan isimnya", "baca": "inna", "kata": {"lokasi": "108:3:1", "teks": "إِنَّ"}},
+          {"arti": "pembencimu. Isim inna, nashab", "baca": "syaani-aka", "kata": {"lokasi": "108:3:2", "teks": "شَانِئَكَ"}},
+          {"arti": "dialah. Dhamir fashl", "baca": "huwa", "kata": {"lokasi": "108:3:3", "teks": "هُوَ"}},
+          {"arti": "yang terputus. Khabar inna, rafa'", "baca": "al-abtaru", "kata": {"lokasi": "108:3:4", "teks": "ٱلْأَبْتَرُ"}}
+        ],
+        "penutup": "Boleh juga “dialah” disebut {mubtada|mubtada} kedua. Artinya tetap menegaskan."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "كُفُوًا berakhir -an, jadi {mafulbih|maf'ul bih}",
+            "benar": "Tidak ada perbuatan yang mengenainya. Ia {khabar|khabar} kaana yang didahulukan."
+          },
+          {
+            "salah": "يَلِدْ dan يُولَدْ berbeda karena salah tulis",
+            "benar": "Yang pertama {malum|ma'lum}, beranak. Yang kedua {majhul|majhul}, diperanakkan."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba bedah dua surah ini",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu fi'il mudhari' yang jazm.",
+          "ajak": "Lihat al-Ikhlas ayat 3 dan 4.",
+          "ubin": [
+            {"kata": {"lokasi": "112:3:2", "teks": "يَلِدْ"}},
+            {"kata": {"lokasi": "108:2:1", "teks": "فَصَلِّ"}},
+            {"kata": {"lokasi": "112:3:4", "teks": "يُولَدْ"}},
+            {"kata": {"lokasi": "108:1:2", "teks": "أَعْطَيْنَـٰكَ"}},
+            {"kata": {"lokasi": "112:4:2", "teks": "يَكُن"}},
+            {"kata": {"lokasi": "112:1:1", "teks": "قُلْ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari yang didahului kata tidak.",
+          "nama": "Jazm",
+          "isi": "Benar. Ada لَمْ di depannya."
+        },
+        {
+          "minta": "Pada أَعْطَيْنَـٰكَ ٱلْكَوْثَرَ, mana maf'ul bih kedua?",
+          "ajak": "Apa yang diberikan?",
+          "ubin": [
+            {"teks": "kamu"},
+            {"teks": "al-Kautsar"},
+            {"teks": "Kami"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Kami yang memberi, dan kamu yang diberi.",
+          "nama": "Al-Kautsar",
+          "kata": {"lokasi": "108:1:3", "teks": "ٱلْكَوْثَرَ"},
+          "isi": "Benar. Kami pelakunya, kamu yang diberi, dan al-Kautsar yang diberikan."
+        },
+        {
+          "minta": "Pada ٱللَّهُ ٱلصَّمَدُ, mana khabarnya?",
+          "ajak": "Allah itu apa? Cari beritanya.",
+          "ubin": [
+            {"kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ"}},
+            {"kata": {"lokasi": "112:2:2", "teks": "ٱلصَّمَدُ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Yang ini dibicarakan. Apa beritanya?",
+          "nama": "Khabar",
+          "kata": {"lokasi": "112:2:2", "teks": "ٱلصَّمَدُ"},
+          "isi": "Benar. Allah yang dibicarakan, dan kata kedua adalah beritanya."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Ada fi'il? Cari pelaku dan yang dikenai",
+      "isi": "Di al-Kautsar ayat 1, pelakunya Kami. Yang dikenai ada dua: kamu, dan al-Kautsar.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "Kami memberimu", "kata": {"lokasi": "108:1:2", "teks": "أَعْطَيْنَـٰكَ"}},
+          {
+            "label": "al-Kautsar, maf'ul bih",
+            "kata": {"lokasi": "108:1:3", "teks": "ٱلْكَوْثَرَ", "bagian": ["ٱلْكَوْثَ", "رَ"], "tandai": [1]}
+          }
+        ]
+      }
+    },
+    {
+      "judul": "Tidak ada fi'il? Cari mubtada dan khabar",
+      "isi": "Allah yang dibicarakan. Beritanya: tempat bergantung. Dua-duanya {rafa|rafa'}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "Allah, mubtada", "kata": {"lokasi": "112:2:1", "teks": "ٱللَّهُ", "bagian": ["ٱللَّ", "هُ"], "tandai": [1]}},
+          {"label": "tempat bergantung", "kata": {"lokasi": "112:2:2", "teks": "ٱلصَّمَدُ", "bagian": ["ٱلصَّمَ", "دُ"], "tandai": [1]}}
+        ]
+      }
+    },
+    {
+      "judul": "Periksa kata di depannya",
+      "isi": "Huruf “tidak” menjazmkan, kaana menashabkan khabarnya, dan inna menashabkan isimnya.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "beranak, jazm", "kata": {"lokasi": "112:3:2", "teks": "يَلِدْ", "bagian": ["يَلِ", "دْ"], "tandai": [1]}},
+          {"label": "setara, nashab", "kata": {"lokasi": "112:4:4", "teks": "كُفُوًا", "bagian": ["كُفُ", "وًا"], "tandai": [1]}},
+          {
+            "label": "pembencimu, nashab",
+            "kata": {"lokasi": "108:3:2", "teks": "شَانِئَكَ", "bagian": ["شَانِ", "ئَ", "كَ"], "tandai": [1], "dari": ["syani"]}
+          }
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana khabarnya?",
+    "rujukan": "al-Ajurrumiyyah, bab mubtada dan khabar, bab 'awamil",
+    "benar": "{kunci} khabar.",
+    "salah": "Bukan {pilihan}.",
+    "lulus": "Kamu bisa membedah dua surah ini ayat demi ayat. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "112:2:1", "teks": "ٱللَّهُ", "alasan": "Ini mubtadanya, yang dibicarakan."},
+          {"lokasi": "112:2:2", "teks": "ٱلصَّمَدُ"},
+          {"lokasi": "108:1:3", "teks": "ٱلْكَوْثَرَ", "alasan": "Maf'ul bih kedua dari memberi."},
+          {"lokasi": "112:3:2", "teks": "يَلِدْ", "alasan": "Mudhari' yang jazm."}
+        ],
+        "jawab": 1,
+        "alasan": "Allah itu apa? Tempat bergantung."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "112:4:5", "teks": "أَحَدٌۢ", "alasan": "Ini isim kaana, rafa'."},
+          {"lokasi": "108:3:2", "teks": "شَانِئَكَ", "alasan": "Ini isim inna, nashab."},
+          {"lokasi": "108:2:3", "teks": "وَٱنْحَرْ", "alasan": "Ini fi'il amr."},
+          {"lokasi": "112:4:4", "teks": "كُفُوًا"}
+        ],
+        "jawab": 3,
+        "alasan": "Khabar kaana yang didahulukan, nashab."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "108:3:4", "teks": "ٱلْأَبْتَرُ"},
+          {"lokasi": "108:3:2", "teks": "شَانِئَكَ", "alasan": "Ini isim inna, yang dibicarakan."},
+          {"lokasi": "108:1:3", "teks": "ٱلْكَوْثَرَ", "alasan": "Maf'ul bih kedua dari memberi."},
+          {"lokasi": "112:4:5", "teks": "أَحَدٌۢ", "alasan": "Ini isim kaana, rafa'."}
+        ],
+        "jawab": 0,
+        "alasan": "Pembencimu kenapa? Dialah yang terputus."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "110:3:3", "teks": "رَبِّكَ", "alasan": "Mudhaf ilaih, jadi jar."},
+          {"lokasi": "110:2:2", "teks": "ٱلنَّاسَ", "alasan": "Maf'ul bih dari melihat."},
+          {"lokasi": "110:3:7", "teks": "تَوَّابًۢا"},
+          {"lokasi": "112:2:1", "teks": "ٱللَّهُ", "alasan": "Ini mubtada, yang dibicarakan."}
+        ],
+        "jawab": 2,
+        "alasan": "Khabar kaana, nashab."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "97:3:1", "teks": "لَيْلَةُ", "alasan": "Ini mubtadanya, yang dibicarakan."},
+          {"lokasi": "97:3:3", "teks": "خَيْرٌ"},
+          {"lokasi": "97:3:2", "teks": "ٱلْقَدْرِ", "alasan": "Mudhaf ilaih, jadi jar."},
+          {"lokasi": "112:3:4", "teks": "يُولَدْ", "alasan": "Mudhari' majhul yang jazm."}
+        ],
+        "jawab": 1,
+        "alasan": "Malam kemuliaan itu kenapa? Lebih baik."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Yang khusus di dua surah ini",
+    "baris": [
+      {"kata": {"lokasi": "112:1:2-4", "teks": "هُوَ ٱللَّهُ أَحَدٌ"}, "teks": "Dua i'rab yang sama-sama sah"},
+      {"kata": {"lokasi": "112:4:4-5", "teks": "كُفُوًا أَحَدٌۢ"}, "teks": "Khabar dulu, isimnya di belakang"},
+      {"kata": {"lokasi": "108:1:2-3", "teks": "أَعْطَيْنَـٰكَ ٱلْكَوْثَرَ"}, "teks": "Fa'il dan dua maf'ul bih"},
+      {"kata": {"lokasi": "108:3:3-4", "teks": "هُوَ ٱلْأَبْتَرُ"}, "teks": "Dhamir fashl: dialah"}
+    ],
+    "isi": "Mulai dari fi'ilnya. Kalau tidak ada, cari {mubtada|mubtada} dan {khabar|khabar}. Sesudah itu baru periksa huruf di depannya."
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru mudhari' jazm",
+      "syarat": ["fiil=jazm"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "112:3", "kata": ["لَمْ", "يَلِدْ", "وَلَمْ", "يُولَدْ"]}],
+          "petunjuk": "Ketuk mudhari' yang jazm. Ada dua.",
+          "jawab": ["112:3:2", "112:3:4"],
+          "umpan": {
+            "112:3:1": "Artinya tidak. Itu huruf yang menjazmkan.",
+            "112:3:2": "Benar, artinya beranak. Cari lagi.",
+            "112:3:3": "Artinya dan tidak. Itu huruf yang menjazmkan.",
+            "112:3:4": "Benar, artinya diperanakkan. Cari lagi."
+          },
+          "alasan": "Yang pertama ma'lum, yang kedua majhul. Dua-duanya jazm dengan sukun.",
+          "arti": {"ayat": "112:3", "teks": "Dia tiada beranak dan tiada pula diperanakkan,"}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru khabar kaana",
+      "syarat": ["isim=khabar-kana"],
+      "soal": [
+        {
+          "id": "kaana-1",
+          "ayat": [{"lokasi": "112:4", "kata": ["وَلَمْ", "يَكُن", "لَّهُۥ", "كُفُوًا", "أَحَدٌۢ"]}],
+          "petunjuk": "Ketuk khabar kaana. Ada satu.",
+          "jawab": ["112:4:4"],
+          "umpan": {
+            "112:4:1": "Artinya dan tidak. Itu huruf.",
+            "112:4:2": "Artinya ada. Itu mudhari' dari kaana.",
+            "112:4:3": "Artinya dengan Dia. Itu huruf jar dan kata ganti.",
+            "112:4:4": "Benar, artinya setara.",
+            "112:4:5": "Artinya seorang pun. Itu isimnya, rafa'."
+          },
+          "alasan": "Nashab, dan disebut sebelum isimnya.",
+          "arti": {"ayat": "112:4", "teks": "dan tidak ada seorang pun yang setara dengan Dia\"."}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru isim inna",
+      "syarat": ["isim=isim-inna"],
+      "soal": [
+        {
+          "id": "inna-1",
+          "ayat": [{"lokasi": "108:3", "kata": ["إِنَّ", "شَانِئَكَ", "هُوَ", "ٱلْأَبْتَرُ"]}],
+          "petunjuk": "Ketuk isim inna. Ada satu.",
+          "jawab": ["108:3:2"],
+          "umpan": {
+            "108:3:1": "Artinya sungguh. Itu inna.",
+            "108:3:2": "Benar, artinya pembencimu.",
+            "108:3:3": "Artinya dialah. Itu kata ganti yang menegaskan.",
+            "108:3:4": "Artinya yang terputus. Itu khabarnya, rafa'."
+          },
+          "alasan": "Yang dibicarakan nashab, dan beritanya rafa'.",
+          "arti": {"ayat": "108:3", "teks": "Sesungguhnya orang-orang yang membenci kamu, dialah yang terputus."}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru fi'il amr",
+      "syarat": ["waktu=amr"],
+      "soal": [
+        {
+          "id": "amr-1",
+          "ayat": [{"lokasi": "108:2", "kata": ["فَصَلِّ", "لِرَبِّكَ", "وَٱنْحَرْ"]}],
+          "petunjuk": "Ketuk fi'il amrnya. Ada dua.",
+          "jawab": ["108:2:1", "108:2:3"],
+          "umpan": {
+            "108:2:1": "Benar, artinya maka dirikanlah salat. Cari lagi.",
+            "108:2:2": "Artinya untuk Tuhanmu. Itu jar majrur.",
+            "108:2:3": "Benar, artinya dan berkurbanlah. Cari lagi."
+          },
+          "alasan": "Yang pertama naqish, jadi huruf akhirnya dibuang.",
+          "arti": {"ayat": "108:2", "teks": "Maka dirikanlah salat karena Tuhan-mu dan berkurbanlah."}
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["shalli", "inhar", "syani", "abtar", "kufuw"],
+          "kata": ["syani", "kufuw", "shalli", "abtar", "inhar"],
+          "ingat": {
+            "shalli": "Seakar dengan kata salat.",
+            "inhar": "Ada di akhir al-Kautsar ayat 2.",
+            "syani": "Isim inna di al-Kautsar ayat 3.",
+            "abtar": "Kata terakhir di al-Kautsar.",
+            "kufuw": "Seakar dengan kata sekufu."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "112:3", "kata": ["لَمْ", "يَلِدْ", "وَلَمْ", "يُولَدْ"]},
+        {"lokasi": "112:4", "kata": ["وَلَمْ", "يَكُن", "لَّهُۥ", "كُفُوًا", "أَحَدٌۢ"]},
+        {"lokasi": "108:1", "kata": ["إِنَّآ", "أَعْطَيْنَـٰكَ", "ٱلْكَوْثَرَ"]},
+        {"lokasi": "108:2", "kata": ["فَصَلِّ", "لِرَبِّكَ", "وَٱنْحَرْ"]},
+        {"lokasi": "108:3", "kata": ["إِنَّ", "شَانِئَكَ", "هُوَ", "ٱلْأَبْتَرُ"]}
+      ],
+      "soal": [
+        {
+          "id": "ayat-1",
+          "nyala": "112:3:4",
+          "pilihan": ["yalid", "yulad", "khuliqa", "zulzila"],
+          "jawab": 1,
+          "alasan": "Mudhari' majhul, jazm."
+        },
+        {
+          "id": "ayat-2",
+          "nyala": "112:4:4",
+          "pilihan": ["kufuw", "ahad", "akbar", "karim"],
+          "jawab": 0,
+          "alasan": "Khabar kaana yang didahulukan."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "108:1:3",
+          "pilihan": ["zaytun", "maun", "kawtsar", "naim"],
+          "jawab": 2,
+          "alasan": "Maf'ul bih kedua, nashab."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "108:2:3",
+          "pilihan": ["shalli", "usjud", "udzkur", "inhar"],
+          "jawab": 3,
+          "alasan": "Amr, mabni dengan sukun."
+        },
+        {"id": "ayat-5", "nyala": "108:3:4", "pilihan": ["syani", "abtar", "hasid", "sahun"], "jawab": 1, "alasan": "Khabar inna, rafa'."}
+      ]
+    }
+  ]
+}

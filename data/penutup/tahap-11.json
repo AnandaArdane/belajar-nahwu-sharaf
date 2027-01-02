@@ -1,0 +1,176 @@
+{
+  "format": 1,
+  "tahap": 11,
+  "judul": "asy-Syarh",
+  "hasil": {
+    "isi": "Kamu sudah bisa membedah satu surah pendek utuh, dan tahu alasan setiap i'rabnya.",
+    "ayat": [
+      {"lokasi": "94:1", "kata": ["أَلَمْ", "نَشْرَحْ", "لَكَ", "صَدْرَكَ"], "tandai": [1], "arti": "Bukankah Kami telah melapangkan untukmu dadamu?"},
+      {"lokasi": "94:2", "kata": ["وَوَضَعْنَا", "عَنكَ", "وِزْرَكَ"], "tandai": [0, 2], "arti": "dan Kami telah menghilangkan darimu bebanmu,"},
+      {"lokasi": "94:3", "kata": ["ٱلَّذِىٓ", "أَنقَضَ", "ظَهْرَكَ"], "tandai": [2], "arti": "yang memberatkan punggungmu?"},
+      {"lokasi": "94:4", "kata": ["وَرَفَعْنَا", "لَكَ", "ذِكْرَكَ"], "tandai": [0, 2], "arti": "Dan Kami tinggikan bagimu sebutan (nama)mu."},
+      {
+        "lokasi": "94:5",
+        "kata": ["فَإِنَّ", "مَعَ", "ٱلْعُسْرِ", "يُسْرًا"],
+        "tandai": [3],
+        "arti": "Karena sesungguhnya sesudah kesulitan itu ada kemudahan,"
+      },
+      {
+        "lokasi": "94:6",
+        "kata": ["إِنَّ", "مَعَ", "ٱلْعُسْرِ", "يُسْرًا"],
+        "tandai": [3],
+        "arti": "sesungguhnya sesudah kesulitan itu ada kemudahan."
+      },
+      {
+        "lokasi": "94:7",
+        "kata": ["فَإِذَا", "فَرَغْتَ", "فَٱنصَبْ"],
+        "tandai": [2],
+        "arti": "Maka apabila kamu telah selesai (dari sesuatu urusan), kerjakanlah dengan sungguh-sungguh (urusan) yang lain,"
+      },
+      {"lokasi": "94:8", "kata": ["وَإِلَىٰ", "رَبِّكَ", "فَٱرْغَب"], "tandai": [2], "arti": "dan hanya kepada Tuhan-mulah hendaknya kamu berharap."}
+    ]
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru mudhari' jazm",
+      "syarat": ["fiil=jazm"],
+      "soal": [
+        {
+          "id": "tutup-1",
+          "ayat": [{"lokasi": "94:1", "kata": ["أَلَمْ", "نَشْرَحْ", "لَكَ", "صَدْرَكَ"]}],
+          "petunjuk": "Ketuk mudhari' yang jazm. Ada satu.",
+          "jawab": ["94:1:2"],
+          "umpan": {
+            "94:1:1": "Artinya bukankah. Di dalamnya ada huruf yang menjazmkan.",
+            "94:1:2": "Benar, artinya Kami melapangkan.",
+            "94:1:3": "Artinya untukmu. Itu huruf jar dan kata ganti.",
+            "94:1:4": "Artinya dadamu. Itu maf'ul bih."
+          },
+          "alasan": "Jazm dengan sukun, karena ada “tidak” di depannya.",
+          "arti": {"ayat": "94:1", "teks": "Bukankah Kami telah melapangkan untukmu dadamu?"}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru fi'il madhi",
+      "syarat": ["waktu=madhi"],
+      "soal": [
+        {
+          "id": "tutup-2",
+          "ayat": [{"lokasi": "94:2", "kata": ["وَوَضَعْنَا", "عَنكَ", "وِزْرَكَ"]}],
+          "petunjuk": "Ketuk fi'il madhinya. Ada satu.",
+          "jawab": ["94:2:1"],
+          "umpan": {
+            "94:2:1": "Benar, artinya dan Kami telah menghilangkan.",
+            "94:2:2": "Artinya darimu. Itu huruf jar dan kata ganti.",
+            "94:2:3": "Artinya bebanmu. Itu maf'ul bih."
+          },
+          "alasan": "Pelakunya Kami. Yang dihilangkan: bebanmu.",
+          "arti": {"ayat": "94:2", "teks": "dan Kami telah menghilangkan darimu bebanmu,"}
+        },
+        {
+          "id": "tutup-3",
+          "ayat": [{"lokasi": "94:4", "kata": ["وَرَفَعْنَا", "لَكَ", "ذِكْرَكَ"]}],
+          "petunjuk": "Ketuk fi'il madhinya. Ada satu.",
+          "jawab": ["94:4:1"],
+          "umpan": {
+            "94:4:1": "Benar, artinya dan Kami tinggikan.",
+            "94:4:2": "Artinya bagimu. Itu huruf jar dan kata ganti.",
+            "94:4:3": "Artinya sebutanmu. Itu maf'ul bih."
+          },
+          "alasan": "Polanya sama dengan ayat 2.",
+          "arti": {"ayat": "94:4", "teks": "Dan Kami tinggikan bagimu sebutan (nama)mu."}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru isim inna",
+      "syarat": ["isim=isim-inna"],
+      "soal": [
+        {
+          "id": "tutup-4",
+          "ayat": [{"lokasi": "94:5", "kata": ["فَإِنَّ", "مَعَ", "ٱلْعُسْرِ", "يُسْرًا"]}],
+          "petunjuk": "Ketuk isim inna. Ada satu.",
+          "jawab": ["94:5:4"],
+          "umpan": {
+            "94:5:1": "Artinya karena sungguh. Itu inna.",
+            "94:5:2": "Artinya bersama. Itu awal khabarnya.",
+            "94:5:3": "Artinya kesulitan. Itu jar, bagian dari khabarnya.",
+            "94:5:4": "Benar, artinya kemudahan."
+          },
+          "alasan": "Khabarnya didahulukan, jadi isim inna ada di belakang dan tetap nashab.",
+          "arti": {"ayat": "94:5", "teks": "Karena sesungguhnya sesudah kesulitan itu ada kemudahan,"}
+        },
+        {
+          "id": "tutup-5",
+          "ayat": [{"lokasi": "94:6", "kata": ["إِنَّ", "مَعَ", "ٱلْعُسْرِ", "يُسْرًا"]}],
+          "petunjuk": "Ketuk isim inna. Ada satu.",
+          "jawab": ["94:6:4"],
+          "umpan": {
+            "94:6:1": "Artinya sungguh. Itu inna.",
+            "94:6:2": "Artinya bersama. Itu awal khabarnya.",
+            "94:6:3": "Artinya kesulitan. Itu jar, bagian dari khabarnya.",
+            "94:6:4": "Benar, artinya kemudahan."
+          },
+          "alasan": "Apa yang ada bersama kesulitan? Kemudahan.",
+          "arti": {"ayat": "94:6", "teks": "sesungguhnya sesudah kesulitan itu ada kemudahan."}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru fi'il amr",
+      "syarat": ["waktu=amr"],
+      "soal": [
+        {
+          "id": "tutup-6",
+          "ayat": [{"lokasi": "94:7", "kata": ["فَإِذَا", "فَرَغْتَ", "فَٱنصَبْ"]}],
+          "petunjuk": "Ketuk fi'il amrnya. Ada satu.",
+          "jawab": ["94:7:3"],
+          "umpan": {
+            "94:7:1": "Artinya maka apabila. Itu pembuka syarat.",
+            "94:7:2": "Artinya kamu telah selesai. Itu madhi.",
+            "94:7:3": "Benar, artinya kerjakanlah dengan sungguh-sungguh."
+          },
+          "alasan": "Fa' di depannya menandai jawab dari apabila.",
+          "arti": {"ayat": "94:7", "teks": "Maka apabila kamu telah selesai (dari sesuatu urusan), kerjakanlah dengan sungguh-sungguh (urusan) yang lain,"}
+        },
+        {
+          "id": "tutup-7",
+          "ayat": [{"lokasi": "94:8", "kata": ["وَإِلَىٰ", "رَبِّكَ", "فَٱرْغَب"]}],
+          "petunjuk": "Ketuk fi'il amrnya. Ada satu.",
+          "jawab": ["94:8:3"],
+          "umpan": {
+            "94:8:1": "Artinya dan kepada. Itu 'athaf dan huruf jar.",
+            "94:8:2": "Artinya Tuhanmu. Itu majrur, lalu kata ganti.",
+            "94:8:3": "Benar, artinya berharaplah."
+          },
+          "alasan": "Jar majrurnya didahulukan, jadi artinya “hanya kepada Tuhanmu”.",
+          "arti": {"ayat": "94:8", "teks": "dan hanya kepada Tuhan-mulah hendaknya kamu berharap."}
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "94:1", "kata": ["أَلَمْ", "نَشْرَحْ", "لَكَ", "صَدْرَكَ"]},
+        {"lokasi": "94:2", "kata": ["وَوَضَعْنَا", "عَنكَ", "وِزْرَكَ"]},
+        {"lokasi": "94:3", "kata": ["ٱلَّذِىٓ", "أَنقَضَ", "ظَهْرَكَ"]},
+        {"lokasi": "94:4", "kata": ["وَرَفَعْنَا", "لَكَ", "ذِكْرَكَ"]},
+        {"lokasi": "94:6", "kata": ["إِنَّ", "مَعَ", "ٱلْعُسْرِ", "يُسْرًا"]}
+      ],
+      "soal": [
+        {"id": "tutup-8", "nyala": "94:1:2", "pilihan": ["nasyrah", "nusabbih", "numin", "nabudu"], "jawab": 0, "alasan": "Jazm dengan sukun."},
+        {"id": "tutup-9", "nyala": "94:2:3", "pilihan": ["zhahr", "dzikr", "wizr", "kayd"], "jawab": 2, "alasan": "Maf'ul bih, nashab."},
+        {"id": "tutup-10", "nyala": "94:3:3", "pilihan": ["jid", "zhahr", "wizr", "nashiyah"], "jawab": 1, "alasan": "Maf'ul bih dari memberatkan."},
+        {"id": "tutup-11", "nyala": "94:4:3", "pilihan": ["nimah", "ism", "qawl", "dzikr"], "jawab": 3, "alasan": "Maf'ul bih dari meninggikan."},
+        {"id": "tutup-12", "nyala": "94:6:4", "pilihan": ["usr", "khayr", "yusr", "shabr"], "jawab": 2, "alasan": "Isim inna yang di belakang."}
+      ]
+    }
+  ]
+}

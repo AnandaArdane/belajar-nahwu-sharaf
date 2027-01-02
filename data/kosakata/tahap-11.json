@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "tahap": 11,
+  "kata": [
+    {"id": "shalli", "ar": "صَلِّ", "pelajaran": "11.3", "arti": [
+      {"arti": "dirikanlah salat", "lokasi": "108:2:1", "kutipan": "dirikanlah salat"}
+    ]},
+    {"id": "inhar", "ar": "ٱنْحَرْ", "pelajaran": "11.3", "arti": [
+      {"arti": "berkurbanlah", "lokasi": "108:2:3", "kutipan": "dan berkurbanlah"}
+    ]},
+    {"id": "syani", "ar": "شَانِئ", "pelajaran": "11.3", "arti": [
+      {"arti": "yang membenci", "lokasi": "108:3:2", "kutipan": "orang-orang yang membenci kamu"}
+    ]},
+    {"id": "raayta", "ar": "رَأَيْتَ", "pelajaran": "11.4", "arti": [
+      {"arti": "kamu lihat", "lokasi": "110:2:1", "kutipan": "kamu lihat manusia"}
+    ]},
+    {"id": "hamd", "ar": "حَمْد", "pelajaran": "11.4", "arti": [
+      {"arti": "memuji", "lokasi": "110:3:2", "kutipan": "dengan memuji Tuhan-mu"}
+    ]},
+    {"id": "haqq", "ar": "حَقّ", "pelajaran": "11.4", "arti": [
+      {"arti": "kebenaran", "lokasi": "103:3:7", "kutipan": "mentaati kebenaran"}
+    ]}
+  ]
+}

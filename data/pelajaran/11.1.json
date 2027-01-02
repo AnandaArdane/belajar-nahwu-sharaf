@@ -1,0 +1,541 @@
+{
+  "format": 1,
+  "id": "11.1",
+  "judul": "Urutan bertanya",
+  "gambaran": "Membedah kata lebih mudah dengan urutan yang tetap. Ada lima pertanyaan, dari bentuk katanya sampai tandanya.",
+  "poin": ["Lima pertanyaan yang berurutan", "Tanda i'rab selain harakat", "Membedah satu kata sampai selesai"],
+  "warna": "netral",
+  "kata": {"lokasi": "1:2:4", "teks": "ٱلْعَـٰلَمِينَ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "I'rab lengkap",
+          "kata": {"lokasi": "1:2:4", "teks": "ٱلْعَـٰلَمِينَ"},
+          "arti": "Menjelaskan satu kata: jenisnya, kedudukannya, dan tandanya.",
+          "isi": "Contoh: {isim|isim}, {mudhafilaih|mudhaf ilaih}, {jar|jar}, tandanya ya'."
+        }
+      ],
+      "catatan": "Karena semua pelajaran sebelumnya dipakai di sini. Dengan urutan yang tetap, tidak ada yang terlewat."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Kenali katanya dulu",
+          "baris": [
+            {
+              "teks": "1. Belah katanya",
+              "ket": "Huruf jar dan isim",
+              "kata": {"lokasi": "1:2:2", "teks": "لِلَّهِ", "bagian": ["لِ", "لَّهِ"], "tandai": [0]}
+            },
+            {"teks": "2. Tentukan jenisnya", "ket": "Isim, fi'il, atau huruf", "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}},
+            {
+              "teks": "3. Temukan akar dan wazannya",
+              "ket": "Akarnya ع ب د",
+              "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "bagian": ["نَ", "عْبُدُ"], "tandai": [1]}
+            }
+          ]
+        },
+        {
+          "judul": "Baru cari tugasnya",
+          "baris": [
+            {
+              "teks": "4–5. 'Amil, kedudukan, tanda",
+              "ket": "Tanpa huruf di depannya: mubtada, rafa', dhammah",
+              "kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ", "bagian": ["ٱلْحَمْ", "دُ"], "tandai": [1]}
+            }
+          ]
+        }
+      ],
+      "awas": "jangan mulai dari {harakat|harakat} akhir. Bunyi i bisa berarti {jar|jar}, bisa juga {mabni|mabni}, atau ya' yang dibuang."
+    },
+    "dalam": {
+      "judul": "Coba satu kata",
+      "isi": "Kita bedah ٱلْعَـٰلَمِينَ, kata terakhir di al-Fatihah ayat 2.",
+      "baris": [
+        {
+          "teks": "1. Belah",
+          "ket": "Awalan ال, isinya, lalu akhiran jamak",
+          "kata": {"lokasi": "1:2:4", "teks": "ٱلْعَـٰلَمِينَ", "bagian": ["ٱلْ", "عَـٰلَمِينَ"], "tandai": [0]}
+        },
+        {"teks": "2. Jenis", "ket": "Isim, karena ada ال"},
+        {"teks": "3. Akar", "ket": "ع ل م"},
+        {"teks": "4. 'Amil", "ket": "Kata di depannya adalah mudhaf", "kata": {"lokasi": "1:2:3", "teks": "رَبِّ"}},
+        {
+          "teks": "5. Hasil",
+          "ket": "Mudhaf ilaih, jar. Tandanya ya'",
+          "kata": {"lokasi": "1:2:4", "teks": "ٱلْعَـٰلَمِينَ", "bagian": ["ٱلْعَـٰلَمِ", "ينَ"], "tandai": [1]}
+        }
+      ],
+      "rujukan": "al-Ajurrumiyyah, seluruh bab"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Dokter tidak langsung memberi obat. Ia bertanya berurutan: sakit di mana, sejak kapan, apa penyebabnya. Membedah kalimat juga perlu urutan.",
+          "Kalau langsung menebak {harakat|harakat} akhir, kamu mudah keliru."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Kenapa tandanya tidak cuma harakat?",
+        "isi": [
+          "{irab|I'rab} ada empat: {rafa|rafa'}, {nashab|nashab}, {jar|jar}, dan {jazm|jazm}. Masing-masing punya tanda yang paling biasa, yaitu {harakat|harakat} atau {sukun|sukun}.",
+          "Sebagian kata tidak memakai tanda biasa itu. Jamak {mudzakkar|mudzakkar} salim memakai huruf wawu atau ya'. Sebagian {mudhari|mudhari'}, misalnya untuk “kalian” dan “mereka”, memakai ada atau hilangnya nun."
+        ]
+      },
+      {
+        "jenis": "dasar",
+        "judul": "Cirinya satu per satu",
+        "isi": ["Jadi cari tanda biasanya dulu. Kalau tidak cocok, cari tanda lain di tabel berikutnya."],
+        "baris": [
+          {"teks": "Rafa'", "ket": "Ada di isim dan mudhari'"},
+          {"teks": "Nashab", "ket": "Ada di isim dan mudhari'"},
+          {"teks": "Jar", "ket": "Cuma ada di isim"},
+          {"teks": "Jazm", "ket": "Cuma ada di mudhari'"}
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Tanda yang perlu kamu cari",
+        "isi": "Pakai sebagai contekan saat membedah surah. Cari tanda biasanya dulu, baru yang lain.",
+        "grup": [
+          {
+            "nama": "Rafa'",
+            "baris": [
+              {
+                "nama": "Dhammah, tanda biasa",
+                "arti": "pertolongan",
+                "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ", "bagian": ["نَصْ", "رُ"], "tandai": [1]},
+                "baca": "nashru"
+              },
+              {
+                "nama": "Wawu",
+                "arti": "orang-orang beriman",
+                "kata": {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ", "bagian": ["ٱلْمُؤْمِنُ", "ونَ"], "tandai": [1]},
+                "baca": "al-mu'minuuna"
+              },
+              {
+                "nama": "Alif",
+                "arti": "dua laki-laki",
+                "kata": {"lokasi": "5:23:2", "teks": "رَجُلَانِ", "bagian": ["رَجُلَ", "انِ"], "tandai": [1]},
+                "baca": "rajulaani"
+              },
+              {
+                "nama": "Nun yang masih ada",
+                "arti": "mereka masuk",
+                "kata": {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ", "bagian": ["يَدْخُلُو", "نَ"], "tandai": [1]},
+                "baca": "yadkhuluuna"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Tanda yang perlu kamu cari",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Nashab",
+            "baris": [
+              {
+                "nama": "Fathah, tanda biasa",
+                "arti": "jalan",
+                "kata": {"lokasi": "1:6:2", "teks": "ٱلصِّرَٰطَ", "bagian": ["ٱلصِّرَٰ", "طَ"], "tandai": [1]},
+                "baca": "ash-shiraatha"
+              },
+              {
+                "nama": "Ya'",
+                "arti": "orang-orang bertakwa",
+                "kata": {"lokasi": "51:15:2", "teks": "ٱلْمُتَّقِينَ", "bagian": ["ٱلْمُتَّقِ", "ينَ"], "tandai": [1]},
+                "baca": "al-muttaqiina"
+              },
+              {
+                "nama": "Alif",
+                "arti": "ayah kami",
+                "kata": {"lokasi": "12:8:12", "teks": "أَبَانَا", "bagian": ["أَبَانَ", "ا"], "tandai": [1]},
+                "baca": "abaanaa"
+              },
+              {
+                "nama": "Kasrah",
+                "arti": "amal-amal saleh",
+                "kata": {"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ", "bagian": ["ٱلصَّـٰلِحَـٰ", "تِ"], "tandai": [1]},
+                "baca": "ash-shaalihaati"
+              },
+              {
+                "nama": "Nun yang dibuang",
+                "arti": "kalian mencapai",
+                "kata": {"lokasi": "3:92:2", "teks": "تَنَالُوا۟"},
+                "baca": "tanaaluu"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Tanda yang perlu kamu cari",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Jar",
+            "baris": [
+              {
+                "nama": "Kasrah, tanda biasa",
+                "arti": "kerugian",
+                "kata": {"lokasi": "103:2:4", "teks": "خُسْرٍ", "bagian": ["خُسْ", "رٍ"], "tandai": [1]},
+                "baca": "khusrin"
+              },
+              {
+                "nama": "Ya'",
+                "arti": "semesta alam",
+                "kata": {"lokasi": "1:2:4", "teks": "ٱلْعَـٰلَمِينَ", "bagian": ["ٱلْعَـٰلَمِ", "ينَ"], "tandai": [1]},
+                "baca": "al-'aalamiina"
+              },
+              {
+                "nama": "Fathah",
+                "arti": "Fir'aun",
+                "kata": {"lokasi": "20:24:3", "teks": "فِرْعَوْنَ", "bagian": ["فِرْعَوْ", "نَ"], "tandai": [1]},
+                "baca": "fir'auna"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "tabel",
+        "judul": "Tanda yang perlu kamu cari",
+        "isi": "Ini lanjutannya.",
+        "grup": [
+          {
+            "nama": "Jazm",
+            "baris": [
+              {
+                "nama": "Sukun, tanda biasa",
+                "arti": "beranak",
+                "kata": {"lokasi": "112:3:2", "teks": "يَلِدْ", "bagian": ["يَلِ", "دْ"], "tandai": [1]},
+                "baca": "yalid"
+              },
+              {"nama": "Huruf 'illat yang dibuang", "arti": "kamu melihat", "kata": {"lokasi": "105:1:2", "teks": "تَرَ"}, "baca": "tara"},
+              {
+                "nama": "Nun yang dibuang",
+                "arti": "kalian mengerjakan",
+                "kata": {"lokasi": "2:24:3", "teks": "تَفْعَلُوا۟"},
+                "baca": "taf'aluu"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Lima pertanyaan, satu kata",
+        "isi": "Contohnya نَصْرُ.",
+        "baris": [
+          {"teks": "Ada yang menempel?", "ket": "Tidak ada. Langsung nashru"},
+          {"teks": "Isim, fi'il, atau huruf?", "ket": "Isim, karena diikuti mudhaf ilaih"},
+          {"teks": "Apa akar dan wazannya?", "ket": "Akarnya ن ص ر, wazannya فَعْل, sebuah mashdar"},
+          {
+            "teks": "Apa 'amilnya?",
+            "ket": "Fi'il di depannya, telah datang",
+            "kata": [{"lokasi": "110:1:2", "teks": "جَآءَ"}]
+          },
+          {"teks": "Apa kedudukan dan tandanya?", "ket": "Fa'il, rafa', tandanya dhammah"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Bedah contoh: al-Fatihah ayat 2",
+        "isi": "Sebut jenisnya, kedudukannya, lalu tandanya.",
+        "ayat": {"lokasi": "1:2:1-4", "teks": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ"},
+        "baris": [
+          {"arti": "segala puji. Mubtada, rafa' dengan dhammah", "baca": "al-hamdu", "kata": {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ"}},
+          {"arti": "bagi Allah. Jar majrur, menjadi khabar", "baca": "lillaahi", "kata": {"lokasi": "1:2:2", "teks": "لِلَّهِ"}},
+          {"arti": "Tuhan. Na'at atau badal, jar. Juga mudhaf", "baca": "rabbi", "kata": {"lokasi": "1:2:3", "teks": "رَبِّ"}},
+          {
+            "arti": "semesta alam. Mudhaf ilaih, jar dengan ya'",
+            "baca": "al-'aalamiina",
+            "kata": {"lokasi": "1:2:4", "teks": "ٱلْعَـٰلَمِينَ"}
+          }
+        ],
+        "penutup": "{mudhafilaih|Mudhaf ilaih} terakhir {jar|jar} dengan ya', bukan dengan {kasrah|kasrah}. {fathah|Fathah} di nun bukan tanda {irab|i'rab}."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "{irab|I'rab} adalah menerjemahkan",
+            "benar": "{irab|I'rab} menjelaskan tugas setiap kata. Terjemahan membantu, tetapi bukan i'rab."
+          },
+          {
+            "salah": "Setiap kata cuma punya satu {irab|i'rab} yang benar",
+            "benar": "Sebagian kata punya lebih dari satu {irab|i'rab} yang sah. Yang penting alasannya ada."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba ingat urutannya",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu langkah sebelum mencari 'amil.",
+          "ajak": "Kenali dulu katanya.",
+          "ubin": [
+            {"teks": "belah katanya"},
+            {"teks": "sebut kedudukannya"},
+            {"teks": "tentukan jenisnya"},
+            {"teks": "sebut tandanya"}
+          ],
+          "benar": [0, 2],
+          "salah": "Belum. Langkah ini justru di akhir.",
+          "nama": "Sebelum 'amil",
+          "isi": "Benar. Kenali dulu katanya, baru cari apa yang memengaruhinya."
+        },
+        {
+          "minta": "Apa tanda jar pada ٱلْعَـٰلَمِينَ?",
+          "ajak": "Lihat huruf sebelum nun.",
+          "ubin": [
+            {"teks": "kasrah"},
+            {"teks": "ya'"},
+            {"teks": "fathah"}
+          ],
+          "benar": [1],
+          "salah": "Belum. Bentuknya seperti jamak mudzakkar salim.",
+          "nama": "Ya'",
+          "kata": {"lokasi": "1:2:4", "teks": "ٱلْعَـٰلَمِينَ"},
+          "isi": "Benar. Bentuknya seperti jamak mudzakkar salim. Fathah di nun bukan tanda i'rab."
+        },
+        {
+          "minta": "Pada جَآءَ نَصْرُ, apa yang membuat kata kedua rafa'?",
+          "ajak": "Lihat kata di depannya.",
+          "ubin": [
+            {"teks": "fi'il di depannya"},
+            {"teks": "kata ketiga"},
+            {"teks": "huruf jar"}
+          ],
+          "benar": [0],
+          "salah": "Belum. Apa yang terjadi pada pertolongan?",
+          "nama": "'Amilnya",
+          "kata": {"lokasi": "110:1:2", "teks": "جَآءَ"},
+          "isi": "Benar. Fi'il membutuhkan pelaku, dan pelaku itu rafa'."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Kenali katanya",
+      "isi": "Lepaskan dulu yang menempel, lalu tentukan jenisnya. Di sini {hurufjar|huruf jar} menempel di depan {isim|isim}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "bagi Allah", "kata": {"lokasi": "1:2:2", "teks": "لِلَّهِ", "bagian": ["لِ", "لَّهِ"], "tandai": [0]}},
+          {"label": "untuk Tuhanmu", "kata": {"lokasi": "108:2:2", "teks": "لِرَبِّكَ", "bagian": ["لِ", "رَبِّكَ"], "tandai": [0]}}
+        ]
+      }
+    },
+    {
+      "judul": "Cari 'amilnya",
+      "isi": "Tanyakan apa yang membuat akhirnya begitu. Datang butuh pelaku, jadi pertolongan {rafa|rafa'}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "datang, 'amilnya", "kata": {"lokasi": "110:1:2", "teks": "جَآءَ"}},
+          {"label": "pertolongan, fa'il", "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ", "bagian": ["نَصْ", "رُ"], "tandai": [1]}}
+        ]
+      }
+    },
+    {
+      "judul": "Sebut tandanya paling akhir",
+      "isi": "Tiga kata ini sama-sama {jar|jar}, tetapi tandanya berbeda: {kasrah|kasrah}, ya', dan {fathah|fathah}.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "kerugian", "kata": {"lokasi": "103:2:4", "teks": "خُسْرٍ", "bagian": ["خُسْ", "رٍ"], "tandai": [1]}},
+          {"label": "semesta alam", "kata": {"lokasi": "1:2:4", "teks": "ٱلْعَـٰلَمِينَ", "bagian": ["ٱلْعَـٰلَمِ", "ينَ"], "tandai": [1]}},
+          {"label": "Fir'aun", "kata": {"lokasi": "20:24:3", "teks": "فِرْعَوْنَ", "bagian": ["فِرْعَوْ", "نَ"], "tandai": [1]}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana yang jar?",
+    "syarat": "irab=jar",
+    "benar": "{kunci} jar.",
+    "salah": "Bukan {pilihan}.",
+    "lulus": "Kamu bisa mencari tugas kata sebelum melihat harakatnya. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ", "alasan": "Berakhir i, tetapi nashab. Ia maf'ul bih."},
+          {"lokasi": "110:1:3", "teks": "نَصْرُ", "alasan": "Fa'il dari datang, jadi rafa'."},
+          {"lokasi": "1:2:4", "teks": "ٱلْعَـٰلَمِينَ"},
+          {"lokasi": "110:2:2", "teks": "ٱلنَّاسَ", "alasan": "Maf'ul bih dari melihat, jadi nashab."}
+        ],
+        "jawab": 2,
+        "alasan": "Mudhaf ilaih, tandanya ya'."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "110:2:5", "teks": "دِينِ"},
+          {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ", "alasan": "Mubtada, jadi rafa'."},
+          {"lokasi": "103:2:2", "teks": "ٱلْإِنسَـٰنَ", "alasan": "Isim inna, jadi nashab."},
+          {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "alasan": "Mudhari' yang rafa'."}
+        ],
+        "jawab": 0,
+        "alasan": "Ada huruf jar di depannya."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "51:15:2", "teks": "ٱلْمُتَّقِينَ", "alasan": "Isim inna, nashab dengan ya'."},
+          {"lokasi": "1:7:9", "teks": "ٱلضَّآلِّينَ"},
+          {"lokasi": "112:3:2", "teks": "يَلِدْ", "alasan": "Mudhari' yang jazm."},
+          {"lokasi": "23:1:3", "teks": "ٱلْمُؤْمِنُونَ", "alasan": "Fa'il, rafa' dengan wawu."}
+        ],
+        "jawab": 1,
+        "alasan": "Ma'thuf ke kata yang jar, tandanya ya'."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "112:4:4", "teks": "كُفُوًا", "alasan": "Khabar kana, jadi nashab."},
+          {"lokasi": "112:2:1", "teks": "ٱللَّهُ", "alasan": "Mubtada, jadi rafa'."},
+          {"lokasi": "112:3:4", "teks": "يُولَدْ", "alasan": "Mudhari' yang jazm."},
+          {"lokasi": "1:4:3", "teks": "ٱلدِّينِ"}
+        ],
+        "jawab": 3,
+        "alasan": "Mudhaf ilaih dari hari."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "alasan": "Maf'ul bih dari menciptakan, jadi nashab."},
+          {"lokasi": "103:2:4", "teks": "خُسْرٍ"},
+          {"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ", "alasan": "Fa'il dari mengeluarkan, jadi rafa'."},
+          {"lokasi": "110:3:7", "teks": "تَوَّابًۢا", "alasan": "Khabar kana, jadi nashab."}
+        ],
+        "jawab": 1,
+        "alasan": "Ada huruf jar di depannya."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Lima pertanyaan",
+    "baris": [
+      {
+        "kata": {"lokasi": "1:2:2", "teks": "لِلَّهِ", "bagian": ["لِ", "لَّهِ"], "tandai": [0]},
+        "teks": "1–2: belah, lalu tentukan jenisnya"
+      },
+      {"kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ", "bagian": ["نَ", "عْبُدُ"], "tandai": [1]}, "teks": "3: temukan akar dan wazannya"},
+      {"kata": {"lokasi": "110:1:2", "teks": "جَآءَ"}, "teks": "4: cari 'amilnya"},
+      {"kata": {"lokasi": "110:1:3", "teks": "نَصْرُ", "bagian": ["نَصْ", "رُ"], "tandai": [1]}, "teks": "5: sebut kedudukan dan tandanya"}
+    ],
+    "isi": "{harakat|Harakat} akhir dilihat paling belakang. Kalau tanda biasanya tidak cocok, cari tanda lain: huruf, atau nun yang dibuang."
+  },
+  "latihan": [
+    {
+      "jenis": "pilah",
+      "judul": "Jenis kata apa yang menyala?",
+      "soal": [
+        {
+          "id": "pilah-1",
+          "kata": {"lokasi": "1:2:2", "teks": "لِلَّهِ", "bagian": ["لِ", "لَّهِ"], "tandai": [0]},
+          "jawab": "huruf",
+          "alasan": "Langkah 1: lam ini menempel, artinya bagi."
+        },
+        {
+          "id": "pilah-2",
+          "kata": {"lokasi": "110:1:3", "teks": "نَصْرُ"},
+          "jawab": "isim",
+          "alasan": "Langkah 2: isim, karena diikuti mudhaf ilaih."
+        },
+        {
+          "id": "pilah-3",
+          "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"},
+          "jawab": "fiil",
+          "alasan": "Langkah 2: fi'il, diawali nun mudhara'ah."
+        },
+        {
+          "id": "pilah-4",
+          "kata": {"lokasi": "103:3:5", "teks": "ٱلصَّـٰلِحَـٰتِ"},
+          "jawab": "isim",
+          "alasan": "Langkah 2: isim, karena ada ال."
+        }
+      ]
+    },
+    {
+      "jenis": "akar",
+      "judul": "Temukan tiga huruf akarnya",
+      "petunjuk": "Lepaskan dulu huruf tambahannya.",
+      "penjelasan": "Akarnya {akar}. Di al-Quran ada {seakar} kata dari akar ini.",
+      "soal": [
+        {"id": "akar-1", "kata": {"lokasi": "1:5:2", "teks": "نَعْبُدُ"}, "huruf": ["ن", "ع", "ب", "د"], "akar": "ع ب د", "seakar": 275},
+        {
+          "id": "akar-2",
+          "kata": {"lokasi": "110:2:3", "teks": "يَدْخُلُونَ"},
+          "huruf": ["ي", "د", "خ", "ل", "و", "ن"],
+          "akar": "د خ ل",
+          "seakar": 126
+        },
+        {
+          "id": "akar-3",
+          "kata": {"lokasi": "1:7:6", "teks": "ٱلْمَغْضُوبِ"},
+          "huruf": ["ا", "ل", "م", "غ", "ض", "و", "ب"],
+          "akar": "غ ض ب",
+          "seakar": 24
+        }
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {
+          "id": "kenapa-1",
+          "kata": {"lokasi": "110:1:4", "teks": "ٱللَّهِ", "bagian": ["ٱللَّ", "هِ"], "tandai": [1]},
+          "ayat": {"lokasi": "110:1", "kata": ["إِذَا", "جَآءَ", "نَصْرُ", "ٱللَّهِ", "وَٱلْفَتْحُ"]},
+          "pilihan": ["kedudukan=mudhaf-ilaih", "kedudukan=fail", "kedudukan=majrur"],
+          "jawab": 0,
+          "petunjuk": "Pertolongan siapa?",
+          "alasan": "Pertolongan milik Allah. نَصْرُ mudhaf, jadi {kata} mudhaf ilaih, jar."
+        },
+        {
+          "id": "kenapa-2",
+          "kata": {"lokasi": "96:2:2", "teks": "ٱلْإِنسَـٰنَ", "bagian": ["ٱلْإِنسَـٰ", "نَ"], "tandai": [1]},
+          "ayat": {"lokasi": "96:2", "kata": ["خَلَقَ", "ٱلْإِنسَـٰنَ", "مِنْ", "عَلَقٍ"]},
+          "pilihan": ["kedudukan=fail", "kedudukan=maful-bih", "kedudukan=isim-inna"],
+          "jawab": 1,
+          "petunjuk": "Apa yang diciptakan?",
+          "alasan": "خَلَقَ berarti menciptakan. Yang diciptakan manusia, jadi {kata} maf'ul bih."
+        },
+        {
+          "id": "kenapa-3",
+          "kata": {"lokasi": "103:2:4", "teks": "خُسْرٍ", "bagian": ["خُسْ", "رٍ"], "tandai": [1]},
+          "ayat": {"lokasi": "103:2", "kata": ["إِنَّ", "ٱلْإِنسَـٰنَ", "لَفِى", "خُسْرٍ"]},
+          "pilihan": ["kedudukan=mudhaf-ilaih", "kedudukan=khabar", "kedudukan=majrur"],
+          "jawab": 2,
+          "petunjuk": "Huruf apa yang ada di depannya?",
+          "alasan": "Ada فِى di depannya, jadi {kata} jar."
+        },
+        {
+          "id": "kenapa-4",
+          "kata": {"lokasi": "99:2:2", "teks": "ٱلْأَرْضُ", "bagian": ["ٱلْأَرْ", "ضُ"], "tandai": [1]},
+          "ayat": {"lokasi": "99:2", "kata": ["وَأَخْرَجَتِ", "ٱلْأَرْضُ", "أَثْقَالَهَا"]},
+          "pilihan": ["kedudukan=fail", "kedudukan=maful-bih", "kedudukan=mubtada"],
+          "jawab": 0,
+          "petunjuk": "Siapa yang mengeluarkan?",
+          "alasan": "وَأَخْرَجَتِ berarti mengeluarkan. Pelakunya bumi, jadi {kata} fa'il, rafa'."
+        }
+      ]
+    }
+  ]
+}

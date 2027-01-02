@@ -1,0 +1,516 @@
+{
+  "format": 1,
+  "id": "11.5",
+  "judul": "Bedah mandiri",
+  "gambaran": "Sekarang kamu yang membedah. Surahnya al-Falaq, lima ayat pendek dengan pola yang berulang.",
+  "poin": ["Mulai dari kata yang dikenal", "Tiga pertanyaan kalau macet", "Ayat 4 kamu bedah sendiri"],
+  "warna": "netral",
+  "kata": {"lokasi": "113:1:3-4", "teks": "بِرَبِّ ٱلْفَلَقِ"},
+  "teori": {
+    "arti": {
+      "kartu": [
+        {
+          "nama": "Bedah mandiri",
+          "kata": {"lokasi": "113:1:3-4", "teks": "بِرَبِّ ٱلْفَلَقِ"},
+          "arti": "Mengurai surah sendiri, tanpa diberi tahu lebih dulu.",
+          "isi": "Ini potongan ayat pertama al-Falaq: kepada Tuhan yang menguasai subuh."
+        }
+      ],
+      "catatan": "Karena inilah tujuan semua tahap: membuka mushaf, lalu paham kenapa setiap kata berbunyi begitu."
+    },
+    "ciri": {
+      "grup": [
+        {
+          "judul": "Urutannya",
+          "baris": [
+            {"teks": "Mulai dari yang kamu kenal", "ket": "Katakanlah. Ada di pelajaran 9.3", "kata": {"lokasi": "113:1:1", "teks": "قُلْ"}},
+            {
+              "teks": "Cari fi'il, lalu pelakunya",
+              "ket": "Aku berlindung. Pelakunya tersembunyi",
+              "kata": {"lokasi": "113:1:2", "teks": "أَعُوذُ"}
+            },
+            {
+              "teks": "Cari huruf jar dan idhafah",
+              "ket": "Kepada Tuhan waktu subuh",
+              "kata": {"lokasi": "113:1:3-4", "teks": "بِرَبِّ ٱلْفَلَقِ"}
+            },
+            {"teks": "Ulangi untuk ayat berikutnya", "ket": "Dari kejahatan", "kata": {"lokasi": "113:2:1-2", "teks": "مِن شَرِّ"}}
+          ]
+        }
+      ],
+      "awas": "belum yakin itu bukan gagal. Jawab “Saya belum yakin”, baca penjelasannya, lalu coba lagi."
+    },
+    "dalam": {
+      "judul": "Kalau macet, tanyakan satu per satu",
+      "isi": "Berhenti begitu kamu sudah bisa melanjutkan sendiri.",
+      "baris": [
+        {"teks": "1. Apa jenis katanya?", "ket": "Isim, fi'il, atau huruf"},
+        {"teks": "2. Apa 'amilnya?", "ket": "Kata mana yang memengaruhinya"},
+        {"teks": "3. Apa kedudukannya?", "ket": "Sesudah itu tinggal menyebut tandanya"},
+        {"teks": "Contoh: kata yang tidak berubah", "ket": "Apa yang. Mabni, di tempat jar", "kata": {"lokasi": "113:2:3", "teks": "مَا"}},
+        {"teks": "Contoh: kalimat pendek", "ket": "Dia ciptakan. Ini shilah", "kata": {"lokasi": "113:2:4", "teks": "خَلَقَ"}}
+      ],
+      "rujukan": "al-Ajurrumiyyah. I'rab surah al-Falaq, mawdoo3.com"
+    },
+    "uraian": [
+      {
+        "jenis": "bayangan",
+        "judul": "Bayangkan begini",
+        "isi": [
+          "Belajar naik sepeda selalu sampai ke saat pegangan dilepas. Mungkin oleng sebentar, tetapi di situlah kamu benar-benar bisa. Di sini kamu membedah al-Falaq sendiri.",
+          "Pegangannya tetap ada: tiga pertanyaan di bagian Lebih dalam."
+        ]
+      },
+      {
+        "jenis": "langkah",
+        "judul": "Sebelum mulai",
+        "isi": "Siapkan tiga pertanyaan ini di setiap ayat.",
+        "baris": [
+          {"teks": "Mana fi'ilnya?", "ket": "Di ayat 1 ada dua: katakanlah, dan aku berlindung"},
+          {"teks": "Apa saja huruf jarnya?", "ket": "Ada bi- di ayat 1, dan min di ayat 2 sampai 5"},
+          {"teks": "Mana pasangan mudhafnya?", "ket": "Cari dua isim yang berdampingan, dan yang kedua jar"}
+        ]
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Ayat 1",
+        "isi": "Katakanlah, aku berlindung kepada Tuhan yang menguasai subuh.",
+        "ayat": {"lokasi": "113:1:1-4", "teks": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ"},
+        "baris": [
+          {"arti": "katakanlah. Amr, mabni", "baca": "qul", "kata": {"lokasi": "113:1:1", "teks": "قُلْ"}},
+          {"arti": "aku berlindung. Mudhari', rafa'. Ajwaf", "baca": "a'uudzu", "kata": {"lokasi": "113:1:2", "teks": "أَعُوذُ"}},
+          {
+            "arti": "kepada Tuhan. Jar majrur. Juga mudhaf",
+            "baca": "bi-rabbi",
+            "kata": {"lokasi": "113:1:3", "teks": "بِرَبِّ", "bagian": ["بِ", "رَبِّ"], "tandai": [0]}
+          },
+          {"arti": "subuh. Mudhaf ilaih, jar", "baca": "al-falaqi", "kata": {"lokasi": "113:1:4", "teks": "ٱلْفَلَقِ"}}
+        ],
+        "penutup": "Ada dua {fiil|fi'il}. Yang kedua adalah isi dari yang harus dikatakan."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Ayat 2",
+        "isi": "Dari kejahatan apa yang Dia ciptakan.",
+        "ayat": {"lokasi": "113:2:1-4", "teks": "مِن شَرِّ مَا خَلَقَ"},
+        "baris": [
+          {"arti": "dari. Huruf jar", "baca": "min", "kata": {"lokasi": "113:2:1", "teks": "مِن"}},
+          {"arti": "kejahatan. Majrur, jar. Juga mudhaf", "baca": "syarri", "kata": {"lokasi": "113:2:2", "teks": "شَرِّ"}},
+          {"arti": "apa yang. Isim maushul, di tempat jar", "baca": "maa", "kata": {"lokasi": "113:2:3", "teks": "مَا"}},
+          {"arti": "Dia ciptakan. Madhi, menjadi shilah", "baca": "khalaqa", "kata": {"lokasi": "113:2:4", "teks": "خَلَقَ"}}
+        ],
+        "penutup": "Kata ketiga {mabni|mabni}, jadi jarnya tidak kelihatan. Ia tetap {mudhafilaih|mudhaf ilaih}."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Ayat 3",
+        "isi": "Dan dari kejahatan malam apabila telah gelap gulita.",
+        "ayat": {"lokasi": "113:3:1-5", "teks": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ"},
+        "baris": [
+          {
+            "arti": "dan dari. 'Athaf, lalu huruf jar",
+            "baca": "wa-min",
+            "kata": {"lokasi": "113:3:1", "teks": "وَمِن", "bagian": ["وَ", "مِن"], "tandai": [0]}
+          },
+          {"arti": "kejahatan. Majrur, jar. Juga mudhaf", "baca": "syarri", "kata": {"lokasi": "113:3:2", "teks": "شَرِّ"}},
+          {"arti": "malam. Isim fa'il, mudhaf ilaih, jar", "baca": "ghaasiqin", "kata": {"lokasi": "113:3:3", "teks": "غَاسِقٍ"}},
+          {"arti": "apabila. Zharaf, mabni", "baca": "idzaa", "kata": {"lokasi": "113:3:4", "teks": "إِذَا"}},
+          {"arti": "telah gelap. Madhi, mitsal", "baca": "waqaba", "kata": {"lokasi": "113:3:5", "teks": "وَقَبَ"}}
+        ],
+        "penutup": "Polanya sama seperti ayat 2, hanya {mudhaf|mudhaf} ilaihnya yang berganti."
+      },
+      {
+        "jenis": "bedah",
+        "judul": "Ayat 5",
+        "isi": "Dan dari kejahatan orang yang dengki apabila ia dengki.",
+        "ayat": {"lokasi": "113:5:1-5", "teks": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ"},
+        "baris": [
+          {
+            "arti": "dan dari. 'Athaf, lalu huruf jar",
+            "baca": "wa-min",
+            "kata": {"lokasi": "113:5:1", "teks": "وَمِن", "bagian": ["وَ", "مِن"], "tandai": [0]}
+          },
+          {"arti": "kejahatan. Majrur, jar. Juga mudhaf", "baca": "syarri", "kata": {"lokasi": "113:5:2", "teks": "شَرِّ"}},
+          {"arti": "orang yang dengki. Mudhaf ilaih, jar", "baca": "haasidin", "kata": {"lokasi": "113:5:3", "teks": "حَاسِدٍ"}},
+          {"arti": "apabila. Zharaf, mabni", "baca": "idzaa", "kata": {"lokasi": "113:5:4", "teks": "إِذَا"}},
+          {"arti": "ia dengki. Madhi, seakar dengan di depannya", "baca": "hasada", "kata": {"lokasi": "113:5:5", "teks": "حَسَدَ"}}
+        ],
+        "penutup": "Ayat 4 sengaja tidak dibedah di sini. Coba sendiri, polanya sama dengan ayat 3 dan 5."
+      },
+      {
+        "jenis": "keliru",
+        "judul": "Yang sering keliru",
+        "baris": [
+          {
+            "salah": "Menjawab “Saya belum yakin” berarti gagal",
+            "benar": "Tidak. Kamu melihat penjelasannya, lalu soalnya muncul lagi nanti. Besok coba lagi tanpa itu."
+          },
+          {
+            "salah": "Harus bisa menjelaskan semua kata sekaligus",
+            "benar": "Mulai dari yang kamu kenal. Satu kata yang jelas sering membuka kata di sebelahnya."
+          }
+        ]
+      }
+    ],
+    "coba": {
+      "jenis": "ubin",
+      "judul": "Coba bedah sendiri",
+      "ronde": [
+        {
+          "minta": "Tunjukkan satu mudhaf ilaih.",
+          "ajak": "Tuhan siapa? Kejahatan siapa?",
+          "ubin": [
+            {"kata": {"lokasi": "113:1:4", "teks": "ٱلْفَلَقِ"}},
+            {"kata": {"lokasi": "113:1:2", "teks": "أَعُوذُ"}},
+            {"kata": {"lokasi": "113:3:3", "teks": "غَاسِقٍ"}},
+            {"kata": {"lokasi": "113:1:1", "teks": "قُلْ"}},
+            {"kata": {"lokasi": "113:5:3", "teks": "حَاسِدٍ"}},
+            {"kata": {"lokasi": "113:2:4", "teks": "خَلَقَ"}}
+          ],
+          "benar": [0, 2, 4],
+          "salah": "Belum. Cari isim jar yang didahului mudhaf.",
+          "nama": "Mudhaf ilaih",
+          "isi": "Benar. Kata di depannya mudhaf, dan kata ini jar."
+        },
+        {
+          "minta": "Apa 'amil yang membuat شَرِّ jar?",
+          "ajak": "Artinya dari.",
+          "ubin": [
+            {"kata": {"lokasi": "113:2:1", "teks": "مِن"}},
+            {"kata": {"lokasi": "113:2:3", "teks": "مَا"}},
+            {"kata": {"lokasi": "113:2:4", "teks": "خَلَقَ"}}
+          ],
+          "benar": [0],
+          "salah": "Belum. Lihat kata tepat di depannya.",
+          "nama": "Huruf jar",
+          "kata": {"lokasi": "113:2:1-2", "teks": "مِن شَرِّ"},
+          "isi": "Benar. Artinya dari kejahatan. Huruf jar di depannya yang bekerja."
+        },
+        {
+          "minta": "حَاسِدٍ dan حَسَدَ seakar. Mana yang fi'il?",
+          "ajak": "Cari yang artinya dia dengki.",
+          "ubin": [
+            {"kata": {"lokasi": "113:5:3", "teks": "حَاسِدٍ"}},
+            {"kata": {"lokasi": "113:5:5", "teks": "حَسَدَ"}}
+          ],
+          "benar": [1],
+          "salah": "Belum. Yang ini isim fa'il, orangnya.",
+          "nama": "Fi'il",
+          "kata": {"lokasi": "113:5:5", "teks": "حَسَدَ"},
+          "isi": "Benar. Ini madhi: dia dengki. Yang satu lagi isim fa'il: orang yang dengki."
+        }
+      ]
+    }
+  },
+  "langkah": [
+    {
+      "judul": "Cari pola yang berulang",
+      "isi": "Ayat 2 sampai 5 dibuka dengan pola yang sama: dari kejahatan. Sekali paham, empat ayat terbuka.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "ayat 2", "kata": {"lokasi": "113:2:1-2", "teks": "مِن شَرِّ"}},
+          {"label": "ayat 3, 4, dan 5", "kata": {"lokasi": "113:4:1-2", "teks": "وَمِن شَرِّ"}}
+        ]
+      }
+    },
+    {
+      "judul": "Tanya: kejahatan siapa?",
+      "isi": "Jawabannya selalu {mudhafilaih|mudhaf ilaih}, jadi {jar|jar}. Yang berganti hanya orangnya atau waktunya.",
+      "visual": {
+        "jenis": "daftar",
+        "baris": [
+          {"label": "malam, ayat 3", "kata": {"lokasi": "113:3:3", "teks": "غَاسِقٍ", "bagian": ["غَاسِ", "قٍ"], "tandai": [1]}},
+          {"label": "ayat 4", "kata": {"lokasi": "113:4:3", "teks": "ٱلنَّفَّـٰثَـٰتِ", "bagian": ["ٱلنَّفَّـٰثَـٰ", "تِ"], "tandai": [1]}},
+          {"label": "pendengki, ayat 5", "kata": {"lokasi": "113:5:3", "teks": "حَاسِدٍ", "bagian": ["حَاسِ", "دٍ"], "tandai": [1]}}
+        ]
+      }
+    },
+    {
+      "judul": "Periksa kata yang seakar",
+      "isi": "Dua kata ini dari akar ح س د. Yang satu {isimfail|isim fa'il}, yang satu {madhi|madhi}.",
+      "visual": {
+        "jenis": "banding",
+        "baris": [
+          {"label": "orang yang dengki", "kata": {"lokasi": "113:5:3", "teks": "حَاسِدٍ"}},
+          {"label": "ia dengki", "kata": {"lokasi": "113:5:5", "teks": "حَسَدَ"}}
+        ]
+      }
+    }
+  ],
+  "cek": {
+    "jenis": "pilih-kata",
+    "tanya": "Mana mudhaf ilaih?",
+    "syarat": "kedudukan=mudhaf-ilaih",
+    "benar": "{kunci} mudhaf ilaih.",
+    "salah": "Bukan {pilihan}.",
+    "lulus": "Kamu bisa membedah surah pendek sendiri. Lihat ringkasannya sebelum latihan.",
+    "soal": [
+      {
+        "id": "cek-1",
+        "pilihan": [
+          {"lokasi": "113:1:3", "teks": "بِرَبِّ", "alasan": "Ada huruf jar yang menempel, jadi majrur."},
+          {"lokasi": "113:1:4", "teks": "ٱلْفَلَقِ"},
+          {"lokasi": "103:2:2", "teks": "ٱلْإِنسَـٰنَ", "alasan": "Isim inna, jadi nashab."},
+          {"lokasi": "110:1:3", "teks": "نَصْرُ", "alasan": "Fa'il, jadi rafa'."}
+        ],
+        "jawab": 1,
+        "alasan": "Tuhan apa? Subuh."
+      },
+      {
+        "id": "cek-2",
+        "pilihan": [
+          {"lokasi": "113:2:2", "teks": "شَرِّ", "alasan": "Ada huruf jar di depannya, jadi majrur."},
+          {"lokasi": "112:4:4", "teks": "كُفُوًا", "alasan": "Khabar kaana, jadi nashab."},
+          {"lokasi": "1:2:1", "teks": "ٱلْحَمْدُ", "alasan": "Mubtada, jadi rafa'."},
+          {"lokasi": "113:3:3", "teks": "غَاسِقٍ"}
+        ],
+        "jawab": 3,
+        "alasan": "Kejahatan apa? Malam."
+      },
+      {
+        "id": "cek-3",
+        "pilihan": [
+          {"lokasi": "113:4:3", "teks": "ٱلنَّفَّـٰثَـٰتِ"},
+          {"lokasi": "113:4:5", "teks": "ٱلْعُقَدِ", "alasan": "Ada huruf jar di depannya, jadi majrur."},
+          {"lokasi": "113:1:3", "teks": "بِرَبِّ", "alasan": "Ada huruf jar yang menempel, jadi majrur."},
+          {"lokasi": "110:2:2", "teks": "ٱلنَّاسَ", "alasan": "Maf'ul bih, jadi nashab."}
+        ],
+        "jawab": 0,
+        "alasan": "Kejahatan siapa? Para pengembus pada buhul."
+      },
+      {
+        "id": "cek-4",
+        "pilihan": [
+          {"lokasi": "113:4:5", "teks": "ٱلْعُقَدِ", "alasan": "Ada huruf jar di depannya, jadi majrur."},
+          {"lokasi": "110:1:3", "teks": "نَصْرُ", "alasan": "Fa'il, jadi rafa'."},
+          {"lokasi": "113:5:3", "teks": "حَاسِدٍ"},
+          {"lokasi": "103:2:4", "teks": "خُسْرٍ", "alasan": "Ada huruf jar di depannya, jadi majrur."}
+        ],
+        "jawab": 2,
+        "alasan": "Kejahatan siapa? Orang yang dengki."
+      },
+      {
+        "id": "cek-5",
+        "pilihan": [
+          {"lokasi": "113:5:2", "teks": "شَرِّ", "alasan": "Ada huruf jar di depannya, jadi majrur."},
+          {"lokasi": "114:1:4", "teks": "ٱلنَّاسِ"},
+          {"lokasi": "114:1:3", "teks": "بِرَبِّ", "alasan": "Ada huruf jar yang menempel, jadi majrur."},
+          {"lokasi": "112:2:1", "teks": "ٱللَّهُ", "alasan": "Mubtada, jadi rafa'."}
+        ],
+        "jawab": 1,
+        "alasan": "Tuhan siapa? Manusia. Ini an-Nas ayat 1."
+      }
+    ]
+  },
+  "ringkasan": {
+    "judul": "Al-Falaq dalam empat potongan",
+    "baris": [
+      {"kata": {"lokasi": "113:1:1-2", "teks": "قُلْ أَعُوذُ"}, "teks": "Amr, lalu mudhari'"},
+      {"kata": {"lokasi": "113:1:3-4", "teks": "بِرَبِّ ٱلْفَلَقِ"}, "teks": "Jar majrur dan mudhaf ilaih"},
+      {"kata": {"lokasi": "113:2:3-4", "teks": "مَا خَلَقَ"}, "teks": "Maushul dan shilahnya"},
+      {"kata": {"lokasi": "113:5:4-5", "teks": "إِذَا حَسَدَ"}, "teks": "Apabila, lalu madhi"}
+    ],
+    "isi": "Mulai dari yang kamu kenal. Satu kata yang jelas sering membuka kata di sebelahnya."
+  },
+  "latihan": [
+    {
+      "jenis": "buru",
+      "judul": "Buru mudhaf ilaih",
+      "syarat": ["isim=mudhaf-ilaih"],
+      "soal": [
+        {
+          "id": "buru-1",
+          "ayat": [{"lokasi": "113:1", "kata": ["قُلْ", "أَعُوذُ", "بِرَبِّ", "ٱلْفَلَقِ"]}],
+          "petunjuk": "Ketuk mudhaf ilaihnya. Ada satu.",
+          "jawab": ["113:1:4"],
+          "umpan": {
+            "113:1:1": "Artinya katakanlah. Itu fi'il amr.",
+            "113:1:2": "Artinya aku berlindung. Itu mudhari'.",
+            "113:1:3": "Artinya kepada Tuhan. Itu majrur, sekaligus mudhaf.",
+            "113:1:4": "Benar, artinya subuh."
+          },
+          "alasan": "Tuhan apa? Yang menguasai subuh.",
+          "arti": {"ayat": "113:1", "teks": "Katakanlah, \"Aku berlindung kepada Tuhan yang menguasai subuh,"}
+        },
+        {
+          "id": "buru-2",
+          "ayat": [{"lokasi": "113:3", "kata": ["وَمِن", "شَرِّ", "غَاسِقٍ", "إِذَا", "وَقَبَ"]}],
+          "petunjuk": "Ketuk mudhaf ilaihnya. Ada satu.",
+          "jawab": ["113:3:3"],
+          "umpan": {
+            "113:3:1": "Artinya dan dari. Itu huruf 'athaf dan huruf jar.",
+            "113:3:2": "Artinya kejahatan. Itu majrur, sekaligus mudhaf.",
+            "113:3:3": "Benar, artinya malam.",
+            "113:3:4": "Artinya apabila. Itu zharaf yang mabni.",
+            "113:3:5": "Artinya telah gelap gulita. Itu madhi."
+          },
+          "alasan": "Kejahatan apa? Malam yang gelap.",
+          "arti": {"ayat": "113:3", "teks": "dan dari kejahatan malam apabila telah gelap gulita,"}
+        },
+        {
+          "id": "buru-3",
+          "ayat": [{"lokasi": "113:4", "kata": ["وَمِن", "شَرِّ", "ٱلنَّفَّـٰثَـٰتِ", "فِى", "ٱلْعُقَدِ"]}],
+          "petunjuk": "Ketuk mudhaf ilaihnya. Ada satu.",
+          "jawab": ["113:4:3"],
+          "umpan": {
+            "113:4:1": "Artinya dan dari. Itu huruf 'athaf dan huruf jar.",
+            "113:4:2": "Artinya kejahatan. Itu majrur, sekaligus mudhaf.",
+            "113:4:3": "Benar, artinya para pengembus.",
+            "113:4:4": "Artinya pada. Itu huruf jar.",
+            "113:4:5": "Artinya buhul-buhul. Itu majrur, karena ada huruf jar."
+          },
+          "alasan": "Ini ayat yang tadi belum dibedah. Polanya sama dengan ayat 3 dan 5.",
+          "arti": {"ayat": "113:4", "teks": "dan dari kejahatan wanita-wanita tukang sihir yang mengembus pada buhul-buhul,"}
+        },
+        {
+          "id": "buru-4",
+          "ayat": [{"lokasi": "113:5", "kata": ["وَمِن", "شَرِّ", "حَاسِدٍ", "إِذَا", "حَسَدَ"]}],
+          "petunjuk": "Ketuk mudhaf ilaihnya. Ada satu.",
+          "jawab": ["113:5:3"],
+          "umpan": {
+            "113:5:1": "Artinya dan dari. Itu huruf 'athaf dan huruf jar.",
+            "113:5:2": "Artinya kejahatan. Itu majrur, sekaligus mudhaf.",
+            "113:5:3": "Benar, artinya orang yang dengki.",
+            "113:5:4": "Artinya apabila. Itu zharaf yang mabni.",
+            "113:5:5": "Artinya ia dengki. Itu madhi, seakar dengan orang yang dengki."
+          },
+          "alasan": "Kejahatan siapa? Orang yang dengki.",
+          "arti": {"ayat": "113:5", "teks": "dan dari kejahatan orang yang dengki apabila ia dengki\"."}
+        }
+      ]
+    },
+    {
+      "jenis": "buru",
+      "judul": "Buru fi'il madhi",
+      "syarat": ["waktu=madhi"],
+      "soal": [
+        {
+          "id": "madhi-1",
+          "ayat": [{"lokasi": "113:2", "kata": ["مِن", "شَرِّ", "مَا", "خَلَقَ"]}],
+          "petunjuk": "Ketuk fi'il madhinya. Ada satu.",
+          "jawab": ["113:2:4"],
+          "umpan": {
+            "113:2:1": "Artinya dari. Itu huruf jar.",
+            "113:2:2": "Artinya kejahatan. Itu isim yang jar.",
+            "113:2:3": "Artinya apa yang. Itu isim maushul.",
+            "113:2:4": "Benar, artinya Dia ciptakan."
+          },
+          "alasan": "Menjadi shilah untuk kata di depannya.",
+          "arti": {"ayat": "113:2", "teks": "dari kejahatan makhluk-Nya,"}
+        }
+      ]
+    },
+    {
+      "jenis": "akar",
+      "judul": "Temukan tiga huruf akarnya",
+      "petunjuk": "Lepaskan dulu huruf tambahannya.",
+      "penjelasan": "Akarnya {akar}. Di al-Quran ada {seakar} kata dari akar ini.",
+      "soal": [
+        {"id": "akar-1", "kata": {"lokasi": "113:5:3", "teks": "حَاسِدٍ"}, "huruf": ["ح", "ا", "س", "د"], "akar": "ح س د", "seakar": 5},
+        {"id": "akar-2", "kata": {"lokasi": "113:3:3", "teks": "غَاسِقٍ"}, "huruf": ["غ", "ا", "س", "ق"], "akar": "غ س ق", "seakar": 4},
+        {
+          "id": "akar-3",
+          "kata": {"lokasi": "113:1:4", "teks": "ٱلْفَلَقِ"},
+          "huruf": ["ا", "ل", "ف", "ل", "ق"],
+          "akar": "ف ل ق",
+          "seakar": 4
+        }
+      ]
+    },
+    {
+      "jenis": "kenapa",
+      "judul": "Kenapa akhirnya {harakat}?",
+      "soal": [
+        {
+          "id": "kenapa-1",
+          "kata": {"lokasi": "113:2:2", "teks": "شَرِّ", "bagian": ["شَ", "رِّ"], "tandai": [1]},
+          "ayat": {"lokasi": "113:2", "kata": ["مِن", "شَرِّ", "مَا", "خَلَقَ"]},
+          "pilihan": ["kedudukan=mudhaf-ilaih", "kedudukan=majrur", "kedudukan=fail"],
+          "jawab": 1,
+          "petunjuk": "Kata apa yang ada di depannya?",
+          "alasan": "Ada مِن di depannya, jadi {kata} jar."
+        },
+        {
+          "id": "kenapa-2",
+          "kata": {"lokasi": "113:5:3", "teks": "حَاسِدٍ", "bagian": ["حَاسِ", "دٍ"], "tandai": [1]},
+          "ayat": {"lokasi": "113:5", "kata": ["وَمِن", "شَرِّ", "حَاسِدٍ", "إِذَا", "حَسَدَ"]},
+          "pilihan": ["kedudukan=mudhaf-ilaih", "kedudukan=majrur", "kedudukan=khabar"],
+          "jawab": 0,
+          "petunjuk": "Kejahatan siapa?",
+          "alasan": "شَرِّ berarti kejahatan, dan ia mudhaf. Jadi {kata} mudhaf ilaih, jar."
+        },
+        {
+          "id": "kenapa-3",
+          "kata": {"lokasi": "113:4:5", "teks": "ٱلْعُقَدِ", "bagian": ["ٱلْعُقَ", "دِ"], "tandai": [1]},
+          "ayat": {"lokasi": "113:4", "kata": ["وَمِن", "شَرِّ", "ٱلنَّفَّـٰثَـٰتِ", "فِى", "ٱلْعُقَدِ"]},
+          "pilihan": ["kedudukan=khabar", "kedudukan=mudhaf-ilaih", "kedudukan=majrur"],
+          "jawab": 2,
+          "petunjuk": "Huruf apa yang ada di depannya?",
+          "alasan": "Ada فِى di depannya, jadi {kata} jar."
+        }
+      ]
+    },
+    {
+      "jenis": "pasang-arti",
+      "judul": "Pasangkan kata dan artinya",
+      "soal": [
+        {
+          "id": "pasang-1",
+          "arti": ["audzu", "falaq", "syarr", "uqad", "hasid"],
+          "kata": ["syarr", "hasid", "audzu", "uqad", "falaq"],
+          "ingat": {
+            "audzu": "Seakar dengan kata taawuz.",
+            "falaq": "Nama surah ini.",
+            "syarr": "Diulang di ayat 2 sampai 5.",
+            "uqad": "Kata terakhir di ayat 4.",
+            "hasid": "Seakar dengan kata hasad."
+          }
+        }
+      ]
+    },
+    {
+      "jenis": "arti-ayat",
+      "judul": "Apa arti yang menyala?",
+      "benar": "{kata} berarti {kunci}.",
+      "ayat": [
+        {"lokasi": "113:1", "kata": ["قُلْ", "أَعُوذُ", "بِرَبِّ", "ٱلْفَلَقِ"]},
+        {"lokasi": "113:2", "kata": ["مِن", "شَرِّ", "مَا", "خَلَقَ"]},
+        {"lokasi": "113:3", "kata": ["وَمِن", "شَرِّ", "غَاسِقٍ", "إِذَا", "وَقَبَ"]},
+        {"lokasi": "113:4", "kata": ["وَمِن", "شَرِّ", "ٱلنَّفَّـٰثَـٰتِ", "فِى", "ٱلْعُقَدِ"]},
+        {"lokasi": "113:5", "kata": ["وَمِن", "شَرِّ", "حَاسِدٍ", "إِذَا", "حَسَدَ"]}
+      ],
+      "soal": [
+        {"id": "ayat-1", "nyala": "113:1:4", "pilihan": ["laylah", "fajr", "falaq", "nahar"], "jawab": 2, "alasan": "Mudhaf ilaih, jar."},
+        {
+          "id": "ayat-2",
+          "nyala": "113:2:2",
+          "pilihan": ["syarr", "khayr", "adzab", "fitnah"],
+          "jawab": 0,
+          "alasan": "Majrur, sekaligus mudhaf."
+        },
+        {
+          "id": "ayat-3",
+          "nyala": "113:3:5",
+          "pilihan": ["saja", "hasada", "waqaa", "waqaba"],
+          "jawab": 3,
+          "alasan": "Madhi, mitsal dengan wawu di depan."
+        },
+        {
+          "id": "ayat-4",
+          "nyala": "113:4:5",
+          "pilihan": ["shudur", "uqad", "kutub", "abwab"],
+          "jawab": 1,
+          "alasan": "Majrur, karena ada huruf jar."
+        },
+        {
+          "id": "ayat-5",
+          "nyala": "113:5:3",
+          "pilihan": ["hasada", "aduww", "hasid", "sail"],
+          "jawab": 2,
+          "alasan": "Isim fa'il, mudhaf ilaih."
+        }
+      ]
+    }
+  ]
+}

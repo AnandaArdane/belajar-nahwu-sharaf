@@ -143,6 +143,7 @@
     "isim=sumpah": {"nama": "Isim sesudah wawu sumpah", "pelajaran": "10.12", "berarti": "isim"},
     "isim=penguat": {"nama": "Isim berlam penguat", "pelajaran": "10.12", "berarti": "isim"},
     "fiil=hampir": {"nama": "Hampir dan semoga", "pelajaran": "10.13", "berarti": "fiil"},
-    "fiil=pujian": {"nama": "Memuji dan mencela", "pelajaran": "10.13", "berarti": "fiil"}
+    "fiil=pujian": {"nama": "Memuji dan mencela", "pelajaran": "10.13", "berarti": "fiil"},
+    "isim=mudhaf-ilaih": {"nama": "Mudhaf ilaih", "pelajaran": "11.1", "berarti": "isim"}
   }
 }

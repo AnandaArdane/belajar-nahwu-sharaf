@@ -81,6 +81,10 @@ Arti yang diganti atau dirujuk ke ayat lain, karena terjemahan ayat contohnya be
 
 `tahap-10.json` berisi kata di pelajaran 10.1 sampai 10.13 yang belum ada di tahap sebelumnya. مَتَـٰع memakai id `mataa`, supaya tidak tertukar dengan مَتَىٰ. Arti كُلّ di 10.9 dijelaskan di pelajarannya, karena berarti “semuanya” sebagai taukid dan “setiap” sebagai mudhaf.
 
+## Kata Tahap 11
+
+`tahap-11.json` berisi enam kata dari al-Kautsar, an-Nashr, dan al-'Ashr yang belum ada di tahap sebelumnya. Kata di 11.1, 11.2, 11.5, dan penutupnya sudah diajarkan semua.
+
 ## Memeriksa
 
 ```
